@@ -1,0 +1,397 @@
+# Noten und Partitur lesen | 🎼
+SUM Notennamen, Schlüssel, Vorzeichen und Notenwerte lesen, eine Partitur verstehen und das Gehörte mit den Noten verbinden.
+SRC Wikipedia – Notation (Musik) | https://de.wikipedia.org/wiki/Notation_(Musik)
+SRC Wikipedia – Notenschlüssel | https://de.wikipedia.org/wiki/Notenschlüssel
+SRC Wikipedia – Vorzeichen (Musik) | https://de.wikipedia.org/wiki/Vorzeichen_(Musik)
+SRC Wikipedia – Takt (Musik) | https://de.wikipedia.org/wiki/Takt_(Musik)
+SRC Wikipedia – Partitur | https://de.wikipedia.org/wiki/Partitur
+LIC CC BY-SA 4.0
+
+== Linien, Notennamen und Schlüssel
+FROM 1 2
+HOOK Fünf Linien und sieben Buchstaben: Mehr brauchst du für den Anfang nicht.
+GOAL Du benennst Noten im Violin- und im Bassschlüssel.
+T Noten stehen auf einem **Notensystem** aus fünf Linien. Gezählt werden die Linien von unten nach oben. Eine Note liegt auf einer Linie oder in einem Zwischenraum. Je höher sie steht, desto höher klingt sie.
+T Die Töne heissen der Reihe nach **C, D, E, F, G, A, H**. Dann beginnt es wieder mit C. Der Abstand von einem C zum nächsten heisst **Oktave**. Von einer Linie in den nächsten Zwischenraum gehst du genau einen Buchstaben weiter.
+T Welcher Ton auf welcher Linie liegt, sagt der **Notenschlüssel** am Anfang. Der Violinschlüssel legt das g′ auf die 2. Linie. Der Bassschlüssel legt das kleine f auf die 4. Linie.
+T Striche zeigen die Oktave: **c′** (gesprochen «c eins») ist das C in der Mitte des Klaviers. Von dort bis h′ haben alle Töne einen Strich. Dann folgt c″ mit zwei Strichen. Unter c′ liegt die **kleine** Oktave ohne Strich, zum Beispiel f.
+T Zu hohe oder zu tiefe Noten bekommen kurze **Hilfslinien**. Das c′ in der Mitte liegt im Violinschlüssel auf der ersten Hilfslinie unten, im Bassschlüssel auf der ersten Hilfslinie oben.
+K Notennamen: C, D, E, F, G, A, H, dann wieder C.
+K Violinschlüssel: 2. Linie ist g′. Bassschlüssel: 4. Linie ist f.
+K Von Linie zu Zwischenraum: ein Buchstabe. Von Linie zu Linie: zwei Buchstaben.
+E Abzählen im Violinschlüssel :: 2. Linie g′, darüber im Zwischenraum a′, auf der 3. Linie h′
+D Notensystem :: die fünf Linien, auf denen die Noten stehen
+D Notenschlüssel :: Zeichen am Anfang, das einen Ton auf einer Linie festlegt
+D Hilfslinie :: kurze Linie für Noten, die über oder unter den fünf Linien liegen
+D Oktave :: Abstand von einem Ton zum nächsten Ton mit gleichem Namen
+S Abzählen im Violinschlüssel
+N Der **Violinschlüssel** heisst auch G-Schlüssel. Seine Schnecke umkreist die 2. Linie: Dort liegt g′. Hohe Stimmen, Violine, Flöte und die rechte Hand am Klavier lesen ihn.
+N Von g′ aus zählst du weiter. Aufwärts kommen a′, h′, c″. Abwärts kommen f′, e′, d′. Auf den fünf Linien liegen also E, G, H, D, F.
+Q Welcher Ton liegt im Violinschlüssel im Zwischenraum direkt über der 2. Linie?
++ A
+- H
+- F
+! Auf der 2. Linie liegt G. Der nächste Buchstabe nach G ist A.
+P Welcher Ton liegt im Violinschlüssel auf der obersten Linie?
++ F
+- E
+- G
+! Die Linien heissen von unten E, G, H, D, F.
+G Nach dem Ton G kommt aufwärts der Ton A, und danach kommt der Ton ___. :: H :: Im Deutschen heisst er nicht B.
+S Der Bassschlüssel
+N Der **Bassschlüssel** heisst auch F-Schlüssel. Seine zwei Punkte rahmen die 4. Linie ein: Dort liegt f. Tiefe Stimmen, Cello, Fagott und die linke Hand am Klavier lesen ihn.
+N Auf den fünf Linien liegen hier G, H, D, F, A. Dieselbe Stelle im System heisst also anders als im Violinschlüssel.
+Q Welcher Ton liegt im Bassschlüssel im Zwischenraum direkt über der 4. Linie?
++ G
+- A
+- E
+! Auf der 4. Linie liegt F. Darüber folgt G.
+P Wo liegt das c′ im Bassschlüssel?
++ Auf der ersten Hilfslinie oben
+- Auf der ersten Hilfslinie unten
+- Auf der dritten Linie
+! Im Bassschlüssel liegt c′ knapp über dem System, im Violinschlüssel knapp darunter.
+P Welcher Ton liegt im Bassschlüssel auf der untersten Linie?
++ G
+- E
+- A
+! Die Linien heissen von unten G, H, D, F, A.
+W Der Violinschlüssel legt das g′ auf die 2. Linie von unten. :: Darum heisst er auch G-Schlüssel.
+W Die linke Hand am Klavier liest meistens den Bassschlüssel. :: Sie spielt die tiefen Töne.
+F Die Linien im Notensystem zählt man von oben nach unten. :: Man zählt von unten nach oben.
+F Von einer Linie zur nächsten Linie geht es um einen Buchstaben weiter. :: Es sind zwei. Dazwischen liegt noch der Ton im Zwischenraum.
+C Der Abstand von einem C zum nächsthöheren C heisst ___. :: Oktave :: Das Wort kommt von der Zahl acht.
+Z Woran erkennst du, auf welcher Linie im Bassschlüssel das f liegt?
++ Zwei Punkte rahmen sie ein
+- Sie ist immer die mittlere
+- Sie ist dicker gezeichnet
+! Die zwei Punkte stehen über und unter der 4. Linie.
+X Eine Note steht im Violinschlüssel auf der 3. Linie. Wie heisst sie?
++ H
+- A
+- D
+! G liegt auf der 2. Linie. Bis zur 3. Linie sind es zwei Buchstaben: A, H.
+X Eine Note steht im Bassschlüssel auf der 3. Linie. Wie heisst sie?
++ D
+- H
+- E
+! F liegt auf der 4. Linie. Zwei Buchstaben abwärts folgt D.
+X Wozu dienen Hilfslinien?
++ Für Noten ausserhalb der fünf Linien
+- Für Noten, die besonders lang sind
+- Für Noten, die zusammen erklingen
+! Sie verlängern das System nach oben oder unten.
+X Welche Reihenfolge der Töne stimmt aufwärts?
++ F, G, A, H, C
+- F, G, H, A, C
+- A, H, C, E, D
+! Die Reihe lautet C, D, E, F, G, A, H und beginnt dann wieder mit C.
+FIG 2.0 intro :: Eine Note sagt dir zwei Dinge: Ihr Platz auf den Linien zeigt die Tonhöhe, ihre Form zeigt die Dauer.
+FIG {"scene":0,"cap":"Die Töne auf den Linien und in den Zwischenräumen im Violinschlüssel. Das g′ liegt auf der 2. Linie.","alt":"Notenzeile mit Violinschlüssel und den Tönen e f g a h c d e f, jeder mit Namen beschriftet. Das g auf der zweiten Linie ist gelb.","view":[0,10,0,3],"items":[{"k":"staff","at":[0.3,1.2],"w":9.4,"clef":"g","sp":11,"sy":26,"notes":[{"p":"e4","d":1,"s":"E"},{"p":"f4","d":1,"s":"F"},{"p":"g4","d":1,"s":"G","c":"a"},{"p":"a4","d":1,"s":"A"},{"p":"b4","d":1,"s":"H"},{"p":"c5","d":1,"s":"C"},{"p":"d5","d":1,"s":"D"},{"p":"e5","d":1,"s":"E"},{"p":"f5","d":1,"s":"F"}]}]}
+FIG 2.2 1 :: Oben eine Hilfslinie tiefer, unten eine Hilfslinie höher: Beide Systeme treffen sich beim selben Ton, dem c′. :: Ton: ? => Ton: c′; daneben ein Fragezeichen => daneben steht gleicher Ton c′
+
+== Halbtöne und Vorzeichen
+FROM 3
+HOOK Zwischen F und G liegt auf dem Klavier noch eine schwarze Taste. Auch sie braucht einen Namen.
+GOAL Du erklärst Halbton und Ganzton und liest Kreuz, b und Auflösungszeichen.
+T Der kleinste Schritt auf dem Klavier führt von einer Taste zur allernächsten, egal ob weiss oder schwarz. Er heisst **Halbton**. Zwei Halbtöne sind ein **Ganzton**.
+T Zwischen den meisten weissen Tasten liegt eine schwarze. Dort ist der Schritt ein Ganzton. Nur zwischen **E und F** und zwischen **H und C** fehlt sie. Dort ist es ein Halbton.
+T Ein **Kreuz** (♯) vor einer Note erhöht sie um einen Halbton. Der Name bekommt die Endung -is: Aus F wird Fis. Ein **b** (♭) erniedrigt sie um einen Halbton. Die Endung ist -es oder -s: Aus D wird Des, aus E wird Es, aus A wird As. Ausnahme: Aus H wird B.
+T Steht das Zeichen direkt vor einer Note, gilt es bis zum nächsten Taktstrich. Ein **Auflösungszeichen** (♮) hebt es auf. Stehen Zeichen am Anfang der Zeile hinter dem Schlüssel, gelten sie für das ganze Stück und für alle Oktaven.
+K Halbton = nächste Taste. Ganzton = zwei Halbtöne.
+K Halbtöne ohne schwarze Taste: E–F und H–C.
+K Kreuz: einen Halbton höher, Endung -is. b: einen Halbton tiefer, Endung -es oder -s.
+K Aus H mit b wird B.
+E Zwei Namen für eine Taste :: Die schwarze Taste zwischen F und G heisst Fis (von F aus) oder Ges (von G aus).
+D Halbton :: kleinster Schritt, von einer Taste zur allernächsten
+D Ganzton :: Schritt aus zwei Halbtönen, zum Beispiel C–D
+D Kreuz :: Zeichen ♯, erhöht einen Ton um einen Halbton
+D Auflösungszeichen :: Zeichen ♮, hebt ein Kreuz oder b wieder auf
+S Halbton und Ganzton
+N Von C nach D gehst du über die schwarze Taste dazwischen: zwei kleine Schritte, also ein **Ganzton**.
+N Von E nach F liegt keine schwarze Taste dazwischen. Das ist nur ein **Halbton**. Eine ganze Oktave hat zwölf Halbtöne.
+Q Welcher Schritt ist ein Halbton?
++ H–C
+- C–D
+- F–G
+! Zwischen H und C liegt keine schwarze Taste.
+P# Wie viele Halbtöne sind es von C hinauf bis E? :: 4 ! C–Cis–D–Dis–E: vier Schritte.
+P# Wie viele Halbtöne sind es von E hinauf bis G? :: 3 ! E–F–Fis–G: drei Schritte.
+S Kreuz, b und Auflösung
+N Ein **Kreuz** schiebt den Ton eine Taste nach rechts: G wird zu Gis. Ein **b** schiebt ihn eine Taste nach links: G wird zu Ges.
+N Ein Zeichen vor der Note gilt auch für spätere gleiche Noten im selben Takt. Mit dem Taktstrich endet seine Wirkung.
+Q Wie heisst der Ton A mit einem b davor?
++ As
+- Ais
+- B
+! Ein b erniedrigt: A wird zu As. B ist das erniedrigte H.
+P Vor dem ersten F eines Taktes steht ein Kreuz. Später im selben Takt kommt noch ein F auf gleicher Höhe ohne Zeichen. Was spielst du beim zweiten?
++ Fis
+- F
+- Gis
+! Das Kreuz gilt bis zum nächsten Taktstrich weiter.
+G Das H mit einem b davor heisst im Deutschen ___. :: B :: nur ein Buchstabe
+W Fis und Ges liegen auf derselben Klaviertaste. :: Von F einen Halbton hinauf oder von G einen Halbton hinunter.
+W Ein Kreuz am Zeilenanfang gilt für alle Oktaven dieses Tons. :: Es steht für das ganze Stück, bis neue Vorzeichen kommen.
+F Zwischen E und F liegt ein Ganzton. :: E–F ist ein Halbton, es gibt dort keine schwarze Taste.
+F Ein Kreuz vor einer Note gilt immer bis zum Ende des Stücks. :: Direkt vor der Note gilt es nur bis zum nächsten Taktstrich.
+C Zwei Halbtöne ergeben zusammen einen ___. :: Ganzton :: Gegenstück zum Halbton
+Z Welches Zeichen hebt ein Kreuz im gleichen Takt wieder auf?
++ Das Auflösungszeichen
+- Ein zweites Kreuz
+- Der Notenschlüssel
+! Danach gilt wieder der Ton ohne Veränderung.
+X Wie heisst das D mit einem Kreuz davor?
++ Dis
+- Des
+- Es
+! Das Kreuz bringt die Endung -is. Auf dem Klavier ist Dis dieselbe Taste wie Es, in den Noten heisst es aber Dis.
+X Wie viele Halbtöne hat ein Ganzton?
++ Zwei
+- Einen
+- Vier
+! Zum Beispiel C–Cis–D.
+X Zwischen welchen Tönen liegt auf dem Klavier keine schwarze Taste?
++ E und F
+- G und A
+- D und E
+! E–F und H–C sind die zwei Halbtöne zwischen weissen Tasten.
+X Wo stehen Vorzeichen, die für das ganze Stück gelten?
++ Gleich hinter dem Notenschlüssel
+- Am Ende der letzten Zeile
+- Über dem ersten Taktstrich
+! Sie stehen zwischen Schlüssel und Taktangabe.
+FIG {"scene": 0, "cap": "Von C nach D gehst du über die schwarze Taste: zwei kleine Schritte ergeben einen grossen.", "alt": "Drei weisse Tasten C, D, E mit zwei schwarzen. Zwei kleine Bögen führen von C zur schwarzen Taste und weiter zu D, ein grosser Bogen fasst beide als Ganzton zusammen.", "view": [0, 10, 0, 5.8], "items": [{"k": "keys", "at": [0.5, 0.7], "wh": [9, 2.2], "n": 3, "marks": [["c", "C"], ["d", "D"]]}, {"k": "text", "at": [8.0, 0.7], "s": "E", "pos": "s", "size": 12}, {"k": "curve", "pts": [[2.0, 3.05], [2.29, 3.387], [2.725, 3.5], [3.16, 3.387], [3.45, 3.05]], "c": "b", "w": 2, "arrow": true}, {"k": "curve", "pts": [[3.55, 3.05], [3.84, 3.387], [4.275, 3.5], [4.71, 3.387], [5.0, 3.05]], "c": "b", "w": 2, "arrow": true}, {"k": "text", "at": [2.6, 3.55], "s": "Halbton", "pos": "n", "c": "b", "size": 12}, {"k": "text", "at": [4.4, 3.55], "s": "Halbton", "pos": "n", "c": "b", "size": 12}, {"k": "curve", "pts": [[2.0, 4.3], [2.6, 4.712], [3.5, 4.85], [4.4, 4.712], [5.0, 4.3]], "c": "a", "w": 2, "arrow": true}, {"k": "text", "at": [3.5, 4.9], "s": "Ganzton", "pos": "n", "c": "a"}]}
+FIG {"scene": 1, "cap": "Kommst du von F, heisst die Taste Fis. Kommst du von G, heisst sie Ges. Gedrückt wird immer dieselbe.", "alt": "Klaviertasten von C bis H. Die schwarze Taste zwischen F und G ist gelb. Von F führt ein Pfeil nach rechts zu ihr, von G einer nach links. Zwei Sprechblasen nennen sie Fis und Ges.", "view": [0, 10, 0, 5.4], "items": [{"k": "keys", "at": [0.5, 0.8], "wh": [9, 2.5], "n": 7, "marks": ["f#"]}, {"k": "text", "at": [1.143, 0.8], "s": "C", "pos": "s", "size": 12}, {"k": "text", "at": [2.429, 0.8], "s": "D", "pos": "s", "size": 12}, {"k": "text", "at": [3.714, 0.8], "s": "E", "pos": "s", "size": 12}, {"k": "text", "at": [5.0, 0.8], "s": "F", "pos": "s", "size": 12}, {"k": "text", "at": [6.286, 0.8], "s": "G", "pos": "s", "size": 12}, {"k": "text", "at": [7.571, 0.8], "s": "A", "pos": "s", "size": 12}, {"k": "text", "at": [8.857, 0.8], "s": "H", "pos": "s", "size": 12}, {"k": "bubble", "at": [2.2, 4.1], "wh": [1.8, 0.9], "label": "Fis", "c": "b", "tail": [5.543, 3.35]}, {"k": "bubble", "at": [6.9, 4.1], "wh": [1.8, 0.9], "label": "Ges", "c": "c", "tail": [5.763, 3.35]}, {"k": "arrow", "from": [4.9, 1.25], "to": [5.523, 1.7], "c": "b", "w": 2.8}, {"k": "arrow", "from": [6.386, 1.25], "to": [5.763, 1.7], "c": "c", "w": 2.8}]}
+FIG {"scene": 1, "cap": "Das Kreuz wirkt weiter, auch wenn es vor dem nächsten F nicht mehr steht. Erst das Auflösungszeichen hebt es auf.", "alt": "Ein Takt mit vier Noten: F mit Kreuz, A, F ohne Zeichen, das trotzdem Fis heisst, und F mit Auflösungszeichen. Ein gelber Balken zeigt, wie weit das Kreuz wirkt.", "view": [0, 10, -0.2, 4.6], "items": [{"k": "staff", "at": [0.3, 2.2], "w": 9.4, "notes": [{"p": "f#4", "d": 4, "s": "Fis", "c": "a"}, {"p": "a4", "d": 4, "s": "A"}, {"p": "f4", "d": 4, "s": "Fis", "c": "a"}, {"p": "fn4", "d": 4, "s": "F", "c": "b"}, "|"], "sp": 11, "sy": 12, "up": true}, {"k": "line", "pts": [[2.523, 0.85], [6.129, 0.85]], "c": "a", "w": 3}, {"k": "line", "pts": [[2.523, 0.7], [2.523, 1.0]], "c": "a", "w": 3}, {"k": "line", "pts": [[6.129, 0.7], [6.129, 1.0]], "c": "a", "w": 3}, {"k": "text", "at": [4.176, 0.7], "s": "Kreuz wirkt", "pos": "s", "c": "a", "size": 12}, {"k": "text", "at": [7.481, 0.7], "s": "aufgehoben", "pos": "s", "c": "b", "size": 12}]}
+
+== Notenwerte und Takt
+FROM 1 4
+HOOK Die Höhe einer Note siehst du am Platz, die Länge an der Form.
+GOAL Du liest Notenwerte, punktierte Noten und eine Taktangabe.
+T Die Form einer Note zeigt, wie lange sie dauert. Jede Stufe ist halb so lang wie die vorige: **Ganze, Halbe, Viertel, Achtel, Sechzehntel**. Eine Ganze dauert also so lang wie vier Viertel.
+T Ein **Punkt** hinter der Note verlängert sie um die Hälfte ihres Werts. Eine punktierte Halbe dauert so lang wie drei Viertel. Für Stille gibt es **Pausen** mit denselben Werten.
+T Senkrechte **Taktstriche** teilen das Stück in Takte. Die Taktangabe am Anfang hat zwei Zahlen. Die obere sagt, wie viele Schläge ein Takt hat. Die untere sagt, welcher Notenwert einen Schlag dauert. 3/4 heisst: drei Schläge, jeder eine Viertel lang.
+T Der erste Schlag im Takt ist meistens betont. Beginnt ein Stück mit einem unvollständigen Takt davor, heisst das **Auftakt**.
+K Ganze = 2 Halbe = 4 Viertel = 8 Achtel = 16 Sechzehntel.
+K Punkt: plus die Hälfte des Werts.
+K Taktangabe: oben die Anzahl Schläge, unten der Notenwert eines Schlags.
+E Takt füllen :: Ein 3/4-Takt ist voll mit einer Halben und einer Viertel, denn 2 + 1 = 3 Viertel.
+D Notenwert :: Dauer einer Note im Verhältnis zu den anderen
+D Punktierte Note :: Note mit Punkt, um die Hälfte länger
+D Auftakt :: unvollständiger Takt vor dem ersten betonten Schlag
+D Taktstrich :: senkrechter Strich, der zwei Takte trennt
+S Notenwerte
+N Ganze: leerer Kopf ohne Hals. Halbe: leerer Kopf mit Hals. Viertel: voller Kopf mit Hals. **Achtel** haben zusätzlich ein Fähnchen, Sechzehntel zwei. Mehrere Achtel verbindet man oft mit einem Balken.
+N Der **Punkt** rechnet immer mit der Note davor: Punktierte Viertel = Viertel + Achtel = drei Achtel.
+Q Wie viele Achtel dauern so lang wie eine Halbe?
++ Vier
+- Zwei
+- Acht
+! Eine Halbe sind zwei Viertel, jede Viertel sind zwei Achtel.
+P# Wie viele Viertel dauert eine punktierte Halbe? :: 3 ! Die Halbe hat zwei Viertel, der Punkt gibt die Hälfte dazu, also eine Viertel.
+P# Wie viele Sechzehntel dauern so lang wie eine Viertel? :: 4 ! Viertel = 2 Achtel = 4 Sechzehntel.
+S Die Taktangabe lesen
+N Die Taktangabe sieht aus wie ein Bruch ohne Strich. Bei **4/4** zählst du vier Viertel pro Takt, bei **3/8** drei Achtel.
+N Beim **Auftakt** kommt zuerst ein kurzer, meist unbetonter Anlauf. «Das **Wan**dern ist des Müllers Lust»: Betont ist «Wan», das Wort «Das» steht davor.
+Q Ein Lied steht im 3/4-Takt. Was passt genau in einen Takt?
++ Eine Halbe und eine Viertel
+- Eine Halbe und zwei Viertel
+- Zwei Halbe
+! Es müssen zusammen drei Viertel sein: 2 + 1.
+P Was bedeutet die 8 in der Taktangabe 6/8?
++ Gezählt wird in Achteln
+- Der Takt hat acht Schläge
+- Das Stück hat acht Takte
+! Die untere Zahl nennt den Notenwert, die obere die Anzahl.
+G Ein unvollständiger Takt vor der ersten Betonung heisst ___. :: Auftakt :: Auf + …
+W Eine Ganze dauert so lang wie acht Achtel. :: 4 Viertel mit je 2 Achteln.
+W Im 2/4-Takt passen vier Achtel in einen Takt. :: Zwei Viertel sind vier Achtel.
+F Ein Punkt verdoppelt den Notenwert. :: Er verlängert um die Hälfte.
+F Die untere Zahl der Taktangabe sagt, wie viele Schläge der Takt hat. :: Das sagt die obere Zahl.
+C Eine punktierte Viertel dauert so lang wie drei ___. :: Achtel :: Viertel = 2 davon, der Punkt bringt 1 dazu.
+O Ordne die Notenwerte vom längsten zum kürzesten :: Ganze :: Halbe :: Viertel :: Achtel
+Z Welche Note hat einen leeren Kopf und einen Hals?
++ Halbe
+- Ganze
+- Viertel
+! Die Ganze hat keinen Hals, die Viertel einen vollen Kopf.
+X Wie viele Viertel passen in einen 2/2-Takt?
++ Vier
+- Zwei
+- Acht
+! Zwei Halbe sind vier Viertel.
+X Ein 4/4-Takt beginnt mit einer punktierten Halben. Was fehlt noch?
++ Eine Viertel
+- Eine Halbe
+- Eine Achtel
+! Die punktierte Halbe hat drei Viertel. Bis vier fehlt eine.
+X Was ist ein Auftakt?
++ Ein kurzer Anlauf vor dem ersten vollen Takt
+- Der lauteste Takt in der Mitte des Stücks
+- Die Pause zwischen zwei Teilen eines Stücks
+! Die erste Betonung kommt erst nach dem nächsten Taktstrich.
+X Welche Summe ist gleich lang wie eine Viertel?
++ Eine Achtel und zwei Sechzehntel
+- Zwei Achtel und eine Sechzehntel
+- Eine Achtel und eine Sechzehntel
+! Zwei Sechzehntel sind eine Achtel. Zusammen sind es zwei Achtel, also eine Viertel.
+FIG 2.3 0 :: Jede Reihe ist gleich lang. Von Reihe zu Reihe wird jedes Stück halbiert, am Ende sind es acht Achtel. :: wie viele? => 8 Achtel; der Balken der Achtel mit der Frage wie viele => der Balken für acht Achtel
+FIG 2.4 0 :: Bei der Viertel mit Punkt kommt eine Achtel dazu, bei der Halben eine Viertel: immer die Hälfte des Werts. :: ? => Viertel; für den Punkt mit Fragezeichen => für den Punkt, eine Viertel
+FIG {"scene": 1, "cap": "Oben steht, wie viele Schläge in den Takt passen. Unten steht, welche Note einen Schlag dauert: 4 = Viertel, 8 = Achtel.", "alt": "Zwei Notenzeilen: 4/4 mit vier nummerierten Viertelnoten und 3/8 mit drei nummerierten Achtelnoten.", "view": [0, 10, 0, 5.6], "items": [{"k": "staff", "at": [0.3, 4], "w": 7, "notes": [{"p": "b4", "d": 4, "s": "1"}, {"p": "b4", "d": 4, "s": "2"}, {"p": "b4", "d": 4, "s": "3"}, {"p": "b4", "d": 4, "s": "4"}, "|]"], "time": "4/4", "sy": 20}, {"k": "text", "at": [7.6, 4.5], "s": ["4 Schläge,", "je ein Viertel"], "pos": "e", "size": 12}, {"k": "staff", "at": [0.3, 1.2], "w": 7, "notes": [{"p": "b4", "d": 8, "s": "1", "up": true}, {"p": "b4", "d": 8, "s": "2", "up": true}, {"p": "b4", "d": 8, "s": "3", "up": true}, "|]"], "time": "3/8", "sy": 20}, {"k": "text", "at": [7.6, 1.7], "s": ["3 Schläge,", "je ein Achtel"], "pos": "e", "size": 12}]}
+
+== Die Partitur: alle Stimmen auf einen Blick
+FROM 5
+HOOK Zwanzig Instrumente spielen, und trotzdem findest du dich auf der Seite zurecht.
+GOAL Du liest eine einfache Partitur: wer spielt, was gleichzeitig klingt, wie laut und wie schnell.
+T Eine **Partitur** zeigt alle Stimmen eines Stücks untereinander. Die Taktstriche laufen senkrecht durch. Was genau untereinander steht, klingt **gleichzeitig**. Waagrecht liest du den Verlauf einer Stimme.
+T Im Orchester stehen die Gruppen meist in dieser Reihenfolge von oben nach unten: **Holzbläser, Blechbläser, Schlaginstrumente, Streicher**. In jeder Gruppe kommt meist zuerst das hohe, dann das tiefe Instrument. Solisten und Chor stehen über den Streichern.
+T Im Chor ist die Reihenfolge Sopran, Alt, Tenor, Bass. Beim Streichquartett sind es zwei Violinen, Bratsche und Cello.
+T Dazu kommen Angaben zum **Tempo** (Allegro = schnell, Adagio = langsam) und zur **Dynamik**, also zur Lautstärke: p = piano, leise; f = forte, laut; crescendo = lauter werden.
+K Untereinander = gleichzeitig. Nebeneinander = nacheinander.
+K Orchester von oben: Holz, Blech, Schlagzeug, Streicher.
+K Zuerst lesen: Besetzung, Tempo, Takt, Vorzeichen, Dynamik.
+E Abkürzungen :: Fl = Flöte, Ob = Oboe, Hrn = Horn, Vl = Violine, Vc = Violoncello, Kb = Kontrabass
+D Partitur :: Notenbild, in dem alle Stimmen eines Stücks untereinander stehen
+D Dynamik :: Lautstärke und ihre Veränderung, etwa p, f, crescendo
+D Tempo :: Geschwindigkeit der Schläge
+D Besetzung :: welche Instrumente und Stimmen mitwirken
+S Senkrecht und waagrecht lesen
+N Lege in Gedanken ein Lineal senkrecht auf die Partitur. Alle Noten am Lineal erklingen im **selben Moment**.
+N Folgst du einer einzelnen Zeile von links nach rechts, hörst du nur **ein Instrument**. Steht dort eine Pause, schweigt es, während andere weiterspielen.
+Q In einer Partitur stehen ein Flötenton und ein Hornton genau untereinander. Was heisst das?
++ Sie beginnen im selben Moment
+- Die Flöte spielt vor dem Horn
+- Sie haben die gleiche Tonhöhe
+! Senkrecht untereinander bedeutet gleichzeitig. Über die Höhe sagt das nichts.
+P Welche Gruppe steht in einer Orchesterpartitur normalerweise ganz unten?
++ Die Streicher
+- Die Holzbläser
+- Die Schlaginstrumente
+! Von oben: Holz, Blech, Schlagzeug, Streicher.
+P Welche Stimme steht in einer Chorpartitur zuoberst?
++ Sopran
+- Tenor
+- Alt
+! Die Reihenfolge ist Sopran, Alt, Tenor, Bass, von hoch nach tief.
+S Die Angaben am Rand
+N Lies zuerst alles, was vor der ersten Note steht: Instrumente, Tempo, Schlüssel, Vorzeichen, Taktangabe. Erst dann folgt die Melodie.
+N **p** heisst leise, **f** heisst laut. Doppelte Buchstaben verstärken: pp sehr leise, ff sehr laut. **Diminuendo** heisst leiser werden. Ritardando heisst langsamer werden.
+Q Unter der Violinstimme steht «p», zwei Takte später «crescendo», dann «f». Was geschieht?
++ Es beginnt leise und wird bis laut stärker
+- Es beginnt langsam und wird bis schnell rascher
+- Es beginnt laut und wird bis leise schwächer
+! p und f meinen die Lautstärke, crescendo heisst lauter werden.
+P Über dem ersten Takt steht «Adagio». Was sagt dir das?
++ Das Stück ist langsam
+- Das Stück ist leise
+- Das Stück ist traurig
+! Adagio ist eine Tempoangabe.
+G Die Lautstärke in der Musik heisst mit dem Fachwort ___. :: Dynamik :: p und f gehören dazu.
+W In einer Partitur laufen die Taktstriche senkrecht durch die Stimmen. :: So sieht man, was im gleichen Takt passiert.
+W «Hrn» steht in der Partitur für Horn. :: Italienisch heisst es auch «Cor».
+F Die Violinen stehen in der Orchesterpartitur zuoberst, weil sie die Melodie spielen. :: Zuoberst stehen die Holzbläser, die Streicher stehen unten.
+F «ff» bedeutet sehr schnell. :: Es heisst fortissimo, sehr laut.
+C Senkrecht untereinander stehende Noten erklingen ___. :: gleichzeitig :: Gegenteil von nacheinander
+Z Was liest du vor der ersten Note einer Zeile?
++ Schlüssel, Vorzeichen, Taktangabe
+- Auftakt, Pause, Schlussstrich
+- Titel, Höhepunkt, Wiederholung
+! In dieser Reihenfolge stehen die Zeichen am Anfang.
+X In welcher Reihenfolge stehen die Gruppen in der Orchesterpartitur von oben nach unten?
++ Holz, Blech, Schlagzeug, Streicher
+- Streicher, Holz, Blech, Schlagzeug
+- Blech, Holz, Streicher, Schlagzeug
+! Diese Ordnung setzte sich etwa ab 1810 durch.
+X Was bedeutet «diminuendo»?
++ Leiser werden
+- Langsamer werden
+- Lauter werden
+! Langsamer werden heisst ritardando, lauter werden crescendo.
+X Welche vier Stimmen gehören zu einem Streichquartett?
++ Zwei Violinen, Bratsche, Cello
+- Violine, zwei Bratschen, Cello
+- Violine, Bratsche, Cello, Bass
+! Die Violine ist doppelt besetzt, ein Kontrabass fehlt.
+X Wozu braucht die Dirigentin eine Partitur?
++ Sie sieht darin alle Stimmen zugleich
+- Sie sieht darin nur die erste Violine
+- Sie liest darin nur das Tempo ab
+! Die einzelnen Musiker haben dagegen meist nur ihre eigene Stimme vor sich.
+FIG 1.0 0
+FIG 1.1 1 :: Oben die Lautstärke, die du hörst, unten die Zeichen, die in den Noten stehen. (schematisch) :: ? => p; Absturz mit Fragezeichen => Absturz mit Zeichen p
+
+== Hören und Noten verbinden
+FROM 1 5
+HOOK Du hörst etwas und sollst die passende Stelle finden. Mit fünf Fragen klappt es.
+GOAL Du ordnest beschriebene Höreindrücke den passenden Zeichen in den Noten zu.
+T An der Prüfung hörst du ein Beispiel und siehst vielleicht die Noten dazu. Du musst nicht jede Note mitlesen. Suche zuerst **Orientierungspunkte**: einen Wechsel der Lautstärke, eine Pause, den Einsatz eines neuen Instruments.
+T Frage der Reihe nach: Wer spielt? Zählt man zwei oder drei? Steigt oder fällt die **Melodie**? Wird es lauter oder leiser? Sind die Töne kurz oder gebunden?
+T Das siehst du auch in den Noten. Steigen die Punkte nach rechts oben, wird die Melodie höher. Viele Balken dicht beieinander bedeuten schnelle Töne. Ein Punkt über oder unter der Note heisst **Staccato**: kurz und getrennt. Ein **Bogen** über verschiedenen Noten heisst Legato: gebunden.
+T Ehrlich gesagt: Die Zuordnung lernst du nur mit echten Aufnahmen. Diese App gibt dir die Fragen und die Zeichen. Übe daneben mit Musik und Noten, zuerst mit einem Lied, das du kennst.
+K Orientierungspunkte suchen: Einsatz, Pause, Lautstärke, Wiederholung.
+K Notenbild steigt: Melodie steigt. Viele Balken: schnelle Töne.
+K Staccato: kurz und getrennt. Legato: gebunden.
+E Punkt oben, Punkt hinten :: Ein Punkt über der Note macht sie kurz (Staccato). Ein Punkt hinter der Note macht sie länger.
+D Staccato :: kurz und getrennt gespielt, Punkt über oder unter der Note
+D Legato :: gebunden gespielt, Bogen über mehreren Noten
+D Pizzicato :: gezupfte Saiten bei Streichinstrumenten, in den Noten «pizz.»
+S Die Melodie im Notenbild wiederfinden
+N Zeichne die Melodie mit dem Finger in der Luft nach. Gehst du Schritt für Schritt oder springst du? **Schritte** sind Noten auf Nachbarplätzen. **Sprünge** sind grosse Abstände im Notenbild.
+N Beispiel «Bruder Jakob»: Die ersten vier Töne sind C, D, E, C. Die Noten steigen zweimal einen Platz und springen dann zurück. Gleich danach kommt dasselbe Bild nochmals, denn die Melodie wird **wiederholt**.
+Q Du hörst eine Melodie, die rasch und in lauter kleinen Schritten hinaufläuft. Wie sieht das in den Noten aus?
++ Viele Noten mit Balken, die schräg ansteigen
+- Wenige leere Notenköpfe auf derselben Linie
+- Grosse Sprünge zwischen Noten ohne Balken
+! Balken zeigen kurze Werte, die schräge Linie zeigt das Steigen in Schritten.
+P Du hörst lange, ruhige Töne auf gleicher Höhe. Welches Notenbild passt?
++ Ganze Noten auf derselben Linie
+- Sechzehntel auf derselben Linie
+- Ganze Noten, die stark springen
+! Lange Töne sind Ganze oder Halbe. Gleiche Höhe heisst gleicher Platz.
+S Spielweise und Einsätze
+N Gestrichene Saiten klingen, solange der Bogen zieht. Gezupfte Töne sind sofort da und gleich wieder weg. In den Noten steht dann **pizz.**, und «arco» heisst wieder mit Bogen.
+N Setzt beim Hören ein neues Instrument ein, suchst du in der Partitur die Zeile, in der nach vielen **Pausen** plötzlich Noten stehen.
+Q Du hörst, dass die Streicher auf einmal nur noch kurz zupfen. Welche Angabe steht an dieser Stelle?
++ pizz.
+- arco
+- cresc.
+! Pizzicato heisst gezupft.
+P Nach zwanzig Sekunden kommt in der Aufnahme eine Oboe dazu. Wie findest du die Stelle in der Partitur?
++ In der Oboenzeile enden die Pausen
+- In der Oboenzeile beginnen Pausen
+- In allen Zeilen wechselt der Schlüssel
+! Vorher schweigt die Oboe. Dann stehen dort Noten.
+G Spielt man die Töne kurz und getrennt, heisst das ___. :: Staccato | staccato :: Gegenteil von Legato
+W Ein Punkt über der Note und ein Punkt hinter der Note bedeuten Verschiedenes. :: Oben heisst kurz, hinten heisst um die Hälfte länger.
+W Ein Wechsel der Lautstärke hilft, die Stelle in den Noten zu finden. :: p und f stehen ausdrücklich da.
+F Um mitzulesen, musst du jede einzelne Note verfolgen. :: Orientierungspunkte genügen.
+F Viele Sechzehntel nebeneinander bedeuten eine langsame, ruhige Stelle. :: Kurze Werte ergeben meist eine bewegte Stelle.
+C Steigen die Noten im Bild nach oben, wird der Ton ___. :: höher :: nicht lauter
+Z Welche Frage hilft beim ersten Hören am meisten?
++ Welche Instrumente spielen?
+- Wie heisst jede einzelne Note?
+- Wie viele Seiten hat die Partitur?
+! Die Besetzung verrät, in welchen Zeilen etwas steht.
+X Du hörst dieselbe Melodie zuerst laut, dann als leises Echo. Was erwartest du in den Noten?
++ Gleiches Notenbild, zuerst f, dann p
+- Gleiches Notenbild, zuerst p, dann f
+- Anderes Notenbild, beide Male f
+! Das Echo wiederholt die Töne, nur leiser.
+X Ein Bogen verbindet mehrere verschieden hohe Noten. Wie klingt das?
++ Gebunden, ohne Lücken
+- Kurz und deutlich getrennt
+- Immer lauter werdend
+! Das ist Legato.
+X Du zählst beim Hören «eins-zwei-drei, eins-zwei-drei». Welche Taktangabe passt?
++ 3/4
+- 2/4
+- 4/4
+! Nach jeweils drei Schlägen kommt eine Betonung.
+X Du hörst eine Melodie, die von einem tiefen Ton plötzlich zu einem hohen springt. Was siehst du?
++ Zwei Noten mit grossem Abstand in der Höhe
+- Zwei Noten auf benachbarten Plätzen
+- Zwei Noten mit demselben Platz auf der Linie
+! Ein Sprung ist ein grosser senkrechter Abstand im Notenbild.
+FIG {"scene":0,"cap":"Der Anfang von «Bruder Jakob»: zwei Schritte hinauf, dann zurück. Die ersten vier Töne kommen gleich nochmals.","alt":"Notenzeile im Viervierteltakt: c d e c, danach dieselben vier Töne noch einmal. Die erste Gruppe ist gelb.","view":[0,10,0,3],"items":[{"k":"staff","at":[0.3,1.3],"w":9.4,"clef":"g","time":"4/4","sp":10,"sy":32,"notes":[{"p":"c4","d":4,"s":"C","c":"a"},{"p":"d4","d":4,"s":"D","c":"a"},{"p":"e4","d":4,"s":"E","c":"a"},{"p":"c4","d":4,"s":"C","c":"a"},"|",{"p":"c4","d":4,"s":"C"},{"p":"d4","d":4,"s":"D"},{"p":"e4","d":4,"s":"E"},{"p":"c4","d":4,"s":"C"},"|"]}]}
+FIG 1.2 1

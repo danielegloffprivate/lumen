@@ -1,1 +1,758 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Tonarten und Vorzeichen","emoji":"🎼","summary":"Aus den Vorzeichen jede Dur- und Molltonart bestimmen – und umgekehrt.","sources":[{"kind":"url","name":"Tonart – Wikipedia","url":"https://de.wikipedia.org/wiki/Tonart"},{"kind":"url","name":"Quintenzirkel – Wikipedia","url":"https://de.wikipedia.org/wiki/Quintenzirkel"},{"kind":"url","name":"Tonarten: Vorzeichen in der Musik – LANDR Blog","url":"https://blog.landr.com/de/tonarten-vorzeichen/"}]},"groups":[{"title":"Musikalische Grundkenntnisse","blocks":[{"title":"Alle Tonarten mit ihren Vorzeichen","emoji":"🎼","lernziele":["musik-08"],"sources":[{"source":1,"location":"Notation mit Vorzeichen; Tabelle der Tonarten"},{"source":2,"location":"Der Quintenzirkel im Dur-Moll-System; Die Molltonarten; Enharmonische Verwechslung"},{"source":3,"location":"Kreuztonarten und b-Tonarten bestimmen"}],"overview":["Am Anfang jeder Notenzeile stehen die **Vorzeichen**. Sie verraten die Tonart. Jede Vorzeichnung passt zu genau einer Durtonart und ihrer **Paralleltonart** in Moll. Ohne Vorzeichen heisst es also: C-Dur oder a-Moll.","Kreuze kommen immer in derselben Reihenfolge dazu: **fis, cis, gis, dis, ais, eis, his**. Bei b-Vorzeichen ist es: **b, es, as, des, ges, ces, fes**. Merksatz für die Kreuz-Durtonarten: «Geh Du Alter Esel Hol Fische» – G, D, A, E, H, Fis.","Kreuztonart bestimmen: Nimm das **letzte Kreuz** und geh einen Halbton höher. Das ist der Grundton in Dur. b-Tonart bestimmen: Das **vorletzte b** ist der Grundton. Ausnahme: Ein einziges b heisst F-Dur.","Die Molltonart liegt eine **kleine Terz** (drei Halbtöne) unter der Durtonart mit gleichen Vorzeichen. Beispiel: B-Dur und g-Moll haben beide zwei b. Ob Dur oder Moll, zeigt oft der Schlusston des Stücks.","Im Quintenzirkel bekommt jede Stufe ein Vorzeichen mehr oder weniger. Bei Fis-Dur (6 Kreuze) und Ges-Dur (6 b) treffen sich die Seiten: Sie klingen gleich. Das heisst **enharmonische Verwechslung**. Die Vorzeichen zweier solcher Tonarten ergeben zusammen immer 12."],"intro":{"hook":"Drei Kreuze am Zeilenanfang – und du weisst in zwei Sekunden: A-Dur oder fis-Moll.","why":"An der Matura musst du Tonarten aus Noten sofort erkennen. Mit zwei Regeln und einer Terz schaffst du alle 30.","goals":["Du kannst die Reihenfolge der Kreuze und b auswendig.","Du kannst aus jeder Vorzeichnung die Dur- und die Molltonart bestimmen.","Du kannst zu jeder Tonart die richtigen Vorzeichen notieren."]},"keyPoints":["Gleiche Vorzeichen = eine Durtonart + ihre parallele Molltonart.","Kreuze: fis, cis, gis, dis, ais, eis, his. Die b: b, es, as, des, ges, ces, fes.","Kreuz-Dur: letztes Kreuz + ein Halbton = Grundton.","b-Dur: vorletztes b = Grundton. Ein b allein = F-Dur.","Moll liegt eine kleine Terz (3 Halbtöne) unter der parallelen Durtonart.","Enharmonisch gleiche Tonarten haben zusammen 12 Vorzeichen, z. B. Fis-Dur (6♯) und Ges-Dur (6♭)."],"examples":[{"concept":"Kreuztonart bestimmen","example":"Drei Kreuze: fis, cis, gis. Letztes ist gis. Einen Halbton höher liegt a. Also A-Dur – oder fis-Moll."},{"concept":"b-Tonart bestimmen","example":"Vier b: b, es, as, des. Das vorletzte ist as. Also As-Dur – oder f-Moll."},{"concept":"Ausnahme F-Dur","example":"Nur ein b (das b). Ein vorletztes gibt es nicht. Das musst du dir merken: F-Dur oder d-Moll."},{"concept":"Paralleltonart finden","example":"Es-Dur hat drei b. Drei Halbtöne tiefer liegt c. Also hat c-Moll ebenfalls drei b."}],"story":{"title":"Vom-Blatt-Probe im Schulorchester","setting":"Du sitzt in der Orchesterprobe. Die Dirigentin verteilt neue Noten und fragt nach jeder Seite: «Welche Tonart?»","ending":"Nach der Probe nickt die Dirigentin dir zu. Du hast jede Tonart erkannt – nur mit Vorzeichen, Regeln und einer kleinen Terz.","scenes":[{"heading":"Vor der Probe","narration":["Du wiederholst kurz die Reihenfolgen. Kreuze kommen immer so dazu: **fis, cis, gis, dis, ais, eis, his**. Die b kommen so: **b, es, as, des, ges, ces, fes**. Eine Tonart nimmt die ersten davon, ohne Lücke.","Ohne Vorzeichen ist es C-Dur oder a-Moll. Die Kreuz-Durtonarten folgen mit einem, zwei, drei Kreuzen und so weiter: G, D, A, E, H, Fis. Merksatz: «Geh Du Alter Esel Hol Fische». E-Dur hat vier Kreuze, A-Dur drei."],"challenge":{"prompt":"Eine Tonart hat fünf b. Welches ist das letzte in der Reihe?","options":["des","ces","ges"],"answer":2,"explain":"b, es, as, des, ges: Das fünfte ist ges.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Die b in der Reihenfolge heissen: b, es, as, ___, ges, ces, fes.","answers":["des"],"hint":"Der Ton liegt einen Halbton unter d.","explain":"Die feste Reihe lautet b, es, as, des, ges, ces, fes."},{"type":"number","prompt":"Wie viele Kreuze hat H-Dur?","kind":"number","exprs":["5"],"vars":[],"explain":"G 1, D 2, A 3, E 4, H 5: Mit jeder Tonart im Merksatz kommt ein Kreuz dazu."}]},{"heading":"Seite 1: Zwei Kreuze","narration":["Am Zeilenanfang stehen fis und cis. Das Stück endet auf d.","Letztes Kreuz ist cis. Ein Halbton höher liegt d.","Das letzte Kreuz liegt immer einen Halbton unter dem Dur-Grundton. Das gilt für jede Kreuztonart."],"challenge":{"prompt":"Welche Tonart ist es?","options":["Cis-Dur","D-Dur","h-Moll"],"answer":1,"explain":"Letztes Kreuz cis + Halbton = d. Der Schlusston d bestätigt D-Dur. h-Moll hätte die gleichen Vorzeichen, endet aber meist auf h."},"practice":[{"type":"gap","prompt":"Am Zeilenanfang stehen fis, cis und gis. Die Durtonart heisst ___.","answers":["A-Dur","A Dur"],"hint":"Geh vom letzten Kreuz einen Halbton hinauf.","explain":"Das letzte Kreuz ist gis. Einen Halbton höher liegt a, also A-Dur."},{"type":"choice","prompt":"Eine Durtonart hat fis, cis, gis, dis, ais und eis. Welche ist es?","options":["Eis-Dur","H-Dur","Fis-Dur"],"answer":2,"explain":"Letztes Kreuz ist eis. Einen Halbton höher liegt fis. Eis selbst ist nicht der Grundton."}]},{"heading":"Seite 2: Drei b","narration":["Jetzt stehen b, es und as vorne. Du denkst an die b-Regel.","Die Bratschen warten schon auf deine Antwort.","Bei b-Tonarten ist das **vorletzte b** der Grundton. Umgekehrt geht es auch: Du zählst die b der Reihe nach auf. Der Grundton muss das vorletzte b sein, also kommt danach noch genau eines dazu.","Alle sieben b zusammen ergeben Ces-Dur."],"challenge":{"prompt":"Welche Durtonart passt zu b, es, as?","options":["Es-Dur","As-Dur","B-Dur"],"answer":0,"explain":"Das vorletzte b ist es. Also Es-Dur. As-Dur hätte vier b."},"practice":[{"type":"gap","prompt":"Eine Tonart hat die Vorzeichen b, es, as, des, ges. Die Durtonart heisst ___.","answers":["Des-Dur","Des Dur"],"hint":"Schau auf das zweitletzte Zeichen.","explain":"Das vorletzte b ist des, also Des-Dur mit fünf b."},{"type":"number","prompt":"Wie viele b hat Ges-Dur?","kind":"number","exprs":["6"],"vars":[],"explain":"b, es, as, des, ges: ges ist das fünfte. Es muss das vorletzte sein, also kommt ces dazu: sechs b."}]},{"heading":"Seite 3: Ein einziges b","narration":["Nur ein b steht da. Ein vorletztes b gibt es nicht.","Das Stück endet auf d und klingt düster.","Ein einziges b heisst F-Dur. Das ist die Ausnahme, die du auswendig lernst."],"challenge":{"prompt":"Welche Dur-Tonart hat dasselbe Vorzeichen wie d-Moll?","options":["F-Dur","B-Dur","C-Dur"],"answer":0,"explain":"d-Moll ist die Paralleltonart von F-Dur. Beide haben ein b."},"practice":[{"type":"gap","prompt":"Bei einem einzigen b hilft die Regel vom vorletzten b nicht. Diese Durtonart lernst du auswendig: ___.","answers":["F-Dur","F Dur"],"hint":"Ihre parallele Molltonart ist d-Moll.","explain":"Ein b allein heisst F-Dur. Ein vorletztes b gibt es dort nicht."},{"type":"choice","prompt":"Ein Stück hat ein b und schliesst auf f. Wie begründest du die Tonart?","options":["F-Dur, denn ein b und der Schlusston f passen zusammen","B-Dur, denn das b in der Vorzeichnung nennt den Grundton","d-Moll, denn ein b steht immer für eine Molltonart"],"answer":0,"explain":"Ein b gehört zu F-Dur und d-Moll. Der Schlusston f entscheidet für F-Dur."}]},{"heading":"Dur oder Moll?","narration":["In der Pause erklärst du es der Bratschistin. Zu jeder Vorzeichnung gehören zwei Tonarten. Die Molltonart liegt eine **kleine Terz** tiefer, also drei Halbtöne. Unter G-Dur liegt e-Moll: g, fis, f, e.","Den Entscheid bringt der Schlusston. Endet das Stück auf dem unteren der beiden Grundtöne, ist es meist Moll.","Suchst du die Vorzeichen einer Molltonart, gehst du zuerst eine kleine Terz hinauf zur Durtonart. Von c aus sind es drei Halbtöne hinauf zu es. c-Moll hat also dieselben Vorzeichen wie Es-Dur. Und g-Moll hat dieselben zwei b wie B-Dur."],"challenge":{"prompt":"Ein Stück hat ein Kreuz und endet auf e. Welche Tonart?","options":["e-Moll","G-Dur","E-Dur"],"answer":0,"explain":"Ein Kreuz gehört zu G-Dur oder zur Molltonart drei Halbtöne tiefer. Der Schlusston e entscheidet.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"number","prompt":"Wie viele Kreuze hat fis-Moll?","kind":"number","exprs":["3"],"vars":[],"explain":"Von fis eine kleine Terz hinauf liegt a. A-Dur hat drei Kreuze, fis-Moll also auch."},{"type":"gap","prompt":"Ein Stück hat drei b und endet auf c. Es steht in ___.","answers":["c-Moll","c Moll"],"hint":"Drei b gehören zu Es-Dur und zu einer Molltonart drei Halbtöne tiefer.","explain":"Drei Halbtöne unter es liegt c. Der Schlusston c spricht für c-Moll."}]},{"heading":"Seite 4: Sechs Kreuze","narration":["Fis-Dur, sechs Kreuze. Die Geigerin neben dir stöhnt.","Die Dirigentin sagt: «Ich schreibe es um, in eine Tonart mit b, die gleich klingt.»","Tonarten, die gleich klingen und anders notiert sind, heissen **enharmonisch gleich**. Das gibt es auch in Moll. Die Vorzeichen beider Schreibweisen ergeben zusammen immer dieselbe Zahl. H-Dur zum Beispiel hat fünf Kreuze, das gleich klingende Ces-Dur hat sieben b.","Dann malt sie einen Kreis an die Tafel, den **Quintenzirkel**. Oben steht C-Dur. Nach rechts kommt mit jedem Schritt ein Kreuz dazu, nach links ein b. Von C aus nach links liegen also F, B, Es und As."],"challenge":{"prompt":"Wie viele b hat die enharmonisch gleiche Tonart?","options":["5 b","6 b","7 b"],"answer":1,"explain":"Zusammen ergeben es immer 12 Vorzeichen. 12 − 6 = 6. Es ist Ges-Dur mit 6 b."},"practice":[{"type":"gap","prompt":"Der Kreis, in dem nach rechts mit jedem Schritt ein Kreuz und nach links ein b dazukommt, heisst ___.","answers":["Quintenzirkel","der Quintenzirkel"],"hint":"Der Name nennt das Intervall zwischen zwei Nachbarn.","explain":"Im Quintenzirkel steht C-Dur oben. Nachbarn liegen eine Quinte auseinander."},{"type":"choice","prompt":"H-Dur hat fünf Kreuze. Welche Tonart klingt gleich, ist aber mit b notiert?","options":["Des-Dur mit fünf b","Ces-Dur mit sieben b","B-Dur mit zwei b"],"answer":1,"explain":"Beide Schreibweisen ergeben zusammen 12 Vorzeichen: $12-5=7$. Sieben b hat Ces-Dur."}]}]},"terms":[{"term":"Vorzeichen","definition":"Kreuze oder b am Anfang der Notenzeile. Sie gelten für das ganze Stück und zeigen die Tonart."},{"term":"Tonart","definition":"Festgelegt durch Grundton und Tongeschlecht (Dur oder Moll), z. B. A-Dur oder fis-Moll."},{"term":"Paralleltonart","definition":"Dur- und Molltonart mit den gleichen Vorzeichen. Moll liegt eine kleine Terz tiefer."},{"term":"Quintenzirkel","definition":"Kreis aller Tonarten. Jeder Schritt bringt ein Vorzeichen mehr oder weniger."},{"term":"Enharmonische Verwechslung","definition":"Gleich klingende Tonart anders notiert, z. B. Fis-Dur als Ges-Dur."},{"term":"Kleine Terz","definition":"Abstand von drei Halbtönen, z. B. von a nach c."}],"facts":[{"statement":"Ein Stück ohne Vorzeichen kann in C-Dur oder in a-Moll stehen.","isTrue":true,"explain":"Beide Tonarten haben keine Vorzeichen."},{"statement":"Das dritte Kreuz in der Reihenfolge ist dis.","isTrue":false,"explain":"Die Reihenfolge ist fis, cis, gis. Das dritte ist gis."},{"statement":"Bei b-Tonarten ist das vorletzte b der Grundton der Durtonart.","isTrue":true,"explain":"Beispiel: b, es, as → vorletztes es → Es-Dur."},{"statement":"E-Dur hat drei Kreuze.","isTrue":false,"explain":"E-Dur hat vier Kreuze. Drei hat A-Dur."},{"statement":"g-Moll hat die gleichen Vorzeichen wie B-Dur.","isTrue":true,"explain":"Beide haben zwei b: b und es."},{"statement":"Die Molltonart liegt eine grosse Terz unter der parallelen Durtonart.","isTrue":false,"explain":"Es ist eine kleine Terz, also drei Halbtöne."},{"statement":"Fis-Dur und Ges-Dur klingen gleich.","isTrue":true,"explain":"Das ist eine enharmonische Verwechslung: 6 Kreuze bzw. 6 b."},{"statement":"Ces-Dur hat fünf b.","isTrue":false,"explain":"Ces-Dur hat sieben b. Fünf b hat Des-Dur."}],"quiz":[{"question":"Welche Durtonart hat fünf Kreuze?","options":["Fis-Dur","E-Dur","H-Dur","Cis-Dur"],"answer":2,"explain":"fis, cis, gis, dis, ais. Letztes ais + Halbton = h → H-Dur."},{"question":"Welche Molltonart hat ein Kreuz?","options":["e-Moll","h-Moll","a-Moll","d-Moll"],"answer":0,"explain":"Ein Kreuz = G-Dur. Eine kleine Terz tiefer liegt e → e-Moll."},{"question":"Welche Vorzeichen hat B-Dur?","options":["b","b, es, as","fis, cis","b, es"],"answer":3,"explain":"B-Dur hat zwei b. Das vorletzte b ist b – passt."},{"question":"Welche Tonart hat sechs b?","options":["Des-Dur","Ges-Dur","Ces-Dur","As-Dur"],"answer":1,"explain":"b, es, as, des, ges, ces. Vorletztes ges → Ges-Dur."},{"question":"Was ist die Paralleltonart von A-Dur?","options":["a-Moll","cis-Moll","fis-Moll","e-Moll"],"answer":2,"explain":"Drei Halbtöne unter a liegt fis. Beide haben drei Kreuze."},{"question":"Welche Tonart hat genau ein b?","options":["F-Dur","B-Dur","C-Dur","G-Dur"],"answer":0,"explain":"F-Dur ist die Ausnahme: Ein b, kein vorletztes b."}],"cloze":[{"sentence":"Die Kreuze erscheinen in der Reihenfolge fis, cis, ___, dis, ais, eis, his.","answer":"gis","hint":"Drittes Kreuz"},{"sentence":"Bei Kreuztonarten liegt der Dur-Grundton einen ___ über dem letzten Kreuz.","answer":"Halbton","hint":"Kleinster Tonschritt"},{"sentence":"Die parallele Molltonart liegt eine kleine ___ unter der Durtonart.","answer":"Terz","hint":"Drei Halbtöne"},{"sentence":"c-Moll hat die gleichen Vorzeichen wie ___.","answer":"Es-Dur","hint":"Drei b"},{"sentence":"Zwei enharmonisch gleiche Tonarten haben zusammen ___ Vorzeichen.","answer":"12","hint":"6 + 6"}],"sequences":[{"prompt":"Bring die Kreuze in die Reihenfolge, in der sie dazukommen.","items":["fis","cis","gis","dis","ais","eis","his"]}],"exam":[{"question":"Ein Stück hat vier Kreuze und endet auf cis. In welcher Tonart steht es?","options":["E-Dur","cis-Moll","Cis-Dur","gis-Moll"],"answer":1,"explain":"Vier Kreuze = E-Dur oder cis-Moll (kleine Terz unter e). Der Schlusston cis zeigt cis-Moll."},{"question":"Welche Vorzeichen musst du für g-Moll notieren?","options":["fis","b, es, as","b, es","fis, cis"],"answer":2,"explain":"Parallele Durtonart ist B-Dur (kleine Terz über g). B-Dur hat b und es."},{"question":"Welche Vorzeichen hat As-Dur?","options":["b, es, as, des","b, es, as","gis, dis, ais, eis","b, es, as, des, ges"],"answer":0,"explain":"Bei As-Dur muss as das vorletzte b sein. Danach kommt noch des."},{"question":"Ein Stück in dis-Moll (6 Kreuze) wird enharmonisch umgeschrieben. Wie viele b hat die neue Tonart?","options":["5","7","4","6"],"answer":3,"explain":"Zusammen ergeben enharmonische Tonarten 12 Vorzeichen: 12 − 6 = 6 b (es-Moll)."},{"question":"Du siehst fünf b. Welche zwei Tonarten kommen infrage?","options":["Ges-Dur / es-Moll","Des-Dur / b-Moll","As-Dur / f-Moll","Des-Dur / f-Moll"],"answer":1,"explain":"b, es, as, des, ges → vorletztes des → Des-Dur. Eine kleine Terz tiefer liegt b → b-Moll."},{"question":"Welche Aussage über h-Moll stimmt?","options":["Es hat zwei b wie B-Dur.","Es hat fünf Kreuze wie H-Dur.","Es hat zwei Kreuze wie D-Dur.","Es hat keine Vorzeichen."],"answer":2,"explain":"Die kleine Terz über h ist d. D-Dur hat fis und cis, also auch h-Moll."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Alle Tonarten und ihre Vorzeichen",
+  "emoji": "🧭",
+  "summary": "Mit dem Quintenzirkel zu jeder Tonart die Vorzeichen finden und aus den Vorzeichen die Tonart bestimmen.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Quintenzirkel",
+    "url": "https://de.wikipedia.org/wiki/Quintenzirkel"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Vorzeichen (Musik)",
+    "url": "https://de.wikipedia.org/wiki/Vorzeichen_(Musik)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Tonart",
+    "url": "https://de.wikipedia.org/wiki/Tonart"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Alle Tonarten und ihre Vorzeichen",
+   "blocks": [
+    {
+     "title": "Der Quintenzirkel und die Kreuztonarten",
+     "lernziele": [
+      "musik-08"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Quintenzirkel, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Vorzeichen (Musik), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Eine **Quinte** ist der Abstand von fünf Tönen in der Tonleiter, zum Beispiel C–D–E–F–G. Sie umfasst sieben Halbtöne.",
+      "C-Dur hat keine Vorzeichen. Gehst du von C eine Quinte hinauf, kommst du zu G-Dur mit einem Kreuz. Noch eine Quinte weiter liegt D-Dur mit zwei. Jede Quinte aufwärts bringt **ein Kreuz mehr**. Ordnet man die Tonarten so im Kreis, entsteht der **Quintenzirkel**.",
+      "Die Kreuztonarten heissen der Reihe nach **G, D, A, E, H, Fis, Cis**. Eine Merkhilfe für die ersten sechs: «Geh, du alter Esel, hole Fische.»",
+      "Auch die Kreuze selbst kommen in fester Reihenfolge, immer eine Quinte weiter: **Fis, Cis, Gis, Dis, Ais, Eis, His**. D-Dur hat also Fis und Cis, A-Dur hat Fis, Cis und Gis."
+     ],
+     "intro": {
+      "hook": "Statt dreissig Tonarten auswendig zu lernen, gehst du im Kreis.",
+      "why": "",
+      "goals": [
+       "Du nennst zu jeder Kreuztonart in Dur die Anzahl und die Namen der Kreuze."
+      ]
+     },
+     "keyPoints": [
+      "Eine Quinte hinauf: ein Kreuz mehr.",
+      "Reihe der Tonarten: G, D, A, E, H, Fis, Cis.",
+      "Reihe der Kreuze: Fis, Cis, Gis, Dis, Ais, Eis, His."
+     ],
+     "examples": [
+      {
+       "concept": "E-Dur",
+       "example": "Vier Quinten über C (G, D, A, E), also vier Kreuze: Fis, Cis, Gis, Dis"
+      }
+     ],
+     "story": {
+      "title": "Der Quintenzirkel und die Kreuztonarten",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Kreuze zählen",
+        "narration": [
+         "Von C aus im Uhrzeigersinn: G hat 1 Kreuz, D hat 2, und so geht es weiter bis Cis mit **7 Kreuzen**.",
+         "Brauchst du die Namen, nimmst du aus der festen Reihe so viele, wie die Tonart **Kreuze** hat."
+        ],
+        "challenge": {
+         "prompt": "Welche Kreuze hat A-Dur?",
+         "options": [
+          "Fis, Cis, Dis",
+          "Fis, Gis, Ais",
+          "Fis, Cis, Gis"
+         ],
+         "answer": 2,
+         "explain": "A-Dur hat drei Kreuze. Man nimmt die ersten drei der Reihe."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Wie viele Kreuze hat H-Dur?",
+          "kind": "number",
+          "exprs": [
+           "5"
+          ],
+          "vars": [],
+          "explain": "Reihe der Tonarten: G, D, A, E, H. H steht an fünfter Stelle."
+         },
+         {
+          "type": "choice",
+          "prompt": "Welches Kreuz kommt von D-Dur zu A-Dur neu dazu?",
+          "options": [
+           "Gis",
+           "Cis",
+           "Dis"
+          ],
+          "answer": 0,
+          "explain": "Die Reihe heisst Fis, Cis, Gis. Das dritte Kreuz ist Gis."
+         }
+        ]
+       },
+       {
+        "heading": "Vom letzten Kreuz zur Tonart",
+        "narration": [
+         "Das **letzte Kreuz** in der Reihe ist immer die 7. Stufe der Durtonart. Einen Halbton höher liegt der Grundton.",
+         "Beispiel: Die Zeile hat drei Kreuze, Fis, Cis, Gis. Das letzte ist Gis. Einen Halbton höher liegt A, also A-Dur."
+        ],
+        "challenge": {
+         "prompt": "Eine Zeile hat vier Kreuze. Welche Durtonart ist das?",
+         "options": [
+          "H-Dur",
+          "A-Dur",
+          "E-Dur"
+         ],
+         "answer": 2,
+         "explain": "Das vierte Kreuz ist Dis. Einen Halbton höher liegt E."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Das letzte Kreuz in einer Vorzeichnung ist Cis. Welche Durtonart ist gemeint?",
+          "options": [
+           "C-Dur",
+           "A-Dur",
+           "D-Dur"
+          ],
+          "answer": 2,
+          "explain": "Cis ist das zweite Kreuz. Einen Halbton höher liegt D."
+         },
+         {
+          "type": "gap",
+          "prompt": "Die Durtonart mit genau einem Kreuz heisst ___.",
+          "answers": [
+           "G-Dur"
+          ],
+          "hint": "eine Quinte über C",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Quinte",
+       "definition": "Abstand vom 1. zum 5. Ton der Tonleiter, sieben Halbtöne"
+      },
+      {
+       "term": "Quintenzirkel",
+       "definition": "Kreis, in dem benachbarte Tonarten eine Quinte auseinanderliegen"
+      },
+      {
+       "term": "Vorzeichnung",
+       "definition": "alle Vorzeichen am Anfang der Zeile zusammen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Cis-Dur hat sieben Kreuze.",
+       "isTrue": true,
+       "explain": "Alle sieben Töne sind erhöht."
+      },
+      {
+       "statement": "Das erste Kreuz ist immer Fis.",
+       "isTrue": true,
+       "explain": "Die Reihe beginnt bei jeder Kreuztonart mit Fis."
+      },
+      {
+       "statement": "Es gibt eine Durtonart, die nur das Kreuz Cis hat.",
+       "isTrue": false,
+       "explain": "Cis kommt erst als zweites. Vorher steht immer Fis."
+      },
+      {
+       "statement": "Eine Quinte hinauf bringt ein b mehr.",
+       "isTrue": false,
+       "explain": "Sie bringt ein Kreuz mehr. Ein b mehr bringt die Quinte hinunter."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Durtonart hat keine Vorzeichen?",
+       "options": [
+        "A-Dur",
+        "G-Dur",
+        "C-Dur"
+       ],
+       "answer": 2,
+       "explain": "Sie kommt mit den weissen Tasten aus."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Reihe der Kreuze beginnt mit Fis, Cis, ___.",
+       "answer": "Gis",
+       "hint": "eine Quinte über Cis"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne nach der Anzahl Kreuze, von wenig zu viel",
+       "items": [
+        "G-Dur",
+        "D-Dur",
+        "A-Dur",
+        "E-Dur"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Welche Kreuze hat E-Dur?",
+       "options": [
+        "Fis, Cis, Gis, Ais",
+        "Fis, Cis, Gis",
+        "Fis, Cis, Gis, Dis"
+       ],
+       "answer": 2,
+       "explain": "Vier Kreuze, in der festen Reihenfolge."
+      },
+      {
+       "question": "Wie heisst die Durtonart mit sechs Kreuzen?",
+       "options": [
+        "Fis-Dur",
+        "H-Dur",
+        "Cis-Dur"
+       ],
+       "answer": 0,
+       "explain": "Das sechste Kreuz ist Eis. Einen Halbton höher liegt Fis."
+      },
+      {
+       "question": "Welche Tonart liegt im Quintenzirkel eine Quinte über D?",
+       "options": [
+        "G-Dur",
+        "E-Dur",
+        "A-Dur"
+       ],
+       "answer": 2,
+       "explain": "D–E–Fis–G–A: fünf Töne."
+      },
+      {
+       "question": "Wie findest du aus den Kreuzen am schnellsten die Durtonart?",
+       "options": [
+        "Erstes Kreuz, dann einen Halbton höher",
+        "Letztes Kreuz, dann einen Halbton tiefer",
+        "Letztes Kreuz, dann einen Halbton höher"
+       ],
+       "answer": 2,
+       "explain": "Das letzte Kreuz ist die 7. Stufe, der Leitton zum Grundton."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Die b-Tonarten",
+     "lernziele": [
+      "musik-08"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Quintenzirkel, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Vorzeichen (Musik), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Gehst du von C eine Quinte **hinunter**, kommst du zu F-Dur mit einem b. Jede weitere Quinte abwärts bringt **ein b mehr**.",
+      "Die b-Tonarten heissen der Reihe nach **F, B, Es, As, Des, Ges, Ces**. Eine Merkhilfe für die ersten sechs: «Frische Brötchen essen Asse des Gesangs.»",
+      "Auch die b kommen in fester Reihenfolge: **B, Es, As, Des, Ges, Ces, Fes**. Das ist die Reihe der Kreuze rückwärts gedacht: H, E, A, D, G, C, F werden erniedrigt.",
+      "Kreuze und b werden in einer Vorzeichnung nicht gemischt. Unten im Kreis treffen sich beide Seiten: Fis-Dur (sechs Kreuze) und Ges-Dur (sechs b) klingen auf dem Klavier gleich. Das heisst **enharmonische Verwechslung**."
+     ],
+     "intro": {
+      "hook": "Gehst du im Kreis in die andere Richtung, kommen statt Kreuzen lauter b dazu.",
+      "why": "",
+      "goals": [
+       "Du nennst zu jeder b-Tonart in Dur die Anzahl und die Namen der b."
+      ]
+     },
+     "keyPoints": [
+      "Eine Quinte hinunter: ein b mehr.",
+      "Reihe der Tonarten: F, B, Es, As, Des, Ges, Ces.",
+      "Reihe der b: B, Es, As, Des, Ges, Ces, Fes.",
+      "Das zweitletzte b nennt die Durtonart."
+     ],
+     "examples": [
+      {
+       "concept": "As-Dur",
+       "example": "vier b: B, Es, As, Des. Das zweitletzte heisst As."
+      }
+     ],
+     "story": {
+      "title": "Die b-Tonarten",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Die b zählen",
+        "narration": [
+         "Gegen den Uhrzeigersinn von C aus: F hat 1 b, B hat 2, und so geht es weiter bis Ces mit **7 b**.",
+         "Achtung bei den Namen: F-Dur heisst ohne -es und hat trotzdem ein b. Alle anderen **b-Tonarten** in Dur beginnen auf einem erniedrigten Ton."
+        ],
+        "challenge": {
+         "prompt": "Welche b hat Es-Dur?",
+         "options": [
+          "B, Es, As",
+          "B, Es, Des",
+          "Es, As, Des"
+         ],
+         "answer": 0,
+         "explain": "Drei b, also die ersten drei der Reihe."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Wie viele b hat Des-Dur?",
+          "kind": "number",
+          "exprs": [
+           "5"
+          ],
+          "vars": [],
+          "explain": "Reihe der Tonarten: F, B, Es, As, Des."
+         },
+         {
+          "type": "choice",
+          "prompt": "Welches b kommt von B-Dur zu Es-Dur neu dazu?",
+          "options": [
+           "Es",
+           "As",
+           "Des"
+          ],
+          "answer": 1,
+          "explain": "B-Dur hat B und Es. Das dritte b ist As."
+         }
+        ]
+       },
+       {
+        "heading": "Von den b zur Tonart",
+        "narration": [
+         "Sobald mindestens zwei b dastehen, nennt das **zweitletzte b** die Durtonart. Bei B und Es ist das zweitletzte B, also B-Dur.",
+         "Die einzige Ausnahme musst du wissen: Ein einziges b bedeutet **F-Dur**."
+        ],
+        "challenge": {
+         "prompt": "Eine Zeile hat fünf b: B, Es, As, Des, Ges. Welche Durtonart ist das?",
+         "options": [
+          "Ges-Dur",
+          "Des-Dur",
+          "As-Dur"
+         ],
+         "answer": 1,
+         "explain": "Das zweitletzte b ist Des."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Eine Vorzeichnung besteht aus einem einzigen b. Welche Durtonart ist gemeint?",
+          "options": [
+           "F-Dur",
+           "B-Dur",
+           "G-Dur"
+          ],
+          "answer": 0,
+          "explain": "Ein b hat F-Dur. Ein Kreuz hätte G-Dur."
+         },
+         {
+          "type": "gap",
+          "prompt": "Ges-Dur klingt auf dem Klavier gleich wie ___-Dur.",
+          "answers": [
+           "Fis"
+          ],
+          "hint": "gleiche schwarze Taste, mit Kreuz benannt",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "b-Tonart",
+       "definition": "Tonart mit einem oder mehreren b als Vorzeichen"
+      },
+      {
+       "term": "enharmonische Verwechslung",
+       "definition": "verschiedene Namen für Töne, die gleich klingen, etwa Fis und Ges"
+      },
+      {
+       "term": "zweitletztes b",
+       "definition": "nennt bei zwei oder mehr b den Grundton der Durtonart"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "F-Dur hat ein b.",
+       "isTrue": true,
+       "explain": "Es ist das B."
+      },
+      {
+       "statement": "Ces-Dur hat sieben b.",
+       "isTrue": true,
+       "explain": "Alle sieben Töne sind erniedrigt."
+      },
+      {
+       "statement": "B-Dur hat ein einziges b.",
+       "isTrue": false,
+       "explain": "B-Dur hat zwei: B und Es."
+      },
+      {
+       "statement": "In einer Vorzeichnung stehen oft Kreuze und b gemischt.",
+       "isTrue": false,
+       "explain": "In unserer Notenschrift mischt man sie in der Vorzeichnung nicht."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Tonart hat vier b?",
+       "options": [
+        "Es-Dur",
+        "Des-Dur",
+        "As-Dur"
+       ],
+       "answer": 2,
+       "explain": "B, Es, As, Des: Das zweitletzte ist As."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Reihe der b beginnt mit B, Es, ___.",
+       "answer": "As",
+       "hint": "eine Quinte unter Es"
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Welche b hat B-Dur?",
+       "options": [
+        "B und As",
+        "nur B",
+        "B und Es"
+       ],
+       "answer": 2,
+       "explain": "Zwei Quinten unter C liegt B, also zwei b."
+      },
+      {
+       "question": "Welche Tonart liegt eine Quinte unter Es?",
+       "options": [
+        "As-Dur",
+        "B-Dur",
+        "Des-Dur"
+       ],
+       "answer": 0,
+       "explain": "Abwärts heisst die Reihe F, B, Es, As."
+      },
+      {
+       "question": "Warum braucht F-Dur ein B statt eines H?",
+       "options": [
+        "Zwischen 1. und 2. Stufe muss ein Halbton liegen",
+        "Zwischen 3. und 4. Stufe muss ein Halbton liegen",
+        "Die 7. Stufe muss ein Leitton sein"
+       ],
+       "answer": 1,
+       "explain": "A ist die 3. Stufe. Einen Halbton höher liegt B."
+      },
+      {
+       "question": "Wie viele Vorzeichen haben H-Dur und Ces-Dur?",
+       "options": [
+        "Fünf Kreuze und fünf b",
+        "Sieben Kreuze und fünf b",
+        "Fünf Kreuze und sieben b"
+       ],
+       "answer": 2,
+       "explain": "Beide klingen auf dem Klavier gleich, sind aber verschieden geschrieben."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Molltonarten und die Tonart eines Stücks bestimmen",
+     "lernziele": [
+      "musik-08"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Wikipedia – Vorzeichen (Musik), CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Tonart, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Jede Molltonart hat die Vorzeichen ihrer **Paralleltonart** in Dur. Suche also zuerst die Durtonart drei Halbtöne höher. Für c-Moll ist das Es-Dur: drei b.",
+      "Im Quintenzirkel stehen die Molltonarten innen. Mit Kreuzen heissen sie e, h, fis, cis, gis, dis, ais. Mit b heissen sie d, g, c, f, b, es, as. Ohne Vorzeichen steht a-Moll.",
+      "Aus den Vorzeichen allein weisst du die Tonart noch nicht. Es bleiben zwei Kandidaten. Schau dann auf den **Schluss**: Der letzte Basston ist fast immer der Grundton. Schau auch, ob die 7. Stufe der Molltonart im Stück **erhöht** ist.",
+      "Die Schreibweise hilft: Durtonarten schreibt man gross (Es-Dur), Molltonarten klein (es-Moll)."
+     ],
+     "intro": {
+      "hook": "Ein Kreuz am Zeilenanfang: Ist es G-Dur oder e-Moll?",
+      "why": "",
+      "goals": [
+       "Du bestimmst die Vorzeichen jeder Molltonart und entscheidest bei einem Stück zwischen Dur und Moll."
+      ]
+     },
+     "keyPoints": [
+      "Moll: drei Halbtöne hinauf, dann die Vorzeichen dieser Durtonart nehmen.",
+      "Zwei Kandidaten: Dur oder parallele Molltonart.",
+      "Entscheiden: letzter Basston und erhöhte 7. Stufe."
+     ],
+     "examples": [
+      {
+       "concept": "Ein Kreuz",
+       "example": "Schluss auf G: G-Dur. Schluss auf E und im Stück immer wieder Dis: e-Moll."
+      }
+     ],
+     "story": {
+      "title": "Molltonarten und die Tonart eines Stücks bestimmen",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Vorzeichen einer Molltonart",
+        "narration": [
+         "Beispiel h-Moll: Drei Halbtöne höher liegt D. D-Dur hat **zwei Kreuze**, also hat auch h-Moll Fis und Cis.",
+         "Die erhöhte 7. Stufe steht nicht am Zeilenanfang. Sie erscheint als **Versetzungszeichen** im Stück, in h-Moll ein Ais."
+        ],
+        "challenge": {
+         "prompt": "Welche Vorzeichen hat f-Moll?",
+         "options": [
+          "Vier b",
+          "Drei b",
+          "Ein b"
+         ],
+         "answer": 0,
+         "explain": "Drei Halbtöne über F liegt As. As-Dur hat vier b."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Wie viele Kreuze hat cis-Moll?",
+          "kind": "number",
+          "exprs": [
+           "4"
+          ],
+          "vars": [],
+          "explain": "Parallel ist E-Dur mit vier Kreuzen."
+         },
+         {
+          "type": "choice",
+          "prompt": "Welche Molltonart hat ein b?",
+          "options": [
+           "f-Moll",
+           "d-Moll",
+           "g-Moll"
+          ],
+          "answer": 1,
+          "explain": "F-Dur hat ein b. Drei Halbtöne tiefer liegt D."
+         }
+        ]
+       },
+       {
+        "heading": "Dur oder Moll entscheiden",
+        "narration": [
+         "Zuerst die zwei **Kandidaten** aufschreiben. Dann den Schluss ansehen. Dann im Stück nach der erhöhten 7. Stufe suchen.",
+         "Beispiel: Keine Vorzeichen, letzter Basston A, im Stück mehrmals Gis. Das ist **a-Moll**. C-Dur bräuchte kein Gis und würde auf C enden."
+        ],
+        "challenge": {
+         "prompt": "Ein Stück hat drei Kreuze, endet im Bass auf Fis und enthält oft ein Eis. Welche Tonart ist es?",
+         "options": [
+          "fis-Moll",
+          "A-Dur",
+          "Fis-Dur"
+         ],
+         "answer": 0,
+         "explain": "Drei Kreuze: A-Dur oder fis-Moll. Schlusston Fis und Leitton Eis sprechen für fis-Moll."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Ein Lied hat ein b und endet auf einem F-Dur-Klang mit F im Bass. Welche Tonart ist wahrscheinlich?",
+          "options": [
+           "F-Dur",
+           "d-Moll",
+           "B-Dur"
+          ],
+          "answer": 0,
+          "explain": "Ein b heisst F-Dur oder d-Moll. Der Schluss auf F entscheidet."
+         },
+         {
+          "type": "gap",
+          "prompt": "Der letzte Basston ist meistens der ___ der Tonart.",
+          "answers": [
+           "Grundton"
+          ],
+          "hint": "nach ihm heisst die Tonart",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Schlusston",
+       "definition": "letzter Ton im Bass, meist der Grundton der Tonart"
+      },
+      {
+       "term": "Tongeschlecht",
+       "definition": "Dur oder Moll"
+      },
+      {
+       "term": "Versetzungszeichen",
+       "definition": "Kreuz, b oder Auflösungszeichen direkt vor einer Note im Stück"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "a-Moll hat keine Vorzeichen am Zeilenanfang.",
+       "isTrue": true,
+       "explain": "Es ist die Parallele von C-Dur."
+      },
+      {
+       "statement": "C-Dur und c-Moll unterscheiden sich um drei Vorzeichen.",
+       "isTrue": true,
+       "explain": "C-Dur hat keine, c-Moll hat drei b."
+      },
+      {
+       "statement": "Steht am Anfang ein Kreuz, ist das Stück sicher in G-Dur.",
+       "isTrue": false,
+       "explain": "Es kann auch e-Moll sein."
+      },
+      {
+       "statement": "Die erhöhte 7. Stufe in Moll steht in der Vorzeichnung.",
+       "isTrue": false,
+       "explain": "Sie steht als Zeichen vor den einzelnen Noten."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche zwei Tonarten haben vier Kreuze?",
+       "options": [
+        "E-Dur und cis-Moll",
+        "E-Dur und e-Moll",
+        "A-Dur und fis-Moll"
+       ],
+       "answer": 0,
+       "explain": "cis-Moll ist die Mollparallele von E-Dur."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Vorzeichen von g-Moll sind dieselben wie die von ___.",
+       "answer": "B-Dur",
+       "hint": "drei Halbtöne über G"
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Welche Vorzeichen hat e-Moll?",
+       "options": [
+        "Vier Kreuze",
+        "Keine",
+        "Ein Kreuz"
+       ],
+       "answer": 2,
+       "explain": "Parallel ist G-Dur. Vier Kreuze hat E-Dur."
+      },
+      {
+       "question": "Welche Molltonart hat fünf Kreuze?",
+       "options": [
+        "h-Moll",
+        "cis-Moll",
+        "gis-Moll"
+       ],
+       "answer": 2,
+       "explain": "H-Dur hat fünf Kreuze. Drei Halbtöne tiefer liegt Gis."
+      },
+      {
+       "question": "Ein Stück hat drei b, oft ein H mit Auflösungszeichen und schliesst auf C. Tonart?",
+       "options": [
+        "c-Moll",
+        "Es-Dur",
+        "C-Dur"
+       ],
+       "answer": 0,
+       "explain": "Drei b: Es-Dur oder c-Moll. Das H ist der Leitton zu C."
+      },
+      {
+       "question": "Welcher Hinweis hilft am wenigsten, zwischen Dur und paralleler Molltonart zu entscheiden?",
+       "options": [
+        "Der letzte Basston",
+        "Die erhöhte 7. Stufe",
+        "Die Vorzeichnung"
+       ],
+       "answer": 2,
+       "explain": "Die Vorzeichnung ist bei beiden gleich."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [
+       {
+        "title": "Tonart bestimmen",
+        "problem": "Ein Stück hat zwei b. Im Verlauf steht mehrmals ein Kreuz vor F. Der letzte Basston ist G. Welche Tonart?",
+        "result": "g-Moll",
+        "steps": [
+         {
+          "explain": "Durtonart mit zwei b suchen",
+          "work": "\\text{B-Dur}"
+         },
+         {
+          "explain": "Parallele Molltonart dazu: drei Halbtöne tiefer",
+          "work": "\\text{g-Moll}"
+         },
+         {
+          "explain": "Erhöhte 7. Stufe von g-Moll prüfen: F wird Fis, das passt",
+          "work": "\\text{Fis} \\rightarrow \\text{G}"
+         },
+         {
+          "explain": "Letzter Basston G bestätigt es",
+          "work": "\\text{g-Moll}"
+         }
+        ]
+       }
+      ],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

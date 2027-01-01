@@ -1,0 +1,159 @@
+# Einfache und zusammengesetzte Takte | 🥁
+SUM Taktarten am Zähler erkennen, in Gruppen zerlegen und beim Hören auseinanderhalten.
+SRC Wikipedia – Takt (Musik) | https://de.wikipedia.org/wiki/Takt_(Musik)
+LIC CC BY-SA 4.0
+
+== Einfache Taktarten: 2/4, 3/4, 2/2
+FROM 1
+HOOK Marsch oder Walzer: Der Unterschied steckt in einer einzigen Zahl.
+GOAL Du erkennst einfache Taktarten an der Zahl der Schläge und an der Betonung.
+T Musik hat einen gleichmässigen Puls, den **Grundschlag**. Manche Schläge sind betont. Der erste Schlag im Takt ist meistens der schwerste. Davon hängt ab, wie ein Stück sich anfühlt.
+T In der Taktangabe steht oben die Anzahl der Schläge und unten der Notenwert eines Schlags. Bei **einfachen Taktarten** steht oben eine 2 oder eine 3. Es gibt nur **eine** betonte Zählzeit.
+T **Zweiertakt** (2/4, 2/2): schwer – leicht. So stehen viele Märsche und Polkas. **Dreiertakt** (3/4): schwer – leicht – leicht. So stehen Walzer und Menuette.
+T Der **2/2-Takt** heisst auch *alla breve*. Gezählt werden zwei Halbe. Er enthält gleich viele Viertel wie ein 4/4-Takt, hat aber nur zwei Schläge und wirkt dadurch oft fliessender.
+K Einfach: Zähler 2 oder 3, eine Betonung pro Takt.
+K 2/4 und 2/2: schwer – leicht. 3/4: schwer – leicht – leicht.
+K 2/2 = alla breve, Schlag = Halbe.
+E Walzer :: eins-zwei-drei, eins-zwei-drei: 3/4-Takt
+D einfache Taktart :: Takt mit 2 oder 3 Schlägen und nur einer Betonung
+D Zählzeit :: einzelner Schlag im Takt
+D alla breve :: 2/2-Takt mit der Halben als Schlag
+S Zwei oder drei
+N Klatsche mit und betone den schweren Schlag. Kommt die Betonung auf jeden zweiten Schlag, ist es ein **Zweiertakt**. Kommt sie auf jeden dritten, ist es ein **Dreiertakt**.
+N Marschieren kannst du nur gut im Zweiertakt: links-rechts, links-rechts.
+Q Du zählst mit: schwer – leicht – leicht, schwer – leicht – leicht. Welche Taktart passt?
++ 3/4
+- 2/4
+- 2/2
+! Jede dritte Zählzeit ist betont.
+P Zu welcher Taktart passt ein Marsch am ehesten?
++ 2/4
+- 3/4
+- 9/8
+! Zwei Füsse, zwei Schläge.
+P# Wie viele Viertel enthält ein voller 3/4-Takt? :: 3 ! Die obere Zahl nennt die Anzahl, die untere den Wert.
+S Der 2/2-Takt
+N 2/2 und 4/4 sind gleich lang: vier Viertel. Im **2/2-Takt** spürst du aber nur zwei Schläge, jeder eine **Halbe** lang.
+N Das Zeichen dafür ist oft ein C mit senkrechtem Strich. Ein C ohne Strich bedeutet 4/4.
+Q Was unterscheidet 2/2 von 2/4?
++ Der Schlag ist eine Halbe statt einer Viertel
+- Der Takt hat vier Schläge statt zwei
+- Die Betonung liegt auf dem zweiten Schlag
+! Beide haben zwei Schläge mit der Betonung auf dem ersten.
+P# Wie viele Achtel passen in einen 2/2-Takt? :: 8 ! Zwei Halbe sind vier Viertel, also acht Achtel.
+P In einem Takt stehen eine Halbe, eine Viertel und zwei Achtel. Welche Taktart ist möglich?
++ 2/2
+- 3/4
+- 2/4
+! 2 + 1 + 1 = vier Viertel, also zwei Halbe.
+W Im 2/4-Takt ist die erste Zählzeit betont. :: schwer – leicht
+W Ein Walzer steht normalerweise im 3/4-Takt. :: eins-zwei-drei
+F Im 3/4-Takt sind alle drei Schläge gleich stark. :: Der erste ist betont.
+F Der 2/2-Takt hat vier Schläge. :: Er hat zwei Schläge, jeder ist eine Halbe.
+C Ein anderer Name für den 2/2-Takt ist alla ___. :: breve :: italienisch
+Z Welche Taktart ist einfach?
++ 3/4
+- 6/8
+- 9/8
+! Einfache Takte haben oben eine 2 oder 3.
+X Woran erkennst du an der Taktangabe eine einfache Taktart?
++ Oben steht 2 oder 3
+- Unten steht 2 oder 4
+- Oben steht eine gerade Zahl
+! Entscheidend ist die Anzahl der Schläge.
+X Welcher Tanz passt zu schwer – leicht – leicht?
++ Walzer
+- Polka
+- Marsch
+! Polka und Marsch sind Zweiertakte.
+X Was bedeutet die untere 2 in 2/2?
++ Ein Schlag ist eine Halbe
+- Der Takt hat zwei Schläge
+- Es gibt zwei Betonungen
+! Die Anzahl steht oben.
+X Ein 2/4-Takt enthält eine punktierte Viertel. Was fehlt?
++ Eine Achtel
+- Eine Viertel
+- Eine Halbe
+! Punktierte Viertel = drei Achtel. Der Takt hat vier Achtel.
+
+== Zusammengesetzte Taktarten: 6/8 und 9/8
+FROM 1
+HOOK Sechs Achtel können zweimal drei oder dreimal zwei sein. Das Ohr merkt den Unterschied sofort.
+GOAL Du zerlegst 6/8 und 9/8 in Gruppen und unterscheidest 6/8 von 3/4.
+T **Zusammengesetzte Taktarten** bestehen aus mehreren Zweier- oder Dreiergruppen. Die erste Gruppe trägt die Hauptbetonung, die anderen beginnen mit einer **Nebenbetonung**.
+T Der **6/8-Takt** hat zwei Gruppen zu drei Achteln: **1**-2-3-**4**-5-6. Du spürst zwei schwingende Schläge, jeder so lang wie eine punktierte Viertel. Er wirkt wiegend.
+T Der **9/8-Takt** hat drei Gruppen zu drei Achteln: **1**-2-3-**4**-5-6-**7**-8-9. Du spürst drei schwingende Schläge.
+T Ein 3/4-Takt enthält auch sechs Achtel. Sie bilden aber **drei Zweiergruppen**: **1**-2-**3**-4-**5**-6. In den Noten siehst du es an den Balken: Im 6/8-Takt hängen je drei Achtel zusammen, im 3/4-Takt oft je zwei. Auch 4/4 ist zusammengesetzt, aus 2 + 2.
+K 6/8 = 3 + 3, zwei schwingende Schläge.
+K 9/8 = 3 + 3 + 3, drei schwingende Schläge.
+K 3/4 = 2 + 2 + 2 Achtel.
+K Schau auf die Balken.
+E Gleich viele Achtel, anderer Takt :: 6/8: DA-da-da-DA-da-da. 3/4: DA-da-Da-da-Da-da.
+D zusammengesetzte Taktart :: Takt aus mehreren Zweier- oder Dreiergruppen
+D Nebenbetonung :: schwächere Betonung am Anfang der weiteren Gruppen
+D Balken :: dicker Strich, der Achtel einer Gruppe verbindet
+B Takt bestimmen :: In einem Takt stehen sechs Achtel. Je drei sind mit einem Balken verbunden. Welche Taktart? :: 6/8
+B> Gesamtlänge zählen :: 6 \text{ Achtel}
+B> Möglich sind zwei Taktarten :: 3/4 \text{ oder } 6/8
+B> Gruppen ansehen: zweimal drei :: 3+3 \rightarrow 6/8
+S Gruppen zählen
+N Teile die obere Zahl durch **drei**. 6 : 3 = 2 Gruppen, 9 : 3 = 3 Gruppen. So viele Schläge spürst du.
+N Ein solcher Schlag ist eine **punktierte Viertel**, denn sie dauert drei Achtel.
+Q Wie viele betonte Gruppen hat ein 9/8-Takt?
++ Drei
+- Neun
+- Zwei
+! 9 Achtel sind drei Gruppen zu drei.
+P# Wie viele schwingende Schläge spürst du in einem 6/8-Takt? :: 2 ! Zwei Gruppen zu drei Achteln.
+P Wie viele punktierte Viertel füllen einen 9/8-Takt?
++ Drei
+- Zwei
+- Vier
+! Jede dauert drei Achtel, 3 · 3 = 9.
+S 6/8 oder 3/4
+N Beide haben gleich viele Achtel. Zähle beim Hören, wie viele **starke Punkte** ein Takt hat: zwei beim 6/8, drei beim 3/4.
+N Sprich dazu: «**An**-na-na **An**-na-na» passt zu 6/8, «**eins**-und **zwei**-und **drei**-und» passt zu 3/4.
+Q Ein Takt mit sechs Achteln zeigt drei Balken, die je zwei Achtel verbinden. Welche Taktart ist es?
++ 3/4
+- 6/8
+- 9/8
+! 2 + 2 + 2 Achtel sind drei Viertel.
+P Ein Wiegenlied schaukelt in zwei Schlägen, und jeder Schlag teilt sich in drei schnelle Töne. Welche Taktart passt?
++ 6/8
+- 2/4
+- 3/4
+! Im 2/4-Takt teilt sich der Schlag in zwei.
+G Im 6/8-Takt liegt die Nebenbetonung auf dem ___. Achtel. :: 4 | vierten | vierte :: Beginn der zweiten Gruppe
+W Ein 6/8-Takt und ein 3/4-Takt dauern gleich viele Achtel. :: Beide haben sechs, aber anders gruppiert.
+W 9/8 ist eine zusammengesetzte Taktart. :: 3 + 3 + 3
+F Im 6/8-Takt sind alle sechs Achtel gleich betont. :: Betont sind das 1. und schwächer das 4. Achtel.
+F Der 9/8-Takt besteht aus zwei Gruppen. :: Er besteht aus drei Gruppen zu drei.
+C Im 6/8-Takt verbindet ein Balken normalerweise ___ Achtel. :: drei | 3 :: eine Gruppe
+Z Welche Zerlegung gehört zu 6/8?
++ 3 + 3
+- 2 + 2 + 2
+- 4 + 2
+! Zwei Dreiergruppen.
+X Welche Taktart ist zusammengesetzt?
++ 6/8
+- 2/4
+- 3/4
+! Sie besteht aus zwei Dreiergruppen.
+X Worin unterscheiden sich 3/4 und 6/8?
++ In der Gruppierung der Achtel
+- In der Anzahl der Achtel
+- In der Dauer einer Achtel
+! Beide enthalten sechs Achtel.
+X Du hörst: DA-da-da-Da-da-da-Da-da-da, dann wieder von vorn. Welche Taktart passt?
++ 9/8
+- 6/8
+- 3/4
+! Drei Gruppen zu drei, bevor die Hauptbetonung wiederkommt.
+X Welcher Notenwert ist im 6/8-Takt so lang wie eine Gruppe?
++ Punktierte Viertel
+- Viertel
+- Halbe
+! Drei Achtel sind eine punktierte Viertel.
+FIG 1.0 intro :: Beide Male sechs gleich kurze Töne. Oben drei Zweiergruppen wie im 3/4-Takt, unten zwei Dreiergruppen wie im 6/8-Takt. :: Walzer => 3/4; Tarantella => 6/8
+FIG {"scene":1,"cap":"Oben 3/4 mit drei Balken zu zwei Achteln, unten 6/8 mit zwei Balken zu drei Achteln. Gelb: der Beginn jeder Gruppe.","alt":"Zwei Notenzeilen mit je sechs Achteln auf gleicher Höhe, oben in Zweiergruppen, unten in Dreiergruppen verbunden.","view":[0,10,0,5],"items":[{"k":"staff","at":[0.3,3.3],"w":9.4,"clef":"g","time":"3/4","sp":9,"notes":[{"p":"a4","d":8,"beam":"a","c":"a","s":"1"},{"p":"a4","d":8,"beam":"a","s":"+"},{"p":"a4","d":8,"beam":"b","c":"a","s":"2"},{"p":"a4","d":8,"beam":"b","s":"+"},{"p":"a4","d":8,"beam":"c","c":"a","s":"3"},{"p":"a4","d":8,"beam":"c","s":"+"},"|"]},{"k":"staff","at":[0.3,0.9],"w":9.4,"clef":"g","time":"6/8","sp":9,"notes":[{"p":"a4","d":8,"beam":"a","c":"a","s":"1"},{"p":"a4","d":8,"beam":"a","s":"2"},{"p":"a4","d":8,"beam":"a","s":"3"},{"p":"a4","d":8,"beam":"b","c":"a","s":"4"},{"p":"a4","d":8,"beam":"b","s":"5"},{"p":"a4","d":8,"beam":"b","s":"6"},"|"]}]}

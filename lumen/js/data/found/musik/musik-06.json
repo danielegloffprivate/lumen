@@ -1,1 +1,1204 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Partitur lesen und mit dem Hören verbinden","emoji":"🎼","summary":"Wie eine Partitur aufgebaut ist, welche Zeichen du darin findest und wie du beim Hören mitliest.","sources":[{"kind":"url","name":"Partitur – Wikipedia","url":"https://de.wikipedia.org/wiki/Partitur"},{"kind":"url","name":"Übersicht über die Musiknotation – Lernhelfer Schülerlexikon Musik","url":"https://www.lernhelfer.de/schuelerlexikon/musik/artikel/uebersicht-ueber-die-musiknotation"},{"kind":"url","name":"Notenwert – Wikipedia","url":"https://de.wikipedia.org/wiki/Notenwert"},{"kind":"url","name":"Notenschlüssel – Wikipedia","url":"https://de.wikipedia.org/wiki/Notenschl%C3%BCssel"},{"kind":"url","name":"Vorausgesetzte Notenlehre – Basics im Überblick (Universität Bamberg, Musikpädagogik)","url":"https://www.uni-bamberg.de/fileadmin/musikpaed/PDF/Info/Tutorienkonzept_-_EMG_-_Vorausgesetzte_Notenlehre-Basics_im_UEberblick.pdf"},{"kind":"url","name":"Stammton – Wikipedia","url":"https://de.wikipedia.org/wiki/Stammton"}]},"groups":[{"title":"Partitur lesen","blocks":[{"title":"Partitur lesen und mithören","emoji":"🎼","lernziele":["musik-06"],"sources":[{"source":1,"location":"Definition, Anordnung, Akkolade, Arten, Hinweise zum Lesen"},{"source":2,"location":"Notensystem, Schlüssel, Notenwerte, Dynamik, Tempo, Artikulation"}],"overview":["Eine **Partitur** zeigt alle Stimmen eines mehrstimmigen Stücks. Die Stimmen stehen übereinander. Senkrechte **Taktstriche** verbinden sie. So siehst du, was gleichzeitig klingt.","Jede Stimme hat ein **Notensystem** aus 5 Linien und 4 Zwischenräumen. Du liest von links nach rechts. Der **Schlüssel** am Anfang legt fest, welcher Ton auf welcher Linie liegt. Der Violinschlüssel ist ein g'-Schlüssel, der Bassschlüssel ein f-Schlüssel.","Im Orchester gilt seit etwa 1810 eine feste **Reihenfolge**: oben Holzbläser, dann Blechbläser und Schlagwerk, unten Streicher. Innerhalb einer Gruppe geht es von hoch nach tief. Ausnahme: Die Hörner stehen zuoberst im Blech, über den Trompeten.","Die übereinander stehenden Systeme bilden eine **Akkolade**. Eckige Klammern fassen die grossen Gruppen zusammen. Eine geschweifte Klammer verbindet Lagen eines Instruments, etwa Oboe und Englischhorn.","Beim Mithören helfen dir die Zeichen für **Dynamik**, Tempo und Artikulation. Von pp bis ff hörst du die Lautstärke. Wörter wie allegro oder rit. sagen dir das Tempo. Staccato oder pizzicato hörst du als kurze, gezupfte oder getrennte Töne."],"intro":{"hook":"Ein Orchester mit 30 Stimmen – und du sollst auf einen Blick sehen, wer gerade spielt?","why":"Wer eine Partitur lesen kann, versteht beim Hören, woher jeder Klang kommt. Genau das prüft die Matura mit Hörbeispielen.","goals":["Du kannst den Aufbau einer Partitur erklären.","Du findest jedes Instrument schnell in der Partitur.","Du verbindest Zeichen wie p, f, staccato oder rit. mit dem, was du hörst."]},"keyPoints":["Partitur = alle Stimmen übereinander, verbunden durch senkrechte Taktstriche.","Notensystem: 5 Linien, 4 Zwischenräume, gelesen von links nach rechts.","Violinschlüssel = g'-Schlüssel, Bassschlüssel = f-Schlüssel.","Orchesterreihenfolge von oben: Holzbläser, Blechbläser und Schlagwerk, Streicher.","In jeder Gruppe von hoch nach tief – nur die Hörner stehen im Blech zuoberst, über den Trompeten.","Dynamik (pp–ff), Tempo (largo–vivace) und Artikulation (legato, staccato) machen Notation hörbar."],"examples":[{"concept":"Partitur wie ein Stundenplan","example":"Im Stundenplan stehen die Wochentage nebeneinander. In der Partitur stehen die Instrumente untereinander. Ein senkrechter Blick zeigt dir, was im selben Moment passiert."},{"concept":"Akkolade","example":"Eine Akkolade ist wie eine ganze Zeile im Stundenplan: alle Systeme, die zusammen gelesen werden. Wird die Besetzung gross, markieren zwei Schrägstriche den Wechsel zur nächsten Akkolade."},{"concept":"Dynamik hören","example":"Im Hörbeispiel wird es plötzlich sehr laut. In der Partitur findest du an dieser Stelle ff. Wird es langsam lauter, steht dort cresc."},{"concept":"Abkürzungen in der Partitur","example":"«a 2» heisst: Zwei gleiche Instrumente spielen dasselbe. «Violoncelli col Basso» heisst: Die Celli spielen mit den Bässen mit."}],"story":{"title":"Dein erstes Mitlesen","setting":"Du sitzt im Musikzimmer. Vor dir liegt eine Studienpartitur, aus dem Lautsprecher kommt ein Orchesterstück.","ending":"Am Ende findest du jede Stelle sofort. Die Partitur ist für dich keine Wand aus Noten mehr, sondern eine Landkarte des Klangs.","scenes":[{"heading":"Wo ist die Flöte?","narration":["Du schlägst die erste Seite auf. Ganz oben stehen viele Systeme untereinander. Die Flöte beginnt eine Melodie.","Eine **Partitur** zeigt alle Stimmen eines Stücks übereinander. Senkrechte **Taktstriche** laufen durch alle Systeme. So siehst du, was gleichzeitig klingt.","Von oben nach unten stehen vier Gruppen: Holzbläser, Blechbläser, Schlagwerk und unten die Streicher.","In jeder Gruppe steht oben, was hoch klingt. Bei den Holzbläsern sind das von oben nach unten Flöte, Oboe, Klarinette, Fagott. Bei den Streichern sind es erste und zweite Violine, Viola, Violoncello, Kontrabass. Die Pauke gehört zum Schlagwerk."],"challenge":{"prompt":"Wo suchst du die Flöte zuerst?","options":["Ganz unten bei den Streichern","Oben bei den Holzbläsern","In der Mitte bei den Blechbläsern"],"answer":1,"explain":"Die Holzbläser stehen in der Orchesterpartitur ganz oben. Die Flöte gehört dazu."},"practice":[{"type":"gap","prompt":"In der Orchesterpartitur stehen von oben nach unten: Holzbläser, Blechbläser, ___, Streicher.","answers":["Schlagwerk","Schlagzeug","das Schlagwerk","Perkussion"],"hint":"Die Pauke gehört auch dazu.","explain":"Das Schlagwerk steht zwischen Blech und Streichern."},{"type":"choice","prompt":"In einer Partitur spielen Oboe und Viola gleichzeitig. Wie stehen die zwei Systeme zueinander?","options":["Die Viola steht über der Oboe, weil Streicher führen","Beide stehen nebeneinander im gleichen System","Die Oboe steht weiter oben, die Viola weit darunter"],"answer":2,"explain":"Die Oboe gehört zu den Holzbläsern ganz oben, die Viola zu den Streichern ganz unten."}]},{"heading":"Das Horn","narration":["Jetzt setzt ein Horn ein. Du suchst bei den Blechbläsern. Dort stehen Trompeten, Hörner und Posaunen.","In jeder Gruppe geht es von hoch nach tief. Im Blech gibt es aber eine Ausnahme, und sie betrifft die Hörner. Darunter folgen Trompeten, dann Posaunen, zuunterst die Tuba."],"challenge":{"prompt":"Wo steht das Horn?","options":["Über allen Holzbläsern","Ganz unten bei den Kontrabässen","Zuoberst im Blech, über den Trompeten"],"answer":2,"explain":"Die Hörner sind die Ausnahme: Sie klingen tiefer als die Trompeten, stehen aber über ihnen."},"practice":[{"type":"gap","prompt":"Im Blech stehen von oben nach unten: Hörner, Trompeten, ___, Tuba.","answers":["Posaunen","Posaune","die Posaunen"],"hint":"Man spielt sie mit einem Zug.","explain":"Nach den Trompeten folgen die Posaunen, zuunterst steht die Tuba."},{"type":"choice","prompt":"Warum sind die Hörner in der Partitur eine Ausnahme?","options":["Sie stehen über den Trompeten, obwohl sie tiefer klingen","Sie stehen bei den Holzbläsern, obwohl sie aus Metall sind","Sie stehen unter der Tuba, obwohl sie höher klingen"],"answer":0,"explain":"Sonst geht es in jeder Gruppe von hoch nach tief. Die Hörner klingen tiefer als die Trompeten, stehen aber zuoberst im Blech."}]},{"heading":"Linien, Schlüssel, Klammern","narration":["Du schaust genauer hin. Ein **Notensystem** hat 5 Linien und 4 Zwischenräume. Du liest es von links nach rechts.","Der **Schlüssel** am Anfang legt einen Ton fest. Der Violinschlüssel ist ein g'-Schlüssel. Der Bassschlüssel ist ein f-Schlüssel.","Alle Systeme, die zusammengehören, bilden eine **Akkolade**. Eckige Klammern fassen die grossen Gruppen zusammen. Geschweifte Klammern verbinden verschiedene Lagen eines Instruments, etwa Oboe und Englischhorn.","Auf der nächsten Seite stehen plötzlich weniger Systeme. Kein Fehler: Gedruckt sind bei grosser Besetzung oft nur jene Instrumente, die gerade spielen.","Passen auf eine Seite mehrere Akkoladen, trennen zwei kleine Schrägstriche die eine von der nächsten."],"challenge":{"prompt":"Eine eckige Klammer umfasst fünf Systeme ganz unten auf der Seite. Welche Gruppe ist das?","options":["Die Holzbläser","Die Streicher","Die Blechbläser"],"answer":1,"explain":"Eckige Klammern fassen Gruppen zusammen, und die Streicher stehen unten.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Die grossen Instrumentengruppen einer Partitur werden durch ___ Klammern zusammengefasst.","answers":["eckige","eckigen","gerade","geraden"],"hint":"Es geht um die Form der Klammer. Die andere Art verbindet Oboe und Englischhorn.","explain":"Eckige Klammern fassen Gruppen zusammen, geschweifte verbinden verschiedene Lagen eines Instruments."},{"type":"choice","prompt":"Mitten auf einer Partiturseite siehst du am Rand zwei kleine Schrägstriche. Was sagen sie dir?","options":["Hier wird der Takt doppelt so schnell gespielt","Hier endet eine Akkolade und die nächste beginnt","Hier setzen zwei gleiche Instrumente zusammen ein"],"answer":1,"explain":"Passen mehrere Akkoladen auf eine Seite, trennen zwei Schrägstriche sie voneinander."}]},{"heading":"Plötzlich leise","narration":["Das Orchester wird auf einmal sehr leise. Du schaust in die Partitur unter die Noten.","Danach wächst der Klang wieder an. cresc. (crescendo) heisst lauter werdend, dim. (diminuendo) leiser werdend.","Alle Zeichen kommen von zwei Wörtern: p für **piano**, leise, und f für **forte**, laut. Das m heisst **mezzo**, halb. Von leise bis laut ergibt das: pp, p, mp, mf, f, ff."],"challenge":{"prompt":"Welches Zeichen erwartest du?","options":["pp","ff","mf"],"answer":0,"explain":"pp bedeutet sehr leise. ff wäre sehr laut, mf halblaut."},"practice":[{"type":"gap","prompt":"Soll das Orchester allmählich leiser werden, steht in den Noten das Wort ___.","answers":["diminuendo","dim.","dim","decrescendo","decresc.","decresc"],"hint":"Das Gegenteil von crescendo. Abgekürzt sind es drei Buchstaben.","explain":"dim. heisst diminuendo: leiser werdend."},{"type":"choice","prompt":"Eine Stelle beginnt mp, dann folgt cresc. Welches Zeichen kann am Ziel stehen?","options":["pp","p","f"],"answer":2,"explain":"cresc. heisst lauter werdend. Lauter als mp ist hier nur f."}]},{"heading":"Gezupfte Streicher","narration":["Die Streicher spielen nun kurze, gezupfte Töne. Das klingt ganz anders als vorher. «Zupfen» heisst auf Italienisch «pizzicare».","Vorher waren die Töne mit dem Bogen gestrichen, aber kurz. **Staccato** heisst: abgehoben, voneinander getrennt."],"challenge":{"prompt":"Welche Spielanweisung steht wohl in den Streicherstimmen?","options":["legato","pizzicato","con sordino"],"answer":1,"explain":"Pizzicato heisst: mit dem Finger zupfen. Legato wäre gebunden, con sordino mit Dämpfer."},"practice":[{"type":"gap","prompt":"Ein Geiger streicht seine Töne mit dem Bogen, aber kurz und voneinander getrennt. Diese Spielweise heisst ___.","answers":["staccato"],"hint":"Italienisches Wort für «abgehoben».","explain":"Staccato heisst abgehoben, getrennt. Beim Pizzicato würde er zupfen."},{"type":"choice","prompt":"Worin unterscheiden sich pizzicato und staccato bei Streichern?","options":["Pizzicato ist leise, staccato ist laut","Pizzicato zupft der Finger, staccato spielt man kurz mit dem Bogen","Pizzicato ist gebunden, staccato ist getrennt"],"answer":1,"explain":"Beide klingen kurz. Der Unterschied liegt in der Tonerzeugung: Finger oder Bogen."}]},{"heading":"Kürzel in den Stimmen","narration":["Steht «a 2» über einer Stimme, spielen zwei gleiche Instrumente dasselbe. Bei den Celli liest du «col Basso», also «mit dem Bass». Die Celli spielen dann dasselbe wie die Bässe.","Ein Punkt hinter der Note verlängert sie auf das Eineinhalbfache. Eine Viertel mit Punkt dauert also drei Achtel.","Klarinetten in B, Hörner und Trompeten sind **transponierende Instrumente**. Was sie lesen, klingt nicht in der geschriebenen Höhe. Nur in einer C-Partitur ist alles so notiert, wie es klingt."],"challenge":{"prompt":"Das Horn in F und die Geige haben beide ein g notiert. Klingen sie gleich hoch?","options":["Nein, das Horn klingt anders als notiert","Ja, gleiche Noten klingen immer gleich","Ja, aber nur in der Orchesterpartitur"],"answer":0,"explain":"Das Horn transponiert. Die Geige klingt wie geschrieben.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Klarinetten in B, Hörner und Trompeten klingen nicht so hoch, wie notiert ist. Man nennt sie ___ Instrumente.","answers":["transponierende","transponierend"],"hint":"Das Fachwort kommt vom Verb «in eine andere Tonhöhe versetzen».","explain":"Bei transponierenden Instrumenten weichen Notation und Klang voneinander ab."},{"type":"number","prompt":"Eine halbe Note dauert vier Achtel. Wie viele Achtel dauert eine halbe Note mit Punkt?","kind":"number","exprs":["4*1.5"],"vars":[],"explain":"Der Punkt verlängert auf das Eineinhalbfache: $4 \\cdot 1{,}5 = 6$ Achtel."}]},{"heading":"Langsamer werden","narration":["Gegen Schluss wird das Stück allmählich langsamer. Danach geht es im alten Tempo weiter.","Das Gegenteil heisst acc. (accelerando): schneller werdend. largo steht dagegen für ein sehr langsames Grundtempo.","Am Anfang steht das Grundtempo. Die wichtigsten Wörter vom langsamsten zum schnellsten: largo (breit), adagio (langsam), andante (gehend), moderato (mässig), allegro (schnell), vivace (lebhaft)."],"challenge":{"prompt":"Welche zwei Angaben passen in dieser Reihenfolge?","options":["acc. – vivace","cresc. – dim.","rit. – a tempo"],"answer":2,"explain":"rit. (ritardando) heisst langsamer werdend. a tempo heisst: zurück ins frühere Tempo."},"practice":[{"type":"gap","prompt":"Ein Satz soll noch langsamer als adagio klingen, sehr breit. Am Anfang steht das Wort ___.","answers":["largo","larghissimo","lento","grave"],"hint":"Fünf Buchstaben, auf Italienisch «breit».","explain":"largo ist sehr langsam. Danach folgen adagio, andante, moderato, allegro, vivace."},{"type":"choice","prompt":"Ein Satz steht im Andante. Der nächste soll nur etwas schneller sein, aber noch nicht schnell. Was passt?","options":["adagio","moderato","vivace"],"answer":1,"explain":"Nach andante (gehend) kommt moderato (mässig). adagio wäre langsamer, vivace viel schneller."}]},{"heading":"Welche Ausgabe brauchst du?","narration":["Im Regal stehen verschiedene Ausgaben. Die grosse Dirigierpartitur und die kleine Studienpartitur enthalten alle Stimmen. Ein Particell ist eine knappe Skizze auf wenigen Systemen.","Der **Klavierauszug** fasst das ganze Orchester in einem Klaviersatz zusammen. So kann man am Klavier proben.","Die **Chorpartitur** enthält nur die Singstimmen, von oben nach unten: Sopran, Alt, Tenor, Bass. Kurz sagt man SATB."],"challenge":{"prompt":"Eine Sängerin probt eine Oper, hat aber nur einen Pianisten statt eines Orchesters. Was braucht er?","options":["Eine Dirigierpartitur","Eine Chorpartitur","Einen Klavierauszug"],"answer":2,"explain":"Im Klavierauszug ist der Orchesterklang so reduziert, dass zwei Hände ihn spielen können.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Eine knappe Skizze eines Orchesterstücks auf wenigen Systemen heisst ___.","answers":["Particell","ein Particell"],"hint":"Das Wort klingt wie eine kleine «Partitur».","explain":"Ein Particell ist eine Skizze. Dirigier- und Studienpartitur enthalten dagegen alle Stimmen."},{"type":"choice","prompt":"Du willst im Konzert alle Orchesterstimmen mitlesen, aber nur ein kleines Heft mitnehmen. Was wählst du?","options":["Den Klavierauszug","Die Chorpartitur","Das Particell","Die Studienpartitur"],"answer":3,"explain":"Die Studienpartitur enthält alle Stimmen in kleinem Format. Der Klavierauszug fasst sie nur zusammen."}]}]},"terms":[{"term":"Partitur","definition":"Aufzeichnung mehrstimmiger Musik, bei der alle Stimmen übereinander stehen und durch Taktstriche verbunden sind."},{"term":"Akkolade","definition":"Die Gruppe von Notensystemen, die übereinander stehen und gemeinsam gelesen werden."},{"term":"Notenschlüssel","definition":"Zeichen am Anfang des Systems, das festlegt, welche Töne die Linien und Zwischenräume bezeichnen."},{"term":"Klavierauszug","definition":"Fassung, die die Orchesterstimmen auf einen Klaviersatz reduziert; dient vor allem der Probenarbeit."},{"term":"Studienpartitur","definition":"Partitur im Buchformat (Taschenpartitur) zum Lesen und Studieren."},{"term":"Particell","definition":"Zusammenfassung des Inhalts in wenigen Systemen, oft eine Vorstufe der ausgearbeiteten Partitur."},{"term":"Transponierendes Instrument","definition":"Instrument wie Horn, Trompete oder Klarinette, das nicht in der geschriebenen Tonhöhe klingt."}],"facts":[{"statement":"In einer Orchesterpartitur stehen die Streicher unten.","isTrue":true,"explain":"Die Reihenfolge von oben: Holzbläser, Blechbläser und Schlagwerk, dann Streicher."},{"statement":"Der Bassschlüssel ist ein g'-Schlüssel.","isTrue":false,"explain":"Der Bassschlüssel ist ein f-Schlüssel. Der Violinschlüssel ist der g'-Schlüssel."},{"statement":"Ein Notensystem hat 5 Linien und 4 Zwischenräume.","isTrue":true,"explain":"Töne darüber oder darunter bekommen Hilfslinien."},{"statement":"In einer Chorpartitur steht der Bass zuoberst.","isTrue":false,"explain":"Die Reihenfolge ist Sopran, Alt, Tenor, Bass (SATB) – der Bass steht unten."},{"statement":"«a 2» bedeutet, dass zwei gleiche Instrumente dasselbe spielen.","isTrue":true,"explain":"Statt zwei Stimmen zu notieren, steht nur eine mit dem Hinweis «a 2»."},{"statement":"Eine punktierte Note dauert doppelt so lang wie die Note ohne Punkt.","isTrue":false,"explain":"Der Punkt verlängert die Note auf das Eineinhalbfache."},{"statement":"Taktstriche laufen senkrecht durch alle Systeme einer Akkolade.","isTrue":true,"explain":"So sind die Stimmen zeitlich miteinander verbunden."},{"statement":"Ein Klavierauszug enthält alle Orchesterstimmen in eigenen Systemen.","isTrue":false,"explain":"Der Klavierauszug reduziert die Orchesterstimmen auf einen Klaviersatz."}],"quiz":[{"question":"Was zeigt eine Partitur?","options":["Nur die Melodie der Oberstimme","Alle Stimmen übereinander","Nur die Akkordsymbole","Nur den Liedtext"],"answer":1,"explain":"Eine Partitur erfasst alle Instrumental- und Vokalstimmen übereinander."},{"question":"Welche Gruppe steht in der Orchesterpartitur ganz oben?","options":["Streicher","Blechbläser","Holzbläser","Schlagwerk"],"answer":2,"explain":"Die Holzbläser stehen zuoberst."},{"question":"Was bedeutet mf?","options":["Halblaut","Sehr leise","Sehr laut","Lauter werdend"],"answer":0,"explain":"mf (mezzoforte) heisst halblaut."},{"question":"Was verbindet eine geschweifte Klammer?","options":["Alle Streichinstrumente","Holz- und Blechbläser","Chor und Orchester","Lagen eines Instruments"],"answer":3,"explain":"Eckige Klammern fassen die grossen Gruppen, geschweifte Klammern Lagen eines Instruments."},{"question":"Was bedeutet staccato?","options":["Gebunden","Abgehoben, getrennt","Gezupft","Mit Dämpfer"],"answer":1,"explain":"Staccato heisst abheben, trennen."},{"question":"Wie liest du ein Notensystem?","options":["Von rechts nach links","Von unten nach oben","Von links nach rechts","Spaltenweise von oben"],"answer":2,"explain":"Noten werden von links nach rechts gelesen."}],"cloze":[{"sentence":"Der Violinschlüssel ist ein ___-Schlüssel.","answer":"g'","hint":"Ein Buchstabe mit Strich"},{"sentence":"Die übereinander stehenden Systeme einer Partitur bilden eine ___.","answer":"Akkolade","hint":"Beginnt mit A"},{"sentence":"cresc. bedeutet ___ werdend.","answer":"lauter","hint":"Gegenteil von dim."},{"sentence":"Innerhalb einer Instrumentengruppe stehen die Instrumente von hoch nach ___.","answer":"tief","hint":"Gegenteil von hoch"},{"sentence":"Pizzicato heisst: mit dem Finger ___.","answer":"zupfen","hint":"Streicher ohne Bogen"}],"sequences":[{"prompt":"Ordne die Dynamik von sehr leise bis sehr laut.","items":["pp","p","mf","ff"]}],"exam":[{"question":"Im Hörbeispiel spielt ein Blechblasinstrument, das tiefer klingt als Hörner und Trompeten. Wo findest du es in der Partitur?","options":["Bei den Posaunen, unter den Trompeten","Bei den Hörnern, über den Trompeten","Bei den Fagotten, im Holzbläserblock","Bei den Kontrabässen, ganz unten"],"answer":0,"explain":"Bei den Blechbläsern gilt von oben: Hörner, Trompeten, Posaunen, Tuba. Die tiefsten Instrumente stehen unten."},{"question":"Eine Klarinette in B spielt in der Partitur ein c. Was gilt?","options":["Es erklingt genau das notierte c","Sie transponiert, es klingt nicht das c","Klarinetten werden immer klingend notiert","Es klingt ein c, nur eine Oktave höher"],"answer":1,"explain":"Klarinetten, Hörner und Trompeten klingen nicht in der geschriebenen Tonhöhe. Nur in einer C-Partitur ist klingend notiert."},{"question":"Die Celli-Stimme zeigt nur «col Basso». Was hörst du?","options":["Die Celli pausieren in dieser Passage","Die Celli spielen ein eigenes, kurzes Solo","Die Celli spielen dasselbe wie die Bässe","Die Celli zupfen die Bassstimme"],"answer":2,"explain":"«col» heisst «mit»: Die Celli verdoppeln die Bassstimme."},{"question":"Das Stück wird allmählich schneller. Welche Angabe steht in der Partitur?","options":["rit.","dim.","largo","acc."],"answer":3,"explain":"acc. (accelerando) heisst schneller werdend. rit. wäre langsamer werdend."},{"question":"Bei einer grossen Besetzung hat eine Seite weniger Systeme als die erste. Warum?","options":["Notiert werden nur die gerade spielenden","Einige Instrumente haben das Stück verlassen","Es handelt sich um einen Druckfehler","Die Streicher stehen nun im Klavierauszug"],"answer":0,"explain":"Die Zahl der Systeme pro Akkolade ist bei grosser Besetzung variabel."},{"question":"Ein Chorwerk mit Orchester: Du willst nur die Singstimmen mitlesen. Welche Ausgabe passt am besten?","options":["Dirigierpartitur","Particell","Chorpartitur","Hörpartitur"],"answer":2,"explain":"Die Chorpartitur enthält nur die Stimmen Sopran, Alt, Tenor und Bass."}]},{"title":"Notennamen und Notenwerte","emoji":"🎵","lernziele":["musik-06"],"sources":[{"source":6,"location":"Stammtöne, Halbtonschritte, B statt Hes"},{"source":5,"location":"1. Notennamen; 4. Oktavlagen – Notation im Bass- und Violinschlüssel"},{"source":4,"location":"Violinschlüssel (G-Schlüssel); Bassschlüssel (F-Schlüssel)"},{"source":3,"location":"Noten; Pausen; Punktierungen"}],"overview":["Unser Tonsystem hat **7 Stammtöne**: c – d – e – f – g – a – h. Auf dem Klavier sind das die weissen Tasten. Achtung: Im Deutschen heisst der 7. Ton **h**. Das b ist das erniedrigte h.","Nach h beginnt wieder ein c. So entstehen **Oktavbereiche** mit je 7 Stammtönen. Grossbuchstaben (C–H) stehen für die grosse Oktave, Kleinbuchstaben (c–h) für die kleine Oktave. Ein **Strich** macht eine Oktave höher: c' ist das eingestrichene c, c'' das zweigestrichene c.","Der **Violinschlüssel** legt das g' auf die 2. Linie von unten. Darum heisst er g'-Schlüssel. Der **Bassschlüssel** legt das f der kleinen Oktave auf die 4. Linie, genau zwischen seine zwei Punkte. Von diesem Bezugston zählst du die anderen Töne ab: Linie, Zwischenraum, Linie …","Das c' liegt genau zwischen den beiden Systemen. Im Violinschlüssel steht es auf der ersten Hilfslinie unten, im Bassschlüssel auf der ersten Hilfslinie oben.","Die **Notenwerte** halbieren sich Schritt für Schritt: ganze → halbe → Viertel → Achtel → Sechzehntel. Jede Note dauert doppelt so lang wie die nächstkleinere (1:2). Zu jedem Notenwert gibt es eine **Pause** gleicher Dauer.","Ein **Punkt** hinter der Note verlängert sie um die Hälfte ihres Werts. Eine punktierte Halbe dauert also eine Halbe plus eine Viertel = 3 Viertel."],"intro":{"hook":"Ein Punkt hinter der Note – und plötzlich passt sie genau in einen ganzen 3/4-Takt.","why":"Partitur lesen, Taktarten und Tonleitern bauen alle auf Notennamen und Notenwerten auf. Wer hier sicher ist, versteht die Zeichen in jeder Partitur.","goals":["Du kannst die 7 Stammtöne nennen und weisst, warum es im Deutschen h heisst.","Du liest Töne im Violin- und im Bassschlüssel ab und kennst die Schreibweise c, c', c''.","Du ordnest die Notenwerte und Pausen nach ihrer Dauer und rechnest punktierte Noten aus."]},"keyPoints":["Stammtöne: c – d – e – f – g – a – h = die weissen Klaviertasten.","Halbtonschritte zwischen den Stammtönen nur bei e–f und h–c, sonst Ganztöne.","Deutsch h = englisch B. Das deutsche b ist das erniedrigte h.","Oktavbereiche beginnen bei c: C (gross), c (klein), c' (eingestrichen), c'' (zweigestrichen).","Violinschlüssel: g' auf der 2. Linie – ab der eingestrichenen Oktave. Bassschlüssel: f auf der 4. Linie – bis zur kleinen Oktave.","c' = 1. Hilfslinie unter dem Violin- bzw. über dem Bassschlüssel.","Ganze = 2 Halbe = 4 Viertel = 8 Achtel = 16 Sechzehntel.","Punkt = plus die Hälfte des Werts: punktierte Halbe = 3 Viertel."],"examples":[{"concept":"Stammtöne auf dem Klavier","example":"Spiele ab einem c nur weisse Tasten: c d e f g a h – dann kommt wieder c. Zwischen e–f und h–c liegt keine schwarze Taste: Das sind die Halbtonschritte."},{"concept":"h statt b","example":"Im Englischen heisst die Tonfolge C D E F G A B. Im Deutschen ist das h. Wenn ein deutsches Notenblatt «b» sagt, ist das erniedrigte h gemeint."},{"concept":"Abzählen im Violinschlüssel","example":"Die Schnecke des Schlüssels kreist um die 2. Linie: dort liegt g'. Ein Schritt höher (Zwischenraum) ist a', die 3. Linie ist h', der nächste Zwischenraum c''. Ein Schritt tiefer als g' liegt f' im Zwischenraum, die 1. Linie ist e'."},{"concept":"Abzählen im Bassschlüssel","example":"Die zwei Punkte umschliessen die 4. Linie: dort liegt f. Der Zwischenraum darüber ist g, die 5. Linie a. Darunter: Zwischenraum e, 3. Linie d."},{"concept":"Notenwerte wie eine Pizza","example":"Eine ganze Pizza = 2 halbe = 4 Viertel = 8 Achtel = 16 Sechzehntel. Jeder Schritt halbiert die Stücke – genau wie bei den Notenwerten."},{"concept":"Punktierte Viertel im 6/8-Takt","example":"Eine punktierte Viertel = Viertel + Achtel = 3 Achtel. Damit füllt sie genau eine Dreiergruppe im 6/8-Takt."}],"story":{"title":"Das Notenblatt im Probenraum","setting":"Du sollst in der Schulband ein kurzes Stück mitspielen. Das Notenblatt liegt vor dir – aber du musst zuerst die Zeichen entschlüsseln.","ending":"Du spielst die Stelle fehlerfrei. Notennamen und Notenwerte sind kein Geheimcode mehr, sondern dein Werkzeug für jede Partitur.","scenes":[{"heading":"Die weissen Tasten","narration":["Die Bandleiterin sagt: «Spiel die Stammtöne ab c.» Du drückst die weissen Tasten: c, d, e, f, g, a – und dann?","Du schaust die schwarzen Tasten an. Nur bei e–f und h–c fehlt eine dazwischen. Dort ist der Schritt ein **Halbton**. Alle anderen Nachbarn liegen einen **Ganzton** auseinander, auch f–g oder g–a.","Auf englischen Blättern heisst unser h einfach B. Unser b heisst dort B flat. Die übrigen Stammtöne haben denselben Namen."],"challenge":{"prompt":"Welcher Ton folgt im Deutschen auf a?","options":["b","h","c"],"answer":1,"explain":"Der 7. Stammton heisst im Deutschen h. Das b ist das erniedrigte h, kein Stammton."},"practice":[{"type":"choice","prompt":"Auf einem englischen Notenblatt steht der Tonname B. Welche Taste drückst du?","options":["Die weisse Taste, die im Deutschen h heisst","Die schwarze Taste, die im Deutschen b heisst","Die weisse Taste, die im Deutschen a heisst"],"answer":0,"explain":"Das englische B ist unser h. Unser b heisst auf Englisch B flat."},{"type":"number","prompt":"Du gehst auf dem Klavier von c über d und e nach f. Wie viele Halbtöne sind das zusammen?","kind":"number","exprs":["2+2+1"],"vars":[],"explain":"c–d und d–e sind Ganztöne (je 2 Halbtöne), e–f ist ein Halbton: $2+2+1=5$."}]},{"heading":"Der Violinschlüssel","narration":["Die Melodie steht im Violinschlüssel. Die Schnecke kreist um die **2. Linie** von unten. Dort steht die erste Note.","Von diesem Ton aus zählst du weiter. Nach jeder Linie kommt ein **Zwischenraum**, und jeder Schritt ist ein Stammton. Im Zwischenraum darüber liegt also a'.","Abwärts zählst du genauso, nur rückwärts durch das Alphabet der Stammtöne. Probe: Die 5. Linie erreichst du mit sechs Schritten aufwärts, das ergibt f''."],"challenge":{"prompt":"Welcher Ton ist das?","options":["g'","f","c'"],"answer":0,"explain":"Der Violinschlüssel ist ein g'-Schlüssel: Er legt das g' auf die 2. Linie."},"practice":[{"type":"gap","prompt":"Im Violinschlüssel liegt im Zwischenraum direkt unter der 2. Linie der Ton ___.","answers":["f'","f","f1","f eingestrichen"],"hint":"Die 2. Linie ist g'. Geh einen Stammton zurück.","explain":"Ein Schritt unter g' ist f'. Jeder Schritt zwischen Linie und Zwischenraum ist ein Stammton."},{"type":"number","prompt":"Im Violinschlüssel steht eine Note auf der 4. Linie von unten. Wie viele Stammton-Schritte liegt sie über g'?","kind":"number","exprs":["4"],"vars":[],"explain":"Linie 2 bis Linie 4: a', h', c'', d''. Das sind vier Schritte, der Ton ist d''."}]},{"heading":"Ab in den Bass","narration":["Der Bassist zeigt auf sein System. Die zwei Punkte des Schlüssels umschliessen die 4. Linie – dort liegt f. Seine Note steht eine Linie höher, auf der 5. Linie."],"challenge":{"prompt":"Welchen Ton spielt er?","options":["g","h","a"],"answer":2,"explain":"Von f (4. Linie) geht es zum Zwischenraum g und dann zur 5. Linie: a."},"practice":[{"type":"gap","prompt":"Die zwei Punkte des Bassschlüssels umschliessen die Linie, auf der der Ton ___ liegt.","answers":["f","kleines f","das f"],"hint":"Danach ist der Schlüssel auch benannt.","explain":"Der Bassschlüssel ist ein f-Schlüssel: Zwischen den Punkten liegt das f."},{"type":"choice","prompt":"Im Bassschlüssel steht eine Note im Zwischenraum direkt unter der 4. Linie. Welcher Ton ist es?","options":["g","d","e"],"answer":2,"explain":"Auf der 4. Linie liegt f. Einen Schritt tiefer liegt e. g läge darüber."}]},{"heading":"Zwischen den Systemen","narration":["Unter dem Violinschlüssel steht eine Note auf der ersten Hilfslinie. Der Bassist sagt: «Bei mir steht derselbe Ton auf der ersten Hilfslinie oben.»","Die Striche zeigen die Oktave. Kleines c ohne Strich: kleine Oktave. Ein Strich heisst **eingestrichene Oktave**, und zwei Striche, also c'', heissen zweigestrichen. Grosses C steht für die grosse Oktave."],"challenge":{"prompt":"Welcher Ton liegt an dieser Stelle?","options":["c''","c'","c"],"answer":1,"explain":"Das eingestrichene c' liegt genau zwischen den Systemen: unten im Violin-, oben im Bassschlüssel."},"practice":[]},{"heading":"Warum zwei Schlüssel?","narration":["Warum zwei Schlüssel? Jeder Schlüssel deckt einen anderen **Tonbereich** ab. Der Bassschlüssel reicht bis zur kleinen Oktave, der Violinschlüssel beginnt bei der eingestrichenen. So braucht es **wenige Hilfslinien**."],"challenge":{"prompt":"Eine Cello-Melodie liegt fast ganz in der kleinen Oktave. Welcher Schlüssel passt am besten?","options":["Der Violinschlüssel, denn er liegt höher","Beide passen für diese Oktave gleich gut","Der Bassschlüssel, denn er spart Hilfslinien"],"answer":2,"explain":"Der Bassschlüssel deckt die kleine Oktave ab. Im Violinschlüssel lägen die Noten auf vielen Hilfslinien darunter."},"practice":[]},{"heading":"Doppelt so schnell","narration":["Eine Oktave höher heisst: Die Luft schwingt **doppelt so schnell**. Eine Oktave tiefer schwingt sie halb so schnell. Das gilt für jeden Ton, auch für das a', mit dem das Orchester stimmt."],"challenge":{"prompt":"Ein Ton schwingt 200-mal pro Sekunde, ein anderer 800-mal. Wie viele Oktaven liegen dazwischen?","options":["2 Oktaven","4 Oktaven","3 Oktaven"],"answer":0,"explain":"Mit jeder Oktave verdoppelt sich die Zahl: 200, 400, 800. Das sind zwei Schritte."},"practice":[{"type":"number","prompt":"Das a' schwingt 440-mal pro Sekunde. Wie oft schwingt das a'' pro Sekunde?","kind":"number","exprs":["440*2"],"vars":[],"explain":"Eine Oktave höher heisst doppelt so schnell: $2 \\cdot 440 = 880$."},{"type":"number","prompt":"Das a' schwingt 440-mal pro Sekunde. Wie oft schwingt das kleine a eine Oktave unter a'?","kind":"number","exprs":["440/2"],"vars":[],"explain":"Eine Oktave tiefer schwingt die Luft halb so schnell: $440 : 2 = 220$."}]},{"heading":"Ganze gegen Achtel","narration":["Im Schlagzeugpart steht eine ganze Note. Darüber spielt die Gitarre lauter Achtel. Jeder Notenwert halbiert den vorigen: ganze, halbe, Viertel, Achtel."],"challenge":{"prompt":"Wie viele Achtel passen in eine ganze Note?","options":["4","16","8"],"answer":2,"explain":"Ganze = 2 Halbe = 4 Viertel = 8 Achtel."},"practice":[{"type":"gap","prompt":"Teilt man eine ganze Note in zwei gleich lange Noten, erhält man zwei ___ Noten.","answers":["halbe","halben"],"hint":"Jeder Notenwert teilt den vorigen durch zwei.","explain":"Ganze, Halbe, Viertel, Achtel: Jeder Wert ist halb so lang wie der vorige."},{"type":"number","prompt":"Eine halbe Note und eine Viertelnote werden durch lauter Achtel ersetzt. Wie viele Achtel braucht es?","kind":"number","exprs":["4+2"],"vars":[],"explain":"Halbe = 4 Achtel, Viertel = 2 Achtel, zusammen 6."}]},{"heading":"Kopf, Hals und Fähnchen","narration":["Wie erkennst du die Werte? Ein leerer Kopf ohne Hals ist eine Ganze, mit Hals wird er zur Halben. Ist der Kopf gefüllt, ist es eine Viertel.","Mit einem **Fähnchen** ist es eine Achtel, mit zwei eine Sechzehntel. Eine Viertel dauert so lange wie zwei Achtel oder vier Sechzehntel.","Zu jedem Wert gibt es eine gleich lange **Pause**. Zwei verwechselt man leicht: Die ganze Pause hängt an der zweitobersten Linie. Die halbe Pause liegt auf der Mittellinie."],"challenge":{"prompt":"Du siehst einen gefüllten Kopf mit Hals und drei Fähnchen. Was ist das wohl?","options":["Eine Achtelnote","Eine Viertelnote","Eine Zweiunddreissigstelnote"],"answer":2,"explain":"Jedes weitere Fähnchen halbiert den Wert: Achtel, Sechzehntel, Zweiunddreissigstel.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Eine Pause liegt auf der Mittellinie wie ein kleiner Balken. Es ist eine ___ Pause.","answers":["halbe"],"hint":"Die andere, ähnliche Pause hängt an der zweitobersten Linie.","explain":"Die halbe Pause liegt auf der Linie, die ganze hängt an der zweitobersten."},{"type":"number","prompt":"Eine Halbe soll durch lauter Noten mit gefülltem Kopf, Hals und zwei Fähnchen ersetzt werden. Wie viele braucht es?","kind":"number","exprs":["2*4"],"vars":[],"explain":"Zwei Fähnchen bedeuten Sechzehntel. Eine Viertel hat 4, eine Halbe also 8."}]},{"heading":"Der Punkt","narration":["Am Schluss des 3/4-Takts steht eine Halbe mit Punkt. Der Punkt verlängert die Note um **die Hälfte ihres Werts**.","Das geht mit jeder Note. Eine Viertel hat zwei Achtel, die Hälfte davon ist eine Achtel. Eine **punktierte Viertel** dauert also drei Achtel.","Ein zweiter Punkt gibt noch die Hälfte des ersten Punkts dazu. Eine doppelt punktierte Viertel dauert Viertel + Achtel + Sechzehntel."],"challenge":{"prompt":"Wie lange dauert die punktierte Halbe?","options":["3 Viertel","4 Viertel","2 Viertel"],"answer":0,"explain":"Halbe (2 Viertel) + die Hälfte davon (1 Viertel) = 3 Viertel – ein ganzer 3/4-Takt."},"practice":[{"type":"number","prompt":"Wie viele Sechzehntel dauert eine punktierte Achtel?","kind":"number","exprs":["2+1"],"vars":[],"explain":"Eine Achtel hat 2 Sechzehntel. Der Punkt gibt die Hälfte dazu: $2+1=3$."},{"type":"number","prompt":"Wie viele Sechzehntel dauert eine doppelt punktierte Viertel?","kind":"number","exprs":["4+2+1"],"vars":[],"explain":"Viertel 4 + erster Punkt 2 + zweiter Punkt 1 = 7 Sechzehntel."}]}]},"terms":[{"term":"Stammtöne","definition":"Die 7 Grundtöne c, d, e, f, g, a, h – auf dem Klavier die weissen Tasten."},{"term":"h / b","definition":"Der 7. Stammton heisst im Deutschen h (englisch B). Das deutsche b ist das um einen Halbton erniedrigte h."},{"term":"Oktavbereich","definition":"Abschnitt aus den 7 Stammtönen von c bis h; danach beginnt der nächste Oktavbereich wieder mit c."},{"term":"Eingestrichenes c $c'$","definition":"Das c eine Oktave über dem kleinen c. Der Strich bedeutet: eingestrichene Oktave. Es liegt zwischen Violin- und Bassschlüssel auf der ersten Hilfslinie."},{"term":"Zweigestrichenes c $c''$","definition":"Das c eine Oktave über c'. Zwei Striche = zweigestrichene Oktave."},{"term":"Violinschlüssel (g'-Schlüssel)","definition":"Schlüssel, der das g' auf die 2. Linie von unten legt; seine Form stammt vom Buchstaben G."},{"term":"Bassschlüssel (f-Schlüssel)","definition":"Schlüssel, der das f der kleinen Oktave auf die 4. Linie legt – zwischen die beiden Punkte."},{"term":"Hilfslinie","definition":"Kurze Zusatzlinie für Töne über oder unter den 5 Linien des Notensystems."},{"term":"Notenwert","definition":"Die Dauer einer Note. Jeder Wert ist halb so lang wie der nächstgrössere (Verhältnis 1:2)."},{"term":"Punktierung","definition":"Ein Punkt hinter der Note verlängert sie um die Hälfte ihres Werts."}],"facts":[{"statement":"Die Stammtöne sind auf dem Klavier die weissen Tasten.","isTrue":true,"explain":"c, d, e, f, g, a, h liegen auf den weissen Tasten."},{"statement":"Der 7. Stammton heisst im Deutschen b.","isTrue":false,"explain":"Er heisst h. Das b ist das erniedrigte h."},{"statement":"Zwischen e und f liegt ein Halbtonschritt.","isTrue":true,"explain":"Halbtöne zwischen Stammtönen gibt es nur bei e–f und h–c."},{"statement":"Zwischen g und a liegt ein Halbtonschritt.","isTrue":false,"explain":"g–a ist ein Ganzton. Halbtöne liegen nur bei e–f und h–c."},{"statement":"Der Violinschlüssel legt das g' auf die 2. Linie von unten.","isTrue":true,"explain":"Darum heisst er g'-Schlüssel."},{"statement":"Der Bassschlüssel legt das f auf die 2. Linie von unten.","isTrue":false,"explain":"Das f liegt auf der 4. Linie, zwischen den beiden Punkten."},{"statement":"Das c' steht im Bassschlüssel auf der ersten Hilfslinie oben.","isTrue":true,"explain":"Im Violinschlüssel steht es auf der ersten Hilfslinie unten."},{"statement":"Eine halbe Note dauert so lange wie vier Achtel.","isTrue":true,"explain":"Halbe = 2 Viertel = 4 Achtel."},{"statement":"Eine Sechzehntelnote dauert doppelt so lange wie eine Achtelnote.","isTrue":false,"explain":"Umgekehrt: Die Achtel dauert doppelt so lange wie die Sechzehntel."},{"statement":"Eine punktierte Viertel dauert so lange wie drei Achtel.","isTrue":true,"explain":"Viertel (2 Achtel) + Hälfte (1 Achtel) = 3 Achtel."},{"statement":"Die ganze Pause liegt auf der mittleren Linie.","isTrue":false,"explain":"Die ganze Pause hängt an der zweitobersten Linie. Auf der Mittellinie liegt die halbe Pause."}],"quiz":[{"question":"Welche Reihe zeigt die deutschen Stammtöne richtig?","options":["c d e f g a b","c d e f g a h","a b c d e f g","c d e f g h a"],"answer":1,"explain":"Im Deutschen heisst der 7. Ton h: c d e f g a h."},{"question":"Welchen Ton legt der Violinschlüssel fest?","options":["f auf der 4. Linie","c' auf der 3. Linie","g' auf der 2. Linie","e' auf der 1. Linie"],"answer":2,"explain":"Der Violinschlüssel ist ein g'-Schlüssel: g' auf der 2. Linie von unten."},{"question":"Welcher Ton steht im Bassschlüssel zwischen den beiden Punkten?","options":["f auf der 4. Linie","g auf der 4. Linie","f auf der 3. Linie","c auf der 5. Linie"],"answer":0,"explain":"Die Punkte umschliessen die 4. Linie, dort liegt das f."},{"question":"Was bedeutet der Strich in c'?","options":["Das c ist um einen Halbton erhöht","Das c ist punktiert","Das c liegt in der grossen Oktave","Das c liegt in der eingestrichenen Oktave"],"answer":3,"explain":"Ein Strich = eingestrichene Oktave, eine Oktave über dem kleinen c."},{"question":"Wie viele Sechzehntel dauern so lange wie eine Viertelnote?","options":["2 Sechzehntel","4 Sechzehntel","8 Sechzehntel","16 Sechzehntel"],"answer":1,"explain":"Viertel = 2 Achtel = 4 Sechzehntel."},{"question":"Wie lange dauert eine punktierte halbe Note?","options":["2 Viertel","4 Viertel","3 Viertel","5 Viertel"],"answer":2,"explain":"Halbe = 2 Viertel, dazu die Hälfte = 1 Viertel, zusammen 3 Viertel."},{"question":"Wie sieht eine halbe Note aus?","options":["Leerer Kopf mit Hals","Leerer Kopf ohne Hals","Gefüllter Kopf mit Hals","Gefüllter Kopf mit Fähnchen"],"answer":0,"explain":"Ohne Hals wäre es eine ganze Note, gefüllt mit Hals eine Viertel, mit Fähnchen eine Achtel."}],"cloze":[{"sentence":"Die Stammtöne heissen c – d – e – f – g – a – ___.","answer":"h","hint":"Nicht b!"},{"sentence":"Im Bassschlüssel liegt das f auf der ___. Linie von unten.","answer":"4","hint":"Zwischen den zwei Punkten"},{"sentence":"Das zweigestrichene c schreibt man ___.","answer":"c''","hint":"Zwei Striche"},{"sentence":"Eine ganze Note dauert so lange wie ___ Viertelnoten.","answer":"4","hint":"Zweimal halbieren"},{"sentence":"Ein Punkt verlängert eine Note um die ___ ihres Werts.","answer":"Hälfte","hint":"Ein Bruch"},{"sentence":"Halbtonschritte zwischen Stammtönen liegen bei e–f und ___.","answer":"h–c","hint":"Am Ende der Oktave"}],"sequences":[{"prompt":"Ordne die Notenwerte von lang nach kurz.","items":["Ganze Note","Halbe Note","Viertelnote","Achtelnote","Sechzehntelnote"]},{"prompt":"Ordne die Töne von tief nach hoch.","items":["C","c","c'","c''"]}],"exam":[{"question":"Im Violinschlüssel steht eine Note auf der 3. Linie von unten. Welcher Ton ist es?","options":["a'","c''","h'","g'"],"answer":2,"explain":"2. Linie g', Zwischenraum a', 3. Linie h'."},{"question":"Im Violinschlüssel steht eine Note auf der 1. Linie von unten. Welcher Ton ist es?","options":["e'","f'","d'","c'"],"answer":0,"explain":"Von g' (2. Linie) abwärts: Zwischenraum f', 1. Linie e'."},{"question":"Im Bassschlüssel steht eine Note auf der 3. Linie von unten. Welcher Ton ist es?","options":["e","a","c","d"],"answer":3,"explain":"Von f (4. Linie) abwärts: Zwischenraum e, 3. Linie d."},{"question":"Warum braucht man für sehr tiefe Basstöne und hohe Melodietöne zwei Schlüssel?","options":["Weil Bassinstrumente nur Stammtöne spielen","Weil der Violinschlüssel keine Hilfslinien erlaubt","Weil jeder Schlüssel einen anderen Tonbereich abdeckt","Weil der Bassschlüssel andere Notenwerte nutzt"],"answer":2,"explain":"Der Bassschlüssel deckt den Bereich bis zur kleinen Oktave ab, der Violinschlüssel den Bereich ab der eingestrichenen Oktave."},{"question":"Ein 3/4-Takt soll mit einer einzigen Note gefüllt werden. Welche passt?","options":["Eine halbe Note","Eine ganze Note","Eine punktierte Viertel","Eine punktierte Halbe"],"answer":3,"explain":"Punktierte Halbe = 2 + 1 = 3 Viertel."},{"question":"Im 6/8-Takt füllt eine Note genau eine Dreiergruppe aus Achteln. Welche?","options":["Eine punktierte Viertel","Eine punktierte Halbe","Eine halbe Note","Eine Viertelnote"],"answer":0,"explain":"Punktierte Viertel = 2 Achtel + 1 Achtel = 3 Achtel."},{"question":"Eine doppelt punktierte Halbe dauert wie lange?","options":["Halbe + Halbe + Viertel","Halbe + Viertel","Halbe + Viertel + Achtel","Halbe + Achtel + Sechzehntel"],"answer":2,"explain":"Der erste Punkt fügt die Hälfte (Viertel) hinzu, der zweite die Hälfte davon (Achtel)."},{"question":"Eine Note hat einen gefüllten Kopf, einen Hals und zwei Fähnchen. Was ist das?","options":["Eine Achtelnote","Eine Viertelnote","Eine Sechzehntelnote","Eine halbe Note"],"answer":2,"explain":"Viertel = gefüllter Kopf mit Hals; jede weitere Halbierung bringt ein Fähnchen: Achtel 1, Sechzehntel 2."},{"question":"Ein Pausenzeichen hängt an der zweitobersten Notenlinie. Wie lange dauert diese Pause?","options":["Eine Viertel","Eine Halbe","Eine Achtel","Eine Ganze"],"answer":3,"explain":"Die ganze Pause hängt an der zweitobersten Linie; die halbe Pause liegt auf der Mittellinie."},{"question":"Ein deutsches Notenblatt schreibt «b». Welcher Ton ist gemeint?","options":["Das h um einen Halbton erhöht","Das h um einen Halbton erniedrigt","Der 7. Stammton ohne Vorzeichen","Das a um einen Halbton erniedrigt"],"answer":1,"explain":"Beim Erniedrigen wird aus h das b. Der Stammton selbst heisst h."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Noten und Partitur lesen",
+  "emoji": "🎼",
+  "summary": "Notennamen, Schlüssel, Vorzeichen und Notenwerte lesen, eine Partitur verstehen und das Gehörte mit den Noten verbinden.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Notation (Musik)",
+    "url": "https://de.wikipedia.org/wiki/Notation_(Musik)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Notenschlüssel",
+    "url": "https://de.wikipedia.org/wiki/Notenschlüssel"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Vorzeichen (Musik)",
+    "url": "https://de.wikipedia.org/wiki/Vorzeichen_(Musik)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Takt (Musik)",
+    "url": "https://de.wikipedia.org/wiki/Takt_(Musik)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Partitur",
+    "url": "https://de.wikipedia.org/wiki/Partitur"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Noten und Partitur lesen",
+   "blocks": [
+    {
+     "title": "Linien, Notennamen und Schlüssel",
+     "lernziele": [
+      "musik-06"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Notation (Musik), CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Notenschlüssel, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Noten stehen auf einem **Notensystem** aus fünf Linien. Gezählt werden die Linien von unten nach oben. Eine Note liegt auf einer Linie oder in einem Zwischenraum. Je höher sie steht, desto höher klingt sie.",
+      "Die Töne heissen der Reihe nach **C, D, E, F, G, A, H**. Dann beginnt es wieder mit C. Der Abstand von einem C zum nächsten heisst **Oktave**. Von einer Linie in den nächsten Zwischenraum gehst du genau einen Buchstaben weiter.",
+      "Welcher Ton auf welcher Linie liegt, sagt der **Notenschlüssel** am Anfang. Der Violinschlüssel legt das g′ auf die 2. Linie. Der Bassschlüssel legt das kleine f auf die 4. Linie.",
+      "Striche zeigen die Oktave: **c′** (gesprochen «c eins») ist das C in der Mitte des Klaviers. Von dort bis h′ haben alle Töne einen Strich. Dann folgt c″ mit zwei Strichen. Unter c′ liegt die **kleine** Oktave ohne Strich, zum Beispiel f.",
+      "Zu hohe oder zu tiefe Noten bekommen kurze **Hilfslinien**. Das c′ in der Mitte liegt im Violinschlüssel auf der ersten Hilfslinie unten, im Bassschlüssel auf der ersten Hilfslinie oben."
+     ],
+     "intro": {
+      "hook": "Fünf Linien und sieben Buchstaben: Mehr brauchst du für den Anfang nicht.",
+      "why": "",
+      "goals": [
+       "Du benennst Noten im Violin- und im Bassschlüssel."
+      ]
+     },
+     "keyPoints": [
+      "Notennamen: C, D, E, F, G, A, H, dann wieder C.",
+      "Violinschlüssel: 2. Linie ist g′. Bassschlüssel: 4. Linie ist f.",
+      "Von Linie zu Zwischenraum: ein Buchstabe. Von Linie zu Linie: zwei Buchstaben."
+     ],
+     "examples": [
+      {
+       "concept": "Abzählen im Violinschlüssel",
+       "example": "2. Linie g′, darüber im Zwischenraum a′, auf der 3. Linie h′"
+      }
+     ],
+     "story": {
+      "title": "Linien, Notennamen und Schlüssel",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Abzählen im Violinschlüssel",
+        "narration": [
+         "Der **Violinschlüssel** heisst auch G-Schlüssel. Seine Schnecke umkreist die 2. Linie: Dort liegt g′. Hohe Stimmen, Violine, Flöte und die rechte Hand am Klavier lesen ihn.",
+         "Von g′ aus zählst du weiter. Aufwärts kommen a′, h′, c″. Abwärts kommen f′, e′, d′. Auf den fünf Linien liegen also E, G, H, D, F."
+        ],
+        "challenge": {
+         "prompt": "Welcher Ton liegt im Violinschlüssel im Zwischenraum direkt über der 2. Linie?",
+         "options": [
+          "H",
+          "F",
+          "A"
+         ],
+         "answer": 2,
+         "explain": "Auf der 2. Linie liegt G. Der nächste Buchstabe nach G ist A."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welcher Ton liegt im Violinschlüssel auf der obersten Linie?",
+          "options": [
+           "F",
+           "E",
+           "G"
+          ],
+          "answer": 0,
+          "explain": "Die Linien heissen von unten E, G, H, D, F."
+         },
+         {
+          "type": "gap",
+          "prompt": "Nach dem Ton G kommt aufwärts der Ton A, und danach kommt der Ton ___.",
+          "answers": [
+           "H"
+          ],
+          "hint": "Im Deutschen heisst er nicht B.",
+          "explain": ""
+         }
+        ]
+       },
+       {
+        "heading": "Der Bassschlüssel",
+        "narration": [
+         "Der **Bassschlüssel** heisst auch F-Schlüssel. Seine zwei Punkte rahmen die 4. Linie ein: Dort liegt f. Tiefe Stimmen, Cello, Fagott und die linke Hand am Klavier lesen ihn.",
+         "Auf den fünf Linien liegen hier G, H, D, F, A. Dieselbe Stelle im System heisst also anders als im Violinschlüssel."
+        ],
+        "challenge": {
+         "prompt": "Welcher Ton liegt im Bassschlüssel im Zwischenraum direkt über der 4. Linie?",
+         "options": [
+          "A",
+          "G",
+          "E"
+         ],
+         "answer": 1,
+         "explain": "Auf der 4. Linie liegt F. Darüber folgt G."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Wo liegt das c′ im Bassschlüssel?",
+          "options": [
+           "Auf der ersten Hilfslinie unten",
+           "Auf der ersten Hilfslinie oben",
+           "Auf der dritten Linie"
+          ],
+          "answer": 1,
+          "explain": "Im Bassschlüssel liegt c′ knapp über dem System, im Violinschlüssel knapp darunter."
+         },
+         {
+          "type": "choice",
+          "prompt": "Welcher Ton liegt im Bassschlüssel auf der untersten Linie?",
+          "options": [
+           "G",
+           "E",
+           "A"
+          ],
+          "answer": 0,
+          "explain": "Die Linien heissen von unten G, H, D, F, A."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Notensystem",
+       "definition": "die fünf Linien, auf denen die Noten stehen"
+      },
+      {
+       "term": "Notenschlüssel",
+       "definition": "Zeichen am Anfang, das einen Ton auf einer Linie festlegt"
+      },
+      {
+       "term": "Hilfslinie",
+       "definition": "kurze Linie für Noten, die über oder unter den fünf Linien liegen"
+      },
+      {
+       "term": "Oktave",
+       "definition": "Abstand von einem Ton zum nächsten Ton mit gleichem Namen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Der Violinschlüssel legt das g′ auf die 2. Linie von unten.",
+       "isTrue": true,
+       "explain": "Darum heisst er auch G-Schlüssel."
+      },
+      {
+       "statement": "Die linke Hand am Klavier liest meistens den Bassschlüssel.",
+       "isTrue": true,
+       "explain": "Sie spielt die tiefen Töne."
+      },
+      {
+       "statement": "Die Linien im Notensystem zählt man von oben nach unten.",
+       "isTrue": false,
+       "explain": "Man zählt von unten nach oben."
+      },
+      {
+       "statement": "Von einer Linie zur nächsten Linie geht es um einen Buchstaben weiter.",
+       "isTrue": false,
+       "explain": "Es sind zwei. Dazwischen liegt noch der Ton im Zwischenraum."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Woran erkennst du, auf welcher Linie im Bassschlüssel das f liegt?",
+       "options": [
+        "Sie ist immer die mittlere",
+        "Zwei Punkte rahmen sie ein",
+        "Sie ist dicker gezeichnet"
+       ],
+       "answer": 1,
+       "explain": "Die zwei Punkte stehen über und unter der 4. Linie."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Der Abstand von einem C zum nächsthöheren C heisst ___.",
+       "answer": "Oktave",
+       "hint": "Das Wort kommt von der Zahl acht."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Eine Note steht im Violinschlüssel auf der 3. Linie. Wie heisst sie?",
+       "options": [
+        "A",
+        "H",
+        "D"
+       ],
+       "answer": 1,
+       "explain": "G liegt auf der 2. Linie. Bis zur 3. Linie sind es zwei Buchstaben: A, H."
+      },
+      {
+       "question": "Eine Note steht im Bassschlüssel auf der 3. Linie. Wie heisst sie?",
+       "options": [
+        "D",
+        "H",
+        "E"
+       ],
+       "answer": 0,
+       "explain": "F liegt auf der 4. Linie. Zwei Buchstaben abwärts folgt D."
+      },
+      {
+       "question": "Wozu dienen Hilfslinien?",
+       "options": [
+        "Für Noten, die besonders lang sind",
+        "Für Noten, die zusammen erklingen",
+        "Für Noten ausserhalb der fünf Linien"
+       ],
+       "answer": 2,
+       "explain": "Sie verlängern das System nach oben oder unten."
+      },
+      {
+       "question": "Welche Reihenfolge der Töne stimmt aufwärts?",
+       "options": [
+        "F, G, H, A, C",
+        "F, G, A, H, C",
+        "A, H, C, E, D"
+       ],
+       "answer": 1,
+       "explain": "Die Reihe lautet C, D, E, F, G, A, H und beginnt dann wieder mit C."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Halbtöne und Vorzeichen",
+     "lernziele": [
+      "musik-06"
+     ],
+     "sources": [
+      {
+       "source": 3,
+       "location": "Wikipedia – Vorzeichen (Musik), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Der kleinste Schritt auf dem Klavier führt von einer Taste zur allernächsten, egal ob weiss oder schwarz. Er heisst **Halbton**. Zwei Halbtöne sind ein **Ganzton**.",
+      "Zwischen den meisten weissen Tasten liegt eine schwarze. Dort ist der Schritt ein Ganzton. Nur zwischen **E und F** und zwischen **H und C** fehlt sie. Dort ist es ein Halbton.",
+      "Ein **Kreuz** (♯) vor einer Note erhöht sie um einen Halbton. Der Name bekommt die Endung -is: Aus F wird Fis. Ein **b** (♭) erniedrigt sie um einen Halbton. Die Endung ist -es oder -s: Aus D wird Des, aus E wird Es, aus A wird As. Ausnahme: Aus H wird B.",
+      "Steht das Zeichen direkt vor einer Note, gilt es bis zum nächsten Taktstrich. Ein **Auflösungszeichen** (♮) hebt es auf. Stehen Zeichen am Anfang der Zeile hinter dem Schlüssel, gelten sie für das ganze Stück und für alle Oktaven."
+     ],
+     "intro": {
+      "hook": "Zwischen F und G liegt auf dem Klavier noch eine schwarze Taste. Auch sie braucht einen Namen.",
+      "why": "",
+      "goals": [
+       "Du erklärst Halbton und Ganzton und liest Kreuz, b und Auflösungszeichen."
+      ]
+     },
+     "keyPoints": [
+      "Halbton = nächste Taste. Ganzton = zwei Halbtöne.",
+      "Halbtöne ohne schwarze Taste: E–F und H–C.",
+      "Kreuz: einen Halbton höher, Endung -is. b: einen Halbton tiefer, Endung -es oder -s.",
+      "Aus H mit b wird B."
+     ],
+     "examples": [
+      {
+       "concept": "Zwei Namen für eine Taste",
+       "example": "Die schwarze Taste zwischen F und G heisst Fis (von F aus) oder Ges (von G aus)."
+      }
+     ],
+     "story": {
+      "title": "Halbtöne und Vorzeichen",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Halbton und Ganzton",
+        "narration": [
+         "Von C nach D gehst du über die schwarze Taste dazwischen: zwei kleine Schritte, also ein **Ganzton**.",
+         "Von E nach F liegt keine schwarze Taste dazwischen. Das ist nur ein **Halbton**. Eine ganze Oktave hat zwölf Halbtöne."
+        ],
+        "challenge": {
+         "prompt": "Welcher Schritt ist ein Halbton?",
+         "options": [
+          "C–D",
+          "F–G",
+          "H–C"
+         ],
+         "answer": 2,
+         "explain": "Zwischen H und C liegt keine schwarze Taste."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Wie viele Halbtöne sind es von C hinauf bis E?",
+          "kind": "number",
+          "exprs": [
+           "4"
+          ],
+          "vars": [],
+          "explain": "C–Cis–D–Dis–E: vier Schritte."
+         },
+         {
+          "type": "number",
+          "prompt": "Wie viele Halbtöne sind es von E hinauf bis G?",
+          "kind": "number",
+          "exprs": [
+           "3"
+          ],
+          "vars": [],
+          "explain": "E–F–Fis–G: drei Schritte."
+         }
+        ]
+       },
+       {
+        "heading": "Kreuz, b und Auflösung",
+        "narration": [
+         "Ein **Kreuz** schiebt den Ton eine Taste nach rechts: G wird zu Gis. Ein **b** schiebt ihn eine Taste nach links: G wird zu Ges.",
+         "Ein Zeichen vor der Note gilt auch für spätere gleiche Noten im selben Takt. Mit dem Taktstrich endet seine Wirkung."
+        ],
+        "challenge": {
+         "prompt": "Wie heisst der Ton A mit einem b davor?",
+         "options": [
+          "Ais",
+          "As",
+          "B"
+         ],
+         "answer": 1,
+         "explain": "Ein b erniedrigt: A wird zu As. B ist das erniedrigte H."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Vor dem ersten F eines Taktes steht ein Kreuz. Später im selben Takt kommt noch ein F auf gleicher Höhe ohne Zeichen. Was spielst du beim zweiten?",
+          "options": [
+           "F",
+           "Fis",
+           "Gis"
+          ],
+          "answer": 1,
+          "explain": "Das Kreuz gilt bis zum nächsten Taktstrich weiter."
+         },
+         {
+          "type": "gap",
+          "prompt": "Das H mit einem b davor heisst im Deutschen ___.",
+          "answers": [
+           "B"
+          ],
+          "hint": "nur ein Buchstabe",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Halbton",
+       "definition": "kleinster Schritt, von einer Taste zur allernächsten"
+      },
+      {
+       "term": "Ganzton",
+       "definition": "Schritt aus zwei Halbtönen, zum Beispiel C–D"
+      },
+      {
+       "term": "Kreuz",
+       "definition": "Zeichen ♯, erhöht einen Ton um einen Halbton"
+      },
+      {
+       "term": "Auflösungszeichen",
+       "definition": "Zeichen ♮, hebt ein Kreuz oder b wieder auf"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Fis und Ges liegen auf derselben Klaviertaste.",
+       "isTrue": true,
+       "explain": "Von F einen Halbton hinauf oder von G einen Halbton hinunter."
+      },
+      {
+       "statement": "Ein Kreuz am Zeilenanfang gilt für alle Oktaven dieses Tons.",
+       "isTrue": true,
+       "explain": "Es steht für das ganze Stück, bis neue Vorzeichen kommen."
+      },
+      {
+       "statement": "Zwischen E und F liegt ein Ganzton.",
+       "isTrue": false,
+       "explain": "E–F ist ein Halbton, es gibt dort keine schwarze Taste."
+      },
+      {
+       "statement": "Ein Kreuz vor einer Note gilt immer bis zum Ende des Stücks.",
+       "isTrue": false,
+       "explain": "Direkt vor der Note gilt es nur bis zum nächsten Taktstrich."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welches Zeichen hebt ein Kreuz im gleichen Takt wieder auf?",
+       "options": [
+        "Das Auflösungszeichen",
+        "Ein zweites Kreuz",
+        "Der Notenschlüssel"
+       ],
+       "answer": 0,
+       "explain": "Danach gilt wieder der Ton ohne Veränderung."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Zwei Halbtöne ergeben zusammen einen ___.",
+       "answer": "Ganzton",
+       "hint": "Gegenstück zum Halbton"
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Wie heisst das D mit einem Kreuz davor?",
+       "options": [
+        "Dis",
+        "Des",
+        "Es"
+       ],
+       "answer": 0,
+       "explain": "Das Kreuz bringt die Endung -is. Auf dem Klavier ist Dis dieselbe Taste wie Es, in den Noten heisst es aber Dis."
+      },
+      {
+       "question": "Wie viele Halbtöne hat ein Ganzton?",
+       "options": [
+        "Einen",
+        "Vier",
+        "Zwei"
+       ],
+       "answer": 2,
+       "explain": "Zum Beispiel C–Cis–D."
+      },
+      {
+       "question": "Zwischen welchen Tönen liegt auf dem Klavier keine schwarze Taste?",
+       "options": [
+        "G und A",
+        "E und F",
+        "D und E"
+       ],
+       "answer": 1,
+       "explain": "E–F und H–C sind die zwei Halbtöne zwischen weissen Tasten."
+      },
+      {
+       "question": "Wo stehen Vorzeichen, die für das ganze Stück gelten?",
+       "options": [
+        "Gleich hinter dem Notenschlüssel",
+        "Am Ende der letzten Zeile",
+        "Über dem ersten Taktstrich"
+       ],
+       "answer": 0,
+       "explain": "Sie stehen zwischen Schlüssel und Taktangabe."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Notenwerte und Takt",
+     "lernziele": [
+      "musik-06"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Notation (Musik), CC BY-SA 4.0"
+      },
+      {
+       "source": 4,
+       "location": "Wikipedia – Takt (Musik), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Die Form einer Note zeigt, wie lange sie dauert. Jede Stufe ist halb so lang wie die vorige: **Ganze, Halbe, Viertel, Achtel, Sechzehntel**. Eine Ganze dauert also so lang wie vier Viertel.",
+      "Ein **Punkt** hinter der Note verlängert sie um die Hälfte ihres Werts. Eine punktierte Halbe dauert so lang wie drei Viertel. Für Stille gibt es **Pausen** mit denselben Werten.",
+      "Senkrechte **Taktstriche** teilen das Stück in Takte. Die Taktangabe am Anfang hat zwei Zahlen. Die obere sagt, wie viele Schläge ein Takt hat. Die untere sagt, welcher Notenwert einen Schlag dauert. 3/4 heisst: drei Schläge, jeder eine Viertel lang.",
+      "Der erste Schlag im Takt ist meistens betont. Beginnt ein Stück mit einem unvollständigen Takt davor, heisst das **Auftakt**."
+     ],
+     "intro": {
+      "hook": "Die Höhe einer Note siehst du am Platz, die Länge an der Form.",
+      "why": "",
+      "goals": [
+       "Du liest Notenwerte, punktierte Noten und eine Taktangabe."
+      ]
+     },
+     "keyPoints": [
+      "Ganze = 2 Halbe = 4 Viertel = 8 Achtel = 16 Sechzehntel.",
+      "Punkt: plus die Hälfte des Werts.",
+      "Taktangabe: oben die Anzahl Schläge, unten der Notenwert eines Schlags."
+     ],
+     "examples": [
+      {
+       "concept": "Takt füllen",
+       "example": "Ein 3/4-Takt ist voll mit einer Halben und einer Viertel, denn 2 + 1 = 3 Viertel."
+      }
+     ],
+     "story": {
+      "title": "Notenwerte und Takt",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Notenwerte",
+        "narration": [
+         "Ganze: leerer Kopf ohne Hals. Halbe: leerer Kopf mit Hals. Viertel: voller Kopf mit Hals. **Achtel** haben zusätzlich ein Fähnchen, Sechzehntel zwei. Mehrere Achtel verbindet man oft mit einem Balken.",
+         "Der **Punkt** rechnet immer mit der Note davor: Punktierte Viertel = Viertel + Achtel = drei Achtel."
+        ],
+        "challenge": {
+         "prompt": "Wie viele Achtel dauern so lang wie eine Halbe?",
+         "options": [
+          "Vier",
+          "Zwei",
+          "Acht"
+         ],
+         "answer": 0,
+         "explain": "Eine Halbe sind zwei Viertel, jede Viertel sind zwei Achtel."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Wie viele Viertel dauert eine punktierte Halbe?",
+          "kind": "number",
+          "exprs": [
+           "3"
+          ],
+          "vars": [],
+          "explain": "Die Halbe hat zwei Viertel, der Punkt gibt die Hälfte dazu, also eine Viertel."
+         },
+         {
+          "type": "number",
+          "prompt": "Wie viele Sechzehntel dauern so lang wie eine Viertel?",
+          "kind": "number",
+          "exprs": [
+           "4"
+          ],
+          "vars": [],
+          "explain": "Viertel = 2 Achtel = 4 Sechzehntel."
+         }
+        ]
+       },
+       {
+        "heading": "Die Taktangabe lesen",
+        "narration": [
+         "Die Taktangabe sieht aus wie ein Bruch ohne Strich. Bei **4/4** zählst du vier Viertel pro Takt, bei **3/8** drei Achtel.",
+         "Beim **Auftakt** kommt zuerst ein kurzer, meist unbetonter Anlauf. «Das **Wan**dern ist des Müllers Lust»: Betont ist «Wan», das Wort «Das» steht davor."
+        ],
+        "challenge": {
+         "prompt": "Ein Lied steht im 3/4-Takt. Was passt genau in einen Takt?",
+         "options": [
+          "Eine Halbe und zwei Viertel",
+          "Eine Halbe und eine Viertel",
+          "Zwei Halbe"
+         ],
+         "answer": 1,
+         "explain": "Es müssen zusammen drei Viertel sein: 2 + 1."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was bedeutet die 8 in der Taktangabe 6/8?",
+          "options": [
+           "Der Takt hat acht Schläge",
+           "Gezählt wird in Achteln",
+           "Das Stück hat acht Takte"
+          ],
+          "answer": 1,
+          "explain": "Die untere Zahl nennt den Notenwert, die obere die Anzahl."
+         },
+         {
+          "type": "gap",
+          "prompt": "Ein unvollständiger Takt vor der ersten Betonung heisst ___.",
+          "answers": [
+           "Auftakt"
+          ],
+          "hint": "Auf + …",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Notenwert",
+       "definition": "Dauer einer Note im Verhältnis zu den anderen"
+      },
+      {
+       "term": "Punktierte Note",
+       "definition": "Note mit Punkt, um die Hälfte länger"
+      },
+      {
+       "term": "Auftakt",
+       "definition": "unvollständiger Takt vor dem ersten betonten Schlag"
+      },
+      {
+       "term": "Taktstrich",
+       "definition": "senkrechter Strich, der zwei Takte trennt"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Eine Ganze dauert so lang wie acht Achtel.",
+       "isTrue": true,
+       "explain": "4 Viertel mit je 2 Achteln."
+      },
+      {
+       "statement": "Im 2/4-Takt passen vier Achtel in einen Takt.",
+       "isTrue": true,
+       "explain": "Zwei Viertel sind vier Achtel."
+      },
+      {
+       "statement": "Ein Punkt verdoppelt den Notenwert.",
+       "isTrue": false,
+       "explain": "Er verlängert um die Hälfte."
+      },
+      {
+       "statement": "Die untere Zahl der Taktangabe sagt, wie viele Schläge der Takt hat.",
+       "isTrue": false,
+       "explain": "Das sagt die obere Zahl."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Note hat einen leeren Kopf und einen Hals?",
+       "options": [
+        "Halbe",
+        "Ganze",
+        "Viertel"
+       ],
+       "answer": 0,
+       "explain": "Die Ganze hat keinen Hals, die Viertel einen vollen Kopf."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Eine punktierte Viertel dauert so lang wie drei ___.",
+       "answer": "Achtel",
+       "hint": "Viertel = 2 davon, der Punkt bringt 1 dazu."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Notenwerte vom längsten zum kürzesten",
+       "items": [
+        "Ganze",
+        "Halbe",
+        "Viertel",
+        "Achtel"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Wie viele Viertel passen in einen 2/2-Takt?",
+       "options": [
+        "Zwei",
+        "Vier",
+        "Acht"
+       ],
+       "answer": 1,
+       "explain": "Zwei Halbe sind vier Viertel."
+      },
+      {
+       "question": "Ein 4/4-Takt beginnt mit einer punktierten Halben. Was fehlt noch?",
+       "options": [
+        "Eine Halbe",
+        "Eine Achtel",
+        "Eine Viertel"
+       ],
+       "answer": 2,
+       "explain": "Die punktierte Halbe hat drei Viertel. Bis vier fehlt eine."
+      },
+      {
+       "question": "Was ist ein Auftakt?",
+       "options": [
+        "Der lauteste Takt in der Mitte des Stücks",
+        "Ein kurzer Anlauf vor dem ersten vollen Takt",
+        "Die Pause zwischen zwei Teilen eines Stücks"
+       ],
+       "answer": 1,
+       "explain": "Die erste Betonung kommt erst nach dem nächsten Taktstrich."
+      },
+      {
+       "question": "Welche Summe ist gleich lang wie eine Viertel?",
+       "options": [
+        "Zwei Achtel und eine Sechzehntel",
+        "Eine Achtel und zwei Sechzehntel",
+        "Eine Achtel und eine Sechzehntel"
+       ],
+       "answer": 1,
+       "explain": "Zwei Sechzehntel sind eine Achtel. Zusammen sind es zwei Achtel, also eine Viertel."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Die Partitur: alle Stimmen auf einen Blick",
+     "lernziele": [
+      "musik-06"
+     ],
+     "sources": [
+      {
+       "source": 5,
+       "location": "Wikipedia – Partitur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Eine **Partitur** zeigt alle Stimmen eines Stücks untereinander. Die Taktstriche laufen senkrecht durch. Was genau untereinander steht, klingt **gleichzeitig**. Waagrecht liest du den Verlauf einer Stimme.",
+      "Im Orchester stehen die Gruppen meist in dieser Reihenfolge von oben nach unten: **Holzbläser, Blechbläser, Schlaginstrumente, Streicher**. In jeder Gruppe kommt meist zuerst das hohe, dann das tiefe Instrument. Solisten und Chor stehen über den Streichern.",
+      "Im Chor ist die Reihenfolge Sopran, Alt, Tenor, Bass. Beim Streichquartett sind es zwei Violinen, Bratsche und Cello.",
+      "Dazu kommen Angaben zum **Tempo** (Allegro = schnell, Adagio = langsam) und zur **Dynamik**, also zur Lautstärke: p = piano, leise; f = forte, laut; crescendo = lauter werden."
+     ],
+     "intro": {
+      "hook": "Zwanzig Instrumente spielen, und trotzdem findest du dich auf der Seite zurecht.",
+      "why": "",
+      "goals": [
+       "Du liest eine einfache Partitur: wer spielt, was gleichzeitig klingt, wie laut und wie schnell."
+      ]
+     },
+     "keyPoints": [
+      "Untereinander = gleichzeitig. Nebeneinander = nacheinander.",
+      "Orchester von oben: Holz, Blech, Schlagzeug, Streicher.",
+      "Zuerst lesen: Besetzung, Tempo, Takt, Vorzeichen, Dynamik."
+     ],
+     "examples": [
+      {
+       "concept": "Abkürzungen",
+       "example": "Fl = Flöte, Ob = Oboe, Hrn = Horn, Vl = Violine, Vc = Violoncello, Kb = Kontrabass"
+      }
+     ],
+     "story": {
+      "title": "Die Partitur: alle Stimmen auf einen Blick",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Senkrecht und waagrecht lesen",
+        "narration": [
+         "Lege in Gedanken ein Lineal senkrecht auf die Partitur. Alle Noten am Lineal erklingen im **selben Moment**.",
+         "Folgst du einer einzelnen Zeile von links nach rechts, hörst du nur **ein Instrument**. Steht dort eine Pause, schweigt es, während andere weiterspielen."
+        ],
+        "challenge": {
+         "prompt": "In einer Partitur stehen ein Flötenton und ein Hornton genau untereinander. Was heisst das?",
+         "options": [
+          "Die Flöte spielt vor dem Horn",
+          "Sie haben die gleiche Tonhöhe",
+          "Sie beginnen im selben Moment"
+         ],
+         "answer": 2,
+         "explain": "Senkrecht untereinander bedeutet gleichzeitig. Über die Höhe sagt das nichts."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welche Gruppe steht in einer Orchesterpartitur normalerweise ganz unten?",
+          "options": [
+           "Die Holzbläser",
+           "Die Streicher",
+           "Die Schlaginstrumente"
+          ],
+          "answer": 1,
+          "explain": "Von oben: Holz, Blech, Schlagzeug, Streicher."
+         },
+         {
+          "type": "choice",
+          "prompt": "Welche Stimme steht in einer Chorpartitur zuoberst?",
+          "options": [
+           "Sopran",
+           "Tenor",
+           "Alt"
+          ],
+          "answer": 0,
+          "explain": "Die Reihenfolge ist Sopran, Alt, Tenor, Bass, von hoch nach tief."
+         }
+        ]
+       },
+       {
+        "heading": "Die Angaben am Rand",
+        "narration": [
+         "Lies zuerst alles, was vor der ersten Note steht: Instrumente, Tempo, Schlüssel, Vorzeichen, Taktangabe. Erst dann folgt die Melodie.",
+         "**p** heisst leise, **f** heisst laut. Doppelte Buchstaben verstärken: pp sehr leise, ff sehr laut. **Diminuendo** heisst leiser werden. Ritardando heisst langsamer werden."
+        ],
+        "challenge": {
+         "prompt": "Unter der Violinstimme steht «p», zwei Takte später «crescendo», dann «f». Was geschieht?",
+         "options": [
+          "Es beginnt leise und wird bis laut stärker",
+          "Es beginnt langsam und wird bis schnell rascher",
+          "Es beginnt laut und wird bis leise schwächer"
+         ],
+         "answer": 0,
+         "explain": "p und f meinen die Lautstärke, crescendo heisst lauter werden."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Über dem ersten Takt steht «Adagio». Was sagt dir das?",
+          "options": [
+           "Das Stück ist leise",
+           "Das Stück ist traurig",
+           "Das Stück ist langsam"
+          ],
+          "answer": 2,
+          "explain": "Adagio ist eine Tempoangabe."
+         },
+         {
+          "type": "gap",
+          "prompt": "Die Lautstärke in der Musik heisst mit dem Fachwort ___.",
+          "answers": [
+           "Dynamik"
+          ],
+          "hint": "p und f gehören dazu.",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Partitur",
+       "definition": "Notenbild, in dem alle Stimmen eines Stücks untereinander stehen"
+      },
+      {
+       "term": "Dynamik",
+       "definition": "Lautstärke und ihre Veränderung, etwa p, f, crescendo"
+      },
+      {
+       "term": "Tempo",
+       "definition": "Geschwindigkeit der Schläge"
+      },
+      {
+       "term": "Besetzung",
+       "definition": "welche Instrumente und Stimmen mitwirken"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "In einer Partitur laufen die Taktstriche senkrecht durch die Stimmen.",
+       "isTrue": true,
+       "explain": "So sieht man, was im gleichen Takt passiert."
+      },
+      {
+       "statement": "«Hrn» steht in der Partitur für Horn.",
+       "isTrue": true,
+       "explain": "Italienisch heisst es auch «Cor»."
+      },
+      {
+       "statement": "Die Violinen stehen in der Orchesterpartitur zuoberst, weil sie die Melodie spielen.",
+       "isTrue": false,
+       "explain": "Zuoberst stehen die Holzbläser, die Streicher stehen unten."
+      },
+      {
+       "statement": "«ff» bedeutet sehr schnell.",
+       "isTrue": false,
+       "explain": "Es heisst fortissimo, sehr laut."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was liest du vor der ersten Note einer Zeile?",
+       "options": [
+        "Auftakt, Pause, Schlussstrich",
+        "Schlüssel, Vorzeichen, Taktangabe",
+        "Titel, Höhepunkt, Wiederholung"
+       ],
+       "answer": 1,
+       "explain": "In dieser Reihenfolge stehen die Zeichen am Anfang."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Senkrecht untereinander stehende Noten erklingen ___.",
+       "answer": "gleichzeitig",
+       "hint": "Gegenteil von nacheinander"
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "In welcher Reihenfolge stehen die Gruppen in der Orchesterpartitur von oben nach unten?",
+       "options": [
+        "Streicher, Holz, Blech, Schlagzeug",
+        "Blech, Holz, Streicher, Schlagzeug",
+        "Holz, Blech, Schlagzeug, Streicher"
+       ],
+       "answer": 2,
+       "explain": "Diese Ordnung setzte sich etwa ab 1810 durch."
+      },
+      {
+       "question": "Was bedeutet «diminuendo»?",
+       "options": [
+        "Leiser werden",
+        "Langsamer werden",
+        "Lauter werden"
+       ],
+       "answer": 0,
+       "explain": "Langsamer werden heisst ritardando, lauter werden crescendo."
+      },
+      {
+       "question": "Welche vier Stimmen gehören zu einem Streichquartett?",
+       "options": [
+        "Violine, zwei Bratschen, Cello",
+        "Violine, Bratsche, Cello, Bass",
+        "Zwei Violinen, Bratsche, Cello"
+       ],
+       "answer": 2,
+       "explain": "Die Violine ist doppelt besetzt, ein Kontrabass fehlt."
+      },
+      {
+       "question": "Wozu braucht die Dirigentin eine Partitur?",
+       "options": [
+        "Sie sieht darin alle Stimmen zugleich",
+        "Sie sieht darin nur die erste Violine",
+        "Sie liest darin nur das Tempo ab"
+       ],
+       "answer": 0,
+       "explain": "Die einzelnen Musiker haben dagegen meist nur ihre eigene Stimme vor sich."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Hören und Noten verbinden",
+     "lernziele": [
+      "musik-06"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Notation (Musik), CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Partitur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "An der Prüfung hörst du ein Beispiel und siehst vielleicht die Noten dazu. Du musst nicht jede Note mitlesen. Suche zuerst **Orientierungspunkte**: einen Wechsel der Lautstärke, eine Pause, den Einsatz eines neuen Instruments.",
+      "Frage der Reihe nach: Wer spielt? Zählt man zwei oder drei? Steigt oder fällt die **Melodie**? Wird es lauter oder leiser? Sind die Töne kurz oder gebunden?",
+      "Das siehst du auch in den Noten. Steigen die Punkte nach rechts oben, wird die Melodie höher. Viele Balken dicht beieinander bedeuten schnelle Töne. Ein Punkt über oder unter der Note heisst **Staccato**: kurz und getrennt. Ein **Bogen** über verschiedenen Noten heisst Legato: gebunden.",
+      "Ehrlich gesagt: Die Zuordnung lernst du nur mit echten Aufnahmen. Diese App gibt dir die Fragen und die Zeichen. Übe daneben mit Musik und Noten, zuerst mit einem Lied, das du kennst."
+     ],
+     "intro": {
+      "hook": "Du hörst etwas und sollst die passende Stelle finden. Mit fünf Fragen klappt es.",
+      "why": "",
+      "goals": [
+       "Du ordnest beschriebene Höreindrücke den passenden Zeichen in den Noten zu."
+      ]
+     },
+     "keyPoints": [
+      "Orientierungspunkte suchen: Einsatz, Pause, Lautstärke, Wiederholung.",
+      "Notenbild steigt: Melodie steigt. Viele Balken: schnelle Töne.",
+      "Staccato: kurz und getrennt. Legato: gebunden."
+     ],
+     "examples": [
+      {
+       "concept": "Punkt oben, Punkt hinten",
+       "example": "Ein Punkt über der Note macht sie kurz (Staccato). Ein Punkt hinter der Note macht sie länger."
+      }
+     ],
+     "story": {
+      "title": "Hören und Noten verbinden",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Die Melodie im Notenbild wiederfinden",
+        "narration": [
+         "Zeichne die Melodie mit dem Finger in der Luft nach. Gehst du Schritt für Schritt oder springst du? **Schritte** sind Noten auf Nachbarplätzen. **Sprünge** sind grosse Abstände im Notenbild.",
+         "Beispiel «Bruder Jakob»: Die ersten vier Töne sind C, D, E, C. Die Noten steigen zweimal einen Platz und springen dann zurück. Gleich danach kommt dasselbe Bild nochmals, denn die Melodie wird **wiederholt**."
+        ],
+        "challenge": {
+         "prompt": "Du hörst eine Melodie, die rasch und in lauter kleinen Schritten hinaufläuft. Wie sieht das in den Noten aus?",
+         "options": [
+          "Viele Noten mit Balken, die schräg ansteigen",
+          "Wenige leere Notenköpfe auf derselben Linie",
+          "Grosse Sprünge zwischen Noten ohne Balken"
+         ],
+         "answer": 0,
+         "explain": "Balken zeigen kurze Werte, die schräge Linie zeigt das Steigen in Schritten."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Du hörst lange, ruhige Töne auf gleicher Höhe. Welches Notenbild passt?",
+          "options": [
+           "Ganze Noten auf derselben Linie",
+           "Sechzehntel auf derselben Linie",
+           "Ganze Noten, die stark springen"
+          ],
+          "answer": 0,
+          "explain": "Lange Töne sind Ganze oder Halbe. Gleiche Höhe heisst gleicher Platz."
+         }
+        ]
+       },
+       {
+        "heading": "Spielweise und Einsätze",
+        "narration": [
+         "Gestrichene Saiten klingen, solange der Bogen zieht. Gezupfte Töne sind sofort da und gleich wieder weg. In den Noten steht dann **pizz.**, und «arco» heisst wieder mit Bogen.",
+         "Setzt beim Hören ein neues Instrument ein, suchst du in der Partitur die Zeile, in der nach vielen **Pausen** plötzlich Noten stehen."
+        ],
+        "challenge": {
+         "prompt": "Du hörst, dass die Streicher auf einmal nur noch kurz zupfen. Welche Angabe steht an dieser Stelle?",
+         "options": [
+          "pizz.",
+          "arco",
+          "cresc."
+         ],
+         "answer": 0,
+         "explain": "Pizzicato heisst gezupft."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Nach zwanzig Sekunden kommt in der Aufnahme eine Oboe dazu. Wie findest du die Stelle in der Partitur?",
+          "options": [
+           "In der Oboenzeile enden die Pausen",
+           "In der Oboenzeile beginnen Pausen",
+           "In allen Zeilen wechselt der Schlüssel"
+          ],
+          "answer": 0,
+          "explain": "Vorher schweigt die Oboe. Dann stehen dort Noten."
+         },
+         {
+          "type": "gap",
+          "prompt": "Spielt man die Töne kurz und getrennt, heisst das ___.",
+          "answers": [
+           "Staccato",
+           "staccato"
+          ],
+          "hint": "Gegenteil von Legato",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Staccato",
+       "definition": "kurz und getrennt gespielt, Punkt über oder unter der Note"
+      },
+      {
+       "term": "Legato",
+       "definition": "gebunden gespielt, Bogen über mehreren Noten"
+      },
+      {
+       "term": "Pizzicato",
+       "definition": "gezupfte Saiten bei Streichinstrumenten, in den Noten «pizz.»"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Ein Punkt über der Note und ein Punkt hinter der Note bedeuten Verschiedenes.",
+       "isTrue": true,
+       "explain": "Oben heisst kurz, hinten heisst um die Hälfte länger."
+      },
+      {
+       "statement": "Ein Wechsel der Lautstärke hilft, die Stelle in den Noten zu finden.",
+       "isTrue": true,
+       "explain": "p und f stehen ausdrücklich da."
+      },
+      {
+       "statement": "Um mitzulesen, musst du jede einzelne Note verfolgen.",
+       "isTrue": false,
+       "explain": "Orientierungspunkte genügen."
+      },
+      {
+       "statement": "Viele Sechzehntel nebeneinander bedeuten eine langsame, ruhige Stelle.",
+       "isTrue": false,
+       "explain": "Kurze Werte ergeben meist eine bewegte Stelle."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Frage hilft beim ersten Hören am meisten?",
+       "options": [
+        "Welche Instrumente spielen?",
+        "Wie heisst jede einzelne Note?",
+        "Wie viele Seiten hat die Partitur?"
+       ],
+       "answer": 0,
+       "explain": "Die Besetzung verrät, in welchen Zeilen etwas steht."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Steigen die Noten im Bild nach oben, wird der Ton ___.",
+       "answer": "höher",
+       "hint": "nicht lauter"
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Du hörst dieselbe Melodie zuerst laut, dann als leises Echo. Was erwartest du in den Noten?",
+       "options": [
+        "Gleiches Notenbild, zuerst f, dann p",
+        "Gleiches Notenbild, zuerst p, dann f",
+        "Anderes Notenbild, beide Male f"
+       ],
+       "answer": 0,
+       "explain": "Das Echo wiederholt die Töne, nur leiser."
+      },
+      {
+       "question": "Ein Bogen verbindet mehrere verschieden hohe Noten. Wie klingt das?",
+       "options": [
+        "Kurz und deutlich getrennt",
+        "Gebunden, ohne Lücken",
+        "Immer lauter werdend"
+       ],
+       "answer": 1,
+       "explain": "Das ist Legato."
+      },
+      {
+       "question": "Du zählst beim Hören «eins-zwei-drei, eins-zwei-drei». Welche Taktangabe passt?",
+       "options": [
+        "2/4",
+        "3/4",
+        "4/4"
+       ],
+       "answer": 1,
+       "explain": "Nach jeweils drei Schlägen kommt eine Betonung."
+      },
+      {
+       "question": "Du hörst eine Melodie, die von einem tiefen Ton plötzlich zu einem hohen springt. Was siehst du?",
+       "options": [
+        "Zwei Noten mit grossem Abstand in der Höhe",
+        "Zwei Noten auf benachbarten Plätzen",
+        "Zwei Noten mit demselben Platz auf der Linie"
+       ],
+       "answer": 0,
+       "explain": "Ein Sprung ist ein grosser senkrechter Abstand im Notenbild."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

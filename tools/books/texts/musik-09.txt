@@ -1,0 +1,259 @@
+# Intervalle und Dreiklänge | 🎹
+SUM Intervalle nach Grösse benennen, Dur- und Molldreiklänge bauen und wissen, wie man beides nach Gehör übt.
+SRC Wikipedia – Intervall (Musik) | https://de.wikipedia.org/wiki/Intervall_(Musik)
+SRC Wikipedia – Dreiklang | https://de.wikipedia.org/wiki/Dreiklang
+SRC Wikipedia – Akkord | https://de.wikipedia.org/wiki/Akkord
+SRC Wikipedia – Dur | https://de.wikipedia.org/wiki/Dur
+LIC CC BY-SA 4.0
+
+== Intervalle benennen
+FROM 1
+HOOK Jeder Abstand zwischen zwei Tönen hat einen Namen. Zwei Fragen führen dich hin.
+GOAL Du benennst ein Intervall mit Zahl und Grösse, zum Beispiel grosse Terz.
+T Ein **Intervall** ist der Höhenabstand zwischen zwei Tönen. Sie klingen nacheinander oder gleichzeitig.
+T Frage 1: Wie viele **Notennamen**? Zähle beide Töne mit. C–E sind drei Namen (C, D, E), also eine Terz. Die Namen heissen Prime (1), Sekunde (2), Terz (3), Quarte (4), Quinte (5), Sexte (6), Septime (7), Oktave (8).
+T Frage 2: Wie viele **Halbtöne**? Sekunde, Terz, Sexte und Septime gibt es klein und gross. Sekunde: 1 oder 2. Terz: 3 oder 4. Sexte: 8 oder 9. Septime: 10 oder 11. Die Quarte hat 5, die Quinte 7, die Oktave 12 Halbtöne. Diese drei heissen **rein**.
+T Genau zwischen Quarte und Quinte liegt der **Tritonus** mit 6 Halbtönen, zum Beispiel F–H. Er klingt gespannt.
+K Zuerst Notennamen zählen, beide Töne mitgezählt.
+K Dann Halbtöne zählen: kleine Terz 3, grosse Terz 4, Quarte 5, Quinte 7, Oktave 12.
+E D–F und D–Fis :: Beides sind Terzen (D, E, F). D–F hat 3 Halbtöne: klein. D–Fis hat 4: gross.
+D Intervall :: Höhenabstand zwischen zwei Tönen
+D Terz :: Intervall über drei Notennamen, klein (3 Halbtöne) oder gross (4 Halbtöne)
+D Quinte :: Intervall über fünf Notennamen, rein mit 7 Halbtönen
+D Tritonus :: Intervall aus 6 Halbtönen, zum Beispiel F–H
+B Ein Intervall bestimmen :: Welches Intervall ist E–C aufwärts? :: kleine Sexte
+B> Notennamen zählen: sechs Namen, also eine Sexte :: \text{E, F, G, A, H, C}
+B> Halbtöne zählen: E–F 1, F–G 2, G–A 2, A–H 2, H–C 1 :: 1+2+2+2+1=8
+B> Acht Halbtöne sind die kleine Sexte :: 8 \rightarrow \text{klein}
+S Die Zahl finden
+N Zähle nur die **Buchstaben**, Kreuze und b spielen dabei keine Rolle. C–G, C–Gis und Cis–G sind alle eine Art Quinte, denn es sind fünf Namen.
+N In den Noten siehst du es sofort: Zwei Noten auf benachbarten Linien bilden eine Terz.
+Q Welches Intervall ist D–A aufwärts?
++ Quinte
+- Quarte
+- Sexte
+! D, E, F, G, A: fünf Namen.
+P Welches Intervall ist G–C aufwärts?
++ Quarte
+- Quinte
+- Terz
+! G, A, H, C: vier Namen.
+P Jemand nennt C–E eine Sekunde. Was ging schief?
++ Der erste Ton wurde nicht mitgezählt
+- Die schwarzen Tasten wurden mitgezählt
+- Die Halbtöne wurden nicht gezählt
+! C, D, E sind drei Namen, also eine Terz.
+S Klein oder gross
+N Zähle jetzt die **Halbtöne** von Taste zu Taste. A–C: Ais, H, C, also drei. Das ist eine kleine Terz.
+N A–Cis hat vier Halbtöne: eine grosse Terz. Der Name mit **Kreuz** macht den Abstand nach oben grösser.
+Q Welches Intervall ist E–G?
++ Kleine Terz
+- Grosse Terz
+- Quarte
+! Drei Namen, drei Halbtöne: F, Fis, G.
+P# Wie viele Halbtöne hat die reine Quinte? :: 7 ! Zum Beispiel C–G: Cis, D, Dis, E, F, Fis, G.
+P Welches Intervall ist C–A aufwärts?
++ Grosse Sexte
+- Kleine Sexte
+- Grosse Septime
+! Sechs Namen, neun Halbtöne.
+W H–C ist eine kleine Sekunde. :: Zwei Namen, ein Halbton.
+W Die Oktave umfasst zwölf Halbtöne. :: Dann kommt wieder derselbe Notenname.
+F C–F ist eine Quinte. :: C, D, E, F sind vier Namen, also eine Quarte.
+F Eine grosse Terz hat drei Halbtöne. :: Sie hat vier. Drei hat die kleine Terz.
+C Das Intervall aus sechs Halbtönen zwischen Quarte und Quinte heisst ___. :: Tritonus :: drei Ganztöne
+O Ordne vom kleinsten zum grössten Intervall :: grosse Sekunde :: kleine Terz :: Quarte :: Quinte
+Z Welches Intervall hat vier Halbtöne?
++ Grosse Terz
+- Kleine Terz
+- Quarte
+! Zum Beispiel C–E.
+X Welches Intervall ist F–A?
++ Grosse Terz
+- Kleine Terz
+- Quarte
+! F, G, A: drei Namen, vier Halbtöne.
+X Welches Intervall ist A–G aufwärts?
++ Kleine Septime
+- Grosse Septime
+- Grosse Sexte
+! Sieben Namen, zehn Halbtöne. Von G bis zur Oktave A fehlt noch ein Ganzton.
+X Welcher Ton liegt eine reine Quinte über E?
++ H
+- B
+- A
+! E, F, G, A, H: fünf Namen, sieben Halbtöne. E–B hätte nur sechs.
+X Welcher Ton liegt eine kleine Terz über C?
++ Es
+- E
+- D
+! Drei Halbtöne: Cis, D, Es.
+FIG 1.3 1 :: Intervalle als Balken, Länge in Halbtönen. Der gelbe Balken mit dem Fragezeichen ist der Tritonus F–H.
+
+== Dur- und Molldreiklänge
+FROM 2 3
+HOOK Drei Töne übereinander. Der mittlere entscheidet, ob es hell oder dunkel klingt.
+GOAL Du baust und benennst Dur- und Molldreiklänge.
+T Ein **Akkord** ist ein Zusammenklang aus mindestens drei verschiedenen Tönen. Der einfachste ist der **Dreiklang**: zwei Terzen übereinander. Seine Töne heissen Grundton, Terz und Quinte.
+T Beim **Durdreiklang** ist die untere Terz gross (4 Halbtöne) und die obere klein (3). Beispiel C–E–G. Beim **Molldreiklang** ist es umgekehrt: unten klein (3), oben gross (4). Beispiel C–Es–G.
+T Grundton und Quinte sind in Dur und Moll gleich. Nur der **mittlere Ton** ändert sich um einen Halbton.
+T Liegt nicht der Grundton zuunterst, heisst das **Umkehrung**. E–G–C ist immer noch ein C-Dur-Dreiklang. Sortiere die Töne so, dass lauter Terzen entstehen. Dann steht der Grundton unten.
+T Es gibt zwei Sonderfälle: zwei kleine Terzen (vermindert, C–Es–Ges) und zwei grosse (übermässig, C–E–Gis).
+K Dur: 4 + 3 Halbtöne. Moll: 3 + 4 Halbtöne.
+K Rahmen in beiden Fällen: reine Quinte, 7 Halbtöne.
+K Umkehrung: Töne umsortieren, bis Terzen übereinanderliegen.
+E D-Dur und d-Moll :: D–Fis–A ist Dur (4 + 3), D–F–A ist Moll (3 + 4).
+D Akkord :: Zusammenklang aus mindestens drei verschiedenen Tönen
+D Dreiklang :: Akkord aus Grundton, Terz und Quinte
+D Umkehrung :: Akkord, bei dem nicht der Grundton zuunterst liegt
+D verminderter Dreiklang :: Dreiklang aus zwei kleinen Terzen
+B Einen Akkord benennen :: Welcher Dreiklang ist H–G–D? :: G-Dur, erste Umkehrung
+B> Umsortieren, bis Terzen übereinanderliegen :: \text{G–H–D}
+B> Untere Terz zählen: G–H hat 4 Halbtöne :: 4 \rightarrow \text{gross}
+B> Obere Terz zählen: H–D hat 3 Halbtöne :: 3 \rightarrow \text{klein}
+B> Gross unten heisst Dur, Grundton ist G :: \text{G-Dur}
+S Zwei Terzen stapeln
+N Baue a-Moll: Auf A kommt die **kleine Terz** C (3 Halbtöne), darauf die grosse Terz E (4 Halbtöne). Also A–C–E.
+N A-Dur braucht unten die **grosse Terz**: A–Cis–E.
+Q Aus welchen Tönen besteht der F-Dur-Dreiklang?
++ F–A–C
+- F–As–C
+- F–A–Cis
+! F–A hat 4, A–C hat 3 Halbtöne. F–As–C wäre f-Moll.
+P Aus welchen Tönen besteht der g-Moll-Dreiklang?
++ G–B–D
+- G–H–D
+- G–B–Des
+! G–B hat 3, B–D hat 4 Halbtöne.
+P Was ändert sich, wenn aus E-Dur der Dreiklang e-Moll wird?
++ Gis wird zu G
+- H wird zu B
+- E wird zu Es
+! E–Gis–H wird zu E–G–H. Nur die Terz ändert sich.
+S Umkehrungen erkennen
+N Gleiche Töne, andere Reihenfolge: C–E–G, **E**–G–C und **G**–C–E sind alle C-Dur. Der tiefste Ton heisst Basston.
+N Den Namen gibt immer der **Grundton**, nicht der tiefste Ton.
+Q Welcher Dreiklang ist A–D–F?
++ d-Moll
+- a-Moll
+- F-Dur
+! In Terzen sortiert: D–F–A. Unten liegt eine kleine Terz, also Moll.
+P Welcher Dreiklang ist G–C–Es?
++ c-Moll
+- C-Dur
+- Es-Dur
+! Sortiert: C–Es–G.
+G Der Ton, der einem Dreiklang den Namen gibt, heisst ___. :: Grundton :: nicht immer der tiefste Ton
+W D-Dur besteht aus D, Fis und A. :: 4 + 3 Halbtöne.
+W Dur- und Molldreiklang auf demselben Grundton haben dieselbe Quinte. :: Nur die Terz ist verschieden.
+F Ein Molldreiklang hat unten die grosse Terz. :: Unten liegt die kleine, darüber die grosse.
+F E–G–C ist ein e-Moll-Dreiklang. :: Sortiert ergibt sich C–E–G, also C-Dur. e-Moll wäre E–G–H.
+C Ein Dreiklang aus zwei übereinanderliegenden kleinen Terzen heisst ___. :: vermindert :: Gegenstück zu übermässig
+Z Welcher Dreiklang ist ein Molldreiklang?
++ H–D–Fis
+- H–Dis–Fis
+- H–D–F
+! H–D hat 3, D–Fis hat 4 Halbtöne. H–D–F ist vermindert.
+X Aus welchen Tönen besteht Es-Dur?
++ Es–G–B
+- Es–Ges–B
+- Es–G–H
+! Es–G hat 4, G–B hat 3 Halbtöne.
+X Aus welchen Tönen besteht c-Moll?
++ C–Es–G
+- C–E–G
+- C–Es–Ges
+! Kleine Terz unten, reine Quinte aussen.
+X Wie viele Halbtöne liegen zwischen Grundton und Quinte eines Molldreiklangs?
++ Sieben
+- Sechs
+- Acht
+! 3 + 4 = 7, gleich wie in Dur.
+X Welcher Dreiklang ist Cis–E–A?
++ A-Dur
+- cis-Moll
+- a-Moll
+! Sortiert: A–Cis–E. A–Cis ist eine grosse Terz.
+FIG 1.1 0 :: Zwei Terzen stehen übereinander wie Bauklötze. Bei C-Dur ist die untere um einen Halbton grösser.
+FIG 1.2 0 :: Von C-Dur zu c-Moll: Nur der mittlere Ton rückt um eine Taste nach links.
+FIG {"scene":1,"cap":"Dreimal C-Dur: Grundstellung, erste und zweite Umkehrung.","alt":"Notenzeile mit drei Akkorden aus den Tönen C, E und G in drei Anordnungen, darunter die Tonnamen von unten nach oben.","view":[0,10,0,3.2],"items":[{"k":"staff","at":[0.3,1.3],"w":9.4,"clef":"g","sp":11,"sy":34,"notes":[{"p":["c4","e4","g4"],"d":1,"s":"C–E–G"},"|",{"p":["e4","g4","c5"],"d":1,"s":"E–G–C"},"|",{"p":["g4","c5","e5"],"d":1,"s":"G–C–E"},"|"]}]}
+
+== Nach Gehör erkennen und singen
+FROM 1 4
+HOOK Den Kuckuck erkennst du sofort. Genau so merkst du dir auch andere Intervalle.
+GOAL Du kennst Merkhilfen für Intervalle und Akkorde und einen Übungsplan für Ohr und Stimme.
+T Diese App kann keinen Ton vorspielen. Das Hören und Singen musst du mit einem Instrument, einer Aufnahme oder einer Gehörbildungs-App üben. Hier lernst du, **worauf** du achtest.
+T Für Intervalle helfen **Liedanfänge**. Aufwärts: grosse Sekunde «Alle meine Entchen», grosse Terz «Alle Vögel sind schon da», Quarte «O Tannenbaum», Quinte «Morgen kommt der Weihnachtsmann» (zweiter zu drittem Ton). Abwärts: kleine Terz im Kuckucksruf.
+T Ein Durdreiklang klingt für die meisten hell, ein Molldreiklang dunkel oder weich. Achte auf den **mittleren Ton**, denn nur er unterscheidet die beiden. Oft erklingen die Töne nacheinander. Das heisst gebrochener Dreiklang.
+T Zum **Singen** gehst du in Schritten. Für eine Quinte singst du zuerst die Tonleiter C–D–E–F–G, dann nur C–G. Für Moll singst du C–D–Es, dann C–Es–G.
+K Jedes Intervall mit einem Liedanfang verbinden.
+K Singen: zuerst die Leiter, dann den Sprung.
+K Dur oder Moll: auf die Terz hören.
+K Täglich kurz mit echtem Klang üben.
+E Quarte prüfen :: Du hörst zwei Töne aufwärts. Passt dazu «O Tan-nenbaum»? Dann ist es eine Quarte.
+D Gehörbildung :: Training, Töne, Abstände und Akkorde am Klang zu erkennen
+D gebrochener Dreiklang :: Dreiklang, dessen Töne nacheinander erklingen
+D Liedanfang :: bekannte Melodie als Merkhilfe für ein Intervall
+S Intervalle hören
+N Singe zuerst den tieferen Ton nach, dann den höheren. Frage dich: **Schritt oder Sprung**? Ein Schritt ist eine Sekunde, ein Sprung ist mindestens eine Terz.
+N Dann probierst du die **Liedanfänge** durch, bis einer passt.
+Q Du hörst zwei Töne aufwärts, und im Kopf geht es weiter mit «O Tannenbaum». Welches Intervall war es?
++ Quarte
+- Quinte
+- Sekunde
+! Das Lied beginnt mit einer Quarte, zum Beispiel C–F.
+P Ein Kuckuck ruft zwei Töne, zuerst den höheren. Welches Intervall singt man dafür?
++ Kleine Terz abwärts
+- Quinte abwärts
+- Kleine Sekunde abwärts
+! So steht der Kuckucksruf in den Liedern, zum Beispiel G–E.
+P Die ersten zwei Töne von «Alle meine Entchen» sind C und D. Welches Intervall ist das?
++ Grosse Sekunde
+- Kleine Sekunde
+- Kleine Terz
+! Zwei Namen, zwei Halbtöne.
+S Akkorde hören und singen
+N Hörst du einen Akkord, summe seinen **tiefsten Ton**. Ist er der Grundton, singst du von dort die Leiter bis zur 3. Stufe. Klingt sie wie in Dur oder wie in Moll?
+N Singe Dreiklänge immer auch **gebrochen**: Grundton, Terz, Quinte, Terz, Grundton.
+Q Du hörst nacheinander zwei Dreiklänge mit gleichem tiefstem und gleichem höchstem Ton. Der zweite klingt dunkler. Was hat sich wohl geändert?
++ Die Terz ist einen Halbton tiefer
+- Die Quinte ist einen Halbton tiefer
+- Der Grundton ist einen Halbton tiefer
+! Rahmen gleich, mittlerer Ton tiefer: Dur wird zu Moll.
+P Du sollst eine Quinte über C singen und triffst sie nicht. Was hilft?
++ Die Leiter C–D–E–F–G singen
+- Die Leiter C–H–A–G–F singen
+- Den Ton C lauter singen
+! Über die Schritte findest du den Zielton G sicher.
+G Erklingen die Töne eines Dreiklangs nacheinander, heisst er ___. :: gebrochen | gebrochener Dreiklang :: nicht ganz, sondern …
+W Zum Erkennen von Dur und Moll hörst du vor allem auf die Terz. :: Grundton und Quinte sind gleich.
+W «Alle Vögel sind schon da» beginnt mit einer grossen Terz aufwärts. :: Zum Beispiel C–E.
+F Wer alle Halbtöne auswendig kennt, erkennt Intervalle automatisch am Klang. :: Das Ohr braucht eigene Übung mit echten Tönen.
+F Ein Molldreiklang klingt immer leiser als ein Durdreiklang. :: Dur und Moll haben nichts mit der Lautstärke zu tun.
+C Der Kuckucksruf ist eine kleine ___ abwärts. :: Terz :: drei Notennamen
+Z Welche Übung trainiert das Singen von Intervallen am besten?
++ Zuerst die Leiter, dann den Sprung singen
+- Nur die Namen der Intervalle aufsagen
+- Nur die Noten der Intervalle abschreiben
+! Das Ohr und die Stimme müssen mitarbeiten.
+X Du hörst zwei Töne aufwärts. Dazwischen passt beim Nachsingen genau ein weiterer Ton der Leiter. Welches Intervall ist es?
++ Eine Terz
+- Eine Sekunde
+- Eine Quarte
+! Anfangston, ein Ton dazwischen, Zielton: drei Töne.
+X Warum helfen Liedanfänge beim Bestimmen?
++ Du vergleichst mit einem Klang, den du kennst
+- Du musst dann die Halbtöne nicht mehr kennen
+- Du hörst dann automatisch die Tonart
+! Das Gedächtnis liefert den Vergleich.
+X Welches Intervall liegt am Anfang von «O Tannenbaum»?
++ Quarte aufwärts
+- Terz aufwärts
+- Quinte abwärts
+! Auftakt «O» und «Tan», zum Beispiel C–F.
+X Ein Dreiklang besteht aus D, F und A. Wie singst du ihn gebrochen vom Grundton aus?
++ D–F–A
+- F–A–D
+- A–F–D
+! Der Grundton von d-Moll ist D.
+FIG 1.0 0 :: Der Anfang von «O Tannenbaum» in F-Dur: Vom ersten zum zweiten Ton springt die Melodie hinauf.

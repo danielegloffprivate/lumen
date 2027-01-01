@@ -1,1 +1,489 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Formenlehre: Zweiteilige (AB) und dreiteilige (ABA) Form","emoji":"🎼","summary":"Du lernst, zweiteilige und dreiteilige Liedformen zu erkennen und mit Buchstaben zu beschreiben.","sources":[{"kind":"url","name":"Liedform – Wikipedia","url":"https://de.wikipedia.org/wiki/Liedform"},{"kind":"url","name":"Ternary form – Wikipedia","url":"https://en.wikipedia.org/wiki/Ternary_form"}]},"groups":[{"title":"Einfache Formen erkennen","blocks":[{"title":"AB und ABA: Formen hören und benennen","emoji":"🔤","lernziele":["musik-12"],"sources":[{"source":1,"location":"Zweiteilige und dreiteilige Liedform"},{"source":2,"location":"Ternary form, Da capo aria, Compound ternary"}],"overview":["Die **Liedform** gilt als die einfachste musikalische Satzform. Der Name kommt vom gesungenen Volkslied. Geprägt hat ihn Adolf Bernhard Marx im Jahr 1839. Die Form gilt aber auch für Instrumentalmusik.","Formen beschreibt man mit **Buchstaben**. Gleiche Teile bekommen den gleichen Buchstaben. Ein neuer Teil bekommt einen neuen Buchstaben. Ein leicht veränderter Teil bekommt einen Strich: A'.","Die **zweiteilige Form** hat zwei klar getrennte Abschnitte. Der erste endet oft auf der Dominante. Der zweite führt zurück zur Tonika. Möglich sind A–A, A–A' oder A–B. Sie ist die Grundlage der meisten Tänze und Märsche.","Die **dreiteilige Form** läuft typisch A–B–A. Auf den Anfangsteil folgt ein kontrastierender **Mittelteil**. Danach kommt der Anfang zurück. Der Mittelteil steht oft in einer verwandten Tonart, etwa der Dominante, oder hat einen anderen Charakter.","Bekannte ABA-Fälle sind Menuett mit Trio und die **Da-capo-Arie** des Barock. Beim Menuett bildet das Trio den Mittelteil. In der Da-capo-Arie verzieren Sänger den zurückkehrenden A-Teil oft."],"intro":{"hook":"Ein Sandwich: Brot, Füllung, Brot. Genau so sind viele Musikstücke gebaut.","why":"Wer die Form hört, versteht den Bauplan eines Stücks. Das macht Hören und Analysieren viel leichter.","goals":["Du kannst AB- und ABA-Formen beim Hören erkennen.","Du kannst Formteile mit Buchstaben wie A, B und A' beschreiben.","Du kannst typische Beispiele wie Menuett mit Trio oder Da-capo-Arie zuordnen."]},"keyPoints":["Gleiche Teile erhalten den gleichen Buchstaben, neue Teile einen neuen.","A' bedeutet: A kehrt verändert zurück.","Zweiteilige Form: zwei Abschnitte, oft A–B; Grundlage vieler Tänze und Märsche.","Im AB-Typ endet der erste Teil oft auf der Dominante, der zweite auf der Tonika.","Dreiteilige Form: A–B–A mit kontrastierendem Mittelteil und Rückkehr des Anfangs.","Menuett mit Trio und Da-capo-Arie sind klassische ABA-Formen."],"examples":[{"concept":"Zweiteilige Form","example":"Viele Tänze und Märsche: Teil A endet offen auf der Dominante, Teil B schliesst auf der Tonika."},{"concept":"Dreiteilige Form im Kinderlied","example":"«Alle Vögel sind schon da»: Anfang, anderer Mittelteil, dann der Anfang wieder."},{"concept":"Menuett mit Trio","example":"Haydns «Sinfonie mit dem Paukenschlag»: Menuett (A), Trio (B), Menuett wieder (A). Beim Wiederholen lässt man die Wiederholungen meist weg."},{"concept":"Da-capo-Arie","example":"Händels «The trumpet shall sound» aus dem «Messiah»: A, kurzer B-Teil, dann A mit Verzierungen."}],"story":{"title":"Der Formdetektiv","setting":"Du bist im Musikunterricht. Die Lehrerin spielt Stücke vor, und du sollst den Bauplan knacken.","ending":"Du hörst jetzt nicht nur Melodien. Du hörst Baupläne. Das Sandwich ist überall.","scenes":[{"heading":"Buchstaben für Musik","narration":["Zuerst schreibt die Lehrerin die Regeln an die Tafel. Gleiche Teile bekommen den gleichen Buchstaben. Ein neuer Teil bekommt einen neuen. Ein leicht veränderter Teil bekommt einen Strich.","Heute geht es um das einfachste Prinzip. Die **Liedform** gilt als die einfachste Satzform. Geprägt hat den Begriff Adolf Bernhard Marx im Jahr 1839. Trotz des Namens gilt er auch für Instrumentalmusik."],"challenge":{"prompt":"Ein Klavierstück hat drei Teile, und jeder klingt völlig anders. Wie notierst du das?","options":["A–A'–A''","A–B–A","A–B–C"],"answer":2,"explain":"Jeder neue Teil bekommt einen neuen Buchstaben. Ob gesungen wird, spielt keine Rolle.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"choice","prompt":"Ein Stück hat vier Teile. Teil 1, 2 und 4 sind genau gleich, Teil 3 ist neu. Wie notierst du das?","options":["A–B–C–A","A–A–B–A","A–A'–B–A'"],"answer":1,"explain":"Gleiche Teile bekommen den gleichen Buchstaben. Ein Strich steht nur bei Veränderung."},{"type":"gap","prompt":"Die einfachste Satzform der Musik heisst ___, auch wenn niemand singt.","answers":["Liedform","die Liedform"],"hint":"Adolf Bernhard Marx prägte den Begriff 1839.","explain":"Trotz des Namens gilt die Liedform auch für Instrumentalmusik."}]},{"heading":"Der Marsch","narration":["Ein Marsch erklingt. Der erste Abschnitt endet offen, wie ein Komma. Dann folgt neues Material. Es endet ruhig auf dem Grundton.","Die Lehrerin erklärt das Komma: Der erste Teil endet oft auf der **Dominante**, dem Akkord voller Spannung. Der zweite führt zur **Tonika** zurück, dem Ruheakkord. Die meisten Tänze und Märsche sind so gebaut.","Auch A–A' ist möglich, also ein Teil und seine Variante. **Zweiteilig** heisst nur: zwei klar getrennte Abschnitte."],"challenge":{"prompt":"Welche Form hörst du?","options":["A–B–A","A–B","A–A–A"],"answer":1,"explain":"Zwei verschiedene Abschnitte ohne Rückkehr: zweiteilige Form A–B."},"practice":[{"type":"gap","prompt":"Im zweiten Teil einer zweiteiligen Form führt die Musik zum Ruheakkord zurück, zur ___.","answers":["Tonika","Grundtonart"],"hint":"Es ist die Funktion auf Stufe I.","explain":"Der erste Teil endet oft auf der Dominante, der zweite schliesst auf der Tonika."},{"type":"choice","prompt":"Ein Marsch hat zwei Teile. Du hörst nur den ersten und willst weiterhören. Woran liegt das wohl?","options":["Er endet auf der Tonika und klingt fertig","Er endet auf der Dominante und klingt offen","Er endet ohne Akkord und klingt leer"],"answer":1,"explain":"Der erste Teil endet oft auf der Dominante. Das wirkt wie ein Komma."}]},{"heading":"Das Kinderlied","narration":["Jetzt «Alle Vögel sind schon da». Der Anfang kommt dir bekannt vor. Dann klingt es kurz anders. Dann ist der Anfang wieder da."],"challenge":{"prompt":"Wie beschreibst du das?","options":["A–B–A","A–B","A–A–B"],"answer":0,"explain":"Anfang, Kontrast, Rückkehr: dreiteilige Form A–B–A."},"practice":[{"type":"gap","prompt":"Anfang, Kontrast, Rückkehr des Anfangs: Diese Liedform hat das Schema A–B–A und heisst ___.","answers":["dreiteilig","dreiteilige Form","dreiteilige Liedform","dreiteilige"],"hint":"Zähle die Buchstaben.","explain":"A–B–A ist die dreiteilige Form. Ohne Rückkehr wäre sie zweiteilig."},{"type":"choice","prompt":"Woran erkennst du beim Hören, dass ein Lied A–B–A und nicht A–B ist?","options":["Der zweite Teil klingt anders als der erste","Das Lied hat mehrere Strophen mit neuem Text","Am Schluss hörst du den Anfang noch einmal"],"answer":2,"explain":"Einen anderen zweiten Teil haben beide. Erst die Rückkehr macht A–B–A."}]},{"heading":"Die Rückkehr mit Schmuck","narration":["Eine Barock-Arie. Nach dem Mittelteil kehrt der Anfang zurück. Aber die Sängerin fügt Verzierungen hinzu.","Solche Stücke heissen **Da-capo-Arie**. Da capo bedeutet «von Anfang an». Die Verzierungen erwartete das Publikum sogar.","Du findest sie in der Barockoper, aber auch im Oratorium. Georg Friedrich Händel schrieb viele, zum Beispiel «The trumpet shall sound» im «Messias»."],"challenge":{"prompt":"Wie notierst du den letzten Teil am genauesten?","options":["B","C","A'"],"answer":2,"explain":"Veränderte Wiederkehr von A schreibt man A'."},"practice":[{"type":"gap","prompt":"Eine Arie, deren Anfangsteil nach dem Mittelteil verziert zurückkehrt, heisst ___-Arie.","answers":["Da-capo","Da capo","Dacapo"],"hint":"Der italienische Ausdruck heisst «von Anfang an».","explain":"Da capo heisst «von Anfang an». Man findet sie in Barockoper und Oratorium."},{"type":"choice","prompt":"In den Noten einer Barock-Arie steht nach dem B-Teil nur «da capo». Was macht die Sängerin?","options":["Sie singt den A-Teil noch einmal und verziert ihn","Sie singt den B-Teil noch einmal, aber leiser","Sie singt einen neuen C-Teil aus dem Kopf"],"answer":0,"explain":"Da capo führt zurück zum Anfang. Das Publikum erwartete dabei Verzierungen."}]},{"heading":"Menuett und Trio","narration":["Ein Menuett spielt. Dann folgt ein Trio mit anderem Charakter. Danach erklingt das Menuett noch einmal.","Beim zweiten Mal lassen die Musiker die Wiederholungen weg. Du stutzt. Das ist üblich und ändert nichts am Ablauf.","Haydn und Mozart setzten dieses Paar in ihre Sinfonien, meist als dritten Satz."],"challenge":{"prompt":"Welche Rolle hat das Trio?","options":["Es ist der Schluss","Es ist der Mittelteil B","Es ist eine Einleitung"],"answer":1,"explain":"Das Trio bildet den kontrastierenden Mittelteil der ABA-Form."},"practice":[{"type":"number","prompt":"Ein Menuett mit Trio gehört zu einer Sinfonie von Haydn. Der wievielte Satz ist es meistens?","kind":"number","exprs":["3"],"vars":[],"explain":"Haydn und Mozart setzten Menuett und Trio meist an die dritte Stelle."},{"type":"choice","prompt":"Im dritten Satz einer Mozart-Sinfonie läuft das Trio. Was kommt danach wohl?","options":["Ein ganz neuer Tanz als dritter Teil","Das Trio noch einmal, jetzt mit Verzierungen","Das Menuett noch einmal, ohne Wiederholungen"],"answer":2,"explain":"Menuett – Trio – Menuett ist eine ABA-Form. Beim zweiten Mal lässt man die Wiederholungen üblicherweise weg."}]},{"heading":"Der Kontrast","narration":["Im nächsten Stück bleibt die Melodie im Mittelteil gleich wie am Anfang. Nichts ändert sich.","Wie entsteht so ein Gegensatz? Häufig wechselt der Mittelteil die Tonart. Oft steht er auf der **Dominante** oder in der gleichnamigen Molltonart.","Bleibt die Tonart gleich, braucht es etwas anderes: eine neue Melodie, einen neuen Charakter. Neues Material genügt, auch ohne neue Tonart."],"challenge":{"prompt":"Was fehlt für eine echte ABA-Form?","options":["Ein kontrastierender Mittelteil","Ein abschliessender Schlussakkord","Eine vorangestellte Einleitung"],"answer":0,"explain":"Typisch für ABA ist ein Mittelteil, der sich vom Anfang abhebt."},"practice":[{"type":"choice","prompt":"Ein A-Teil steht in C-Dur. Welcher Mittelteil passt am besten zum typischen Tonartwechsel?","options":["Einer in Fis-Dur, denn je fremder, desto besser","Einer in G-Dur, der Dominante, oder in c-Moll","Einer in C-Dur mit derselben Melodie"],"answer":1,"explain":"Der Mittelteil steht oft auf der Dominante oder in der gleichnamigen Molltonart."},{"type":"gap","prompt":"Der Mittelteil B soll sich vom Anfang abheben. Er bildet dazu einen ___.","answers":["Kontrast","Gegensatz"],"hint":"Ein Fremdwort für einen deutlichen Unterschied.","explain":"Ein Kontrast entsteht durch neue Tonart, neue Melodie oder neuen Charakter."}]}]},"terms":[{"term":"Liedform","definition":"Einfachste musikalische Satzform; Begriff 1839 von Adolf Bernhard Marx geprägt."},{"term":"Zweiteilige Form (AB)","definition":"Form aus zwei deutlich getrennten Abschnitten, z. B. A–B oder A–A'."},{"term":"Dreiteilige Form (ABA)","definition":"Anfangsteil, kontrastierender Mittelteil, Wiederkehr des Anfangsteils."},{"term":"Mittelteil","definition":"Der kontrastierende B-Teil einer dreiteiligen Form."},{"term":"A'","definition":"Zeichen für einen Teil, der verändert wiederkehrt."},{"term":"Trio","definition":"Kontrastierender Mittelteil zwischen zwei Menuett-Teilen."},{"term":"Da-capo-Arie","definition":"Arie in ABA-Form, typisch für die Barockoper; der zurückkehrende A-Teil wird oft verziert."}],"facts":[{"statement":"Die Liedform gilt als die einfachste musikalische Satzform.","isTrue":true,"explain":"So wird sie in der Formenlehre beschrieben."},{"statement":"Die zweiteilige Form ist die Grundlage der meisten Tänze und Märsche.","isTrue":true,"explain":"Tänze und Märsche bauen oft auf zwei Abschnitten auf."},{"statement":"In der ABA-Form kehrt der Anfangsteil am Schluss zurück.","isTrue":true,"explain":"Das zweite A ist die Wiederkehr des Anfangs."},{"statement":"Beim Menuett mit Trio bildet das Trio den Mittelteil.","isTrue":true,"explain":"Menuett – Trio – Menuett entspricht A–B–A."},{"statement":"Der Begriff Liedform gilt nur für gesungene Musik.","isTrue":false,"explain":"Er gehört zur Formenlehre und gilt auch für Instrumentalmusik."},{"statement":"In der zweiteiligen Form endet der erste Teil typischerweise auf der Tonika.","isTrue":false,"explain":"Er endet oft auf der Dominante; erst der zweite Teil führt zur Tonika."},{"statement":"Der Mittelteil einer ABA-Form wiederholt den Anfangsteil unverändert.","isTrue":false,"explain":"Der Mittelteil ist kontrastierend."},{"statement":"Den Begriff Liedform prägte Johann Sebastian Bach.","isTrue":false,"explain":"Er stammt von Adolf Bernhard Marx (1839)."}],"quiz":[{"question":"Wie lautet der typische Ablauf der dreiteiligen Form?","options":["A–A–B","A–B","A–B–A","A–B–C"],"answer":2,"explain":"Anfang, Kontrast, Rückkehr."},{"question":"Was bedeutet A'?","options":["Ein ganz neuer Teil","A kehrt verändert zurück","Das Ende des Stücks","Eine Pause"],"answer":1,"explain":"Der Strich markiert eine Variante von A."},{"question":"Wofür ist die zweiteilige Form die Grundlage?","options":["Für die meisten Tänze und Märsche","Für die meisten Präludien und Fugen","Für die meisten Opern-Ouvertüren","Für die meisten Kanons und Motetten"],"answer":0,"explain":"Tänze und Märsche sind oft zweiteilig."},{"question":"Welcher Teil ist beim Menuett mit Trio der B-Teil?","options":["Das erste Menuett","Das zweite Menuett","Die Einleitung","Das Trio"],"answer":3,"explain":"Das Trio steht in der Mitte und kontrastiert."},{"question":"Was geschieht in der Da-capo-Arie oft beim zurückkehrenden A-Teil?","options":["Er wird weggelassen","Er wird verziert","Er wechselt ins Rezitativ","Er wird nur gespielt, nicht gesungen"],"answer":1,"explain":"Sänger fügten traditionell Verzierungen hinzu."},{"question":"Welches Kinderlied gilt als Beispiel für die dreiteilige Form?","options":["«Alle Vögel sind schon da»","«Bruder Jakob» als Kanon","Keines","Nur Instrumentalstücke"],"answer":0,"explain":"Es wird als Beispiel für die dreiteilige Liedform genannt."}],"cloze":[{"sentence":"Die dreiteilige Form hat einen kontrastierenden ___.","answer":"Mittelteil","hint":"Der Teil in der Mitte"},{"sentence":"In der zweiteiligen Form endet der erste Teil oft auf der ___.","answer":"Dominante","hint":"Die fünfte Stufe"},{"sentence":"Der Begriff Liedform wurde 1839 von Adolf Bernhard ___ geprägt.","answer":"Marx","hint":"Nachname"},{"sentence":"Beim Menuett bildet das ___ den Mittelteil.","answer":"Trio","hint":"Zahl drei steckt im Namen"},{"sentence":"Ein verändert wiederkehrender Teil A wird als ___ notiert.","answer":"A'","hint":"Buchstabe mit Strich"}],"sequences":[{"prompt":"Ordne den Ablauf eines Menuetts mit Trio.","items":["Menuett (A)","Trio (B)","Menuett wieder (A)"]}],"exam":[{"question":"Ein Stück: Teil 1 endet auf der Dominante, Teil 2 mit neuem Material schliesst auf der Tonika. Kein Teil kehrt zurück. Welche Form?","options":["A–B–A","A–B","A–A'–A","A–B–A'"],"answer":1,"explain":"Zwei Abschnitte ohne Rückkehr: zweiteilige Form."},{"question":"Eine Arie: langer A-Teil in Dur, kurzer B-Teil in Moll, dann A mit eingeschriebenen Verzierungen. Beste Formbeschreibung?","options":["A–B","A–B–C","A–B–A'","A–A–B"],"answer":2,"explain":"Die veränderte Wiederkehr wird A' notiert; typisch für die Da-capo-Arie."},{"question":"Ein Mittelteil steht in einer anderen, verwandten Tonart als der Anfang. Welche Tonart ist dafür laut Formenlehre typisch?","options":["Die Dominante","Eine Tonart einen Halbton höher","Eine beliebige ferne Tonart","Immer dieselbe Tonart"],"answer":0,"explain":"Häufig sind die Dominante oder die gleichnamige Molltonart."},{"question":"Warum ist A–A' noch eine zweiteilige Form?","options":["Weil kein Teil wiederkehrt","Weil es zwei deutlich getrennte Abschnitte sind","Weil es drei Buchstaben hat","Weil B fehlt und es deshalb einteilig ist"],"answer":1,"explain":"Zweiteilig heisst: zwei abgegrenzte Abschnitte, auch wenn der zweite eine Variante ist."},{"question":"Du hörst Menuett, Trio, Menuett. Beim zweiten Menuett fehlen die Wiederholungen. Ändert das die Form?","options":["Ja, es wird A–B","Ja, es wird A–B–C","Ja, es wird zweiteilig","Nein, es bleibt A–B–A"],"answer":3,"explain":"Das Weglassen der Wiederholungen ist Konvention; der Ablauf bleibt A–B–A."},{"question":"Ein Mittelteil bleibt in der Tonika. Wie kann er trotzdem als B gelten?","options":["Durch anderes thematisches Material","Gar nicht","Nur durch lauteres Spiel","Nur durch einen anderen Takt"],"answer":0,"explain":"Viele klassische Werke kontrastieren im Mittelteil durch neues Material statt durch Tonartwechsel."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "AB und ABA: einfache Formen",
+  "emoji": "🧩",
+  "summary": "Abschnitte mit Buchstaben benennen und zweiteilige und dreiteilige Formen erkennen und beschreiben.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Liedform",
+    "url": "https://de.wikipedia.org/wiki/Liedform"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Suite (Musik)",
+    "url": "https://de.wikipedia.org/wiki/Suite_(Musik)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Arie",
+    "url": "https://de.wikipedia.org/wiki/Arie"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "AB und ABA: einfache Formen",
+   "blocks": [
+    {
+     "title": "Form mit Buchstaben beschreiben: AB und ABA",
+     "lernziele": [
+      "musik-12"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Liedform, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Arie, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Ein Stück besteht aus Abschnitten. Den ersten nennt man **A**. Kommt etwas deutlich Neues, heisst es **B**. Kommt der erste Abschnitt wieder, schreibt man nochmals A. Ist er dabei leicht verändert, schreibt man **A′** (gesprochen «A Strich»).",
+      "Die **binäre** Form hat zwei Teile: **AB**. Die **ternäre** Form hat drei Teile: **ABA**. Nach dem Kontrast in der Mitte kehrt der Anfang zurück. Der letzte Teil schafft ein Gefühl von Ankommen.",
+      "Was ein neuer Teil ist, merkst du an mehreren Dingen: andere Melodie, andere Tonart, andere Besetzung, anderes Tempo, andere Lautstärke. Oft trennt eine Pause oder ein deutlicher Schluss die Teile.",
+      "ABA findest du in vielen Kinderliedern, etwa «Alle Vögel sind schon da». Auch das Menuett (ein alter Tanz im 3/4-Takt) mit seinem Mittelteil, dem Trio, ist so gebaut. Ebenso die Da-capo-Arie, ein Sologesang aus der Oper. *Da capo* heisst «von Anfang an»."
+     ],
+     "intro": {
+      "hook": "Musik hat einen Bauplan. Zwei Buchstaben genügen, um ihn aufzuschreiben.",
+      "why": "",
+      "goals": [
+       "Du erkennst Wiederholung und Kontrast und benennst eine Form als AB oder ABA."
+      ]
+     },
+     "keyPoints": [
+      "Gleicher Abschnitt, gleicher Buchstabe. Verändert: Strich dazu (A′).",
+      "Binär: AB. Ternär: ABA.",
+      "ABA = Anfang, Kontrast, Rückkehr."
+     ],
+     "examples": [
+      {
+       "concept": "Menuett mit Trio",
+       "example": "Menuett (A), Trio (B), Menuett (A)"
+      }
+     ],
+     "story": {
+      "title": "Form mit Buchstaben beschreiben: AB und ABA",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Abschnitte finden",
+        "narration": [
+         "Höre oder lies das Stück einmal ganz. Setze beim ersten Abschnitt den Buchstaben A. Frage bei jedem neuen Abschnitt: Kenne ich das schon, oder ist es **neu**?",
+         "Beispiel: Abschnitt 1 ruhig, Abschnitt 2 schnell und laut mit neuer Melodie, Abschnitt 3 wieder wie Abschnitt 1. Das ergibt **ABA**."
+        ],
+        "challenge": {
+         "prompt": "Ein Stück hat eine Flötenmelodie, dann eine andere Melodie der Streicher, dann wieder die Flötenmelodie mit ein paar Verzierungen. Wie schreibst du das?",
+         "options": [
+          "A B C",
+          "A A′ B",
+          "A B A′"
+         ],
+         "answer": 2,
+         "explain": "Der dritte Teil ist der erste, leicht verändert."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was ist das wichtigste Merkmal einer ternären Form?",
+          "options": [
+           "Der Anfang kehrt nach einem Kontrast zurück",
+           "Alle drei Teile sind gleich lang",
+           "Jeder Teil steht in einem anderen Takt"
+          ],
+          "answer": 0,
+          "explain": "Die Rückkehr unterscheidet ABA von einer Reihe lauter neuer Teile."
+         }
+        ]
+       },
+       {
+        "heading": "Binär oder ternär",
+        "narration": [
+         "Endet das Stück mit dem neuen Teil, ist es **binär**. Endet es mit der Rückkehr zum Anfang, ist es **ternär**.",
+         "Achtung bei Wiederholungszeichen: |: A :| |: B :| klingt als A A B B. Es sind trotzdem nur **zwei** verschiedene Teile, also binär."
+        ],
+        "challenge": {
+         "prompt": "In den Noten steht |: A :| |: B :|. Um welche Form handelt es sich?",
+         "options": [
+          "Ternär",
+          "Rondo",
+          "Binär"
+         ],
+         "answer": 2,
+         "explain": "Die Wiederholungen ändern nichts daran, dass es zwei Teile sind."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Eine Arie besteht aus einem ersten Teil, einem ruhigen Mittelteil und der Anweisung «da capo». Welche Form ergibt das?",
+          "options": [
+           "AB",
+           "ABA",
+           "AAB"
+          ],
+          "answer": 1,
+          "explain": "Da capo heisst: nochmals von Anfang an, also wieder A."
+         },
+         {
+          "type": "gap",
+          "prompt": "Die Form AB heisst mit dem Fachwort ___.",
+          "answers": [
+           "binär",
+           "binäre Form",
+           "binaer"
+          ],
+          "hint": "von «zwei»",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "binäre Form",
+       "definition": "zweiteilige Form, AB"
+      },
+      {
+       "term": "ternäre Form",
+       "definition": "dreiteilige Form mit Rückkehr des Anfangs, ABA"
+      },
+      {
+       "term": "Kontrast",
+       "definition": "deutlicher Unterschied zwischen zwei Abschnitten"
+      },
+      {
+       "term": "da capo",
+       "definition": "«von Anfang an»: der erste Teil wird wiederholt"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "A′ bezeichnet eine veränderte Wiederkehr von A.",
+       "isTrue": true,
+       "explain": "Der Abschnitt ist noch erkennbar."
+      },
+      {
+       "statement": "Ein Menuett mit Trio hat die Form ABA.",
+       "isTrue": true,
+       "explain": "Nach dem Trio kommt das Menuett wieder."
+      },
+      {
+       "statement": "Jede Form mit drei Abschnitten ist ABA.",
+       "isTrue": false,
+       "explain": "ABC oder AAB haben auch drei Abschnitte, aber keine Rückkehr von A nach dem Kontrast."
+      },
+      {
+       "statement": "Ein neuer Buchstabe steht für jede Wiederholung.",
+       "isTrue": false,
+       "explain": "Gleiche Abschnitte behalten ihren Buchstaben."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Form endet mit dem Abschnitt, mit dem sie begonnen hat?",
+       "options": [
+        "Binär",
+        "Ternär",
+        "Keine der beiden"
+       ],
+       "answer": 1,
+       "explain": "ABA beginnt und endet mit A."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Form ABA nennt man ___.",
+       "answer": "ternär | ternäre Form",
+       "hint": "von «drei»"
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Woran erkennst du beim Hören einen neuen Teil B?",
+       "options": [
+        "Ein höherer Ton als am Anfang",
+        "Eine zweite Wiederholung der Melodie",
+        "Andere Melodie, Tonart oder Besetzung"
+       ],
+       "answer": 2,
+       "explain": "Es muss ein deutlicher Kontrast da sein."
+      },
+      {
+       "question": "Ein Lied beginnt mit einer Melodie, bringt eine zweite und schliesst mit der ersten. Welche Form hat es?",
+       "options": [
+        "ABB",
+        "ABA",
+        "AB"
+       ],
+       "answer": 1,
+       "explain": "Nach dem Kontrast kehrt der Anfang zurück."
+      },
+      {
+       "question": "Was bedeutet der Strich bei A′?",
+       "options": [
+        "A wird besonders laut gespielt",
+        "A wird in der Mitte abgebrochen",
+        "A kommt leicht verändert wieder"
+       ],
+       "answer": 2,
+       "explain": "Die Abwandlung ist klein genug, dass man A noch erkennt."
+      },
+      {
+       "question": "Welcher Satz beschreibt AB am besten?",
+       "options": [
+        "Zwei verschiedene Teile, keine Rückkehr",
+        "Zwei gleiche Teile mit einer Pause",
+        "Ein Teil mit einer kurzen Einleitung"
+       ],
+       "answer": 0,
+       "explain": "Nach B endet das Stück."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Was die Teile zusammenhält: Halbschluss und Ganzschluss",
+     "lernziele": [
+      "musik-12"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Liedform, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Suite (Musik), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "In der zweiteiligen Liedform endet der erste Teil oft auf der **Dominante**. Das klingt offen und heisst **Halbschluss**. Der zweite Teil führt zurück zur **Tonika**. Das klingt fertig und heisst **Ganzschluss**.",
+      "Auf diesem Weg beruhen die meisten Tänze und Märsche. Auch die Sätze der barocken Suite, einer Folge von Tänzen aus der Zeit von etwa 1600 bis 1750, sind so gebaut: |: Tonika → Dominante :| |: Dominante → Tonika :|. Beide Teile werden wiederholt.",
+      "Auch im Kleinen funktioniert das. In «Hänschen klein» bleibt die Melodie nach vier Takten offen und kommt erst nach acht Takten auf dem Grundton an. Der erste Abschnitt heisst dann **Vordersatz**, der zweite **Nachsatz**.",
+      "Für eine gute Beschreibung an der Prüfung nennst du drei Dinge: Anzahl der Teile, was sie unterscheidet, und wie sie enden."
+     ],
+     "intro": {
+      "hook": "Warum wirkt Teil A allein unfertig? Die Antwort steht im letzten Akkord.",
+      "why": "",
+      "goals": [
+       "Du beschreibst eine zweiteilige Form mit ihrem Weg zur Dominante und zurück zur Tonika."
+      ]
+     },
+     "keyPoints": [
+      "Halbschluss: endet auf der Dominante, offen.",
+      "Ganzschluss: endet auf der Tonika, fertig.",
+      "Typisch binär: hin zur Dominante, zurück zur Tonika."
+     ],
+     "examples": [
+      {
+       "concept": "Beschreibung",
+       "example": "«Zweiteilig, AB. Teil A beginnt in G-Dur und endet auf D-Dur. Teil B hat eine neue Melodie und endet in G-Dur.»"
+      }
+     ],
+     "story": {
+      "title": "Was die Teile zusammenhält: Halbschluss und Ganzschluss",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Offen oder fertig",
+        "narration": [
+         "Vergleiche die letzten Töne zweier Zeilen. Endet die Zeile auf dem **Grundton**, klingt sie fertig. Endet sie auf einem anderen Ton, etwa der 2. oder 5. Stufe, bleibt sie in der Luft.",
+         "So bilden zwei fast gleiche Zeilen ein Paar aus **Frage und Antwort**."
+        ],
+        "challenge": {
+         "prompt": "Zeile 1 endet in C-Dur auf dem Akkord G–H–D, Zeile 2 auf C–E–G. Was trifft zu?",
+         "options": [
+          "Zeile 1 endet mit Halbschluss",
+          "Zeile 2 endet mit Halbschluss",
+          "Beide enden mit Ganzschluss"
+         ],
+         "answer": 0,
+         "explain": "G–H–D ist die Dominante, C–E–G die Tonika."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Ein Tanzsatz in D-Dur ist zweiteilig. In welcher Tonart endet der erste Teil wahrscheinlich?",
+          "options": [
+           "A-Dur",
+           "G-Dur",
+           "C-Dur"
+          ],
+          "answer": 0,
+          "explain": "Der erste Teil führt meist zur Dominante. Von D-Dur ist das A-Dur."
+         }
+        ]
+       },
+       {
+        "heading": "Eine Form beschreiben",
+        "narration": [
+         "Sage zuerst das **Ergebnis** («dreiteilig, ABA»), dann die **Gründe** («weil nach dem leisen Mittelteil in Moll die Anfangsmelodie zurückkommt»).",
+         "Wer nur den Buchstaben nennt, hat die Form noch nicht beschrieben."
+        ],
+        "challenge": {
+         "prompt": "Welche Beschreibung ist vollständig?",
+         "options": [
+          "ABA: Das Stück hat drei Teile und dauert etwa vier Minuten",
+          "ABA: Der Mittelteil steht in Moll, danach kehrt der Anfang wieder",
+          "ABA: Das Stück ist schön und der Mittelteil gefällt mir besonders"
+         ],
+         "answer": 1,
+         "explain": "Form und Begründung am Klang gehören zusammen."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Womit belegst du, dass ein Teil B neu ist?",
+          "options": [
+           "Mit dem Namen des Komponisten",
+           "Mit einem Merkmal wie Tonart oder Melodie",
+           "Mit der Dauer des ganzen Stücks"
+          ],
+          "answer": 1,
+          "explain": "Der Beleg muss im Stück selbst hörbar oder lesbar sein."
+         },
+         {
+          "type": "gap",
+          "prompt": "Ein Schluss auf der Dominante heisst ___.",
+          "answers": [
+           "Halbschluss"
+          ],
+          "hint": "nicht ganz",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Halbschluss",
+       "definition": "Schluss auf der Dominante, wirkt offen"
+      },
+      {
+       "term": "Ganzschluss",
+       "definition": "Schluss auf der Tonika, wirkt fertig"
+      },
+      {
+       "term": "Vordersatz und Nachsatz",
+       "definition": "zwei Abschnitte wie Frage und Antwort"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Ein Ganzschluss endet auf der Tonika.",
+       "isTrue": true,
+       "explain": "Darum klingt er fertig."
+      },
+      {
+       "statement": "In der barocken Suite werden oft beide Teile wiederholt.",
+       "isTrue": true,
+       "explain": "Am Ende jedes Teils stehen Wiederholungszeichen."
+      },
+      {
+       "statement": "Ein Halbschluss bedeutet, dass das Stück zu Ende ist.",
+       "isTrue": false,
+       "explain": "Er lässt die Musik offen."
+      },
+      {
+       "statement": "In einer zweiteiligen Form müssen beide Teile mit der Tonika enden.",
+       "isTrue": false,
+       "explain": "Der erste endet oft auf der Dominante."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Wie wirkt ein Schluss auf der Dominante?",
+       "options": [
+        "Endgültig",
+        "Offen",
+        "Falsch"
+       ],
+       "answer": 1,
+       "explain": "Die Dominante drängt zur Tonika weiter."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Der Vordersatz stellt die Frage, der ___ gibt die Antwort.",
+       "answer": "Nachsatz",
+       "hint": "Gegenstück zum Vordersatz"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne den harmonischen Weg eines zweiteiligen Tanzes",
+       "items": [
+        "Beginn auf der Tonika",
+        "Schluss von Teil A auf der Dominante",
+        "Teil B beginnt auf der Dominante",
+        "Schluss auf der Tonika"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Ein Satz in F-Dur endet im ersten Teil auf C-Dur, im zweiten auf F-Dur. Was beschreibt das?",
+       "options": [
+        "Den Weg zur Subdominante und zurück",
+        "Den Weg zur Dominante und zurück",
+        "Den Weg zur Paralleltonart und zurück"
+       ],
+       "answer": 1,
+       "explain": "C ist die 5. Stufe von F-Dur."
+      },
+      {
+       "question": "Zwei Zeilen beginnen gleich. Die erste endet offen, die zweite auf dem Grundton. Wie heissen sie?",
+       "options": [
+        "Halbton und Ganzton",
+        "Vordersatz und Nachsatz",
+        "Menuett und Trio"
+       ],
+       "answer": 1,
+       "explain": "Sie verhalten sich wie Frage und Antwort."
+      },
+      {
+       "question": "Welche Angabe gehört in jede Beschreibung einer Form?",
+       "options": [
+        "Wann der Komponist geboren wurde",
+        "Wie schwierig das Stück zu spielen ist",
+        "Worin sich die Teile unterscheiden"
+       ],
+       "answer": 2,
+       "explain": "Ohne Unterschied lassen sich die Buchstaben nicht begründen."
+      },
+      {
+       "question": "Welches Zeichen in den Noten verlangt, dass Teil A zweimal gespielt wird?",
+       "options": [
+        "A′",
+        "|: A :|",
+        "pizz."
+       ],
+       "answer": 1,
+       "explain": "Die Doppelpunkte am Strich bedeuten Wiederholung."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

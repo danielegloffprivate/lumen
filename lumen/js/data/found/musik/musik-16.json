@@ -1,1 +1,524 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Vortragsstück analysieren: Themen und Form","emoji":"🎼","summary":"Wie du Haupt- und Nebenthemen findest und die Form deines Vortragsstücks mit ihren Hauptmerkmalen bestimmst.","sources":[{"kind":"url","name":"Formschemata und Formungsprinzipien – Schülerlexikon Musik (Lernhelfer)","url":"https://www.lernhelfer.de/schuelerlexikon/musik/artikel/formschemata-und-formungsprinzipien"},{"kind":"url","name":"Sonatenhauptsatzform – einfache Erklärung des Aufbaus","url":"https://studyflix.de/allgemeinwissen/sonatenhauptsatzform-3993"},{"kind":"url","name":"Thema (Musik) – Wikipedia","url":"https://de.wikipedia.org/wiki/Thema_(Musik)"}]},"groups":[{"title":"Analyse des Vortragsstücks","blocks":[{"title":"Themen finden, Form bestimmen","emoji":"🧩","lernziele":["musik-16"],"sources":[{"source":1,"location":"Grundeinheiten, Formschemata, Formungsprinzipien"},{"source":2,"location":"Aufbau der Sonatenhauptsatzform"},{"source":3,"location":"Musikalische Gestalt, Thema und Motiv"}],"overview":["Ein **Thema** ist der Hauptgedanke eines Stücks. Es tritt deutlich hervor und ist fest umrissen. Meist besteht es aus kleineren Bausteinen, den **Motiven**. Ein Motiv ist eine Keimzelle aus mindestens zwei Tönen.","Ein Thema ist auf **Wiederkehr** angelegt. Es kommt zurück, wird abgewandelt und verarbeitet. Darum erkennst du es oft daran, dass du es mehrmals hörst.","Form entsteht aus wenigen Prinzipien. **Wiederholung** und Variante wecken Erinnerung. Verschiedenheit und **Kontrast** wecken Erwartung. Mit Buchstaben hältst du das fest: Gleiches bleibt A, Abgewandeltes wird A', Neues wird B.","Wichtige Formschemata: Liedform (A–B oder A–B–A), **Barform** (A–A'–B), Rondo (A–B–A–C–A …) und Variation. Bei der Periode endet der Vordersatz meist mit Halbschluss, der Nachsatz mit Ganzschluss. Ein Satz stellt dagegen eine Idee vor, wiederholt sie und entwickelt sie weiter (2 + 2 + 4 Takte).","Im Kopfsatz von Sonaten und Sinfonien steht oft die **Sonatenhauptsatzform**: Exposition, Durchführung, Reprise, Coda. In der Exposition stehen Hauptthema und Seitenthema. Sie sind gegensätzlich in Charakter, Aufbau und Harmonik."],"intro":{"hook":"Stell dir dein Vortragsstück wie ein Haus vor. Die Themen sind die Möbel, die Form ist der Grundriss.","why":"In der Prüfung sollst du zeigen, dass du dein eigenes Stück nicht nur spielst, sondern auch verstehst.","goals":["Du kannst Motiv, Thema, Satz und Periode unterscheiden.","Du kannst die Teile eines Stücks mit Buchstaben (A, A', B) beschreiben.","Du kannst die Sonatenhauptsatzform mit Haupt- und Seitenthema erklären."]},"keyPoints":["Motiv = Keimzelle aus mindestens zwei Tönen. Thema = fest umrissener Hauptgedanke, meist aus Motiven.","Satz: Idee, Wiederholung, Entwicklung (2 + 2 + 4 Takte).","Periode: meist acht Takte mit ähnlichen Hälften; Vordersatz mit Halbschluss (Dominante), Nachsatz mit Ganzschluss (Tonika). Entscheidend ist der harmonische Verlauf, nicht die Taktzahl.","Buchstaben: A = gleich, A' = ähnlich, B = neu/kontrastierend.","Barform A–A'–B (Stollen–Stollen–Abgesang); Kettenrondo A–B–A–C–A–D–A.","Sonatenhauptsatzform: Exposition (Haupt- und Seitenthema), Durchführung, Reprise, Coda."],"examples":[{"concept":"Tonart des Seitenthemas in Dur","example":"Hauptthema in C-Dur, Seitenthema in der Dominanttonart G-Dur."},{"concept":"Tonart des Seitenthemas in Moll","example":"Grundtonart d-Moll, Seitenthema in der parallelen Dur-Tonart F-Dur."},{"concept":"Standardjazzchorus","example":"32 Takte in der Folge A–A–B–A: der dritte Teil bringt Kontrast, dann kehrt A zurück."},{"concept":"Thema mit Variationen","example":"Bachs Goldberg-Variationen und Beethovens Diabelli-Variationen verändern ein Thema immer neu."}],"story":{"title":"Dein Stück auf dem Seziertisch","setting":"Eine Woche vor der Prüfung. Du sitzt mit den Noten deines Vortragsstücks und einem Bleistift am Klavier.","ending":"Dein Notenblatt ist voller Buchstaben und Pfeile. Du kannst dein Stück jetzt erklären, nicht nur spielen.","scenes":[{"heading":"Der erste Baustein","narration":["Gleich am Anfang hörst du eine kurze Figur aus drei Tönen. Sie taucht im ganzen Stück immer wieder auf.","Aus solchen Motiven baut sich etwas Grösseres. Ein **Thema** ist der prägnante Hauptgedanke eines Stücks, fest umrissen und gut zu erkennen. Ein Thema ist auf Wiederkehr angelegt: Du hörst es mehrmals."],"challenge":{"prompt":"Wie nennst du diese kurze Keimzelle?","options":["Periode","Motiv","Coda"],"answer":1,"explain":"Ein Motiv ist eine Keimzelle aus mindestens zwei Tönen."},"practice":[{"type":"gap","prompt":"Der prägnante, fest umrissene Hauptgedanke eines Stücks, der mehrmals wiederkehrt, heisst ___.","answers":["Thema","das Thema","ein Thema"],"hint":"Es ist grösser als ein Motiv.","explain":"Ein Thema ist aus Motiven gebaut und gut zu erkennen."},{"type":"choice","prompt":"Eine Melodie von acht Takten enthält fünfmal dieselbe Figur aus vier Tönen. Wie benennst du beides?","options":["Die Figur ist das Thema, die Melodie das Motiv","Die Figur ist ein Motiv, die Melodie das Thema","Beides sind Motive, denn beide kehren wieder"],"answer":1,"explain":"Das Motiv ist die kleine Keimzelle. Das Thema ist der grössere Gedanke daraus."}]},{"heading":"Acht Takte","narration":["Die ersten vier Takte enden offen, auf der Dominante. Die nächsten vier beginnen ähnlich und enden fest auf der Tonika.","Später findest du eine ähnliche Stelle mit elf Takten. Ist das auch eine? Ja. Ein eingeschobener **Zwischensatz** ist erlaubt. Entscheidend ist der Verlauf der Harmonie, nicht die Taktzahl.","Baut sich ein Thema anders auf, ist es vielleicht ein **Satz**: Zwei Takte bringen eine Idee, zwei Takte wiederholen sie, vier Takte entwickeln sie weiter und schliessen. Bei der Periode antwortet dagegen die zweite Hälfte der ersten."],"challenge":{"prompt":"Was hast du gefunden?","options":["Eine Periode aus Vorder- und Nachsatz","Eine Durchführung mit Themenarbeit","Eine Barform aus Stollen und Abgesang"],"answer":0,"explain":"Vordersatz mit Halbschluss, Nachsatz mit Ganzschluss, ähnliche Halbsätze, acht Takte: eine Periode."},"practice":[{"type":"gap","prompt":"In einer Periode bildet die erste Hälfte den Vordersatz. Die zweite Hälfte heisst ___.","answers":["Nachsatz","der Nachsatz"],"hint":"Das Gegenstück zu «Vorder-».","explain":"Der Vordersatz endet offen, der Nachsatz schliesst auf der Tonika."},{"type":"choice","prompt":"Ein Thema: zwei Takte Idee, zwei Takte Wiederholung der Idee, vier Takte Entwicklung mit Schluss. Was ist es?","options":["Ein Satz","Eine Periode","Ein Zwischensatz"],"answer":0,"explain":"2 + 2 + 4 mit Entwicklung ist der Satz. Bei der Periode antwortet eine Hälfte der anderen."}]},{"heading":"Buchstaben verteilen","narration":["Teil 1 klingt fröhlich. Teil 2 ist ganz anders, leise und ruhig. Dann kommt Teil 1 leicht verändert zurück.","Jetzt verstehst du, wie Form wirkt. Wiederholung und Variante wecken Erinnerung. Verschiedenheit und Kontrast wecken Erwartung."],"challenge":{"prompt":"Welches Schema passt?","options":["A–A'–B","A–B–C","A–B–A'"],"answer":2,"explain":"Kontrast in der Mitte, dann veränderte Rückkehr: A–B–A'."},"practice":[{"type":"gap","prompt":"Verschiedenheit und Kontrast wecken beim Hören nicht Erinnerung, sondern ___.","answers":["Erwartung","Erwartungen"],"hint":"Du fragst dich, wie es weitergeht.","explain":"Wiederholung und Variante wecken Erinnerung, Verschiedenheit und Kontrast wecken Erwartung."},{"type":"choice","prompt":"Teil 1 erklingt, dann Teil 1 leicht verändert, dann etwas ganz Neues, zum Schluss Teil 1 unverändert. Welches Schema passt?","options":["A–B–C–A","A–A–B–A'","A–A'–B–A"],"answer":2,"explain":"Der Strich steht beim veränderten Teil. Der unveränderte Schluss ist wieder A."}]},{"heading":"Andere Baupläne","narration":["Zum Vergleich schaust du die Stücke deiner Freunde an. Ein Lied geht so: Zwei ähnliche Stollen, dann ein neuer, längerer Abgesang. Das ist die **Barform**, A–A'–B.","Ein Klavierstück kehrt immer wieder zu A zurück. Mit immer neuen Zwischenteilen entsteht das **Kettenrondo**: A–B–A–C–A–D–A.","Im Jazz heisst ein Durchgang durch die ganze Form **Chorus**. Ein Standard-Chorus umfasst 32 Takte, meist A–A–B–A."],"challenge":{"prompt":"Du hörst: Thema, Neues, Thema, wieder Neues, Thema. Was ist es?","options":["Ein Rondo","Eine Barform","Eine Periode"],"answer":0,"explain":"Ein Teil kehrt immer wieder, dazwischen steht jedes Mal etwas Neues.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Im Jazz heisst ein Durchgang durch die ganze Form ___.","answers":["Chorus","ein Chorus"],"hint":"Das englische Wort bedeutet auch «Refrain».","explain":"Ein Standard-Chorus hat 32 Takte, meist A–A–B–A."},{"type":"number","prompt":"Ein Jazzstandard hat 32 Takte in der Form A–A–B–A. Alle Teile sind gleich lang. In welchem Takt beginnt der B-Teil?","kind":"number","exprs":["2*8+1"],"vars":[],"explain":"Jeder Teil hat $32:4=8$ Takte. Nach zweimal A sind 16 Takte vorbei, B beginnt in Takt 17."}]},{"heading":"Zwei Gegenspieler","narration":["Dein Stück ist ein Sonaten-Kopfsatz in C-Dur. Ein lebhaftes Thema eröffnet. Später erscheint ein ruhiges, liedhaftes Thema.","Das ist die **Sonatenhauptsatzform**. Der erste Teil heisst **Exposition**. Hauptthema und Seitenthema werden vorgestellt. Die beiden Themen sind meist Gegensätze, im Charakter, im Aufbau und in der Harmonik.","Zwischen ihnen liegt eine Brücke. Eine **Überleitung** bereitet den Tonartwechsel vor. Am Ende steht ein Wiederholungszeichen: Die Exposition spielt man in der Regel zweimal."],"challenge":{"prompt":"Ein anderer Sonatensatz beginnt mit einem sanften, gesanglichen Hauptthema. Welches Seitenthema erwartest du am ehesten?","options":["Ein kräftiges, rhythmisches Thema","Ein ebenso sanftes, ruhiges Thema","Das Hauptthema, nur etwas leiser"],"answer":0,"explain":"Haupt- und Seitenthema sind meist Gegensätze. Zu einem sanften Hauptthema passt darum ein kräftiges Seitenthema."},"practice":[{"type":"gap","prompt":"In der Exposition liegt zwischen Hauptthema und Seitenthema eine Brücke. Sie heisst ___.","answers":["Überleitung","die Überleitung","Ueberleitung"],"hint":"Sie bereitet den Wechsel in die neue Tonart vor.","explain":"Die Überleitung führt vom Hauptthema zum Seitenthema."}]},{"heading":"Die Tonart des Seitenthemas","narration":["Das zweite Thema bringt eine neue Tonart. In einem Dur-Satz steht es in der Tonart der **Dominante**.","In einem Moll-Satz steht das Seitenthema in der **parallelen Durtonart**. In a-Moll käme das Seitenthema also in C-Dur, eine kleine Terz höher."],"challenge":{"prompt":"In welcher Tonart steht das ruhige Thema in der Exposition?","options":["G-Dur","c-Moll","F-Dur"],"answer":0,"explain":"Bei Dur steht das Seitenthema in der Dominanttonart, eine Quinte höher. Bei C-Dur ist das G-Dur."},"practice":[{"type":"gap","prompt":"Ein Kopfsatz steht in e-Moll. In der Exposition erwartest du das Seitenthema in ___.","answers":["G-Dur","G Dur"],"hint":"In Moll gilt die parallele Durtonart, eine kleine Terz höher.","explain":"Eine kleine Terz über e liegt g. Die Dominanttonart gilt nur bei Sätzen in Dur."}]},{"heading":"Die Rückkehr","narration":["Nach einem wilden Mittelteil voller Tonartwechsel hörst du wieder den Anfang. Jetzt stehen beide Themen in C-Dur.","Den wilden Teil davor nennst du **Durchführung**. Hier werden die Themen zerlegt und verarbeitet, frei durch viele Tonarten.","Jetzt ist alles in einer Tonart zu Hause. Die Überleitung braucht darum keinen Tonartwechsel mehr, der modulierende Teil entfällt."],"challenge":{"prompt":"Welcher Teil ist das?","options":["Exposition","Reprise","Durchführung"],"answer":1,"explain":"Die Reprise kehrt zum Beginn und zur Grundtonart zurück; beide Themen stehen in der Grundtonart."},"practice":[{"type":"choice","prompt":"Ein Sonatensatz steht in D-Dur. In welcher Tonart steht das Seitenthema in der Reprise?","options":["In A-Dur","In h-Moll","In D-Dur"],"answer":2,"explain":"In der Reprise stehen beide Themen in der Grundtonart. A-Dur gilt in der Exposition."},{"type":"gap","prompt":"Der Teil zwischen Exposition und Reprise, in dem Themen durch viele Tonarten geführt werden, heisst ___.","answers":["Durchführung","die Durchführung","Durchfuehrung"],"hint":"Der Name enthält das Wort «führen».","explain":"In der Durchführung werden die Themen zerlegt und verarbeitet."}]},{"heading":"Der Schluss","narration":["Nach der Reprise folgt noch ein kurzer Teil, die **Coda**. Sie schliesst den Satz ab und bringt normalerweise kein neues Thema.","Es gibt Ausnahmen in der Grösse. Bei Beethoven wirkt die Coda oft wie eine zweite Durchführung, so lang und spannend ist sie.","Haben Haydn oder Mozart diese Form nach Rezept gebaut? Nein. Musikwissenschaftler haben sie nachträglich aus vielen Werken abgeleitet. Darum passt dein Stück vielleicht nicht in jedem Takt."],"challenge":{"prompt":"Dein Sonatensatz weicht an einer Stelle vom Schema ab. Was bedeutet das?","options":["Der Komponist kannte die Regel nicht","Das Schema ist nur ein späteres Modell","Dann ist es kein Sonatensatz"],"answer":1,"explain":"Das Modell beschreibt, was viele Werke gemeinsam haben. Einzelne Werke dürfen abweichen.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Der kurze Teil, der nach der Reprise den Satz abschliesst, heisst ___.","answers":["Coda","die Coda"],"hint":"Vier Buchstaben, italienisch.","explain":"Die Coda bringt normalerweise kein neues Thema."},{"type":"choice","prompt":"Woher stammt das Schema der Sonatenhauptsatzform?","options":["Haydn hat es als Regel für seine Schüler aufgeschrieben","Musikwissenschaftler haben es später aus Werken abgeleitet","Beethoven hat es mit seiner ersten Sinfonie festgelegt"],"answer":1,"explain":"Die Komponisten arbeiteten nicht nach diesem Rezept. Das Modell kam erst nachträglich."}]}]},"terms":[{"term":"Motiv","definition":"Musikalische Keimzelle aus mindestens zwei Tönen."},{"term":"Thema","definition":"Deutlich hervortretender, fest umrissener Hauptgedanke, meist aus Motiven gebaut; auf Wiederkehr und Verarbeitung angelegt."},{"term":"Periode","definition":"Meist achttaktige Einheit mit zwei ähnlichen Hälften (Vorder- und Nachsatz)."},{"term":"Barform","definition":"Form A–A'–B: Stollen, Stollen, Abgesang."},{"term":"Kettenrondo","definition":"Form A–B–A–C–A–D–A: ein Refrain wechselt mit immer neuen Teilen."},{"term":"Exposition","definition":"Erster Hauptteil der Sonatenhauptsatzform; stellt Haupt- und Seitenthema vor und wird wiederholt."},{"term":"Durchführung","definition":"Teil, in dem die Themen thematisch-motivisch verarbeitet werden, frei durch verschiedene Tonarten."}],"facts":[{"statement":"Ein Motiv besteht aus mindestens zwei Tönen.","isTrue":true,"explain":"So definiert das Schülerlexikon die Keimzelle."},{"statement":"Der Vordersatz endet meist auf der Tonika mit Ganzschluss.","isTrue":false,"explain":"Der Vordersatz endet meist mit Halbschluss auf der Dominante."},{"statement":"Bei einer Periode zählt der harmonische Verlauf mehr als die Taktzahl.","isTrue":true,"explain":"Abweichungen von acht Takten sind möglich; entscheidend ist die Harmonik."},{"statement":"Die Barform hat das Schema A–B–A.","isTrue":false,"explain":"Die Barform lautet A–A'–B: Stollen, Stollen, Abgesang."},{"statement":"Hauptthema und Seitenthema sind meist gegensätzlich.","isTrue":true,"explain":"Sie kontrastieren in Charakter, Aufbau und Harmonik."},{"statement":"In der Reprise steht das Seitenthema wieder in der Dominanttonart.","isTrue":false,"explain":"In der Reprise stehen beide Themen in der Grundtonart."},{"statement":"Die Coda führt typischerweise ein neues Thema ein.","isTrue":false,"explain":"Die Coda schliesst den Satz ab und bringt kein neues Material."},{"statement":"Die Exposition wird in der Regel zweimal gespielt.","isTrue":true,"explain":"Ein Wiederholungszeichen markiert ihr Ende."}],"quiz":[{"question":"Was ist ein Thema?","options":["Eine einzelne, besonders betonte Note","Ein prägnanter musikalischer Hauptgedanke","Der abschliessende Teil eines Satzes","Die Grundtonart eines ganzen Satzes"],"answer":1,"explain":"Das Thema ist der deutlich hervortretende Hauptgedanke."},{"question":"Welche Formungsprinzipien wecken Erinnerung?","options":["Kontrast und Beziehungslosigkeit","Verschiedenheit und Kontrast","Wiederholung und Variante","Modulation und Coda"],"answer":2,"explain":"Wiederholung und Variante gelten als Mittel der Erinnerung."},{"question":"Wie lautet das Schema des Kettenrondos?","options":["A–A'–B","A–B–A–C–A–D–A","A–A–B–A","A–B–C"],"answer":1,"explain":"Der Refrain A kehrt zwischen immer neuen Teilen zurück."},{"question":"Wo steht das Seitenthema, wenn die Grundtonart d-Moll ist?","options":["A-Dur","D-Dur","g-Moll","F-Dur"],"answer":3,"explain":"Bei Moll steht das Seitenthema in der parallelen Dur-Tonart, also F-Dur."},{"question":"Was passiert in der Durchführung?","options":["Die Themen werden verarbeitet, frei durch Tonarten","Das Stück endet","Die Exposition wird unverändert wiederholt","Eine langsame Einleitung beginnt"],"answer":0,"explain":"Durchführung = thematisch-motivische Arbeit mit freien Tonartwechseln."},{"question":"Was entfällt in der Reprise im Vergleich zur Exposition?","options":["Das Hauptthema vollständig","Das Seitenthema vollständig","Die modulierende Überleitung","Die Grundtonart des Satzes"],"answer":2,"explain":"Da beide Themen in der Grundtonart stehen, braucht es keine modulierende Überleitung."}],"cloze":[{"sentence":"Der Nachsatz endet meist auf der ___ (Ganzschluss).","answer":"Tonika","hint":"Grundakkord der Tonart"},{"sentence":"Die Barform besteht aus Stollen, Stollen und ___.","answer":"Abgesang","hint":"Teil B der Barform"},{"sentence":"Ein Standardjazzchorus umfasst ___ Takte.","answer":"32","hint":"Vier Teile à acht Takte"},{"sentence":"Die Überleitung in der Exposition bereitet den ___ vor.","answer":"Tonartwechsel","hint":"Modulation"},{"sentence":"Bei Beethoven hat die ___ oft den Charakter einer zweiten Durchführung.","answer":"Coda","hint":"Schlussteil"}],"sequences":[{"prompt":"Ordne die Teile der Sonatenhauptsatzform.","items":["Exposition","Durchführung","Reprise","Coda"]}],"exam":[{"question":"Ein Abschnitt deines Stücks hat 10 Takte: Vordersatz, ein eingeschobener Teil, Nachsatz mit Ganzschluss. Wie beurteilst du ihn?","options":["Keine Periode, da nicht acht Takte lang","Barform aus Stollen und Abgesang","Periode mit eingeschobenem Zwischensatz","Kurze Durchführung mit Schlusskadenz"],"answer":2,"explain":"Zwischensätze sind möglich; entscheidend ist der harmonische Verlauf, nicht die Taktzahl."},{"question":"Ein Lied: Teil 1, Teil 1 leicht verändert, dann ein neuer, längerer Schlussteil. Welche Form?","options":["Rondo","Barform A–A'–B","Liedform A–B–A","Reprisenbarform A–A–B–A"],"answer":1,"explain":"Zwei ähnliche Stollen und ein Abgesang ergeben die Barform."},{"question":"In einem Kopfsatz in A-Dur erscheint in der Exposition ein ruhiges, lyrisches Thema. In welcher Tonart erwartest du es?","options":["A-Dur","fis-Moll","D-Dur","E-Dur"],"answer":3,"explain":"In Dur steht das Seitenthema in der Dominanttonart; die Dominante von A-Dur ist E-Dur."},{"question":"Du hörst ein Rondo. Woran erkennst du das Hauptthema am sichersten?","options":["Es kehrt zwischen den Teilen immer wieder","Es ist immer der leiseste Teil des Satzes","Es erklingt nur ein einziges Mal am Anfang","Es steht immer erst ganz am Schluss"],"answer":0,"explain":"Ein Thema ist auf Wiederkehr angelegt; im Rondo kehrt A zwischen B, C, D zurück."},{"question":"In einem Abschnitt wechseln die Tonarten ständig, und du hörst nur Bruchstücke der Themen. Wo bist du?","options":["Exposition","Reprise","Durchführung","Einleitung"],"answer":2,"explain":"Die Durchführung verarbeitet Themen oder Teile davon, frei durch verschiedene Tonarten."},{"question":"Welche Aussage über die Sonatenhauptsatzform stimmt?","options":["Komponisten folgten ihr bewusst als Vorlage","Musikwissenschaftler leiteten sie aus der Analyse von Werken ab","Sie entstand im Barock","Sie kommt vor allem im Schlusssatz von Liedern vor"],"answer":1,"explain":"Die Form wurde nachträglich aus Analysen klassischer Werke abgeleitet."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Themen und Form des eigenen Stücks",
+  "emoji": "🗺️",
+  "summary": "Motive, Haupt- und Nebenthemen finden und die Form des Vortragsstücks begründet beschreiben.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Formenlehre (Musik)",
+    "url": "https://de.wikipedia.org/wiki/Formenlehre_(Musik)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Sonatensatzform",
+    "url": "https://de.wikipedia.org/wiki/Sonatensatzform"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Rondo (Musik)",
+    "url": "https://de.wikipedia.org/wiki/Rondo_(Musik)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Liedform",
+    "url": "https://de.wikipedia.org/wiki/Liedform"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Themen und Form des eigenen Stücks",
+   "blocks": [
+    {
+     "title": "Motiv, Thema, Haupt- und Nebenthema",
+     "lernziele": [
+      "musik-16"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Formenlehre (Musik), CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Sonatensatzform, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Das **Motiv** ist der kleinste Baustein mit eigenem Gesicht: wenige Töne mit einem markanten Rhythmus oder Sprung. Es kehrt wieder, auch auf anderer Höhe.",
+      "Das **Thema** ist ein abgeschlossener Gedanke aus mehreren Motiven, oft vier oder acht Takte lang. Es prägt das Stück. Zwei Abschnitte verhalten sich darin häufig wie Frage und Antwort (4 + 4 Takte). Das heisst **Periode**.",
+      "Das **Hauptthema** hörst du meist zuerst, es steht in der Grundtonart und kehrt an wichtigen Stellen wieder. Ein **Nebenthema** (Seitenthema) kommt später, oft in anderer Tonart und mit anderem Charakter.",
+      "So findest du sie: Was würdest du nachpfeifen? Was kommt mehrmals? Wo ändert sich die Stimmung deutlich? Markiere diese Stellen mit Taktzahlen in den Noten."
+     ],
+     "intro": {
+      "hook": "Drei Töne können genügen, um ein ganzes Stück zusammenzuhalten.",
+      "why": "",
+      "goals": [
+       "Du findest in einem Stück Motive und unterscheidest Haupt- und Nebenthema."
+      ]
+     },
+     "keyPoints": [
+      "Motiv: kleinster Baustein. Thema: fertiger Gedanke.",
+      "Hauptthema: zuerst, Grundtonart, kehrt wieder.",
+      "Nebenthema: später, oft andere Tonart, anderer Charakter."
+     ],
+     "examples": [
+      {
+       "concept": "Motiv",
+       "example": "Der Anfang von Beethovens 5. Sinfonie: drei kurze Töne, ein langer. Daraus wächst fast der ganze erste Satz."
+      }
+     ],
+     "story": {
+      "title": "Motiv, Thema, Haupt- und Nebenthema",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Vom Motiv zum Thema",
+        "narration": [
+         "Ein Motiv erkennst du an **Rhythmus** und **Richtung**. Steht dieselbe Figur einen Ton höher, ist es immer noch dasselbe Motiv. Wird sie Stufe für Stufe versetzt, heisst das Sequenz.",
+         "Das Thema endet mit einem **Schluss**. Danach atmet die Musik."
+        ],
+        "challenge": {
+         "prompt": "Eine Figur «kurz-kurz-lang» erscheint dreimal hintereinander, jedes Mal einen Ton höher. Was ist das?",
+         "options": [
+          "Drei verschiedene Themen nacheinander",
+          "Ein Hauptthema mit zwei Nebenthemen",
+          "Ein Motiv, das als Sequenz versetzt wird"
+         ],
+         "answer": 2,
+         "explain": "Rhythmus und Gestalt bleiben, nur die Höhe ändert sich."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was unterscheidet ein Thema von einem Motiv?",
+          "options": [
+           "Es ist ein abgeschlossener Gedanke",
+           "Es wird immer lauter gespielt",
+           "Es kommt nur einmal im Stück vor"
+          ],
+          "answer": 0,
+          "explain": "Ein Thema besteht meist aus mehreren Motiven."
+         }
+        ]
+       },
+       {
+        "heading": "Haupt- und Nebenthema",
+        "narration": [
+         "Vergleiche zwei Themen nach **Tonart, Bewegung, Lautstärke, Lage**. Beispiel: Das eine ist laut, punktiert und in D-Dur. Das andere ist leise, gebunden und in A-Dur.",
+         "Die Kontraste nennst du an der Prüfung mit Stellenangabe: «Ab Takt 17 beginnt das **Nebenthema**, es ist gesanglicher und steht in der Dominanttonart.»"
+        ],
+        "challenge": {
+         "prompt": "Woran erkennst du das Hauptthema am ehesten?",
+         "options": [
+          "Es steht am Anfang und kehrt wieder",
+          "Es ist das längste und leiseste",
+          "Es steht in einer fremden Tonart"
+         ],
+         "answer": 0,
+         "explain": "Nach einer allfälligen Einleitung tritt es als Erstes auf."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Ein Abschnitt ab Takt 20 bringt eine neue, weiche Melodie in der Paralleltonart. Was ist das wohl?",
+          "options": [
+           "Ein Nebenthema",
+           "Eine Kadenz",
+           "Ein Motiv des Hauptthemas"
+          ],
+          "answer": 0,
+          "explain": "Neue Melodie, neue Tonart, neuer Charakter."
+         },
+         {
+          "type": "gap",
+          "prompt": "Ein kleinster Baustein aus wenigen Tönen heisst ___.",
+          "answers": [
+           "Motiv"
+          ],
+          "hint": "kürzer als ein Thema",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Motiv",
+       "definition": "kleinste erkennbare musikalische Gestalt"
+      },
+      {
+       "term": "Thema",
+       "definition": "geschlossener musikalischer Hauptgedanke"
+      },
+      {
+       "term": "Periode",
+       "definition": "Thema aus Vordersatz und Nachsatz, oft 4 + 4 Takte"
+      },
+      {
+       "term": "Nebenthema",
+       "definition": "weiteres Thema mit eigenem Charakter, auch Seitenthema"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Ein Thema ist oft acht Takte lang und zweigeteilt.",
+       "isTrue": true,
+       "explain": "Vier Takte Frage, vier Takte Antwort."
+      },
+      {
+       "statement": "Ein Motiv bleibt auch in anderer Tonhöhe erkennbar.",
+       "isTrue": true,
+       "explain": "Rhythmus und Richtung verraten es."
+      },
+      {
+       "statement": "Das Nebenthema steht immer in derselben Tonart wie das Hauptthema.",
+       "isTrue": false,
+       "explain": "Meistens steht es zuerst in einer anderen."
+      },
+      {
+       "statement": "Jedes Stück hat genau zwei Themen.",
+       "isTrue": false,
+       "explain": "Manche haben nur eines, andere drei oder mehr."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Frage hilft beim Suchen des Hauptthemas?",
+       "options": [
+        "Welche Stelle ist am schwierigsten?",
+        "Welche Melodie kommt mehrmals wieder?",
+        "Welcher Ton ist der höchste?"
+       ],
+       "answer": 1,
+       "explain": "Wiederkehr macht einen Gedanken zum Hauptgedanken."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Ein Thema aus Vordersatz und Nachsatz heisst ___.",
+       "answer": "Periode",
+       "hint": "4 + 4 Takte"
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Wie beschreibst du ein Nebenthema am besten?",
+       "options": [
+        "Mit Takt, Tonart und Charakter",
+        "Mit deinem persönlichen Geschmack",
+        "Mit der Anzahl schwarzer Noten"
+       ],
+       "answer": 0,
+       "explain": "So kann die Prüferin die Stelle finden und prüfen."
+      },
+      {
+       "question": "Der Anfang einer Melodie aus vier Tönen taucht im ganzen Satz immer wieder auf. Wie nennst du ihn?",
+       "options": [
+        "Motiv",
+        "Periode",
+        "Coda"
+       ],
+       "answer": 0,
+       "explain": "Vier Töne sind ein Baustein, kein ganzes Thema."
+      },
+      {
+       "question": "Was ist eine Sequenz?",
+       "options": [
+        "Wiederholung einer Figur auf gleicher Höhe",
+        "Umkehrung der Reihenfolge aller Töne",
+        "Wiederholung einer Figur auf anderer Stufe"
+       ],
+       "answer": 2,
+       "explain": "Die Figur wandert Stufe für Stufe hinauf oder hinunter."
+      },
+      {
+       "question": "Ein Satz in D-Dur bringt zuerst ein kräftiges Thema in D-Dur, danach ein gesangliches in A-Dur. Was gilt?",
+       "options": [
+        "Das kräftige ist das Nebenthema",
+        "Beide sind Motive eines Themas",
+        "Das gesangliche ist das Nebenthema"
+       ],
+       "answer": 2,
+       "explain": "Das gesangliche Thema steht in der Dominanttonart und hat einen anderen Charakter."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Die Form des eigenen Stücks bestimmen",
+     "lernziele": [
+      "musik-16"
+     ],
+     "sources": [
+      {
+       "source": 3,
+       "location": "Wikipedia – Rondo (Musik), CC BY-SA 4.0"
+      },
+      {
+       "source": 4,
+       "location": "Wikipedia – Liedform, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Formenlehre (Musik), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Lege eine Tabelle an mit vier Spalten: **Takte, Buchstabe, Tonart, Merkmal**. Gehe das Stück Abschnitt für Abschnitt durch. Grenzen erkennst du an Schlüssen, Pausen, Doppelstrichen, neuen Vorzeichen und neuen Themen.",
+      "Lies dann die Buchstabenfolge. AB: zweiteilig. ABA: dreiteilig. ABACA: Rondo. A A′ A″: Variationen. Zwei Themen mit Verarbeitung und Wiederkehr: Sonatenform. Strophe und Refrain im Wechsel: Songform.",
+      "Nicht jedes Stück passt genau. Dann beschreibst du, **was wiederkehrt** und was nicht. Formmodelle sind Hilfen, keine Vorschriften.",
+      "Jazz hat eine eigene Form: Zuerst kommt das Thema, dann Soli über dieselben Akkorde, am Schluss wieder das Thema."
+     ],
+     "intro": {
+      "hook": "Aus deinen Notenseiten wird ein Plan, der auf eine Karteikarte passt.",
+      "why": "",
+      "goals": [
+       "Du erstellst einen Formplan mit Takten, Buchstaben und Tonarten und begründest die Form."
+      ]
+     },
+     "keyPoints": [
+      "Formplan: Takte, Buchstabe, Tonart, Merkmal.",
+      "Grenzen: Schluss, Pause, Doppelstrich, neues Thema.",
+      "Immer begründen, warum ein Abschnitt gleich oder neu ist."
+     ],
+     "examples": [
+      {
+       "concept": "Jazz-Stück",
+       "example": "Thema (32 Takte) – Solo Saxophon – Solo Klavier – Thema. Die Akkordfolge bleibt durchgehend gleich."
+      }
+     ],
+     "story": {
+      "title": "Die Form des eigenen Stücks bestimmen",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Den Plan erstellen",
+        "narration": [
+         "Höre das Stück mit Stift und Uhr. Notiere bei jedem deutlichen **Neubeginn** die Zeit. Vergleiche danach mit den Noten und trage die Takte ein.",
+         "Gib erst am Ende **Buchstaben**. So merkst du, dass Abschnitt 5 der gleiche ist wie Abschnitt 1."
+        ],
+        "challenge": {
+         "prompt": "Dein Plan ergibt A (a-Moll) – B (F-Dur) – A (a-Moll) – C (a-Moll, neuer Bass) – A (a-Moll). Welche Form ist das?",
+         "options": [
+          "Sonatenform",
+          "Variationen",
+          "Rondo"
+         ],
+         "answer": 2,
+         "explain": "Der Refrain A kehrt mehrmals wieder, dazwischen steht jeweils Neues."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Woran erkennst du eine Abschnittsgrenze in den Noten am ehesten?",
+          "options": [
+           "An einem Fingersatz über der Note",
+           "An einer neuen Zeile auf dem Papier",
+           "An einem Doppelstrich mit neuen Vorzeichen"
+          ],
+          "answer": 2,
+          "explain": "Ein Zeilenwechsel ist nur eine Frage des Platzes."
+         }
+        ]
+       },
+       {
+        "heading": "Die Form begründen",
+        "narration": [
+         "Sage die Form in **einem Satz**, dann nenne je Abschnitt ein Merkmal: «Es ist ein Rondo, weil das Hauptthema dreimal unverändert kommt.»",
+         "Erwähne auch **Abweichungen**: eine Einleitung, eine Überleitung, eine Coda. Das zeigt, dass du genau hingeschaut hast."
+        ],
+        "challenge": {
+         "prompt": "Ein Popsong hat die Folge Strophe, Refrain, Strophe, Refrain, neuer Teil, Refrain. Wie beschreibst du die Form gut?",
+         "options": [
+          "Alle Teile sind verschieden, darum hat der Song keine Form",
+          "Der Song ist eine Fuge, weil der Refrain mehrmals einsetzt",
+          "Der Refrain kehrt wieder, vor dem Schluss kommt etwas Neues"
+         ],
+         "answer": 2,
+         "explain": "Genannt wird, was wiederkehrt und was neu ist."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Dein Stück passt zu keinem Modell genau. Was tust du?",
+          "options": [
+           "Ich nenne trotzdem die Sonatenform",
+           "Ich beschreibe Wiederkehr und Kontrast",
+           "Ich lasse die Frage nach der Form aus"
+          ],
+          "answer": 1,
+          "explain": "Genaue Beschreibung zählt mehr als ein falsches Etikett."
+         },
+         {
+          "type": "gap",
+          "prompt": "Ein Abschnitt, der zwei Themen verbindet, heisst ___.",
+          "answers": [
+           "Überleitung"
+          ],
+          "hint": "Er leitet über.",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Formplan",
+       "definition": "Übersicht der Abschnitte mit Takten, Tonart und Merkmalen"
+      },
+      {
+       "term": "Überleitung",
+       "definition": "verbindender Abschnitt ohne eigenes Thema"
+      },
+      {
+       "term": "Songform",
+       "definition": "Form der Popmusik und des Jazz, zum Beispiel A A B A"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Formmodelle beschreiben Stücke, schreiben sie aber nicht vor.",
+       "isTrue": true,
+       "explain": "Viele Stücke weichen vom Modell ab."
+      },
+      {
+       "statement": "Im Jazz steht das Thema oft am Anfang und am Schluss.",
+       "isTrue": true,
+       "explain": "Dazwischen stehen die Soli."
+      },
+      {
+       "statement": "Jede neue Seite in den Noten ist ein neuer Abschnitt.",
+       "isTrue": false,
+       "explain": "Abschnitte entstehen durch die Musik, nicht durch das Papier."
+      },
+      {
+       "statement": "Ein Rondo erkennt man daran, dass kein Teil wiederkehrt.",
+       "isTrue": false,
+       "explain": "Im Rondo kehrt gerade der Refrain immer wieder."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was gehört nicht in einen Formplan?",
+       "options": [
+        "Die Tonart jedes Abschnitts",
+        "Die Taktzahlen der Abschnitte",
+        "Die Zahl deiner Übungsstunden"
+       ],
+       "answer": 2,
+       "explain": "Der Plan beschreibt das Stück, nicht das Üben."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Folge A A B A heisst in Pop und Jazz ___.",
+       "answer": "Songform",
+       "hint": "Song + …"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Arbeitsschritte für einen Formplan",
+       "items": [
+        "Stück ganz anhören",
+        "Grenzen mit Takten notieren",
+        "Abschnitte vergleichen und Buchstaben geben",
+        "Form benennen und begründen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Ein Stück hat ein Thema und fünf Abschnitte, in denen dieses Thema immer anders verziert wird. Welche Form?",
+       "options": [
+        "Variationen",
+        "Rondo",
+        "Dreiteilige Liedform"
+       ],
+       "answer": 0,
+       "explain": "Es kommen keine neuen Themen dazwischen."
+      },
+      {
+       "question": "Welche Begründung passt zur Aussage «Das Stück ist dreiteilig, ABA»?",
+       "options": [
+        "Das Stück steht im Dreivierteltakt",
+        "Nach dem Mittelteil kehrt das erste Thema zurück",
+        "Das Stück dauert genau drei Minuten"
+       ],
+       "answer": 1,
+       "explain": "Dreiteilig meint die Abschnitte, nicht den Takt."
+      },
+      {
+       "question": "Was ist eine Coda?",
+       "options": [
+        "Ein Vorspann vor dem ersten Hauptabschnitt",
+        "Ein Schlussteil nach dem letzten Hauptabschnitt",
+        "Ein Kontrastteil in der Mitte eines Stücks"
+       ],
+       "answer": 1,
+       "explain": "Der Vorspann heisst Einleitung."
+      },
+      {
+       "question": "Wozu gibst du die Buchstaben erst am Ende?",
+       "options": [
+        "Dann weisst du, wie lang das Stück ist",
+        "Dann kannst du alle Abschnitte vergleichen",
+        "Dann sind die Noten schon auswendig gelernt"
+       ],
+       "answer": 1,
+       "explain": "Ob ein Teil wiederkehrt, siehst du erst im Überblick."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [
+       {
+        "title": "Formplan zu «Für Elise»",
+        "problem": "Bestimme die Form von Beethovens Klavierstück «Für Elise».",
+        "result": "Rondo A B A C A",
+        "steps": [
+         {
+          "explain": "Hauptthema (Refrain) mit dem Wechsel der Töne E und Dis, a-Moll",
+          "work": "\\text{A}"
+         },
+         {
+          "explain": "Neues, helleres Thema in F-Dur",
+          "work": "\\text{B}"
+         },
+         {
+          "explain": "Das Hauptthema kehrt wieder",
+          "work": "\\text{A}"
+         },
+         {
+          "explain": "Unruhiger Teil mit ständig wiederholtem Basston A",
+          "work": "\\text{C}"
+         },
+         {
+          "explain": "Nochmals das Hauptthema bis zum Schluss",
+          "work": "\\text{A}"
+         }
+        ]
+       }
+      ],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,1 +1,737 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Jazz: von den Anfängen bis zum Bebop","emoji":"🎺","summary":"Wie Jazz um 1900 im Süden der USA entstand und sich über New Orleans, Dixieland, Chicago und Swing bis zum Bebop der 1940er entwickelte.","sources":[{"kind":"url","name":"Jazz – Wikipedia","url":"https://de.wikipedia.org/wiki/Jazz"},{"kind":"url","name":"Bebop – Wikipedia","url":"https://de.wikipedia.org/wiki/Bebop"}]},"groups":[{"title":"Jazzgeschichte bis zum Bebop","blocks":[{"title":"Jazz von den Wurzeln bis zum Bebop","emoji":"🎷","lernziele":["musik-29"],"sources":[{"source":1,"location":"Geschichte: Wurzeln, New Orleans, Dixieland, Chicago, Swing, Bebop"},{"source":2,"location":"Entstehung, Merkmale, Musiker, Name"}],"overview":["Jazz entstand **um 1900** im Süden der USA. Vor allem afroamerikanische Musiker prägten ihn. Er mischt afroamerikanische Volksmusik wie **Blues, Worksongs und Spirituals** mit europäisch-amerikanischer Marsch-, Tanz- und Unterhaltungsmusik. Auch Ragtime und Minstrel-Shows flossen ein.","Aus Europa kamen **Melodik, Harmonik** und Instrumente. Aus Westafrika kamen **Improvisation**, Call and Response und synkopierte Rhythmen. Typische frühe Instrumente: Trompete, Posaune, Saxophon und Klavier.","Der erste echte Jazzstil ist der **New Orleans Jazz** (ab ca. 1905): kollektive Improvisation, Breaks, die Trompete führt. Daraus wurde **Dixieland** (ab ca. 1910), die weisse Variante mit glatteren Melodien. 1917 nahm die Original Dixieland Jass Band die **erste Jazzplatte** auf.","Im **Chicago Jazz** (ab ca. 1919) wurden Soli wichtiger als das Kollektiv, und das **Saxophon** trat hervor. Im **Swing** (ab ca. 1926) spielten wegen der Weltwirtschaftskrise **Big Bands**. Die Blütezeit lag etwa 1935 bis 1945. Swing gilt als populärster Jazzstil überhaupt.","Um **1940** entstand der **Bebop**, vor allem im Minton's Playhouse in Harlem, New York. Kleine Combos, rasende Tempi und komplexe Harmonien ersetzten die Big-Band-Routine. Bebop legte die Grundlage für den **Modern Jazz**."],"intro":{"hook":"Stell dir vor: In 40 Jahren wird aus Strassenmusik in New Orleans eine Kunstmusik, die selbst Profis kaum mitspielen können.","why":"An der Matura musst du die Jazzstile zeitlich ordnen und an ihren Merkmalen erkennen.","goals":["Du kannst die Wurzeln des Jazz aus Afrika und Europa benennen.","Du kannst New Orleans, Dixieland, Chicago, Swing und Bebop zeitlich ordnen.","Du kannst jeden Stil an typischen Merkmalen und Musikern erkennen."]},"keyPoints":["Jazz entstand um 1900 im Süden der USA aus afroamerikanischer und europäischer Musik.","Afrikanisches Erbe: Improvisation, Call and Response, Synkopen. Europäisches Erbe: Melodik, Harmonik, Instrumente.","New Orleans Jazz (ab ca. 1905): kollektive Improvisation, Trompete als Leitstimme; Louis Armstrong, Kid Ory.","Dixieland (ab ca. 1910): weisse Variante; erste Jazzplatte 1917 durch die Original Dixieland Jass Band.","Chicago Jazz (ab ca. 1919) bringt Soli und das Saxophon nach vorn; Swing (ab ca. 1926) ist die Zeit der Big Bands.","Bebop (ab ca. 1940): Quintett, extrem schnelle Tempi, komplexe Harmonik; Charlie Parker, Dizzy Gillespie, Thelonious Monk."],"examples":[{"concept":"Kollektive Improvisation (New Orleans)","example":"Wie ein Gespräch am Familientisch: Die Trompete erzählt die Hauptgeschichte, Klarinette und Posaune reden gleichzeitig dazwischen."},{"concept":"Big Band im Swing","example":"Ein einzelner Musiker konnte in der Weltwirtschaftskrise kaum überleben. Also schlossen sich viele zu grossen Orchestern zusammen – wie eine WG, die gemeinsam die Miete zahlt."},{"concept":"Bebop-Improvisation","example":"Charlie Parker behielt oft nur Form und Akkordfolge eines Stücks. Die Originalmelodie liess er weitgehend weg – wie ein Remix, der nur noch das Gerüst des Songs nutzt."},{"concept":"Name «Bebop»","example":"Musiker sangen sich schnelle Linien mit Scat-Silben wie «be», «re», «de», «bop» vor. Daraus wurde vermutlich der Name – populär gemacht hat ihn die Presse."}],"story":{"title":"Zeitreise durch den Jazz","setting":"Du bist Musikjournalist und reist mit einer Zeitmaschine von 1900 bis in die 1940er-Jahre durch die USA.","ending":"Zurück in der Gegenwart weisst du: Vom Strassenumzug in New Orleans bis zum Bebop-Club in Harlem führt eine klare Entwicklung – vom Kollektiv zum Solisten, vom Tanz zur Kunstmusik.","scenes":[{"heading":"Die Wurzeln, um 1900","narration":["Deine Zeitmaschine landet zuerst auf einem Markt im Süden. Jazz entstand **um 1900** im Süden der USA, als Mischung. Vor allem afroamerikanische Musiker prägten ihn.","Du hörst Arbeiter singen: Einer ruft, alle antworten. Das heisst **Call and Response**. Aus Westafrika kommen Improvisation, Synkopen und **Call and Response**. Synkopen sind Betonungen gegen den Takt.","Um die Ecke spielt eine Marschkapelle. Aus Europa kommen Melodik, Harmonik und die meisten Instrumente, dazu Märsche und Tänze.","Beides mischt sich: **Blues**, Arbeitslieder (Worksongs) und Spirituals treffen auf europäisch-amerikanische Tanzmusik. Auch der Ragtime für Klavier gehört dazu."],"challenge":{"prompt":"Ein Prediger ruft eine Zeile, die Gemeinde antwortet singend. Was lebt hier weiter?","options":["Die europäische Harmonik","Der Marsch","Eine Tradition aus Westafrika"],"answer":2,"explain":"Ruf und Antwort stammen aus Westafrika und prägen Spirituals, Blues und Jazz.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Betonungen gegen den Takt, wie sie im Jazz typisch sind, heissen ___.","answers":["Synkopen","Synkope","Synkopierung"],"hint":"Das Wort beginnt mit «Syn-».","explain":"Sie kommen wie Improvisation und Call and Response aus Westafrika."},{"type":"choice","prompt":"Welcher Beitrag zum Jazz stammt vor allem aus Europa?","options":["Harmonik und die meisten Instrumente","Call and Response","Improvisation und Synkopen"],"answer":0,"explain":"Aus Europa kommen Melodik, Harmonik, Instrumente, Märsche und Tänze. Das andere stammt aus Westafrika."}]},{"heading":"New Orleans, um 1905","narration":["Eine Band zieht durch die Strassen. Die Trompete spielt die Melodie. Klarinette und Posaune improvisieren gleichzeitig um sie herum. Niemand spielt ein langes Solo."],"challenge":{"prompt":"Welches Merkmal hörst du hier?","options":["Schnelles Bebop-Quintett mit Unisono-Thema","Kollektive Improvisation, Trompete führt","Grosse Big Band mit Saxophonsätzen und Riffs"],"answer":1,"explain":"Kollektive Improvisation und die Trompete als Leitstimme kennzeichnen den New Orleans Jazz."},"practice":[{"type":"gap","prompt":"Im New Orleans Jazz improvisieren mehrere Bläser gleichzeitig. Man spricht von ___ Improvisation.","answers":["kollektiver","kollektive","kollektiv"],"hint":"Das Wort bedeutet «gemeinschaftlich».","explain":"Trompete, Klarinette und Posaune spielen zugleich, lange Soli gibt es kaum."},{"type":"choice","prompt":"Welcher Satz beschreibt die Rollen im New Orleans Jazz richtig?","options":["Das Saxophon führt, die Trompete begleitet","Jeder spielt nacheinander ein langes Solo","Alle Bläser spielen dieselbe notierte Stimme","Klarinette und Posaune umspielen die Trompete"],"answer":3,"explain":"Die Trompete trägt die Melodie. Die anderen improvisieren um sie herum."}]},{"heading":"Ein Plattenladen, 1917","narration":["Eine neue Schallplatte verkauft sich über eine Million Mal. Die Band ist weiss und spielt glatter und technisch sauberer als die Strassenbands, die du kennst.","Diesen Stil weisser Bands hört man seit etwa 1910. Mit der Platte von 1917 wird er im ganzen Land bekannt."],"challenge":{"prompt":"Wer hat diese erste Jazzplatte aufgenommen?","options":["Original Dixieland Jass Band","Louis Armstrong","Earl Hines and His Orchestra"],"answer":0,"explain":"Die Original Dixieland Jass Band nahm am 26. Februar 1917 die erste Jazzplatte auf – Dixieland, die weisse Variante des New Orleans Jazz."},"practice":[{"type":"number","prompt":"In welchem Jahr erschien die erste Jazzplatte?","kind":"number","exprs":["1917"],"vars":[],"explain":"Die Original Dixieland Jass Band nahm sie im Februar 1917 auf."},{"type":"choice","prompt":"Warum ist die erste Jazzplatte historisch auch heikel?","options":["Sie wurde nie verkauft","Eine weisse Band wurde damit bekannt, obwohl vor allem Schwarze den Jazz prägten","Sie enthielt gar keinen Jazz, sondern Marschmusik"],"answer":1,"explain":"Jazz entstand vor allem durch afroamerikanische Musiker. Den ersten grossen Plattenerfolg hatte aber eine weisse Band."}]},{"heading":"Chicago, 1920er","narration":["Junge Amateure, oft Studenten, versuchen den Stil aus dem Süden nachzuspielen. Ein Kornettist namens Bix Beiderbecke spielt ein langes Solo. Daneben fällt dir ein Saxophon auf.","Wie kam der Jazz in den Norden? Nach 1910 zogen viele Musiker aus dem Süden weg, auf der Suche nach Arbeit. Chicago wurde das neue Zentrum. Ab etwa 1919 entstand dort ein eigener Stil."],"challenge":{"prompt":"Was ist hier neu gegenüber New Orleans?","options":["Die Trompete schweigt nun vollständig und lange.","Es wird nur noch kollektiv improvisiert.","Soli werden wichtiger, das Saxophon tritt vor."],"answer":2,"explain":"Im Chicago Jazz zählten Soli mehr als die Kollektivimprovisation, und das Saxophon wurde erstmals wichtig."},"practice":[{"type":"gap","prompt":"Nach 1910 zogen viele Musiker aus dem Süden nach Norden. Das neue Zentrum des Jazz wurde ___.","answers":["Chicago"],"hint":"Eine Grossstadt am Michigansee.","explain":"Sie suchten im Norden Arbeit. Ab etwa 1919 entstand ein eigener Stil."},{"type":"choice","prompt":"Eine Aufnahme aus den 1920ern: Nach dem Thema spielt ein Kornett allein lange, dann ein Saxophon allein. Welcher Stil passt?","options":["Chicago Jazz","New Orleans Jazz","Bebop"],"answer":0,"explain":"Lange Soli und das Saxophon sind im Chicago Jazz neu. In New Orleans improvisierten alle zusammen."}]},{"heading":"Ein Ballsaal, späte 1930er","narration":["Ein grosses Orchester spielt. Hunderte tanzen. Die Musiker erzählen dir, allein hätten sie in der Wirtschaftskrise nicht überleben können.","Der Saal ist voll, die Radios spielen nichts anderes. Kein anderer Jazzstil war je so populär. Doch ein junger Trompeter klagt: «Jeden Abend dieselben Nummern. Das ist nur noch Geschäft.»","Bei rund fünfzehn Leuten kann nicht jeder frei drauflosspielen. Darum gibt es feste **Arrangements**, also vorher aufgeschriebene Stimmen. Angefangen hat dieser Stil etwa 1926."],"challenge":{"prompt":"In welchem Stil bist du gelandet?","options":["Bebop","Swing","Dixieland"],"answer":1,"explain":"Swing ist die Zeit der Big Bands; wegen der Weltwirtschaftskrise taten sich die Musiker zusammen. Blütezeit etwa 1935–1945."},"practice":[{"type":"gap","prompt":"Vorher aufgeschriebene Stimmen für eine Big Band heissen ___.","answers":["Arrangements","Arrangement","ein Arrangement"],"hint":"Das Wort kommt aus dem Französischen und beginnt mit A.","explain":"Bei rund fünfzehn Leuten kann nicht jeder frei improvisieren."},{"type":"choice","prompt":"Warum passt der Swing besonders gut in den Ballsaal?","options":["Er ist rasend schnell und voller Brüche","Eine grosse Band spielt tanzbare, arrangierte Musik","Er wird nur von einem Klavier gespielt"],"answer":1,"explain":"Swing war Tanzmusik für grosse Säle. Rasend schnell und nicht tanzbar war erst der Bebop."}]},{"heading":"Minton's Playhouse, Harlem, frühe 1940er","narration":["Ein Quintett spielt: Trompete, Altsaxophon, Klavier, Kontrabass, Schlagzeug. Das Tempo ist rasend schnell. Trompete und Saxophon spielen das Thema unisono. Tanzen kann hier niemand.","In diesem Club, Minton's Playhouse in Harlem, ist der **Bebop** entstanden. Junge Musiker wie **Charlie Parker**, **Dizzy Gillespie** und **Thelonious Monk** treffen sich hier nach der Arbeit.","Du fragst nach dem Grund. Sie hatten genug von der Routine des kommerziellen Swing. In einer kleinen Combo kann jeder lange und frei spielen."],"challenge":{"prompt":"Welche Aussage passt zu dieser Musik?","options":["Sie wurde von Kritik und Publikum sofort gefeiert.","Sie ist vor allem Tanzmusik für grosse Ballsäle.","Sie ist komplexer als Swing und keine Tanzmusik."],"answer":2,"explain":"Bebop war harmonisch komplexer, rasend schnell und für die Musiker keine Tanz- oder Unterhaltungsmusik. Kritik und Publikum lehnten ihn anfangs weitgehend ab."},"practice":[{"type":"gap","prompt":"Charlie Parker, Dizzy Gillespie und Thelonious Monk prägten in Harlem den ___.","answers":["Bebop","Bop","Be-Bop"],"hint":"Der Name klingt wie gesungene Scat-Silben.","explain":"Er entstand Anfang der 1940er in Clubs wie Minton’s Playhouse."},{"type":"choice","prompt":"Welcher Vergleich von Swing und Bebop stimmt?","options":["Swing: kleine Combo – Bebop: Big Band","Swing: für Kenner – Bebop: für den Tanzsaal","Swing: feste Arrangements – Bebop: lange freie Soli"],"answer":2,"explain":"Die Big Band braucht Arrangements. In der kleinen Combo kann jeder lange improvisieren."}]},{"heading":"Nach dem Konzert","narration":["**Charlie Parker** setzt sich zu dir. Du fragst, wie er improvisiert. Er nimmt ein bekanntes Stück. Form und Akkorde bleiben, die alte Melodie verschwindet fast. Darüber spielt er seine eigenen, schnellen Linien.","Und das seltsame Wort? Der Name kommt wohl von Scat-Silben wie «be» und «bop», mit denen sich die Musiker Linien vorsangen. Bekannt gemacht hat ihn die Presse, nicht die Musiker selbst.","Noch schütteln viele den Kopf. Aber der Stil setzt sich durch. Er legt die Grundlage für den **Modern Jazz**."],"challenge":{"prompt":"Du hörst ein Bebop-Stück und erkennst die Akkorde eines alten Schlagers, aber nicht die Melodie. Warum?","options":["Die Band hat die Melodie vergessen","Das Gerüst blieb, die Linie ist neu","Der Schlager wurde vom Bebop kopiert"],"answer":1,"explain":"Bebop-Musiker nutzten gern bekannte Akkordfolgen und erfanden neue Melodien dazu.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Der Name «Bebop» kommt wohl vom ___, dem Singen mit sinnlosen Silben.","answers":["Scat","Scat-Gesang","Scatten","Scatgesang","Scat Gesang"],"hint":"Ein kurzes englisches Wort mit vier Buchstaben.","explain":"Mit Silben wie «be» und «bop» sangen sich die Musiker Linien vor."},{"type":"choice","prompt":"Du improvisierst über einen bekannten Schlager wie Charlie Parker. Was behältst du bei?","options":["Die Melodie, aber neue Akkorde","Die Form und die Akkorde","Nur den Text"],"answer":1,"explain":"Form und Akkorde bleiben das Gerüst. Darüber entsteht eine neue, schnelle Linie."}]},{"heading":"Dein Notizbuch","narration":["Du hältst fest, wen du getroffen hast, nach Geburtsjahr: den Posaunisten Kid Ory 1886, den Bandleader Duke Ellington 1899, den Trompeter Louis Armstrong 1901, den Klarinettisten Benny Goodman 1909. Die Bebop-Leute sind jünger: Gillespie 1917, Parker 1920.","Dann die Zeitgeschichte. 1865 endet die Sklaverei in den USA. 1920 beginnt die **Prohibition**, das Alkoholverbot. Jazz läuft nun in geheimen Bars.","1925 macht Armstrong die ersten Aufnahmen mit seinen **Hot Five**. 1929 stürzt die Börse an der Wall Street ab. 1938 spielt Goodman in der **Carnegie Hall**, einem Saal für klassische Musik. 1945 nimmt Parker «Ko-Ko» auf."],"challenge":{"prompt":"Warum war Goodmans Konzert von 1938 ein Zeichen?","options":["Jazz wurde dort zum ersten Mal aufgenommen","Jazz war damals sonst verboten","Jazz kam in einen Saal der klassischen Musik"],"answer":2,"explain":"In der Carnegie Hall hörte man sonst klassische Musik. Der Jazz war nun auch dort angekommen.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Mit seinen «Hot Five» machte 1925 der Trompeter Louis ___ berühmte Aufnahmen.","answers":["Armstrong"],"hint":"Sein Spitzname war «Satchmo».","explain":"Louis Armstrong wurde 1901 geboren und ist einer der bekanntesten Jazzmusiker."},{"type":"choice","prompt":"Welche Reihenfolge der Stile stimmt?","options":["New Orleans – Chicago – Swing – Bebop","Chicago – New Orleans – Bebop – Swing","New Orleans – Swing – Chicago – Bebop","Swing – New Orleans – Chicago – Bebop"],"answer":0,"explain":"Um 1900 New Orleans, in den 1920ern Chicago, ab etwa 1926 Swing, in den 1940ern Bebop."}]}]},"terms":[{"term":"Call and Response","definition":"Ruf und Antwort zwischen Stimmen oder Instrumenten; ein westafrikanisches Erbe im Jazz."},{"term":"Kollektive Improvisation","definition":"Mehrere Instrumente improvisieren gleichzeitig; typisch für den New Orleans Jazz."},{"term":"Dixieland","definition":"Weisse Variante des New Orleans Jazz ab ca. 1910, mit glatteren Melodien und saubererer Technik."},{"term":"Swing","definition":"Jazzstil ab ca. 1926, gespielt vor allem von Big Bands; Blütezeit etwa 1935–1945."},{"term":"Big Band","definition":"Grosses Jazzorchester; im Swing entstanden, weil Einzelmusiker in der Weltwirtschaftskrise kaum leben konnten."},{"term":"Bebop","definition":"Jazzstil ab ca. 1940 mit kleinen Combos, extrem schnellen Tempi und komplexer Harmonik; Grundlage des Modern Jazz."},{"term":"Scat","definition":"Gesang mit sinnlosen Silben; Silben wie «be» und «bop» gaben dem Bebop vermutlich den Namen."}],"facts":[{"statement":"Jazz entstand um 1900 im Süden der USA.","isTrue":true,"explain":"Er wurde vor allem von afroamerikanischen Musikern geprägt."},{"statement":"Improvisation und synkopierte Rhythmen stammen aus der europäischen Tradition.","isTrue":false,"explain":"Sie gehören zum westafrikanischen Erbe; aus Europa kamen Melodik, Harmonik und Instrumente."},{"statement":"Die erste Jazzplatte wurde 1917 von der Original Dixieland Jass Band aufgenommen.","isTrue":true,"explain":"Aufnahme am 26. Februar 1917; die Platte verkaufte sich über eine Million Mal."},{"statement":"Im Chicago Jazz wurde die kollektive Improvisation wichtiger als die Soli.","isTrue":false,"explain":"Umgekehrt: Einzelne Soli gewannen gegenüber der Kollektivimprovisation an Bedeutung."},{"statement":"Swing gilt als populärster Stil der Jazzgeschichte.","isTrue":true,"explain":"Seine Blütezeit lag etwa zwischen 1935 und 1945."},{"statement":"Bebop entstand vor allem in Clubs in New Orleans.","isTrue":false,"explain":"Zentrum war das Minton's Playhouse in Harlem, New York."},{"statement":"Die Standardbesetzung im Bebop war ein Quintett.","isTrue":true,"explain":"Trompete, Saxophon, Klavier, Kontrabass und Schlagzeug."},{"statement":"Den Begriff «Bebop» machten die Musiker selbst bekannt.","isTrue":false,"explain":"Populär gemacht hat ihn die Presse, nicht die Musiker."}],"quiz":[{"question":"Welche Elemente brachte die westafrikanische Tradition in den Jazz?","options":["Melodik, Harmonik und die festen Formschemata","Trompete, Klavier und Kontrabass","Marsch-, Tanz- und Unterhaltungsmusik","Improvisation, Call & Response, Synkopen"],"answer":3,"explain":"Melodik, Harmonik und Instrumente stammen aus Europa; Improvisation, Call and Response und Synkopen aus Westafrika."},{"question":"Welches Instrument führt im New Orleans Jazz die Melodie?","options":["Trompete","Saxophon","Klavier","Kontrabass"],"answer":0,"explain":"Die Trompete ist die Leitstimme, die anderen Bläser umspielen sie."},{"question":"Warum entstanden im Swing Big Bands?","options":["Weil Bebop-Musiker kleine Gruppen ablehnten","Weil Musiker in der Krise allein kaum überlebten","Weil Schallplatten in der Krise verboten waren","Weil Radiosender nur Orchester übertragen durften"],"answer":1,"explain":"Wegen der Weltwirtschaftskrise schlossen sich Musiker zu Big Bands zusammen."},{"question":"Welcher Musiker ist eine Schlüsselfigur des Chicago Jazz?","options":["Charlie Parker","Django Reinhardt","Bix Beiderbecke","Thelonious Monk"],"answer":2,"explain":"Der Kornettist Bix Beiderbecke prägte den Chicago Jazz."},{"question":"Wo lag das Zentrum der Bebop-Entstehung?","options":["Im Minton's Playhouse in Harlem","In den Strassen von New Orleans","In Kansas City","Im Hot Club de France"],"answer":0,"explain":"Laut Quelle war Minton's Playhouse in Harlem der Brennpunkt, nicht die Clubs der 52nd Street."},{"question":"Woher stammt vermutlich der Name «Bebop»?","options":["Von einem New Yorker Plattenlabel","Vom Namen eines Jazzclubs in Harlem","Von einem beliebten Tanzschritt","Von Scat-Silben wie «be» und «bop»"],"answer":3,"explain":"Musiker sangen sich schnelle Linien mit solchen Silben vor."}],"cloze":[{"sentence":"Jazz entstand um ___ im Süden der USA.","answer":"1900","hint":"Jahrhundertwende"},{"sentence":"Die weisse Variante des New Orleans Jazz heisst ___.","answer":"Dixieland","hint":"Stil ab ca. 1910"},{"sentence":"Im Chicago Jazz wurde das ___ erstmals ein wichtiges Jazzinstrument.","answer":"Saxophon","hint":"Holzblasinstrument aus Metall"},{"sentence":"Wegen der Weltwirtschaftskrise spielten Swing-Musiker in ___.","answer":"Big Bands","hint":"Grosse Orchester"},{"sentence":"Der Bebop legte die Grundlage für den ___ Jazz.","answer":"Modern","hint":"Gegenteil von «alt»"}],"sequences":[{"prompt":"Ordne die Jazzstile nach ihrer Entstehung.","items":["New Orleans Jazz (ca. 1905)","Dixieland (ca. 1910)","Chicago Jazz (ca. 1919)","Swing (ca. 1926)","Bebop (ca. 1940)"]}],"exam":[{"question":"Du hörst eine Aufnahme: schnelles Tempo, Quintett, Trompete und Saxophon spielen das Thema unisono, danach lange Soli über komplexe Akkordfolgen. Welche Einordnung ist am besten begründet?","options":["Swing, wegen der vielen ausgedehnten Soli","New Orleans Jazz, wegen der Trompete als Leitstimme","Bebop, wegen Unisono-Thema, Tempo und komplexer Harmonik","Chicago Jazz, wegen des Saxophons und der wichtigen Einzelsoli"],"answer":2,"explain":"Quintett, Unisono von Trompete und Saxophon, rasende Tempi und komplexe Harmonik sind typische Bebop-Merkmale."},{"question":"Welche Entwicklung beschreibt den Weg von New Orleans zum Chicago Jazz korrekt?","options":["Vom Kollektiv hin zu wichtigeren Einzelsoli","Von kleinen Combos hin zu grossen Big Bands","Von reiner Tanzmusik hin zu ernster Konzertmusik","Vom Saxophon hin zur Trompete als Leitstimme"],"answer":0,"explain":"In Chicago gewannen Soli gegenüber dem Kollektiv an Bedeutung; das Saxophon kam neu hinzu."},{"question":"Warum kehrten die Bebop-Musiker zu kleinen Combos zurück?","options":["Weil die Weltwirtschaftskrise Big Bands unbezahlbar machte","Weil sie die Routine des kommerziellen Swing ablehnten","Weil Plattenfirmen nur noch kleine Gruppen aufnahmen","Weil Dixieland-Bands die Big Bands verdrängt hatten"],"answer":1,"explain":"Swing war Grossgeschäft und drohte formelhaft zu werden; Bebop-Musiker wandten sich davon ab."},{"question":"Wie gingen Musiker wie Charlie Parker beim Improvisieren mit einem Stück um?","options":["Sie spielten die Melodie stets wörtlich nach.","Sie improvisierten fast nur kollektiv im Ensemble.","Sie vereinfachten die Akkorde zu schlichten Dreiklängen.","Sie behielten Form und Akkorde, die Melodie trat zurück."],"answer":3,"explain":"Im Bebop lockerte sich die Bindung an die Melodie; Form und Harmonien blieben das Gerüst."},{"question":"Welche Aussage über die Wurzeln des Jazz ist korrekt?","options":["Jazz entstand in Europa und wanderte später in die USA.","Er mischt afroamerikanische mit europäischer Tanzmusik.","Er stammt ausschliesslich aus dem afroamerikanischen Blues.","Er entstand erst nach der ersten Jazzplatte von 1917."],"answer":1,"explain":"Jazz ist eine Mischung: Blues, Worksongs, Spirituals sowie Ragtime auf der einen, europäisch-amerikanische Musik auf der anderen Seite."},{"question":"Wie reagierten Kritik und Publikum zunächst auf den Bebop?","options":["Sie lehnten ihn weitgehend ab.","Er wurde sofort zum populärsten Stil.","Er wurde als neue Tanzmusik gefeiert.","Er wurde nur in Europa gehört."],"answer":0,"explain":"Bebop war schwer zugänglich und wurde anfangs weitgehend abgelehnt; erst später etablierte sich Jazz als Kunstmusik."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Jazz bis zum Bebop",
+  "emoji": "🎺",
+  "summary": "Den Weg des Jazz von Blues und New Orleans über den Swing zum Bebop mit Merkmalen und Gründen darstellen.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Jazz",
+    "url": "https://de.wikipedia.org/wiki/Jazz"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Blues",
+    "url": "https://de.wikipedia.org/wiki/Blues"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – New-Orleans-Jazz",
+    "url": "https://de.wikipedia.org/wiki/New-Orleans-Jazz"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Swing (Musikrichtung)",
+    "url": "https://de.wikipedia.org/wiki/Swing_(Musikrichtung)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Bebop",
+    "url": "https://de.wikipedia.org/wiki/Bebop"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Jazz bis zum Bebop",
+   "blocks": [
+    {
+     "title": "Wurzeln und New Orleans",
+     "lernziele": [
+      "musik-29"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Jazz, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Blues, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – New-Orleans-Jazz, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Jazz entstand um 1900 im Süden der USA in der **afroamerikanischen** Bevölkerung, deren Vorfahren als Sklaven verschleppt worden waren. Zwei Welten trafen zusammen: **europäische** Instrumente und Akkorde und **westafrikanische** Spielweisen wie Ruf und Antwort und versetzte Rhythmen.",
+      "Wurzeln sind **Spirituals** (religiöse Lieder), **Worksongs** (Arbeitslieder), **Ragtime** (Klaviermusik mit Synkopen) und der **Blues**. Der Blues hat meist **12 Takte** und drei Akkorde. Typisch sind **Blue Notes**: Töne, die zwischen unseren Tonstufen schweben, etwa zwischen kleiner und grosser Terz.",
+      "Der erste volle Jazzstil ist der **New-Orleans-Jazz**. Kornett oder Trompete spielt die Melodie, die Klarinette umspielt sie, die Posaune ergänzt unten. Alle drei gestalten gleichzeitig. Das nennt man **Kollektivimprovisation**. Darunter spielen Banjo oder Klavier, Tuba oder Bass und Schlagzeug.",
+      "Ab etwa 1917 zogen viele Musiker nach Norden, vor allem nach **Chicago**. Dort wurde das **Solo** wichtiger. Der überragende Solist war der Trompeter **Louis Armstrong**. Weisse Bands spielten eine eigene Variante, den **Dixieland**. Eine solche Band machte 1917 die erste Jazz-Schallplatte."
+     ],
+     "intro": {
+      "hook": "Trompete, Klarinette und Posaune reden gleichzeitig, und trotzdem versteht man jeden.",
+      "why": "",
+      "goals": [
+       "Du erklärst die Wurzeln des Jazz und die Merkmale des New-Orleans-Stils."
+      ]
+     },
+     "keyPoints": [
+      "Wurzeln: Blues, Spiritual, Worksong, Ragtime.",
+      "New Orleans: Trompete, Klarinette, Posaune improvisieren gemeinsam.",
+      "Chicago: Solo wird wichtiger, Louis Armstrong."
+     ],
+     "examples": [
+      {
+       "concept": "Ruf und Antwort",
+       "example": "Eine Stimme singt eine Zeile, die Gruppe oder ein Instrument antwortet. Auch in der Popmusik hörst du das heute noch."
+      }
+     ],
+     "story": {
+      "title": "Wurzeln und New Orleans",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Der Blues als Wurzel",
+        "narration": [
+         "Die Form der Strophe ist **AAB**: eine Zeile, dieselbe Zeile nochmals, dann eine Antwort. Jede Zeile dauert vier Takte.",
+         "Der Text erzählt oft von Sorgen und Ungerechtigkeit. *To have the blues* heisst **traurig** sein."
+        ],
+        "challenge": {
+         "prompt": "Wie ist eine Bluesstrophe meistens gebaut?",
+         "options": [
+          "ABA, zusammen acht Takte",
+          "AAB, zusammen zwölf Takte",
+          "AABA, zusammen 32 Takte"
+         ],
+         "answer": 1,
+         "explain": "Die erste Zeile wird wiederholt, dann folgt die Antwort."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was ist eine Blue Note?",
+          "options": [
+           "Ein Ton zwischen den üblichen Tonstufen",
+           "Der tiefste Ton des Kontrabasses",
+           "Eine Note mit blauer Farbe im Notenheft"
+          ],
+          "answer": 0,
+          "explain": "Auf dem Klavier kann man sie nur andeuten."
+         }
+        ]
+       },
+       {
+        "heading": "New Orleans hören",
+        "narration": [
+         "Achte auf das **Stimmengewirr** der drei Bläser. Merke die Rollen: Trompete Melodie, Klarinette schnelle Girlanden darüber, Posaune rutschende Töne darunter.",
+         "Fehlt ein Kontrabass und spielen **Tuba und Banjo**, ist das ein starker Hinweis auf den frühen Jazz."
+        ],
+        "challenge": {
+         "prompt": "Trompete, Klarinette und Posaune spielen gleichzeitig verschiedene Linien, dazu Banjo und Tuba. Welcher Stil ist das?",
+         "options": [
+          "Swing",
+          "New-Orleans-Jazz",
+          "Bebop"
+         ],
+         "answer": 1,
+         "explain": "Der Swing hat grosse Bläsergruppen, der Bebop meist nur zwei Bläser."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welche Rolle hat die Klarinette im New-Orleans-Jazz?",
+          "options": [
+           "Sie spielt die Grundtöne",
+           "Sie gibt den Takt vor",
+           "Sie umspielt die Melodie"
+          ],
+          "answer": 2,
+          "explain": "Die Grundtöne übernimmt eher die Posaune oder der Bass."
+         },
+         {
+          "type": "gap",
+          "prompt": "Mehrere Musiker improvisieren gleichzeitig: Das heisst ___improvisation.",
+          "answers": [
+           "Kollektiv"
+          ],
+          "hint": "Fremdwort für «gemeinsam»",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Blue Note",
+       "definition": "Ton, der zwischen den üblichen Tonstufen liegt"
+      },
+      {
+       "term": "Kollektivimprovisation",
+       "definition": "Mehrere improvisieren gleichzeitig."
+      },
+      {
+       "term": "Spiritual",
+       "definition": "religiöses Lied der Afroamerikaner"
+      },
+      {
+       "term": "Offbeat",
+       "definition": "Betonung zwischen den Schlägen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Jazz verbindet europäische und westafrikanische Elemente.",
+       "isTrue": true,
+       "explain": "Instrumente und Harmonik treffen auf Spielweisen und Rhythmen."
+      },
+      {
+       "statement": "Louis Armstrong machte das Solo im Jazz wichtig.",
+       "isTrue": true,
+       "explain": "Er war Trompeter und Sänger."
+      },
+      {
+       "statement": "Der einfache Blues hat acht verschiedene Akkorde.",
+       "isTrue": false,
+       "explain": "Er kommt mit drei aus."
+      },
+      {
+       "statement": "New Orleans liegt im Norden der USA.",
+       "isTrue": false,
+       "explain": "Die Stadt liegt im Süden, in Louisiana."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Musik gehört zu den Wurzeln des Jazz?",
+       "options": [
+        "Bebop",
+        "Blues",
+        "Barockoper"
+       ],
+       "answer": 1,
+       "explain": "Der Bebop ist ein späterer Jazzstil."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Viele Musiker zogen aus New Orleans nach ___, wo das Solo wichtiger wurde.",
+       "answer": "Chicago",
+       "hint": "Grossstadt im Norden"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne zeitlich",
+       "items": [
+        "Spirituals und Worksongs",
+        "New-Orleans-Jazz",
+        "Chicago-Jazz"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Was brachte die westafrikanische Tradition in den Jazz ein?",
+       "options": [
+        "Ruf und Antwort, versetzte Rhythmen",
+        "Notenschrift und Streichquartett",
+        "Trompete, Posaune und Klavier"
+       ],
+       "answer": 0,
+       "explain": "Instrumente und Akkorde kamen aus Europa."
+      },
+      {
+       "question": "Was unterscheidet Chicago-Jazz vom New-Orleans-Stil?",
+       "options": [
+        "Einzelne Soli werden wichtiger",
+        "Es gibt keine Blasinstrumente mehr",
+        "Ein Chor singt die Melodie"
+       ],
+       "answer": 0,
+       "explain": "Aus dem gemeinsamen Spiel treten Solisten hervor."
+      },
+      {
+       "question": "Eine Sängerin singt «Ich bin so allein» zweimal, danach folgt eine andere Zeile. Gitarre begleitet mit drei Akkorden. Was ist es?",
+       "options": [
+        "Ein Ragtime",
+        "Ein Blues",
+        "Ein Madrigal"
+       ],
+       "answer": 1,
+       "explain": "AAB und drei Akkorde sind typisch."
+      },
+      {
+       "question": "Was ist Dixieland?",
+       "options": [
+        "Die Variante weisser Bands des New-Orleans-Jazz",
+        "Ein schneller Stil der 1940er-Jahre in New York",
+        "Ein Arbeitslied auf den Feldern der Südstaaten"
+       ],
+       "answer": 0,
+       "explain": "Die Original Dixieland Jass Band nahm 1917 die erste Jazzplatte auf."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Swing: Jazz zum Tanzen",
+     "lernziele": [
+      "musik-29"
+     ],
+     "sources": [
+      {
+       "source": 4,
+       "location": "Wikipedia – Swing (Musikrichtung), CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Jazz, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Der **Swing** war der populärste Stil der Jazzgeschichte. Er entstand Ende der 1920er-Jahre und hatte seine Blüte etwa von **1935 bis 1945**. Man tanzte dazu, hörte ihn im Radio und kaufte Platten.",
+      "Neu ist die Grösse: die **Big Band** mit etwa 17 Musikern in drei Gruppen. **Saxophone**, **Blech** (Trompeten und Posaunen) und **Rhythmusgruppe** (Klavier, Bass, Schlagzeug, oft Gitarre). Bei so vielen Leuten geht es nicht ohne Noten. Das ausgeschriebene Stück heisst **Arrangement**. Improvisiert wird nur noch in den **Soli**.",
+      "Typisch sind **Riffs**, kurze wiederholte Figuren, und das Hin und Her zwischen Saxophonen und Blech. Das Wort **swing** meint auch ein Rhythmusgefühl: Von zwei Achteln wird die erste länger gespielt als die zweite, ungefähr lang–kurz.",
+      "Wichtige Bandleader: **Duke Ellington** und **Count Basie**, beide Afroamerikaner, sowie der weisse Klarinettist **Benny Goodman**. Afroamerikaner hatten den Stil geschaffen. Viel verdienten damit aber weisse Bands, denn in den USA herrschte **Rassentrennung**."
+     ],
+     "intro": {
+      "hook": "Siebzehn Leute, ein Puls, und niemand bleibt sitzen.",
+      "why": "",
+      "goals": [
+       "Du erklärst Big Band, Arrangement und den Swing-Rhythmus."
+      ]
+     },
+     "keyPoints": [
+      "Big Band, drei Gruppen, Arrangement, Soli dazwischen.",
+      "Swing-Achtel: lang–kurz.",
+      "Ellington, Basie, Goodman."
+     ],
+     "examples": [
+      {
+       "concept": "Riff im Wechsel",
+       "example": "Die Saxophone spielen eine kurze Figur, die Trompeten antworten darauf, immer wieder, bis der Saal kocht."
+      }
+     ],
+     "story": {
+      "title": "Swing: Jazz zum Tanzen",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Die Big Band",
+        "narration": [
+         "Zähle **Farben**, nicht Köpfe: weicher Saxophonsatz, strahlendes Blech, darunter der durchlaufende Bass. Der Kontrabass spielt auf jeden Schlag einen Ton, das heisst **Walking Bass**.",
+         "Merke: Arrangement = **geplant**. Solo = **improvisiert**. Im Swing ist viel geplant, im New-Orleans-Stil entstand mehr im Moment."
+        ],
+        "challenge": {
+         "prompt": "Warum brauchte eine Big Band Arrangements?",
+         "options": [
+          "So viele Musiker müssen genau zusammenspielen",
+          "Improvisieren war im Jazz streng verboten",
+          "Die Musiker kannten keine gemeinsamen Lieder"
+         ],
+         "answer": 0,
+         "explain": "In Soli wurde weiterhin improvisiert."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welche Gruppe gehört zu einer Big Band?",
+          "options": [
+           "Streichersatz",
+           "Generalbass",
+           "Saxophonsatz"
+          ],
+          "answer": 2,
+          "explain": "Dazu kommen Blech und Rhythmusgruppe."
+         }
+        ]
+       },
+       {
+        "heading": "Der Swing-Rhythmus",
+        "narration": [
+         "Sprich «**du**-ba **du**-ba» mit langem «du» und kurzem «ba». Das ist ungefähr der Swing. Sprichst du beide gleich lang, klingt es gerade.",
+         "Geschrieben stehen oft **normale Achtel**. Gespielt werden sie lang–kurz. Auch das gehört zur Interpretation."
+        ],
+        "challenge": {
+         "prompt": "Wie spielt man zwei notierte Achtel im Swing?",
+         "options": [
+          "Die erste länger als die zweite",
+          "Beide genau gleich lang",
+          "Die erste viel leiser und stumm"
+         ],
+         "answer": 0,
+         "explain": "Dadurch wippt der Rhythmus."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Wie viele Musiker hat eine klassische Big Band ungefähr? Fünf Saxophone, vier Trompeten, vier Posaunen, vier in der Rhythmusgruppe",
+          "kind": "number",
+          "exprs": [
+           "17"
+          ],
+          "vars": [],
+          "explain": "5 + 4 + 4 + 4 = 17."
+         },
+         {
+          "type": "gap",
+          "prompt": "Eine kurze, ständig wiederholte Figur im Jazz heisst ___.",
+          "answers": [
+           "Riff"
+          ],
+          "hint": "vier Buchstaben",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Big Band",
+       "definition": "grosses Jazzorchester mit etwa 17 Musikern"
+      },
+      {
+       "term": "Arrangement",
+       "definition": "ausgeschriebene Fassung eines Stücks für eine Besetzung"
+      },
+      {
+       "term": "Riff",
+       "definition": "kurze, mehrmals wiederholte Figur"
+      },
+      {
+       "term": "Combo",
+       "definition": "kleine Jazzgruppe"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Swing war vor allem Tanzmusik.",
+       "isTrue": true,
+       "explain": "Darum wurde er so populär."
+      },
+      {
+       "statement": "Duke Ellington leitete eine Big Band.",
+       "isTrue": true,
+       "explain": "Er war Pianist, Komponist und Bandleader."
+      },
+      {
+       "statement": "In der Big Band improvisieren alle dauernd gleichzeitig.",
+       "isTrue": false,
+       "explain": "Die meisten Teile sind arrangiert, improvisiert wird in den Soli."
+      },
+      {
+       "statement": "Der Swing entstand nach dem Bebop.",
+       "isTrue": false,
+       "explain": "Er war vorher."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "In welcher Zeit hatte der Swing seinen Höhepunkt?",
+       "options": [
+        "1895 bis 1905",
+        "1965 bis 1975",
+        "1935 bis 1945"
+       ],
+       "answer": 2,
+       "explain": "Er begann Ende der 1920er-Jahre."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Eine ausgeschriebene Fassung für die Band heisst ___.",
+       "answer": "Arrangement",
+       "hint": "französisches Wort"
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Du hörst Saxophone im Satz, antwortende Trompeten und einen gleichmässigen Tanzpuls. Welcher Stil?",
+       "options": [
+        "New-Orleans-Jazz",
+        "Bebop",
+        "Swing"
+       ],
+       "answer": 2,
+       "explain": "Ganze Bläsergruppen gibt es in der Big Band."
+      },
+      {
+       "question": "Welche Ungerechtigkeit gehört zur Geschichte des Swing?",
+       "options": [
+        "Weisse Bands verdienten oft am meisten",
+        "Frauen durften keine Tänze besuchen",
+        "Nur Europäer durften Saxophon spielen"
+       ],
+       "answer": 0,
+       "explain": "Entwickelt hatten den Stil Afroamerikaner."
+      },
+      {
+       "question": "Was ist ein Walking Bass?",
+       "options": [
+        "Ein Bass, der nur am Schluss spielt",
+        "Ein Bass, der die Melodie singt",
+        "Ein Basston auf jedem Schlag"
+       ],
+       "answer": 2,
+       "explain": "Er «geht» gleichmässig durch die Akkorde."
+      },
+      {
+       "question": "Was unterscheidet die Big Band von einer Combo?",
+       "options": [
+        "Der Gebrauch von Akkorden",
+        "Das Vorkommen von Soli",
+        "Die Zahl der Musiker"
+       ],
+       "answer": 2,
+       "explain": "Akkorde und Soli gibt es in beiden."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Bebop: Jazz zum Zuhören",
+     "lernziele": [
+      "musik-29"
+     ],
+     "sources": [
+      {
+       "source": 5,
+       "location": "Wikipedia – Bebop, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Jazz, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Anfang der **1940er-Jahre** waren viele junge Musiker den immer gleichen Ablauf der Big Bands leid. Nach der Arbeit trafen sie sich in New Yorker Clubs wie **Minton's Playhouse** zu **Jam-Sessions**, freien Treffen zum Spielen. Dort entstand der **Bebop**.",
+      "Merkmale: kleine Gruppe (**Combo**, oft ein Quintett), sehr **schnelles Tempo**, zerklüftete Melodien, viele Akkordwechsel, lange **Soli**. Trompete und Saxophon spielen das Thema **unisono**, also gemeinsam dieselbe Melodie. Danach folgen die Soli, am Schluss kommt das Thema nochmals.",
+      "Die Musiker nahmen oft die **Akkorde** eines bekannten Schlagers und erfanden eine neue Melodie dazu. Tanzen konnte man dazu kaum. Jazz wurde zur **Kunstmusik** zum Zuhören. Es war auch eine Antwort von Afroamerikanern auf den von Weissen beherrschten Swingmarkt.",
+      "Die wichtigsten Namen: **Charlie Parker** (Altsaxophon), **Dizzy Gillespie** (Trompete) und **Thelonious Monk** (Klavier). Der Bebop ist der Anfang des **Modern Jazz**."
+     ],
+     "intro": {
+      "hook": "Nach Feierabend, wenn das Tanzorchester schwieg, begann in kleinen Clubs die neue Musik.",
+      "why": "",
+      "goals": [
+       "Du erklärst, warum der Bebop entstand und wie er sich vom Swing unterscheidet."
+      ]
+     },
+     "keyPoints": [
+      "Anfang 1940er, New York, kleine Combo.",
+      "Schnell, komplizierte Akkorde, lange Soli, Thema unisono.",
+      "Parker, Gillespie, Monk."
+     ],
+     "examples": [
+      {
+       "concept": "Ablauf",
+       "example": "Thema unisono – Solo Saxophon – Solo Trompete – Solo Klavier – Thema unisono"
+      }
+     ],
+     "story": {
+      "title": "Bebop: Jazz zum Zuhören",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Warum ein neuer Stil?",
+        "narration": [
+         "Mehrere Gründe wirkten zusammen: **Langeweile** im Grossorchester, Lust auf Können, Ärger über Ungleichheit. Dazu kam der **Krieg**, der grosse Bands teuer machte.",
+         "Aus der Frühzeit gibt es nur wenige Aufnahmen, denn von 1942 bis 1944 bestreikte die Musikergewerkschaft die **Plattenfirmen**."
+        ],
+        "challenge": {
+         "prompt": "Was suchten die jungen Musiker in den Jam-Sessions?",
+         "options": [
+          "Freiheit jenseits der Big Band",
+          "Einen neuen Tanz für Radioshows",
+          "Strengere Arrangements für 17 Musiker"
+         ],
+         "answer": 0,
+         "explain": "Sie wollten selbst gestalten statt Abend für Abend dasselbe spielen."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welche Besetzung ist typisch für den Bebop?",
+          "options": [
+           "Fünf Saxophone, acht Blechbläser, Rhythmusgruppe",
+           "Trompete, Saxophon, Klavier, Bass, Schlagzeug",
+           "Klarinette, Kornett, Posaune, Banjo, Tuba"
+          ],
+          "answer": 1,
+          "explain": "Das ist ein Quintett, also fünf Leute."
+         }
+        ]
+       },
+       {
+        "heading": "Swing und Bebop unterscheiden",
+        "narration": [
+         "Stelle dir eine Frage: Könnte ein voller Saal dazu **tanzen**? Beim Swing ja, beim Bebop kaum.",
+         "Achte auf den **Anfang**: Im Bebop jagt ein kantiges Thema vorbei, gespielt von zwei Bläsern im Gleichklang. Nach wenigen Sekunden beginnt schon das erste Solo."
+        ],
+        "challenge": {
+         "prompt": "Ein Altsaxophon und eine Trompete spielen ein rasend schnelles Thema gemeinsam, danach folgen lange Soli. Welcher Stil?",
+         "options": [
+          "Bebop",
+          "Swing",
+          "New-Orleans-Jazz"
+         ],
+         "answer": 0,
+         "explain": "Im New-Orleans-Jazz spielen die Bläser verschiedene Linien."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was behielten Bebop-Musiker oft von bekannten Liedern?",
+          "options": [
+           "Den Text",
+           "Die Akkordfolge",
+           "Die Tanzschritte"
+          ],
+          "answer": 1,
+          "explain": "Dazu erfanden sie ein neues Thema."
+         },
+         {
+          "type": "gap",
+          "prompt": "Wenn zwei Instrumente dieselbe Melodie spielen, heisst das ___.",
+          "answers": [
+           "unisono"
+          ],
+          "hint": "uni = eins",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Bebop",
+       "definition": "schneller, komplizierter Jazzstil ab etwa 1940"
+      },
+      {
+       "term": "Jam-Session",
+       "definition": "freies Zusammenspiel ohne festes Programm"
+      },
+      {
+       "term": "unisono",
+       "definition": "Mehrere spielen dieselbe Melodie."
+      },
+      {
+       "term": "Modern Jazz",
+       "definition": "Jazzstile seit dem Bebop"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Charlie Parker spielte Altsaxophon.",
+       "isTrue": true,
+       "explain": "Er ist die zentrale Figur des Bebop."
+      },
+      {
+       "statement": "Der Bebop entstand in kleinen Gruppen.",
+       "isTrue": true,
+       "explain": "Eine Big Band war die Ausnahme."
+      },
+      {
+       "statement": "Der Bebop war als Tanzmusik gedacht.",
+       "isTrue": false,
+       "explain": "Er war Musik zum Zuhören."
+      },
+      {
+       "statement": "Im Bebop gibt es keine festgelegte Akkordfolge.",
+       "isTrue": false,
+       "explain": "Die Soli folgen den Akkorden des Stücks, oft sehr schnell wechselnden."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welcher Musiker gehört zum Bebop?",
+       "options": [
+        "Dizzy Gillespie",
+        "Benny Goodman",
+        "Louis Armstrong"
+       ],
+       "answer": 0,
+       "explain": "Goodman steht für den Swing, Armstrong für den frühen Jazz."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Der Bebop ist der Anfang des ___ Jazz.",
+       "answer": "Modern | modernen",
+       "hint": "englisch «neuzeitlich»"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Jazzstile",
+       "items": [
+        "New-Orleans-Jazz",
+        "Chicago-Jazz",
+        "Swing",
+        "Bebop"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Welcher Vergleich stimmt?",
+       "options": [
+        "Swing: Big Band. Bebop: Combo",
+        "Swing: Combo. Bebop: Big Band",
+        "Beide: Banjo und Tuba"
+       ],
+       "answer": 0,
+       "explain": "Im Bebop schrumpft die Besetzung wieder."
+      },
+      {
+       "question": "Warum gilt der Bebop als Kunstmusik?",
+       "options": [
+        "Man spielt ihn nur in staatlichen Opern",
+        "Man hört konzentriert zu, statt zu tanzen",
+        "Man verzichtet darin auf Improvisation"
+       ],
+       "answer": 1,
+       "explain": "Die Soli stehen im Zentrum."
+      },
+      {
+       "question": "Wo entwickelte sich der Bebop?",
+       "options": [
+        "In Clubs von New York",
+        "In Kirchen von New Orleans",
+        "In Tanzsälen von Wien"
+       ],
+       "answer": 0,
+       "explain": "Bekannt ist Minton's Playhouse in Harlem."
+      },
+      {
+       "question": "Warum hört man von den Anfängen des Bebop wenige Platten?",
+       "options": [
+        "Die Schallplatte war noch nicht erfunden",
+        "Die Musiker spielten nur nach Noten",
+        "Ein Streik verhinderte Studioaufnahmen"
+       ],
+       "answer": 2,
+       "explain": "Die erste Jazzplatte gab es schon 1917."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

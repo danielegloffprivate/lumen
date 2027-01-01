@@ -1,0 +1,173 @@
+# Tonika, Dominante und Leitton | 🧲
+SUM Die wichtigsten Stufen einer Tonart erklären und in Beispielen finden.
+SRC Wikipedia – Tonika | https://de.wikipedia.org/wiki/Tonika
+SRC Wikipedia – Dominante | https://de.wikipedia.org/wiki/Dominante
+SRC Wikipedia – Subdominante | https://de.wikipedia.org/wiki/Subdominante
+SRC Wikipedia – Leitton | https://de.wikipedia.org/wiki/Leitton
+LIC CC BY-SA 4.0
+
+== Tonika und Dominante
+FROM 1 2 3
+HOOK Ein Akkord ist das Zuhause, ein anderer will dringend dorthin zurück.
+GOAL Du bestimmst in jeder Tonart Tonika und Dominante.
+T Auf jeder Stufe der Tonleiter kann ein Dreiklang stehen. Man zählt die Stufen mit römischen Zahlen: I, II, III, IV, V, VI, VII.
+T Die **Tonika** ist die I. Stufe: der Grundton und der Dreiklang darauf. In C-Dur ist das C–E–G. Sie ist das Zentrum, sie klingt nach Ruhe und Ankommen. Die meisten klassischen Stücke beginnen und enden mit ihr.
+T Die **Dominante** ist die V. Stufe, eine Quinte über der Tonika. In C-Dur ist das G–H–D. Sie erzeugt Spannung und lässt die Tonika erwarten.
+T Dazu kommt die **Subdominante**, die IV. Stufe (in C-Dur F–A–C). Die Folge I–IV–V–I heisst **Kadenz**. Sie bestätigt die Tonart.
+K Tonika = I. Stufe, Ruhe.
+K Dominante = V. Stufe, Spannung, eine Quinte über der Tonika.
+K Subdominante = IV. Stufe.
+K Kadenz: I–IV–V–I.
+E G-Dur :: Tonika G–H–D, Subdominante C–E–G, Dominante D–Fis–A
+D Tonika :: I. Stufe, Grundton und Hauptdreiklang der Tonart
+D Dominante :: V. Stufe, Spannungsakkord vor der Tonika
+D Subdominante :: IV. Stufe der Tonart
+D Kadenz :: Akkordfolge, die eine Tonart bestätigt, zum Beispiel I–IV–V–I
+S Zuhause und Spannung
+N Singe ein Lied und brich vor dem letzten Ton ab. Du spürst, dass etwas fehlt. Meist steht dort die **Dominante**, und die **Tonika** bleibt aus.
+N Endet eine Zeile auf der Dominante, klingt sie offen wie eine Frage. Endet sie auf der Tonika, klingt sie fertig.
+Q Ein Lied in C-Dur hält am Ende der ersten Zeile auf G–H–D an. Wie wirkt das?
++ Offen, es muss weitergehen
+- Fertig, das Lied ist zu Ende
+- Fremd, der Akkord gehört nicht zu C-Dur
+! G–H–D ist die Dominante von C-Dur.
+P Mit welchem Akkord schliesst ein Stück in D-Dur normalerweise?
++ D–Fis–A
+- A–Cis–E
+- G–H–D
+! Das ist die Tonika von D-Dur.
+S Stufen abzählen
+N So findest du die **Dominante**: Zähle vom Grundton fünf Töne der Leiter ab und baue darauf einen Durdreiklang mit Tönen der Leiter.
+N Beispiel A-Dur: A, H, Cis, D, **E**. Die Dominante ist E–Gis–H.
+Q Wie heisst die Dominante von F-Dur?
++ C–E–G
+- B–D–F
+- G–H–D
+! F, G, A, B, C: Die 5. Stufe ist C. B–D–F ist die Subdominante.
+P Wie heisst die Dominante von Es-Dur?
++ B-Dur
+- As-Dur
+- H-Dur
+! Es, F, G, As, B: Die 5. Stufe ist B.
+P C-Dur ist die Dominante einer anderen Tonart. Welcher?
++ F-Dur
+- G-Dur
+- B-Dur
+! Eine Quinte unter C liegt F.
+W In G-Dur ist D–Fis–A die Dominante. :: D ist die 5. Stufe von G-Dur.
+W Derselbe Dreiklang kann in verschiedenen Tonarten verschiedene Rollen haben. :: G–H–D ist Tonika in G-Dur und Dominante in C-Dur.
+F Die Dominante liegt auf der IV. Stufe. :: Dort liegt die Subdominante. Die Dominante ist die V. Stufe.
+F Die Tonika ist der Akkord mit der grössten Spannung. :: Sie ist der Ruhepunkt.
+C Die Akkordfolge I–IV–V–I heisst ___. :: Kadenz :: Sie bestätigt die Tonart.
+Z Was gehört zusammen?
++ V. Stufe und Spannung
+- I. Stufe und Spannung
+- IV. Stufe und Schlusspunkt
+! Die Dominante auf der V. Stufe drängt zur Tonika.
+X Wie heisst die Dominante von D-Dur?
++ A–Cis–E
+- G–H–D
+- A–C–E
+! Die 5. Stufe ist A. Zu D-Dur gehört Cis, also entsteht ein Durdreiklang.
+X Welche Kadenz steht in C-Dur?
++ C – F – G – C
+- C – G – F – A
+- C – D – E – C
+! I–IV–V–I: C, F, G, C.
+X Eine Melodiezeile endet «wie eine Frage». Auf welcher Stufe steht wohl der Akkord?
++ V
+- I
+- VI
+! Auf der Dominante bleibt die Zeile offen.
+X B-Dur ist die Tonika. Welcher Akkord ist die Subdominante?
++ Es–G–B
+- F–A–C
+- D–Fis–A
+! B, C, D, Es: Die 4. Stufe ist Es.
+FIG 1.0 0
+
+== Der Leitton und die Dominante in Moll
+FROM 4 2
+HOOK Ein einziger Ton sorgt dafür, dass du den Schluss schon vorher hörst.
+GOAL Du findest in Dur und Moll den Leitton und erklärst seine Rolle in der Dominante.
+T Der **Leitton** ist ein Ton, der die Weiterführung in einen Nachbarton im Halbtonabstand erwarten lässt. Das Musterbeispiel ist die 7. Stufe in Dur. Sie liegt einen **Halbton** unter dem Grundton und strebt hinauf: in C-Dur H–C.
+T Der Leitton steckt in der **Dominante**. In G–H–D ist er der mittlere Ton, also die grosse Terz. Darum drängt die Dominante so stark zur Tonika. Im Bass fällt dazu der Ton G eine Quinte auf C.
+T Im natürlichen Moll liegt die 7. Stufe einen Ganzton unter dem Grundton. Da fehlt der Leitton. Deshalb **erhöht** man sie. In a-Moll wird aus E–G–H der Durdreiklang E–Gis–H. Auch in Moll ist die Dominante also normalerweise ein Durdreiklang.
+T Kommt eine weitere Terz dazu, entsteht der **Dominantseptakkord**, in C-Dur G–H–D–F. Hier strebt zusätzlich F hinunter zu E. Die Spannung wird noch stärker.
+K Leitton in Dur: 7. Stufe, einen Halbton unter dem Grundton.
+K Der Leitton ist die Terz der Dominante.
+K Moll: 7. Stufe erhöhen, dann ist die Dominante ein Durdreiklang.
+K Dominantseptakkord: Dominante plus kleine Septime.
+E d-Moll :: Leitton Cis, Dominante A–Cis–E, Tonika D–F–A
+D Leitton :: Ton, der einen Halbton vor seinem Ziel liegt und dorthin strebt
+D Auflösung :: Weiterführung eines gespannten Tons oder Akkords in einen ruhigen
+D Dominantseptakkord :: Vierklang auf der V. Stufe, in C-Dur G–H–D–F
+B Leitton und Dominante finden :: Bestimme Tonika, Leitton und Dominante in e-Moll. :: e-Moll-Dreiklang, Dis, H–Dis–Fis
+B> Tonika: Dreiklang auf E mit kleiner Terz :: \text{E–G–H}
+B> Leitton: einen Halbton unter E :: \text{Dis}
+B> 5. Stufe abzählen: E, Fis, G, A, H :: \text{H}
+B> Durdreiklang auf H, er enthält den Leitton :: \text{H–Dis–Fis}
+S Den Leitton finden
+N Suche den Ton, der einen **Halbton** unter dem Grundton liegt, und benenne ihn mit dem Buchstaben davor. Unter D liegt Cis (nicht Des), unter F liegt E.
+N Im Stück erkennst du ihn in Moll an einem **Kreuz** oder Auflösungszeichen vor der 7. Stufe.
+Q Wie heisst der Leitton von A-Dur?
++ Gis
+- G
+- As
+! Einen Halbton unter A, mit dem Buchstaben G benannt.
+P Wie heisst der Leitton von c-Moll?
++ H
+- B
+- Cis
+! Die natürliche 7. Stufe ist B. Erhöht wird sie zu H.
+P Wie heisst der Leitton von B-Dur?
++ A
+- As
+- H
+! A liegt einen Halbton unter B.
+S Die Dominante in Moll
+N Beispiel g-Moll: Die 5. Stufe ist D. Mit Tönen der natürlichen Leiter entsteht D–F–A, ein Mollklang ohne Leitton. Mit **Fis** entsteht D–Fis–A. Das ist die übliche **Dominante**.
+N Achte beim Analysieren auf solche Zeichen: Das Fis steht nicht in der Vorzeichnung, sondern direkt vor der Note.
+Q Wie heisst die übliche Dominante von a-Moll?
++ E–Gis–H
+- E–G–H
+- D–F–A
+! Das Gis ist der Leitton zu A. D–F–A ist die Subdominante.
+P Welcher Ton der Dominante G–H–D strebt in C-Dur zum Grundton?
++ H
+- D
+- G
+! H liegt einen Halbton unter C.
+G Der Akkord G–H–D–F heisst in C-Dur ___. :: Dominantseptakkord | Septakkord | Dominantseptimenakkord :: Dominante plus Septime
+W Der Leitton ist die Terz des Dominantdreiklangs. :: In D-Dur: A–Cis–E mit Cis.
+W In fis-Moll heisst der Leitton Eis. :: Einen Halbton unter Fis, mit dem Buchstaben E benannt.
+F Natürliches Moll enthält einen Leitton zum Grundton. :: Die 7. Stufe liegt dort einen Ganzton tiefer.
+F Die Dominante ist in Moll immer ein Molldreiklang. :: Meist wird ihre Terz erhöht, dann ist es ein Durdreiklang.
+C In C-Dur ist der Leitton zum Grundton der Ton ___. :: H :: 7. Stufe
+Z Warum wirkt die Dominante so gespannt?
++ Sie enthält den Leitton
+- Sie enthält den Grundton der Tonart
+- Sie wird immer laut gespielt
+! Der Leitton will einen Halbton weiter zum Grundton.
+X Welche Töne hat die Dominante von d-Moll mit Leitton?
++ A–Cis–E
+- A–C–E
+- G–B–D
+! Cis ist der Leitton zu D.
+X Welcher Akkord ist der Dominantseptakkord von F-Dur?
++ C–E–G–B
+- C–E–G–H
+- F–A–C–E
+! Dominante C–E–G, dazu die Septime B aus F-Dur.
+X In einem Stück in g-Moll steht oft ein Kreuz vor dem F. Warum?
++ Fis ist der Leitton zu G
+- Fis ist die Quinte der Tonika
+- Fis ist die Terz von g-Moll
+! Natürlich heisst die 7. Stufe F. Sie wird erhöht.
+X Wie löst sich der Leitton normalerweise auf?
++ Einen Halbton aufwärts zum Grundton
+- Einen Ganzton abwärts zur 6. Stufe
+- Mit einem Sprung zur 5. Stufe
+! In C-Dur geht H zu C.
+FIG 1.1 0
+FIG 1.3 1 :: Beispiel d-Moll: Links liegt C einen Ganzton unter D. Rechts ist der Ton zu Cis erhöht und liegt ganz nah.

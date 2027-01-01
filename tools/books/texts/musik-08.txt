@@ -1,0 +1,240 @@
+# Alle Tonarten und ihre Vorzeichen | 🧭
+SUM Mit dem Quintenzirkel zu jeder Tonart die Vorzeichen finden und aus den Vorzeichen die Tonart bestimmen.
+SRC Wikipedia – Quintenzirkel | https://de.wikipedia.org/wiki/Quintenzirkel
+SRC Wikipedia – Vorzeichen (Musik) | https://de.wikipedia.org/wiki/Vorzeichen_(Musik)
+SRC Wikipedia – Tonart | https://de.wikipedia.org/wiki/Tonart
+LIC CC BY-SA 4.0
+
+== Der Quintenzirkel und die Kreuztonarten
+FROM 1 2
+HOOK Statt dreissig Tonarten auswendig zu lernen, gehst du im Kreis.
+GOAL Du nennst zu jeder Kreuztonart in Dur die Anzahl und die Namen der Kreuze.
+T Eine **Quinte** ist der Abstand von fünf Tönen in der Tonleiter, zum Beispiel C–D–E–F–G. Sie umfasst sieben Halbtöne.
+T C-Dur hat keine Vorzeichen. Gehst du von C eine Quinte hinauf, kommst du zu G-Dur mit einem Kreuz. Noch eine Quinte weiter liegt D-Dur mit zwei. Jede Quinte aufwärts bringt **ein Kreuz mehr**. Ordnet man die Tonarten so im Kreis, entsteht der **Quintenzirkel**.
+T Die Kreuztonarten heissen der Reihe nach **G, D, A, E, H, Fis, Cis**. Eine Merkhilfe für die ersten sechs: «Geh, du alter Esel, hole Fische.»
+T Auch die Kreuze selbst kommen in fester Reihenfolge, immer eine Quinte weiter: **Fis, Cis, Gis, Dis, Ais, Eis, His**. D-Dur hat also Fis und Cis, A-Dur hat Fis, Cis und Gis.
+K Eine Quinte hinauf: ein Kreuz mehr.
+K Reihe der Tonarten: G, D, A, E, H, Fis, Cis.
+K Reihe der Kreuze: Fis, Cis, Gis, Dis, Ais, Eis, His.
+E E-Dur :: Vier Quinten über C (G, D, A, E), also vier Kreuze: Fis, Cis, Gis, Dis
+D Quinte :: Abstand vom 1. zum 5. Ton der Tonleiter, sieben Halbtöne
+D Quintenzirkel :: Kreis, in dem benachbarte Tonarten eine Quinte auseinanderliegen
+D Vorzeichnung :: alle Vorzeichen am Anfang der Zeile zusammen
+S Kreuze zählen
+N Von C aus im Uhrzeigersinn: G hat 1 Kreuz, D hat 2, und so geht es weiter bis Cis mit **7 Kreuzen**.
+N Brauchst du die Namen, nimmst du aus der festen Reihe so viele, wie die Tonart **Kreuze** hat.
+Q Welche Kreuze hat A-Dur?
++ Fis, Cis, Gis
+- Fis, Cis, Dis
+- Fis, Gis, Ais
+! A-Dur hat drei Kreuze. Man nimmt die ersten drei der Reihe.
+P# Wie viele Kreuze hat H-Dur? :: 5 ! Reihe der Tonarten: G, D, A, E, H. H steht an fünfter Stelle.
+P Welches Kreuz kommt von D-Dur zu A-Dur neu dazu?
++ Gis
+- Cis
+- Dis
+! Die Reihe heisst Fis, Cis, Gis. Das dritte Kreuz ist Gis.
+S Vom letzten Kreuz zur Tonart
+N Das **letzte Kreuz** in der Reihe ist immer die 7. Stufe der Durtonart. Einen Halbton höher liegt der Grundton.
+N Beispiel: Die Zeile hat drei Kreuze, Fis, Cis, Gis. Das letzte ist Gis. Einen Halbton höher liegt A, also A-Dur.
+Q Eine Zeile hat vier Kreuze. Welche Durtonart ist das?
++ E-Dur
+- H-Dur
+- A-Dur
+! Das vierte Kreuz ist Dis. Einen Halbton höher liegt E.
+P Das letzte Kreuz in einer Vorzeichnung ist Cis. Welche Durtonart ist gemeint?
++ D-Dur
+- C-Dur
+- A-Dur
+! Cis ist das zweite Kreuz. Einen Halbton höher liegt D.
+G Die Durtonart mit genau einem Kreuz heisst ___. :: G-Dur :: eine Quinte über C
+W Cis-Dur hat sieben Kreuze. :: Alle sieben Töne sind erhöht.
+W Das erste Kreuz ist immer Fis. :: Die Reihe beginnt bei jeder Kreuztonart mit Fis.
+F Es gibt eine Durtonart, die nur das Kreuz Cis hat. :: Cis kommt erst als zweites. Vorher steht immer Fis.
+F Eine Quinte hinauf bringt ein b mehr. :: Sie bringt ein Kreuz mehr. Ein b mehr bringt die Quinte hinunter.
+C Die Reihe der Kreuze beginnt mit Fis, Cis, ___. :: Gis :: eine Quinte über Cis
+O Ordne nach der Anzahl Kreuze, von wenig zu viel :: G-Dur :: D-Dur :: A-Dur :: E-Dur
+Z Welche Durtonart hat keine Vorzeichen?
++ C-Dur
+- A-Dur
+- G-Dur
+! Sie kommt mit den weissen Tasten aus.
+X Welche Kreuze hat E-Dur?
++ Fis, Cis, Gis, Dis
+- Fis, Cis, Gis, Ais
+- Fis, Cis, Gis
+! Vier Kreuze, in der festen Reihenfolge.
+X Wie heisst die Durtonart mit sechs Kreuzen?
++ Fis-Dur
+- H-Dur
+- Cis-Dur
+! Das sechste Kreuz ist Eis. Einen Halbton höher liegt Fis.
+X Welche Tonart liegt im Quintenzirkel eine Quinte über D?
++ A-Dur
+- G-Dur
+- E-Dur
+! D–E–Fis–G–A: fünf Töne.
+X Wie findest du aus den Kreuzen am schnellsten die Durtonart?
++ Letztes Kreuz, dann einen Halbton höher
+- Erstes Kreuz, dann einen Halbton höher
+- Letztes Kreuz, dann einen Halbton tiefer
+! Das letzte Kreuz ist die 7. Stufe, der Leitton zum Grundton.
+FIG {"scene": 0, "cap": "Der Quintenzirkel: aussen gross die Durtonarten, innen klein die Molltonarten, ganz aussen die Anzahl Vorzeichen.", "alt": "Kreis mit zwölf Feldern wie eine Uhr. Oben C-Dur und a-Moll ohne Vorzeichen, rechts herum kommen die Kreuze dazu, links herum die b.", "view": [0, 10, 0.6, 8.6], "items": [{"k": "circle", "at": [5, 4.6], "r": 3.0, "c": "m"}, {"k": "circle", "at": [5, 4.6], "r": 1.55, "c": "m"}, {"k": "text", "at": [5.0, 7.15], "s": "C", "pos": "c", "c": "a", "size": 15}, {"k": "text", "at": [5.0, 6.58], "s": "a", "pos": "c", "c": "b", "size": 12}, {"k": "text", "at": [5.0, 8.15], "s": "0", "pos": "c", "c": "t", "size": 11}, {"k": "text", "at": [6.275, 6.808], "s": "G", "pos": "c", "c": "a", "size": 15}, {"k": "text", "at": [5.99, 6.315], "s": "e", "pos": "c", "c": "b", "size": 12}, {"k": "text", "at": [6.775, 7.674], "s": "1♯", "pos": "c", "c": "t", "size": 11}, {"k": "text", "at": [7.208, 5.875], "s": "D", "pos": "c", "c": "a", "size": 15}, {"k": "text", "at": [6.715, 5.59], "s": "h", "pos": "c", "c": "b", "size": 12}, {"k": "text", "at": [8.074, 6.375], "s": "2♯", "pos": "c", "c": "t", "size": 11}, {"k": "text", "at": [7.55, 4.6], "s": "A", "pos": "c", "c": "a", "size": 15}, {"k": "text", "at": [6.98, 4.6], "s": "fis", "pos": "c", "c": "b", "size": 12}, {"k": "text", "at": [8.55, 4.6], "s": "3♯", "pos": "c", "c": "t", "size": 11}, {"k": "text", "at": [7.208, 3.325], "s": "E", "pos": "c", "c": "a", "size": 15}, {"k": "text", "at": [6.715, 3.61], "s": "cis", "pos": "c", "c": "b", "size": 12}, {"k": "text", "at": [8.074, 2.825], "s": "4♯", "pos": "c", "c": "t", "size": 11}, {"k": "text", "at": [6.275, 2.392], "s": "H", "pos": "c", "c": "a", "size": 15}, {"k": "text", "at": [5.99, 2.885], "s": "gis", "pos": "c", "c": "b", "size": 12}, {"k": "text", "at": [6.775, 1.526], "s": "5♯", "pos": "c", "c": "t", "size": 11}, {"k": "text", "at": [5.0, 2.05], "s": "Fis/Ges", "pos": "c", "c": "a", "size": 15}, {"k": "text", "at": [5.0, 2.62], "s": "dis/es", "pos": "c", "c": "b", "size": 12}, {"k": "text", "at": [5.0, 1.05], "s": "6♯/6♭", "pos": "c", "c": "t", "size": 11}, {"k": "text", "at": [3.725, 2.392], "s": "Des", "pos": "c", "c": "a", "size": 15}, {"k": "text", "at": [4.01, 2.885], "s": "b", "pos": "c", "c": "b", "size": 12}, {"k": "text", "at": [3.225, 1.526], "s": "5♭", "pos": "c", "c": "t", "size": 11}, {"k": "text", "at": [2.792, 3.325], "s": "As", "pos": "c", "c": "a", "size": 15}, {"k": "text", "at": [3.285, 3.61], "s": "f", "pos": "c", "c": "b", "size": 12}, {"k": "text", "at": [1.926, 2.825], "s": "4♭", "pos": "c", "c": "t", "size": 11}, {"k": "text", "at": [2.45, 4.6], "s": "Es", "pos": "c", "c": "a", "size": 15}, {"k": "text", "at": [3.02, 4.6], "s": "c", "pos": "c", "c": "b", "size": 12}, {"k": "text", "at": [1.45, 4.6], "s": "3♭", "pos": "c", "c": "t", "size": 11}, {"k": "text", "at": [2.792, 5.875], "s": "B", "pos": "c", "c": "a", "size": 15}, {"k": "text", "at": [3.285, 5.59], "s": "g", "pos": "c", "c": "b", "size": 12}, {"k": "text", "at": [1.926, 6.375], "s": "2♭", "pos": "c", "c": "t", "size": 11}, {"k": "text", "at": [3.725, 6.808], "s": "F", "pos": "c", "c": "a", "size": 15}, {"k": "text", "at": [4.01, 6.315], "s": "d", "pos": "c", "c": "b", "size": 12}, {"k": "text", "at": [3.225, 7.674], "s": "1♭", "pos": "c", "c": "t", "size": 11}]}
+FIG 1.0 1
+
+== Die b-Tonarten
+FROM 1 2
+HOOK Gehst du im Kreis in die andere Richtung, kommen statt Kreuzen lauter b dazu.
+GOAL Du nennst zu jeder b-Tonart in Dur die Anzahl und die Namen der b.
+T Gehst du von C eine Quinte **hinunter**, kommst du zu F-Dur mit einem b. Jede weitere Quinte abwärts bringt **ein b mehr**.
+T Die b-Tonarten heissen der Reihe nach **F, B, Es, As, Des, Ges, Ces**. Eine Merkhilfe für die ersten sechs: «Frische Brötchen essen Asse des Gesangs.»
+T Auch die b kommen in fester Reihenfolge: **B, Es, As, Des, Ges, Ces, Fes**. Das ist die Reihe der Kreuze rückwärts gedacht: H, E, A, D, G, C, F werden erniedrigt.
+T Kreuze und b werden in einer Vorzeichnung nicht gemischt. Unten im Kreis treffen sich beide Seiten: Fis-Dur (sechs Kreuze) und Ges-Dur (sechs b) klingen auf dem Klavier gleich. Das heisst **enharmonische Verwechslung**.
+K Eine Quinte hinunter: ein b mehr.
+K Reihe der Tonarten: F, B, Es, As, Des, Ges, Ces.
+K Reihe der b: B, Es, As, Des, Ges, Ces, Fes.
+K Das zweitletzte b nennt die Durtonart.
+E As-Dur :: vier b: B, Es, As, Des. Das zweitletzte heisst As.
+D b-Tonart :: Tonart mit einem oder mehreren b als Vorzeichen
+D enharmonische Verwechslung :: verschiedene Namen für Töne, die gleich klingen, etwa Fis und Ges
+D zweitletztes b :: nennt bei zwei oder mehr b den Grundton der Durtonart
+S Die b zählen
+N Gegen den Uhrzeigersinn von C aus: F hat 1 b, B hat 2, und so geht es weiter bis Ces mit **7 b**.
+N Achtung bei den Namen: F-Dur heisst ohne -es und hat trotzdem ein b. Alle anderen **b-Tonarten** in Dur beginnen auf einem erniedrigten Ton.
+Q Welche b hat Es-Dur?
++ B, Es, As
+- B, Es, Des
+- Es, As, Des
+! Drei b, also die ersten drei der Reihe.
+P# Wie viele b hat Des-Dur? :: 5 ! Reihe der Tonarten: F, B, Es, As, Des.
+P Welches b kommt von B-Dur zu Es-Dur neu dazu?
++ As
+- Es
+- Des
+! B-Dur hat B und Es. Das dritte b ist As.
+S Von den b zur Tonart
+N Sobald mindestens zwei b dastehen, nennt das **zweitletzte b** die Durtonart. Bei B und Es ist das zweitletzte B, also B-Dur.
+N Die einzige Ausnahme musst du wissen: Ein einziges b bedeutet **F-Dur**.
+Q Eine Zeile hat fünf b: B, Es, As, Des, Ges. Welche Durtonart ist das?
++ Des-Dur
+- Ges-Dur
+- As-Dur
+! Das zweitletzte b ist Des.
+P Eine Vorzeichnung besteht aus einem einzigen b. Welche Durtonart ist gemeint?
++ F-Dur
+- B-Dur
+- G-Dur
+! Ein b hat F-Dur. Ein Kreuz hätte G-Dur.
+G Ges-Dur klingt auf dem Klavier gleich wie ___-Dur. :: Fis :: gleiche schwarze Taste, mit Kreuz benannt
+W F-Dur hat ein b. :: Es ist das B.
+W Ces-Dur hat sieben b. :: Alle sieben Töne sind erniedrigt.
+F B-Dur hat ein einziges b. :: B-Dur hat zwei: B und Es.
+F In einer Vorzeichnung stehen oft Kreuze und b gemischt. :: In unserer Notenschrift mischt man sie in der Vorzeichnung nicht.
+C Die Reihe der b beginnt mit B, Es, ___. :: As :: eine Quinte unter Es
+Z Welche Tonart hat vier b?
++ As-Dur
+- Es-Dur
+- Des-Dur
+! B, Es, As, Des: Das zweitletzte ist As.
+X Welche b hat B-Dur?
++ B und Es
+- B und As
+- nur B
+! Zwei Quinten unter C liegt B, also zwei b.
+X Welche Tonart liegt eine Quinte unter Es?
++ As-Dur
+- B-Dur
+- Des-Dur
+! Abwärts heisst die Reihe F, B, Es, As.
+X Warum braucht F-Dur ein B statt eines H?
++ Zwischen 3. und 4. Stufe muss ein Halbton liegen
+- Zwischen 1. und 2. Stufe muss ein Halbton liegen
+- Die 7. Stufe muss ein Leitton sein
+! A ist die 3. Stufe. Einen Halbton höher liegt B.
+X Wie viele Vorzeichen haben H-Dur und Ces-Dur?
++ Fünf Kreuze und sieben b
+- Fünf Kreuze und fünf b
+- Sieben Kreuze und fünf b
+! Beide klingen auf dem Klavier gleich, sind aber verschieden geschrieben.
+FIG 1.1 1 :: Ein Beispiel mit vier b: Das zweitletzte ist As, also As-Dur.
+FIG 1.3 0
+
+== Molltonarten und die Tonart eines Stücks bestimmen
+FROM 2 3
+HOOK Ein Kreuz am Zeilenanfang: Ist es G-Dur oder e-Moll?
+GOAL Du bestimmst die Vorzeichen jeder Molltonart und entscheidest bei einem Stück zwischen Dur und Moll.
+T Jede Molltonart hat die Vorzeichen ihrer **Paralleltonart** in Dur. Suche also zuerst die Durtonart drei Halbtöne höher. Für c-Moll ist das Es-Dur: drei b.
+T Im Quintenzirkel stehen die Molltonarten innen. Mit Kreuzen heissen sie e, h, fis, cis, gis, dis, ais. Mit b heissen sie d, g, c, f, b, es, as. Ohne Vorzeichen steht a-Moll.
+T Aus den Vorzeichen allein weisst du die Tonart noch nicht. Es bleiben zwei Kandidaten. Schau dann auf den **Schluss**: Der letzte Basston ist fast immer der Grundton. Schau auch, ob die 7. Stufe der Molltonart im Stück **erhöht** ist.
+T Die Schreibweise hilft: Durtonarten schreibt man gross (Es-Dur), Molltonarten klein (es-Moll).
+K Moll: drei Halbtöne hinauf, dann die Vorzeichen dieser Durtonart nehmen.
+K Zwei Kandidaten: Dur oder parallele Molltonart.
+K Entscheiden: letzter Basston und erhöhte 7. Stufe.
+E Ein Kreuz :: Schluss auf G: G-Dur. Schluss auf E und im Stück immer wieder Dis: e-Moll.
+D Schlusston :: letzter Ton im Bass, meist der Grundton der Tonart
+D Tongeschlecht :: Dur oder Moll
+D Versetzungszeichen :: Kreuz, b oder Auflösungszeichen direkt vor einer Note im Stück
+B Tonart bestimmen :: Ein Stück hat zwei b. Im Verlauf steht mehrmals ein Kreuz vor F. Der letzte Basston ist G. Welche Tonart? :: g-Moll
+B> Durtonart mit zwei b suchen :: \text{B-Dur}
+B> Parallele Molltonart dazu: drei Halbtöne tiefer :: \text{g-Moll}
+B> Erhöhte 7. Stufe von g-Moll prüfen: F wird Fis, das passt :: \text{Fis} \rightarrow \text{G}
+B> Letzter Basston G bestätigt es :: \text{g-Moll}
+S Vorzeichen einer Molltonart
+N Beispiel h-Moll: Drei Halbtöne höher liegt D. D-Dur hat **zwei Kreuze**, also hat auch h-Moll Fis und Cis.
+N Die erhöhte 7. Stufe steht nicht am Zeilenanfang. Sie erscheint als **Versetzungszeichen** im Stück, in h-Moll ein Ais.
+Q Welche Vorzeichen hat f-Moll?
++ Vier b
+- Drei b
+- Ein b
+! Drei Halbtöne über F liegt As. As-Dur hat vier b.
+P# Wie viele Kreuze hat cis-Moll? :: 4 ! Parallel ist E-Dur mit vier Kreuzen.
+P Welche Molltonart hat ein b?
++ d-Moll
+- f-Moll
+- g-Moll
+! F-Dur hat ein b. Drei Halbtöne tiefer liegt D.
+S Dur oder Moll entscheiden
+N Zuerst die zwei **Kandidaten** aufschreiben. Dann den Schluss ansehen. Dann im Stück nach der erhöhten 7. Stufe suchen.
+N Beispiel: Keine Vorzeichen, letzter Basston A, im Stück mehrmals Gis. Das ist **a-Moll**. C-Dur bräuchte kein Gis und würde auf C enden.
+Q Ein Stück hat drei Kreuze, endet im Bass auf Fis und enthält oft ein Eis. Welche Tonart ist es?
++ fis-Moll
+- A-Dur
+- Fis-Dur
+! Drei Kreuze: A-Dur oder fis-Moll. Schlusston Fis und Leitton Eis sprechen für fis-Moll.
+P Ein Lied hat ein b und endet auf einem F-Dur-Klang mit F im Bass. Welche Tonart ist wahrscheinlich?
++ F-Dur
+- d-Moll
+- B-Dur
+! Ein b heisst F-Dur oder d-Moll. Der Schluss auf F entscheidet.
+G Der letzte Basston ist meistens der ___ der Tonart. :: Grundton :: nach ihm heisst die Tonart
+W a-Moll hat keine Vorzeichen am Zeilenanfang. :: Es ist die Parallele von C-Dur.
+W C-Dur und c-Moll unterscheiden sich um drei Vorzeichen. :: C-Dur hat keine, c-Moll hat drei b.
+F Steht am Anfang ein Kreuz, ist das Stück sicher in G-Dur. :: Es kann auch e-Moll sein.
+F Die erhöhte 7. Stufe in Moll steht in der Vorzeichnung. :: Sie steht als Zeichen vor den einzelnen Noten.
+C Die Vorzeichen von g-Moll sind dieselben wie die von ___. :: B-Dur :: drei Halbtöne über G
+Z Welche zwei Tonarten haben vier Kreuze?
++ E-Dur und cis-Moll
+- E-Dur und e-Moll
+- A-Dur und fis-Moll
+! cis-Moll ist die Mollparallele von E-Dur.
+X Welche Vorzeichen hat e-Moll?
++ Ein Kreuz
+- Vier Kreuze
+- Keine
+! Parallel ist G-Dur. Vier Kreuze hat E-Dur.
+X Welche Molltonart hat fünf Kreuze?
++ gis-Moll
+- h-Moll
+- cis-Moll
+! H-Dur hat fünf Kreuze. Drei Halbtöne tiefer liegt Gis.
+X Ein Stück hat drei b, oft ein H mit Auflösungszeichen und schliesst auf C. Tonart?
++ c-Moll
+- Es-Dur
+- C-Dur
+! Drei b: Es-Dur oder c-Moll. Das H ist der Leitton zu C.
+X Welcher Hinweis hilft am wenigsten, zwischen Dur und paralleler Molltonart zu entscheiden?
++ Die Vorzeichnung
+- Der letzte Basston
+- Die erhöhte 7. Stufe
+! Die Vorzeichnung ist bei beiden gleich.
+FIG 1.2 0 :: So hängen Dur und Moll bei zwei b zusammen: Von B drei Halbtöne abwärts liegt G.

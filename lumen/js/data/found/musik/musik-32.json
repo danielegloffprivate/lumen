@@ -1,1 +1,786 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Hörbeispiel einordnen: Epoche, Stil, Komponist","emoji":"🎧","summary":"Ein kurzes Hörbeispiel beschreiben, einer Epoche und einem Komponisten zuordnen und die Zuordnung mit hörbaren Merkmalen begründen.","sources":[{"kind":"url","name":"Musikepochen – vom Mittelalter zur Moderne (mein-lernen.at)","url":"https://mein-lernen.at/pdf/Musik/Musikepochen.pdf"},{"kind":"url","name":"Barockmusik – Wikipedia","url":"https://de.wikipedia.org/wiki/Barockmusik"},{"kind":"url","name":"Musik der Romantik – Wikipedia","url":"https://de.wikipedia.org/wiki/Musik_der_Romantik"}]},"groups":[{"title":"Hörbeispiele zuordnen","blocks":[{"title":"Vom Hören zur Epoche: beschreiben, zuordnen, begründen","emoji":"🎧","lernziele":["musik-32"],"sources":[{"source":1,"location":"Überblick, Barock, Klassik, Romantik, Moderne"},{"source":2,"location":"Merkmale, Übergang zur Klassik"},{"source":3,"location":"Merkmale"}],"overview":["Ein Hörbeispiel ordnest du in **drei Schritten** ein. Zuerst beschreibst du, was du hörst. Dann nennst du Epoche und möglichen Komponisten. Zum Schluss begründest du mit Merkmalen.","Die grobe Zeitleiste: Mittelalter ca. 900–1300, Renaissance ca. 1430–1600, **Barock ca. 1600–1750**, Klassik ca. 1760–1820, Romantik ca. 1820–1890, Moderne ab ca. 1900.","**Barock** erkennst du am Generalbass und am konzertanten Prinzip: Stimmen oder Gruppen wetteifern miteinander. Das Orchester baut auf Streichern auf. Vertreter sind etwa Vivaldi, Bach und Händel.","Die **Klassik** klingt natürlich und klar. Der Satz ist homophon: eine Melodie, darunter Begleitung. Die Wiener Klassiker sind Haydn, Mozart und Beethoven.","Die **Romantik** betont den Gefühlsausdruck, erweitert die Harmonik und erzählt oft Programme, etwa einen Flusslauf. In der **Moderne** ersetzen bewusste Dissonanzen die gewohnten Dur- und Molltonarten."],"intro":{"hook":"Drei Sekunden Musik – und du sollst sagen, wer das geschrieben hat? Klingt wie Zauberei. Ist aber Detektivarbeit mit Spuren, die man hören kann.","why":"In der Matura bekommst du ein kurzes Hörbeispiel. Punkte gibt es nicht für den Namen allein, sondern für die Begründung.","goals":["Du kannst ein Hörbeispiel nach Besetzung, Satz und Klang beschreiben.","Du kannst es Barock, Klassik, Romantik oder Moderne zuordnen und einen passenden Komponisten nennen.","Du kannst deine Zuordnung mit mindestens zwei hörbaren Merkmalen begründen."]},"keyPoints":["Reihenfolge: beschreiben → zuordnen → begründen.","Barock (ca. 1600–1750): Generalbass, konzertantes Prinzip, Dur-Moll, Formen wie Da-capo-Arie, Ritornell, Ostinato.","Klassik (ca. 1760–1820): Natürlichkeit und Klarheit, homophoner Satz; Haydn, Mozart, Beethoven.","Romantik (ca. 1820–1890): Gefühlsausdruck, erweiterte Harmonik, Programmmusik, Klavier als Modeinstrument.","Moderne (ab ca. 1900): bewusste Dissonanzen statt Dur-Moll, Bruch mit Traditionen; z. B. Debussy, Strawinsky.","Eine Begründung braucht ein konkretes Merkmal aus dem Hörbeispiel, nicht nur ein Gefühl."],"examples":[{"concept":"Barock: konzertantes Prinzip","example":"Eine Solostimme und das Streicherorchester wechseln sich ab, als würden sie wetteifern. Das passt zu einem Konzert von Vivaldi."},{"concept":"Klassik: Klarheit","example":"Eine einfache, gut singbare Melodie liegt oben, darunter eine ruhige Begleitung. Das spricht für Mozart oder Haydn."},{"concept":"Romantik: Programmmusik","example":"In Smetanas «Die Moldau» zeichnet die Musik den Verlauf eines Flusses nach. Die Musik erzählt also ein Bild."},{"concept":"Moderne: Dissonanz","example":"Die Klänge reiben sich, und es gibt kein klares Dur oder Moll. Das deutet auf das 20. Jahrhundert, etwa Strawinsky."}],"story":{"title":"Das Hörquiz im Musikzimmer","setting":"Deine Lehrerin spielt vier kurze Ausschnitte. Zu jedem sollst du Epoche und Komponist nennen – mit Begründung.","ending":"Vier Ausschnitte, vier Begründungen. Du hast nicht geraten, sondern Spuren gelesen.","scenes":[{"heading":"Der Plan","narration":["Vor dem ersten Ausschnitt schreibt die Lehrerin drei Wörter an die Tafel. Zuerst **beschreiben**, dann **zuordnen**, dann **begründen**. Wer sofort einen Namen ruft, überspringt den wichtigsten Schritt.","Darunter zeichnet sie eine Zeitleiste: **Renaissance** etwa 1430 bis 1600, **Barock** etwa 1600 bis 1750, **Klassik** etwa 1760 bis 1820, **Romantik** etwa 1820 bis 1890, **Moderne** ab etwa 1900.","Zwei ältere Klänge gibt sie dir als Vergleich mit. Im Mittelalter singt man den Gregorianischen Choral: eine einzige Linie, lateinisch, ohne Instrumente. In der Renaissance singen mehrere selbständige Stimmen, und ein Motiv wandert von einer zur nächsten."],"challenge":{"prompt":"Du hörst ein Stück und denkst sofort: «Bach!» Was machst du als Nächstes?","options":["Den Namen aufschreiben und fertig","Zuerst notieren, was genau zu hören ist","Ein anderes Stück zum Vergleich suchen"],"answer":1,"explain":"Die Beschreibung liefert die Merkmale. Erst damit lässt sich der Einfall prüfen und begründen.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Beim Hören gehst du in drei Schritten vor: beschreiben, zuordnen, ___.","answers":["begründen","Begründung"],"hint":"Du antwortest dabei auf die Frage «Warum?».","explain":"Die Merkmale aus der Beschreibung stützen am Schluss deine Zuordnung."},{"type":"choice","prompt":"Ein Stück stammt aus dem Jahr 1790. In welche Epoche gehört es?","options":["Klassik","Barock","Romantik","Renaissance"],"answer":0,"explain":"Die Klassik dauert etwa von 1760 bis 1820. Der Barock endet um 1750, die Romantik beginnt um 1820."}]},{"heading":"Ausschnitt 1","narration":["Streicher spielen. Eine Solovioline tritt hervor, dann antwortet das ganze Orchester. Solo und Gruppe wechseln ständig.","Darunter läuft eine durchgehende Basslinie mit Akkorden.","Du achtest auf die Besetzung. Im Barock baut das Orchester auf den Streichinstrumenten auf. Bläser kommen nur dazu.","Die Akkorde spielt ein Cembalo. Diese durchlaufende Begleitung heisst **Generalbass**. Setzt das ganze Orchester ein, nennt man das **Tutti**."],"challenge":{"prompt":"Welche Zuordnung passt am besten?","options":["Romantik, Chopin","Barock, Vivaldi","Moderne, Debussy"],"answer":1,"explain":"Wetteifern von Solo und Orchester ist das konzertante Prinzip, dazu der Generalbass. Beides ist typisch Barock, Vivaldi war im Spätbarock sehr populär."},"practice":[{"type":"gap","prompt":"Setzt im Barockkonzert das ganze Orchester ein, heisst das ___.","answers":["Tutti","das Tutti"],"hint":"Das italienische Wort für «alle».","explain":"Solo und Tutti wechseln sich im Konzert ständig ab."},{"type":"choice","prompt":"Welches Instrument spielt im barocken Orchester die Akkorde des Generalbasses?","options":["Die Trompete","Die Violine","Das Cembalo","Die Querflöte"],"answer":2,"explain":"Das Cembalo kann mehrere Töne zugleich spielen. Die anderen Instrumente spielen vor allem einzelne Linien."}]},{"heading":"Eine Zugabe aus derselben Zeit","narration":["Die Lehrerin spielt noch ein Stück aus derselben Epoche. Eine Sängerin singt einen langen Teil, dann einen kürzeren, dann beginnt sie noch einmal von vorne. Das Orchester bringt zwischendurch immer wieder denselben Abschnitt.","Sie erklärt: Beides ist typisch für den Barock: die **Da-capo-Arie** und das **Ritornell**. Da capo heisst «von Anfang an». Ritornell heisst ein Orchesterteil, der wiederkehrt. Beliebt war auch das **Ostinato**, ein ständig wiederholter Bass."],"challenge":{"prompt":"Was haben Da-capo-Arie, Ritornell und Ostinato gemeinsam?","options":["Etwas kehrt wieder","Alles ist improvisiert","Es gibt keine Bassstimme"],"answer":0,"explain":"In allen dreien ordnet die Wiederkehr eines Teils die Musik.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Ein ständig wiederholter Bass heisst ___.","answers":["Ostinato","das Ostinato","Basso ostinato","ostinat"],"hint":"Das Wort beginnt mit «Osti-».","explain":"Es ordnet die Musik durch Wiederkehr, wie das Ritornell und die Da-capo-Arie."},{"type":"choice","prompt":"Eine Arie hat die Teile A – B – A. Was unterscheidet diese Form von einem Ritornell?","options":["Die Arie kennt keine Wiederholung","Hier singt die Sängerin den Anfangsteil nochmals, beim Ritornell kehrt ein Orchesterteil wieder","Das Ritornell kommt nur in der Romantik vor"],"answer":1,"explain":"A – B – A ist die Da-capo-Arie. Das Ritornell ist der wiederkehrende Abschnitt des Orchesters."}]},{"heading":"Ausschnitt 2","narration":["Ein Opernausschnitt. Die Melodie ist klar und ausgewogen, die Begleitung schlicht.","Die Sänger singen auf Deutsch.","Eine Melodie führt, die anderen Stimmen stützen sie. Der **homophone Satz** zeigt den Bruch mit dem Barock, dazu kommen kurze, regelmässige Melodieteile.","**Haydn, Mozart und Beethoven** heissen die Wiener Klassiker, weil sie viele ihrer Werke in Wien schrieben."],"challenge":{"prompt":"Welche Begründung passt zu Mozart und der Klassik?","options":["Klarheit, Natürlichkeit, Oper auf Deutsch","Generalbass, Ritornell und Terrassendynamik","Bewusste Dissonanzen statt Dur und Moll"],"answer":0,"explain":"Natürlichkeit und Klarheit sind Stilmerkmale der Klassik. Mozart liess Opernsänger auch auf Deutsch singen, damit alle Bürger verstehen."},"practice":[{"type":"choice","prompt":"Zwei Ausschnitte: A hat Cembalo und durchlaufenden Bass. B hat eine schlichte Melodie, leise Begleitung und kurze, regelmässige Abschnitte. Was gilt?","options":["Beide sind Barock","A ist Klassik, B ist Barock","A ist Barock, B ist Klassik"],"answer":2,"explain":"Generalbass und Cembalo sind barock. Regelmässige kurze Melodieteile und Klarheit sind klassisch."},{"type":"gap","prompt":"Haydn, Mozart und Beethoven heissen Wiener Klassiker, weil sie viele Werke in der Stadt ___ schrieben.","answers":["Wien"],"hint":"Heute ist sie die Hauptstadt von Österreich.","explain":"Alle drei arbeiteten lange dort, obwohl Beethoven aus Bonn kam."}]},{"heading":"Ausschnitt 3","narration":["Die Musik malt ein Bild: erst zwei kleine Quellen, dann ein breiter Strom.","Die Harmonik ist farbig, der Ausdruck leidenschaftlich.","Du denkst an andere Naturbilder. Das «Forellenquintett» von **Franz Schubert** gehört auch zur Romantik: Dort perlt das Klavier wie ein Bach.","Das Modeinstrument der Romantik ist das **Klavier**. Es stand in vielen Bürgerhäusern. **Chopin** schrieb fast nur dafür. Die Laute war dagegen das Hausinstrument der Renaissance."],"challenge":{"prompt":"Welches Werk und welche Epoche?","options":["Bach «Brandenburgisches Konzert», Barock","Mozart «Eine kleine Nachtmusik», Klassik","Smetana «Die Moldau», Romantik"],"answer":2,"explain":"Die Moldau zeichnet den Verlauf eines Flusses nach. Naturbezug und Programmmusik sind typisch Romantik."},"practice":[{"type":"gap","prompt":"Der Romantiker ___ schrieb fast nur für das Klavier.","answers":["Chopin","Frédéric Chopin","Frederic Chopin","Fryderyk Chopin"],"hint":"Sein Name beginnt mit «Ch».","explain":"Das Klavier stand in vielen Bürgerhäusern und war das Modeinstrument der Romantik."},{"type":"choice","prompt":"Ein Klavierstück klingt gefühlvoll, mit farbigen Akkorden in Dur und Moll, und heisst «Mondnacht am See». Welche Epoche liegt nahe?","options":["Barock, wegen des Generalbasses","Romantik, wegen Naturbild und Ausdruck","Moderne, weil jede Tonart fehlt"],"answer":1,"explain":"Naturbezug, starker Ausdruck und farbige Harmonik sprechen für die Romantik. Dur und Moll sind noch da."}]},{"heading":"Ausschnitt 4","narration":["Die Akkorde reiben sich. Du hörst kein klares Dur oder Moll.","Die Musik wirkt, als wolle sie mit allem Gewohnten brechen.","Die Komponisten brechen mit alten Formen und Traditionen. Zur Moderne gehören **Claude Debussy** und Igor Strawinsky. In der Romantik war die Harmonik schon farbig, aber Dur und Moll blieben.","Bei Strawinsky treibt vor allem der Rhythmus: harte Schläge, und die Betonung wechselt ständig."],"challenge":{"prompt":"Welche Zuordnung ist am besten begründet?","options":["Klassik, weil die Musik klar und ausgewogen ist","Moderne, weil Dissonanzen Dur-Moll ersetzen","Barock, weil Solo und Tutti wetteifern"],"answer":1,"explain":"In der Moderne treten bewusste Dissonanzen an die Stelle der Dur- und Molltonarten. Komponisten wie Strawinsky passen dazu."},"practice":[{"type":"choice","prompt":"Woran unterscheidest du Romantik und Moderne am sichersten?","options":["Ob Dur und Moll noch gelten","Ob ein Orchester spielt","Ob die Musik langsam oder schnell ist"],"answer":0,"explain":"Romantische Harmonik ist farbig, bleibt aber bei Dur und Moll. Die Moderne bricht damit."},{"type":"gap","prompt":"Harte Schläge und ständig wechselnde Betonung: Bei Strawinsky treibt vor allem der ___ die Musik an.","answers":["Rhythmus","Rythmus","Rhytmus"],"hint":"Du klopfst ihn mit der Hand mit.","explain":"Darum ist Strawinsky ein typisches Hörbeispiel für die Moderne."}]},{"heading":"Die Begründung","narration":["Deine Lehrerin fragt nach: «Warum Romantik bei Ausschnitt 3?»","«Ein Name allein bringt keine Punkte», sagt sie. «Auch ein Gefühl allein genügt nicht. Ich will mindestens zwei Merkmale hören, die zur Epoche passen.»"],"challenge":{"prompt":"Welche Antwort bringt die meisten Punkte?","options":["«Es klingt einfach sehr romantisch und gefühlvoll.»","«Weil es schön ist und ich Flüsse sehr mag.»","«Sie malt einen Fluss: Programmmusik, gefühlvoll.»"],"answer":2,"explain":"Eine gute Begründung nennt konkrete, hörbare Merkmale und verknüpft sie mit der Epoche."},"practice":[{"type":"choice","prompt":"Welche Begründung für «Barock» ist am stärksten?","options":["Es klingt alt und feierlich","Es ist sicher von Bach","Ein Cembalo spielt den Generalbass, Solo und Tutti wechseln"],"answer":2,"explain":"Nur diese Antwort nennt zwei hörbare Merkmale, die zur Epoche passen."},{"type":"number","prompt":"Eine Begründung nennt: «Cembalo spielt Generalbass», «klingt feierlich», «Solo und Tutti wechseln», «gefällt mir». Wie viele hörbare Merkmale für den Barock sind darin?","kind":"number","exprs":["2"],"vars":[],"explain":"Generalbass mit Cembalo und der Wechsel von Solo und Tutti. Ein Gefühl oder ein Urteil belegt keine Epoche."}]}]},"terms":[{"term":"Generalbass","definition":"Barocke Technik: Notiert sind vor allem Ober- und Bassstimme, die Akkorde darüber werden improvisiert."},{"term":"Konzertantes Prinzip","definition":"Gegensätzliche Stimmen oder Gruppen, vokal oder instrumental, wetteifern musikalisch miteinander."},{"term":"Homophonie","definition":"Satzweise mit einer führenden Melodie und untergeordneter Begleitung; typisch für den Übergang zur Klassik."},{"term":"Wiener Klassiker","definition":"Haydn, Mozart und Beethoven, die einen Grossteil ihrer Werke in Wien schrieben."},{"term":"Programmmusik","definition":"Instrumentalmusik, die einen aussermusikalischen Inhalt darstellt, z. B. einen Flusslauf."},{"term":"Dissonanz","definition":"Spannungsvoller, reibender Zusammenklang; in der Moderne bewusst statt Dur-Moll eingesetzt."},{"term":"Ostinato","definition":"Ständig wiederholte musikalische Figur; eine typische repetierende Form des Barock."}],"facts":[{"statement":"Die Barockmusik wird auf etwa 1600 bis 1750 datiert.","isTrue":true,"explain":"So grenzt die Epochenübersicht den Barock ab."},{"statement":"Haydn, Mozart und Beethoven heissen Wiener Klassiker.","isTrue":true,"explain":"Sie schrieben einen Grossteil ihrer Werke in Wien."},{"statement":"Die Romantik ersetzte die Dur-Moll-Tonalität vollständig durch bewusste Dissonanzen.","isTrue":false,"explain":"Das beschreibt die Moderne. Die Romantik erweiterte die Harmonik und reizte sie aus."},{"statement":"«Die Moldau» stammt von Franz Schubert.","isTrue":false,"explain":"«Die Moldau» ist von Smetana. Von Schubert stammt das «Forellenquintett»."},{"statement":"Im Barock wetteifern im konzertanten Prinzip gegensätzliche Stimmen miteinander.","isTrue":true,"explain":"Das konzertante Prinzip ist ein zentrales Barockmerkmal."},{"statement":"Das Modeinstrument der Romantik war die Laute.","isTrue":false,"explain":"Die Laute war Hausinstrument der Renaissance. In der Romantik war es das Klavier."},{"statement":"Natürlichkeit und Klarheit gelten als wichtigste Stilmerkmale der Klassik.","isTrue":true,"explain":"So beschreibt die Epochenübersicht die Klassik."},{"statement":"Claude Debussy ist ein typischer Vertreter des Barock.","isTrue":false,"explain":"Debussy gehört zur Moderne, wie Strawinsky."}],"quiz":[{"question":"Welches Merkmal ist typisch für Barockmusik?","options":["Bewusste Dissonanzen statt Dur-Moll","Generalbass","Programmmusik über Flüsse","Elektronische Instrumente"],"answer":1,"explain":"Der Generalbass ist ein Kennzeichen des Barock."},{"question":"Wer gehört nicht zu den Wiener Klassikern?","options":["Haydn","Mozart","Beethoven","Chopin"],"answer":3,"explain":"Chopin ist Romantiker und schrieb viel für Klavier."},{"question":"Was verbindet «Die Moldau» und das «Forellenquintett»?","options":["Beide sind barocke Instrumentalkonzerte","Beide sind Werke in Zwölftontechnik","Beide zeigen romantischen Naturbezug","Beide stammen von Wolfgang A. Mozart"],"answer":2,"explain":"Naturbezug ist ein zentrales Element der romantischen Musik."},{"question":"Welche Satzweise kennzeichnet den Stilwandel weg vom Barock?","options":["Homophoner Satz","Einstimmiger Choral","Atonalität","Generalbass"],"answer":0,"explain":"Homophoner Satz, kleingliedrige Melodik und rhythmische Quadratur kennzeichnen den Bruch."},{"question":"Was ist für die Moderne typisch?","options":["Da-capo-Arie","Bruch mit Formen und Traditionen","Hohe und niedere Minne","Standardisiertes Streichorchester als Neuerung"],"answer":1,"explain":"Komponisten der Moderne wollten mit bisherigen Formen und Traditionen brechen."},{"question":"Welche Reihenfolge ist für die Analyse eines Hörbeispiels sinnvoll?","options":["Begründen – beschreiben – zuordnen","Zuordnen – raten – beschreiben","Beschreiben – zuordnen – begründen","Komponist nennen – fertig"],"answer":2,"explain":"Erst hören und beschreiben, dann zuordnen, dann mit Merkmalen begründen."}],"cloze":[{"sentence":"Im Barock baut das Orchester auf ___ auf.","answer":"Streichinstrumenten","hint":"Geigen, Bratschen, Celli"},{"sentence":"Haydn, Mozart und Beethoven nennt man ___ Klassiker.","answer":"Wiener","hint":"Stadt"},{"sentence":"In «Die Moldau» zeichnet ___ den Verlauf eines Flusses nach.","answer":"Smetana","hint":"Tschechischer Komponist"},{"sentence":"Das Modeinstrument der Romantik war das ___.","answer":"Klavier","hint":"Chopin schrieb viel dafür"},{"sentence":"In der Moderne treten bewusste ___ an die Stelle von Dur und Moll.","answer":"Dissonanzen","hint":"Reibende Klänge"}],"sequences":[{"prompt":"Ordne die Epochen zeitlich.","items":["Renaissance","Barock","Klassik","Romantik","Moderne"]}],"exam":[{"question":"Ein Ausschnitt: Solo und Orchester wechseln sich wetteifernd ab, darunter ein durchgehender Bass mit Akkorden. Welche Antwort ist richtig und vollständig begründet?","options":["Romantik, z. B. Chopin – Gefühlsausdruck und Virtuosität","Barock, z. B. Vivaldi – Konzertprinzip und Generalbass","Klassik, z. B. Mozart – Sonatenhauptsatz und Streicherklang","Moderne, z. B. Strawinsky – motorischer, lebhafter Rhythmus"],"answer":1,"explain":"Epoche, Komponist und zwei konkrete Merkmale: So sieht eine vollständige Antwort aus."},{"question":"Du hörst ein Orchesterstück, das eine Naturszene schildert, mit leidenschaftlichem Ausdruck und farbiger Harmonik. Welche Begründung ist am stärksten?","options":["Programmmusik, Gefühl und reiche Harmonik: also Romantik.","Der Naturbezug spricht eindeutig für den Barock (Vivaldi).","Ein grosses Orchester gab es nur in der Wiener Klassik.","Gefühlsausdruck allein genügt als Beleg für die Romantik."],"answer":0,"explain":"Drei typische Romantik-Merkmale stützen die Zuordnung."},{"question":"Ein Mitschüler ordnet ein Stück mit Dissonanzen ohne klare Tonart der Klassik zu. Was entgegnest du?","options":["Richtig, in der Klassik sind Dissonanzen typisch.","Falsch, das wäre Barock wegen des Generalbasses.","Falsch, Klassik heisst Klarheit; das ist eher Moderne.","Richtig, denn auch Beethoven schrieb dissonante Stellen."],"answer":2,"explain":"Das Merkmal widerspricht der Klassik und passt zur Moderne."},{"question":"Warum reicht «Das ist Mozart» als Antwort nicht?","options":["Weil Mozart unbekannt ist","Weil die Begründung mit hörbaren Merkmalen fehlt","Weil man nie einen Komponisten nennen darf","Weil Mozart Barockkomponist war"],"answer":1,"explain":"Das Lernziel verlangt beschreiben, zuordnen und begründen."},{"question":"Ein Ausschnitt hat eine Arie mit Wiederholung des Anfangsteils und einen wiederkehrenden Orchesterteil. Welche Epoche ist wahrscheinlich?","options":["Moderne","Romantik","Mittelalter","Barock"],"answer":3,"explain":"Da-capo-Arie und Ritornell sind typische zyklische Formen des Barock."},{"question":"Welche Kombination aus Werk, Komponist und Epoche stimmt?","options":["«Forellenquintett» – Schubert – Romantik","«Die Moldau» – Vivaldi – Barock","«Der Freischütz» – Haydn – Klassik","«Die Moldau» – Strawinsky – Moderne"],"answer":0,"explain":"Das Forellenquintett von Schubert ist ein Beispiel für den Naturbezug der Romantik."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Hörbeispiele beschreiben und einordnen",
+  "emoji": "👂",
+  "summary": "Ein unbekanntes Stück geordnet beschreiben, einer Epoche und einem Komponisten zuordnen und die Wahl begründen.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Barockmusik",
+    "url": "https://de.wikipedia.org/wiki/Barockmusik"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Wiener Klassik",
+    "url": "https://de.wikipedia.org/wiki/Wiener_Klassik"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Musik der Romantik",
+    "url": "https://de.wikipedia.org/wiki/Musik_der_Romantik"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Musik der Renaissance",
+    "url": "https://de.wikipedia.org/wiki/Musik_der_Renaissance"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Impressionismus (Musik)",
+    "url": "https://de.wikipedia.org/wiki/Impressionismus_(Musik)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Jazz",
+    "url": "https://de.wikipedia.org/wiki/Jazz"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Hörbeispiele beschreiben und einordnen",
+   "blocks": [
+    {
+     "title": "Das Hörprotokoll",
+     "lernziele": [
+      "musik-32"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Barockmusik, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Wiener Klassik, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Musik der Romantik, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Zuerst **beschreiben**, dann **einordnen**. Wer sofort rät («Das ist Mozart!»), hört nur noch, was dazu passt.",
+      "Sechs Punkte helfen: **Besetzung** (Wer spielt oder singt?), **Tempo und Takt**, **Melodie** (gegliedert oder fliessend?), **Satzweise** (eine Hauptstimme oder viele gleich wichtige?), **Dynamik** (stufig, kontrastreich, allmählich?), **Besonderheit** (Cembalo, Chor, Tonmalerei, Improvisation).",
+      "Notiere beim ersten Hören nur **Besetzung und Charakter**. Beim zweiten Hören kommen Melodie, Satzweise und Dynamik dazu. Schreibe Stichwörter, keine Sätze.",
+      "Ganz ehrlich: Diese App kann dir keine Musik vorspielen. Du lernst hier, **worauf** du achtest. Das Hören selbst musst du mit **Aufnahmen** üben, am besten täglich ein kurzes Stück, dessen Lösung du erst danach ansiehst."
+     ],
+     "intro": {
+      "hook": "Das Stück läuft eine Minute. Wer jetzt weiss, worauf er achtet, hat danach sechs Argumente in der Hand.",
+      "why": "",
+      "goals": [
+       "Du beschreibst ein Hörbeispiel in sechs Punkten, bevor du es einordnest."
+      ]
+     },
+     "keyPoints": [
+      "Erst beschreiben, dann einordnen.",
+      "Besetzung, Tempo und Takt, Melodie, Satzweise, Dynamik, Besonderheit.",
+      "Hören übst du nur mit echten Aufnahmen."
+     ],
+     "examples": [
+      {
+       "concept": "Protokoll in Stichwörtern",
+       "example": "Solovioline + Streicher + Cembalo / schnell, 4/4 / laufende Töne / Solo–Tutti / laut–leise in Stufen / Motiv kehrt wieder"
+      }
+     ],
+     "story": {
+      "title": "Das Hörprotokoll",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Erstes Hören",
+        "narration": [
+         "Die **Besetzung** schränkt am stärksten ein. Cembalo: meist Barock. Klarinette im Orchester: üblich erst ab der zweiten Hälfte des 18. Jahrhunderts. Saxophon: seit etwa 1840.",
+         "Ein Instrument allein beweist aber nichts. Man spielt Bach auch auf dem modernen Klavier. Darum brauchst du **mehrere** Hinweise."
+        ],
+        "challenge": {
+         "prompt": "Was notierst du beim ersten Hören?",
+         "options": [
+          "Besetzung und Charakter",
+          "Den Namen des Komponisten",
+          "Alle Tonarten der Reihe nach"
+         ],
+         "answer": 0,
+         "explain": "Zuerst das, was sofort auffällt. Der Name kommt am Schluss."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welcher Hinweis schliesst die Barockzeit aus?",
+          "options": [
+           "Eine Orgel spielt mit",
+           "Eine Trompete spielt mit",
+           "Ein Saxophon spielt mit"
+          ],
+          "answer": 2,
+          "explain": "Das Saxophon wurde erst im 19. Jahrhundert erfunden."
+         }
+        ]
+       },
+       {
+        "heading": "Zweites Hören",
+        "narration": [
+         "**Summ** die Melodie mit. Musst du nach vier Takten atmen, ist sie gegliedert. Findest du keine Pause, fliesst sie durch.",
+         "Achte auf die **Lautstärke**: In Stufen? In plötzlichen Gegensätzen? Oder wächst sie lange an?"
+        ],
+        "challenge": {
+         "prompt": "Welche Notiz beschreibt die Satzweise?",
+         "options": [
+          "Schnell und ziemlich laut",
+          "Zwei Flöten und eine Harfe",
+          "Eine Hauptstimme mit Akkorden"
+         ],
+         "answer": 2,
+         "explain": "«Schnell und laut» betrifft Tempo und Dynamik, «Flöten und Harfe» die Besetzung."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Die Musik wird über eine ganze Minute immer lauter. Welcher Punkt des Protokolls ist das?",
+          "options": [
+           "Dynamik",
+           "Besetzung",
+           "Melodie"
+          ],
+          "answer": 0,
+          "explain": "Ein langes Crescendo passt gut zur Romantik."
+         },
+         {
+          "type": "gap",
+          "prompt": "Welche Instrumente und Stimmen zu hören sind, heisst ___.",
+          "answers": [
+           "Besetzung"
+          ],
+          "hint": "Wer besetzt die Plätze?",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Besetzung",
+       "definition": "Instrumente und Stimmen eines Stücks"
+      },
+      {
+       "term": "Satzweise",
+       "definition": "Zusammenspiel der Stimmen, etwa homophon oder polyphon"
+      },
+      {
+       "term": "Dynamik",
+       "definition": "Verlauf der Lautstärke"
+      },
+      {
+       "term": "Charakter",
+       "definition": "Grundstimmung eines Stücks"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Mehrere Hinweise zusammen sind sicherer als einer.",
+       "isTrue": true,
+       "explain": "Einzelne Merkmale kommen in verschiedenen Epochen vor."
+      },
+      {
+       "statement": "Man hört beim zweiten Mal mehr, wenn man gezielte Fragen hat.",
+       "isTrue": true,
+       "explain": "Darum teilt man die sechs Punkte auf."
+      },
+      {
+       "statement": "Das Wichtigste ist, sofort einen Komponisten zu nennen.",
+       "isTrue": false,
+       "explain": "Zuerst kommt die Beschreibung."
+      },
+      {
+       "statement": "Wer alle Merkmale kennt, muss keine Aufnahmen mehr hören.",
+       "isTrue": false,
+       "explain": "Das Ohr braucht Übung mit echter Musik."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Notiz ist eine Beschreibung und keine Deutung?",
+       "options": [
+        "Sicher von Beethoven",
+        "Klingt nach einer alten Burg",
+        "Streicher, langsam, leise"
+       ],
+       "answer": 2,
+       "explain": "Sie hält fest, was wirklich zu hören ist."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Zuerst beschreiben, dann ___.",
+       "answer": "einordnen",
+       "hint": "in eine Epoche"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne das Vorgehen",
+       "items": [
+        "Besetzung und Charakter notieren",
+        "Melodie, Satzweise und Dynamik notieren",
+        "Epoche bestimmen",
+        "Komponisten vorschlagen",
+        "Wahl begründen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Du hörst gehauchte Flöte, Harfe und kaum spürbaren Takt. Welche zwei Punkte hast du damit notiert?",
+       "options": [
+        "Dynamik und Form",
+        "Tonart und Komponist",
+        "Besetzung und Takt"
+       ],
+       "answer": 2,
+       "explain": "Flöte und Harfe sind Besetzung, der verschwommene Puls gehört zum Takt."
+      },
+      {
+       "question": "Warum rät man nicht sofort einen Namen?",
+       "options": [
+        "Man darf an Prüfungen keine Namen nennen",
+        "Man überhört sonst, was nicht passt",
+        "Man kennt den Namen erst nach zehn Minuten"
+       ],
+       "answer": 1,
+       "explain": "Ein zu früher Name lenkt das Hören."
+      },
+      {
+       "question": "Welche Beobachtung gehört zur Melodie?",
+       "options": [
+        "Zwei Hörner im Hintergrund",
+        "Kurze Abschnitte mit klarem Schluss",
+        "Ein plötzlicher lauter Schlag"
+       ],
+       "answer": 1,
+       "explain": "Die Gliederung ist ein Merkmal der Melodie."
+      },
+      {
+       "question": "Wie übst du das Erkennen von Epochen am besten?",
+       "options": [
+        "Eine Liste von Komponisten auswendig lernen",
+        "Kurze Aufnahmen hören und die Lösung danach prüfen",
+        "Ein Stück so oft hören, bis es langweilig wird"
+       ],
+       "answer": 1,
+       "explain": "Hören, festhalten, prüfen: So lernt das Ohr."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Epochen am Klang erkennen",
+     "lernziele": [
+      "musik-32"
+     ],
+     "sources": [
+      {
+       "source": 4,
+       "location": "Wikipedia – Musik der Renaissance, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Barockmusik, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Wiener Klassik, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Musik der Romantik, CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Impressionismus (Musik), CC BY-SA 4.0"
+      },
+      {
+       "source": 6,
+       "location": "Wikipedia – Jazz, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Mittelalter**: eine Stimme, Latein, kein Takt. **Renaissance**: unbegleiteter Chor, Stimmen setzen nacheinander ein. **Barock**: Cembalo oder Orgel, durchlaufender Bass, gleichmässiger Puls, ein Gefühl pro Satz, Solo und Tutti.",
+      "**Klassik**: kein Cembalo als Fundament, klare Abschnitte von 4 + 4 Takten, durchsichtige Begleitung, rasche Gegensätze. **Romantik**: langer Atem, schwankendes Tempo, grosses Orchester oder volles Klavier, viele Farbtöne in der Harmonik, lange Steigerungen.",
+      "**Um 1900 und danach**: schwebender Klang (Debussy), stampfender, unregelmässiger Rhythmus (Strawinsky), kein Grundton (Schönberg). **Jazz**: Swing-Rhythmus, Blue Notes, Improvisation, Bläser, Walking Bass.",
+      "Begründe mit **drei Argumenten** und nenne eine Alternative: «Ich halte es für Barock, weil … Gegen die Klassik spricht, dass …»"
+     ],
+     "intro": {
+      "hook": "Cembalo, vier Takte, Riesenorchester, Nebel, Saxophon: fünf Spuren, fünf Zeiten.",
+      "why": "",
+      "goals": [
+       "Du ordnest Merkmale den Epochen zu und begründest deine Wahl mit drei Argumenten."
+      ]
+     },
+     "keyPoints": [
+      "Cembalo + laufender Bass: Barock.",
+      "4 + 4 Takte + Kontraste: Klassik.",
+      "Langer Atem + freies Tempo + grosser Klang: Romantik.",
+      "Kein Grundton, harter Rhythmus oder Schweben: um 1900 und danach."
+     ],
+     "examples": [
+      {
+       "concept": "Gute Begründung",
+       "example": "«Barock, weil Cembalo und Bass durchlaufen, Solo und Tutti wechseln und der Satz bei einer Stimmung bleibt.»"
+      }
+     ],
+     "story": {
+      "title": "Epochen am Klang erkennen",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Barock, Klassik, Romantik",
+        "narration": [
+         "Drei Fragen trennen sie. Läuft ein Bass mit Cembalo durch? **Barock**. Atmet die Musik alle vier Takte? **Klassik**. Dehnt sich das Tempo, wächst der Klang lange? **Romantik**.",
+         "Grenzfälle sind erlaubt. Beethoven liegt zwischen Klassik und Romantik. Sage dann genau, **welche** Merkmale wohin weisen."
+        ],
+        "challenge": {
+         "prompt": "Du hörst ein Orchester ohne Cembalo, ein klares Thema aus 4 + 4 Takten, dann plötzlich ein lautes Tutti. Welche Epoche?",
+         "options": [
+          "Barock",
+          "Klassik",
+          "Renaissance"
+         ],
+         "answer": 1,
+         "explain": "Klare Gliederung und rasche Kontraste sprechen für die Klassik."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Du hörst ein Klavier mit weiten Bögen, viel Pedal und stark schwankendem Tempo. Welche Epoche?",
+          "options": [
+           "Barock",
+           "Romantik",
+           "Mittelalter"
+          ],
+          "answer": 1,
+          "explain": "Freies Tempo und voller Klang sind romantisch."
+         }
+        ]
+       },
+       {
+        "heading": "Nach 1900 und Jazz",
+        "narration": [
+         "Suche den **Grundton**. Kannst du am Ende einen Ruheton summen? Wenn nein, ist es wahrscheinlich Musik nach 1900.",
+         "Jazz erkennst du am **Schlagzeugbecken**, am Walking Bass und am lang–kurzen Rhythmus der Achtel."
+        ],
+        "challenge": {
+         "prompt": "Du hörst Dissonanzen ohne Auflösung, und kein Ton wirkt als Ruhepunkt. Wohin gehört das?",
+         "options": [
+          "In die Wiener Klassik",
+          "In die Renaissance",
+          "In die Zeit nach 1900"
+         ],
+         "answer": 2,
+         "explain": "Erst dann gaben Komponisten den Grundton ganz auf."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Du hörst Kontrabass auf jedem Schlag, Becken und ein freies Saxophonsolo. Was ist es?",
+          "options": [
+           "Barock",
+           "Impressionismus",
+           "Jazz"
+          ],
+          "answer": 2,
+          "explain": "Walking Bass und Improvisation sind klare Zeichen."
+         },
+         {
+          "type": "gap",
+          "prompt": "Cembalo und durchlaufender Bass weisen auf die Epoche ___.",
+          "answers": [
+           "Barock"
+          ],
+          "hint": "1600–1750",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Argument",
+       "definition": "Beobachtung, die eine Zuordnung stützt"
+      },
+      {
+       "term": "Alternative",
+       "definition": "zweite mögliche Lösung, die du prüfst"
+      },
+      {
+       "term": "Steigerung",
+       "definition": "allmähliches Anwachsen von Klang und Spannung"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Unbegleiteter Chor mit nacheinander einsetzenden Stimmen passt zur Renaissance.",
+       "isTrue": true,
+       "explain": "Das ist Vokalpolyphonie."
+      },
+      {
+       "statement": "Eine gute Begründung prüft auch eine Alternative.",
+       "isTrue": true,
+       "explain": "So zeigst du, dass du bewusst entscheidest."
+      },
+      {
+       "statement": "Ein grosses Orchester mit Tuba und Harfen passt zum Barock.",
+       "isTrue": false,
+       "explain": "Das gehört in die Romantik oder später."
+      },
+      {
+       "statement": "In der Klassik wechselt die Stimmung nie innerhalb eines Satzes.",
+       "isTrue": false,
+       "explain": "Gerade diese Kontraste sind typisch."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Begründung ist die beste?",
+       "options": [
+        "Barock, weil Cembalo und Bass durchlaufen",
+        "Barock, weil es nach alter Musik klingt",
+        "Barock, weil ich das Stück schon kenne"
+       ],
+       "answer": 0,
+       "explain": "Sie nennt ein hörbares Merkmal."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Lang–kurz gespielte Achtel und Walking Bass weisen auf ___.",
+       "answer": "Jazz | Swing",
+       "hint": "Musik aus den USA"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Merkmale nach ihrer Zeit",
+       "items": [
+        "einstimmiger lateinischer Gesang",
+        "Generalbass mit Cembalo",
+        "Perioden aus 4 + 4 Takten",
+        "freie Atonalität"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Du hörst eine einzige Männerstimmen-Linie auf Latein, ohne Puls. Was spricht gegen die Renaissance?",
+       "options": [
+        "Der Text ist lateinisch",
+        "Es singen nur Männer",
+        "Es gibt nur eine Stimme"
+       ],
+       "answer": 2,
+       "explain": "Renaissancegesang ist mehrstimmig. Latein kommt in beiden Epochen vor."
+      },
+      {
+       "question": "Du hörst ein riesiges Orchester, das sich minutenlang steigert. Was passt am besten?",
+       "options": [
+        "Spätromantik",
+        "Frühklassik",
+        "Mittelalter"
+       ],
+       "answer": 0,
+       "explain": "Solche Orchester gab es vorher nicht."
+      },
+      {
+       "question": "Du hörst vier Streicher mit klaren Abschnitten, ein Motiv wandert durch alle Instrumente. Welche Gattung und Zeit?",
+       "options": [
+        "Streichquartett der Klassik",
+        "Concerto grosso des Barock",
+        "Big Band der 1930er-Jahre"
+       ],
+       "answer": 0,
+       "explain": "Vier Streicher und motivische Arbeit passen zu Haydn."
+      },
+      {
+       "question": "Was sagst du bei einem Grenzfall?",
+       "options": [
+        "Welche Merkmale zu welcher Epoche passen",
+        "Dass man es unmöglich bestimmen kann",
+        "Dass die Aufnahme zu schlecht war"
+       ],
+       "answer": 0,
+       "explain": "Die genaue Abwägung zeigt dein Können."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [
+       {
+        "title": "Ein Hörbeispiel einordnen",
+        "problem": "Notizen: Solovioline und Streicher, Cembalo, schnell, Orchesterteil kehrt mehrmals wieder, laut und leise in Stufen. Ordne ein.",
+        "result": "Barock, Solokonzert, vermutlich Vivaldi",
+        "steps": [
+         {
+          "explain": "Cembalo und laufender Bass weisen auf Generalbass",
+          "work": "\\text{Barock}"
+         },
+         {
+          "explain": "Eine Violine wechselt mit dem Orchester",
+          "work": "\\text{Solokonzert}"
+         },
+         {
+          "explain": "Der Orchesterteil kehrt wieder: Ritornell",
+          "work": "\\text{Ritornellform}"
+         },
+         {
+          "explain": "Gegenprobe: keine Kontrastthemen, also nicht Klassik. Violinkonzerte in dieser Art sind typisch für Vivaldi",
+          "work": "\\text{Vivaldi}"
+         }
+        ]
+       }
+      ],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Komponisten unterscheiden",
+     "lernziele": [
+      "musik-32"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Barockmusik, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Wiener Klassik, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Musik der Romantik, CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Impressionismus (Musik), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Steht die Epoche fest, bleiben wenige Namen. Suche dann nach der **Handschrift**. **Vivaldi**: Solovioline, treibende Streicher, wiederkehrendes Ritornell. **Bach**: dichtes Geflecht selbständiger Stimmen, Orgel, Choral. **Händel**: grosse, festliche Chöre auf Englisch.",
+      "**Haydn**: kurze Motive, Überraschungen, Witz. **Mozart**: gesangliche Themen, viele Einfälle, lebendige Opernfiguren. **Beethoven**: Motiv mit Energie, harte Kontraste, lange Steigerungen, Scherzo.",
+      "**Schubert**: Lied, Klavier erzählt mit, Wechsel zwischen Dur und Moll. **Schumann**: kurze poetische Klavierstücke, rasche Stimmungswechsel. **Berlioz**: farbiges Orchester mit Programm. **Verdi**: packender Operngesang, die Stimme führt. **Wagner**: Leitmotive, Musik ohne Unterbruch.",
+      "Formuliere **vorsichtig**: «Ich vermute Haydn, weil …» Ist die Begründung gut, zählt sie auch dann, wenn der Name nicht stimmt."
+     ],
+     "intro": {
+      "hook": "Zwei Stücke, dieselbe Zeit. Jetzt entscheidet die Handschrift.",
+      "why": "",
+      "goals": [
+       "Du nennst zu wichtigen Komponisten ein hörbares Erkennungszeichen und begründest vorsichtig."
+      ]
+     },
+     "keyPoints": [
+      "Zuerst die Epoche, dann die Handschrift.",
+      "Pro Komponist ein hörbares Zeichen.",
+      "«Ich vermute …, weil …»"
+     ],
+     "examples": [
+      {
+       "concept": "Vergleich in einer Zeile",
+       "example": "Haydn überrascht, Mozart singt, Beethoven drängt."
+      }
+     ],
+     "story": {
+      "title": "Komponisten unterscheiden",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Barock und Klassik",
+        "narration": [
+         "Vivaldi oder Bach? Zähle die **wichtigen Stimmen**. Bei Vivaldi führt meist eine, bei Bach sind es mehrere zugleich.",
+         "Haydn oder Beethoven? Achte auf die **Grösse**. Beethovens Sätze sind länger, die Ausbrüche heftiger. Haydn bleibt knapper und verspielter."
+        ],
+        "challenge": {
+         "prompt": "Du hörst Musik der Klassik mit einem vorgetäuschten Schluss: Pause, dann geht es unerwartet weiter. Wen vermutest du?",
+         "options": [
+          "Haydn",
+          "Bach",
+          "Wagner"
+         ],
+         "answer": 0,
+         "explain": "Solche Scherze sind sein Markenzeichen. Bach und Wagner gehören nicht zur Klassik."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Du hörst eine Fuge für Orgel mit vier selbständigen Stimmen. Wen vermutest du?",
+          "options": [
+           "Verdi",
+           "Bach",
+           "Berlioz"
+          ],
+          "answer": 1,
+          "explain": "Orgel und Polyphonie weisen auf Bach."
+         }
+        ]
+       },
+       {
+        "heading": "Romantik und Oper",
+        "narration": [
+         "Oper des 19. Jahrhunderts: Kannst du nach einem Stück **klatschen** und führt die Stimme? Eher Verdi. Fliesst alles weiter und redet das Orchester mit? Eher Wagner.",
+         "Lied: Sprache **Deutsch**, Klavier malt Wind, Wasser oder Hufe? Dann liegt Schubert nahe, Schumann ist die Alternative."
+        ],
+        "challenge": {
+         "prompt": "Du hörst deutschen Gesang, das Orchester wiederholt immer dasselbe kurze Motiv, die Musik macht keine Pause. Wen vermutest du?",
+         "options": [
+          "Verdi",
+          "Mozart",
+          "Wagner"
+         ],
+         "answer": 2,
+         "explain": "Leitmotive und durchkomponierter Ablauf sprechen für ihn."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Du hörst eine Tenorstimme auf Deutsch, dazu ein Klavier, das wie ein Bach murmelt. Wen vermutest du?",
+          "options": [
+           "Vivaldi",
+           "Schubert",
+           "Haydn"
+          ],
+          "answer": 1,
+          "explain": "Das erzählende Klavier ist typisch für seine Lieder."
+         },
+         {
+          "type": "gap",
+          "prompt": "Die persönlichen Merkmale eines Komponisten nennt man seine ___.",
+          "answers": [
+           "Handschrift"
+          ],
+          "hint": "wie beim Schreiben",
+          "explain": ""
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Handschrift",
+       "definition": "persönliche Merkmale eines Komponisten"
+      },
+      {
+       "term": "Ritornell",
+       "definition": "Orchesterteil, der mehrmals wiederkehrt"
+      },
+      {
+       "term": "Vermutung",
+       "definition": "begründete Annahme, die man prüfen kann"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Eine gut begründete Vermutung ist wertvoll, auch wenn der Name falsch ist.",
+       "isTrue": true,
+       "explain": "Die Begründung zeigt, was du gehört hast."
+      },
+      {
+       "statement": "Zuerst bestimmt man die Epoche, dann die Person.",
+       "isTrue": true,
+       "explain": "So bleiben nur wenige Namen übrig."
+      },
+      {
+       "statement": "Ein festlicher Chor auf Englisch mit Barockorchester spricht für Bach.",
+       "isTrue": false,
+       "explain": "Das passt zu Händel. Bach vertonte vor allem deutsche und lateinische Texte."
+      },
+      {
+       "statement": "Alle Komponisten einer Epoche klingen gleich.",
+       "isTrue": false,
+       "explain": "Jeder hat eigene Merkmale."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welches Zeichen passt zu Berlioz?",
+       "options": [
+        "Unbegleiteter lateinischer Chor",
+        "Farbiges Orchester mit Programm",
+        "Streichquartett mit Cembalo"
+       ],
+       "answer": 1,
+       "explain": "Er war ein Meister der Instrumentation."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Solovioline, Cembalo und Ritornell lassen an Antonio ___ denken.",
+       "answer": "Vivaldi",
+       "hint": "aus Venedig"
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Du hörst ein Motiv aus vier Tönen, das wütend durch das ganze Orchester jagt, mit harten Pausen. Wen vermutest du?",
+       "options": [
+        "Palestrina",
+        "Debussy",
+        "Beethoven"
+       ],
+       "answer": 2,
+       "explain": "Energie aus einem kleinen Motiv ist typisch für ihn."
+      },
+      {
+       "question": "Welche Formulierung ist an der Prüfung am besten?",
+       "options": [
+        "Ich vermute Mozart, weil die Themen gesanglich sind",
+        "Das ist ganz sicher Mozart, das hört man doch sofort",
+        "Vielleicht Mozart, vielleicht auch jemand ganz anderes"
+       ],
+       "answer": 0,
+       "explain": "Sie ist vorsichtig und nennt einen Grund."
+      },
+      {
+       "question": "Du schwankst zwischen Vivaldi und Bach. Welche Frage hilft am meisten?",
+       "options": [
+        "Wie lange dauert die Aufnahme?",
+        "Wie viele Zuhörer klatschen am Schluss?",
+        "Wie viele Stimmen sind selbständig?"
+       ],
+       "answer": 2,
+       "explain": "Dichte Polyphonie spricht für Bach."
+      },
+      {
+       "question": "Du hörst ein kurzes Klavierstück, erst stürmisch, dann plötzlich träumerisch. Welche Vermutung passt?",
+       "options": [
+        "Händel",
+        "Schumann",
+        "Monteverdi"
+       ],
+       "answer": 1,
+       "explain": "Kurze Stücke mit schnellen Stimmungswechseln sind sein Gebiet."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

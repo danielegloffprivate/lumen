@@ -1,0 +1,156 @@
+# AB und ABA: einfache Formen | 🧩
+SUM Abschnitte mit Buchstaben benennen und zweiteilige und dreiteilige Formen erkennen und beschreiben.
+SRC Wikipedia – Liedform | https://de.wikipedia.org/wiki/Liedform
+SRC Wikipedia – Suite (Musik) | https://de.wikipedia.org/wiki/Suite_(Musik)
+SRC Wikipedia – Arie | https://de.wikipedia.org/wiki/Arie
+LIC CC BY-SA 4.0
+
+== Form mit Buchstaben beschreiben: AB und ABA
+FROM 1 3
+HOOK Musik hat einen Bauplan. Zwei Buchstaben genügen, um ihn aufzuschreiben.
+GOAL Du erkennst Wiederholung und Kontrast und benennst eine Form als AB oder ABA.
+T Ein Stück besteht aus Abschnitten. Den ersten nennt man **A**. Kommt etwas deutlich Neues, heisst es **B**. Kommt der erste Abschnitt wieder, schreibt man nochmals A. Ist er dabei leicht verändert, schreibt man **A′** (gesprochen «A Strich»).
+T Die **binäre** Form hat zwei Teile: **AB**. Die **ternäre** Form hat drei Teile: **ABA**. Nach dem Kontrast in der Mitte kehrt der Anfang zurück. Der letzte Teil schafft ein Gefühl von Ankommen.
+T Was ein neuer Teil ist, merkst du an mehreren Dingen: andere Melodie, andere Tonart, andere Besetzung, anderes Tempo, andere Lautstärke. Oft trennt eine Pause oder ein deutlicher Schluss die Teile.
+T ABA findest du in vielen Kinderliedern, etwa «Alle Vögel sind schon da». Auch das Menuett (ein alter Tanz im 3/4-Takt) mit seinem Mittelteil, dem Trio, ist so gebaut. Ebenso die Da-capo-Arie, ein Sologesang aus der Oper. *Da capo* heisst «von Anfang an».
+K Gleicher Abschnitt, gleicher Buchstabe. Verändert: Strich dazu (A′).
+K Binär: AB. Ternär: ABA.
+K ABA = Anfang, Kontrast, Rückkehr.
+E Menuett mit Trio :: Menuett (A), Trio (B), Menuett (A)
+D binäre Form :: zweiteilige Form, AB
+D ternäre Form :: dreiteilige Form mit Rückkehr des Anfangs, ABA
+D Kontrast :: deutlicher Unterschied zwischen zwei Abschnitten
+D da capo :: «von Anfang an»: der erste Teil wird wiederholt
+S Abschnitte finden
+N Höre oder lies das Stück einmal ganz. Setze beim ersten Abschnitt den Buchstaben A. Frage bei jedem neuen Abschnitt: Kenne ich das schon, oder ist es **neu**?
+N Beispiel: Abschnitt 1 ruhig, Abschnitt 2 schnell und laut mit neuer Melodie, Abschnitt 3 wieder wie Abschnitt 1. Das ergibt **ABA**.
+Q Ein Stück hat eine Flötenmelodie, dann eine andere Melodie der Streicher, dann wieder die Flötenmelodie mit ein paar Verzierungen. Wie schreibst du das?
++ A B A′
+- A B C
+- A A′ B
+! Der dritte Teil ist der erste, leicht verändert.
+P Was ist das wichtigste Merkmal einer ternären Form?
++ Der Anfang kehrt nach einem Kontrast zurück
+- Alle drei Teile sind gleich lang
+- Jeder Teil steht in einem anderen Takt
+! Die Rückkehr unterscheidet ABA von einer Reihe lauter neuer Teile.
+S Binär oder ternär
+N Endet das Stück mit dem neuen Teil, ist es **binär**. Endet es mit der Rückkehr zum Anfang, ist es **ternär**.
+N Achtung bei Wiederholungszeichen: |: A :| |: B :| klingt als A A B B. Es sind trotzdem nur **zwei** verschiedene Teile, also binär.
+Q In den Noten steht |: A :| |: B :|. Um welche Form handelt es sich?
++ Binär
+- Ternär
+- Rondo
+! Die Wiederholungen ändern nichts daran, dass es zwei Teile sind.
+P Eine Arie besteht aus einem ersten Teil, einem ruhigen Mittelteil und der Anweisung «da capo». Welche Form ergibt das?
++ ABA
+- AB
+- AAB
+! Da capo heisst: nochmals von Anfang an, also wieder A.
+G Die Form AB heisst mit dem Fachwort ___. :: binär | binäre Form | binaer :: von «zwei»
+W A′ bezeichnet eine veränderte Wiederkehr von A. :: Der Abschnitt ist noch erkennbar.
+W Ein Menuett mit Trio hat die Form ABA. :: Nach dem Trio kommt das Menuett wieder.
+F Jede Form mit drei Abschnitten ist ABA. :: ABC oder AAB haben auch drei Abschnitte, aber keine Rückkehr von A nach dem Kontrast.
+F Ein neuer Buchstabe steht für jede Wiederholung. :: Gleiche Abschnitte behalten ihren Buchstaben.
+C Die Form ABA nennt man ___. :: ternär | ternäre Form :: von «drei»
+Z Welche Form endet mit dem Abschnitt, mit dem sie begonnen hat?
++ Ternär
+- Binär
+- Keine der beiden
+! ABA beginnt und endet mit A.
+X Woran erkennst du beim Hören einen neuen Teil B?
++ Andere Melodie, Tonart oder Besetzung
+- Ein höherer Ton als am Anfang
+- Eine zweite Wiederholung der Melodie
+! Es muss ein deutlicher Kontrast da sein.
+X Ein Lied beginnt mit einer Melodie, bringt eine zweite und schliesst mit der ersten. Welche Form hat es?
++ ABA
+- ABB
+- AB
+! Nach dem Kontrast kehrt der Anfang zurück.
+X Was bedeutet der Strich bei A′?
++ A kommt leicht verändert wieder
+- A wird besonders laut gespielt
+- A wird in der Mitte abgebrochen
+! Die Abwandlung ist klein genug, dass man A noch erkennt.
+X Welcher Satz beschreibt AB am besten?
++ Zwei verschiedene Teile, keine Rückkehr
+- Zwei gleiche Teile mit einer Pause
+- Ein Teil mit einer kurzen Einleitung
+! Nach B endet das Stück.
+FIG 1.0 intro
+
+== Was die Teile zusammenhält: Halbschluss und Ganzschluss
+FROM 1 2
+HOOK Warum wirkt Teil A allein unfertig? Die Antwort steht im letzten Akkord.
+GOAL Du beschreibst eine zweiteilige Form mit ihrem Weg zur Dominante und zurück zur Tonika.
+T In der zweiteiligen Liedform endet der erste Teil oft auf der **Dominante**. Das klingt offen und heisst **Halbschluss**. Der zweite Teil führt zurück zur **Tonika**. Das klingt fertig und heisst **Ganzschluss**.
+T Auf diesem Weg beruhen die meisten Tänze und Märsche. Auch die Sätze der barocken Suite, einer Folge von Tänzen aus der Zeit von etwa 1600 bis 1750, sind so gebaut: |: Tonika → Dominante :| |: Dominante → Tonika :|. Beide Teile werden wiederholt.
+T Auch im Kleinen funktioniert das. In «Hänschen klein» bleibt die Melodie nach vier Takten offen und kommt erst nach acht Takten auf dem Grundton an. Der erste Abschnitt heisst dann **Vordersatz**, der zweite **Nachsatz**.
+T Für eine gute Beschreibung an der Prüfung nennst du drei Dinge: Anzahl der Teile, was sie unterscheidet, und wie sie enden.
+K Halbschluss: endet auf der Dominante, offen.
+K Ganzschluss: endet auf der Tonika, fertig.
+K Typisch binär: hin zur Dominante, zurück zur Tonika.
+E Beschreibung :: «Zweiteilig, AB. Teil A beginnt in G-Dur und endet auf D-Dur. Teil B hat eine neue Melodie und endet in G-Dur.»
+D Halbschluss :: Schluss auf der Dominante, wirkt offen
+D Ganzschluss :: Schluss auf der Tonika, wirkt fertig
+D Vordersatz und Nachsatz :: zwei Abschnitte wie Frage und Antwort
+S Offen oder fertig
+N Vergleiche die letzten Töne zweier Zeilen. Endet die Zeile auf dem **Grundton**, klingt sie fertig. Endet sie auf einem anderen Ton, etwa der 2. oder 5. Stufe, bleibt sie in der Luft.
+N So bilden zwei fast gleiche Zeilen ein Paar aus **Frage und Antwort**.
+Q Zeile 1 endet in C-Dur auf dem Akkord G–H–D, Zeile 2 auf C–E–G. Was trifft zu?
++ Zeile 1 endet mit Halbschluss
+- Zeile 2 endet mit Halbschluss
+- Beide enden mit Ganzschluss
+! G–H–D ist die Dominante, C–E–G die Tonika.
+P Ein Tanzsatz in D-Dur ist zweiteilig. In welcher Tonart endet der erste Teil wahrscheinlich?
++ A-Dur
+- G-Dur
+- C-Dur
+! Der erste Teil führt meist zur Dominante. Von D-Dur ist das A-Dur.
+S Eine Form beschreiben
+N Sage zuerst das **Ergebnis** («dreiteilig, ABA»), dann die **Gründe** («weil nach dem leisen Mittelteil in Moll die Anfangsmelodie zurückkommt»).
+N Wer nur den Buchstaben nennt, hat die Form noch nicht beschrieben.
+Q Welche Beschreibung ist vollständig?
++ ABA: Der Mittelteil steht in Moll, danach kehrt der Anfang wieder
+- ABA: Das Stück hat drei Teile und dauert etwa vier Minuten
+- ABA: Das Stück ist schön und der Mittelteil gefällt mir besonders
+! Form und Begründung am Klang gehören zusammen.
+P Womit belegst du, dass ein Teil B neu ist?
++ Mit einem Merkmal wie Tonart oder Melodie
+- Mit dem Namen des Komponisten
+- Mit der Dauer des ganzen Stücks
+! Der Beleg muss im Stück selbst hörbar oder lesbar sein.
+G Ein Schluss auf der Dominante heisst ___. :: Halbschluss :: nicht ganz
+W Ein Ganzschluss endet auf der Tonika. :: Darum klingt er fertig.
+W In der barocken Suite werden oft beide Teile wiederholt. :: Am Ende jedes Teils stehen Wiederholungszeichen.
+F Ein Halbschluss bedeutet, dass das Stück zu Ende ist. :: Er lässt die Musik offen.
+F In einer zweiteiligen Form müssen beide Teile mit der Tonika enden. :: Der erste endet oft auf der Dominante.
+C Der Vordersatz stellt die Frage, der ___ gibt die Antwort. :: Nachsatz :: Gegenstück zum Vordersatz
+O Ordne den harmonischen Weg eines zweiteiligen Tanzes :: Beginn auf der Tonika :: Schluss von Teil A auf der Dominante :: Teil B beginnt auf der Dominante :: Schluss auf der Tonika
+Z Wie wirkt ein Schluss auf der Dominante?
++ Offen
+- Endgültig
+- Falsch
+! Die Dominante drängt zur Tonika weiter.
+X Ein Satz in F-Dur endet im ersten Teil auf C-Dur, im zweiten auf F-Dur. Was beschreibt das?
++ Den Weg zur Dominante und zurück
+- Den Weg zur Subdominante und zurück
+- Den Weg zur Paralleltonart und zurück
+! C ist die 5. Stufe von F-Dur.
+X Zwei Zeilen beginnen gleich. Die erste endet offen, die zweite auf dem Grundton. Wie heissen sie?
++ Vordersatz und Nachsatz
+- Halbton und Ganzton
+- Menuett und Trio
+! Sie verhalten sich wie Frage und Antwort.
+X Welche Angabe gehört in jede Beschreibung einer Form?
++ Worin sich die Teile unterscheiden
+- Wann der Komponist geboren wurde
+- Wie schwierig das Stück zu spielen ist
+! Ohne Unterschied lassen sich die Buchstaben nicht begründen.
+X Welches Zeichen in den Noten verlangt, dass Teil A zweimal gespielt wird?
++ |: A :|
+- A′
+- pizz.
+! Die Doppelpunkte am Strich bedeuten Wiederholung.
+FIG 1.1 0 :: Oben endet die Melodie auf d und bleibt offen. Unten kommt sie auf dem Grundton c an.

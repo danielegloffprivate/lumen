@@ -1,0 +1,168 @@
+# Takt, Tonart und Tonartwechsel im eigenen Stück | 🔍
+SUM Taktart und Tonart des Vortragsstücks bestimmen, Kirchentonarten erkennen und Modulationen finden.
+SRC Wikipedia – Kirchentonart | https://de.wikipedia.org/wiki/Kirchentonart
+SRC Wikipedia – Modulation (Musik) | https://de.wikipedia.org/wiki/Modulation_(Musik)
+SRC Wikipedia – Tonart | https://de.wikipedia.org/wiki/Tonart
+SRC Wikipedia – Takt (Musik) | https://de.wikipedia.org/wiki/Takt_(Musik)
+LIC CC BY-SA 4.0
+
+== Kirchentonarten
+FROM 1
+HOOK Spiele nur weisse Tasten, aber beginne nicht auf C. Plötzlich klingt es nach Mittelalter oder nach Jazz.
+GOAL Du erkennst Dorisch, Phrygisch, Lydisch und Mixolydisch an ihrer besonderen Stufe.
+T **Kirchentonarten** oder **Modi** waren vom Frühmittelalter bis ins 16. Jahrhundert das Ordnungssystem der europäischen Musik. Dur und Moll lösten sie später ab. Im Jazz, im Rock, in der Volksmusik und in der Filmmusik kommen sie bis heute vor.
+T Auf den weissen Tasten bekommst du sie, wenn du auf verschiedenen Tönen beginnst: **Dorisch** auf D, **Phrygisch** auf E, **Lydisch** auf F, **Mixolydisch** auf G. Auf C entsteht Ionisch, das ist Dur. Auf A entsteht Äolisch, das ist natürliches Moll.
+T Du kannst jeden Modus mit Dur oder Moll vergleichen. Ein einziger Ton ist anders. Dorisch: Moll mit **hoher 6. Stufe**. Phrygisch: Moll mit **tiefer 2. Stufe**. Lydisch: Dur mit **hoher 4. Stufe**. Mixolydisch: Dur mit **tiefer 7. Stufe**.
+T Jeder Modus lässt sich auf jeden Anfangston versetzen, wenn das Muster der Ganz- und Halbtöne gleich bleibt.
+K Weisse Tasten: D Dorisch, E Phrygisch, F Lydisch, G Mixolydisch.
+K Dorisch = Moll mit hoher 6. Phrygisch = Moll mit tiefer 2.
+K Lydisch = Dur mit hoher 4. Mixolydisch = Dur mit tiefer 7.
+E D-Dorisch und d-Moll :: Dorisch: D, E, F, G, A, H, C. d-Moll: D, E, F, G, A, B, C. Nur H und B unterscheiden sich.
+D Kirchentonart :: Tonleitertyp aus der Zeit vor Dur und Moll, auch Modus genannt
+D Dorisch :: Modus wie Moll mit erhöhter 6. Stufe
+D Mixolydisch :: Modus wie Dur mit erniedrigter 7. Stufe
+B Einen Modus bestimmen :: Ein Lied endet auf G und braucht die Töne G, A, H, C, D, E, F. Welcher Modus? :: G-Mixolydisch
+B> Terz über dem Grundton: G–H hat 4 Halbtöne, also verwandt mit Dur :: 4 \rightarrow \text{gross}
+B> Mit G-Dur vergleichen: Dort hiesse die 7. Stufe Fis :: \text{F statt Fis}
+B> Dur mit tiefer 7. Stufe :: \text{Mixolydisch}
+S Die Modi auf weissen Tasten
+N Merke die Reihenfolge ab C: Ionisch, **Dorisch, Phrygisch, Lydisch, Mixolydisch**, Äolisch.
+N Der Grundton (Finalis) ist der Ton, auf dem die Melodie **zur Ruhe** kommt, nicht der höchste oder häufigste.
+Q Eine Melodie braucht nur weisse Tasten und kommt auf E zur Ruhe. Welcher Modus ist das?
++ Phrygisch
+- Dorisch
+- Lydisch
+! Auf E beginnt Phrygisch. Typisch ist der Halbton E–F am Anfang.
+P Welcher Modus entspricht dem natürlichen Moll?
++ Äolisch
+- Ionisch
+- Lydisch
+! Ionisch ist Dur.
+S Die besondere Stufe
+N Entscheide zuerst mit der **Terz**: gross (Lydisch, Mixolydisch) oder klein (Dorisch, Phrygisch). Dann suche die eine Stufe, die nicht zu Dur oder Moll passt.
+N Beispiel F-Lydisch: F, G, A, **H**, C, D, E. In F-Dur hiesse die 4. Stufe B.
+Q Ein Stück klingt wie a-Moll, hat aber immer Fis statt F. Auf A kommt es zur Ruhe. Welcher Modus ist es?
++ A-Dorisch
+- A-Phrygisch
+- A-Mixolydisch
+! Moll mit erhöhter 6. Stufe ist Dorisch.
+P Welcher Ton unterscheidet C-Mixolydisch von C-Dur?
++ B statt H
+- Fis statt F
+- Es statt E
+! Die 7. Stufe ist einen Halbton tiefer.
+G Dur mit erhöhter 4. Stufe heisst ___. :: Lydisch | lydisch :: auf den weissen Tasten ab F
+W Dorisch und natürliches Moll unterscheiden sich nur in der 6. Stufe. :: In Dorisch ist sie einen Halbton höher.
+W Kirchentonarten kommen auch im Jazz vor. :: Dorisch ist dort sehr verbreitet.
+F Lydisch hat eine kleine Terz über dem Grundton. :: F–A ist eine grosse Terz.
+F Dorisch beginnt immer auf dem Ton D. :: Nur ohne Vorzeichen. Versetzt gibt es Dorisch auf jedem Ton.
+C Auf den weissen Tasten ab G entsteht ___. :: Mixolydisch | mixolydisch :: Dur mit tiefer 7. Stufe
+Z Welcher Modus ist Moll mit tiefer 2. Stufe?
++ Phrygisch
+- Dorisch
+- Äolisch
+! Auf E sind es E und F, ein Halbton.
+X Welche Tonleiter ist D-Dorisch?
++ D, E, F, G, A, H, C
+- D, E, F, G, A, B, C
+- D, E, Fis, G, A, H, Cis
+! Das sind lauter weisse Tasten. Mit B wäre es d-Moll, mit Fis und Cis D-Dur.
+X Ein Rocksong kommt auf A zur Ruhe und hat die Töne A, H, Cis, D, E, Fis, G. Welcher Modus?
++ A-Mixolydisch
+- A-Dorisch
+- A-Lydisch
+! Grosse Terz Cis, aber G statt Gis: Dur mit tiefer 7. Stufe.
+X In welcher Zeit waren die Kirchentonarten das Ordnungssystem der Musik?
++ Vom Frühmittelalter bis ins 16. Jahrhundert
+- Vom 17. Jahrhundert bis zur Wiener Klassik
+- Von der Romantik bis ins 20. Jahrhundert
+! Im 17. und 18. Jahrhundert setzten sich Dur und Moll durch.
+X Womit unterscheidest du Lydisch von Dorisch am schnellsten?
++ Mit der Terz
+- Mit der Länge der Melodie
+- Mit der Anzahl der Töne
+! Lydisch hat die grosse, Dorisch die kleine Terz.
+FIG 1.2 0 :: Nur weisse Tasten, und doch klingt es je nach Grundton anders: Phrygisch ab e, Mixolydisch ab g.
+
+== Takt, Tonart und Modulationen im Stück finden
+FROM 2 3 4
+HOOK Mit fünf Blicken weisst du, wo dein Stück zu Hause ist und wohin es reist.
+GOAL Du bestimmst Takt und Tonart eines Stücks und erklärst die häufigsten Tonartwechsel.
+T Für dein Vortragsstück gehst du immer gleich vor. **Takt**: Taktangabe ablesen, Gruppen prüfen, Wechsel notieren. **Tonart**: Vorzeichen zählen, zwei Kandidaten nennen, mit Schlusston und erhöhter 7. Stufe entscheiden. Passt beides nicht, denke an eine Kirchentonart.
+T Ein vorbereiteter Übergang in eine neue Grundtonart heisst **Modulation**. Sie wird mit einer Kadenz in der neuen Tonart bestätigt. Kehrt die Musik gleich wieder um, ohne Kadenz, ist es nur eine **Ausweichung**. Ein Wechsel ohne Übergang heisst **Rückung**.
+T In den Noten erkennst du Modulationen an **neuen Versetzungszeichen**, die längere Zeit bleiben. Bei langen Abschnitten wechseln oft auch die Vorzeichen am Zeilenanfang, meist nach einem Doppelstrich.
+T Die häufigsten Ziele sind nah verwandt: die **Dominanttonart** (von D-Dur nach A-Dur), die **Paralleltonart** (von a-Moll nach C-Dur) und die Subdominanttonart. Solche Tonarten haben viele Akkorde gemeinsam. Über einen gemeinsamen Akkord geht man unauffällig hinüber.
+K Reihenfolge: Takt, Vorzeichen, Schlusston, Leitton, Wechsel.
+K Modulation: neue Tonart mit Kadenz. Ausweichung: kurz, ohne Kadenz. Rückung: ohne Übergang.
+K Häufige Ziele: Dominante, Parallele, Subdominante.
+E Von D-Dur nach A-Dur :: Plötzlich steht überall Gis. Der Akkord A ist in D-Dur Dominante und in A-Dur Tonika. Er verbindet beide.
+D Modulation :: vorbereiteter Übergang in eine andere Tonart
+D Ausweichung :: kurzer Ausflug ohne Kadenz in der neuen Tonart
+D Rückung :: Tonartwechsel ohne Vorbereitung
+D Dominanttonart :: Tonart eine Quinte über der Grundtonart
+B Beispiel «Für Elise» :: Bestimme Takt, Tonart und Wechsel in Beethovens Klavierstück «Für Elise». :: 3/8-Takt, a-Moll, Ausweichung nach C-Dur, erster Zwischenteil in F-Dur
+B> Taktangabe ablesen: drei Achtel, also ein einfacher Dreiertakt :: 3/8
+B> Keine Vorzeichen. Kandidaten: C-Dur oder a-Moll :: 0 \text{ Vorzeichen}
+B> Schluss auf A, und im Stück steht Gis als Leitton :: \text{a-Moll}
+B> Im Thema kurz C-Dur (Paralleltonart). Im ersten Zwischenteil steht B statt H: F-Dur :: \text{a} \rightarrow \text{F}
+S Ausgangspunkt bestimmen
+N Schreibe dir in die eigenen Noten: oben die **Taktart**, daneben die Haupttonart. Markiere dann jede Stelle, an der neue Zeichen auftauchen.
+N Ein einzelnes Zeichen bedeutet noch keinen Wechsel. Gis in a-Moll ist nur der **Leitton**.
+Q Ein Stück hat zwei Kreuze, schliesst auf H und enthält oft Ais. Welche Tonart ist es?
++ h-Moll
+- D-Dur
+- H-Dur
+! Zwei Kreuze: D-Dur oder h-Moll. Schlusston H und Leitton Ais entscheiden.
+P In einem a-Moll-Stück kommt mehrmals Gis vor. Was schliesst du daraus?
++ Nichts Neues, Gis ist der Leitton
+- Das Stück wechselt nach A-Dur
+- Das Stück wechselt nach E-Dur
+! Für A-Dur bräuchte es auch Cis und Fis.
+S Wechsel erkennen und benennen
+N Frage bei neuen Zeichen: Welche **Tonart** passt dazu? Ein neues Fis in C-Dur weist nach G-Dur. Ein neues B weist nach F-Dur.
+N Prüfe, ob in der neuen Tonart eine **Kadenz** steht. Nur dann ist es eine echte Modulation.
+Q Ein Stück in F-Dur bringt ab Takt 9 immer H statt B und schliesst den Abschnitt mit G–C. Wohin moduliert es?
++ Nach C-Dur
+- Nach B-Dur
+- Nach d-Moll
+! Das b fällt weg, und G–C ist Dominante – Tonika von C-Dur. C-Dur ist die Dominanttonart von F-Dur.
+P Ein Popsong springt für den letzten Refrain ohne Übergang einen Ton höher. Wie heisst das?
++ Rückung
+- Ausweichung
+- Kadenz
+! Ohne Vorbereitung ist es eine Rückung.
+G Ein vorbereiteter Übergang in eine neue Tonart heisst ___. :: Modulation :: nicht Rückung
+W Die Paralleltonart ist ein häufiges Ziel von Modulationen. :: Sie hat dieselben Vorzeichen.
+W Nach einem Doppelstrich können neue Vorzeichen stehen. :: So wird ein längerer Tonartwechsel angezeigt.
+F Jedes Versetzungszeichen zeigt eine Modulation an. :: Oft ist es nur ein Leitton oder eine Verzierung.
+F Eine Ausweichung wird mit einer Kadenz in der neuen Tonart bestätigt. :: Gerade das fehlt ihr.
+C Die Dominanttonart von G-Dur ist ___. :: D-Dur :: eine Quinte höher
+O Ordne das Vorgehen beim Bestimmen :: Taktangabe ablesen :: Vorzeichen zählen :: Dur oder Moll entscheiden :: Tonartwechsel suchen
+Z Welcher Wechsel ist am häufigsten?
++ Von der Grundtonart zur Dominanttonart
+- Von der Grundtonart einen Halbton tiefer
+- Von der Grundtonart zum Tritonus
+! Die Dominanttonart ist eng verwandt.
+X Ein Stück in G-Dur zeigt im Mittelteil überall Cis und schliesst dort auf D. Was ist passiert?
++ Modulation nach D-Dur
+- Modulation nach C-Dur
+- Kein Wechsel, Cis gehört zu G-Dur
+! D-Dur hat Fis und Cis. Es ist die Dominanttonart.
+X Was ist der Unterschied zwischen Modulation und Ausweichung?
++ Nur die Modulation festigt die neue Tonart
+- Nur die Ausweichung braucht neue Zeichen
+- Nur die Modulation kommt in Moll vor
+! Die Festigung geschieht durch eine Kadenz.
+X Ein Stück in c-Moll wechselt in die Paralleltonart. Wohin?
++ Nach Es-Dur
+- Nach C-Dur
+- Nach G-Dur
+! Drei Halbtöne über C liegt Es.
+X Worüber geht man bei verwandten Tonarten unauffällig in die neue Tonart?
++ Über einen gemeinsamen Akkord
+- Über eine lange Generalpause
+- Über einen Wechsel der Taktart
+! Der Akkord bekommt dabei eine neue Rolle.
+FIG 1.0 0
+FIG 1.3 1
+FIG 1.4 1

@@ -1,0 +1,247 @@
+# Tonleitern in Dur und Moll | 🪜
+SUM Dur- und Molltonleitern aus Ganz- und Halbtönen bilden und zu jeder Tonart die Paralleltonart finden.
+SRC Wikipedia – Dur | https://de.wikipedia.org/wiki/Dur
+SRC Wikipedia – Moll | https://de.wikipedia.org/wiki/Moll
+SRC Wikipedia – Leitton | https://de.wikipedia.org/wiki/Leitton
+SRC Wikipedia – Paralleltonart | https://de.wikipedia.org/wiki/Paralleltonart
+LIC CC BY-SA 4.0
+
+== Die Durtonleiter
+FROM 1
+HOOK Ein einziges Muster aus Schritten, und du kannst jede Durtonleiter bauen.
+GOAL Du bildest eine Durtonleiter auf jedem Anfangston.
+T Eine **Tonleiter** ist eine Reihe von Tönen in Schritten, vom Grundton bis zu seiner Oktave. Der **Grundton** gibt ihr den Namen: Die Durtonleiter auf C heisst C-Dur.
+T Jede **Durtonleiter** hat dasselbe Muster aus Ganztönen (G) und Halbtönen (H): **G–G–H–G–G–G–H**. Die Halbtöne liegen also zwischen der 3. und 4. Stufe und zwischen der 7. und 8. Stufe.
+T Auf dem Klavier ergeben die weissen Tasten von C bis C genau dieses Muster. Beginnst du auf einem anderen Ton, brauchst du schwarze Tasten, damit das Muster stimmt.
+T Jeder Buchstabe kommt genau einmal vor. In G-Dur heisst die 7. Stufe darum Fis und nicht Ges. Dur wird oft als hell und klar beschrieben.
+K Dur: Ganz, Ganz, Halb, Ganz, Ganz, Ganz, Halb.
+K Halbtöne bei 3–4 und 7–8.
+K Jeder Notenname kommt einmal vor.
+E C-Dur :: C, D, E, F, G, A, H, C: Halbtöne bei E–F und H–C
+E G-Dur :: G, A, H, C, D, E, Fis, G: Halbtöne bei H–C und Fis–G
+D Tonleiter :: Töne in Schritten vom Grundton bis zur Oktave
+D Grundton :: erster Ton der Tonleiter, gibt der Tonart den Namen
+D Stufe :: Platz eines Tons in der Tonleiter, gezählt ab dem Grundton
+B F-Dur bauen :: Bilde die Durtonleiter auf F. :: F, G, A, B, C, D, E, F
+B> Buchstaben hinschreiben :: \text{F, G, A, H, C, D, E, F}
+B> Stufen 1 bis 3: zwei Ganztöne, das stimmt schon :: \text{F–G, G–A}
+B> Stufe 3 auf 4 muss ein Halbton sein, A–H ist aber ein Ganzton. H wird erniedrigt. :: \text{H} \rightarrow \text{B}
+B> Rest prüfen: B–C, C–D, D–E sind Ganztöne, E–F ist ein Halbton. :: \text{F, G, A, B, C, D, E, F}
+S Das Muster ablesen
+N Zähle in C-Dur: C–D Ganzton, D–E Ganzton, E–F **Halbton**, F–G, G–A, A–H Ganztöne, H–C **Halbton**.
+N Dieses Muster gilt für alle Durtonleitern, egal wo sie anfangen.
+Q Zwischen welchen Stufen liegen in Dur die Halbtöne?
++ 3–4 und 7–8
+- 2–3 und 5–6
+- 2–3 und 7–8
+! In C-Dur sind das E–F und H–C.
+P# Wie viele Ganztonschritte hat eine Durtonleiter bis zur Oktave? :: 5 ! G–G–H–G–G–G–H: fünf Ganztöne und zwei Halbtöne.
+P# Wie viele Halbtöne umfasst eine Oktave? :: 12 ! 5 mal 2 plus 2 mal 1.
+S Auf einem anderen Ton beginnen
+N Beispiel D-Dur: Schreibe D, E, F, G, A, H, C, D. Stufe 2–3 muss ein **Ganzton** sein. E–F ist nur ein Halbton, also wird F zu Fis.
+N Stufe 6–7 muss ebenfalls ein Ganzton sein. H–C ist nur ein Halbton, also wird C zu Cis. Ergebnis: D, E, **Fis**, G, A, H, **Cis**, D.
+Q Wie heisst die 7. Stufe von A-Dur?
++ Gis
+- G
+- As
+! Von der 7. zur 8. Stufe ist es ein Halbton: Gis–A. Der Name muss mit G gebildet werden, weil A schon vorkommt.
+P Welche Töne gehören zu B-Dur?
++ B, C, D, Es, F, G, A
+- B, C, D, E, F, G, A
+- B, C, Des, Es, F, G, As
+! Stufe 3–4 ist D–Es, ein Halbton. Stufe 7–8 ist A–B.
+G Die 4. Stufe von F-Dur heisst ___. :: B :: Ein H wäre einen Halbton zu hoch.
+W In E-Dur kommen Fis, Gis, Cis und Dis vor. :: E, Fis, Gis, A, H, Cis, Dis, E.
+W C-Dur braucht keine schwarze Taste. :: Die weissen Tasten passen genau zum Muster.
+F In D-Dur heisst die 3. Stufe Ges. :: Sie heisst Fis. Jeder Buchstabe kommt einmal vor, G ist schon die 4. Stufe.
+F Jede Durtonleiter hat andere Abstände zwischen den Stufen. :: Das Muster ist immer gleich, nur der Anfangston ändert.
+C Der Ton, auf dem eine Tonleiter beginnt und nach dem sie heisst, ist der ___. :: Grundton :: In C-Dur ist es C.
+Z Welche Reihe ist eine Durtonleiter?
++ G, A, H, C, D, E, Fis, G
+- G, A, H, C, D, E, F, G
+- G, A, B, C, D, Es, F, G
+! Bei G-Dur braucht es Fis, damit Stufe 7–8 ein Halbton ist.
+X Wie lautet die Durtonleiter auf Es?
++ Es, F, G, As, B, C, D, Es
+- Es, F, G, A, B, C, D, Es
+- Es, F, Ges, As, B, Ces, Des, Es
+! Stufe 3–4 ist G–As, Stufe 7–8 ist D–Es.
+X Welcher Ton ist die 3. Stufe von E-Dur?
++ Gis
+- G
+- As
+! E–Fis–Gis: zwei Ganztöne.
+X Warum heisst die 4. Stufe von F-Dur B und nicht Ais?
++ Der Buchstabe A kommt schon vor
+- Ais gibt es auf dem Klavier nicht
+- Ais klingt höher als B
+! Jede Stufe bekommt einen eigenen Buchstaben. Nach A folgt H, erniedrigt also B.
+X Welche Schrittfolge beschreibt Dur?
++ G–G–H–G–G–G–H
+- G–H–G–G–H–G–G
+- G–G–G–H–G–G–H
+! G heisst Ganzton, H heisst Halbton. Die Halbtöne liegen nach der 3. und nach der 7. Stufe.
+FIG {"scene":0,"cap":"Die C-Dur-Tonleiter. Gelb sind die beiden Halbtonschritte 3–4 und 7–8.","alt":"Notenzeile mit den Tönen c bis c, darunter die Stufen 1 bis 8. Die Töne e und f sowie h und c sind gelb.","view":[0,10,0,3],"items":[{"k":"staff","at":[0.3,1.3],"w":9.4,"clef":"g","sp":11,"sy":32,"notes":[{"p":"c4","d":1,"s":"1"},{"p":"d4","d":1,"s":"2"},{"p":"e4","d":1,"s":"3","c":"a"},{"p":"f4","d":1,"s":"4","c":"a"},{"p":"g4","d":1,"s":"5"},{"p":"a4","d":1,"s":"6"},{"p":"b4","d":1,"s":"7","c":"a"},{"p":"c5","d":1,"s":"8","c":"a"}]}]}
+
+== Natürliches, harmonisches und melodisches Moll
+FROM 2 3
+HOOK Moll gibt es in drei Fassungen. Zwei Töne machen den Unterschied.
+GOAL Du bildest zu einem Grundton die drei Molltonleitern.
+T **Natürliches Moll** hat das Muster G–H–G–G–H–G–G. Die Halbtöne liegen bei 2–3 und 5–6. Auf den weissen Tasten von A bis A entsteht a-Moll: A, H, C, D, E, F, G, A.
+T Die 3. Stufe liegt in Moll einen Halbton tiefer als in Dur. Das ist das wichtigste Merkmal: Über dem Grundton steht eine **kleine Terz** (drei Halbtöne) statt einer grossen (vier Halbtöne). Moll wird oft als dunkel und weich beschrieben.
+T Im natürlichen Moll liegt die 7. Stufe einen Ganzton unter dem Grundton. Sie drängt kaum zu ihm hin. **Harmonisches Moll** erhöht darum die 7. Stufe. In a-Moll wird G zu Gis. Ein Ton, der nur einen Halbton vor dem Ziel liegt und dorthin strebt, heisst **Leitton**.
+T Dabei entsteht ein grosser Sprung zwischen Stufe 6 und 7 (F–Gis, drei Halbtöne). **Melodisches Moll** glättet ihn: Es erhöht aufwärts auch die 6. Stufe. Abwärts nimmt man wieder das natürliche Moll.
+K Natürlich: Halbtöne bei 2–3 und 5–6.
+K Harmonisch: 7. Stufe erhöht.
+K Melodisch: aufwärts 6. und 7. Stufe erhöht, abwärts natürlich.
+E a-Moll :: natürlich: … E, F, G, A; harmonisch: … E, F, Gis, A; melodisch aufwärts: … E, Fis, Gis, A
+D natürliches Moll :: Molltonleiter ohne erhöhte Stufen
+D harmonisches Moll :: Moll mit erhöhter 7. Stufe
+D melodisches Moll :: Moll mit erhöhter 6. und 7. Stufe aufwärts, abwärts natürlich
+D Leitton :: Ton, der einen Halbton vor seinem Zielton liegt und zu ihm strebt
+B d-Moll in drei Fassungen :: Bilde auf D die drei Molltonleitern. :: natürlich mit B und C, harmonisch mit B und Cis, melodisch mit H und Cis
+B> Muster G–H–G–G–H–G–G ab D anwenden: E–F und A–B sind die Halbtöne :: \text{D, E, F, G, A, B, C, D}
+B> Harmonisch: nur die 7. Stufe erhöhen :: \text{D, E, F, G, A, B, Cis, D}
+B> Melodisch aufwärts: auch die 6. Stufe erhöhen :: \text{D, E, F, G, A, H, Cis, D}
+S Natürliches Moll
+N Beispiel e-Moll: E–Fis Ganzton, Fis–G **Halbton**, G–A, A–H Ganztöne, H–C **Halbton**, C–D, D–E Ganztöne. Also E, Fis, G, A, H, C, D, E.
+N Vergleiche mit E-Dur: E, Fis, **Gis**, A, H, **Cis**, **Dis**, E. In Moll sind die Stufen 3, 6 und 7 je einen Halbton tiefer.
+Q Wo liegen im natürlichen Moll die Halbtöne?
++ 2–3 und 5–6
+- 3–4 und 7–8
+- 3–4 und 5–6
+! In a-Moll sind das H–C und E–F.
+P Welche Töne gehören zu c-Moll (natürlich)?
++ C, D, Es, F, G, As, B
+- C, D, Es, F, G, A, H
+- C, Des, Es, F, G, As, B
+! Halbtöne bei D–Es und G–As.
+P# Wie viele Halbtöne liegen in einer Molltonleiter zwischen Grundton und 3. Stufe? :: 3 ! Das ist die kleine Terz, zum Beispiel A–C.
+S Harmonisch und melodisch
+N **Harmonisch**: In e-Moll wird die 7. Stufe D zu Dis. Jetzt liegt sie nur noch einen Halbton unter E.
+N **Melodisch**: Aufwärts wird auch C zu Cis. So heisst der Weg hinauf H, Cis, Dis, E. Hinunter heisst er E, D, C, H.
+Q Wie heisst die 7. Stufe im harmonischen g-Moll?
++ Fis
+- F
+- Ges
+! Natürlich heisst sie F. Erhöht wird sie zu Fis, einen Halbton unter G.
+P Welche Töne sind im melodischen a-Moll aufwärts erhöht?
++ Fis und Gis
+- Gis und Ais
+- Cis und Fis
+! Es sind die Stufen 6 und 7: F wird Fis, G wird Gis.
+P# Wie viele Halbtöne liegen im harmonischen a-Moll zwischen F und Gis? :: 3 ! F–Fis–G–Gis. Diesen Sprung glättet das melodische Moll.
+W Abwärts entspricht das melodische Moll dem natürlichen. :: Die Erhöhungen dienen nur dem Weg hinauf zum Grundton.
+W Im harmonischen Moll ist nur die 7. Stufe erhöht. :: So entsteht der Leitton.
+F Im natürlichen Moll ist die 7. Stufe ein Leitton zum Grundton. :: Sie liegt einen Ganzton darunter. Erst die Erhöhung macht sie zum Leitton.
+F Dur und Moll auf demselben Grundton unterscheiden sich in der 5. Stufe. :: Die 5. Stufe ist gleich, verschieden sind die 3., 6. und 7. Stufe.
+C Das Moll mit erhöhter 7. Stufe und unveränderter 6. Stufe heisst ___ Moll. :: harmonisches | harmonische :: nicht natürlich, nicht melodisch
+Z Welche Tonleiter ist das: A, H, C, D, E, F, Gis, A?
++ a-Moll harmonisch
+- a-Moll natürlich
+- a-Moll melodisch
+! Nur die 7. Stufe ist erhöht. Melodisch hätte Fis und Gis.
+X Wie lautet h-Moll natürlich?
++ H, Cis, D, E, Fis, G, A, H
+- H, C, D, E, F, G, A, H
+- H, Cis, Dis, E, Fis, Gis, Ais, H
+! Halbtöne bei Cis–D und Fis–G.
+X Wie lautet c-Moll harmonisch?
++ C, D, Es, F, G, As, H, C
+- C, D, Es, F, G, As, B, C
+- C, D, Es, F, G, A, H, C
+! Die natürliche 7. Stufe B wird zu H erhöht, As bleibt.
+X Warum erhöht man in Moll die 7. Stufe?
++ Damit ein Leitton zum Grundton entsteht
+- Damit die Tonleiter keine schwarzen Tasten hat
+- Damit aus der kleinen eine grosse Terz wird
+! Der Halbton vor dem Grundton verstärkt die Spannung zum Schluss hin.
+X Welcher Unterschied besteht zwischen A-Dur und a-Moll auf der 3. Stufe?
++ In Dur heisst sie Cis, in Moll C
+- In Dur heisst sie C, in Moll Cis
+- In beiden heisst sie C
+! Dur hat die grosse Terz, Moll die kleine.
+FIG 1.1 0 :: Die natürliche a-Moll-Treppe. Sie hat zwei niedrige Stufen: H–C und E–F.
+FIG 1.2 1
+FIG 1.3 1 :: Links ist der Schritt F–Gis drei Halbtöne hoch. Rechts ist er mit Fis ausgeglichen.
+
+== Paralleltonarten
+FROM 4
+HOOK Zwei Tonarten teilen sich dieselben Töne und haben doch ein anderes Zuhause.
+GOAL Du findest zu jeder Dur- oder Molltonart die Paralleltonart.
+T C-Dur und a-Moll brauchen genau dieselben Töne. Nur der Grundton ist ein anderer. Solche Paare heissen **Paralleltonarten**. Sie haben dieselben Vorzeichen.
+T Der Grundton der parallelen Molltonart liegt immer eine **kleine Terz** (drei Halbtöne) unter dem der Durtonart. Umgekehrt liegt die Durtonart eine kleine Terz über der Molltonart.
+T Du kannst auch Stufen zählen: Die **6. Stufe** der Durtonleiter ist der Grundton der Mollparallele. Die 3. Stufe der Molltonleiter ist der Grundton der Durparallele.
+T Verwechsle das nicht mit den **Varianttonarten**. C-Dur und c-Moll haben denselben Grundton, aber verschiedene Vorzeichen.
+K Paralleltonarten: gleiche Vorzeichen, anderer Grundton.
+K Dur zu Moll: drei Halbtöne hinunter. Moll zu Dur: drei Halbtöne hinauf.
+K Varianttonarten: gleicher Grundton, andere Vorzeichen.
+E D-Dur und h-Moll :: Von D drei Halbtöne hinunter: Cis, C, H. Beide haben Fis und Cis.
+D Paralleltonart :: Dur- oder Molltonart mit denselben Vorzeichen
+D Mollparallele :: parallele Molltonart zu einer Durtonart
+D Durparallele :: parallele Durtonart zu einer Molltonart
+D Varianttonart :: Tonart mit gleichem Grundton, aber anderem Geschlecht, etwa C-Dur und c-Moll
+S Von Dur zu Moll
+N Zähle drei Halbtöne **hinunter** und achte auf den Buchstaben: Er liegt zwei Buchstaben tiefer. Von G aus: G, Fis, F, **E**. Die Parallele von G-Dur ist e-Moll.
+N Oder nimm die 6. Stufe: G-Dur heisst G, A, H, C, D, **E**, Fis.
+Q Wie heisst die Mollparallele von F-Dur?
++ d-Moll
+- f-Moll
+- a-Moll
+! F, E, Es, D: drei Halbtöne hinunter. D ist auch die 6. Stufe von F-Dur.
+P Wie heisst die Mollparallele von Es-Dur?
++ c-Moll
+- g-Moll
+- es-Moll
+! Die 6. Stufe von Es-Dur ist C.
+P Wie heisst die Mollparallele von A-Dur?
++ fis-Moll
+- f-Moll
+- ges-Moll
+! A, Gis, G, Fis. Zwei Buchstaben unter A liegt F, also heisst der Ton Fis und nicht Ges.
+S Von Moll zu Dur
+N Nun gehst du drei Halbtöne **hinauf**. Von E aus: F, Fis, **G**. Die Parallele von e-Moll ist G-Dur.
+N Prüfe mit den Vorzeichen: e-Moll natürlich hat E, Fis, G, A, H, C, D. G-Dur hat dieselben Töne, auch das eine Fis.
+Q Wie heisst die Durparallele von g-Moll?
++ B-Dur
+- G-Dur
+- H-Dur
+! G, Gis, A, B: drei Halbtöne hinauf. B ist die 3. Stufe von g-Moll.
+P Wie heisst die Durparallele von h-Moll?
++ D-Dur
+- H-Dur
+- G-Dur
+! H, C, Cis, D. Beide haben Fis und Cis.
+G Paralleltonarten haben dieselben ___. :: Vorzeichen :: Kreuze oder b
+W C-Dur und a-Moll sind Paralleltonarten. :: Beide kommen ohne Vorzeichen aus.
+W Die Mollparallele beginnt auf der 6. Stufe der Durtonleiter. :: In C-Dur ist das A.
+F E-Dur und e-Moll sind Paralleltonarten. :: Das sind Varianttonarten. Parallel zu E-Dur ist cis-Moll.
+F Die Mollparallele liegt drei Halbtöne über der Durtonart. :: Sie liegt drei Halbtöne darunter.
+C Zu D-Dur gehört die Paralleltonart ___. :: h-Moll | H-Moll :: drei Halbtöne hinunter
+Z Was ist bei zwei Paralleltonarten verschieden?
++ Der Grundton
+- Die Vorzeichen
+- Die Anzahl der Töne
+! Derselbe Tonvorrat bekommt ein anderes Zentrum.
+X Welches Paar besteht aus Paralleltonarten?
++ As-Dur und f-Moll
+- As-Dur und as-Moll
+- As-Dur und c-Moll
+! F ist die 6. Stufe von As-Dur: As, B, C, Des, Es, F.
+X Wie heisst die Durparallele von cis-Moll?
++ E-Dur
+- Es-Dur
+- Cis-Dur
+! Cis, D, Dis, E: drei Halbtöne hinauf.
+X Wie heisst die Mollparallele von B-Dur?
++ g-Moll
+- d-Moll
+- b-Moll
+! G ist die 6. Stufe von B-Dur.
+X Ein Stück in e-Moll hat ein Kreuz am Zeilenanfang. Welche Durtonart hat dieselbe Vorzeichnung?
++ G-Dur
+- E-Dur
+- D-Dur
+! G-Dur ist die Durparallele. Beide haben Fis.
+FIG 1.0 intro
+FIG 1.4 1 :: So geht es bei a-Moll: drei Halbtöne aufwärts, und du bist bei der Durtonart mit denselben Vorzeichen.
