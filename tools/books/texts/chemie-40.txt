@@ -1,0 +1,154 @@
+# Von der Glucose zur langen Kette | ⛓️
+SUM Einfachzucker verbinden sich unter Abspaltung von Wasser. Aus zwei wird ein Zweifachzucker, aus vielen ein Polysaccharid.
+SRC Wikibooks – Organische Chemie für Schüler, Kohlenhydrate | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Kohlenhydrate
+SRC Serlo – Disaccharide | https://de.serlo.org/chemie/249799/disaccharide
+SRC Serlo – Kohlenhydrate | https://de.serlo.org/chemie/249794/kohlenhydrate
+LIC CC BY-SA 4.0
+
+== Zwei Ringe verbinden sich
+FROM 1 2
+HOOK Zwei Zuckerringe geben zusammen ein Wasser ab und hängen danach fest aneinander.
+GOAL Du zeigst die Kondensation von zwei Monosacchariden zu einem Disaccharid.
+T Zwei Glucose-Moleküle können kondensieren: Die OH-Gruppe an C1 des einen Rings und die OH-Gruppe an C4 des anderen reagieren. Ein $\mathrm{H_2O}$ wird abgespalten, und **ein O-Atom** verbindet nun die Ringe.
+T Diese Verbindung $\mathrm{{-}O{-}}$ heisst **glycosidische Bindung**. Aus zwei Ringen wird ein Zweifachzucker, ein **Disaccharid**.
+T Zwei α-Glucosen geben **Maltose** (Malzzucker). Glucose und Fructose geben **Saccharose**, den Haushaltszucker. Beide haben die Formel $\mathrm{C_{12}H_{22}O_{11}}$.
+T Die Umkehrung ist die **Hydrolyse**: Mit Wasser und Säure oder einem Enzym zerfällt das Disaccharid wieder in zwei Einfachzucker.
+K Monosaccharid + Monosaccharid → Disaccharid + $\mathrm{H_2O}$.
+K Glycosidische Bindung: Ring–O–Ring.
+K Hydrolyse: Wasser trennt die Ringe wieder.
+E Maltose :: $\mathrm{2\,C_6H_{12}O_6 \rightarrow C_{12}H_{22}O_{11} + H_2O}$
+D Disaccharid :: Zweifachzucker aus zwei verbundenen Einfachzuckern
+D glycosidische Bindung :: Verbindung zweier Zuckerringe über ein O-Atom
+D Maltose :: Malzzucker, Disaccharid aus zwei α-Glucosen
+D Saccharose :: Haushaltszucker, Disaccharid aus Glucose und Fructose
+M Kondensation im Modell :: \mathrm{Ring{-}OH + HO{-}Ring \rightarrow Ring{-}O{-}Ring + H_2O} :: Aus zwei OH-Gruppen bleibt ein O als Brücke.
+S Ein Wasser wird frei
+N Zeichne zwei Sechsecke nebeneinander. Rechts am ersten sitzt OH an **C1**, links am zweiten HO an **C4**. Streiche zusammen $\mathrm{H_2O}$ und verbinde die Ecken über das übrige O.
+N Die Summenformel folgt daraus: $\mathrm{C_{12}H_{24}O_{12}}$ minus $\mathrm{H_2O}$ ergibt $\mathrm{C_{12}H_{22}O_{11}}$.
+Q Woher stammt das O der glycosidischen Bindung?
++ aus einer der beiden OH-Gruppen
+- aus dem Luftsauerstoff
+- aus dem abgespaltenen Wasser
+! Von den zwei O geht eines mit dem Wasser weg, das andere bleibt.
+P# Wie viele H-Atome hat ein Disaccharid aus zwei Glucosen? :: 22 ! $12+12-2=22$.
+P# Wie viele Glucose-Moleküle entstehen bei der Hydrolyse von 4 Maltose-Molekülen? :: 8 ! Zwei pro Maltose.
+S Zurück mit Wasser
+N Beim Verdauen läuft die Kondensation **rückwärts**. Enzyme setzen an der Brücke Wasser ein, und aus Maltose werden zwei Glucosen.
+N Aus Haushaltszucker entsteht so ein Gemisch aus Glucose und Fructose. In der Lebensmittelindustrie heisst es Invertzucker.
+Q Was entsteht bei der Hydrolyse von Saccharose?
++ Glucose und Fructose
+- zwei Glucosen
+- $\mathrm{CO_2}$ und Wasser
+! Saccharose ist aus diesen zwei Ringen aufgebaut.
+P Was wird bei der Hydrolyse verbraucht?
++ Wasser
+- Sauerstoff
+- Glucose
+! Pro Brücke ein $\mathrm{H_2O}$.
+W Die Bildung von Maltose ist eine Kondensation. :: Zwei Moleküle verbinden sich, Wasser geht weg.
+W Maltose und Saccharose haben dieselbe Summenformel. :: Beide $\mathrm{C_{12}H_{22}O_{11}}$.
+F Ein Disaccharid aus Glucose hat die Formel $\mathrm{C_{12}H_{24}O_{12}}$. :: Das abgespaltene $\mathrm{H_2O}$ fehlt noch.
+F Die Ringe sind über ein C-Atom miteinander verbunden. :: Die Brücke ist ein O-Atom.
+C Die Brücke zwischen zwei Zuckerringen heisst ___ Bindung. :: glycosidische | glykosidische :: Das Wort klingt ähnlich wie Glucose.
+Z Was wird bei der Bildung eines Disaccharids frei?
++ $\mathrm{H_2O}$
+- $\mathrm{CO_2}$
+- $\mathrm{O_2}$
+! H und OH aus zwei Hydroxygruppen.
+X Welcher Zucker besteht aus zwei Glucose-Ringen?
++ Maltose
+- Saccharose
+- Fructose
+! Saccharose enthält auch Fructose. Fructose selbst ist ein Einfachzucker.
+X Welche Gruppen reagieren bei der Bildung von Maltose?
++ OH an C1 und OH an C4
+- OH an C2 und OH an C3
+- H an C1 und H an C4
+! So liegen sich die Ecken der zwei Ringe gegenüber.
+X Wie viele Wasser-Moleküle braucht die vollständige Hydrolyse von 10 Maltose-Molekülen?
++ 10
+- 20
+- 9
+! Jede Maltose hat eine Brücke.
+X Welche Gleichung beschreibt eine Hydrolyse?
++ $\mathrm{C_{12}H_{22}O_{11} + H_2O \rightarrow 2\,C_6H_{12}O_6}$
+- $\mathrm{2\,C_6H_{12}O_6 \rightarrow C_{12}H_{22}O_{11} + H_2O}$
+- $\mathrm{C_6H_{12}O_6 + 6\,O_2 \rightarrow 6\,CO_2 + 6\,H_2O}$
+! Wird Wasser frei, ist es die Kondensation. Mit Sauerstoff ist es eine Verbrennung.
+FIG 1.0 intro
+FIG 1.1 0
+
+== Lange Ketten
+FROM 1 3
+HOOK Tausend Ringe, 999 Brücken: Zähl einmal nach, und du kennst die Regel.
+GOAL Du beschreibst die Polykondensation von Glucose und bestimmst Wasser und Summenformel einer Kette.
+T Eine Kette aus zwei Ringen hat an beiden Enden noch OH-Gruppen. Dort geht es weiter: dritter Ring, vierter Ring, tausendster Ring. Viele Kondensationen hintereinander heissen **Polykondensation**. Es entsteht ein Polysaccharid.
+T Eine Kette aus $n$ Ringen hat $n-1$ Brücken. Also werden **$n-1$ Wasser** frei.
+T Jeder Ring in der Mitte hat ein $\mathrm{H_2O}$ verloren. Darum heisst die Wiederholeinheit $\mathrm{C_6H_{10}O_5}$. An den zwei Enden sitzen zusammen noch H und OH.
+T Ob Stärke oder Cellulose entsteht, hängt vom Baustein ab: α-Glucose gibt Stärke, β-Glucose gibt Cellulose. In der Zelle steuern Enzyme, was gebaut wird. Tiere und Menschen bauen **Glykogen**, das noch stärker verzweigt ist als Stärke.
+K $n$ Ringe, $n-1$ Brücken, $n-1$ Wasser.
+K Wiederholeinheit $\mathrm{C_6H_{10}O_5}$.
+K Hydrolyse der ganzen Kette liefert wieder $n$ Glucosen.
+E Vier Ringe :: 3 Brücken, 3 $\mathrm{H_2O}$, Formel $\mathrm{C_{24}H_{42}O_{21}}$
+D Polykondensation :: viele Kondensationen hintereinander, aus kleinen Molekülen wird eine lange Kette
+D Wiederholeinheit :: Abschnitt, der sich in der Kette immer wiederholt
+D Glykogen :: stark verzweigtes Polysaccharid aus α-Glucose, Speicher in Leber und Muskeln
+D Amylase :: Enzym im Speichel, das Stärke in kleinere Zucker spaltet
+M Polysaccharid :: n\,\mathrm{C_6H_{12}O_6} \rightarrow \mathrm{H{-}(C_6H_{10}O_5)}_n\mathrm{{-}OH} + (n-1)\,\mathrm{H_2O} :: Bei sehr grossem $n$ schreibt man kurz $\mathrm{(C_6H_{10}O_5)}_n$.
+B Eine Kette aus 50 Ringen :: Wie viel Wasser wird frei, und wie lautet die Summenformel der Kette aus 50 Glucosen? :: 49 $\mathrm{H_2O}$, $\mathrm{C_{300}H_{502}O_{251}}$
+B> Brücken zählen. :: 50 - 1 = 49
+B> C-Atome. :: 50\cdot 6 = 300
+B> H-Atome: alle minus zwei pro Wasser. :: 50\cdot 12 - 49\cdot 2 = 502
+B> O-Atome: alle minus eines pro Wasser. :: 50\cdot 6 - 49 = 251
+S Brücken zählen
+N Halte fünf Finger hoch: Dazwischen sind vier Lücken. Genauso hat eine Kette aus fünf Ringen **vier Brücken**.
+Q# Wie viele Wasser-Moleküle entstehen, wenn 8 Glucosen eine Kette bilden? :: 7 ! $8-1=7$ Brücken.
+P# Eine unverzweigte Kette hat 249 Brücken. Aus wie vielen Ringen besteht sie? :: 250 ! Immer ein Ring mehr als Brücken.
+P# Wie viele O-Atome hat eine Kette aus 3 Glucosen? :: 16 ! $3\cdot 6-2=16$.
+S Die Formel der Kette
+N Bei einer Kette aus 1000 Ringen machen das H und das OH an den Enden fast nichts aus. Darum schreibt man $\mathrm{(C_6H_{10}O_5)}_n$ und lässt die **Enden** weg.
+N Kaust du Brot lange, wird es süss. Die Amylase im Speichel hydrolysiert die Stärke zu Maltose.
+Q Warum steht in der Wiederholeinheit $\mathrm{H_{10}O_5}$ statt $\mathrm{H_{12}O_6}$?
++ Pro Ring ging ein $\mathrm{H_2O}$ weg
+- Pro Ring ging ein $\mathrm{H_2}$ weg
+- Der Ring hat sich geöffnet
+! $\mathrm{C_6H_{12}O_6}$ minus $\mathrm{H_2O}$ ergibt $\mathrm{C_6H_{10}O_5}$.
+P Was entsteht, wenn Cellulose mit Säure vollständig hydrolysiert wird?
++ Glucose
+- Stärke
+- $\mathrm{CO_2}$ und Wasser
+! Die Brücken werden gespalten, die Ringe bleiben ganz.
+W Aus β-Glucose entsteht Cellulose. :: α-Glucose gibt Stärke oder Glykogen.
+W Glykogen ist stärker verzweigt als Stärke. :: So lässt sich im Körper schnell Glucose freisetzen.
+F Bei $n$ Ringen werden $n$ Wasser frei. :: Es sind $n-1$, denn die Kette hat zwei offene Enden.
+F Bei der Polykondensation entsteht kein Nebenprodukt. :: Pro Brücke wird ein Wasser frei.
+C Viele Kondensationen hintereinander nennt man ___. :: Polykondensation :: Auch PET entsteht so.
+O Ordne den Aufbau der Stärke :: einzelne Glucose-Moleküle :: Maltose aus zwei Ringen :: kurze Kette aus einigen Ringen :: langes Stärkemolekül
+Z Wie viele Brücken hat eine Kette aus 6 Ringen?
++ 5
+- 6
+- 7
+! Eine weniger als Ringe.
+X Wie viele Wasser-Moleküle braucht es, um eine Kette aus 100 Ringen ganz in Glucose zu spalten?
++ 99
+- 100
+- 50
+! Ein Wasser pro Brücke.
+X Welche Summenformel hat eine Kette aus 3 Glucosen?
++ $\mathrm{C_{18}H_{32}O_{16}}$
+- $\mathrm{C_{18}H_{36}O_{18}}$
+- $\mathrm{C_{18}H_{30}O_{15}}$
+! Zwei Wasser sind weg: $36-4=32$ H und $18-2=16$ O. Mit $\mathrm{H_{30}O_{15}}$ sind die Enden vergessen.
+X Warum schmeckt Brot nach langem Kauen süss?
++ Amylase spaltet Stärke in kleine Zucker
+- Amylase baut Zucker zu Stärke zusammen
+- Cellulose wird zu Glucose verdaut
+! Lange Ketten schmecken nicht süss, Maltose schon.
+X Worin speichern unsere Muskeln Glucose?
++ als Glykogen
+- als Cellulose
+- als Amylose
+! Amylose und Cellulose bauen die Pflanzen.
+FIG 1.2 intro
+FIG 2.3 1
+TPL 1:t2 1:t3 1:t4 2:t5 2:t6

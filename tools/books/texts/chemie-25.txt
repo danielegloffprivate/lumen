@@ -1,0 +1,179 @@
+# Säuren und Basen nach Brønsted | 🍋
+SUM Säuren geben Protonen ab, Basen nehmen sie auf. Du erkennst korrespondierende Paare und Teilchen, die beides können.
+SRC Wikibooks – Anorganische Chemie für Schüler, Säure - Basen - Reaktionen | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Säure_-_Basen_-_Reaktionen
+SRC Wikibooks – Anorganische Chemie für Schüler, Säure-Base-Gleichgewichte | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Säure-Base-Gleichgewichte
+LIC CC BY-SA 4.0
+
+== Die Säure gibt ein Proton, die Base nimmt es
+FROM 1 2
+HOOK Ein einziges winziges Teilchen wechselt den Besitzer. Mehr steckt nicht hinter einer Säure-Base-Reaktion.
+GOAL Du definierst Säure und Base nach Brønsted und erkennst beide in einer Gleichung.
+T Ein Wasserstoff-Atom besteht aus einem Proton und einem Elektron. Gibt es sein Elektron ab, bleibt nur das Proton übrig. Darum nennt man das Ion $\mathrm{H^+}$ in der Chemie einfach **Proton**.
+T Nach Brønsted ist eine **Säure** ein Teilchen, das ein Proton abgibt (Protonenspender). Eine **Base** ist ein Teilchen, das ein Proton aufnimmt (Protonenempfänger).
+T Freie Protonen gibt es in Wasser nicht. Gibt eine Säure ein Proton ab, muss eine Base es sofort aufnehmen. Diese Übertragung heisst **Protolyse** oder Säure-Base-Reaktion.
+T Für die Aufnahme braucht die Base ein freies Elektronenpaar. Damit bindet sie das Proton.
+K Säure = Protonenspender, Base = Protonenempfänger.
+K Protolyse: Ein Proton geht von der Säure zur Base.
+K Keine Säure ohne Base: Abgabe und Aufnahme geschehen gleichzeitig.
+E Salzsäure entsteht :: $\mathrm{HCl + H_2O \rightarrow Cl^- + H_3O^+}$: $\mathrm{HCl}$ ist die Säure, $\mathrm{H_2O}$ die Base.
+D Proton :: in der Säure-Base-Chemie das Ion $\mathrm{H^+}$, ein Wasserstoff-Atom ohne Elektron
+D Säure (Brønsted) :: Teilchen, das ein Proton abgibt
+D Base (Brønsted) :: Teilchen, das ein Proton aufnimmt
+D Protolyse :: Übertragung eines Protons von einer Säure auf eine Base
+D Hydronium-Ion :: das Ion $\mathrm{H_3O^+}$, auch Oxonium-Ion genannt
+S Chlorwasserstoff trifft auf Wasser
+N Chlorwasserstoff $\mathrm{HCl}$ ist ein Gas. Löst du es in Wasser, gibt jedes $\mathrm{HCl}$-Molekül sein Proton an ein Wasser-Molekül ab: $\mathrm{HCl + H_2O \rightarrow Cl^- + H_3O^+}$.
+N Das Elektronenpaar der Bindung bleibt beim Chlor. So entsteht $\mathrm{Cl^-}$. Das Wasser-Molekül wird mit dem Proton zum **Hydronium-Ion** $\mathrm{H_3O^+}$.
+Q $\mathrm{HCl + H_2O \rightarrow Cl^- + H_3O^+}$: Welche Rolle hat das Wasser?
++ Es ist die Base, denn es nimmt ein Proton auf
+- Es ist die Säure, denn daraus entsteht $\mathrm{H_3O^+}$
+- Es ist nur Lösungsmittel und reagiert nicht mit
+! Aus $\mathrm{H_2O}$ wird $\mathrm{H_3O^+}$. Es hat also ein $\mathrm{H^+}$ dazubekommen.
+P Was geht vom $\mathrm{HCl}$ zum Wasser über?
++ ein $\mathrm{H^+}$
+- ein $\mathrm{H}$-Atom mit Elektron
+- ein Elektron
+! Das Elektron des H bleibt beim Chlor. Darum ist das Chlor nachher negativ geladen.
+G Das Ion $\mathrm{H_3O^+}$ heisst ___. :: Hydronium-Ion | Hydronium | Oxonium-Ion | Oxonium | Hydroniumion | Oxoniumion :: Es ist ein Wasser-Molekül mit einem Proton mehr. ! In manchen Büchern steht Oxonium-Ion. Gemeint ist dasselbe Teilchen.
+S Ammoniak nimmt ein Proton
+N Ammoniak $\mathrm{NH_3}$ hat am Stickstoff ein **freies Elektronenpaar**. Es nimmt einem Wasser-Molekül ein Proton weg: $\mathrm{NH_3 + H_2O \rightleftharpoons NH_4^+ + OH^-}$.
+N So findest du die Rollen: Vergleiche jedes Teilchen vorher und nachher. Hat es ein H weniger, war es die Säure. Hat es ein H mehr, war es die Base.
+Q $\mathrm{NH_3 + H_2O \rightleftharpoons NH_4^+ + OH^-}$: Welches Teilchen ist links die Säure?
++ $\mathrm{H_2O}$
+- $\mathrm{NH_3}$
+- $\mathrm{NH_4^+}$ und $\mathrm{OH^-}$ zusammen
+! Aus $\mathrm{H_2O}$ wird $\mathrm{OH^-}$. Wasser hat ein Proton abgegeben.
+P $\mathrm{HNO_3 + NH_3 \rightarrow NO_3^- + NH_4^+}$: Was ist $\mathrm{HNO_3}$?
++ Säure
+- Base
+- weder noch, weil kein Wasser dabei ist
+! $\mathrm{HNO_3}$ verliert ein Proton. Wasser braucht es für eine Protolyse nicht.
+P Was entsteht, wenn $\mathrm{OH^-}$ ein Proton aufnimmt?
++ $\mathrm{H_2O}$
+- $\mathrm{O^{2-}}$
+- $\mathrm{H_3O^+}$
+! $\mathrm{OH^- + H^+ \rightarrow H_2O}$. Ein H kommt dazu, die Ladung steigt um eins.
+W Eine Base braucht ein freies Elektronenpaar, um ein Proton zu binden. :: Das Proton bringt selbst keine Elektronen mit.
+W Eine Protolyse ist auch ohne Wasser möglich. :: $\mathrm{HCl}$-Gas reagiert zum Beispiel direkt mit $\mathrm{NH_3}$-Gas.
+F Jedes Teilchen mit Wasserstoff ist in jeder Reaktion eine Säure. :: Es muss sein Proton auch abgeben. $\mathrm{NH_3}$ nimmt von Wasser eines auf.
+F Bei der Protolyse gibt die Säure ein Elektron ab. :: Sie gibt ein Proton ab, das Ion $\mathrm{H^+}$.
+C Ein Teilchen, das ein Proton aufnimmt, heisst ___. :: Base :: Sie ist die Partnerin der Säure.
+Z Was ist eine Säure nach Brønsted?
++ ein Protonenspender
+- ein Protonenempfänger
+- ein Elektronenspender
+! Spender von $\mathrm{H^+}$. Um Elektronen geht es erst bei Redoxreaktionen.
+X Welche Gleichung zeigt eine Protolyse?
++ $\mathrm{HBr + H_2O \rightarrow Br^- + H_3O^+}$
+- $\mathrm{2\,H_2 + O_2 \rightarrow 2\,H_2O}$
+- $\mathrm{NaCl \rightarrow Na^+ + Cl^-}$
+! Nur hier geht ein Proton von einem Teilchen auf ein anderes über.
+X $\mathrm{H_2SO_4 + H_2O \rightarrow HSO_4^- + H_3O^+}$: Welches Teilchen ist links die Base?
++ $\mathrm{H_2O}$
+- $\mathrm{H_2SO_4}$
+- $\mathrm{HSO_4^-}$
+! $\mathrm{H_2O}$ nimmt das Proton auf. $\mathrm{HSO_4^-}$ steht rechts.
+X Warum heisst $\mathrm{H^+}$ «Proton»?
++ Ohne sein Elektron bleibt vom H-Atom nur der Kern
+- Es zieht Elektronen stärker an als ein Neutron
+- Es ist ein Atom mit besonders vielen Protonen
+! Der Kern des häufigsten Wasserstoff-Isotops ist ein einzelnes Proton.
+X Was entsteht aus $\mathrm{CH_3COOH}$, wenn es ein Proton abgibt?
++ $\mathrm{CH_3COO^-}$
+- $\mathrm{CH_3COOH_2^+}$
+- $\mathrm{CH_3CO^+}$
+! Ein H weniger, und die Ladung sinkt von $0$ auf $-1$.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+
+== Korrespondierende Paare und Ampholyte
+FROM 2
+HOOK Aus jeder Säure wird beim Abgeben eine Base. Manche Teilchen wechseln die Rolle je nach Partner.
+GOAL Du findest korrespondierende Säure-Base-Paare und erklärst, was ein Ampholyt ist.
+T Hat eine Säure ihr Proton abgegeben, kann das übrig gebliebene Teilchen wieder ein Proton aufnehmen. Es ist jetzt eine Base. Säure und zugehörige Base bilden ein **korrespondierendes Säure-Base-Paar**.
+T Die beiden Teilchen eines Paars unterscheiden sich um genau ein $\mathrm{H^+}$. Die Base hat ein H weniger, und ihre Ladung ist um eins tiefer.
+T In jeder Protolyse kommen zwei Paare vor: Säure 1 und Base 1, Säure 2 und Base 2.
+T Ein Teilchen, das je nach Partner Säure oder Base ist, heisst **Ampholyt**. Das wichtigste Beispiel ist Wasser.
+K Von der Säure zur Base: ein H weg, Ladung minus eins.
+K Jede Protolyse hat zwei korrespondierende Paare.
+K Ampholyte können beides, zum Beispiel $\mathrm{H_2O}$, $\mathrm{HCO_3^-}$ und $\mathrm{HSO_4^-}$.
+E Paar :: $\mathrm{NH_4^+}$ und $\mathrm{NH_3}$: Die Säure $\mathrm{NH_4^+}$ hat ein Proton mehr.
+D korrespondierendes Säure-Base-Paar :: zwei Teilchen, die sich um genau ein $\mathrm{H^+}$ unterscheiden
+D Ampholyt :: Teilchen, das je nach Partner als Säure oder als Base reagiert
+D mehrprotonige Säure :: Säure, die mehrere Protonen nacheinander abgeben kann, zum Beispiel $\mathrm{H_3PO_4}$
+M Korrespondierendes Paar :: \mathrm{HA \rightleftharpoons A^- + H^+} :: $\mathrm{HA}$ steht für eine beliebige Säure, $\mathrm{A^-}$ für ihre Base.
+S Die Base zu einer Säure finden
+N Nimm der Säure ein H weg und rechne die **Ladung** um eins tiefer. Aus $\mathrm{HNO_3}$ wird $\mathrm{NO_3^-}$, aus $\mathrm{NH_4^+}$ wird $\mathrm{NH_3}$.
+N Umgekehrt geht es von der Base zur Säure: ein H dazu, Ladung um eins höher.
+Q Was ist die korrespondierende Base von $\mathrm{H_2PO_4^-}$?
++ $\mathrm{HPO_4^{2-}}$
+- $\mathrm{H_3PO_4}$
+- $\mathrm{PO_4^{3-}}$
+! Ein H weg, Ladung von $-1$ auf $-2$. Zu $\mathrm{PO_4^{3-}}$ wären es zwei Protonen.
+P Was ist die korrespondierende Säure von $\mathrm{CO_3^{2-}}$?
++ $\mathrm{HCO_3^-}$
+- $\mathrm{H_2CO_3}$
+- $\mathrm{CO_2}$
+! Genau ein Proton kommt dazu: ein H mehr, Ladung von $-2$ auf $-1$.
+P# Um wie viele $\mathrm{H^+}$ unterscheiden sich die Teilchen eines korrespondierenden Paars? :: 1 ! Immer genau eines. Sonst ist es kein Paar.
+S Zwei Paare in einer Gleichung
+N In $\mathrm{NH_3 + H_2O \rightleftharpoons NH_4^+ + OH^-}$ gehören $\mathrm{NH_4^+}$ und $\mathrm{NH_3}$ zusammen. Das andere Paar ist $\mathrm{H_2O}$ und $\mathrm{OH^-}$.
+N Zu jedem Paar gehört ein Teilchen **links** und eines **rechts** vom Doppelpfeil.
+Q $\mathrm{HF + H_2O \rightleftharpoons F^- + H_3O^+}$: Welche zwei Teilchen bilden ein Paar?
++ $\mathrm{H_3O^+}$ und $\mathrm{H_2O}$
+- $\mathrm{HF}$ und $\mathrm{H_2O}$
+- $\mathrm{F^-}$ und $\mathrm{H_3O^+}$
+! Nur sie unterscheiden sich um ein Proton. Das andere Paar ist $\mathrm{HF}$ und $\mathrm{F^-}$.
+P Welche zwei Teilchen sind ein korrespondierendes Paar?
++ $\mathrm{H_2S}$ und $\mathrm{HS^-}$
+- $\mathrm{H_2S}$ und $\mathrm{S^{2-}}$
+- $\mathrm{H_3O^+}$ und $\mathrm{OH^-}$
+! Die beiden anderen Paare unterscheiden sich um zwei Protonen.
+S Teilchen mit zwei Rollen
+N Gegenüber $\mathrm{HCl}$ ist Wasser die Base. Gegenüber $\mathrm{NH_3}$ ist es die Säure. Ob ein Teilchen Säure oder Base ist, hängt also vom **Partner** ab.
+N Ampholyte haben ein H, das sie abgeben können, und ein freies Elektronenpaar für ein weiteres.
+Q Welches Teilchen ist ein Ampholyt?
++ $\mathrm{HCO_3^-}$
+- $\mathrm{CO_3^{2-}}$
+- $\mathrm{NH_4^+}$
+! $\mathrm{HCO_3^-}$ wird zu $\mathrm{CO_3^{2-}}$ oder zu $\mathrm{H_2CO_3}$. $\mathrm{CO_3^{2-}}$ hat kein H, $\mathrm{NH_4^+}$ kein freies Elektronenpaar.
+P $\mathrm{HSO_4^-}$ reagiert als Base. Was entsteht daraus?
++ $\mathrm{H_2SO_4}$
+- $\mathrm{SO_4^{2-}}$
+- $\mathrm{SO_3}$
+! Als Base nimmt es ein Proton auf. Zu $\mathrm{SO_4^{2-}}$ wird es, wenn es als Säure reagiert.
+W $\mathrm{OH^-}$ ist die korrespondierende Base von $\mathrm{H_2O}$. :: $\mathrm{H_2O}$ ohne ein $\mathrm{H^+}$ ist $\mathrm{OH^-}$.
+W Wasser kann Säure und Base sein. :: Mit $\mathrm{NH_3}$ gibt es ein Proton ab, von $\mathrm{HCl}$ nimmt es eines auf.
+F $\mathrm{H_2CO_3}$ und $\mathrm{CO_3^{2-}}$ sind ein korrespondierendes Paar. :: Sie unterscheiden sich um zwei Protonen.
+F Gibt eine Säure ein Proton ab, steigt ihre Ladung um eins. :: Eine positive Ladung geht weg, also sinkt die Ladung um eins.
+C Ein Teilchen, das als Säure und als Base reagieren kann, heisst ___. :: Ampholyt :: Wasser ist das wichtigste Beispiel.
+O Phosphorsäure gibt ihre Protonen nacheinander ab. Ordne die Teilchen :: $\mathrm{H_3PO_4}$ :: $\mathrm{H_2PO_4^-}$ :: $\mathrm{HPO_4^{2-}}$ :: $\mathrm{PO_4^{3-}}$
+Z Was ist die korrespondierende Base von $\mathrm{H_2O}$?
++ $\mathrm{OH^-}$
+- $\mathrm{H_3O^+}$
+- $\mathrm{O^{2-}}$
+! Ein Proton weniger. $\mathrm{H_3O^+}$ ist die korrespondierende Säure.
+X Was ist die korrespondierende Säure von $\mathrm{NH_3}$?
++ $\mathrm{NH_4^+}$
+- $\mathrm{NH_2^-}$
+- $\mathrm{H_3O^+}$
+! Ein Proton dazu ergibt $\mathrm{NH_4^+}$.
+X $\mathrm{CH_3COOH + OH^- \rightleftharpoons CH_3COO^- + H_2O}$: Was ist $\mathrm{H_2O}$ hier?
++ die korrespondierende Säure zu $\mathrm{OH^-}$
+- die korrespondierende Base zu $\mathrm{OH^-}$
+- die korrespondierende Säure zu $\mathrm{CH_3COO^-}$
+! $\mathrm{OH^-}$ nimmt ein Proton auf und wird zu $\mathrm{H_2O}$.
+X Welche Reihe enthält nur Ampholyte?
++ $\mathrm{H_2O,\ HCO_3^-,\ H_2PO_4^-}$
+- $\mathrm{H_2O,\ CO_3^{2-},\ HSO_4^-}$
+- $\mathrm{NH_4^+,\ HCO_3^-,\ HPO_4^{2-}}$
+! $\mathrm{CO_3^{2-}}$ kann kein Proton abgeben, $\mathrm{NH_4^+}$ keines aufnehmen.
+X Wie viele korrespondierende Paare hat eine Protolysegleichung?
++ zwei
+- eines
+- vier
+! Vier Teilchen, immer zwei gehören zusammen.
+FIG 2.0 intro
+FIG 2.1 1
+FIG 2.2 2

@@ -1,0 +1,152 @@
+# Der pH-Wert | 🌡️
+SUM Den pH-Wert definieren, daraus die Konzentration der Hydronium-Ionen angeben und starke Säuren und Basen auf der Skala einordnen.
+SRC Wikibooks – Anorganische Chemie für Schüler, Säure-Base-Gleichgewichte | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Säure-Base-Gleichgewichte
+SRC Wikibooks – Anorganische Chemie für Schüler, Säure - Basen - Reaktionen | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Säure_-_Basen_-_Reaktionen
+LIC CC BY-SA 4.0
+
+== Was der pH-Wert misst
+FROM 1 2
+HOOK Von pH 3 zu pH 2 sieht nach wenig aus. Es sind aber zehnmal mehr Hydronium-Ionen.
+GOAL Du definierst den pH-Wert und rechnest zwischen pH und $c(\mathrm{H_3O^+})$ hin und her.
+T Wie sauer eine Lösung ist, hängt von der Konzentration der Hydronium-Ionen ab. Diese Zahlen sind unhandlich klein. In reinem Wasser ist $c(\mathrm{H_3O^+}) = 0{,}0000001 = 10^{-7}\ \mathrm{mol/l}$.
+T Darum schreibt man nur die Hochzahl ohne Minus auf. Das ist der **pH-Wert**. Genauer: Der pH-Wert ist der negative Zehnerlogarithmus von $c(\mathrm{H_3O^+})$ in mol/l.
+T Die Skala geht üblicherweise von $0$ bis $14$. Unter $7$ ist eine Lösung **sauer**, bei $7$ **neutral**, über $7$ **basisch** (alkalisch). Das gilt bei 25 °C.
+T Ein Schritt um $1$ bedeutet den Faktor $10$. Je kleiner der pH-Wert, desto mehr Hydronium-Ionen hat es.
+K $\mathrm{pH} = -\lg c(\mathrm{H_3O^+})$ und $c(\mathrm{H_3O^+}) = 10^{-\mathrm{pH}}$ mol/l.
+K pH unter 7 sauer, 7 neutral, über 7 basisch.
+K Eine pH-Einheit ist ein Faktor 10.
+E Ablesen :: $c(\mathrm{H_3O^+}) = 10^{-4}$ mol/l bedeutet pH 4. Die Lösung ist sauer.
+D pH-Wert :: negativer Zehnerlogarithmus der Hydronium-Ionen-Konzentration in mol/l
+D neutrale Lösung :: Lösung mit gleich vielen $\mathrm{H_3O^+}$ wie $\mathrm{OH^-}$; pH 7 bei 25 °C
+D Zehnerlogarithmus :: $\lg x$ ist die Hochzahl, mit der man $10$ potenzieren muss, um $x$ zu erhalten
+M pH-Wert :: \mathrm{pH} = -\lg c(\mathrm{H_3O^+}) :: Die Konzentration wird in mol/l eingesetzt.
+M Umkehrung :: c(\mathrm{H_3O^+}) = 10^{-\mathrm{pH}}\ \mathrm{mol/l} :: So kommst du vom pH zur Konzentration.
+S Von der Konzentration zum pH
+N Steht die Konzentration als Zehnerpotenz da, liest du den pH direkt ab: $10^{-3}$ mol/l bedeutet pH 3. Auch $0{,}01$ mol/l geht so, denn $0{,}01 = 10^{-2}$: **pH 2**.
+N Bei krummen Werten hilft der Taschenrechner: $c = 0{,}005$ mol/l gibt $\mathrm{pH} = -\lg 0{,}005 \approx 2{,}30$.
+Q# Welchen pH-Wert hat eine Lösung mit $c(\mathrm{H_3O^+}) = 0{,}00001$ mol/l? :: 5 ! $0{,}00001 = 10^{-5}$, also pH 5.
+P# Wie gross ist $c(\mathrm{H_3O^+})$ bei pH 3 in mol/l? :: 0.001 ! $10^{-3} = 0{,}001$.
+P# Berechne den pH-Wert bei $c(\mathrm{H_3O^+}) = 0{,}02$ mol/l. Runde auf 2 Stellen. :: 1.7 ! $-\lg 0{,}02 \approx 1{,}70$.
+S Die Skala richtig lesen
+N Magensaft hat etwa pH 1 bis 2, Zitronensaft 2 bis 3, Kaffee 5, reines Wasser 7, Seifenlösung 9 bis 10, Abflussreiniger bis 14.
+N Zitronensaft (pH 2) und Kaffee (pH 5) liegen drei Schritte auseinander. Im Zitronensaft sind also $10 \cdot 10 \cdot 10 = 1000$-mal mehr Hydronium-Ionen. Die Skala ist **logarithmisch**.
+Q Lösung A hat pH 4, Lösung B hat pH 6. Was stimmt?
++ A hat 100-mal mehr $\mathrm{H_3O^+}$
+- A hat 2-mal mehr $\mathrm{H_3O^+}$
+- B hat 100-mal mehr $\mathrm{H_3O^+}$
+! Zwei Schritte sind $10 \cdot 10 = 100$. Der kleinere pH gehört zur saureren Lösung.
+P Du verdünnst eine saure Lösung mit viel Wasser. Was macht der pH-Wert?
++ Er steigt gegen 7
+- Er sinkt gegen 0
+- Er bleibt gleich
+! Die Konzentration von $\mathrm{H_3O^+}$ sinkt, also steigt der pH. Über 7 kommt er so nicht.
+W Bei pH 7 ist $c(\mathrm{H_3O^+})$ nicht null. :: Es sind $10^{-7}$ mol/l, aus der Autoprotolyse des Wassers.
+W Eine Lösung mit pH 9 ist basisch. :: Alles über 7 ist basisch.
+F Je höher der pH-Wert, desto mehr $\mathrm{H_3O^+}$ hat die Lösung. :: Umgekehrt: Ein hoher pH bedeutet wenig $\mathrm{H_3O^+}$.
+F pH 2 ist doppelt so sauer wie pH 4. :: Es sind 100-mal mehr Hydronium-Ionen.
+C Eine Lösung mit pH 7 heisst ___. :: neutral :: weder sauer noch basisch
+Z Was ist der pH-Wert?
++ $-\lg c(\mathrm{H_3O^+})$
+- $\lg c(\mathrm{H_3O^+})$
+- $-\lg c(\mathrm{OH^-})$
+! Das Minus macht aus der negativen Hochzahl eine positive Zahl.
+X Eine Lösung hat $c(\mathrm{H_3O^+}) = 10^{-11}$ mol/l. Was ist sie?
++ basisch, pH 11
+- sauer, pH 11
+- basisch, pH 3
+! Die Hochzahl ohne Minus ist 11, und 11 liegt über 7.
+X Der pH-Wert sinkt von 5 auf 2. Was passiert mit $c(\mathrm{H_3O^+})$?
++ Sie wird 1000-mal grösser
+- Sie wird 3-mal grösser
+- Sie wird 1000-mal kleiner
+! Drei Schritte nach unten: $10^3$.
+X Welche Lösung hat am meisten $\mathrm{H_3O^+}$?
++ Magensaft mit pH 1,5
+- Wasser mit pH 7
+- Seifenlösung mit pH 10
+! Der kleinste pH-Wert gehört zur grössten Konzentration.
+X Regen hat pH 4, sauberer Regen pH 5,6. Was stimmt?
++ Beide sind sauer
+- Nur der erste ist sauer
+- Der zweite ist basisch
+! Beide Werte liegen unter 7.
+FIG 1.0 intro
+FIG 1.2 1
+TPL 1:t3 1:t4
+
+== Starke Säuren und Basen auf der Skala
+FROM 1 2
+HOOK Bei starken Säuren kannst du den pH-Wert fast ohne Rechnen angeben.
+GOAL Du bestimmst den pH-Wert von Lösungen starker Säuren und starker Basen.
+T Eine **starke Säure** gibt in Wasser praktisch alle Protonen ab. Aus 0,1 mol $\mathrm{HCl}$ werden 0,1 mol $\mathrm{H_3O^+}$. Darum ist $c(\mathrm{H_3O^+})$ gleich der Konzentration der Säure: $\mathrm{pH} = -\lg c_0$.
+T Eine **starke Base** wie $\mathrm{NaOH}$ liefert entsprechend gleich viel $\mathrm{OH^-}$. Daraus bestimmst du zuerst den pOH: $\mathrm{pOH} = -\lg c(\mathrm{OH^-})$.
+T In jeder wässrigen Lösung ist das Produkt $c(\mathrm{H_3O^+}) \cdot c(\mathrm{OH^-}) = 10^{-14}$ (bei 25 °C). Das ist das **Ionenprodukt des Wassers**. Daraus folgt $\mathrm{pH} + \mathrm{pOH} = 14$.
+T Zu den starken Säuren gehören $\mathrm{HCl}$, $\mathrm{HNO_3}$ und $\mathrm{H_2SO_4}$, zu den starken Basen $\mathrm{NaOH}$ und $\mathrm{KOH}$. Für schwache Säuren wie Essigsäure gilt die Abkürzung nicht. Ihr pH liegt bei gleicher Konzentration höher.
+K Starke Säure: $\mathrm{pH} = -\lg c_0$.
+K Starke Base: zuerst pOH, dann $\mathrm{pH} = 14 - \mathrm{pOH}$.
+K Schwache Säure: weniger $\mathrm{H_3O^+}$, also höherer pH.
+E Natronlauge :: $c_0(\mathrm{NaOH}) = 0{,}01$ mol/l: pOH 2, also pH 12.
+D pOH-Wert :: negativer Zehnerlogarithmus der Hydroxid-Ionen-Konzentration in mol/l
+D Ionenprodukt des Wassers :: $c(\mathrm{H_3O^+}) \cdot c(\mathrm{OH^-}) = 10^{-14}\ \mathrm{mol^2/l^2}$ bei 25 °C
+D Lauge :: Lösung mit Hydroxid-Ionen, zum Beispiel Natronlauge ($\mathrm{NaOH}$ in Wasser)
+D Neutralisation :: Reaktion von $\mathrm{H_3O^+}$ mit $\mathrm{OH^-}$ zu Wasser
+M Starke Säure :: \mathrm{pH} = -\lg c_0 :: $c_0$ ist die Konzentration der Säure in mol/l (eine Säure mit einem Proton).
+M pH und pOH :: \mathrm{pH} + \mathrm{pOH} = 14 :: Gilt bei 25 °C in Wasser.
+M Neutralisation :: \mathrm{H_3O^+ + OH^- \rightarrow 2\,H_2O} :: Gleiche Stoffmengen heben sich auf.
+B pH einer starken Base :: Welchen pH-Wert hat Kalilauge mit $c_0(\mathrm{KOH}) = 0{,}005$ mol/l? :: pH 11,70
+B> $\mathrm{KOH}$ zerfällt ganz in Ionen. :: c(\mathrm{OH^-}) = 0{,}005\ \mathrm{mol/l}
+B> pOH berechnen. :: \mathrm{pOH} = -\lg 0{,}005 \approx 2{,}30
+B> In den pH umrechnen. :: \mathrm{pH} = 14 - 2{,}30 = 11{,}70
+S Starke Säuren
+N Salzsäure mit $c_0 = 0{,}001 = 10^{-3}$ mol/l hat **pH 3**. Salpetersäure derselben Konzentration hat auch pH 3, denn beide geben alles ab.
+N Schwefelsäure hat zwei Protonen. Rechnest du vereinfacht, dass sie beide ganz abgibt, ist $c(\mathrm{H_3O^+}) = 2 \cdot c_0$. Bei $c_0 = 0{,}05$ mol/l ergibt das $0{,}1$ mol/l, also pH 1.
+Q# Welchen pH-Wert hat Salzsäure mit $c_0 = 0{,}1$ mol/l? :: 1 ! $0{,}1 = 10^{-1}$, also pH 1.
+P Essigsäure und Salzsäure sind beide $0{,}1$ mol/l. Welche hat den höheren pH?
++ die Essigsäure
+- die Salzsäure
+- Beide haben pH 1
+! Essigsäure ist schwach und gibt nur wenige Protonen ab. Ihr pH liegt bei etwa 2,9.
+S Starke Basen
+N Bei Natronlauge mit $c_0 = 0{,}1$ mol/l ist $c(\mathrm{OH^-}) = 10^{-1}$ mol/l und der pOH ist 1. Der pH ist **14 minus 1**, also 13.
+N Prüfe immer: Eine Base muss einen pH **über 7** haben. Kommt weniger heraus, hast du den pOH mit dem pH verwechselt.
+Q# Welchen pH-Wert hat Natronlauge mit $c_0 = 0{,}001$ mol/l? :: 11 ! pOH 3, also $14-3=11$.
+P# Eine Lösung hat pH 10. Wie gross ist $c(\mathrm{OH^-})$ in mol/l? :: 0.0001 ! pOH $= 14-10 = 4$, also $10^{-4}$ mol/l.
+P Du mischst gleich viel Salzsäure und Natronlauge, beide $0{,}1$ mol/l. Welcher pH entsteht?
++ 7
+- 1
+- 13
+! Alle $\mathrm{H_3O^+}$ reagieren mit $\mathrm{OH^-}$ zu Wasser. Übrig bleibt eine Kochsalzlösung.
+W Salzsäure mit $c_0 = 0{,}01$ mol/l hat pH 2. :: $0{,}01 = 10^{-2}$.
+W In einer basischen Lösung gibt es auch $\mathrm{H_3O^+}$. :: Das Produkt mit $c(\mathrm{OH^-})$ ist immer $10^{-14}$, also ist keine der beiden null.
+F Natronlauge mit $c_0 = 0{,}01$ mol/l hat pH 2. :: 2 ist der pOH. Der pH ist 12.
+F Alle Säuren mit $0{,}1$ mol/l haben pH 1. :: Das gilt nur für starke Säuren mit einem Proton.
+C pH und pOH ergeben zusammen immer ___ (bei 25 °C). :: 14 :: Das ist auch das obere Ende der üblichen Skala.
+O So findest du den pH einer starken Base :: Konzentration von $\mathrm{OH^-}$ bestimmen :: pOH berechnen :: pOH von 14 abziehen :: prüfen, ob der pH über 7 liegt
+Z Warum gilt $\mathrm{pH} = -\lg c_0$ nur für starke Säuren?
++ Nur sie geben praktisch alle Protonen ab
+- Nur sie lösen sich überhaupt in Wasser
+- Nur sie enthalten Wasserstoff
+! Bei schwachen Säuren ist $c(\mathrm{H_3O^+})$ viel kleiner als $c_0$.
+X Welchen pH-Wert hat Salpetersäure $\mathrm{HNO_3}$ mit $c_0 = 10^{-4}$ mol/l?
++ 4
+- 10
+- 3
+! Starke Säure mit einem Proton: Hochzahl ohne Minus.
+X Kalilauge mit $c_0 = 0{,}1$ mol/l: Welcher pH?
++ 13
+- 1
+- 14
+! pOH 1, also $14-1=13$.
+X Ordne nach steigendem pH, alle $0{,}1$ mol/l.
++ $\mathrm{HCl}$, $\mathrm{CH_3COOH}$, $\mathrm{NaOH}$
+- $\mathrm{CH_3COOH}$, $\mathrm{HCl}$, $\mathrm{NaOH}$
+- $\mathrm{NaOH}$, $\mathrm{CH_3COOH}$, $\mathrm{HCl}$
+! pH 1, etwa 2,9 und 13.
+X Salzsäure mit pH 2 wird mit Wasser auf das Zehnfache verdünnt. Welcher pH?
++ 3
+- 1
+- 12
+! $10^{-2}$ geteilt durch $10$ ist $10^{-3}$ mol/l.
+FIG 1.4 0
+FIG 1.1 1 :: pH und pOH teilen sich zusammen immer 14. Bei Natronlauge mit 0,01 mol/l ist der pOH 2, also bleiben 12 für den pH.
+TPL 1:t1 1:t2 1:t5 1:t7 1:t6 1:h1

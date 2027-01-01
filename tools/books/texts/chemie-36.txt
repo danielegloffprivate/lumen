@@ -1,0 +1,248 @@
+# Substitution, Addition, Kondensation | 🔁
+SUM Die drei wichtigsten Reaktionstypen der organischen Chemie formulieren: tauschen, anlagern, unter Abspaltung verbinden.
+SRC Serlo – Radikalische Substitution | https://de.serlo.org/chemie/160615/radikalische-substitution
+SRC Serlo – Elektrophile Addition | https://de.serlo.org/chemie/160788/elektrophile-addition
+SRC Serlo – Veresterung | https://de.serlo.org/chemie/26753/veresterung
+SRC Serlo – Polymerisation | https://de.serlo.org/chemie/26158/polymerisation
+SRC Wikibooks – Organische Chemie für Schüler, Eigenschaften und Reaktionen von Kohlenwasserstoffen | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Eigenschaften_und_Reaktionen_von_Kohlenwasserstoffen
+SRC Wikibooks – Organische Chemie für Schüler, Ester | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Ester
+SRC Serlo – Polykondensation | https://de.serlo.org/chemie/26371/polykondensation
+LIC CC BY-SA 4.0
+
+== Substitution: ein Atom wird ersetzt
+FROM 1 5
+HOOK Alkane reagieren kaum. Mit Halogenen und Licht aber tauschen sie ihre H-Atome aus.
+GOAL Du formulierst die Substitution eines Alkans mit einem Halogen.
+T Bei einer **Substitution** wird ein Atom in einem Molekül durch ein anderes ersetzt. Aus zwei Edukten entstehen zwei Produkte.
+T Alkane reagieren so mit Halogenen wie $\mathrm{Cl_2}$ und $\mathrm{Br_2}$. Dafür braucht es **Licht** oder Wärme. Ein H-Atom des Alkans wird durch ein Halogen-Atom ersetzt. Das abgelöste H bindet an das zweite Halogen-Atom.
+T Es können auch mehrere H-Atome nacheinander ersetzt werden. Aus Methan entsteht so ein Gemisch aus $\mathrm{CH_3Cl}$, $\mathrm{CH_2Cl_2}$, $\mathrm{CHCl_3}$ und $\mathrm{CCl_4}$.
+K Substitution = Austausch. Zwei Edukte, zwei Produkte.
+K Alkan + Halogen → Halogenalkan + Halogenwasserstoff, mit Licht.
+K Pro ersetztem H braucht es ein Halogen-Molekül.
+E Chlormethan :: $\mathrm{CH_4 + Cl_2 \rightarrow CH_3Cl + HCl}$
+D Substitution :: Reaktion, bei der ein Atom oder eine Gruppe im Molekül ersetzt wird
+D Halogenalkan :: Alkan, in dem H-Atome durch Halogen-Atome ersetzt sind
+D Halogenwasserstoff :: Verbindung aus H und einem Halogen, zum Beispiel $\mathrm{HCl}$ oder $\mathrm{HBr}$
+M Substitution :: \mathrm{R{-}H + X_2 \rightarrow R{-}X + H{-}X} :: $\mathrm{R}$ ist der Kohlenwasserstoffrest, $\mathrm{X}$ ein Halogen-Atom.
+S Tauschen und zählen
+N Bei $\mathrm{CH_4 + Cl_2 \rightarrow CH_3Cl + HCl}$ nimmt ein Cl den Platz eines H ein. Das C-Atom hat vorher und nachher **vier Bindungen**.
+N Ethan und Brom: $\mathrm{C_2H_6 + Br_2 \rightarrow C_2H_5Br + HBr}$. Das Produkt heisst Bromethan.
+Q Was entsteht neben Chlorethan aus Ethan und Chlor?
++ $\mathrm{HCl}$
+- $\mathrm{H_2}$
+- nichts
+! Ein Cl geht ans C, das andere bindet das abgelöste H.
+P# Wie viele $\mathrm{Cl_2}$ braucht es, um in einem $\mathrm{CH_4}$ drei H-Atome zu ersetzen? :: 3 ! $\mathrm{CH_4 + 3\,Cl_2 \rightarrow CHCl_3 + 3\,HCl}$.
+P Welche Gleichung zeigt eine Substitution?
++ $\mathrm{C_3H_8 + Br_2 \rightarrow C_3H_7Br + HBr}$
+- $\mathrm{C_3H_6 + Br_2 \rightarrow C_3H_6Br_2}$
+- $\mathrm{C_3H_8 + 5\,O_2 \rightarrow 3\,CO_2 + 4\,H_2O}$
+! Nur hier wird ein H gegen ein Br getauscht.
+S Der Ort des Austauschs
+N Bei Propan kann das H an einem Ende oder in der Mitte ersetzt werden. Es entstehen zwei **Konstitutionsisomere**: 1-Brompropan und 2-Brompropan.
+N Bei Ethan sind alle H-Atome gleichwertig. Darum gibt es nur ein Chlorethan.
+Q Wie viele verschiedene Produkte $\mathrm{C_4H_9Cl}$ kann unverzweigtes Butan liefern?
++ 2
+- 1
+- 4
+! Cl an C1 oder an C2. C3 und C4 sind von der anderen Seite gezählt dasselbe.
+P Warum bleibt ein Gemisch aus Hexan und Brom im Dunkeln braun?
++ Ohne Licht oder Wärme läuft die Substitution nicht ab
+- Hexan löst Brom nicht
+- Hexan reagiert nur mit Wasser
+! Im Licht verschwindet die Farbe langsam, und $\mathrm{HBr}$ entweicht.
+W Bei der Substitution entstehen zwei Produkte. :: Das Halogenalkan und der Halogenwasserstoff.
+W Die Chlorierung von Methan liefert meist ein Gemisch. :: Auch $\mathrm{CH_3Cl}$ hat noch H-Atome, die ersetzt werden.
+F Bei der Substitution hat das C-Atom am Schluss fünf Bindungen. :: Ein Partner geht, einer kommt. Es bleiben vier.
+F Ein $\mathrm{Cl_2}$-Molekül ersetzt zwei H-Atome desselben Moleküls. :: Nur ein Cl geht an das C. Das andere wird zu $\mathrm{HCl}$.
+C Methan und Chlor reagieren erst mit Wärme oder ___. :: Licht :: Darum bewahrt man solche Gemische im Dunkeln auf.
+Z Was geschieht bei einer Substitution?
++ Ein Atom wird durch ein anderes ersetzt
+- Ein Molekül lagert sich an eine Doppelbindung an
+- Zwei Moleküle verbinden sich und spalten Wasser ab
+! Anlagern an eine Doppelbindung ist eine Addition, verbinden und Wasser abspalten eine Kondensation.
+X Vervollständige: $\mathrm{CH_3Cl + Cl_2 \rightarrow}$ …
++ $\mathrm{CH_2Cl_2 + HCl}$
+- $\mathrm{CH_3Cl_3}$
+- $\mathrm{CCl_4 + H_2}$
+! Ein weiteres H wird durch Cl ersetzt.
+X Welche Stoffe ergeben 2-Chlorpropan und $\mathrm{HCl}$?
++ Propan und $\mathrm{Cl_2}$
+- Propen und $\mathrm{Cl_2}$
+- Propan und $\mathrm{HCl}$
+! Propen würde beide Cl-Atome anlagern.
+X Wie viele H-Atome hat das Produkt, wenn in Ethan zwei H durch Br ersetzt sind?
++ 4
+- 5
+- 2
+! $\mathrm{C_2H_4Br_2}$.
+X Ein H-Atom eines Alkans wird durch Cl ersetzt. Wie viele Produkt-Moleküle entstehen?
++ zwei
+- eines
+- keines
+! Das Halogenalkan und $\mathrm{HCl}$.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+
+== Addition und Polymerisation
+FROM 2 4 5
+HOOK Eine Doppelbindung öffnet sich, und Platz für Neues entsteht. So wird aus Gas ein Plastiksack.
+GOAL Du formulierst Additionen an Alkene und die Polymerisation.
+T Bei einer **Addition** lagert sich ein Molekül an eine Doppelbindung an. Eine der beiden Bindungen öffnet sich, und jedes der zwei C-Atome bindet einen neuen Partner. Aus zwei Molekülen wird **eines**.
+T Anlagern lassen sich Halogene wie $\mathrm{Br_2}$, ausserdem $\mathrm{H_2}$ (mit einem Metall als Katalysator), $\mathrm{H_2O}$ (mit Säure als Katalysator) und $\mathrm{HCl}$.
+T Alkene können sich auch aneinander anlagern. Viele kleine Moleküle, die **Monomere**, verbinden sich zu einer langen Kette, dem **Polymer**. Das heisst **Polymerisation**. Dabei wird nichts abgespalten.
+T Man schreibt das Polymer mit einer Wiederholeinheit in Klammern. Das $n$ steht für eine grosse Zahl, oft viele Tausend.
+K Addition: Doppelbindung weg, ein Produkt.
+K Polymerisation: viele Alkene werden zu einer Kette, ohne Nebenprodukt.
+K Im Polymer gibt es die Doppelbindung des Monomers nicht mehr.
+E Ethanol aus Ethen :: $\mathrm{CH_2{=}CH_2 + H_2O \rightarrow CH_3{-}CH_2{-}OH}$
+D Addition :: Anlagerung eines Moleküls an eine Mehrfachbindung
+D Monomer :: kleines Molekül, aus dem ein Polymer entsteht
+D Polymer :: sehr grosses Molekül aus vielen gleichen Bausteinen
+D Polymerisation :: Verknüpfung vieler Monomere mit Doppelbindung zu einer Kette
+M Addition :: \mathrm{CH_2{=}CH_2 + Br_2 \rightarrow CH_2Br{-}CH_2Br} :: Das Produkt heisst 1,2-Dibromethan.
+M Polyethen :: n\,\mathrm{CH_2{=}CH_2} \rightarrow \mathrm{{-}[CH_2{-}CH_2]}_n\mathrm{{-}} :: Aus Ethen wird Polyethen, kurz PE.
+S Anlagern an die Doppelbindung
+N Ethen und Brom ergeben **1,2-Dibromethan**: An jedem der beiden C-Atome sitzt ein Br. Deshalb verschwindet die braune Farbe des Broms.
+N Mit Wasserstoff wird aus einem Alken ein Alkan: $\mathrm{CH_2{=}CH_2 + H_2 \rightarrow CH_3{-}CH_3}$. So härtet man auch Pflanzenöle.
+Q Was entsteht aus Propen und $\mathrm{Br_2}$?
++ $\mathrm{CH_2Br{-}CHBr{-}CH_3}$
+- $\mathrm{CH_2Br{-}CH_2{-}CH_2Br}$
+- $\mathrm{CH_2{=}CBr{-}CH_3}$ und $\mathrm{HBr}$
+! Die Br-Atome gehen an die zwei C-Atome der Doppelbindung: 1,2-Dibrompropan.
+P Was entsteht aus But-2-en und $\mathrm{H_2}$?
++ Butan
+- But-1-en
+- zwei Moleküle Ethan
+! Die Doppelbindung nimmt zwei H-Atome auf, die Kette bleibt ganz.
+P# Wie viele Produkte entstehen bei einer Addition aus einem Alken-Molekül und einem $\mathrm{Br_2}$-Molekül? :: 1 ! Beide Moleküle werden zu einem.
+S Die Kette wächst
+N Bei der Polymerisation öffnet sich in jedem Ethen-Molekül die Doppelbindung. Jedes C hat dann eine freie Stelle und bindet das **nächste Molekül**.
+N Aus Chlorethen $\mathrm{CH_2{=}CHCl}$ (Vinylchlorid) entsteht PVC: $n\,\mathrm{CH_2{=}CHCl} \rightarrow \mathrm{{-}[CH_2{-}CHCl]}_n\mathrm{{-}}$. In jeder Einheit sitzt ein Cl.
+Q Welches Monomer gehört zu Polypropen $\mathrm{{-}[CH_2{-}CH(CH_3)]}_n\mathrm{{-}}$?
++ $\mathrm{CH_2{=}CH{-}CH_3}$
+- $\mathrm{CH_3{-}CH_2{-}CH_3}$
+- $\mathrm{CH_2{=}CH_2}$
+! Nimm eine Einheit aus der Klammer und setze zwischen die beiden C der Kette wieder eine Doppelbindung.
+P Warum kann Ethan nicht polymerisieren?
++ Es hat keine Doppelbindung, die sich öffnen kann
+- Es ist bei Zimmertemperatur ein Gas
+- Es hat zu viele C-Atome
+! Ethen ist auch ein Gas, polymerisiert aber.
+W Bei einer Addition wird nichts abgespalten. :: Alle Atome sind im einen Produkt enthalten.
+W PVC enthält Chlor. :: Jede Wiederholeinheit $\mathrm{C_2H_3Cl}$ bringt ein Cl-Atom mit.
+F Polyethen hat in der Kette lauter Doppelbindungen. :: Jede Doppelbindung des Ethens hat sich geöffnet.
+F Alkane reagieren mit Brom durch Addition. :: Ohne Mehrfachbindung geht nur die Substitution.
+C Die kleinen Moleküle, aus denen ein Polymer entsteht, heissen ___. :: Monomere :: «Mono» heisst eins.
+O Ordne die Polymerisation :: Die Doppelbindung eines Monomers öffnet sich :: Ein zweites Monomer lagert sich an :: Die Kette wird immer länger :: Ein langes Polymer ist entstanden
+Z Woran erkennst du eine Addition?
++ Aus zwei Molekülen wird eines
+- Ein H-Atom wird ersetzt
+- Es entsteht Wasser
+! Die Doppelbindung nimmt den Partner vollständig auf.
+X $\mathrm{CH_2{=}CH_2 + HCl \rightarrow}$ …
++ $\mathrm{CH_3{-}CH_2Cl}$
+- $\mathrm{CH_2{=}CHCl + H_2}$
+- $\mathrm{CH_2Cl{-}CH_2Cl}$
+! H geht an das eine, Cl an das andere C-Atom.
+X Mit welchem Stoff wird Ethen zu Ethanol?
++ $\mathrm{H_2O}$
+- $\mathrm{O_2}$
+- $\mathrm{H_2}$
+! H und OH lagern sich an die zwei C-Atome an.
+X Welche Wiederholeinheit hat das Polymer aus $\mathrm{CF_2{=}CF_2}$ (Teflon)?
++ $\mathrm{{-}CF_2{-}CF_2{-}}$
+- $\mathrm{{-}CF{=}CF{-}}$
+- $\mathrm{{-}CF_2{=}CF_2{-}}$
+! Die Doppelbindung ist weg, kein Atom geht verloren.
+X Ein Alken hat zwei Doppelbindungen. Wie viele $\mathrm{Br_2}$ kann ein Molekül anlagern?
++ 2
+- 1
+- 4
+! Ein $\mathrm{Br_2}$ pro Doppelbindung.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.4 1
+
+== Kondensation: die Veresterung
+FROM 3 6 7
+HOOK Essigsäure riecht stechend, der Ester daraus nach Leim oder Früchten.
+GOAL Du formulierst die Bildung eines Esters aus Säure und Alkohol.
+T Bei einer **Kondensation** verbinden sich zwei Moleküle, und dabei wird ein kleines Molekül abgespalten, meist Wasser.
+T Aus einer Carbonsäure und einem Alkohol entsteht so ein **Ester**. Die Säure gibt das OH der Carboxygruppe ab, der Alkohol das H seiner OH-Gruppe. Zusammen sind das $\mathrm{H_2O}$.
+T Die Veresterung ist eine **Gleichgewichtsreaktion**. Sie bleibt stehen, bevor alles umgesetzt ist. Etwas Schwefelsäure dient als Katalysator. Sie beschleunigt die Reaktion, verschiebt das Gleichgewicht als Katalysator aber nicht.
+T Die Rückreaktion heisst **Hydrolyse**: Wasser spaltet den Ester wieder in Säure und Alkohol.
+K Säure + Alkohol $\rightleftharpoons$ Ester + Wasser.
+K Kondensation: Verknüpfung unter Abspaltung eines kleinen Moleküls.
+K Hydrolyse ist die Umkehrung.
+E Lösungsmittel im Leim :: $\mathrm{CH_3{-}COOH + C_2H_5{-}OH \rightleftharpoons CH_3{-}COO{-}C_2H_5 + H_2O}$
+D Kondensation :: Verknüpfung zweier Moleküle unter Abspaltung eines kleinen Moleküls wie Wasser
+D Veresterung :: Kondensation einer Säure mit einem Alkohol zu einem Ester
+D Hydrolyse :: Spaltung einer Verbindung durch Wasser, Umkehrung der Kondensation
+D Polykondensation :: viele Kondensationen hintereinander; es entsteht ein Polymer und viel Wasser
+M Veresterung :: \mathrm{R{-}COOH + HO{-}R' \rightleftharpoons R{-}COO{-}R' + H_2O} :: $\mathrm{R}$ stammt von der Säure, $\mathrm{R'}$ vom Alkohol.
+B Einen Ester bilden :: Formuliere die Reaktion von Methansäure mit Propan-1-ol. :: $\mathrm{HCOO{-}C_3H_7}$, Methansäurepropylester
+B> Formeln aufschreiben, die OH-Gruppen zueinander. :: \mathrm{H{-}COOH \quad HO{-}C_3H_7}
+B> Das OH der Säure und das H des Alkohols abspalten. :: \mathrm{OH + H \rightarrow H_2O}
+B> Die Reste über das O verbinden. :: \mathrm{H{-}COO{-}C_3H_7}
+B> Ganze Gleichung. :: \mathrm{HCOOH + C_3H_7OH \rightleftharpoons HCOOC_3H_7 + H_2O}
+S Ein Wasser wird frei
+N Schreibe die Säure links und den Alkohol mit dem OH nach links gedreht daneben. Dann siehst du, was wegfällt: **OH und H**.
+N Mischst du je 1 mol Essigsäure und Ethanol, erhältst du im Gleichgewicht rund $\tfrac{2}{3}$ mol Ester. Nimmst du mehr Alkohol oder entfernst du Wasser, steigt die Ausbeute. Das sagt das Prinzip von Le Châtelier.
+Q Was entsteht aus Propansäure und Methanol?
++ $\mathrm{C_2H_5{-}COO{-}CH_3}$ und $\mathrm{H_2O}$
+- $\mathrm{CH_3{-}COO{-}C_3H_7}$ und $\mathrm{H_2O}$
+- $\mathrm{C_2H_5{-}COO{-}CH_3}$ und $\mathrm{H_2}$
+! Der Säureteil behält drei C-Atome, am O hängt Methyl.
+P Wie bekommst du mehr Ester?
++ Wasser aus dem Gemisch entfernen
+- Wasser zum Gemisch geben
+- mehr Katalysator zugeben
+! Das Gleichgewicht weicht auf die Seite des fehlenden Wassers aus. Ein Katalysator ändert nur das Tempo.
+S Viele Ester hintereinander
+N Hat die Säure zwei Carboxygruppen und der Alkohol zwei OH-Gruppen, geht es an beiden Enden weiter. Aus Terephthalsäure und Ethan-1,2-diol entsteht so **PET**, ein Polyester.
+N Das ist eine **Polykondensation**. Anders als bei der Polymerisation wird bei jeder Verknüpfung ein Wasser frei.
+Q Was unterscheidet Polykondensation und Polymerisation?
++ Bei der Polykondensation wird ein kleines Molekül frei
+- Bei der Polykondensation braucht es Doppelbindungen
+- Bei der Polymerisation entstehen nur kurze Ketten
+! Bei der Polymerisation entsteht kein Nebenprodukt, dort braucht es C=C-Bindungen.
+P Warum ergeben Ethansäure und Ethanol keinen Polyester?
++ Sie haben nur je eine Gruppe, die reagieren kann
+- Sie bilden gar keine Estergruppe
+- Sie haben zu wenige H-Atome
+! Nach einer Veresterung ist Schluss. Für eine Kette braucht jedes Molekül zwei reaktive Gruppen.
+W Bei der Veresterung wird pro Estergruppe ein Wasser frei. :: OH von der Säure, H vom Alkohol.
+W Die Hydrolyse eines Esters liefert Säure und Alkohol. :: Es ist die Rückreaktion der Veresterung.
+F Die Veresterung läuft vollständig ab. :: Es stellt sich ein Gleichgewicht ein.
+F Der Katalysator erhöht die Menge Ester im Gleichgewicht. :: Er bringt das Gleichgewicht nur schneller zustande.
+C Eine Verknüpfung, bei der Wasser abgespalten wird, heisst ___. :: Kondensation :: Auch beim Beschlagen einer Scheibe braucht man das Wort, hier ist es eine Reaktion.
+Z Woraus entsteht ein Ester?
++ Carbonsäure und Alkohol
+- Carbonsäure und Alkan
+- zwei Alkoholen
+! Aus zwei Alkoholen entstünde ein Ether.
+X Aus welchen Stoffen entsteht $\mathrm{CH_3{-}COO{-}C_4H_9}$?
++ Ethansäure und Butanol
+- Butansäure und Ethanol
+- Methansäure und Pentanol
+! Der Teil mit C=O stammt von der Säure: zwei C.
+X Welche Gleichung zeigt eine Kondensation?
++ $\mathrm{HCOOH + CH_3OH \rightleftharpoons HCOOCH_3 + H_2O}$
+- $\mathrm{C_2H_4 + H_2O \rightarrow C_2H_5OH}$
+- $\mathrm{CH_4 + Cl_2 \rightarrow CH_3Cl + HCl}$
+! Ethen mit Wasser ist eine Addition, Methan mit Chlor eine Substitution.
+X Ordne zu: Ethen wird zu Polyethen.
++ Polymerisation
+- Polykondensation
+- Substitution
+! Viele Additionen hintereinander, ohne Wasser.
+X Was entsteht bei der Hydrolyse von Methansäureethylester?
++ Methansäure und Ethanol
+- Ethansäure und Methanol
+- Methanol und Ethanol
+! Der erste Teil des Namens ist die Säure, -ethyl stammt vom Ethanol.
+FIG 3.0 intro
+FIG 3.2 0
+FIG 3.4 1 :: Ein Glied der PET-Kette, gelb die Bindungen der Estergruppen. An beiden Enden geht es im selben Muster weiter. :: Ethylenglycol => Ethandiol

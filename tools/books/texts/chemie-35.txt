@@ -1,0 +1,188 @@
+# IUPAC-Namen | 📛
+SUM Aus der Formel den Namen ablesen und aus dem Namen die Formel zeichnen.
+SRC Serlo – IUPAC-Nomenklatur | https://de.serlo.org/chemie/158568/iupac-nomenklatur
+SRC Serlo – Prioritätenliste der funktionellen Gruppen | https://de.serlo.org/chemie/154628/prioritaetenliste-der-funktionellen-gruppen
+SRC Serlo – Nomenklatur funktioneller Gruppen | https://de.serlo.org/chemie/160297/nomenklatur-funktioneller-gruppen
+SRC Wikibooks – Organische Chemie für Schüler, Alkohole | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Alkohole
+SRC Wikibooks – Organische Chemie für Schüler, Ester | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Ester
+SRC Wikibooks – Organische Chemie für Schüler, Carbonsäuren | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Carbonsäuren
+LIC CC BY-SA 4.0
+
+== Kette, Nummer, Seitenkette
+FROM 1
+HOOK Ein IUPAC-Name ist eine Bauanleitung. Jeder Teil zeigt auf eine Stelle im Molekül.
+GOAL Du benennst verzweigte Alkane sowie Alkene und Alkine nach IUPAC.
+T Die **IUPAC-Regeln** geben jedem Molekül einen eindeutigen Namen. Der Name hat drei Teile: Nummern, Seitenketten und Stamm.
+T Zuerst suchst du die **längste Kette**. Sie gibt den Stamm, zum Beispiel Hexan. Achtung, sie muss nicht gerade gezeichnet sein.
+T Dann nummerierst du die Kette von dem Ende her, das die **kleineren Nummern** ergibt. Eine Doppel- oder Dreifachbindung hat dabei Vorrang vor Seitenketten.
+T Seitenketten heissen wie das Alkan mit der Endung **-yl**: Methyl $\mathrm{{-}CH_3}$, Ethyl $\mathrm{{-}C_2H_5}$. Mehrere gleiche bekommen di-, tri- oder tetra-. Verschiedene ordnest du nach dem Alphabet.
+K Längste Kette = Stamm.
+K So nummerieren, dass die Zahlen möglichst klein sind.
+K Jede Seitenkette bekommt eine Nummer, gleiche werden mit di-, tri- gezählt.
+E 2,2-Dimethylbutan :: Butan-Kette, am zweiten C hängen zwei Methylgruppen: $\mathrm{(CH_3)_3C{-}CH_2{-}CH_3}$
+D IUPAC-Name :: international festgelegter, eindeutiger Name eines Stoffes
+D Stamm :: Teil des Namens, der die längste Kette angibt
+D Seitenkette :: Kohlenwasserstoffrest, der an der Hauptkette hängt
+D Methylgruppe :: die Gruppe $\mathrm{{-}CH_3}$ als Seitenkette
+B Einen Namen finden :: Benenne $\mathrm{CH_3{-}CH(CH_3){-}CH_2{-}CH(CH_3){-}CH_2{-}CH_3}$. :: 2,4-Dimethylhexan
+B> Längste Kette zählen. :: 6\ \mathrm{C} \Rightarrow \text{Hexan}
+B> Seitenketten bestimmen. :: 2 \times \mathrm{CH_3} \Rightarrow \text{Dimethyl}
+B> Von links nummerieren. :: 2 \text{ und } 4
+B> Von rechts nummerieren und vergleichen: links ist kleiner. :: 3 \text{ und } 5
+B> Zusammensetzen. :: \text{2,4-Dimethylhexan}
+S Verzweigte Alkane
+N $\mathrm{CH_3{-}CH(CH_3){-}CH_3}$: Die längste Kette hat drei C-Atome, also Propan. Am zweiten C hängt ein $\mathrm{CH_3}$. Der Name ist **2-Methylpropan**.
+N Zwischen Zahlen steht ein Komma, zwischen Zahl und Wort ein Bindestrich. Zwei Gruppen am selben C brauchen **zwei Nummern**: 2,2-Dimethylbutan.
+Q Wie heisst $\mathrm{CH_3{-}CH_2{-}CH(CH_3){-}CH_3}$?
++ 2-Methylbutan
+- 3-Methylbutan
+- 2-Methylpentan
+! Von rechts gezählt sitzt die Methylgruppe an C2. Das ist kleiner als 3.
+P Jemand nennt einen Stoff «2-Ethylpropan». Was ist falsch?
++ Die längste Kette hat vier C-Atome
+- Ethyl schreibt man am Schluss
+- Die Nummer müsste 1 sein
+! Zählst du durch die Ethylgruppe, sind es vier C: Es ist 2-Methylbutan.
+P# Wie viele C-Atome hat 2,3-Dimethylpentan insgesamt? :: 7 ! Fünf in der Kette und zwei Methylgruppen.
+S Alkene und Alkine
+N Die Nummer vor der Endung sagt, wo die Mehrfachbindung **beginnt**. Pent-2-en hat die Doppelbindung zwischen C2 und C3: $\mathrm{CH_3{-}CH{=}CH{-}CH_2{-}CH_3}$.
+N Zähle von der Seite, die näher an der Mehrfachbindung liegt. But-1-in ist $\mathrm{CH{\equiv}C{-}CH_2{-}CH_3}$.
+Q Wie heisst $\mathrm{CH_3{-}CH_2{-}CH{=}CH_2}$?
++ But-1-en
+- But-3-en
+- But-2-en
+! Von rechts gezählt beginnt die Doppelbindung bei C1.
+P Wie heisst $\mathrm{CH_3{-}C{\equiv}C{-}CH_3}$?
++ But-2-in
+- But-2-en
+- But-1-in
+! Dreifachbindung zwischen C2 und C3, Endung -in.
+W In 3-Ethylhexan hat die Hauptkette sechs C-Atome. :: Hexan ist der Stamm. Insgesamt sind es acht C.
+W 2-Methylbut-1-en hat eine Doppelbindung und einen Zweig. :: But-1-en ist der Stamm, Methyl die Seitenkette.
+F Die längste Kette ist immer die waagrecht gezeichnete. :: Sie kann auch um die Ecke gehen.
+F Man nummeriert immer von links. :: Man nimmt die Seite mit den kleineren Nummern.
+C Eine Seitenkette $\mathrm{{-}CH_3}$ heisst ___. :: Methyl :: Vom Alkan mit einem C, Endung -yl.
+O Ordne die Schritte beim Benennen :: längste Kette suchen :: Kette nummerieren :: Seitenketten benennen :: alles alphabetisch zusammensetzen
+Z Woher kommt der Stamm des Namens?
++ von der längsten Kohlenstoffkette
+- von der Anzahl aller C-Atome
+- von der grössten Seitenkette
+! C-Atome in Seitenketten zählen nicht zum Stamm.
+X Wie heisst $\mathrm{(CH_3)_2CH{-}CH(CH_3)_2}$?
++ 2,3-Dimethylbutan
+- 2-Dimethylbutan
+- Hexan
+! Vier C in der Kette, je eine Methylgruppe an C2 und C3.
+X Welche Formel gehört zu 3-Methylpentan?
++ $\mathrm{CH_3{-}CH_2{-}CH(CH_3){-}CH_2{-}CH_3}$
+- $\mathrm{CH_3{-}CH(CH_3){-}CH_2{-}CH_2{-}CH_3}$
+- $\mathrm{CH_3{-}CH_2{-}CH(CH_3){-}CH_3}$
+! Fünf C in der Kette, die Methylgruppe in der Mitte.
+X Welcher Name ist richtig gebildet?
++ 3-Ethyl-2-methylhexan
+- 2-Methyl-3-ethylhexan
+- 3-Ethyl-2-Methylhexan
+! Ethyl kommt im Alphabet vor Methyl. Im Wort schreibt man klein weiter.
+X Wie heisst das Molekül, wenn eine Hexan-Kette an C4 und C5 je ein $\mathrm{CH_3}$ trägt?
++ 2,3-Dimethylhexan
+- 4,5-Dimethylhexan
+- 2,3-Methylhexan
+! Von der anderen Seite gezählt sind es 2 und 3. Zwei Gruppen brauchen «di».
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.3 1
+
+== Funktionelle Gruppen im Namen
+FROM 2 3 4 5 6
+HOOK Die Endung verrät die Stoffklasse: -ol, -säure, -amin.
+GOAL Du benennst einfache Alkohole, Carbonsäuren, Ester, Amine und Aminosäuren und zeichnest sie aus dem Namen.
+T Die funktionelle Gruppe steht meist als **Endung** im Namen. Alkohole enden auf **-ol**, Carbonsäuren auf **-säure**, Amine auf **-amin**. Der Stamm ist das Alkan mit gleich vielen C-Atomen. Man nummeriert so, dass die Gruppe eine möglichst kleine Nummer bekommt.
+T Bei Carbonsäuren zählt das C der Carboxygruppe zur Kette und hat immer die Nummer 1. Ethansäure ist $\mathrm{CH_3{-}COOH}$.
+T Ein **Ester** wird nach Säure und Alkohol benannt: Ethansäuremethylester oder Methylethanoat ist $\mathrm{CH_3{-}COO{-}CH_3}$. Ethan-säure ist der Säureteil, Methyl der Rest des Alkohols.
+T Hat ein Molekül mehrere Gruppen, wird nur die ranghöchste zur Endung. Die Reihenfolge ist Carbonsäure, dann Alkohol, dann Amin. Die anderen stehen als Vorsilbe davor: **Hydroxy-** für OH, **Amino-** für $\mathrm{NH_2}$.
+K -ol: Alkohol. -säure: Carbonsäure. -amin: Amin. -säure…ylester oder -oat: Ester.
+K Das C der Carboxygruppe zählt mit.
+K Aminosäuren enden auf -säure und beginnen mit Amino-.
+E Alanin :: 2-Aminopropansäure: $\mathrm{CH_3{-}CH(NH_2){-}COOH}$
+D Alkanol :: Alkohol, der sich von einem Alkan ableitet; Endung -ol
+D Alkansäure :: Carbonsäure, die sich von einem Alkan ableitet; Endung -säure
+D Trivialname :: überlieferter Name ohne Systematik, zum Beispiel Essigsäure
+D Priorität :: Rangfolge der funktionellen Gruppen, die entscheidet, welche zur Endung wird
+B Vom Namen zur Formel :: Zeichne Butan-2-ol. :: $\mathrm{CH_3{-}CH(OH){-}CH_2{-}CH_3}$
+B> Der Stamm Butan gibt vier C in einer Kette. :: \mathrm{C{-}C{-}C{-}C}
+B> «2-ol» heisst OH am zweiten C. :: \mathrm{C{-}C(OH){-}C{-}C}
+B> Mit H auffüllen, bis jedes C vier Bindungen hat. :: \mathrm{CH_3{-}CH(OH){-}CH_2{-}CH_3}
+B> Für die Lewisformel: jedes O bekommt zwei freie Elektronenpaare. :: 2 \text{ freie Paare am O}
+S Alkohole und Säuren
+N Propan-1-ol hat die OH-Gruppe am Ende, Propan-2-ol in der Mitte. Bei Methanol und Ethanol braucht es **keine Nummer**, weil es nur eine Möglichkeit gibt.
+N Für die Lewisformel zeichnest du alle Bindungen und die freien Elektronenpaare: **zwei an jedem O**, eines an jedem N, keines an C und H.
+Q Wie heisst $\mathrm{CH_3{-}CH_2{-}CH_2{-}COOH}$?
++ Butansäure
+- Propansäure
+- Butan-1-ol
+! Mit dem C der Carboxygruppe sind es vier C-Atome.
+P Welche Formel gehört zu Pentan-3-ol?
++ $\mathrm{CH_3{-}CH_2{-}CH(OH){-}CH_2{-}CH_3}$
+- $\mathrm{CH_3{-}CH(OH){-}CH_2{-}CH_2{-}CH_3}$
+- $\mathrm{CH_3{-}CH_2{-}CH_2{-}OH}$
+! Fünf C, OH am mittleren.
+P# Wie viele freie Elektronenpaare zeichnest du in der Lewisformel von Ethansäure? :: 4 ! Zwei O-Atome mit je zwei freien Paaren.
+S Ester
+N Suche das C mit dem doppelt gebundenen O. Es gehört zum Säureteil. In $\mathrm{CH_3{-}CH_2{-}COO{-}CH_3}$ hat dieser Teil drei C: **Propansäure**. Am einfach gebundenen O hängt Methyl. Name: Propansäuremethylester oder Methylpropanoat.
+Q Wie heisst $\mathrm{CH_3{-}COO{-}CH_2{-}CH_3}$?
++ Ethansäureethylester
+- Ethansäuremethylester
+- Propansäuremethylester
+! Säureteil mit zwei C, am O ein Ethylrest. Ein anderer Name ist Ethylethanoat.
+P Aus welchem Alkohol stammt der Rest in Methansäurepropylester?
++ Propanol
+- Methanol
+- Propansäure
+! Der Teil mit -yl kommt vom Alkohol.
+S Amine und Aminosäuren
+N $\mathrm{CH_3{-}NH_2}$ heisst Methanamin oder Methylamin. In Aminosäuren ist die Säure ranghöher. Glycin $\mathrm{H_2N{-}CH_2{-}COOH}$ heisst darum **2-Aminoethansäure**: C1 ist das C der Carboxygruppe.
+Q Wie heisst $\mathrm{CH_3{-}CH_2{-}CH(NH_2){-}COOH}$?
++ 2-Aminobutansäure
+- 3-Aminobutansäure
+- 2-Aminopropansäure
+! Vier C mit dem Carboxy-C. Gezählt wird von der Carboxygruppe aus.
+P Welche Formel gehört zu 2-Hydroxypropansäure (Milchsäure)?
++ $\mathrm{CH_3{-}CH(OH){-}COOH}$
+- $\mathrm{HO{-}CH_2{-}CH_2{-}COOH}$
+- $\mathrm{CH_3{-}COO{-}CH_2{-}OH}$
+! OH am zweiten C, neben der Carboxygruppe.
+W Ameisensäure $\mathrm{HCOOH}$ heisst systematisch Methansäure. :: Sie hat nur ein C-Atom.
+W Ein Ester-Name nennt zwei Teile. :: Einer kommt von der Säure, einer vom Alkohol.
+F Propansäure hat drei C-Atome und dazu das C der Carboxygruppe. :: Das Carboxy-C ist schon eines der drei.
+F 1-Aminoethansäure ist der richtige Name von Glycin. :: C1 ist das Carboxy-C. Die Aminogruppe sitzt an C2.
+C Der systematische Name der Essigsäure ist ___. :: Ethansäure :: Sie hat zwei C-Atome.
+O Ordne nach Rang im Namen, die höchste Gruppe zuerst :: Carbonsäure :: Alkohol :: Amin :: Alkan
+Z Welche Endung haben Alkohole?
++ -ol
+- -an
+- -amin
+! Zum Beispiel Ethanol.
+X Wie heisst $\mathrm{CH_3{-}CH_2{-}OH}$?
++ Ethanol
+- Methanol
+- Ethansäure
+! Zwei C-Atome und eine OH-Gruppe.
+X Welche Formel gehört zu Propanamin mit der Aminogruppe an C1?
++ $\mathrm{CH_3{-}CH_2{-}CH_2{-}NH_2}$
+- $\mathrm{CH_3{-}CH(NH_2){-}CH_3}$
+- $\mathrm{CH_3{-}CH_2{-}NH_2}$
+! Drei C in der Kette, $\mathrm{NH_2}$ am Ende.
+X Wie heisst $\mathrm{H{-}COO{-}CH_3}$?
++ Methansäuremethylester
+- Ethansäuremethylester
+- Ethansäure
+! Der Säureteil hat nur ein C, der Alkoholrest ist Methyl.
+X Ein Molekül hat eine OH- und eine COOH-Gruppe. Wie wird es benannt?
++ Endung -säure, Vorsilbe Hydroxy-
+- Endung -ol, Vorsilbe Carboxy-
+- Endung -säure und Endung -ol
+! Die Carbonsäure hat die höhere Priorität.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.3 1
+FIG 2.4 2 :: Die ranghöchste Gruppe wird Endung, bei Glycin also die Säure. Die Aminogruppe wird Vorsilbe. :: Alken => Amin; Alkin => Alken, Alkin

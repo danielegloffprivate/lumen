@@ -1,0 +1,167 @@
+# Was beim Verbrennen entsteht: PVC und PET | 🔥
+SUM Aus der Formel eines Stoffs liest du ab, welche Gase beim Verbrennen entstehen und wie gut die Umwelt das verträgt.
+SRC Wikibooks – Organische Chemie für Schüler, Kunststoffe | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Kunststoffe
+SRC Serlo – Eigenschaften von Kunststoffen | https://de.serlo.org/chemie/32048/eigenschaften-von-kunststoffen
+SRC Serlo – Alkine | https://de.serlo.org/chemie/159967/alkine
+SRC Serlo – Oxidation | https://de.serlo.org/chemie/154812/oxidation
+LIC CC BY-SA 4.0
+
+== Die Formel verrät das Abgas
+FROM 1
+HOOK Atome verschwinden nicht. Was im Plastik steckt, kommt aus dem Kamin oder bleibt in der Asche.
+GOAL Du beurteilst anhand der Formel, welche Stoffe beim Verbrennen entstehen.
+T Beim Verbrennen bleiben alle Atome erhalten. Schau also, welche **Elemente** in der Formel stehen. Jedes Element hat sein typisches Verbrennungsprodukt.
+T C wird zu $\mathrm{CO_2}$, H zu $\mathrm{H_2O}$. Aus S entsteht $\mathrm{SO_2}$, aus Cl entsteht **$\mathrm{HCl}$**, und gebundener N kann $\mathrm{NO_x}$ bilden. Schwermetalle bleiben meist in Asche und Staub. Nur Quecksilber verdampft.
+T Nur C, H und O: Bei **vollständiger** Verbrennung gibt es keine giftigen Gase. Das $\mathrm{CO_2}$ bleibt aber ein Treibhausgas, wenn der Stoff aus Erdöl stammt. Bei zu wenig Sauerstoff entstehen zudem CO und Russ.
+T Mit Cl im Molekül entsteht ätzendes $\mathrm{HCl}$-Gas, mit Wasser also Salzsäure. Bei schlechter Verbrennung können auch sehr giftige **Dioxine** entstehen.
+K Formel lesen: Welche Elemente ausser C, H und O stecken drin?
+K Cl gibt $\mathrm{HCl}$, S gibt $\mathrm{SO_2}$, N kann $\mathrm{NO_x}$ geben.
+K Nur C, H, O: vollständig verbrannt bleiben $\mathrm{CO_2}$ und $\mathrm{H_2O}$.
+E Vergleich :: PE $\mathrm{(C_2H_4)}_n$ gibt $\mathrm{CO_2}$ und $\mathrm{H_2O}$. PVC $\mathrm{(C_2H_3Cl)}_n$ gibt zusätzlich $\mathrm{HCl}$.
+D Chlorwasserstoff :: ätzendes Gas $\mathrm{HCl}$; mit Wasser entsteht Salzsäure
+D Dioxine :: sehr giftige, langlebige Chlorverbindungen, die bei schlechter Verbrennung von Stoffen mit Cl entstehen können
+D vollständige Verbrennung :: Verbrennung mit genug Sauerstoff; aus C wird nur $\mathrm{CO_2}$
+D PVC :: Polyvinylchlorid, Kunststoff mit der Einheit $\mathrm{C_2H_3Cl}$, zum Beispiel für Rohre und Kabel
+D PET :: Polyethylenterephthalat, ein Polyester mit der Einheit $\mathrm{C_{10}H_8O_4}$, zum Beispiel für Flaschen
+S Elemente suchen
+N Achte auf die **Symbole**, nicht auf die Grösse des Moleküls. $\mathrm{C_{57}H_{110}O_6}$ sieht schlimm aus, ist aber ein Fett: nur C, H und O. $\mathrm{H_2S}$ ist klein und gibt giftiges $\mathrm{SO_2}$.
+Q Welches Gas entsteht beim Verbrennen von PVC, aber nicht bei PET?
++ $\mathrm{HCl}$
+- $\mathrm{CO_2}$
+- $\mathrm{H_2O}$
+! Nur PVC enthält Chlor.
+P Welcher Stoff gibt bei vollständiger Verbrennung nur $\mathrm{CO_2}$ und $\mathrm{H_2O}$?
++ Polypropen $\mathrm{(C_3H_6)}_n$
+- Polyacrylnitril $\mathrm{(C_3H_3N)}_n$
+- Teflon $\mathrm{(C_2F_4)}_n$
+! Polypropen enthält nur C und H. Die anderen enthalten N oder F.
+P Gummi ist mit Schwefel vernetzt. Womit rechnest du beim Verbrennen?
++ mit $\mathrm{SO_2}$
+- mit $\mathrm{HCl}$
+- mit $\mathrm{O_3}$
+! Der Schwefel wird oxidiert. Das Gas trägt zu saurem Regen bei.
+S Ofen oder offenes Feuer?
+N In einer Verbrennungsanlage brennt der Abfall bei mindestens 850 °C mit viel Luft. Danach wird das Rauchgas gereinigt: Kalk bindet $\mathrm{HCl}$ und $\mathrm{SO_2}$, Filter halten **Staub und Dioxine** zurück. Mit der Wärme heizt man Häuser.
+N Im Gartenfeuer fehlen Hitze, Sauerstoff und Filter. Darum ist Abfall verbrennen dort verboten, auch bei Stoffen ohne Chlor.
+Q Warum ist PVC im Gartenfeuer besonders schlimm?
++ HCl und Dioxine gelangen ungefiltert in die Luft
+- PVC enthält als einziger Kunststoff Kohlenstoff
+- PVC gibt beim Verbrennen kein Wasser ab
+! Kohlenstoff enthalten fast alle Kunststoffe.
+P Womit bindet die Anlage das $\mathrm{HCl}$ im Rauchgas?
++ mit einer Base wie $\mathrm{Ca(OH)_2}$
+- mit einer Säure wie $\mathrm{H_2SO_4}$
+- mit mehr Luft
+! Neutralisation: $\mathrm{2\,HCl + Ca(OH)_2 \rightarrow CaCl_2 + 2\,H_2O}$.
+P PET enthält kein Chlor. Ist es darum ganz umweltfreundlich zu verbrennen?
++ Nein, es entsteht $\mathrm{CO_2}$ aus Erdöl
+- Nein, es entsteht $\mathrm{HCl}$
+- Ja, es entsteht nur Wasser
+! Besser ist es, PET zu sammeln und neu zu verwenden.
+W Aus der Formel lässt sich abschätzen, welche Abgase entstehen. :: Die Atome bleiben erhalten.
+W Auch PET kann beim Verbrennen giftiges CO bilden. :: Wenn zu wenig Sauerstoff da ist.
+F Stoffe aus C, H und O geben beim Verbrennen $\mathrm{HCl}$. :: Dafür müsste Cl in der Formel stehen.
+F Je grösser das Molekül, desto giftiger das Abgas. :: Es kommt auf die Elemente und auf die Verbrennung an.
+C Beim Verbrennen von PVC entsteht das ätzende Gas ___. :: HCl | Chlorwasserstoff :: Mit Wasser wird daraus Salzsäure.
+Z Welches Element macht PVC beim Verbrennen problematisch?
++ Chlor
+- Kohlenstoff
+- Wasserstoff
+! Es wird zu $\mathrm{HCl}$ und kann Dioxine bilden.
+X Welche Abgase erwartest du bei Wolle, einem Protein mit C, H, O, N und S?
++ $\mathrm{CO_2}$, $\mathrm{H_2O}$, $\mathrm{SO_2}$ und $\mathrm{NO_x}$
+- nur $\mathrm{CO_2}$ und $\mathrm{H_2O}$
+- $\mathrm{CO_2}$, $\mathrm{H_2O}$ und $\mathrm{HCl}$
+! S gibt $\mathrm{SO_2}$, N kann $\mathrm{NO_x}$ bilden. Chlor ist nicht dabei.
+X Warum verbrennt man Abfall bei über 850 °C?
++ damit Dioxine zerstört werden
+- damit kein $\mathrm{CO_2}$ entsteht
+- damit Chlor verschwindet
+! Atome verschwinden nie, und $\mathrm{CO_2}$ entsteht immer aus C.
+X Zwei Folien: $\mathrm{(C_2H_4)}_n$ und $\mathrm{(C_2H_2Cl_2)}_n$. Welche verbrennt sauberer?
++ $\mathrm{(C_2H_4)}_n$, sie enthält kein Cl
+- $\mathrm{(C_2H_2Cl_2)}_n$, sie enthält weniger H
+- beide gleich, beide haben zwei C
+! $\mathrm{(C_2H_2Cl_2)}_n$ gibt viel $\mathrm{HCl}$.
+X Holz ist zu einem grossen Teil Cellulose. Warum gilt sein $\mathrm{CO_2}$ als weniger schlimm?
++ Der Baum hat es beim Wachsen aufgenommen
+- Es ist ein anderes $\mathrm{CO_2}$ als aus Erdöl
+- Aus Holz entsteht kein $\mathrm{CO_2}$
+! Das Molekül ist gleich. Bei Erdöl kommt aber $\mathrm{CO_2}$ dazu, das seit Jahrmillionen nicht mehr in der Luft war.
+FIG 1.0 intro
+FIG 1.2 1
+
+== Gleichung und Menge
+FROM 1
+HOOK Aus einem Kilogramm PVC wird mehr als ein halbes Kilogramm Chlorwasserstoff-Gas.
+GOAL Du stellst die Verbrennungsgleichungen von PVC und PET auf und berechnest die Mengen der Abgase.
+T Rechne bei Kunststoffen mit **einer Wiederholeinheit**. Für PVC ist das $\mathrm{C_2H_3Cl}$, für PET $\mathrm{C_{10}H_8O_4}$.
+T So gleichst du aus: zuerst C, dann Cl, dann das übrige H, zuletzt O. Bei PVC nimmt jedes Cl ein H mit. Für Wasser bleiben pro Einheit nur zwei H.
+T Mit der Gleichung und den molaren Massen berechnest du die Masse jedes Abgases, wie du es vom Rechnen mit Mol kennst.
+K PVC: pro Einheit 2 $\mathrm{CO_2}$, 1 $\mathrm{H_2O}$, 1 $\mathrm{HCl}$.
+K PET: pro Einheit 10 $\mathrm{CO_2}$, 4 $\mathrm{H_2O}$.
+K Die Abgase sind zusammen schwerer als der Kunststoff, denn Sauerstoff kommt dazu.
+E Chlor im PVC :: Cl macht $35{,}5 : 62{,}5 = 56{,}8\,\%$ der Masse aus.
+D Wiederholeinheit :: kleinster Abschnitt, der sich in der Kette des Kunststoffs wiederholt
+D Massenanteil :: Masse eines Elements geteilt durch die Masse der ganzen Einheit
+D Sauerstoffbedarf :: Stoffmenge $\mathrm{O_2}$, die für die vollständige Verbrennung nötig ist
+M PVC verbrennen :: \mathrm{2\,C_2H_3Cl + 5\,O_2 \rightarrow 4\,CO_2 + 2\,H_2O + 2\,HCl} :: Molare Masse der Einheit: $62{,}5\,\mathrm{g/mol}$.
+M PET verbrennen :: \mathrm{C_{10}H_8O_4 + 10\,O_2 \rightarrow 10\,CO_2 + 4\,H_2O} :: Molare Masse der Einheit: $192{,}2\,\mathrm{g/mol}$.
+B HCl aus einem Stück Rohr :: Wie viel $\mathrm{HCl}$ entsteht, wenn 250 g PVC vollständig verbrennen? $M(\mathrm{HCl}) = 36{,}5\,\mathrm{g/mol}$ :: 146 g
+B> Stoffmenge der Einheiten. :: n = \frac{250}{62{,}5} = 4\ \mathrm{mol}
+B> Verhältnis aus der Gleichung: 1 zu 1. :: n(\mathrm{HCl}) = 4\ \mathrm{mol}
+B> Masse berechnen. :: m = 4\cdot 36{,}5 = 146\ \mathrm{g}
+S Gleichungen ausgleichen
+N PET enthält schon 4 O. Rechts braucht es $10\cdot 2+4=24$ O. Es fehlen 20 O, also **10 $\mathrm{O_2}$**.
+N Bei PVC: Eine Einheit gibt $\mathrm{2\,CO_2 + H_2O + HCl}$, das sind 5 O oder $2{,}5\,\mathrm{O_2}$. Verdopple alles, dann sind es ganze Zahlen.
+Q# Wie viele $\mathrm{CO_2}$ entstehen aus 3 PET-Einheiten? :: 30 ! Zehn C pro Einheit.
+P# Wie viele Mol $\mathrm{O_2}$ braucht es für 6 mol PVC-Einheiten? :: 15 ! $6\cdot 2{,}5=15$.
+P Was steht rechts in der Gleichung für Polyethen: $\mathrm{C_2H_4 + 3\,O_2 \rightarrow}$ …?
++ $\mathrm{2\,CO_2 + 2\,H_2O}$
+- $\mathrm{2\,CO_2 + 4\,H_2O}$
+- $\mathrm{C_2O_4 + 2\,H_2}$
+! Vier H geben zwei Wasser. O: $4+2=6$.
+S Massen vergleichen
+N Aus 1 kg PVC entstehen $1000:62{,}5=16$ mol $\mathrm{HCl}$, das sind **584 g**. Ohne Reinigung wäre das sehr viel Säure für die Luft.
+N Beim $\mathrm{CO_2}$ ist PET vorne: 1 kg gibt rund 2,3 kg, PVC rund 1,4 kg. Beurteile darum immer alle Produkte zusammen.
+Q# Wie viel Gramm $\mathrm{HCl}$ entstehen aus 125 g PVC? Nimm $M(\mathrm{HCl}) = 36{,}5\,\mathrm{g/mol}$. :: 73 ! $125:62{,}5=2$ mol, $2\cdot 36{,}5=73$.
+P# Wie viel Gramm $\mathrm{CO_2}$ entstehen aus 125 g PVC? Nimm $M(\mathrm{CO_2}) = 44\,\mathrm{g/mol}$. :: 176 ! 2 mol Einheiten geben 4 mol $\mathrm{CO_2}$: $4\cdot 44=176$.
+P Ein Kilogramm Abfall enthält 1 % PVC. Warum braucht die Anlage trotzdem eine Säurereinigung?
++ Schon 10 g PVC geben fast 6 g $\mathrm{HCl}$
+- Aus 10 g PVC entsteht reine Schwefelsäure
+- Die übrigen 99 % geben noch mehr $\mathrm{HCl}$
+! $10:62{,}5\cdot 36{,}5=5{,}84$ g. Bei vielen Tonnen Abfall kommt einiges zusammen.
+W PVC besteht zu mehr als der Hälfte aus Chlor. :: $35{,}5$ von $62{,}5\,\mathrm{g/mol}$.
+W Für 1 mol PET-Einheiten braucht es 10 mol $\mathrm{O_2}$. :: Die 4 O im PET zählen schon mit.
+F Aus 100 g Kunststoff entstehen höchstens 100 g Abgase. :: Der Sauerstoff aus der Luft kommt dazu.
+F Aus einer PVC-Einheit entstehen zwei $\mathrm{HCl}$. :: Sie enthält nur ein Cl, also ein $\mathrm{HCl}$.
+C Pro PVC-Einheit entsteht ___ Molekül HCl. :: ein | 1 :: Zähle die Cl-Atome in $\mathrm{C_2H_3Cl}$.
+O Ordne das Ausgleichen bei PVC :: C als $\mathrm{CO_2}$ zählen :: Cl als $\mathrm{HCl}$ zählen :: das übrige H als $\mathrm{H_2O}$ zählen :: O mit $\mathrm{O_2}$ ausgleichen
+Z Wie viele $\mathrm{H_2O}$ entstehen aus einer PET-Einheit $\mathrm{C_{10}H_8O_4}$?
++ 4
+- 8
+- 2
+! Acht H-Atome, zwei pro Wasser.
+X Wie viel $\mathrm{HCl}$ entsteht aus 1 mol Einheiten $\mathrm{C_2H_2Cl_2}$?
++ 2 mol
+- 1 mol
+- 4 mol
+! Zwei Cl pro Einheit. Beide H gehen mit, Wasser entsteht keines.
+X Wie viele Mol $\mathrm{CO_2}$ entstehen aus 500 g PVC?
++ 16 mol
+- 8 mol
+- 4 mol
+! $500:62{,}5=8$ mol Einheiten mit je zwei C.
+X Warum gibt 1 kg PET mehr $\mathrm{CO_2}$ als 1 kg PVC?
++ Der Massenanteil von C ist bei PET grösser
+- PET enthält schon fertiges $\mathrm{CO_2}$
+- PVC verbrennt ohne Sauerstoff
+! PET: 120 von 192, also rund 62 %. PVC: 24 von 62,5, also rund 38 %.
+X Eine Anlage bindet 4 mol $\mathrm{HCl}$ mit $\mathrm{Ca(OH)_2}$. Wie viel davon braucht sie?
++ 2 mol
+- 4 mol
+- 8 mol
+! $\mathrm{2\,HCl + Ca(OH)_2 \rightarrow CaCl_2 + 2\,H_2O}$.
+FIG 1.3 intro :: Der ganze Balken ist die Masse einer PVC-Einheit. Das Chlor-Atom allein macht mehr als die Hälfte aus. :: 56,7 Prozent => 56,8 Prozent; $w = 56{,}7\,\%$ => $w = 56{,}8\,\%$
+FIG 1.1 0
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:h1

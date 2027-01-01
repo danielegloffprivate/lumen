@@ -1,0 +1,177 @@
+# Protolysegleichgewichte und die Säure/Base-Tabelle | ⚖️
+SUM Protolysen als Gleichgewichte schreiben und mit der Säure/Base-Tabelle voraussagen, auf welcher Seite das Gleichgewicht liegt.
+SRC Wikibooks – Anorganische Chemie für Schüler, Säure-Base-Gleichgewichte | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Säure-Base-Gleichgewichte
+LIC CC BY-SA 4.0
+
+== Protolysegleichgewichte formulieren
+FROM 1
+HOOK Das Proton kann auch zurückwandern. Darum steht in der Gleichung ein Doppelpfeil.
+GOAL Du stellst zu einer Säure und einer Base die Protolysegleichung auf.
+T Eine Protolyse läuft in beide Richtungen. Rechts stehen wieder eine Säure und eine Base, und auch sie können ein Proton übertragen. Es stellt sich ein **Gleichgewicht** ein. Man schreibt $\rightleftharpoons$.
+T Das Muster ist immer gleich: Säure 1 + Base 2 $\rightleftharpoons$ Base 1 + Säure 2. Säure 1 gibt ein Proton ab, Base 2 nimmt es auf.
+T Am Schluss prüfst du zwei Dinge: Links und rechts stehen gleich viele Atome jeder Sorte, und die Summe der **Ladungen** ist gleich.
+T Mehrprotonige Säuren geben ihre Protonen in Stufen ab. Jede Stufe hat ihre eigene Gleichung.
+K Muster: Säure 1 + Base 2 $\rightleftharpoons$ Base 1 + Säure 2.
+K Pro Gleichung wandert genau ein Proton.
+K Atome und Ladungen müssen links und rechts übereinstimmen.
+E Essig in Wasser :: $\mathrm{CH_3COOH + H_2O \rightleftharpoons CH_3COO^- + H_3O^+}$
+D Protolysegleichgewicht :: Gleichgewicht zwischen Hin- und Rückreaktion einer Protonenübertragung
+D Acetat-Ion :: das Ion $\mathrm{CH_3COO^-}$, die korrespondierende Base der Essigsäure
+D Autoprotolyse :: Protonenübertragung zwischen zwei gleichen Teilchen, zum Beispiel zwei Wasser-Molekülen
+M Säure in Wasser :: \mathrm{HA + H_2O \rightleftharpoons A^- + H_3O^+} :: So reagiert jede Säure $\mathrm{HA}$ mit Wasser.
+M Base in Wasser :: \mathrm{B + H_2O \rightleftharpoons HB^+ + OH^-} :: So reagiert jede Base $\mathrm{B}$ mit Wasser.
+B Eine Gleichung aufstellen :: Formuliere die Reaktion von $\mathrm{NH_4^+}$ (Säure) mit $\mathrm{CO_3^{2-}}$ (Base). :: $\mathrm{NH_4^+ + CO_3^{2-} \rightleftharpoons NH_3 + HCO_3^-}$
+B> Die Säure gibt ein Proton ab. :: \mathrm{NH_4^+ \rightarrow NH_3 + H^+}
+B> Die Base nimmt es auf. :: \mathrm{CO_3^{2-} + H^+ \rightarrow HCO_3^-}
+B> Beides zusammenfassen, das $\mathrm{H^+}$ fällt weg. :: \mathrm{NH_4^+ + CO_3^{2-} \rightleftharpoons NH_3 + HCO_3^-}
+B> Ladungen prüfen. :: (+1)+(-2)=-1 \quad\text{und}\quad 0+(-1)=-1
+S Säure und Base mit Wasser
+N Ameisensäure $\mathrm{HCOOH}$ gibt das H der OH-Gruppe ab: $\mathrm{HCOOH + H_2O \rightleftharpoons HCOO^- + H_3O^+}$. Mit Säuren entsteht in Wasser also **$\mathrm{H_3O^+}$**.
+N Das Carbonat-Ion ist eine Base: $\mathrm{CO_3^{2-} + H_2O \rightleftharpoons HCO_3^- + OH^-}$. Mit Basen entsteht das **Hydroxid-Ion** $\mathrm{OH^-}$.
+Q Wie reagiert $\mathrm{NH_4^+}$ als Säure mit Wasser?
++ $\mathrm{NH_4^+ + H_2O \rightleftharpoons NH_3 + H_3O^+}$
+- $\mathrm{NH_4^+ + H_2O \rightleftharpoons NH_3 + OH^-}$
+- $\mathrm{NH_4^+ + H_2O \rightleftharpoons NH_5^{2+} + OH^-}$
+! $\mathrm{NH_4^+}$ gibt ein Proton ab, Wasser wird zu $\mathrm{H_3O^+}$. Links und rechts ist die Ladung $+1$.
+P Was fehlt? $\mathrm{F^- + H_2O \rightleftharpoons HF +}$ …
++ $\mathrm{OH^-}$
+- $\mathrm{H_3O^+}$
+- $\mathrm{H_2}$
+! $\mathrm{F^-}$ nimmt ein Proton auf, dem Wasser fehlt es nachher.
+P# Wie gross ist die Summe der Ladungen auf jeder Seite von $\mathrm{HSO_4^- + H_2O \rightleftharpoons SO_4^{2-} + H_3O^+}$? :: -1 ! Links $-1+0$, rechts $-2+1$.
+S Wenn kein Wasser mitmacht
+N Auch andere Basen nehmen Protonen auf. Mische Essigsäure mit Ammoniak: $\mathrm{CH_3COOH + NH_3 \rightleftharpoons CH_3COO^- + NH_4^+}$.
+N Phosphorsäure reagiert in **Stufen**. Die erste ist $\mathrm{H_3PO_4 + H_2O \rightleftharpoons H_2PO_4^- + H_3O^+}$, dann geht $\mathrm{H_2PO_4^-}$ gleich weiter.
+Q Was entsteht in der zweiten Stufe aus $\mathrm{H_2PO_4^-}$ und $\mathrm{H_2O}$?
++ $\mathrm{HPO_4^{2-}}$ und $\mathrm{H_3O^+}$
+- $\mathrm{PO_4^{3-}}$ und $\mathrm{H_3O^+}$
+- $\mathrm{H_3PO_4}$ und $\mathrm{OH^-}$
+! Pro Stufe geht ein Proton weg. $\mathrm{H_3PO_4}$ entstünde, wenn das Teilchen als Base reagiert.
+P Welche Gleichung ist richtig?
++ $\mathrm{HNO_3 + OH^- \rightleftharpoons NO_3^- + H_2O}$
+- $\mathrm{HNO_3 + OH^- \rightleftharpoons NO_3^- + H_3O^+}$
+- $\mathrm{HNO_3 + OH^- \rightleftharpoons H_2NO_3^+ + O^{2-}}$
+! $\mathrm{OH^-}$ wird mit einem Proton zu $\mathrm{H_2O}$.
+W In $\mathrm{H_2O + H_2O \rightleftharpoons H_3O^+ + OH^-}$ ist ein Wasser-Molekül Säure und eines Base. :: Das ist die Autoprotolyse des Wassers.
+W Der Doppelpfeil zeigt, dass Hin- und Rückreaktion ablaufen. :: Im Gleichgewicht laufen beide gleich schnell.
+F Bei einem Gleichgewicht sind links und rechts gleich viele Teilchen vorhanden. :: Die Geschwindigkeiten sind gleich, nicht die Mengen.
+F $\mathrm{CH_3COOH}$ gibt in Wasser alle vier H als Protonen ab. :: Nur das H am Sauerstoff löst sich. Die drei H am Kohlenstoff bleiben.
+C Reagiert eine Base mit Wasser, entsteht neben der korrespondierenden Säure das ___-Ion. :: Hydroxid :: Seine Formel ist $\mathrm{OH^-}$.
+O So formulierst du eine Protolyse :: Säure und Base bestimmen :: der Säure ein Proton wegnehmen :: der Base ein Proton geben :: Atome und Ladungen prüfen
+Z Welches Ion entsteht, wenn eine Säure mit Wasser reagiert?
++ $\mathrm{H_3O^+}$
+- $\mathrm{OH^-}$
+- $\mathrm{O^{2-}}$
+! Wasser nimmt das Proton der Säure auf.
+X Formuliere die Protolyse von $\mathrm{HCO_3^-}$ als Säure mit Wasser.
++ $\mathrm{HCO_3^- + H_2O \rightleftharpoons CO_3^{2-} + H_3O^+}$
+- $\mathrm{HCO_3^- + H_2O \rightleftharpoons H_2CO_3 + OH^-}$
+- $\mathrm{HCO_3^- + H_2O \rightleftharpoons CO_2 + H_3O^+}$
+! Als Säure gibt $\mathrm{HCO_3^-}$ ein Proton ab. Nimmt es eines auf und wird zu $\mathrm{H_2CO_3}$, reagiert es als Base.
+X $\mathrm{HCN + NH_3 \rightleftharpoons}$ … Was steht rechts?
++ $\mathrm{CN^- + NH_4^+}$
+- $\mathrm{CN^- + NH_2^-}$
+- $\mathrm{H_2CN^+ + NH_2^-}$
+! $\mathrm{HCN}$ gibt das Proton ab, $\mathrm{NH_3}$ nimmt es auf.
+X Woran erkennst du sofort, dass $\mathrm{HF + H_2O \rightleftharpoons F^- + OH^-}$ falsch ist?
++ Die Ladungen sind links $0$ und rechts $-2$
+- Auf beiden Seiten steht ein Sauerstoff
+- Links fehlt das Zeichen für das Gas
+! Richtig ist $\mathrm{F^- + H_3O^+}$ mit der Summe $0$.
+X Welche Base macht aus $\mathrm{H_2O}$ ein $\mathrm{OH^-}$ und wird selbst zu $\mathrm{HS^-}$?
++ $\mathrm{S^{2-}}$
+- $\mathrm{H_2S}$
+- $\mathrm{HS^-}$
+! $\mathrm{S^{2-} + H_2O \rightleftharpoons HS^- + OH^-}$.
+FIG 1.0 intro
+FIG 1.1 0 :: Essigsäure und Acetat bilden ein Paar. Sie unterscheiden sich nur um das gelbe Proton, das ans Wasser geht.
+
+== Die Gleichgewichtslage aus der Tabelle ablesen
+FROM 1
+HOOK Zwei Basen streiten um ein Proton. Die Tabelle verrät dir, wer gewinnt.
+GOAL Du bestimmst mit der Säure/Base-Tabelle, auf welcher Seite ein Protolysegleichgewicht liegt.
+T In der **Säure/Base-Tabelle** sind die Säuren nach ihrer Stärke geordnet. Daneben steht immer die korrespondierende Base. Das Mass für die Stärke ist der **$\mathrm{p}K_S$-Wert**: je kleiner, desto stärker die Säure.
+T Ein Auszug: $\mathrm{HCl}$ $-6$, $\mathrm{H_3O^+}$ $-1{,}7$, $\mathrm{HNO_3}$ $-1{,}3$, $\mathrm{HSO_4^-}$ $1{,}9$, $\mathrm{HF}$ $3{,}1$, $\mathrm{CH_3COOH}$ $4{,}8$, $\mathrm{H_2CO_3}$ $6{,}5$, $\mathrm{NH_4^+}$ $9{,}3$, $\mathrm{HCO_3^-}$ $10{,}4$, $\mathrm{H_2O}$ $15{,}7$. Kleine Abweichungen zwischen Tabellen sind normal. Allgemein gilt $\mathrm{p}K = -\lg K$: Du nimmst die Hochzahl der Zehnerpotenz und kehrst das Vorzeichen um.
+T Je stärker eine Säure, desto schwächer ist ihre korrespondierende Base. $\mathrm{Cl^-}$ ist eine extrem schwache Base, $\mathrm{OH^-}$ eine starke.
+T Das Gleichgewicht liegt auf der Seite der **schwächeren Säure** und der schwächeren Base. Vergleiche dafür die $\mathrm{p}K_S$-Werte der beiden Säuren, links und rechts.
+K Kleiner $\mathrm{p}K_S$ = starke Säure.
+K Starke Säure, schwache korrespondierende Base, und umgekehrt.
+K Das Gleichgewicht liegt auf der Seite der Säure mit dem grösseren $\mathrm{p}K_S$.
+E Essig und Natron :: $\mathrm{CH_3COOH + HCO_3^- \rightleftharpoons CH_3COO^- + H_2CO_3}$: $4{,}8$ gegen $6{,}5$. Das Gleichgewicht liegt rechts. Die Kohlensäure zerfällt, und $\mathrm{CO_2}$ sprudelt.
+D $\mathrm{p}K_S$-Wert :: Zahl für die Stärke einer Säure; je kleiner, desto stärker
+D Säure/Base-Tabelle :: Liste der Säuren mit ihren korrespondierenden Basen, nach Stärke geordnet
+D starke Säure :: Säure, die in Wasser praktisch vollständig Protonen abgibt, zum Beispiel $\mathrm{HCl}$
+D schwache Säure :: Säure, von der in Wasser nur ein kleiner Teil Protonen abgibt, zum Beispiel Essigsäure
+M Säurekonstante :: K_S = 10^{-\mathrm{p}K_S} :: Ein Schritt von $1$ im $\mathrm{p}K_S$ bedeutet den Faktor $10$ in $K_S$.
+B Die Lage bestimmen :: Wo liegt das Gleichgewicht $\mathrm{NH_4^+ + CH_3COO^- \rightleftharpoons NH_3 + CH_3COOH}$? :: auf der linken Seite
+B> Die Säure links suchen. :: \mathrm{NH_4^+}:\ \mathrm{p}K_S=9{,}3
+B> Die Säure rechts suchen. :: \mathrm{CH_3COOH}:\ \mathrm{p}K_S=4{,}8
+B> Vergleichen: Die schwächere Säure hat den grösseren Wert. :: 9{,}3 > 4{,}8
+B> Das Gleichgewicht liegt bei der schwächeren Säure. :: \text{links, bei } \mathrm{NH_4^+}
+S Stark oder schwach
+N Der $\mathrm{p}K_S$ ist ein **Exponent ohne Minus**: $\mathrm{p}K_S=5$ heisst $K_S=10^{-5}$. Je grösser $K_S$, desto lieber gibt die Säure ihr Proton ab.
+N $\mathrm{HF}$ ($3{,}1$) ist also eine stärkere Säure als Kohlensäure ($6{,}5$). Dafür ist $\mathrm{HCO_3^-}$ die stärkere Base als $\mathrm{F^-}$.
+Q Welche ist die stärkste Base?
++ $\mathrm{CO_3^{2-}}$
+- $\mathrm{CH_3COO^-}$
+- $\mathrm{Cl^-}$
+! Die stärkste Base gehört zur schwächsten Säure: $\mathrm{HCO_3^-}$ hat $10{,}4$, $\mathrm{CH_3COOH}$ $4{,}8$ und $\mathrm{HCl}$ $-6$.
+P# Säure 1 hat $\mathrm{p}K_S=2$, Säure 2 hat $\mathrm{p}K_S=5$. Wie viel Mal grösser ist $K_S$ von Säure 1? :: 1000 ! Drei Schritte zu je Faktor $10$: $10^3=1000$.
+P Welche Säure ist am stärksten?
++ $\mathrm{HNO_3}$
+- $\mathrm{HF}$
+- $\mathrm{NH_4^+}$
+! $-1{,}3$ ist der kleinste der drei Werte.
+S Auf welcher Seite liegt das Gleichgewicht?
+N Nimm $\mathrm{HF + H_2O \rightleftharpoons F^- + H_3O^+}$. Die Säuren sind $\mathrm{HF}$ ($3{,}1$) und $\mathrm{H_3O^+}$ ($-1{,}7$). Die **schwächere** ist $\mathrm{HF}$, also liegt das Gleichgewicht links.
+N Bei $\mathrm{HCl}$ in Wasser ist es umgekehrt: $-6$ gegen $-1{,}7$. Es liegt praktisch ganz rechts. Solche Säuren heissen stark. Auch $\mathrm{HNO_3}$ ($-1{,}3$) zählt dazu: In verdünnter Lösung hat es so viel Wasser, dass sie praktisch alle Protonen abgibt.
+Q Wo liegt $\mathrm{CH_3COOH + OH^- \rightleftharpoons CH_3COO^- + H_2O}$?
++ rechts
+- links
+- genau in der Mitte
+! Säure links $4{,}8$, Säure rechts $\mathrm{H_2O}$ mit $15{,}7$. Die schwächere Säure steht rechts.
+P Wo liegt $\mathrm{HCO_3^- + H_2O \rightleftharpoons CO_3^{2-} + H_3O^+}$?
++ links
+- rechts
+- genau in der Mitte
+! $10{,}4$ gegen $-1{,}7$: $\mathrm{HCO_3^-}$ ist die viel schwächere Säure.
+P Wie viel von einer starken Säure gibt in verdünnter Lösung sein Proton ab?
++ praktisch alles
+- etwa die Hälfte
+- weniger als 1 %
+! Das Gleichgewicht liegt praktisch ganz rechts.
+W Die korrespondierende Base einer starken Säure ist schwach. :: $\mathrm{HCl}$ ist stark, $\mathrm{Cl^-}$ nimmt kaum ein Proton auf.
+W $\mathrm{NH_4^+}$ ist in Wasser eine schwache Säure. :: $9{,}3$ ist viel grösser als $-1{,}7$ von $\mathrm{H_3O^+}$.
+F Je grösser der $\mathrm{p}K_S$, desto stärker ist die Säure. :: Umgekehrt: Ein kleiner Wert bedeutet eine starke Säure.
+F Eine verdünnte starke Säure wird zu einer schwachen Säure. :: Stark oder schwach ist eine Eigenschaft des Stoffes. Verdünnen ändert nur die Konzentration.
+C Das Gleichgewicht liegt auf der Seite der ___ Säure. :: schwächeren :: Sie hat den grösseren $\mathrm{p}K_S$.
+O Ordne nach steigender Säurestärke, die schwächste zuerst :: $\mathrm{H_2O}$ :: $\mathrm{NH_4^+}$ :: $\mathrm{CH_3COOH}$ :: $\mathrm{HNO_3}$ :: $\mathrm{HCl}$
+Z Was vergleichst du, um die Gleichgewichtslage zu finden?
++ die $\mathrm{p}K_S$-Werte der beiden Säuren
+- die Anzahl H-Atome der beiden Säuren
+- die Ladungen der beiden Basen
+! Auf jeder Seite steht eine Säure. Die schwächere gewinnt.
+X Wo liegt $\mathrm{HNO_3 + F^- \rightleftharpoons NO_3^- + HF}$?
++ rechts
+- links
+- genau in der Mitte
+! $-1{,}3$ gegen $3{,}1$: $\mathrm{HF}$ ist die schwächere Säure und steht rechts.
+X Welche Base kann $\mathrm{HCO_3^-}$ das Proton zu einem grossen Teil wegnehmen?
++ $\mathrm{OH^-}$
+- $\mathrm{F^-}$
+- $\mathrm{CH_3COO^-}$
+! Ihre Säure $\mathrm{H_2O}$ ($15{,}7$) ist schwächer als $\mathrm{HCO_3^-}$ ($10{,}4$).
+X Eine Säure hat $K_S=10^{-4}$. Wie gross ist ihr $\mathrm{p}K_S$?
++ $4$
+- $-4$
+- $10$
+! Der $\mathrm{p}K_S$ ist der Exponent ohne Minus.
+X Essigsäure und Salzsäure sind gleich konzentriert. Was stimmt?
++ In der Salzsäure sind mehr $\mathrm{H_3O^+}$
+- In der Essigsäure sind mehr $\mathrm{H_3O^+}$
+- In beiden sind gleich viele $\mathrm{H_3O^+}$
+! $\mathrm{HCl}$ gibt praktisch alle Protonen ab, Essigsäure nur einen kleinen Teil.
+FIG 2.0 intro
+FIG 1.2 0
+FIG 2.2 1
+TPL 3:t1 3:t2 3:t3

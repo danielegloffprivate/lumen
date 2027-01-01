@@ -1,0 +1,156 @@
+# Aminosäuren und die Peptidbindung | 🧬
+SUM Jede Aminosäure trägt eine Aminogruppe und eine Carboxygruppe. Beide reagieren miteinander und bilden so lange Ketten: die Proteine.
+SRC Wikibooks – Organische Chemie für Schüler, Aminosäuren, Eiweiss, Enzyme und die Biokatalyse | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Aminosäuren,_Eiwei%C3%9F,_Enzyme_und_die_Biokatalyse
+LIC CC BY-SA 4.0
+
+== Der Bauplan aller Aminosäuren
+FROM 1
+HOOK Zwanzig Bausteine, ein einziger Bauplan. Nur ein Arm ist jedes Mal anders.
+GOAL Du zeichnest die Strukturformel einer allgemeinen Aminosäure.
+T In der Mitte steht ein C-Atom, das **α-C-Atom**. Es hat vier Partner: eine Aminogruppe $\mathrm{{-}NH_2}$, eine Carboxygruppe $\mathrm{{-}COOH}$, ein H-Atom und einen **Rest R**.
+T Nur der Rest unterscheidet die Aminosäuren. Bei **Glycin** ist er ein H-Atom, bei **Alanin** eine Methylgruppe $\mathrm{{-}CH_3}$. In unseren Proteinen kommen 20 verschiedene Aminosäuren vor. Eine Ausnahme gibt es: Bei Prolin ist der Rest mit dem N zu einem Ring verbunden.
+T In der Lewisformel gehören die **freien Elektronenpaare** dazu: eines am N, je zwei an jedem O.
+T In festem Zustand und in neutralem Wasser liegt die Aminosäure als **Zwitterion** vor. Die Carboxygruppe hat ihr Proton an die Aminogruppe abgegeben: $\mathrm{{-}COO^-}$ und $\mathrm{{-}NH_3^+}$ im selben Molekül.
+K Vier Partner am α-C: $\mathrm{NH_2}$, $\mathrm{COOH}$, H und R.
+K Der Rest R macht den Unterschied.
+K Freie Elektronenpaare: 1 am N, 2 an jedem O.
+E Alanin :: $\mathrm{H_2N{-}CH(CH_3){-}COOH}$, der Rest ist $\mathrm{{-}CH_3}$.
+D α-C-Atom :: C-Atom in der Mitte, das Aminogruppe und Carboxygruppe trägt
+D Rest R :: Seitenkette, in der sich die Aminosäuren unterscheiden
+D Glycin :: einfachste Aminosäure, der Rest ist ein H-Atom
+D Zwitterion :: Teilchen mit einer positiven und einer negativen Ladung zugleich, aussen neutral
+M allgemeine Aminosäure :: \mathrm{H_2N{-}CHR{-}COOH} :: $\mathrm{R}$ steht für den Rest.
+M Zwitterion :: \mathrm{H_2N{-}CHR{-}COOH \rightleftharpoons {}^{+}H_3N{-}CHR{-}COO^-} :: Ein Proton wandert von der Carboxygruppe zur Aminogruppe.
+S Zeichnen Schritt für Schritt
+N Setze ein C in die Mitte. Zeichne links $\mathrm{H_2N}$, rechts $\mathrm{COOH}$, oben H und unten R. Zähle nach: Das C hat **vier Bindungen**.
+N Bei der Carboxygruppe ist das eine O doppelt gebunden, das andere trägt ein H.
+Q Welche vier Partner hat das α-C-Atom?
++ $\mathrm{NH_2}$, $\mathrm{COOH}$, H und R
+- $\mathrm{NH_2}$, $\mathrm{COOH}$, OH und R
+- $\mathrm{NH_2}$, $\mathrm{CH_3}$, H und R
+! Die OH-Gruppe sitzt in der Carboxygruppe, nicht am α-C.
+P Welcher Stoff ist eine Aminosäure?
++ $\mathrm{H_2N{-}CH(CH_2OH){-}COOH}$
+- $\mathrm{H_3C{-}CH(OH){-}COOH}$
+- $\mathrm{H_2N{-}CH_2{-}CH_2OH}$
+! Sie heisst Serin. Milchsäure $\mathrm{H_3C{-}CH(OH){-}COOH}$ fehlt die Aminogruppe, dem Aminoethanol die Carboxygruppe.
+S Elektronenpaare und Ladungen
+N Das N hat fünf Valenzelektronen: drei Bindungen und **ein freies Paar**. Mit diesem Paar nimmt es ein Proton auf. Darum ist die Aminogruppe basisch.
+N Die Carboxygruppe gibt ein Proton ab, sie ist sauer. Eine Aminosäure ist also ein Ampholyt.
+Q# Wie viele freie Elektronenpaare hat die Lewisformel von Glycin $\mathrm{H_2N{-}CH_2{-}COOH}$ insgesamt? :: 5 ! Eines am N und je zwei an den zwei O.
+P Warum bleibt Glycin bis über 200 °C fest?
++ Zwitterionen ziehen sich wie in einem Salz an
+- Glycin-Moleküle sind besonders schwer
+- Glycin ist ein Metallsalz
+! Die Ladungen $\mathrm{{-}NH_3^+}$ und $\mathrm{{-}COO^-}$ halten den Kristall zusammen.
+W Alle 20 Aminosäuren unserer Proteine haben eine Carboxygruppe. :: Daher das Wort «Säure».
+W Ein Zwitterion ist nach aussen neutral. :: Die Ladungen $+1$ und $-1$ heben sich auf.
+F Bei Glycin ist der Rest eine Methylgruppe. :: Das ist Alanin. Bei Glycin ist R ein H-Atom.
+F Das N-Atom der Aminogruppe hat kein freies Elektronenpaar. :: Es hat eines und nimmt damit Protonen auf.
+C Die Aminosäuren unterscheiden sich nur im ___ R. :: Rest :: Man sagt auch Seitenkette.
+O Ordne das Zeichnen :: C-Atom in die Mitte setzen :: Aminogruppe und Carboxygruppe anfügen :: H und R anfügen :: freie Elektronenpaare an N und O ergänzen
+Z Welche Gruppe macht die Aminosäure zur Säure?
++ $\mathrm{{-}COOH}$
+- $\mathrm{{-}NH_2}$
+- $\mathrm{{-}R}$
+! Sie gibt ein Proton ab.
+X Welchen Rest hat $\mathrm{H_2N{-}CH(CH_2SH){-}COOH}$ (Cystein)?
++ $\mathrm{{-}CH_2SH}$
+- $\mathrm{{-}SH}$
+- $\mathrm{{-}CH(CH_2SH){-}}$
+! Alles, was am α-C hängt und nicht $\mathrm{NH_2}$, $\mathrm{COOH}$ oder H ist.
+X Welche Formel zeigt das Zwitterion von Alanin?
++ $\mathrm{{}^{+}H_3N{-}CH(CH_3){-}COO^-}$
+- $\mathrm{{}^{-}HN{-}CH(CH_3){-}COOH_2^+}$
+- $\mathrm{H_2N{-}CH(CH_3){-}COO^-}$
+! Das Proton wandert zum N. Mit $\mathrm{H_2N}$ und $\mathrm{COO^-}$ wäre es nur ein Anion.
+X Was geschieht, wenn man zu einem Zwitterion Säure gibt?
++ $\mathrm{{-}COO^-}$ nimmt ein Proton auf
+- $\mathrm{{-}NH_3^+}$ gibt ein Proton ab
+- der Rest R spaltet sich ab
+! Aus $\mathrm{{-}COO^-}$ wird $\mathrm{{-}COOH}$, das Teilchen ist dann positiv geladen.
+X Welche Elemente enthält jede Aminosäure?
++ C, H, O und N
+- C, H und O
+- C, H, N und S
+! Das N steckt in der Aminogruppe. Schwefel haben nur wenige.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+FIG 1.3 1
+
+== Die Peptidbindung
+FROM 1
+HOOK Haare, Muskeln, Enzyme: alles Ketten, gebaut mit derselben einen Reaktion.
+GOAL Du formulierst die Peptidbildung und erkennst Peptidbindungen in einer Kette.
+T Die Carboxygruppe der einen Aminosäure reagiert mit der Aminogruppe der nächsten. Die Carboxygruppe verliert **OH**, die Aminogruppe ein **H**. Es entsteht $\mathrm{H_2O}$. Auch das ist eine Kondensation.
+T Neu verbunden sind das C der Carboxygruppe und das N: $\mathrm{{-}CO{-}NH{-}}$. Das ist die **Peptidbindung**.
+T Zwei verbundene Aminosäuren heissen **Dipeptid**, drei Tripeptid, viele Polypeptid. Sehr lange, gefaltete Ketten sind **Proteine** (Eiweisse).
+T Jede Kette hat zwei verschiedene Enden: links eine freie Aminogruppe (N-Terminus), rechts eine freie Carboxygruppe (C-Terminus). Darum ist Gly–Ala nicht dasselbe wie Ala–Gly.
+K $\mathrm{COOH + H_2N \rightarrow CO{-}NH + H_2O}$.
+K $n$ Aminosäuren in einer Kette: $n-1$ Peptidbindungen und $n-1$ Wasser.
+K Die Reihenfolge der Aminosäuren macht das Protein aus.
+E Gly–Ala :: $\mathrm{H_2N{-}CH_2{-}CO{-}NH{-}CH(CH_3){-}COOH}$
+D Peptidbindung :: Verbindung $\mathrm{{-}CO{-}NH{-}}$ zwischen zwei Aminosäuren
+D Dipeptid :: zwei Aminosäuren, die durch eine Peptidbindung verbunden sind
+D Protein :: sehr lange, gefaltete Kette aus Aminosäuren; Eiweiss
+D N-Terminus :: Ende der Kette mit der freien Aminogruppe; am C-Terminus sitzt die freie Carboxygruppe
+M Peptidbildung :: \mathrm{H_2N{-}CHR_1{-}COOH + H_2N{-}CHR_2{-}COOH \rightarrow H_2N{-}CHR_1{-}CO{-}NH{-}CHR_2{-}COOH + H_2O} :: $\mathrm{R_1}$ und $\mathrm{R_2}$ sind die zwei Reste.
+B Ein Dipeptid bilden :: Verbinde Alanin (links) mit Glycin (rechts). :: $\mathrm{H_2N{-}CH(CH_3){-}CO{-}NH{-}CH_2{-}COOH}$
+B> Beide gleich ausgerichtet hinschreiben, N links. :: \mathrm{H_2N{-}CH(CH_3){-}COOH \quad H_2N{-}CH_2{-}COOH}
+B> OH links und H rechts abspalten. :: \mathrm{OH + H \rightarrow H_2O}
+B> C und N verbinden. :: \mathrm{H_2N{-}CH(CH_3){-}CO{-}NH{-}CH_2{-}COOH}
+S Wasser abspalten, C und N verbinden
+N Schreibe beide Aminosäuren mit der Aminogruppe links. In der Mitte treffen sich dann **COOH und H₂N**. Streiche OH und H und ziehe einen Strich von C zu N.
+N In der Lewisformel hat das C der Peptidbindung eine Doppelbindung zu O und je eine Einfachbindung zu N und zum α-C. Das N behält ein freies Elektronenpaar.
+Q Welche Atome sind durch die neue Bindung verbunden?
++ C und N
+- O und N
+- C und O
+! Das OH geht weg, und am C bindet das N.
+P Welche Formel zeigt das Dipeptid aus zwei Glycin?
++ $\mathrm{H_2N{-}CH_2{-}CO{-}NH{-}CH_2{-}COOH}$
+- $\mathrm{H_2N{-}CH_2{-}CO{-}O{-}CH_2{-}NH_2}$
+- $\mathrm{H_2N{-}CH_2{-}NH{-}CO{-}CH_2{-}NH_2}$
+! Steht CO–O in der Mitte, ist es ein Ester. Am rechten Ende muss eine freie Carboxygruppe stehen.
+S Ketten zählen
+N Zwischen $n$ Aminosäuren liegen $n-1$ Bindungen, genau wie bei den Zuckerketten. In der Strukturformel suchst du die Gruppe $\mathrm{{-}CO{-}NH{-}}$ und zählst sie. An jeder Stelle der Kette kann jede der 20 Aminosäuren stehen.
+N Die Umkehrung ist auch hier die **Hydrolyse**. Bei der Verdauung spalten Enzyme das Eiweiss in einzelne Aminosäuren.
+Q# Wie viele Wasser-Moleküle entstehen beim Aufbau einer Kette aus 21 Aminosäuren? :: 20 ! $21-1=20$.
+P# Wie viele verschiedene Dipeptide kannst du aus Glycin und Alanin bauen, wenn beide je einmal vorkommen? :: 2 ! Gly–Ala und Ala–Gly.
+P# Wie viele Tripeptide gibt es aus 20 Aminosäuren, wenn jede beliebig oft vorkommen darf? :: 8000 ! $20\cdot 20\cdot 20=8000$.
+W Die Peptidbildung ist eine Kondensation. :: Pro Bindung wird ein Wasser frei.
+W Ein Tripeptid enthält zwei Peptidbindungen. :: Drei Bausteine, zwei Verbindungen.
+F Gly–Ala und Ala–Gly sind derselbe Stoff. :: Die freien Enden sitzen an verschiedenen Aminosäuren.
+F In der Peptidbindung ist ein O-Atom die Brücke zwischen den Bausteinen. :: C und N sind direkt verbunden. Ein O als Brücke haben Zucker und Ester.
+C Zwei verbundene Aminosäuren nennt man ___. :: Dipeptid :: «Di» heisst zwei.
+O Ordne nach der Grösse, vom kleinsten zum grössten Molekül :: Aminosäure :: Dipeptid :: Tripeptid :: Protein
+Z Welche Gruppe ist die Peptidbindung?
++ $\mathrm{{-}CO{-}NH{-}}$
+- $\mathrm{{-}CO{-}O{-}}$
+- $\mathrm{{-}O{-}}$
+! $\mathrm{{-}CO{-}O{-}}$ ist die Estergruppe, $\mathrm{{-}O{-}}$ allein die Brücke zwischen Zuckerringen.
+X Ein Peptid hat 9 Peptidbindungen in einer einfachen Kette. Aus wie vielen Aminosäuren besteht es?
++ 10
+- 9
+- 8
+! Ein Baustein mehr als Bindungen.
+X Welche Aminosäure steht in $\mathrm{H_2N{-}CH(CH_3){-}CO{-}NH{-}CH_2{-}COOH}$ am N-Terminus?
++ Alanin
+- Glycin
+- keine von beiden
+! Die freie Aminogruppe links gehört zum Baustein mit dem Rest $\mathrm{CH_3}$.
+X Was liefert die vollständige Hydrolyse eines Proteins?
++ Aminosäuren
+- Fettsäuren
+- Glucose
+! Fettsäuren stammen aus Fetten, Glucose aus Stärke.
+X Was haben Veresterung, Peptidbildung und Maltosebildung gemeinsam?
++ Es wird Wasser abgespalten
+- Es entsteht eine Estergruppe
+- Es reagiert eine Aminogruppe
+! Alle drei sind Kondensationen.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.4 1
+TPL 2:t2 2:t3 2:t4 2:t5

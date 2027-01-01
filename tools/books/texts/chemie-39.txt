@@ -1,0 +1,157 @@
+# Glucose, Stärke und Cellulose | 🍞
+SUM Glucose ist ein Sechsring mit vielen OH-Gruppen. Aus demselben Baustein macht die Pflanze Stärke als Vorrat und Cellulose als Baustoff.
+SRC Serlo – Die Glucose | https://de.serlo.org/chemie/78110/die-glucose
+SRC Serlo – Kohlenhydrate | https://de.serlo.org/chemie/249794/kohlenhydrate
+SRC Serlo – Monosaccharide | https://de.serlo.org/chemie/78089/monosaccharide
+SRC Wikibooks – Organische Chemie für Schüler, Kohlenhydrate | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Kohlenhydrate
+LIC CC BY-SA 4.0
+
+== Glucose als Sechsring
+FROM 1 2 3 4
+HOOK Traubenzucker, Brot und Holz: In allen dreien steckt derselbe kleine Ring.
+GOAL Du beschreibst Glucose mit einem einfachen Sechseck-Modell.
+T **Glucose** (Traubenzucker) hat die Formel $\mathrm{C_6H_{12}O_6}$. Sie gehört zu den **Kohlenhydraten** und ist ein Einfachzucker, ein **Monosaccharid**.
+T Die sechs C-Atome bilden eine Kette mit fünf OH-Gruppen und einer Aldehydgruppe $\mathrm{{-}CHO}$. In Wasser schliesst sich diese Kette fast immer zu einem **Ring**.
+T Der Ring hat sechs Ecken: fünf C-Atome und ein O-Atom. Das sechste C hängt als $\mathrm{{-}CH_2OH}$ ausserhalb. Im vereinfachten Modell zeichnen wir nur ein Sechseck.
+T Man nummeriert die C-Atome von 1 bis 6. Die OH-Gruppe an C1 kann zwei Stellungen haben. Zeigt sie nach unten, ist es **α-Glucose**. Zeigt sie nach oben, ist es **β-Glucose**.
+T Die vielen OH-Gruppen bilden Wasserstoffbrücken mit Wasser. Darum löst sich Glucose sehr gut.
+K Glucose: $\mathrm{C_6H_{12}O_6}$, ein Sechsring aus 5 C und 1 O.
+K α: OH an C1 unten. β: OH an C1 oben.
+K Viele OH-Gruppen, also gut wasserlöslich.
+E Andere Einfachzucker :: Fructose (Fruchtzucker) hat auch die Formel $\mathrm{C_6H_{12}O_6}$, aber einen anderen Aufbau.
+D Kohlenhydrat :: Stoffklasse der Zucker, Stärke und Cellulose; aufgebaut aus C, H und O
+D Monosaccharid :: Einfachzucker, der einzelne Baustein der Kohlenhydrate
+D α-Glucose :: Ringform der Glucose, OH-Gruppe an C1 zeigt nach unten
+D β-Glucose :: Ringform der Glucose, OH-Gruppe an C1 zeigt nach oben
+S Von der Kette zum Ring
+N Die OH-Gruppe an C5 greift das C1 der Aldehydgruppe an. So kommt das **O-Atom** in den Ring. Dabei geht kein Atom verloren: Kette und Ring haben dieselbe Summenformel.
+N Glucose entsteht in Pflanzen bei der Fotosynthese: $\mathrm{6\,CO_2 + 6\,H_2O \rightarrow C_6H_{12}O_6 + 6\,O_2}$.
+Q Woraus besteht der Ring der Glucose?
++ aus 5 C-Atomen und 1 O-Atom
+- aus 6 C-Atomen
+- aus 4 C-Atomen und 2 O-Atomen
+! Das sechste C liegt ausserhalb des Rings.
+P# Wie viele C-Atome der Glucose liegen ausserhalb des Rings? :: 1 ! Es ist C6 in der Gruppe $\mathrm{{-}CH_2OH}$.
+S Oben oder unten
+N Zeichne das Sechseck mit dem O hinten rechts. C1 ist dann die **rechte Ecke**, C4 die linke. Diese beiden Ecken sind später wichtig, denn dort werden die Ringe verbunden.
+N α und β unterscheiden sich nur an C1. An C4 steht die OH-Gruppe bei Glucose in beiden Formen gleich, nämlich unten.
+Q Worin unterscheiden sich α- und β-Glucose?
++ in der Stellung der OH-Gruppe an C1
+- in der Anzahl der OH-Gruppen
+- in der Summenformel
+! Beide haben $\mathrm{C_6H_{12}O_6}$ und gleich viele OH-Gruppen.
+P Warum löst sich Glucose gut in Wasser, Hexan aber nicht?
++ Glucose bildet über ihre OH-Gruppen Wasserstoffbrücken
+- Glucose zerfällt in Wasser in Ionen
+- Glucose hat kleinere Moleküle als Hexan
+! Hexan ist unpolar und hat keine OH-Gruppen.
+W Glucose und Fructose sind Isomere. :: Gleiche Summenformel, anderer Aufbau.
+W In Wasser liegt Glucose fast nur als Ring vor. :: Die offene Kette macht weit weniger als 1 % aus.
+F Der Ring der Glucose besteht aus sechs C-Atomen. :: Eine Ecke ist ein O-Atom.
+F Beim Ringschluss wird Wasser abgespalten. :: Es geht kein Atom weg, nur Bindungen ändern sich.
+C Ein Einfachzucker heisst mit dem Fachwort ___. :: Monosaccharid :: «Mono» heisst eins.
+Z Welche Formel hat Glucose?
++ $\mathrm{C_6H_{12}O_6}$
+- $\mathrm{C_6H_{12}O}$
+- $\mathrm{C_6H_6O_6}$
+! Sechs C, zwölf H, sechs O.
+X Bei einer Glucose zeigt die OH-Gruppe an C1 nach oben. Welche Form ist das?
++ β-Glucose
+- α-Glucose
+- Fructose
+! β: oben, α: unten.
+X Was ist im Sechseck-Modell weggelassen?
++ die meisten OH-Gruppen und H-Atome
+- die Anzahl der Ecken
+- die Verbindungsstellen zu anderen Ringen
+! Das Modell zeigt nur, was man für die Ketten braucht.
+X Welches C-Atom trägt die OH-Gruppe, die α und β unterscheidet?
++ C1
+- C4
+- C6
+! An C1 sass in der offenen Kette die Aldehydgruppe.
+X Warum zählt Glucose nicht zu den Kohlenwasserstoffen?
++ Sie enthält auch O-Atome
+- Sie enthält keine C-Atome
+- Sie ist ein Ring
+! Kohlenwasserstoffe bestehen nur aus C und H. Ringe gibt es auch dort.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+
+== Stärke und Cellulose
+FROM 2 4
+HOOK Kartoffel und Baumwolle bestehen beide aus Glucose. Eine davon kannst du essen.
+GOAL Du vergleichst den Aufbau von Stärke und Cellulose und erklärst die verschiedenen Eigenschaften.
+T Stärke und Cellulose sind **Polysaccharide**: lange Ketten aus sehr vielen Glucose-Ringen. Die Formel der beiden ist $\mathrm{(C_6H_{10}O_5)}_n$.
+T **Stärke** besteht aus α-Glucose. Alle Ringe stehen gleich herum, und die Kette windet sich zu einer **Schraube**. Stärke ist der Vorratsstoff der Pflanzen. Sie enthält etwa 20 % Amylose (unverzweigt) und 80 % Amylopektin (verzweigt).
+T **Cellulose** besteht aus β-Glucose. Jeder zweite Ring ist umgedreht. So entsteht eine **gerade Kette**. Viele Ketten liegen nebeneinander und halten über Wasserstoffbrücken zusammen. Das gibt feste Fasern für die Zellwände.
+T Unser Verdauungsenzym passt nur zur Verknüpfung der Stärke. Cellulose können wir nicht spalten. Sie ist für uns Ballaststoff.
+K Stärke: α-Glucose, Schraube, Vorrat, verdaulich.
+K Cellulose: β-Glucose, gerade Ketten, Baustoff, für uns unverdaulich.
+K Gleicher Baustein, andere Verknüpfung, andere Eigenschaften.
+E Nachweis :: Iodlösung färbt Stärke tiefblau. Das Iod lagert sich in die Schraube ein.
+D Polysaccharid :: Vielfachzucker, lange Kette aus vielen Einfachzuckern
+D Stärke :: Polysaccharid aus α-Glucose, Vorratsstoff der Pflanzen
+D Cellulose :: Polysaccharid aus β-Glucose, Baustoff der pflanzlichen Zellwand
+D Amylose :: unverzweigter, schraubenförmiger Teil der Stärke
+D Amylopektin :: verzweigter Teil der Stärke
+S Stärke: die Schraube
+N Bei α-Glucose zeigen die Verbindungsstellen an C1 und C4 auf **dieselbe Seite**. Jeder Ring ist darum ein wenig gegen den vorherigen gekippt, und die Kette dreht sich.
+N Im Amylopektin gibt es zusätzlich Abzweigungen an C6. An vielen Enden zugleich lässt sich schnell Glucose abspalten.
+Q Was geschieht, wenn du Iodlösung auf eine Kartoffel tropfst?
++ Sie wird wegen der Stärke blau
+- Sie wird wegen der Glucose blau
+- Nichts, denn Iod reagiert nur mit Cellulose
+! Einzelne Glucose und die gerade Cellulose haben keine Schraube und färben sich nicht blau.
+P Welcher Teil der Stärke ist verzweigt?
++ Amylopektin
+- Amylose
+- Cellulose
+! Cellulose gehört gar nicht zur Stärke.
+S Cellulose: die Faser
+N Bei β-Glucose liegt die Stelle an C1 oben, die an C4 unten. Damit sie zusammenpassen, ist jeder zweite Ring **umgedreht**. Die Kette bleibt dadurch gerade.
+N Zwischen den geraden Ketten passen sehr viele Wasserstoffbrücken. Darum ist Baumwolle reissfest und löst sich nicht in Wasser, obwohl jeder Ring OH-Gruppen hat.
+Q Was hält die Ketten der Cellulose aneinander?
++ Wasserstoffbrücken
+- Ionenbindungen
+- Doppelbindungen
+! Jede OH-Gruppe findet in der Nachbarkette einen Partner.
+P Warum können wir Cellulose nicht verdauen?
++ Uns fehlt das Enzym für ihre Verknüpfung
+- Sie enthält keine Glucose
+- Sie enthält zu wenig Energie
+! Kühe nutzen Bakterien im Magen, die das passende Enzym haben.
+W Stärke und Cellulose bestehen beide aus Glucose. :: Nur die Form α oder β ist verschieden.
+W In der Cellulose ist jeder zweite Ring umgedreht. :: So entstehen gerade Ketten.
+F Cellulose dient der Pflanze als schneller Energievorrat. :: Das ist die Stärke. Cellulose gibt Halt.
+F Stärke besteht aus β-Glucose. :: Sie besteht aus α-Glucose.
+C Der Baustoff der pflanzlichen Zellwand heisst ___. :: Cellulose :: Papier und Baumwolle bestehen daraus.
+Z Was ist der Baustein von Stärke und Cellulose?
++ Glucose
+- Glycerin
+- Aminosäure
+! Glycerin gehört zu den Fetten, Aminosäuren zu den Proteinen.
+X Welche Zuordnung stimmt?
++ Stärke: Schraube, Cellulose: gerade Kette
+- Stärke: gerade Kette, Cellulose: Schraube
+- Stärke und Cellulose: beides verzweigte Ketten
+! α-Verknüpfung dreht, β-Verknüpfung bleibt gerade.
+X Warum ist Cellulose nicht wasserlöslich?
++ Ihre Ketten haften stark aneinander
+- Ihre Ringe haben keine OH-Gruppen
+- Sie ist ein Kohlenwasserstoff
+! Die Wasserstoffbrücken zwischen den Ketten lassen das Wasser nicht hinein.
+X Ein weisses Pulver wird mit Iodlösung blau. Was ist es?
++ Stärke
+- Traubenzucker
+- Cellulose
+! Nur die Schraube der Stärke lagert Iod ein.
+X Eine Kartoffel enthält 15 g Stärke. Wie viel davon ist ungefähr Amylopektin?
++ 12 g
+- 3 g
+- 7,5 g
+! 80 % von 15 g sind 12 g.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.2 1

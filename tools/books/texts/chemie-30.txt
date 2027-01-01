@@ -1,0 +1,163 @@
+# Redoxgleichungen | 🔥
+SUM Redoxgleichungen für Metalle mit Nichtmetallen und für Verbrennungen aufstellen und mit Oxidationszahlen prüfen, ob eine Redoxreaktion vorliegt.
+SRC Serlo – RedOx-Reaktion Aufstellen und Ausgleichen | https://de.serlo.org/chemie/145927/redox-reaktion-aufstellen-und-ausgleichen
+SRC Serlo – RedOx-Reaktion | https://de.serlo.org/chemie/157600/redox-reaktion
+SRC Wikibooks – Anorganische Chemie für Schüler, Redoxreaktionen als Elektronenübergänge | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Redoxreaktionen_als_Elektronenübergänge
+LIC CC BY-SA 4.0
+
+== Metall trifft auf Nichtmetall
+FROM 1 3
+HOOK Aluminium gibt drei Elektronen ab, Sauerstoff nimmt vier. Wie geht das auf?
+GOAL Du formulierst die Redoxgleichung für ein Metall und ein Nichtmetall.
+T Reagiert ein Metall mit einem Nichtmetall, entsteht ein Salz. Das Metall wird oxidiert, das Nichtmetall reduziert. Du schreibst zuerst **zwei Teilgleichungen**, eine für die Abgabe und eine für die Aufnahme der Elektronen.
+T Nichtmetalle wie $\mathrm{O_2}$, $\mathrm{N_2}$, $\mathrm{F_2}$, $\mathrm{Cl_2}$, $\mathrm{Br_2}$ und $\mathrm{I_2}$ bestehen aus zweiatomigen Molekülen. So müssen sie auch in der Gleichung stehen.
+T Beide Teilgleichungen müssen **gleich viele Elektronen** haben. Du multiplizierst sie dafür auf das kleinste gemeinsame Vielfache (kgV). Dann addierst du sie, und die Elektronen fallen weg.
+K Teilgleichungen aufstellen, Elektronen angleichen, addieren.
+K Abgegebene Elektronen = aufgenommene Elektronen.
+K In der fertigen Gleichung stehen keine Elektronen mehr.
+E Natrium und Chlor :: $\mathrm{Na \rightarrow Na^+ + e^-}$ mal 2, $\mathrm{Cl_2 + 2\,e^- \rightarrow 2\,Cl^-}$: zusammen $\mathrm{2\,Na + Cl_2 \rightarrow 2\,NaCl}$.
+D Teilgleichung :: Gleichung, die nur die Oxidation oder nur die Reduktion zeigt
+D kleinstes gemeinsames Vielfaches :: kleinste Zahl, die durch beide Elektronenzahlen teilbar ist, kurz kgV
+D Gesamtgleichung :: Summe beider Teilgleichungen, ohne Elektronen
+M Oxidation eines Metalls :: \mathrm{M \rightarrow M^{z+} + z\,e^-} :: $z$ ist die Ladung des Metall-Ions.
+M Reduktion von Sauerstoff :: \mathrm{O_2 + 4\,e^- \rightarrow 2\,O^{2-}} :: Ein Molekül nimmt vier Elektronen auf.
+B Aluminium verbrennt :: Stelle die Gleichung für Aluminium und Sauerstoff auf. :: $\mathrm{4\,Al + 3\,O_2 \rightarrow 2\,Al_2O_3}$
+B> Oxidation aufschreiben. :: \mathrm{Al \rightarrow Al^{3+} + 3\,e^-}
+B> Reduktion aufschreiben. :: \mathrm{O_2 + 4\,e^- \rightarrow 2\,O^{2-}}
+B> Das kgV von 3 und 4 ist 12. Oxidation mal 4, Reduktion mal 3. :: \mathrm{4\,Al \rightarrow 4\,Al^{3+} + 12\,e^-}\quad \mathrm{3\,O_2 + 12\,e^- \rightarrow 6\,O^{2-}}
+B> Addieren und die Ionen zum Salz zusammenfassen. :: \mathrm{4\,Al + 3\,O_2 \rightarrow 2\,Al_2O_3}
+S Wenn es sofort passt
+N Magnesium gibt zwei Elektronen ab, ein $\mathrm{Br_2}$ nimmt zwei auf. Hier braucht es keinen Faktor: $\mathrm{Mg + Br_2 \rightarrow MgBr_2}$.
+N Bei Magnesium und Sauerstoff stehen 2 gegen 4. Du nimmst die Oxidation **mal 2**: $\mathrm{2\,Mg + O_2 \rightarrow 2\,MgO}$.
+Q Wie lautet die Gleichung für Calcium und Chlor?
++ $\mathrm{Ca + Cl_2 \rightarrow CaCl_2}$
+- $\mathrm{Ca + Cl \rightarrow CaCl}$
+- $\mathrm{2\,Ca + Cl_2 \rightarrow 2\,CaCl}$
+! Calcium gibt zwei Elektronen ab, $\mathrm{Cl_2}$ nimmt zwei auf.
+P# Lithium gibt ein Elektron ab. Wie viele Li-Atome braucht ein $\mathrm{O_2}$-Molekül? :: 4 ! $\mathrm{O_2}$ nimmt vier Elektronen auf: $\mathrm{4\,Li + O_2 \rightarrow 2\,Li_2O}$.
+S Elektronen angleichen
+N Aluminium gibt drei Elektronen ab, $\mathrm{Br_2}$ nimmt zwei auf. Das kgV ist **6**: Oxidation mal 2, Reduktion mal 3. Ergebnis: $\mathrm{2\,Al + 3\,Br_2 \rightarrow 2\,AlBr_3}$.
+N Kontrolle: links 2 Al und 6 Br, rechts 2 Al und 6 Br.
+Q Mit welchen Faktoren multiplizierst du bei Aluminium (3 Elektronen) und Schwefel (2 Elektronen)?
++ Oxidation mal 2, Reduktion mal 3
+- Oxidation mal 3, Reduktion mal 2
+- Oxidation mal 6, Reduktion mal 6
+! $2\cdot 3=6$ und $3\cdot 2=6$. Also $\mathrm{2\,Al + 3\,S \rightarrow Al_2S_3}$.
+P Wie lautet die Gleichung für Eisen und Chlor, wenn $\mathrm{Fe^{3+}}$ entsteht?
++ $\mathrm{2\,Fe + 3\,Cl_2 \rightarrow 2\,FeCl_3}$
+- $\mathrm{Fe + 3\,Cl_2 \rightarrow FeCl_3}$
+- $\mathrm{3\,Fe + 2\,Cl_2 \rightarrow 3\,FeCl_2}$
+! kgV von 3 und 2 ist 6. Links und rechts sind es 2 Fe und 6 Cl.
+P# Wie viele Elektronen werden bei $\mathrm{3\,Mg + N_2 \rightarrow Mg_3N_2}$ insgesamt übertragen? :: 6 ! Drei Mg geben je zwei Elektronen ab, zwei N nehmen je drei auf.
+W In $\mathrm{4\,Na + O_2 \rightarrow 2\,Na_2O}$ werden vier Elektronen übertragen. :: Jedes Na gibt eines ab, $\mathrm{O_2}$ nimmt vier auf.
+W Reagiert ein Metall mit einem Nichtmetall, wird das Metall oxidiert. :: Sie geben ihre Valenzelektronen ab.
+F Chlor schreibt man in Gleichungen als einzelnes Atom $\mathrm{Cl}$. :: Das Element besteht aus Molekülen $\mathrm{Cl_2}$.
+F In der Gesamtgleichung stehen links und rechts noch Elektronen. :: Sie kürzen sich weg, weil die Zahlen angeglichen sind.
+C Vor dem Addieren müssen beide Teilgleichungen gleich viele ___ haben. :: Elektronen :: Sie werden vom Metall zum Nichtmetall übertragen.
+O Ordne die Schritte zur Redoxgleichung :: Oxidation und Reduktion einzeln aufschreiben :: das kgV der Elektronen suchen :: beide Teilgleichungen multiplizieren :: addieren und Elektronen streichen :: Atome nachzählen
+Z Was ist das kgV, wenn 3 Elektronen abgegeben und 4 aufgenommen werden?
++ 12
+- 7
+- 24
+! 12 ist die kleinste Zahl, die durch 3 und 4 teilbar ist.
+X Welche Gleichung für Kalium und Brom stimmt?
++ $\mathrm{2\,K + Br_2 \rightarrow 2\,KBr}$
+- $\mathrm{K + Br_2 \rightarrow KBr_2}$
+- $\mathrm{K + Br \rightarrow KBr}$
+! $\mathrm{K}$ gibt ein Elektron ab, $\mathrm{Br_2}$ nimmt zwei auf.
+X Eisen rostet vereinfacht zu $\mathrm{Fe_2O_3}$. Welche Koeffizienten stimmen für $\mathrm{Fe + O_2 \rightarrow Fe_2O_3}$?
++ $4,\ 3,\ 2$
+- $2,\ 3,\ 1$
+- $4,\ 3,\ 1$
+! $4\cdot 3=12$ Elektronen und $3\cdot 4=12$. Rechts braucht es 2 $\mathrm{Fe_2O_3}$.
+X Was entsteht aus Magnesium und Stickstoff?
++ $\mathrm{Mg_3N_2}$
+- $\mathrm{Mg_2N_3}$
+- $\mathrm{MgN_2}$
+! Drei $\mathrm{Mg^{2+}}$ und zwei $\mathrm{N^{3-}}$ gleichen sich aus.
+X Wie lautet die Reduktion bei der Bildung von $\mathrm{AlF_3}$?
++ $\mathrm{F_2 + 2\,e^- \rightarrow 2\,F^-}$
+- $\mathrm{F_2 + e^- \rightarrow F_2^-}$
+- $\mathrm{Al + 3\,e^- \rightarrow Al^{3+}}$
+! Jedes der zwei F-Atome nimmt ein Elektron auf.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.4 1 :: Aluminium und Sauerstoff: Abgabe in Dreiern, Aufnahme in Vierern. Erst bei 12 Elektronen enden beide Reihen an derselben Stelle. :: $z_{ab}$ => ab; $z_{auf}$ => auf; z = 12 => 12 e⁻
+TPL 1:t3 1:t4 1:t2
+
+== Verbrennungen und der Test mit Oxidationszahlen
+FROM 2 3
+HOOK Ob Kerze oder Gasherd: Der Kohlenstoff gibt Elektronen ab, auch wenn du keine Ionen siehst.
+GOAL Du formulierst Verbrennungen und prüfst mit Oxidationszahlen, ob eine Reaktion eine Redoxreaktion ist.
+T Eine **Verbrennung** ist eine Reaktion mit Sauerstoff, bei der Wärme und Licht frei werden. Brennt ein Stoff aus C und H vollständig, entstehen $\mathrm{CO_2}$ und $\mathrm{H_2O}$.
+T Hier wandern keine ganzen Elektronen von Ion zu Ion, sondern Bindungselektronen verschieben sich. Darum arbeitest du mit Oxidationszahlen. In $\mathrm{CH_4}$ hat C $-\mathrm{IV}$, in $\mathrm{CO_2}$ $+\mathrm{IV}$: Der Kohlenstoff wird oxidiert. Sauerstoff sinkt von $0$ auf $-\mathrm{II}$: Er wird reduziert.
+T Der Test für jede Gleichung: Bestimme alle Oxidationszahlen links und rechts. **Ändern** sich welche, ist es eine Redoxreaktion. Bleiben alle gleich, ist es keine, zum Beispiel bei einer Protolyse.
+K Kohlenwasserstoff + $\mathrm{O_2}$ → $\mathrm{CO_2}$ + $\mathrm{H_2O}$ (vollständige Verbrennung).
+K Redoxreaktion: Mindestens zwei Oxidationszahlen ändern sich, eine steigt, eine sinkt.
+K Steht auf einer Seite ein Element und auf der anderen seine Verbindung, ist es praktisch immer eine Redoxreaktion.
+E Keine Redoxreaktion :: $\mathrm{HCl + NaOH \rightarrow NaCl + H_2O}$: Alle Oxidationszahlen bleiben gleich. Es wandert ein Proton.
+D Verbrennung :: Reaktion mit Sauerstoff, bei der Wärme und Licht frei werden
+D vollständige Verbrennung :: Verbrennung mit genug Sauerstoff; aus C wird $\mathrm{CO_2}$, aus H wird $\mathrm{H_2O}$
+D Thermitverfahren :: Aluminium entzieht Eisenoxid den Sauerstoff; flüssiges Eisen entsteht und verschweisst Schienen
+M Verbrennung von Methan :: \mathrm{CH_4 + 2\,O_2 \rightarrow CO_2 + 2\,H_2O} :: C geht von $-\mathrm{IV}$ auf $+\mathrm{IV}$, O von $0$ auf $-\mathrm{II}$.
+B Propan verbrennt :: Stelle die Gleichung für die vollständige Verbrennung von $\mathrm{C_3H_8}$ auf. :: $\mathrm{C_3H_8 + 5\,O_2 \rightarrow 3\,CO_2 + 4\,H_2O}$
+B> Produkte aufschreiben. :: \mathrm{C_3H_8 + O_2 \rightarrow CO_2 + H_2O}
+B> C ausgleichen, dann H. :: \mathrm{C_3H_8 + O_2 \rightarrow 3\,CO_2 + 4\,H_2O}
+B> O rechts zählen. :: 3\cdot 2 + 4\cdot 1 = 10
+B> 10 O-Atome sind 5 Moleküle $\mathrm{O_2}$. :: \mathrm{C_3H_8 + 5\,O_2 \rightarrow 3\,CO_2 + 4\,H_2O}
+S Verbrennungen ausgleichen
+N Gleiche zuerst C aus, dann H, und **zuletzt O**. Sauerstoff steht links allein, darum lässt er sich am Schluss frei anpassen.
+N Ethanol enthält selbst ein O: $\mathrm{C_2H_5OH + 3\,O_2 \rightarrow 2\,CO_2 + 3\,H_2O}$. Rechts sind es $4+3=7$ O-Atome, links $1+6=7$.
+Q# Wie viele $\mathrm{O_2}$ braucht es, um ein Molekül $\mathrm{C_2H_4}$ vollständig zu verbrennen? :: 3 ! Es entstehen 2 $\mathrm{CO_2}$ und 2 $\mathrm{H_2O}$, zusammen 6 O-Atome.
+P Welche Gleichung ist richtig ausgeglichen?
++ $\mathrm{2\,C_2H_6 + 7\,O_2 \rightarrow 4\,CO_2 + 6\,H_2O}$
+- $\mathrm{2\,C_2H_6 + 5\,O_2 \rightarrow 4\,CO_2 + 6\,H_2O}$
+- $\mathrm{C_2H_6 + 7\,O_2 \rightarrow 2\,CO_2 + 6\,H_2O}$
+! 4 C, 12 H und 14 O auf beiden Seiten.
+S Der Test mit Oxidationszahlen
+N Thermit: $\mathrm{Fe_2O_3 + 2\,Al \rightarrow 2\,Fe + Al_2O_3}$. Fe sinkt von $+\mathrm{III}$ auf $0$, Al steigt von $0$ auf $+\mathrm{III}$. **Redoxreaktion**, und Al ist das Reduktionsmittel.
+N Kalk brennen: $\mathrm{CaCO_3 \rightarrow CaO + CO_2}$. Ca bleibt $+\mathrm{II}$, C bleibt $+\mathrm{IV}$, O bleibt $-\mathrm{II}$. **Keine** Redoxreaktion, obwohl Sauerstoff vorkommt.
+Q Welche Reaktion ist eine Redoxreaktion?
++ $\mathrm{Zn + 2\,HCl \rightarrow ZnCl_2 + H_2}$
+- $\mathrm{NH_3 + HCl \rightarrow NH_4Cl}$
+- $\mathrm{CaO + CO_2 \rightarrow CaCO_3}$
+! Zn steigt von $0$ auf $+\mathrm{II}$, H sinkt von $+\mathrm{I}$ auf $0$.
+P# Um wie viel steigt die Oxidationszahl von C, wenn $\mathrm{CH_4}$ zu $\mathrm{CO_2}$ verbrennt? :: 8 ! Von $-4$ auf $+4$.
+P $\mathrm{2\,CO + O_2 \rightarrow 2\,CO_2}$: Was wird oxidiert?
++ C, von $+\mathrm{II}$ auf $+\mathrm{IV}$
+- O, von $-\mathrm{II}$ auf $0$
+- C, von $0$ auf $+\mathrm{IV}$
+! In $\mathrm{CO}$ hat C $+\mathrm{II}$, weil O $-\mathrm{II}$ hat.
+W Bei jeder Verbrennung mit $\mathrm{O_2}$ wird Sauerstoff reduziert. :: Er sinkt von $0$ meist auf $-\mathrm{II}$.
+W $\mathrm{2\,H_2 + O_2 \rightarrow 2\,H_2O}$ ist eine Redoxreaktion. :: H steigt auf $+\mathrm{I}$, O sinkt auf $-\mathrm{II}$.
+F Jede Reaktion, in der Sauerstoff-Atome vorkommen, ist eine Redoxreaktion. :: Beim Kalkbrennen ändert sich keine Oxidationszahl.
+F Bei der Verbrennung von Methan wird der Wasserstoff oxidiert. :: H bleibt $+\mathrm{I}$. Nur C und O ändern sich.
+C Ändert sich keine Oxidationszahl, ist es keine ___. :: Redoxreaktion :: Zum Beispiel bei einer Protolyse.
+O So gleichst du eine Verbrennung aus :: $\mathrm{CO_2}$ und $\mathrm{H_2O}$ als Produkte notieren :: C ausgleichen :: H ausgleichen :: O zählen und $\mathrm{O_2}$ anpassen
+Z Was ist das Oxidationsmittel, wenn Butan brennt?
++ $\mathrm{O_2}$
+- Butan
+- $\mathrm{CO_2}$
+! Sauerstoff nimmt Elektronen auf und wird reduziert.
+X Wie viele $\mathrm{H_2O}$ entstehen aus einem Molekül $\mathrm{C_5H_{12}}$?
++ 6
+- 12
+- 5
+! 12 H-Atome ergeben 6 Moleküle Wasser.
+X $\mathrm{CuO + H_2 \rightarrow Cu + H_2O}$: Was stimmt?
++ Cu wird reduziert, H wird oxidiert
+- Cu wird oxidiert, H wird reduziert
+- Es ist keine Redoxreaktion
+! Cu sinkt von $+\mathrm{II}$ auf $0$, H steigt von $0$ auf $+\mathrm{I}$.
+X Welche Reaktion ist keine Redoxreaktion?
++ $\mathrm{H_3O^+ + OH^- \rightarrow 2\,H_2O}$
+- $\mathrm{C + O_2 \rightarrow CO_2}$
+- $\mathrm{2\,Na + Cl_2 \rightarrow 2\,NaCl}$
+! H bleibt $+\mathrm{I}$, O bleibt $-\mathrm{II}$. Es ist eine Protolyse.
+X Wie viele $\mathrm{O_2}$ braucht $\mathrm{C_6H_{12}O_6}$ für die vollständige Verbrennung zu 6 $\mathrm{CO_2}$ und 6 $\mathrm{H_2O}$?
++ 6
+- 9
+- 12
+! Rechts sind es 18 O-Atome. 6 bringt der Zucker mit, es fehlen 12, also 6 $\mathrm{O_2}$.
+FIG 1.3 1
+TPL 1:t1 1:h3

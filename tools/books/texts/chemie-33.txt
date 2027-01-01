@@ -1,0 +1,89 @@
+# Konstitutionsisomerie | 🧩
+SUM Gleiche Summenformel, andere Verknüpfung: Konstitutionsisomere sind verschiedene Stoffe aus denselben Atomen.
+SRC Serlo – Konstitutionsisomerie | https://de.serlo.org/chemie/214823/konstitutionsisomerie
+SRC Serlo – Isomerie | https://de.serlo.org/chemie/25369/isomerie
+SRC Serlo – Alkane | https://de.serlo.org/chemie/77792/alkane
+LIC CC BY-SA 4.0
+
+== Gleiche Atome, anderer Bauplan
+FROM 1 2 3
+HOOK Aus denselben neun Atomen entsteht Trinkalkohol oder ein Treibgas für Sprays.
+GOAL Du definierst Konstitutionsisomerie und findest Isomere zu einfachen Formeln.
+T Die Summenformel sagt nur, wie viele Atome ein Molekül hat. Sie sagt nicht, wer mit wem verbunden ist. Diese Reihenfolge der Verknüpfung heisst **Konstitution**.
+T **Konstitutionsisomere** haben dieselbe Summenformel, aber die Atome sind verschieden verknüpft. Um das eine in das andere umzubauen, müsstest du Bindungen brechen und neu knüpfen.
+T Isomere sind verschiedene Stoffe. Sie haben verschiedene Siedetemperaturen und reagieren oft ganz anders.
+T Häufig gibt es drei Arten: Die Kette ist anders **verzweigt**, eine Gruppe sitzt an einer anderen **Stelle**, oder aus denselben Atomen entsteht eine andere **funktionelle Gruppe**.
+K Gleiche Summenformel, andere Verknüpfung.
+K Isomere sind verschiedene Stoffe mit eigenen Eigenschaften.
+K Drehen oder Umklappen der Zeichnung ergibt kein neues Isomer.
+E $\mathrm{C_2H_6O}$ :: Ethanol $\mathrm{CH_3{-}CH_2{-}OH}$ siedet bei 78 °C, Dimethylether $\mathrm{CH_3{-}O{-}CH_3}$ bei $-25$ °C.
+D Konstitution :: Reihenfolge, in der die Atome eines Moleküls verbunden sind
+D Isomere :: verschiedene Stoffe mit derselben Summenformel
+D Konstitutionsisomere :: Isomere, deren Atome verschieden verknüpft sind
+D Stereoisomere :: Isomere mit gleicher Verknüpfung, aber anderer Lage im Raum
+S Verschiedene Ketten
+N Zu $\mathrm{C_4H_{10}}$ gibt es zwei Stoffe: Butan mit gerader Kette und 2-Methylpropan mit einem Zweig. Beide haben 4 C und 10 H. Im 2-Methylpropan ist ein C-Atom mit **drei** anderen C verbunden, im Butan keines.
+N Bei $\mathrm{C_5H_{12}}$ sind es drei: Pentan, 2-Methylbutan und 2,2-Dimethylpropan. Je mehr C-Atome, desto mehr Isomere.
+Q Warum sind Butan und 2-Methylpropan Konstitutionsisomere?
++ Die Formel ist gleich, die C-Atome sind anders verbunden
+- Die Formel ist verschieden, die Siedetemperatur ist gleich
+- Die Verknüpfung ist gleich, nur die Zeichnung ist gedreht
+! Beide sind $\mathrm{C_4H_{10}}$, aber einmal gerade, einmal verzweigt.
+P# Wie viele verschiedene Alkane haben die Formel $\mathrm{C_5H_{12}}$? :: 3 ! Gerade Kette, ein Zweig, zwei Zweige.
+P Du zeichnest Butan einmal gestreckt und einmal mit einem Knick. Was hast du?
++ zweimal denselben Stoff
+- zwei Konstitutionsisomere
+- zwei Stoffe mit anderer Formel
+! Die Reihenfolge C–C–C–C bleibt gleich. Einfachbindungen sind drehbar.
+S Andere Stelle, andere Gruppe
+N Propan-1-ol $\mathrm{CH_3{-}CH_2{-}CH_2{-}OH}$ und Propan-2-ol $\mathrm{CH_3{-}CHOH{-}CH_3}$ sind Isomere: Die OH-Gruppe sitzt an einer anderen **Stelle**.
+N Bei Ethanol und Dimethylether ist sogar die **Stoffklasse** anders. Ethanol hat eine OH-Gruppe und bildet Wasserstoffbrücken. Es ist flüssig. Dimethylether hat keine und ist ein Gas.
+Q Welcher Stoff ist ein Isomer von Ethanol $\mathrm{C_2H_6O}$?
++ $\mathrm{CH_3{-}O{-}CH_3}$
+- $\mathrm{CH_3{-}CH_3}$
+- $\mathrm{CH_3{-}OH}$
+! Er hat ebenfalls 2 C, 6 H und 1 O.
+P Welche zwei Stoffe sind Konstitutionsisomere?
++ Propan-1-ol und Propan-2-ol
+- Propan-1-ol und Propan
+- Propan-1-ol und Butan-1-ol
+! Propan-1-ol und Propan-2-ol haben beide die Formel $\mathrm{C_3H_8O}$.
+P Woran siehst du zuerst, dass zwei Stoffe keine Isomere sein können?
++ Die Summenformeln sind verschieden
+- Die Siedetemperaturen sind verschieden
+- Die Strukturformeln sehen anders aus
+! Gleiche Summenformel ist die Bedingung. Verschiedene Siedetemperaturen sind bei Isomeren normal.
+W Isomere können ganz verschiedene Siedetemperaturen haben. :: Ethanol 78 °C, Dimethylether $-25$ °C.
+W Cyclohexan und Hex-1-en sind Konstitutionsisomere. :: Beide sind $\mathrm{C_6H_{12}}$, einmal Ring, einmal Kette mit Doppelbindung.
+F Zu Propan $\mathrm{C_3H_8}$ gibt es ein verzweigtes Isomer. :: Drei C-Atome lassen sich nur zu einer Kette verbinden.
+F Ein Isomer entsteht, wenn sich das Molekül um eine Einfachbindung dreht. :: Dabei bleibt die Verknüpfung gleich.
+C Die Reihenfolge, in der die Atome verbunden sind, heisst ___. :: Konstitution :: Sie ist bei Butan und 2-Methylpropan verschieden.
+O So findest du die Alkane zu $\mathrm{C_5H_{12}}$ :: die gerade Kette zeichnen :: die Kette um ein C kürzen und es als Zweig anhängen :: die Kette nochmals kürzen und zwei Zweige anhängen :: Doppelte streichen
+Z Was ist bei Konstitutionsisomeren gleich?
++ die Summenformel
+- die Verknüpfung
+- die Siedetemperatur
+! Verschieden ist die Verknüpfung und damit auch die Eigenschaften.
+X Wie viele Konstitutionsisomere gibt es zu $\mathrm{C_4H_{10}}$?
++ 2
+- 3
+- 1
+! Butan und 2-Methylpropan.
+X Welcher Stoff ist ein Isomer von Pentan?
++ 2-Methylbutan
+- 2-Methylpentan
+- Cyclopentan
+! $\mathrm{C_5H_{12}}$. 2-Methylpentan hat 6 C, Cyclopentan nur 10 H.
+X Warum siedet Ethanol höher als Dimethylether?
++ Ethanol bildet Wasserstoffbrücken
+- Ethanol hat mehr Atome
+- Ethanol ist verzweigt
+! Die OH-Gruppe macht den Unterschied. Die Anzahl Atome ist gleich.
+X Was müsste geschehen, um Butan in 2-Methylpropan umzuwandeln?
++ Bindungen brechen und neu knüpfen
+- Bindungen nur drehen
+- H-Atome entfernen
+! Die Verknüpfung ist anders, das geht nicht ohne Bindungsbruch.
+FIG 1.0 intro
+FIG 1.2 0 :: Jeder Punkt ist ein C-Atom, immer sind es fünf. Gelb sind die Verzweigungen an C2. :: n-Pentan => Pentan; Isopentan => 2-Methylbutan; Neopentan => Dimethylpropan; [0, 10, 0, 3.8] => [0, 10.5, 0, 3.8]
+FIG 1.3 1

@@ -1,0 +1,91 @@
+# pH-Indikatoren | 🎨
+SUM Indikatoren sind Farbstoffe, die selbst Säuren oder Basen sind. Ihre Farbe verrät, in welchem Bereich der pH-Wert liegt.
+SRC Serlo – Nachweis von Säuren und Basen | https://de.serlo.org/chemie/77828/nachweis-von-saeuren-und-basen
+SRC Serlo – Rotkohlsaft als pH-Indikator | https://de.serlo.org/chemie/201470/rotkohlsaft-als-ph-indikator
+SRC Wikibooks – Anorganische Chemie für Schüler, Säure-Base-Gleichgewichte | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Säure-Base-Gleichgewichte
+LIC CC BY-SA 4.0
+
+== Warum Indikatoren die Farbe wechseln
+FROM 1 2 3
+HOOK Rotkohlsaft wird mit Essig rot und mit Seifenwasser blau. Dahinter steckt ein Proton.
+GOAL Du beschreibst, wie ein pH-Indikator funktioniert und was seine Farbe aussagt.
+T Ein **pH-Indikator** ist ein Farbstoff, der je nach pH-Wert eine andere Farbe zeigt. Damit siehst du ohne Messgerät, ob eine Lösung sauer oder basisch ist. Beispiele sind Bromthymolblau, Phenolphthalein und der Saft von Rotkohl.
+T Der Indikator ist selbst eine schwache Säure. Die Säureform $\mathrm{HInd}$ hat eine andere Farbe als die korrespondierende Base $\mathrm{Ind^-}$. Zwischen beiden besteht ein **Gleichgewicht**.
+T In einer sauren Lösung hat es viele $\mathrm{H_3O^+}$. Sie schieben das Gleichgewicht zur Säureform. In einer basischen Lösung fehlen $\mathrm{H_3O^+}$, und die Basenform überwiegt.
+T Der Wechsel geschieht nicht auf einen Schlag, sondern über etwa zwei pH-Einheiten. Dieser **Umschlagbereich** liegt bei jedem Indikator an einer anderen Stelle. Er muss nicht bei pH 7 liegen. Ein paar Tropfen Indikator genügen, sonst verändert er selbst den pH-Wert.
+K Indikator = schwache Säure, deren Säure- und Basenform verschieden gefärbt sind.
+K pH unter dem Umschlagbereich: Säureform überwiegt. pH darüber: Basenform überwiegt.
+K Jeder Indikator hat seinen eigenen Umschlagbereich.
+E Bromthymolblau :: gelb unter pH 6,2, grün um pH 7, blau über pH 7,6
+D pH-Indikator :: Farbstoff, dessen Farbe vom pH-Wert abhängt
+D Umschlagbereich :: pH-Bereich, in dem ein Indikator die Farbe wechselt
+D Universalindikator :: Mischung mehrerer Indikatoren, die fast jeder pH-Stufe eine eigene Farbe gibt
+D Anthocyane :: Farbstoffe im Rotkohl und in vielen Beeren, die als Indikator wirken
+M Gleichgewicht des Indikators :: \mathrm{HInd + H_2O \rightleftharpoons Ind^- + H_3O^+} :: $\mathrm{HInd}$ und $\mathrm{Ind^-}$ haben verschiedene Farben.
+S Zwei Formen, zwei Farben
+N Gib Säure zu einer Lösung mit Bromthymolblau. Es kommen $\mathrm{H_3O^+}$ dazu, und sie geben Protonen an $\mathrm{Ind^-}$ ab. Das Gleichgewicht weicht aus, **nach links**: Die Lösung wird gelb.
+N Gibst du Lauge dazu, nehmen die $\mathrm{OH^-}$ die $\mathrm{H_3O^+}$ weg. Neue $\mathrm{Ind^-}$ entstehen, die Lösung wird blau.
+Q Warum wird Bromthymolblau in Säure gelb?
++ Viele $\mathrm{H_3O^+}$ schieben das Gleichgewicht zur Form $\mathrm{HInd}$
+- Viele $\mathrm{H_3O^+}$ schieben das Gleichgewicht zur Form $\mathrm{Ind^-}$
+- Die Säure selbst ist gelb und färbt die Lösung
+! Nach Le Châtelier wird ein Teil der zusätzlichen $\mathrm{H_3O^+}$ verbraucht. Dabei entsteht $\mathrm{HInd}$.
+P Was ist $\mathrm{Ind^-}$ gegenüber $\mathrm{HInd}$?
++ die korrespondierende Base
+- die korrespondierende Säure
+- ein Katalysator
+! $\mathrm{Ind^-}$ hat ein Proton weniger.
+P Du gibst zu gelbem Bromthymolblau viel Natronlauge. Welche Farbe siehst du am Schluss?
++ blau
+- gelb
+- farblos
+! In basischer Lösung überwiegt $\mathrm{Ind^-}$, und das ist blau.
+S Den richtigen Bereich lesen
+N Methylorange wechselt zwischen pH 3,1 und 4,4 von Rot nach Gelb. **Phenolphthalein** ist bis etwa pH 8 farblos und wird bis etwa pH 10 pink.
+N Ein einzelner Indikator grenzt den pH also nur ein. Bleibt Phenolphthalein farblos, weisst du: Der pH ist unter etwa 8. Ob die Lösung sauer oder neutral ist, weisst du noch nicht.
+N Der **Universalindikator** mischt mehrere Farbstoffe. Mit einer Farbskala liest du den ungefähren pH-Wert ab: rot für stark sauer, grün für neutral, blau bis violett für stark basisch.
+Q Eine Lösung färbt Methylorange gelb und lässt Phenolphthalein farblos. Welcher pH ist möglich?
++ 6
+- 2
+- 11
+! Gelb heisst über 4,4. Farblos heisst unter etwa 8.
+P Welcher Indikator unterscheidet pH 6 und pH 8 am besten?
++ Bromthymolblau
+- Methylorange
+- Phenolphthalein
+! Er ist bei 6 gelb und bei 8 blau. Methylorange ist bei beiden gelb, Phenolphthalein bei beiden farblos oder kaum gefärbt.
+G Eine Mischung aus mehreren Indikatoren heisst ___. :: Universalindikator :: Er gilt für die ganze Skala. ! Jede pH-Stufe hat ungefähr ihre eigene Farbe.
+W Ein Indikator reagiert selbst als Säure oder Base. :: Er gibt Protonen ab oder nimmt sie auf und ändert so seine Farbe.
+W Man gibt nur wenige Tropfen Indikator zu. :: Er ist selbst eine Säure und soll den pH-Wert der Probe kaum ändern.
+F Alle Indikatoren wechseln bei pH 7 die Farbe. :: Methylorange wechselt zum Beispiel zwischen 3,1 und 4,4.
+F Bleibt Phenolphthalein farblos, ist die Lösung sicher sauer. :: Auch eine neutrale Lösung lässt es farblos.
+C Der pH-Bereich, in dem ein Indikator die Farbe wechselt, heisst ___. :: Umschlagbereich :: Bei Bromthymolblau reicht er von pH 6,2 bis 7,6.
+O Säure kommt zur blauen Lösung von Bromthymolblau. Ordne :: Die Konzentration von $\mathrm{H_3O^+}$ steigt :: $\mathrm{Ind^-}$ nimmt Protonen auf :: $\mathrm{HInd}$ überwiegt :: Die Lösung ist gelb
+Z Was unterscheidet $\mathrm{HInd}$ und $\mathrm{Ind^-}$?
++ ein Proton und die Farbe
+- ein Elektron und die Farbe
+- nur die Farbe
+! Es ist ein korrespondierendes Säure-Base-Paar mit zwei Farben.
+X Welche Farbe zeigt Phenolphthalein in Natronlauge mit pH 12?
++ pink
+- farblos
+- gelb
+! Über etwa pH 10 liegt fast nur die pinke Form vor.
+X Warum sieht man im Umschlagbereich eine Mischfarbe?
++ Beide Formen sind in ähnlicher Menge da
+- Der Farbstoff wird durch Wasser zerstört
+- Ein dritter Farbstoff entsteht
+! Bromthymolblau wird grün, weil Gelb und Blau zusammenkommen.
+X Zitronensaft hat pH 2,5. Was zeigt Methylorange?
++ rot
+- gelb
+- blau
+! Unter pH 3,1 überwiegt die rote Säureform.
+X Was sagt dir ein Indikator?
++ in welchem Bereich der pH-Wert liegt
+- welche Säure in der Lösung ist
+- wie stark die gelöste Säure ist
+! Er reagiert auf $c(\mathrm{H_3O^+})$, nicht auf die Art oder die Stärke der Säure.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.3 1

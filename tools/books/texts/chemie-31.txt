@@ -1,0 +1,92 @@
+# Die Vielfalt der Kohlenstoffverbindungen | 🧱
+SUM Warum ein einziges Element Millionen verschiedener Verbindungen bildet.
+SRC Serlo – Kohlenwasserstoffe | https://de.serlo.org/chemie/127338/kohlenwasserstoffe
+SRC Serlo – Nomenklatur funktioneller Gruppen | https://de.serlo.org/chemie/160297/nomenklatur-funktioneller-gruppen
+SRC Serlo – Isomerie | https://de.serlo.org/chemie/25369/isomerie
+LIC CC BY-SA 4.0
+
+== Ein Element, Millionen Stoffe
+FROM 1 2 3
+HOOK Benzin, Zucker, Plastik und dein Körper haben dasselbe Gerüst: Ketten und Ringe aus Kohlenstoff.
+GOAL Du erklärst, warum es so viele verschiedene Kohlenstoffverbindungen gibt.
+T Die **organische Chemie** ist die Chemie der Kohlenstoffverbindungen. Es gibt viele Millionen davon. Ausgenommen sind einige einfache Stoffe wie $\mathrm{CO_2}$ und die Carbonate. Sie zählen zur anorganischen Chemie. Die wichtigsten Quellen organischer Stoffe sind Lebewesen sowie Erdöl und Erdgas, zwei Gemische aus Kohlenwasserstoffen.
+T Der wichtigste Grund ist der Bau des C-Atoms. Es hat vier Valenzelektronen und geht darum **vier Bindungen** ein. Ausserdem sind Bindungen zwischen C-Atomen stabil. So können sich C-Atome fast beliebig oft miteinander verbinden.
+T Daraus entstehen Ketten, Verzweigungen und Ringe, mit Einfach-, Doppel- und Dreifachbindungen.
+T Dazu kommen andere Atome wie O, N, S oder Halogene. Solche **funktionellen Gruppen** geben dem Molekül neue Eigenschaften. Und dieselben Atome lassen sich oft verschieden verknüpfen.
+K Kohlenstoff geht vier Bindungen ein.
+K C-Atome bilden stabile Ketten, Verzweigungen und Ringe.
+K Mehrfachbindungen, andere Atome und verschiedene Verknüpfungen vervielfachen die Möglichkeiten.
+E Zwei C-Atome, viele Stoffe :: Ethan $\mathrm{C_2H_6}$, Ethen $\mathrm{C_2H_4}$, Ethin $\mathrm{C_2H_2}$, Ethanol $\mathrm{C_2H_5OH}$, Essigsäure $\mathrm{CH_3COOH}$
+D organische Chemie :: Chemie der Kohlenstoffverbindungen, ohne einige einfache wie $\mathrm{CO_2}$ und Carbonate
+D Kohlenwasserstoff :: Verbindung, die nur aus C- und H-Atomen besteht
+D funktionelle Gruppe :: Atomgruppe, die Eigenschaften und Reaktionen eines Moleküls stark prägt
+D Skelettformel :: Zickzack-Zeichnung, in der jede Ecke und jedes Ende ein C-Atom ist; H an C wird weggelassen
+S Vier Arme pro Atom
+N Im Methan $\mathrm{CH_4}$ zeigen die vier Bindungen in die Ecken eines **Tetraeders**. Ersetzt du ein H durch ein weiteres C-Atom, wächst die Kette.
+N Zeichnest du eine Skelettformel, steht jede Ecke und jedes Ende für ein C-Atom. Die H-Atome denkst du dir dazu, bis jedes C vier Bindungen hat.
+Q Warum bildet Kohlenstoff viel grössere Moleküle als Sauerstoff?
++ C geht vier Bindungen ein, auch mit anderen C
+- C geht zwei Bindungen ein und zieht Elektronen stärker an
+- C ist auf der Erde viel häufiger als Sauerstoff
+! Mit vier Bindungen bleiben in der Kette immer noch Plätze frei. O hat nur zwei.
+P# In einer Kette ist ein C-Atom mit zwei anderen C-Atomen einfach verbunden. Wie viele H-Atome trägt es, wenn sonst nur H daran hängt? :: 2 ! Vier Bindungen minus zwei.
+S Ketten, Zweige, Ringe
+N Mit vier C-Atomen kannst du eine gerade Kette bauen, eine verzweigte oder einen Ring. Die Kette und die verzweigte Form haben beide die Formel $\mathrm{C_4H_{10}}$. Schon bei neun C-Atomen gibt es **35 Alkane** mit derselben Formel $\mathrm{C_9H_{20}}$.
+N Auch zwischen den C-Atomen gibt es Auswahl: Einfach-, Doppel- oder Dreifachbindung.
+Q Ein C-Atom ist über eine Doppelbindung mit einem anderen C verbunden. Wie viele weitere Einfachbindungen hat es?
++ 2
+- 3
+- 1
+! Die Doppelbindung zählt als zwei. Es bleiben zwei, wie bei $\mathrm{H_2C{=}CH_2}$.
+P Wo sitzt in der Skelettformel ein C-Atom?
++ an jeder Ecke und an jedem Ende
+- nur an den Ecken
+- in der Mitte jedes Strichs
+! Die Striche sind Bindungen zwischen C-Atomen.
+S Andere Atome einbauen
+N Setzt du bei Ethan zwischen C und H ein O ein, erhältst du Ethanol. Aus einem Gas wird eine Flüssigkeit, die sich mit Wasser mischt. Die OH-Gruppe ist eine **funktionelle Gruppe**.
+N Häufig sind O, N, S und die Halogene F, Cl, Br und I.
+Q Was verändert eine funktionelle Gruppe?
++ Eigenschaften und Reaktionen des Moleküls
+- die Anzahl Bindungen, die jedes C-Atom eingeht
+- nur den Namen des Stoffes
+! C bleibt vierbindig. Aber Ethanol verhält sich ganz anders als Ethan.
+P Welcher Stoff ist ein Kohlenwasserstoff?
++ $\mathrm{C_3H_8}$
+- $\mathrm{C_2H_5OH}$
+- $\mathrm{CO_2}$
+! Kohlenwasserstoffe enthalten nur C und H.
+W C-Atome können Ringe bilden. :: Zum Beispiel Cyclohexan mit sechs C-Atomen im Ring.
+W Verschiedene Stoffe können dieselbe Summenformel haben. :: Zu $\mathrm{C_4H_{10}}$ gehören zwei Stoffe.
+F Ein C-Atom in der Mitte einer Kette hat nur zwei Bindungen. :: Es hat vier. Zwei gehen zu C-Atomen, die anderen meist zu H.
+F Jede Verbindung mit C zählt zur organischen Chemie. :: $\mathrm{CO_2}$ und Carbonate zählen zur anorganischen.
+C In organischen Molekülen geht ein C-Atom ___ Bindungen ein. :: vier | 4 :: So viele Valenzelektronen hat es.
+Z Was ist der Hauptgrund für die Vielfalt?
++ C-Atome verbinden sich fast beliebig miteinander
+- C-Atome kommen in vielen Isotopen vor
+- C-Atome geben leicht Elektronen ab
+! Vier stabile Bindungen pro Atom erlauben Ketten, Zweige und Ringe.
+X Welche Aussage zur Kohlenstoffkette stimmt?
++ Sie kann verzweigt sein
+- Sie hat höchstens zehn C-Atome
+- Sie enthält nur Einfachbindungen
+! Länge, Zweige und Art der Bindung sind alle variabel.
+X Wie viele H-Atome hat ein C-Atom am Ende einer Kette mit Einfachbindungen, wenn sonst nur H daran hängt?
++ 3
+- 2
+- 4
+! Eine Bindung geht zum Nachbarn, drei bleiben für H.
+X Welche Möglichkeit erhöht die Vielfalt nicht?
++ C-Atome mit fünf Bindungen
+- C-Atome mit Dreifachbindungen
+- Ketten mit eingebautem Stickstoff
+! C hat nie fünf Bindungen, das würde die Oktettregel verletzen.
+X Wo kommen Kohlenwasserstoffe vor allem vor?
++ in Erdöl und Erdgas
+- in Meersalz
+- in Kalkstein
+! Sie dienen als Brennstoffe und als Rohstoff für viele organische Stoffe.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.3 1 :: Je vier C-Kugeln, dazu zehn H (nicht gezeichnet). Links in einer Reihe, rechts mit einem Zweig. :: n-Butan => Butan; Isobutan => 2-Methylpropan
+FIG 1.6 2

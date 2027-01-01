@@ -1,0 +1,165 @@
+# Oxidation und Reduktion | 🔋
+SUM Oxidation ist Elektronenabgabe, Reduktion ist Elektronenaufnahme. Oxidationszahlen machen diese Übertragung sichtbar.
+SRC Serlo – Oxidation | https://de.serlo.org/chemie/154812/oxidation
+SRC Serlo – Reduktion | https://de.serlo.org/chemie/154665/reduktion
+SRC Wikibooks – Anorganische Chemie für Schüler, Redoxreaktionen als Elektronenübergänge | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Redoxreaktionen_als_Elektronenübergänge
+SRC Serlo – Die Oxidationszahl, die Oxidationsstufe | https://de.serlo.org/chemie/152323/die-oxidationszahl-die-oxidationsstufe
+LIC CC BY-SA 4.0
+
+== Elektronen abgeben, Elektronen aufnehmen
+FROM 1 2 3
+HOOK Ein Feuer kann auch ohne Sauerstoff brennen. Entscheidend sind die Elektronen.
+GOAL Du definierst Oxidation und Reduktion und erkennst, wer oxidiert und wer reduziert wird.
+T Früher nannte man nur die Reaktion mit Sauerstoff «Oxidation». Aluminium verbrennt aber auch in Brom, mit Flamme und weissem Produkt. In beiden Fällen gibt das Aluminium Elektronen ab. Darum gilt heute die allgemeinere Definition.
+T **Oxidation** ist die Abgabe von Elektronen. **Reduktion** ist die Aufnahme von Elektronen.
+T Elektronen verschwinden nicht und entstehen nicht aus dem Nichts. Gibt ein Teilchen Elektronen ab, nimmt ein anderes sie auf. Oxidation und Reduktion laufen darum immer zusammen ab, als **Redoxreaktion**.
+T Der Stoff, der Elektronen aufnimmt, heisst **Oxidationsmittel**: Er oxidiert den anderen und wird selbst reduziert. Der Stoff, der Elektronen abgibt, heisst **Reduktionsmittel**. Er wird selbst oxidiert.
+K Oxidation: Elektronen abgeben. Reduktion: Elektronen aufnehmen.
+K Beides geschieht immer gleichzeitig.
+K Das Oxidationsmittel wird reduziert, das Reduktionsmittel wird oxidiert.
+E Magnesium und Brom :: $\mathrm{Mg \rightarrow Mg^{2+} + 2\,e^-}$ ist die Oxidation, $\mathrm{Br_2 + 2\,e^- \rightarrow 2\,Br^-}$ die Reduktion.
+D Oxidation :: Abgabe von Elektronen
+D Reduktion :: Aufnahme von Elektronen
+D Redoxreaktion :: Reaktion, bei der Elektronen von einem Teilchen auf ein anderes übergehen
+D Oxidationsmittel :: Stoff, der Elektronen aufnimmt und damit den Partner oxidiert
+D Reduktionsmittel :: Stoff, der Elektronen abgibt und damit den Partner reduziert
+M Oxidation :: \mathrm{Zn \rightarrow Zn^{2+} + 2\,e^-} :: Die abgegebenen Elektronen stehen rechts.
+M Reduktion :: \mathrm{Cu^{2+} + 2\,e^- \rightarrow Cu} :: Die aufgenommenen Elektronen stehen links.
+S Zwei Teilgleichungen
+N Magnesium hat zwei Valenzelektronen und gibt sie ab: $\mathrm{Mg \rightarrow Mg^{2+} + 2\,e^-}$. Das ist die **Oxidation**. Die Elektronen stehen rechts, weil sie frei werden.
+N Ein Brom-Molekül nimmt zwei Elektronen auf: $\mathrm{Br_2 + 2\,e^- \rightarrow 2\,Br^-}$. Das ist die **Reduktion**. Die Elektronen stehen links.
+Q Was ist $\mathrm{Al \rightarrow Al^{3+} + 3\,e^-}$?
++ eine Oxidation
+- eine Reduktion
+- eine Protolyse
+! Aluminium gibt drei Elektronen ab.
+P# Wie viele Elektronen nimmt ein $\mathrm{O_2}$-Molekül auf, wenn daraus zwei $\mathrm{O^{2-}}$ werden? :: 4 ! Jedes O-Atom nimmt zwei Elektronen auf: $\mathrm{O_2 + 4\,e^- \rightarrow 2\,O^{2-}}$.
+P Welche Teilgleichung ist eine Reduktion?
++ $\mathrm{S + 2\,e^- \rightarrow S^{2-}}$
+- $\mathrm{Na \rightarrow Na^+ + e^-}$
+- $\mathrm{Fe^{2+} \rightarrow Fe^{3+} + e^-}$
+! Bei einer Reduktion stehen die Elektronen links.
+S Wer oxidiert wen?
+N Ein Zinkstück in einer Lösung mit $\mathrm{Cu^{2+}}$ überzieht sich mit Kupfer: $\mathrm{Zn + Cu^{2+} \rightarrow Zn^{2+} + Cu}$. Zink gibt die Elektronen ab, es **wird oxidiert**. $\mathrm{Cu^{2+}}$ nimmt sie auf, es **wird reduziert**.
+N Die Namen der Mittel sagen, was sie mit dem Partner machen. Zink reduziert das Kupfer-Ion, also ist Zink das Reduktionsmittel. $\mathrm{Cu^{2+}}$ ist das Oxidationsmittel.
+Q Was ist Sauerstoff, wenn Magnesium an der Luft verbrennt?
++ das Oxidationsmittel, er wird reduziert
+- das Oxidationsmittel, er wird oxidiert
+- das Reduktionsmittel, er wird reduziert
+! Sauerstoff nimmt die Elektronen des Magnesiums auf.
+P $\mathrm{2\,Na + Cl_2 \rightarrow 2\,NaCl}$: Was ist das Reduktionsmittel?
++ $\mathrm{Na}$
+- $\mathrm{Cl_2}$
+- $\mathrm{NaCl}$
+! Natrium gibt je ein Elektron ab und wird zu $\mathrm{Na^+}$.
+P $\mathrm{Fe + Cu^{2+} \rightarrow Fe^{2+} + Cu}$: Welches Teilchen wird reduziert?
++ $\mathrm{Cu^{2+}}$
+- $\mathrm{Fe}$
+- $\mathrm{Fe^{2+}}$
+! $\mathrm{Cu^{2+}}$ nimmt zwei Elektronen auf und wird zu $\mathrm{Cu}$.
+W Eine Oxidation ist auch ohne Sauerstoff möglich. :: Es zählt nur die Abgabe von Elektronen, zum Beispiel an Brom.
+W Das Reduktionsmittel wird bei der Reaktion selbst oxidiert. :: Es gibt die Elektronen ab.
+F Bei einer Reduktion werden Elektronen abgegeben, weil «reduzieren» weniger heisst. :: Bei der Reduktion kommen Elektronen dazu. Kleiner wird die Ladung.
+F Eine Oxidation kann allein ablaufen. :: Jemand muss die Elektronen aufnehmen.
+C Die Abgabe von Elektronen heisst ___. :: Oxidation :: Das Gegenstück dazu ist die Reduktion.
+Z Was macht ein Oxidationsmittel?
++ Es nimmt Elektronen auf
+- Es gibt Elektronen ab
+- Es gibt Protonen ab
+! Es nimmt dem Partner Elektronen weg und wird selbst reduziert.
+X $\mathrm{Ca + F_2 \rightarrow CaF_2}$: Was passiert mit dem Calcium?
++ Es gibt zwei Elektronen ab
+- Es nimmt zwei Elektronen auf
+- Es gibt zwei Protonen ab
+! $\mathrm{Ca \rightarrow Ca^{2+} + 2\,e^-}$.
+X Wie lautet die Reduktion bei $\mathrm{2\,K + I_2 \rightarrow 2\,KI}$?
++ $\mathrm{I_2 + 2\,e^- \rightarrow 2\,I^-}$
+- $\mathrm{K + e^- \rightarrow K^+}$
+- $\mathrm{I_2 \rightarrow 2\,I^- + 2\,e^-}$
+! Iod nimmt zwei Elektronen auf. Die Ladung muss links und rechts $-2$ sein.
+X $\mathrm{Mg + Zn^{2+} \rightarrow Mg^{2+} + Zn}$: Was ist das Oxidationsmittel?
++ $\mathrm{Zn^{2+}}$
+- $\mathrm{Mg}$
+- $\mathrm{Mg^{2+}}$
+! $\mathrm{Zn^{2+}}$ nimmt die Elektronen auf.
+X Warum laufen Oxidation und Reduktion immer gleichzeitig ab?
++ Abgegebene Elektronen werden von einem Partner aufgenommen
+- Beide brauchen Sauerstoff und laufen darum nur an der Luft ab
+- Sonst würde zu viel Wärme frei, und die Stoffe würden schmelzen
+! Redoxreaktionen sind Elektronenübertragungen.
+FIG 1.0 intro
+FIG 1.1 0 :: Jeder Strich ist ein Elektronenpaar. Mit zwei zusätzlichen Elektronen (gelb) bekommt jedes Brom-Atom vier Paare für sich.
+FIG 1.2 1
+
+== Oxidationszahlen bestimmen
+FROM 3 4
+HOOK Bei Molekülen siehst du keine Ionen. Eine gedachte Ladung hilft weiter.
+GOAL Du bestimmst Oxidationszahlen mit wenigen Regeln.
+T Die **Oxidationszahl** ist eine gedachte Ladung. Man tut so, als gehörten die Elektronen jeder Bindung ganz dem Atom mit der grösseren Elektronegativität. Sie wird als römische Zahl geschrieben, zum Beispiel $+\mathrm{II}$ oder $-\mathrm{I}$.
+T Die wichtigsten Regeln: Elemente haben $0$, auch in Molekülen wie $\mathrm{O_2}$. Einatomige Ionen haben ihre Ladung. Sauerstoff hat in Verbindungen fast immer $-\mathrm{II}$, Wasserstoff fast immer $+\mathrm{I}$.
+T Die Summe aller Oxidationszahlen ergibt die **Gesamtladung** des Teilchens. In einem neutralen Molekül ist sie $0$. So findest du die fehlende Zahl.
+T Damit gilt allgemein: Steigt die Oxidationszahl eines Atoms, wird es oxidiert. Sinkt sie, wird es reduziert.
+K Element: $0$. Sauerstoff meist $-\mathrm{II}$, Wasserstoff meist $+\mathrm{I}$.
+K Summe der Oxidationszahlen = Ladung des Teilchens.
+K Oxidationszahl steigt: Oxidation. Oxidationszahl sinkt: Reduktion.
+E Schwefelsäure :: $\mathrm{H_2SO_4}$: $2\cdot(+1)+x+4\cdot(-2)=0$, also hat S die Oxidationszahl $+\mathrm{VI}$.
+D Oxidationszahl :: gedachte Ladung eines Atoms, wenn alle Bindungselektronen dem elektronegativeren Partner zugeteilt werden
+D Oxidation (erweitert) :: Die Oxidationszahl eines Atoms steigt
+D Reduktion (erweitert) :: Die Oxidationszahl eines Atoms sinkt
+D Peroxid :: Verbindung mit einer O–O-Bindung wie $\mathrm{H_2O_2}$; O hat hier $-\mathrm{I}$
+B Oxidationszahl im Ion :: Welche Oxidationszahl hat N im Nitrat-Ion $\mathrm{NO_3^-}$? :: $+\mathrm{V}$
+B> Sauerstoff hat $-\mathrm{II}$, und es gibt drei davon. :: 3\cdot(-2) = -6
+B> Die Summe ist die Ladung des Ions. :: x + (-6) = -1
+B> Nach $x$ auflösen. :: x = +5
+S Die Regeln anwenden
+N In $\mathrm{NH_3}$ hat jedes H $+\mathrm{I}$, zusammen $+3$. Damit die Summe $0$ ist, hat N $-\mathrm{III}$. Das passt: Stickstoff ist **elektronegativer** und bekommt die Bindungselektronen.
+N Bei Salzen nimmst du die Ionenladung: In $\mathrm{NaCl}$ hat Na $+\mathrm{I}$ und Cl $-\mathrm{I}$.
+Q# Welche Oxidationszahl hat S in $\mathrm{SO_2}$? Gib eine gewöhnliche Zahl ein. :: 4 ! $x+2\cdot(-2)=0$, also $x=+4$, geschrieben $+\mathrm{IV}$.
+P# Welche Oxidationszahl hat C in $\mathrm{CH_4}$? Gib eine gewöhnliche Zahl ein. :: -4 ! $x+4\cdot(+1)=0$, also $x=-4$.
+P# Welche Oxidationszahl hat Mn in $\mathrm{MnO_4^-}$? Gib eine gewöhnliche Zahl ein. :: 7 ! $x+4\cdot(-2)=-1$, also $x=+7$.
+S Oxidation und Reduktion erkennen
+N Bei $\mathrm{2\,Mg + O_2 \rightarrow 2\,MgO}$ steigt Mg von $0$ auf $+\mathrm{II}$: Oxidation. O **sinkt** von $0$ auf $-\mathrm{II}$: Reduktion.
+N Die Änderung sagt auch, wie viele Elektronen ein Atom abgibt oder aufnimmt. Mg geht zwei Stufen hinauf und gibt zwei Elektronen ab.
+Q Schwefel verbrennt: $\mathrm{S + O_2 \rightarrow SO_2}$. Was passiert mit S?
++ Oxidation von $0$ auf $+\mathrm{IV}$
+- Reduktion von $0$ auf $-\mathrm{IV}$
+- Oxidation von $+\mathrm{II}$ auf $+\mathrm{IV}$
+! Als Element hat S die Zahl $0$, in $\mathrm{SO_2}$ hat es $+\mathrm{IV}$.
+P Aus $\mathrm{MnO_4^-}$ wird $\mathrm{Mn^{2+}}$. Was passiert mit dem Mangan?
++ Es nimmt fünf Elektronen auf
+- Es gibt fünf Elektronen ab
+- Es nimmt zwei Elektronen auf
+! Die Zahl sinkt von $+\mathrm{VII}$ auf $+\mathrm{II}$, das sind fünf Stufen.
+W In $\mathrm{O_2}$ hat Sauerstoff die Oxidationszahl $0$. :: Beide Atome ziehen gleich stark, die Elektronen werden geteilt.
+W In $\mathrm{H_2O_2}$ hat Sauerstoff $-\mathrm{I}$. :: $2\cdot(+1)+2x=0$, also $x=-1$. Peroxide sind eine Ausnahme.
+F Die Oxidationszahl ist immer die echte Ladung des Atoms. :: Nur bei einatomigen Ionen. In Molekülen ist sie gedacht.
+F In $\mathrm{SO_4^{2-}}$ ist die Summe der Oxidationszahlen $0$. :: Sie ist gleich der Ladung, also $-2$.
+C In Verbindungen hat Wasserstoff meist die Oxidationszahl ___. :: +I | I | +1 | 1 :: Er ist weniger elektronegativ als O, N und Cl.
+Z Woran erkennst du eine Oxidation?
++ Die Oxidationszahl steigt
+- Die Oxidationszahl sinkt
+- Die Anzahl Atome steigt
+! Wer Elektronen abgibt, wird gedacht positiver.
+X Welche Oxidationszahl hat C in $\mathrm{CO_2}$?
++ $+\mathrm{IV}$
+- $+\mathrm{II}$
+- $-\mathrm{IV}$
+! $x+2\cdot(-2)=0$.
+X Welche Oxidationszahl hat P in $\mathrm{PO_4^{3-}}$?
++ $+\mathrm{V}$
+- $+\mathrm{VIII}$
+- $-\mathrm{III}$
+! $x-8=-3$, also $x=+5$.
+X $\mathrm{NO}$ wird zu $\mathrm{NO_2}$. Was passiert mit N?
++ Es wird oxidiert, von $+\mathrm{II}$ auf $+\mathrm{IV}$
+- Es wird reduziert, von $+\mathrm{IV}$ auf $+\mathrm{II}$
+- Es wird oxidiert, von $0$ auf $+\mathrm{II}$
+! In $\mathrm{NO}$ hat N $+\mathrm{II}$, in $\mathrm{NO_2}$ $+\mathrm{IV}$.
+X In welchem Stoff hat Chlor die Oxidationszahl $0$?
++ $\mathrm{Cl_2}$
+- $\mathrm{HCl}$
+- $\mathrm{NaCl}$
+! $\mathrm{Cl_2}$ ist ein Element. In den anderen hat Cl $-\mathrm{I}$.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 1.3 1 :: Magnesium geht von 0 hinauf auf +II. Chlor wird zu Chlorid: Verfolge seinen Weg auf derselben Leiter.

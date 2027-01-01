@@ -1,0 +1,172 @@
+# Luftschadstoffe und saurer Regen | 🌧️
+SUM Woher die Gase CO, CO₂, SO₂, NOx und O₃ kommen und wie aus einigen davon saurer Regen wird.
+SRC Wikibooks – Anorganische Chemie für Schüler, Säure-Basen-Reaktionen | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Säure_-_Basen_-_Reaktionen
+SRC Wikibooks – Anorganische Chemie für Schüler, Säuren und Laugen | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Säuren_und_Laugen
+SRC Serlo – Oxidation | https://de.serlo.org/chemie/154812/oxidation
+LIC CC BY-SA 4.0
+
+== Woher die Schadstoffe kommen
+FROM 1 2 3
+HOOK Aus dem Auspuff kommt etwas, das im Benzin gar nicht drin war.
+GOAL Du nennst die Herkunft von CO, CO₂, SO₂, NOx und O₃ und formulierst ihre Entstehung.
+T Die meisten Luftschadstoffe entstehen, wenn etwas **verbrennt**. In Mitteleuropa stammen sie vor allem aus Verkehr, Heizungen und Industrie. Welches Gas entsteht, hängt vom Brennstoff, vom Sauerstoff und von der Temperatur ab.
+T **$\mathrm{CO_2}$** entsteht bei jeder vollständigen Verbrennung von Stoffen mit C. Es ist in kleinen Mengen ungiftig, aber ein Treibhausgas. **$\mathrm{CO}$** entsteht, wenn zu wenig Sauerstoff da ist. Es ist sehr giftig, denn es blockiert den Sauerstofftransport im Blut.
+T **$\mathrm{SO_2}$** entsteht aus dem Schwefel in Kohle und Heizöl, auch in Vulkanen. **$\mathrm{NO_x}$** steht für die Stickoxide $\mathrm{NO}$ und $\mathrm{NO_2}$. Sie entstehen bei hoher Temperatur aus $\mathrm{N_2}$ und $\mathrm{O_2}$ der Luft, vor allem in Motoren.
+T **$\mathrm{O_3}$**, Ozon, kommt aus keinem Auspuff. Es bildet sich in der Luft aus $\mathrm{NO_2}$ und $\mathrm{O_2}$, wenn die Sonne scheint. Man nennt es darum einen **sekundären** Schadstoff. Organische Dämpfe, etwa von Benzin, verstärken die Bildung.
+K CO: zu wenig Sauerstoff. $\mathrm{CO_2}$: jede Verbrennung von C.
+K $\mathrm{SO_2}$: Schwefel im Brennstoff. $\mathrm{NO_x}$: heisse Luft.
+K $\mathrm{O_3}$: aus $\mathrm{NO_2}$ und Sonnenlicht.
+E Katalysator im Auto :: $\mathrm{2\,CO + 2\,NO \rightarrow 2\,CO_2 + N_2}$
+D Stickoxide $\mathrm{NO_x}$ :: Sammelname für $\mathrm{NO}$ und $\mathrm{NO_2}$
+D primärer Schadstoff :: Schadstoff, der direkt aus einer Quelle kommt, zum Beispiel $\mathrm{SO_2}$
+D sekundärer Schadstoff :: Schadstoff, der erst in der Luft aus anderen Stoffen entsteht, zum Beispiel $\mathrm{O_3}$
+D unvollständige Verbrennung :: Verbrennung mit zu wenig Sauerstoff; es entstehen CO und Russ
+M Kohlenstoffmonoxid :: \mathrm{2\,C + O_2 \rightarrow 2\,CO} :: Bei genug Sauerstoff entsteht $\mathrm{CO_2}$.
+M Schwefeldioxid :: \mathrm{S + O_2 \rightarrow SO_2} :: Der Schwefel stammt aus dem Brennstoff.
+M Stickoxide :: \mathrm{N_2 + O_2 \rightarrow 2\,NO} :: Nur bei sehr hoher Temperatur. Danach: $\mathrm{2\,NO + O_2 \rightarrow 2\,NO_2}$.
+M Ozon :: \mathrm{NO_2 + O_2 \rightleftharpoons NO + O_3} :: Mit Sonnenlicht nach rechts, ohne Licht nach links.
+S Was im Feuer entsteht
+N Frage bei jedem Gas: **Woher kommt das Element?** C und S stecken im Brennstoff. N stammt fast immer aus der Luft, denn sie besteht zu 78 % aus $\mathrm{N_2}$.
+N Ein Holzkohlegrill im Zimmer ist lebensgefährlich: In der Glut ist zu wenig Sauerstoff, und es entsteht CO. Das Gas ist farblos und geruchlos.
+Q Woher stammt der Stickstoff in den Stickoxiden aus dem Motor?
++ aus der Luft
+- aus dem Benzin
+- aus dem Motorenöl
+! Bei hoher Temperatur reagiert $\mathrm{N_2}$ der Luft mit $\mathrm{O_2}$.
+P Was entsteht, wenn Erdgas mit zu wenig Sauerstoff brennt?
++ giftiges CO
+- viel $\mathrm{SO_2}$
+- viel $\mathrm{O_3}$
+! Für $\mathrm{CO_2}$ fehlt ein Teil des Sauerstoffs.
+P Wie lässt sich der Ausstoss von $\mathrm{SO_2}$ am direktesten senken?
++ Schwefel aus dem Brennstoff entfernen
+- den Brennstoff heisser verbrennen
+- mehr Luft in den Ofen blasen
+! Ohne S im Brennstoff kann kein $\mathrm{SO_2}$ entstehen.
+S Ozon aus Sonne und Abgas
+N Das UV-Licht spaltet von $\mathrm{NO_2}$ ein O-Atom ab. Dieses verbindet sich mit $\mathrm{O_2}$ zu **$\mathrm{O_3}$**. An heissen, sonnigen Nachmittagen ist darum am meisten Ozon da.
+N Am Boden reizt Ozon die Atemwege. In der Ozonschicht, 15 bis 35 km hoch, schützt es uns vor UV-Strahlung. Es ist derselbe Stoff an einem anderen Ort.
+Q Wann ist die Ozonbelastung am Boden am höchsten?
++ an einem sonnigen Sommernachmittag
+- in einer nebligen Winternacht
+- an einem regnerischen Morgen
+! Ohne UV-Licht bildet sich kaum Ozon.
+P Warum hat es auf dem Land nachts oft mehr Ozon als in der Stadt?
++ In der Stadt baut NO aus Abgasen das Ozon ab
+- Auf dem Land scheint nachts mehr UV-Licht
+- Die Pflanzen auf dem Land stossen nachts Ozon aus
+! $\mathrm{NO + O_3 \rightarrow NO_2 + O_2}$. Auf dem Land fehlt das NO.
+W Ozon ist ein sekundärer Schadstoff. :: Es entsteht erst in der Luft.
+W CO und $\mathrm{CO_2}$ entstehen beide aus dem Kohlenstoff im Brennstoff. :: Die Menge Sauerstoff entscheidet.
+F Das Auto stösst Ozon aus. :: Es stösst Stickoxide aus. Das Ozon bildet sich daraus mit Sonnenlicht.
+F $\mathrm{SO_2}$ entsteht aus dem Schwefel in der Luft. :: Der Schwefel steckt im Brennstoff.
+C Giftiges CO entsteht, wenn zu wenig ___ da ist. :: Sauerstoff | O2 :: Ein Gas, das jedes Feuer braucht.
+Z Was ist mit $\mathrm{NO_x}$ gemeint?
++ $\mathrm{NO}$ und $\mathrm{NO_2}$
+- $\mathrm{N_2}$ und $\mathrm{O_2}$
+- $\mathrm{NH_3}$ und $\mathrm{O_3}$
+! Das x steht für 1 oder 2 O-Atome.
+X Welche Zuordnung stimmt?
++ $\mathrm{SO_2}$: Kohlekraftwerk und Vulkan
+- $\mathrm{NO_x}$: kaltes Wasser
+- $\mathrm{O_3}$: Auspuff
+! Stickoxide brauchen Hitze, Ozon braucht Sonnenlicht.
+X Wasserstoff verbrennt in heisser Luft. Welcher Schadstoff kann trotzdem entstehen?
++ $\mathrm{NO}$
+- $\mathrm{CO}$
+- $\mathrm{SO_2}$
+! $\mathrm{N_2}$ und $\mathrm{O_2}$ sind in der Luft. C und S fehlen.
+X Welches Gas ist vor allem als Treibhausgas ein Problem?
++ $\mathrm{CO_2}$
+- $\mathrm{CO}$
+- $\mathrm{SO_2}$
+! Es bleibt lange in der Atmosphäre und hält Wärme zurück.
+X Was macht der Katalysator im Auto aus CO und NO?
++ $\mathrm{CO_2}$ und $\mathrm{N_2}$
+- $\mathrm{C}$ und $\mathrm{NO_2}$
+- $\mathrm{CO_2}$ und $\mathrm{O_3}$
+! CO wird oxidiert, NO wird reduziert.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+
+== Wie der Regen sauer wird
+FROM 1 2
+HOOK Sogar ganz sauberer Regen ist ein wenig sauer. Abgase machen ihn zehnmal saurer.
+GOAL Du erklärst mit Gleichungen, wie saurer Regen entsteht und was er bewirkt.
+T Regen nimmt $\mathrm{CO_2}$ aus der Luft auf. Dabei entsteht etwas Kohlensäure. Sauberer Regen hat darum einen pH-Wert von etwa 5,6. Von **saurem Regen** spricht man, wenn der pH-Wert darunter liegt, oft zwischen 4 und 5.
+T Schuld sind **Nichtmetalloxide**. $\mathrm{SO_2}$ wird in der Luft zu $\mathrm{SO_3}$ oxidiert. Mit Wasser gibt das **Schwefelsäure** $\mathrm{H_2SO_4}$. Aus $\mathrm{NO_2}$, Sauerstoff und Wasser entsteht **Salpetersäure** $\mathrm{HNO_3}$.
+T Beide sind starke Säuren. Sie geben ihre Protonen an Wasser ab, und der pH-Wert sinkt.
+T Saurer Regen löst Kalkstein und Marmor auf und greift Metalle an. Im Boden wäscht er Nährstoffe aus und löst giftige $\mathrm{Al^{3+}}$-Ionen heraus, die Wurzeln schädigen. Seen ohne Kalk im Untergrund versauern, und Fische sterben.
+K Nichtmetalloxid + Wasser → Säure.
+K $\mathrm{SO_2}$ führt zu $\mathrm{H_2SO_4}$, $\mathrm{NO_x}$ zu $\mathrm{HNO_3}$.
+K Sauberer Regen: pH etwa 5,6. Saurer Regen: darunter.
+E Marmor löst sich :: $\mathrm{CaCO_3 + 2\,H_3O^+ \rightarrow Ca^{2+} + CO_2 + 3\,H_2O}$
+D saurer Regen :: Regen mit einem pH-Wert unter etwa 5,6
+D Nichtmetalloxid :: Verbindung eines Nichtmetalls mit Sauerstoff; viele bilden mit Wasser eine Säure
+D Kohlensäure :: schwache Säure $\mathrm{H_2CO_3}$ aus $\mathrm{CO_2}$ und Wasser
+D Entschwefelung :: Entfernen von Schwefel aus Brennstoff oder von $\mathrm{SO_2}$ aus Rauchgas
+M Schwefelsäure :: \mathrm{2\,SO_2 + O_2 \rightarrow 2\,SO_3 \qquad SO_3 + H_2O \rightarrow H_2SO_4} :: Zuerst Oxidation, dann Reaktion mit Wasser.
+M Salpetersäure :: \mathrm{4\,NO_2 + O_2 + 2\,H_2O \rightarrow 4\,HNO_3} :: Auch hier braucht es Sauerstoff und Wasser.
+M Protonen :: \mathrm{H_2SO_4 + 2\,H_2O \rightarrow 2\,H_3O^+ + SO_4^{2-}} :: Ein Schwefelsäure-Molekül liefert im verdünnten Regen praktisch zwei $\mathrm{H_3O^+}$.
+S Vom Kamin zur Säure
+N Der Wind trägt $\mathrm{SO_2}$ und $\mathrm{NO_x}$ oft Hunderte Kilometer weit. Unterwegs werden sie **oxidiert** und lösen sich in Wolkentröpfchen. Der Schaden entsteht darum oft weit weg von der Quelle.
+N Auch ohne Umweg bildet $\mathrm{SO_2}$ mit Wasser eine Säure: die schweflige Säure $\mathrm{H_2SO_3}$. Sie ist schwächer.
+Q Welche Säure entsteht aus $\mathrm{SO_3}$ und Wasser?
++ $\mathrm{H_2SO_4}$
+- $\mathrm{H_2SO_3}$
+- $\mathrm{H_2S}$
+! Zähle die O-Atome: $3+1=4$.
+P Welches Gas führt im Regen zu Salpetersäure?
++ $\mathrm{NO_2}$
+- $\mathrm{SO_2}$
+- $\mathrm{N_2}$
+! Salpetersäure $\mathrm{HNO_3}$ enthält N. Der Luftstickstoff $\mathrm{N_2}$ selbst reagiert nicht mit Wasser.
+P# Saurer Regen hat pH 4. Wievielmal so gross ist seine $\mathrm{H_3O^+}$-Konzentration wie bei Regen mit pH 5? :: 10 ! Eine pH-Stufe bedeutet Faktor 10.
+S Was der Regen anrichtet
+N Marmorstatuen verlieren ihre feinen Formen, weil die Säure das **Carbonat** auflöst. Kalkreiche Böden können Säure abfangen. Böden auf Granit können das kaum.
+N Gegen sauren Regen helfen schwefelarme Brennstoffe, Rauchgasreinigung und Katalysatoren. In Europa ist der Ausstoss von $\mathrm{SO_2}$ seit 1980 stark gesunken.
+Q Warum leidet eine Marmorstatue unter saurem Regen?
++ Die Säure löst Calciumcarbonat auf
+- Die Säure macht Marmor wieder zu Kohle
+- Der Regen lässt den Marmor rosten
+! Dabei entsteht $\mathrm{CO_2}$, und $\mathrm{Ca^{2+}}$ wird weggespült.
+P Warum streut man Kalk in versauerte Wälder?
++ Kalk neutralisiert die Säure im Boden
+- Kalk senkt den pH-Wert des Bodens
+- Kalk bindet $\mathrm{SO_2}$ in den Wolken
+! Carbonat ist eine Base und nimmt Protonen auf. Der pH-Wert steigt.
+W Sauberer Regen ist leicht sauer. :: $\mathrm{CO_2}$ bildet mit Wasser etwas Kohlensäure.
+W Saurer Regen fällt oft weit entfernt von der Quelle. :: Der Wind trägt die Gase fort.
+F Hauptursache für sauren Regen ist $\mathrm{CO}$. :: Es sind $\mathrm{SO_2}$ und $\mathrm{NO_x}$. CO bildet mit Wasser keine Säure.
+F Metalloxide wie $\mathrm{CaO}$ machen den Regen sauer. :: Metalloxide bilden mit Wasser Basen.
+C Aus $\mathrm{SO_2}$ entsteht über $\mathrm{SO_3}$ die ___. :: Schwefelsäure | H2SO4 :: Der Name beginnt mit dem Element S.
+O Ordne die Entstehung von saurem Regen :: Schwefelhaltige Kohle verbrennt zu $\mathrm{SO_2}$ :: $\mathrm{SO_2}$ wird zu $\mathrm{SO_3}$ oxidiert :: $\mathrm{SO_3}$ reagiert mit Wasser zu $\mathrm{H_2SO_4}$ :: Der pH-Wert des Regens sinkt
+Z Ab wann heisst Regen sauer?
++ unter pH 5,6
+- unter pH 7
+- über pH 7
+! Wegen des $\mathrm{CO_2}$ hat auch sauberer Regen nur etwa pH 5,6.
+X Welche zwei Säuren machen den grössten Teil des sauren Regens aus?
++ Schwefelsäure und Salpetersäure
+- Kohlensäure und Essigsäure
+- Salzsäure und Phosphorsäure
+! Sie stammen aus $\mathrm{SO_2}$ und $\mathrm{NO_x}$.
+X Regen hat pH 3,6, sauberer Regen 5,6. Wievielmal so gross ist die $\mathrm{H_3O^+}$-Konzentration?
++ 100-mal
+- 2-mal
+- 20-mal
+! Zwei Stufen: $10^2=100$.
+X Welches Oxid bildet mit Wasser eine Säure?
++ $\mathrm{SO_3}$
+- $\mathrm{Na_2O}$
+- $\mathrm{CaO}$
+! Nichtmetalloxide geben Säuren, diese Metalloxide geben Basen.
+X Was geschieht mit Aluminium im versauerten Boden?
++ Es löst sich als $\mathrm{Al^{3+}}$
+- Es wird zu metallischem Al
+- Es verdunstet als Gas
+! Diese Ionen schädigen feine Wurzeln und die Kiemen der Fische.
+FIG 2.0 intro
+FIG 2.2 0
+FIG 2.3 1

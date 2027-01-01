@@ -197,7 +197,7 @@
     "chemie-15",
     "chemie-20"
    ],
-   "minutes": 68
+   "minutes": 27
   },
   "chemie-26": {
    "level": 4,
@@ -206,7 +206,7 @@
     "chemie-25",
     "chemie-24"
    ],
-   "minutes": 222,
+   "minutes": 62,
    "prep": [
     3
    ]
@@ -217,7 +217,7 @@
     "chemie-19",
     "chemie-26"
    ],
-   "minutes": 87
+   "minutes": 93
   },
   "chemie-28": {
    "level": 3,
@@ -225,14 +225,14 @@
     "chemie-27",
     "chemie-26"
    ],
-   "minutes": 42
+   "minutes": 13
   },
   "chemie-29": {
    "level": 3,
    "after": [
     "chemie-20"
    ],
-   "minutes": 79,
+   "minutes": 25,
    "prep": [
     2
    ]
@@ -243,14 +243,14 @@
     "chemie-13",
     "chemie-29"
    ],
-   "minutes": 97
+   "minutes": 93
   },
   "chemie-31": {
    "level": 2,
    "after": [
     "chemie-11"
    ],
-   "minutes": 33
+   "minutes": 12
   },
   "chemie-32": {
    "level": 3,
@@ -259,21 +259,21 @@
     "chemie-31",
     "chemie-03"
    ],
-   "minutes": 134
+   "minutes": 113
   },
   "chemie-33": {
    "level": 3,
    "after": [
     "chemie-32"
    ],
-   "minutes": 37
+   "minutes": 13
   },
   "chemie-34": {
    "level": 3,
    "after": [
     "chemie-32"
    ],
-   "minutes": 72
+   "minutes": 24
   },
   "chemie-35": {
    "level": 4,
@@ -281,7 +281,7 @@
     "chemie-33",
     "chemie-34"
    ],
-   "minutes": 87
+   "minutes": 32
   },
   "chemie-36": {
    "level": 4,
@@ -290,14 +290,14 @@
     "chemie-32",
     "chemie-34"
    ],
-   "minutes": 122
+   "minutes": 44
   },
   "chemie-37": {
    "level": 4,
    "after": [
     "chemie-36"
    ],
-   "minutes": 118
+   "minutes": 61
   },
   "chemie-38": {
    "level": 3,
@@ -305,7 +305,7 @@
     "chemie-17",
     "chemie-37"
    ],
-   "minutes": 69
+   "minutes": 26
   },
   "chemie-39": {
    "level": 4,
@@ -313,7 +313,7 @@
     "chemie-12",
     "chemie-34"
    ],
-   "minutes": 128,
+   "minutes": 30,
    "prep": [
     3
    ]
@@ -324,7 +324,7 @@
     "chemie-36",
     "chemie-39"
    ],
-   "minutes": 138
+   "minutes": 61
   },
   "chemie-41": {
    "level": 4,
@@ -333,7 +333,7 @@
     "chemie-36",
     "chemie-39"
    ],
-   "minutes": 149
+   "minutes": 61
   },
   "chemie-42": {
    "level": 3,
@@ -341,7 +341,7 @@
     "chemie-27",
     "chemie-30"
    ],
-   "minutes": 65
+   "minutes": 25
   },
   "chemie-43": {
    "level": 4,
@@ -349,7 +349,7 @@
     "chemie-35",
     "chemie-42"
    ],
-   "minutes": 85
+   "minutes": 63
   }
  }
 }

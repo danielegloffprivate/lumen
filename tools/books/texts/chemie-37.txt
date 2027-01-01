@@ -1,0 +1,156 @@
+# Fette aus Glycerin und Fettsäuren | 🧈
+SUM Ein Fett ist ein dreifacher Ester: Glycerin verbindet sich mit drei Fettsäuren, und drei Wasser-Moleküle werden frei.
+SRC Wikibooks – Organische Chemie für Schüler, Fette | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Fette
+SRC Serlo – Veresterung | https://de.serlo.org/chemie/26753/veresterung
+SRC Wikibooks – Organische Chemie für Schüler, Carbonsäuren | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Carbonsäuren
+LIC CC BY-SA 4.0
+
+== Aus vier Molekülen wird ein Fett
+FROM 1 2 3
+HOOK Butter und Olivenöl haben denselben Bauplan. Nur die Ketten sind verschieden.
+GOAL Du skizzierst, wie aus Glycerin und drei Fettsäuren ein Fett entsteht.
+T **Glycerin** (Propan-1,2,3-triol) ist ein Alkohol mit drei C-Atomen und drei OH-Gruppen: $\mathrm{CH_2OH{-}CHOH{-}CH_2OH}$.
+T **Fettsäuren** sind Carbonsäuren mit langer, unverzweigter Kette, meist mit 16 oder 18 C-Atomen. Ohne C=C-Doppelbindung heissen sie **gesättigt**, mit Doppelbindung **ungesättigt**.
+T Jede OH-Gruppe des Glycerins kann mit einer Fettsäure verestern. So entsteht ein Molekül mit drei Estergruppen, ein **Triglycerid**. Pro Estergruppe wird ein $\mathrm{H_2O}$ abgespalten, zusammen also drei.
+T Fette mit vielen gesättigten Fettsäuren sind meist fest. Ihre geraden Ketten liegen eng aneinander. Ungesättigte Ketten haben einen Knick und packen schlechter. Darum sind Öle flüssig.
+K 1 Glycerin + 3 Fettsäuren → 1 Fett + 3 $\mathrm{H_2O}$.
+K Ein Fett hat drei Estergruppen.
+K Gesättigt: gerade Ketten, eher fest. Ungesättigt: geknickte Ketten, eher flüssig.
+E Fettsäuren :: Stearinsäure $\mathrm{C_{17}H_{35}COOH}$ ist gesättigt, Ölsäure $\mathrm{C_{17}H_{33}COOH}$ hat eine Doppelbindung.
+D Glycerin :: Propan-1,2,3-triol, ein Alkohol mit drei OH-Gruppen
+D Fettsäure :: Carbonsäure mit langer, unverzweigter Kohlenwasserstoffkette
+D Triglycerid :: Fett; dreifacher Ester aus Glycerin und drei Fettsäuren
+D ungesättigte Fettsäure :: Fettsäure mit mindestens einer C=C-Doppelbindung
+M Fettsynthese :: \mathrm{C_3H_5(OH)_3 + 3\,R{-}COOH \rightleftharpoons C_3H_5(OOC{-}R)_3 + 3\,H_2O} :: $\mathrm{R}$ ist die lange Kette der Fettsäure.
+S Die Bausteine
+N Zeichne Glycerin als kurze senkrechte Kette mit drei OH-Gruppen nach rechts. Stelle neben jede OH-Gruppe eine Fettsäure, mit der **Carboxygruppe zum Glycerin**.
+N Die langen Ketten bestehen nur aus C und H. Sie sind unpolar. Darum löst sich Fett nicht in Wasser.
+Q Welche Gruppe des Glycerins reagiert mit der Fettsäure?
++ die Hydroxygruppe
+- die Carboxygruppe
+- die Methylgruppe
+! Glycerin ist der Alkohol, die Fettsäure bringt die Carboxygruppe mit.
+P# Wie viele Fettsäuren bindet ein Glycerin-Molekül in einem Triglycerid? :: 3 ! Es hat drei OH-Gruppen.
+S Drei Veresterungen
+N An jeder Stelle geschieht dasselbe: Die Fettsäure gibt **OH** ab, das Glycerin **H**. Das O des Glycerins verbindet nun die beiden Teile: $\mathrm{{-}CH_2{-}O{-}CO{-}R}$.
+N Die drei Fettsäuren müssen nicht gleich sein. In natürlichen Fetten sind sie meistens **gemischt**.
+Q Was entsteht neben dem Fett?
++ drei Moleküle $\mathrm{H_2O}$
+- ein Molekül $\mathrm{H_2O}$
+- drei Moleküle $\mathrm{H_2}$
+! Jede Veresterung setzt ein Wasser frei.
+P Zu welchem Reaktionstyp gehört die Fettbildung?
++ Kondensation
+- Addition
+- Substitution am Alkan
+! Moleküle verbinden sich und spalten Wasser ab.
+P Warum ist Olivenöl bei Zimmertemperatur flüssig?
++ Die geknickten Ketten liegen nicht eng aneinander
+- Die Ketten sind durch Wasserstoffbrücken verbunden
+- Die Moleküle haben keine Estergruppen
+! Öle enthalten viel ungesättigte Fettsäuren. Die Van-der-Waals-Kräfte sind darum schwächer.
+W Ein Fett ist ein Ester. :: Es hat sogar drei Estergruppen.
+W Ölsäure hat zwei H-Atome weniger als Stearinsäure. :: Eine C=C-Doppelbindung kostet zwei H.
+F Glycerin ist eine Fettsäure. :: Glycerin ist ein Alkohol mit drei OH-Gruppen.
+F Alle drei Fettsäuren in einem Fett sind immer gleich. :: Meistens sind sie verschieden.
+C Glycerin hat drei ___-Gruppen. :: Hydroxy | OH :: Sie machen es zu einem Alkohol.
+O Ordne die Schritte zur Skizze eines Fetts :: Glycerin mit drei OH-Gruppen zeichnen :: drei Fettsäuren danebenstellen :: überall OH und H als Wasser abspalten :: die Teile über O verbinden
+Z Woraus entsteht ein Fett?
++ aus Glycerin und Fettsäuren
+- aus Glucose und Fettsäuren
+- aus Glycerin und Aminosäuren
+! Ein dreiwertiger Alkohol und drei Carbonsäuren.
+X Welche Fettsäure ist ungesättigt?
++ $\mathrm{C_{17}H_{33}COOH}$
+- $\mathrm{C_{17}H_{35}COOH}$
+- $\mathrm{C_{15}H_{31}COOH}$
+! Gesättigte Ketten haben die Form $\mathrm{C}_k\mathrm{H}_{2k+1}$. Bei $k=17$ wären das 35 H.
+X Warum löst sich Fett nicht in Wasser?
++ Die langen Kohlenwasserstoffketten sind unpolar
+- Die Estergruppen sind elektrisch geladen
+- Fettmoleküle sind leichter als Wasser
+! Die kleinen polaren Estergruppen fallen kaum ins Gewicht.
+X Welche Verknüpfung hält Glycerin und Fettsäure zusammen?
++ eine Estergruppe
+- eine Wasserstoffbrücke
+- eine C=C-Doppelbindung
+! $\mathrm{{-}O{-}CO{-}}$ entsteht bei der Veresterung.
+X Was entsteht, wenn ein Fett vollständig hydrolysiert wird?
++ Glycerin und drei Fettsäuren
+- Glycerin und drei Alkohole
+- drei Ester und Wasser
+! Die Hydrolyse ist die Umkehrung der Veresterung.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.3 1 :: Die erste Fettsäure hängt am obersten C. Gelb: die neue Bindung. Unten sind noch zwei OH-Gruppen frei.
+
+== Die Gleichung mit Summenformeln
+FROM 1 2
+HOOK Ein Fettmolekül hat über 150 Atome. Trotzdem findest du seine Formel in einer Minute.
+GOAL Du stellst die Reaktionsgleichung einer Fettsynthese auf und bestimmst die Formel des Fetts.
+T Glycerin hat die Summenformel $\mathrm{C_3H_8O_3}$. Stearinsäure $\mathrm{C_{17}H_{35}COOH}$ hat zusammen $\mathrm{C_{18}H_{36}O_2}$.
+T Zähle die Atome aller Edukte zusammen und ziehe drei $\mathrm{H_2O}$ ab. Das sind **6 H und 3 O** weniger. Was bleibt, ist die Formel des Fetts.
+T Jedes Triglycerid hat am Schluss genau **6 O-Atome**, zwei pro Estergruppe. Das ist eine gute Kontrolle.
+T Ungesättigte Fettsäuren haben pro C=C-Doppelbindung zwei H weniger. Öl lässt sich härten: $\mathrm{H_2}$ wird an die Doppelbindungen addiert, und das Fett wird fester.
+K Fett = Glycerin + 3 Fettsäuren − 3 $\mathrm{H_2O}$.
+K C-Atome: 3 aus Glycerin plus die C aller Fettsäuren.
+K Ein Triglycerid hat immer 6 O-Atome.
+E Tripalmitin :: Palmitinsäure $\mathrm{C_{16}H_{32}O_2}$: Das Fett ist $\mathrm{C_{51}H_{98}O_6}$.
+D einfaches Triglycerid :: Fett mit drei gleichen Fettsäuren
+D Tristearin :: Triglycerid aus Glycerin und drei Stearinsäuren, $\mathrm{C_{57}H_{110}O_6}$
+D Fetthärtung :: Addition von $\mathrm{H_2}$ an die Doppelbindungen eines Öls
+M Atome im einfachen Triglycerid :: \mathrm{C}:\ 3k+3 \qquad \mathrm{H}:\ 3h+2 \qquad \mathrm{O}:\ 6 :: $k$ und $h$ sind die Anzahl C und H einer ganzen Fettsäure, mit der COOH-Gruppe.
+B Die Formel von Tristearin :: Welche Summenformel hat das Fett aus Glycerin und drei Stearinsäuren $\mathrm{C_{18}H_{36}O_2}$? :: $\mathrm{C_{57}H_{110}O_6}$
+B> C-Atome zählen. :: 3 + 3\cdot 18 = 57
+B> H-Atome zählen und 6 für das Wasser abziehen. :: 8 + 3\cdot 36 - 6 = 110
+B> O-Atome zählen und 3 für das Wasser abziehen. :: 3 + 3\cdot 2 - 3 = 6
+B> Gleichung schreiben. :: \mathrm{C_3H_8O_3 + 3\,C_{18}H_{36}O_2 \rightleftharpoons C_{57}H_{110}O_6 + 3\,H_2O}
+S Stoffmengen
+N Für ein Fettmolekül braucht es 1 Glycerin und 3 Fettsäuren, und es entstehen 3 Wasser. Für 5 Fettmoleküle ist alles **fünfmal** so viel: 5 Glycerin, 15 Fettsäuren, 15 Wasser.
+Q# Wie viele Wasser-Moleküle werden bei der Bildung von 20 Fettmolekülen frei? :: 60 ! Drei pro Fettmolekül.
+P# Für eine Fettsynthese stehen 30 Fettsäure-Moleküle bereit. Wie viele Glycerin-Moleküle braucht es? :: 10 ! Immer drei Fettsäuren pro Glycerin.
+S Atome zählen
+N Steht die Fettsäure als $\mathrm{C_{15}H_{31}COOH}$ da, vergiss das C und das H der **COOH-Gruppe** nicht: zusammen 16 C und 32 H.
+N Tripalmitin hat also $3+3\cdot 16=51$ C und $8+3\cdot 32-6=98$ H.
+Q# Wie viele C-Atome hat das Fett aus Glycerin und drei Ölsäuren $\mathrm{C_{17}H_{33}COOH}$? :: 57 ! Ölsäure hat 18 C: $3+3\cdot 18=57$.
+P# Wie viele H-Atome hat das Fett aus Glycerin und drei Ölsäuren $\mathrm{C_{17}H_{33}COOH}$? :: 104 ! Ölsäure hat 34 H: $8+3\cdot 34-6=104$.
+P Wie viele $\mathrm{H_2}$ braucht es, um ein Molekül des Fetts aus Glycerin und drei Ölsäuren $\mathrm{C_{17}H_{33}COOH}$ vollständig zu härten?
++ 3
+- 1
+- 6
+! Drei Ölsäuren mit je einer Doppelbindung. Aus 104 H werden 110 H.
+W Jedes Triglycerid enthält sechs O-Atome. :: Drei Estergruppen mit je zwei O.
+W Aus 2 mol Glycerin und 6 mol Fettsäure entstehen höchstens 2 mol Fett. :: Das Verhältnis ist 1 : 3 : 1.
+F Bei der Fettbildung verschwinden Atome. :: Sie sind alle noch da, ein Teil im Wasser.
+F Ein Fett aus Glycerin und drei $\mathrm{C_{18}}$-Säuren hat 54 C-Atome. :: Die drei C des Glycerins kommen dazu: 57.
+C Pro Fettmolekül werden ___ Moleküle Wasser frei. :: drei | 3 :: Eines pro Estergruppe.
+O Ordne den Weg zur Summenformel :: Formel der ganzen Fettsäure bestimmen :: Atome von Glycerin und drei Fettsäuren addieren :: drei $\mathrm{H_2O}$ abziehen :: prüfen, ob 6 O übrig sind
+Z Was ziehst du beim Berechnen der Formel ab?
++ 6 H und 3 O
+- 3 H und 3 O
+- 6 H und 6 O
+! Das sind drei Moleküle $\mathrm{H_2O}$.
+X Welche Formel hat das Fett aus Glycerin und drei Myristinsäuren $\mathrm{C_{14}H_{28}O_2}$?
++ $\mathrm{C_{45}H_{86}O_6}$
+- $\mathrm{C_{45}H_{92}O_9}$
+- $\mathrm{C_{42}H_{84}O_6}$
+! C: $3+42=45$. H: $8+84-6=86$. Mit 9 O-Atomen ist das Wasser noch nicht abgezogen.
+X Ein einfaches Triglycerid hat 51 C-Atome. Wie viele C hat eine Fettsäure?
++ 16
+- 17
+- 48
+! $(51-3):3=16$.
+X Warum hat ein Fett 6 und nicht 9 O-Atome?
++ Drei O gehen mit dem Wasser weg
+- Drei O gehen als $\mathrm{O_2}$ weg
+- Fettsäuren haben nur ein O
+! Glycerin bringt 3 und die Säuren bringen 6, minus 3 im Wasser.
+X Ein Fett enthält drei Linolsäuren mit je zwei C=C. Wie viele $\mathrm{Br_2}$ kann ein Molekül addieren?
++ 6
+- 3
+- 2
+! Ein $\mathrm{Br_2}$ pro Doppelbindung, $3 \cdot 2 = 6$.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.2 1
+TPL 2:t1 2:t2 2:t3 2:t4 2:t5 2:h1 2:h3

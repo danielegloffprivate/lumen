@@ -1,0 +1,245 @@
+# Alkane, Alkene, Alkine und Benzol | ⛽
+SUM Namen, Formeln und einfache Eigenschaften der vier Gruppen von Kohlenwasserstoffen.
+SRC Serlo – Alkane | https://de.serlo.org/chemie/77792/alkane
+SRC Serlo – Alkene | https://de.serlo.org/chemie/77809/alkene
+SRC Serlo – Alkine | https://de.serlo.org/chemie/159967/alkine
+SRC Serlo – Aromaten | https://de.serlo.org/chemie/155090/aromaten
+SRC Wikibooks – Organische Chemie für Schüler, Aromatische Kohlenwasserstoffe | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Aromatische_Kohlenwasserstoffe
+SRC Wikibooks – Organische Chemie für Schüler, Eigenschaften und Reaktionen von Kohlenwasserstoffen | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Eigenschaften_und_Reaktionen_von_Kohlenwasserstoffen
+LIC CC BY-SA 4.0
+
+== Alkane: Namen und Formel
+FROM 1
+HOOK Zehn Namen auswendig, und du kannst fast jeden organischen Stoff benennen.
+GOAL Du nennst die ersten zehn Alkane und gibst ihre Formeln an.
+T **Alkane** bestehen nur aus C und H und haben nur Einfachbindungen. Sie tragen so viele H-Atome wie möglich. Darum heissen sie **gesättigt**.
+T Die ersten zehn heissen Methan, Ethan, Propan, Butan, Pentan, Hexan, Heptan, Octan, Nonan und Decan. Die Endung ist immer **-an**. Ab Pentan steckt das griechische oder lateinische Zahlwort im Namen.
+T Jedes C in der Kette trägt zwei H, dazu kommt an jedem Ende eines. Daraus folgt die allgemeine Formel $\mathrm{C}_n\mathrm{H}_{2n+2}$. Eine solche Reihe, in der immer ein $\mathrm{CH_2}$ dazukommt, heisst **homologe Reihe**.
+T Schliesst sich die Kette zum Ring, fällt an jedem Ende ein H weg. Ein **Cycloalkan** hat die Formel $\mathrm{C}_n\mathrm{H}_{2n}$.
+K Alkane: nur Einfachbindungen, Endung -an, $\mathrm{C}_n\mathrm{H}_{2n+2}$.
+K Meth-, Eth-, Prop-, But- für 1 bis 4 C-Atome, dann Zahlwörter.
+K Cycloalkane haben zwei H weniger als die offene Kette.
+E Hexan :: $n=6$: $\mathrm{C_6H_{14}}$, als Kette $\mathrm{CH_3{-}CH_2{-}CH_2{-}CH_2{-}CH_2{-}CH_3}$
+D Alkan :: Kohlenwasserstoff mit nur Einfachbindungen
+D gesättigt :: ohne Mehrfachbindungen zwischen C-Atomen
+D homologe Reihe :: Reihe von Stoffen, bei der sich jeder vom nächsten um ein $\mathrm{CH_2}$ unterscheidet
+D Cycloalkan :: Alkan, dessen C-Atome einen Ring bilden
+D Halbstrukturformel :: Formel, die zeigt, welche Gruppen verbunden sind, zum Beispiel $\mathrm{CH_3{-}CH_3}$
+M Alkane :: \mathrm{C}_n\mathrm{H}_{2n+2} :: $n$ ist die Anzahl C-Atome. Gilt auch für verzweigte Alkane.
+S Die Reihe lernen
+N Methan $\mathrm{CH_4}$, Ethan $\mathrm{C_2H_6}$, Propan $\mathrm{C_3H_8}$, Butan $\mathrm{C_4H_{10}}$. Diese vier Namen musst du auswendig können. Danach hilft das Zahlwort: **Pent** = 5, Hex = 6, Hept = 7, Oct = 8, Non = 9, Dec = 10.
+Q Wie heisst das unverzweigte Alkan mit sieben C-Atomen?
++ Heptan
+- Hexan
+- Septan
+! Hept ist das griechische Wort für sieben. Hexan hat sechs.
+P# Wie viele C-Atome hat Octan? :: 8 ! Oct bedeutet acht.
+S Die Formel herleiten
+N Propan hat drei C. Jedes trägt zwei H, das sind $2 \cdot 3 = 6$. An den beiden **Enden** kommt je eines dazu: $6+2=8$, also $\mathrm{C_3H_8}$.
+N Beim Cyclohexan gibt es keine Enden. Es hat nur $2 \cdot 6 = 12$ H: $\mathrm{C_6H_{12}}$.
+Q# Wie viele H-Atome hat Decan? :: 22 ! $2 \cdot 10 + 2 = 22$.
+P Welche Formel gehört zu einem Alkan mit offener Kette?
++ $\mathrm{C_5H_{12}}$
+- $\mathrm{C_5H_{10}}$
+- $\mathrm{C_5H_8}$
+! $2 \cdot 5 + 2 = 12$. Die anderen haben zu wenig H.
+W Ethan und Propan unterscheiden sich um ein $\mathrm{CH_2}$. :: $\mathrm{C_2H_6}$ und $\mathrm{C_3H_8}$: ein C und zwei H mehr.
+W Cyclopentan hat zehn H-Atome. :: $2 \cdot 5 = 10$.
+F Butan hat fünf C-Atome. :: Butan hat vier, Pentan hat fünf.
+F Alkane können Doppelbindungen enthalten. :: Alkane haben nur Einfachbindungen.
+C Alkane haben nur Einfachbindungen. Man nennt sie deshalb ___. :: gesättigt :: Mehr H-Atome haben nicht Platz.
+O Ordne nach der Anzahl C-Atome, die kleinste zuerst :: Ethan :: Butan :: Hexan :: Nonan
+Z Wie lautet die allgemeine Formel der Alkane?
++ $\mathrm{C}_n\mathrm{H}_{2n+2}$
+- $\mathrm{C}_n\mathrm{H}_{2n}$
+- $\mathrm{C}_n\mathrm{H}_{2n-2}$
+! Zwei H pro C und zwei für die Enden.
+X Wie lautet die Formel von Nonan?
++ $\mathrm{C_9H_{20}}$
+- $\mathrm{C_9H_{18}}$
+- $\mathrm{C_{10}H_{22}}$
+! $2 \cdot 9 + 2 = 20$.
+X Welches Alkan hat 10 H-Atome?
++ Butan
+- Pentan
+- Decan
+! $2n+2=10$, also $n=4$.
+X Welche Halbstrukturformel zeigt Butan?
++ $\mathrm{CH_3{-}CH_2{-}CH_2{-}CH_3}$
+- $\mathrm{CH_3{-}CH_2{-}CH_3}$
+- $\mathrm{CH_2{-}CH_2{-}CH_2{-}CH_2}$
+! Vier C-Atome, an den Enden je $\mathrm{CH_3}$.
+X Ein Kohlenwasserstoff hat die Formel $\mathrm{C_4H_8}$ und nur Einfachbindungen. Was ist er?
++ ein Cycloalkan
+- ein Alkan mit offener Kette
+- ein Alkan mit Verzweigung
+! Zwei H fehlen gegenüber $\mathrm{C_4H_{10}}$. Ohne Doppelbindung bleibt nur ein Ring.
+FIG 1.0 intro
+FIG 1.1 1
+TPL 1:t1 1:t2 1:t5
+
+== Eigenschaften der Alkane
+FROM 1 6
+HOOK Methan ist ein Gas, Benzin flüssig, Kerzenwachs fest. Alle drei sind Alkane oder bestehen vor allem daraus.
+GOAL Du erklärst Siedetemperatur, Löslichkeit und Brennbarkeit der Alkane.
+T C und H ziehen Elektronen fast gleich stark an. Alkane sind darum **unpolar**. Zwischen ihren Molekülen wirken nur Van-der-Waals-Kräfte.
+T Je länger die Moleküle sind, desto grösser ist ihre Oberfläche und desto stärker werden diese Kräfte. Darum steigt die **Siedetemperatur** mit der Kettenlänge. Bei Zimmertemperatur sind Methan bis Butan Gase, ab Pentan sind Alkane flüssig, sehr lange sind fest.
+T Alkane lösen sich nicht in Wasser, aber in anderen unpolaren Stoffen wie Benzin oder Fett. Sie sind **hydrophob** und **lipophil**.
+T Alkane reagieren kaum mit anderen Stoffen. Sie brennen aber gut. Bei genug Sauerstoff entstehen $\mathrm{CO_2}$ und $\mathrm{H_2O}$.
+K Längere Kette: stärkere Van-der-Waals-Kräfte, höhere Siedetemperatur.
+K Verzweigte Moleküle berühren sich weniger und sieden tiefer.
+K Alkane sind hydrophob, reaktionsträge und brennbar.
+E Siedetemperaturen :: Propan $-42$ °C, Pentan $36$ °C, Octan $126$ °C
+D Van-der-Waals-Kräfte :: schwache Anziehung zwischen allen Molekülen; sie wächst mit der Oberfläche
+D hydrophob :: wasserabweisend, nicht in Wasser löslich
+D lipophil :: fettfreundlich, in Fett und Benzin löslich
+M Verbrennung :: 2\,\mathrm{C}_n\mathrm{H}_{2n+2} + (3n+1)\,\mathrm{O_2} \rightarrow 2n\,\mathrm{CO_2} + (2n+2)\,\mathrm{H_2O} :: Mit dem Faktor 2 sind alle Koeffizienten ganze Zahlen.
+S Sieden heisst Moleküle trennen
+N Beim Sieden müssen sich die Moleküle voneinander lösen. Das kostet umso mehr Energie, je stärker die Kräfte dazwischen sind. **Octan** siedet erst bei 126 °C, Propan schon bei $-42$ °C.
+N Bei gleicher Formel zählt die Gestalt. Gestreckte Moleküle liegen eng aneinander. Kugelige, stark **verzweigte** berühren sich kaum und sieden tiefer.
+Q Welcher Stoff siedet am höchsten?
++ unverzweigtes Hexan
+- verzweigtes Hexan
+- unverzweigtes Butan
+! Lang und gestreckt: grösste Berührungsfläche. Butan ist kürzer.
+P Was wird beim Sieden von Pentan überwunden?
++ die Kräfte zwischen den Molekülen
+- die Bindungen zwischen C und H
+- die Bindungen zwischen C und C
+! Die Moleküle bleiben ganz. Aus flüssigem Pentan wird gasförmiges Pentan.
+S Löslichkeit und Brennen
+N Öl schwimmt auf Wasser. Merkregel: **Ähnliches löst sich in Ähnlichem.** Polar mischt sich mit polar, unpolar mit unpolar.
+N Hexan verbrennt so: $\mathrm{2\,C_6H_{14} + 19\,O_2 \rightarrow 12\,CO_2 + 14\,H_2O}$. Fehlt Sauerstoff, entstehen auch giftiges $\mathrm{CO}$ und Russ.
+Q Worin löst sich Octan gut?
++ in Hexan
+- in Wasser
+- in Salzwasser
+! Beide sind unpolar.
+P# Zwei Moleküle Butan verbrennen vollständig. Wie viele $\mathrm{O_2}$ braucht es? :: 13 ! $3 \cdot 4 + 1 = 13$. Rechts stehen 8 $\mathrm{CO_2}$ und 10 $\mathrm{H_2O}$, also 26 O-Atome.
+W Butan ist bei 20 °C ein Gas. :: Es siedet bei etwa $-1$ °C.
+W Ein stark verzweigtes Alkan siedet tiefer als die gerade Kette mit derselben Formel. :: Ihre Oberfläche und damit die Anziehung ist kleiner.
+F Beim Sieden von Alkanen brechen die C–C-Bindungen. :: Nur die Kräfte zwischen den Molekülen werden überwunden.
+F Alkane lösen sich gut in Wasser, weil sie H-Atome enthalten. :: Die C–H-Bindung ist fast unpolar, darum gibt es keine Wasserstoffbrücken.
+C Stoffe, die sich nicht in Wasser lösen, heissen ___. :: hydrophob :: Wörtlich: wasserfürchtend.
+O Ordne nach steigender Siedetemperatur :: Methan :: Propan :: Pentan :: Octan
+Z Warum siedet Octan höher als Propan?
++ Die Van-der-Waals-Kräfte sind stärker
+- Es bildet Wasserstoffbrücken
+- Die C–H-Bindungen sind stärker
+! Grössere Moleküle haben eine grössere Oberfläche.
+X Welches Alkan ist bei 20 °C flüssig?
++ Heptan
+- Propan
+- Ethan
+! Ab Pentan sind die unverzweigten Alkane flüssig.
+X Was entsteht, wenn Propan mit genug Sauerstoff verbrennt?
++ $\mathrm{CO_2}$ und $\mathrm{H_2O}$
+- $\mathrm{CO}$ und $\mathrm{H_2}$
+- $\mathrm{C}$ und $\mathrm{H_2O}$
+! Bei zu wenig Sauerstoff entstehen auch $\mathrm{CO}$ und Russ.
+X Warum kann man Erdöl durch Erhitzen in Anteile trennen?
++ Die Alkane darin sieden bei verschiedenen Temperaturen
+- Die Alkane darin reagieren beim Erhitzen mit Wasser
+- Die Alkane darin lösen sich verschieden gut in Wasser
+! Kurze Ketten verdampfen zuerst. Das ist eine Destillation.
+X Welche Kräfte wirken zwischen Hexan-Molekülen?
++ nur Van-der-Waals-Kräfte
+- vor allem Wasserstoffbrücken
+- Kräfte zwischen Ionen
+! Hexan ist unpolar und hat keine OH- oder NH-Gruppen.
+FIG 1.3 0 :: Gelb: wo sich zwei Nachbarmoleküle nahe kommen. Gestreckte Moleküle berühren sich auf einer langen Strecke, kugelige fast nur in einem Punkt. :: n-Pentan => Pentan; Neopentan => 2,2-Dimethylpropan
+FIG 1.4 1
+TPL 1:t3 1:t4
+
+== Alkene, Alkine und Benzol
+FROM 2 3 4 5
+HOOK Eine zusätzliche Bindung, und aus einem trägen Stoff wird ein reaktionsfreudiger.
+GOAL Du beschreibst Alkene, Alkine und Benzol mit Namen, Formel und einfachen Eigenschaften.
+T **Alkene** haben mindestens eine C=C-Doppelbindung, Endung **-en**. Bei einer Doppelbindung und offener Kette gilt $\mathrm{C}_n\mathrm{H}_{2n}$. **Alkine** haben mindestens eine Dreifachbindung, Endung **-in**. Hier gilt $\mathrm{C}_n\mathrm{H}_{2n-2}$.
+T Beide heissen **ungesättigt**, denn sie könnten noch H-Atome aufnehmen. Ihre Mehrfachbindung reagiert leicht. Sonst gleichen sie den Alkanen: unpolar, hydrophob, brennbar.
+T **Benzol** $\mathrm{C_6H_6}$ ist ein Ring aus sechs C-Atomen, jedes mit einem H. Sechs Elektronen gehören nicht zu einzelnen Bindungen, sondern verteilen sich über den ganzen Ring. Man sagt, sie sind **delokalisiert**, und zeichnet sie als Kreis im Sechseck.
+T Das macht Benzol besonders stabil. Es reagiert darum nicht wie ein Alken. Stoffe mit solchen Ringen heissen **Aromaten**.
+K Alken: Doppelbindung, -en, $\mathrm{C}_n\mathrm{H}_{2n}$. Alkin: Dreifachbindung, -in, $\mathrm{C}_n\mathrm{H}_{2n-2}$.
+K Alkene und Alkine sind ungesättigt und reaktionsfreudig.
+K Benzol $\mathrm{C_6H_6}$: delokalisierte Elektronen, stabil, giftig und krebserregend.
+E Drei C-Atome :: Propan $\mathrm{C_3H_8}$, Propen $\mathrm{C_3H_6}$, Propin $\mathrm{C_3H_4}$
+D Alken :: Kohlenwasserstoff mit mindestens einer C=C-Doppelbindung
+D Alkin :: Kohlenwasserstoff mit mindestens einer C≡C-Dreifachbindung
+D ungesättigt :: mit Mehrfachbindungen zwischen C-Atomen; es können noch Atome angelagert werden
+D Aromat :: ringförmige Verbindung mit delokalisierten Elektronen wie im Benzol
+M Alkene :: \mathrm{C}_n\mathrm{H}_{2n} :: Offene Kette mit einer Doppelbindung.
+M Alkine :: \mathrm{C}_n\mathrm{H}_{2n-2} :: Offene Kette mit einer Dreifachbindung.
+S Doppel- und Dreifachbindung
+N Jede zusätzliche Bindung zwischen zwei C-Atomen kostet **zwei H-Atome**. Ethan ist $\mathrm{C_2H_6}$, Ethen $\mathrm{C_2H_4}$, Ethin $\mathrm{C_2H_2}$.
+N Ethen lässt Früchte reifen und ist der Rohstoff für Polyethylen. Ethin brennt mit reinem Sauerstoff über 3000 °C heiss. Man schweisst damit.
+Q Wie heisst $\mathrm{CH_3{-}C{\equiv}CH}$?
++ Propin
+- Propen
+- Ethin
+! Drei C-Atome: Prop-. Dreifachbindung: -in.
+P# Wie viele H-Atome hat Penten mit offener Kette und einer Doppelbindung? :: 10 ! $2 \cdot 5 = 10$.
+P Warum gibt es kein Methen?
++ Für eine C=C-Bindung braucht es zwei C-Atome
+- Es würde sofort verbrennen
+- Ein C-Atom hat zu wenig Elektronen
+! Methan hat nur ein C-Atom.
+S Der Bromtest
+N Bromwasser ist braun. Schüttelst du es mit einem Alken, verschwindet die Farbe. Die Brom-Atome lagern sich an die **Doppelbindung** an. So weist man Mehrfachbindungen nach.
+N Ein Alkan entfärbt Bromwasser im Dunkeln nicht. Auch mit Benzol bleibt die Farbe, obwohl man es oft mit drei Doppelbindungen zeichnet.
+Q Welcher Stoff entfärbt Bromwasser sofort?
++ Hexen
+- Hexan
+- Benzol
+! Nur Hexen hat eine gewöhnliche C=C-Doppelbindung.
+P Ein Öl entfärbt Bromwasser. Was schliesst du?
++ Es enthält C=C-Doppelbindungen
+- Es enthält nur gesättigte Ketten
+- Es enthält viel Wasser
+! Ungesättigte Stoffe lagern Brom an.
+S Benzol ist anders
+N Im Benzol sind alle sechs C–C-Bindungen **gleich lang**, länger als eine Doppelbindung und kürzer als eine Einfachbindung. Echte abwechselnde Doppelbindungen gibt es also nicht. Die zwei Zeichnungen mit drei Doppelbindungen sind nur Grenzformeln.
+N Benzol ist eine farblose Flüssigkeit, löst sich kaum in Wasser und brennt mit russender Flamme. Es ist giftig und krebserregend.
+Q Warum reagiert Benzol nicht wie ein Alken?
++ Seine verteilten Elektronen machen den Ring besonders stabil
+- Seine sechs C-Atome haben alle nur Einfachbindungen
+- Seine Doppelbindungen sind kürzer und darum viel fester
+! Beim Anlagern von Brom ginge diese Stabilität verloren.
+P Was bedeutet der Kreis im Sechseck?
++ sechs Elektronen, die zum ganzen Ring gehören
+- ein C-Atom in der Mitte des Rings
+- eine Ladung des ganzen Rings
+! Delokalisierte Elektronen gehören keiner einzelnen Bindung.
+W Cyclohexan und Hexen haben dieselbe Summenformel. :: Beide sind $\mathrm{C_6H_{12}}$: Ein Ring oder eine Doppelbindung kostet je zwei H.
+W Benzol ist ein Kohlenwasserstoff. :: $\mathrm{C_6H_6}$ enthält nur C und H.
+F Alkene sind gesättigt, weil sie zwei Bindungen mehr haben. :: Sie sind ungesättigt, denn sie können noch Atome aufnehmen.
+F Im Benzol wechseln sich kurze und lange Bindungen ab. :: Alle sechs sind gleich lang.
+C Kohlenwasserstoffe mit einer Dreifachbindung heissen ___. :: Alkine :: Ihre Namen enden auf -in.
+Z Welche Formel gehört zu einem Alkin?
++ $\mathrm{C_4H_6}$
+- $\mathrm{C_4H_8}$
+- $\mathrm{C_4H_{10}}$
+! $2 \cdot 4 - 2 = 6$. Es ist Butin.
+X Wie viele H-Atome weniger hat Ethin als Ethan?
++ 4
+- 2
+- 3
+! Zwei zusätzliche Bindungen kosten je zwei H.
+X Was haben Hexan, Hexen und Benzol gemeinsam?
++ Sie lösen sich kaum in Wasser
+- Sie entfärben alle Bromwasser
+- Sie haben gleich viele H-Atome
+! Alle drei sind unpolar. Die Formeln sind $\mathrm{C_6H_{14}}$, $\mathrm{C_6H_{12}}$ und $\mathrm{C_6H_6}$.
+X Welche Aussage zu Benzol stimmt?
++ Jedes C-Atom trägt ein H-Atom
+- Jedes C-Atom trägt zwei H-Atome
+- Es ist ein harmloses Lösungsmittel
+! $\mathrm{C_6H_6}$. Benzol ist krebserregend.
+X Welcher Name passt zu $\mathrm{CH_2{=}CH{-}CH_3}$?
++ Propen
+- Propan
+- Propin
+! Drei C-Atome und eine Doppelbindung.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.2 1
+TPL 2:t1 2:t2 2:t4 2:t5

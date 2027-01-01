@@ -1,0 +1,175 @@
+# Seifen | 🧼
+SUM Seife entsteht, wenn Lauge ein Fett spaltet. Ihre Teilchen haben ein wasserfreundliches und ein fettfreundliches Ende und lösen so Schmutz.
+SRC Wikibooks – Organische Chemie für Schüler, Seifen und Waschmittel | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Seifen_und_Waschmittel
+SRC Wikibooks – Organische Chemie für Schüler, Ester | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Ester
+SRC Wikibooks – Organische Chemie für Schüler, Fette | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Fette
+LIC CC BY-SA 4.0
+
+== Aus Fett und Lauge wird Seife
+FROM 1 2 3
+HOOK Ausgerechnet aus Fett macht man den Stoff, der Fett wegwäscht.
+GOAL Du erklärst die Herstellung von Seife und formulierst die Verseifung.
+T Kochst du ein Fett mit Natronlauge, werden seine drei Estergruppen gespalten. Es entstehen Glycerin und die Natriumsalze der Fettsäuren. Diese Salze sind die **Seife**. Die Reaktion heisst **Verseifung**.
+T Mit Wasser allein bliebe die Spaltung im Gleichgewicht stehen. Die Lauge macht aus der Fettsäure sofort das **Fettsäure-Anion** $\mathrm{R{-}COO^-}$. Dieses kann nicht mehr verestern. Darum läuft die Verseifung praktisch vollständig ab.
+T Am Schluss gibt man Kochsalz dazu. Die Seife löst sich im Salzwasser schlecht und setzt sich als feste Schicht oben ab. Das heisst **Aussalzen**. Glycerin bleibt in der Lösung.
+T Mit $\mathrm{NaOH}$ entsteht feste **Kernseife**, mit $\mathrm{KOH}$ weiche **Schmierseife**.
+K Fett + 3 $\mathrm{NaOH}$ → Glycerin + 3 Seife.
+K Seife ist das Natrium- oder Kaliumsalz einer Fettsäure.
+K Die Lauge verhindert die Rückreaktion, weil das Anion nicht verestert.
+E Eine Seife :: Natriumstearat $\mathrm{C_{17}H_{35}COO^-\,Na^+}$
+D Verseifung :: Spaltung eines Esters mit Lauge in Alkohol und Salz der Carbonsäure
+D Seife :: Natrium- oder Kaliumsalz einer Fettsäure
+D Aussalzen :: Abtrennen der Seife durch Zugabe von Kochsalz
+D Kernseife :: feste Seife, Natriumsalz; Schmierseife ist das weiche Kaliumsalz
+M Verseifung :: \mathrm{C_3H_5(OOC{-}R)_3 + 3\,NaOH \rightarrow C_3H_5(OH)_3 + 3\,R{-}COONa} :: Aus einem Fett entstehen ein Glycerin und drei Seifenteilchen.
+S Die Lauge spaltet den Ester
+N Das $\mathrm{OH^-}$ greift das C-Atom der Estergruppe an. Die Bindung zum O des Glycerins bricht. Zurück bleiben die OH-Gruppe am Glycerin und $\mathrm{R{-}COO^-}$.
+N Jede Estergruppe verbraucht ein $\mathrm{OH^-}$. Für ein Fettmolekül braucht es also **drei** $\mathrm{NaOH}$.
+Q Welche zwei Stoffe entstehen bei der Verseifung?
++ Glycerin und das Salz der Fettsäure
+- Glycerin und die freie Fettsäure
+- Wasser und ein neues Fett
+! Die Fettsäure liegt in der Lauge als Anion vor.
+P# Wie viel Mol $\mathrm{NaOH}$ braucht es, um 2 mol Fett zu verseifen? :: 6 ! Drei pro Fettmolekül.
+P Warum läuft die Verseifung fast vollständig ab?
++ Das Fettsäure-Anion reagiert nicht mit dem Glycerin zurück
+- Die Lauge verdampft und zieht das Glycerin mit
+- Das Kochsalz wirkt als Katalysator für die Spaltung
+! Die Rückreaktion, die Veresterung, braucht die Carboxygruppe $\mathrm{{-}COOH}$.
+S Die Seife gewinnen
+N Nach dem Kochen hast du eine trübe Mischung: **Seifenleim** aus Seife, Glycerin, Wasser und Laugenresten. Kochsalz bringt viele $\mathrm{Na^+}$ dazu, und die Seife flockt aus. Das ist Le Châtelier.
+N Oben schwimmt der feste Seifenkern. Darunter liegt die Unterlauge mit dem Glycerin.
+Q Wozu gibt man am Schluss Kochsalz dazu?
++ damit sich die Seife abscheidet
+- damit die Seife besser riecht
+- damit die Lauge neutral wird
+! Viele $\mathrm{Na^+}$ schieben das Gleichgewicht zur festen Seife.
+P Welche Lauge gibt weiche Schmierseife?
++ Kalilauge
+- Natronlauge
+- Kalkwasser
+! Kaliumsalze der Fettsäuren sind weich bis flüssig.
+W Die Verseifung spaltet Estergruppen. :: Ein Fett hat drei davon.
+W Glycerin ist ein Nebenprodukt der Seifenherstellung. :: Man braucht es zum Beispiel in Cremes.
+F Seife ist ein Ester aus Glycerin und Natrium. :: Seife ist das Salz einer Fettsäure, ohne Glycerin.
+F Aus einem Fettmolekül entsteht ein Seifenteilchen. :: Es sind drei, eines pro Fettsäure.
+C Die Spaltung eines Fetts mit Lauge heisst ___. :: Verseifung :: Das Produkt steckt im Wort.
+O Ordne die Herstellung von Kernseife :: Fett und Natronlauge mischen :: unter Rühren kochen :: Kochsalz zugeben :: feste Seife oben abnehmen
+Z Was ist Seife chemisch gesehen?
++ ein Salz
+- ein Ester
+- ein Alkohol
+! Fettsäure-Anion und $\mathrm{Na^+}$ oder $\mathrm{K^+}$.
+X Welche Formel zeigt eine Seife?
++ $\mathrm{C_{15}H_{31}COONa}$
+- $\mathrm{C_{15}H_{31}COOH}$
+- $\mathrm{CH_3COONa}$
+! Mit COOH ist es die Fettsäure. Natriumacetat hat eine viel zu kurze Kette zum Waschen.
+X Welche Teilchen der Lauge werden bei der Verseifung verbraucht?
++ Hydroxid-Ionen
+- Hydronium-Ionen
+- Natrium-Atome
+! Jedes $\mathrm{OH^-}$ spaltet eine Estergruppe.
+X Was findest du nach dem Aussalzen in der unteren Schicht?
++ Glycerin in Salzwasser
+- reine Fettsäure
+- geschmolzenes Fett
+! Die Seife ist oben, Glycerin ist gut wasserlöslich.
+X Ein Fett enthält dreimal Ölsäure. Welche Seife liefert es mit $\mathrm{KOH}$?
++ $\mathrm{C_{17}H_{33}COOK}$
+- $\mathrm{C_{17}H_{33}COOH}$
+- $\mathrm{C_3H_5(OK)_3}$
+! Kaliumoleat, das Kaliumsalz der Ölsäure.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1 :: Vorher ist alles vermischt. Nach der Zugabe von Kochsalz liegt die feste Seife oben, darunter die Lösung mit Glycerin.
+
+== Wie Seife wäscht
+FROM 1
+HOOK Ein Teilchen mit zwei Gesichtern: Ein Ende liebt Wasser, das andere Fett.
+GOAL Du erklärst die Waschwirkung von Seife mit Tensid, Oberflächenspannung und Mizelle.
+T Ein Seifen-Anion hat zwei Teile. Der Kopf $\mathrm{{-}COO^-}$ ist geladen und **hydrophil**, also wasserfreundlich. Der lange Schwanz aus C und H ist **lipophil**, also fettfreundlich. Solche Teilchen heissen **Tenside**.
+T An der Wasseroberfläche ordnen sie sich: Kopf ins Wasser, Schwanz in die Luft. Das stört die Wasserstoffbrücken und senkt die **Oberflächenspannung**. Das Wasser benetzt den Stoff nun besser.
+T Im Wasser lagern sich viele Seifen-Anionen zu Kugeln zusammen, den **Mizellen**: Schwänze innen, Köpfe aussen.
+T Beim Waschen tauchen die Schwänze in den Fettschmutz. Er löst sich in kleinen Tröpfchen ab. Aussen sind alle Tröpfchen negativ geladen, sie stossen sich ab und bleiben fein verteilt im Wasser. Das ist eine **Emulsion**.
+K Tensid: hydrophiler Kopf, lipophiler Schwanz.
+K Mizelle: Schwänze innen, Köpfe aussen.
+K Seife senkt die Oberflächenspannung, löst Fett ab und hält es in der Schwebe.
+E Fettfleck :: Wasser allein perlt ab. Mit Seife wird der Fettfleck in Tröpfchen eingehüllt und weggespült.
+D Tensid :: Teilchen mit hydrophilem und lipophilem Teil, das die Oberflächenspannung senkt
+D Oberflächenspannung :: Eigenschaft einer Flüssigkeit, ihre Oberfläche möglichst klein zu halten
+D Mizelle :: Kugel aus Tensid-Teilchen im Wasser, Schwänze innen und Köpfe aussen
+D Emulsion :: feine Verteilung von Tröpfchen einer Flüssigkeit in einer anderen, mit der sie sich nicht mischt
+D Kalkseife :: unlösliches Calciumsalz der Seife, das in hartem Wasser ausfällt
+S Zwei Enden, zwei Vorlieben
+N Der Kopf trägt eine negative Ladung. Wasser-Moleküle umhüllen ihn gut. Der Schwanz ist **unpolar** wie ein Alkan und meidet das Wasser.
+N Darum sammeln sich Tenside zuerst an der Oberfläche. Erst wenn dort kein Platz mehr ist, bilden sich im Innern Mizellen.
+Q Welcher Teil des Seifen-Anions taucht in den Fetttropfen?
++ der Schwanz aus C und H
+- der Kopf $\mathrm{{-}COO^-}$
+- das $\mathrm{Na^+}$-Ion
+! Ähnliches löst sich in Ähnlichem: unpolarer Schwanz in unpolarem Fett.
+P Wie stehen die Seifenteilchen an der Wasseroberfläche?
++ Kopf im Wasser, Schwanz in der Luft
+- Schwanz im Wasser, Kopf in der Luft
+- beide Enden flach auf dem Wasser
+! Der geladene Kopf wird vom Wasser angezogen.
+S Der Schmutz löst sich
+N Viele Schwänze stecken im Fett, die Köpfe zeigen zum Wasser. Bewegung hebt den Tropfen ab. Wegen der **gleichen Ladung** fliessen die Tröpfchen nicht wieder zusammen.
+Q Warum setzt sich der abgelöste Schmutz nicht gleich wieder fest?
++ Die eingehüllten Tröpfchen stossen sich ab
+- Die Tröpfchen lösen sich chemisch auf
+- Die Seife macht das Fett schwerer als Wasser
+! Alle Hüllen sind negativ geladen.
+P Wie ist eine Mizelle in Wasser gebaut?
++ Köpfe aussen, Schwänze innen
+- Köpfe innen, Schwänze aussen
+- Köpfe und Schwänze abwechselnd
+! So berühren nur die hydrophilen Köpfe das Wasser.
+S Grenzen der Seife
+N Hartes Wasser enthält $\mathrm{Ca^{2+}}$. Damit bildet Seife die unlösliche **Kalkseife**: $\mathrm{2\,R{-}COO^- + Ca^{2+} \rightarrow (R{-}COO)_2Ca}$. Man braucht mehr Seife, und es gibt graue Ränder.
+N Seifenlösung ist ausserdem basisch, denn $\mathrm{R{-}COO^-}$ nimmt von Wasser Protonen auf. In Säure wird daraus die unlösliche Fettsäure. Moderne Tenside haben diese Nachteile kaum.
+Q Warum schäumt Seife in hartem Wasser schlecht?
++ Calcium-Ionen fällen einen Teil der Seife aus
+- Calcium-Ionen machen das Wasser sauer
+- Calcium-Ionen lösen das Fett ohne Seife
+! Die ausgefallene Kalkseife wirkt nicht mehr als Tensid.
+P Welchen pH-Wert erwartest du bei einer Seifenlösung?
++ etwa 9 bis 10
+- etwa 7
+- etwa 4 bis 5
+! $\mathrm{R{-}COO^- + H_2O \rightleftharpoons R{-}COOH + OH^-}$.
+W Tenside senken die Oberflächenspannung des Wassers. :: Sie drängen sich zwischen die Wasser-Moleküle der Oberfläche.
+W Ohne den lipophilen Schwanz könnte Seife kein Fett ablösen. :: Der Schwanz ist die Verbindung zum Fett.
+F In einer Mizelle zeigen die Köpfe nach innen. :: In Wasser zeigen sie nach aussen.
+F Seife löst Fett, indem sie es in Glycerin spaltet. :: Sie hüllt es nur ein. Gespalten wird Fett bei der Seifenherstellung mit Lauge.
+C Der fettfreundliche Teil eines Tensids heisst ___. :: lipophil :: Das Gegenteil ist hydrophil.
+O Ordne den Waschvorgang :: Das Wasser benetzt den Stoff :: Schwänze dringen in den Fettschmutz ein :: Der Fetttropfen löst sich ab :: Er schwebt eingehüllt im Wasser
+Z Was haben alle Tenside gemeinsam?
++ einen hydrophilen und einen lipophilen Teil
+- eine positive und eine negative Ladung
+- eine Estergruppe und ein Metall-Ion
+! Nur so vermitteln sie zwischen Wasser und Fett.
+X Warum wäscht Natriumacetat $\mathrm{CH_3COONa}$ nicht wie Seife?
++ Sein unpolarer Teil ist viel zu kurz
+- Es löst sich nicht in Wasser
+- Es hat keinen geladenen Teil
+! Eine einzelne $\mathrm{CH_3}$-Gruppe hält sich nicht im Fett fest.
+X Was entsteht, wenn Öl mit Seifenwasser geschüttelt wird?
++ eine Emulsion
+- eine echte Lösung
+- ein Ester
+! Kleine, eingehüllte Öltröpfchen schweben im Wasser.
+X Ein Wasserläufer sinkt ein, wenn Seife ins Wasser kommt. Warum?
++ Die Oberflächenspannung sinkt
+- Die Dichte des Wassers steigt
+- Das Wasser wird wärmer
+! Die gespannte Oberfläche trägt ihn nicht mehr.
+X Was passiert, wenn du zu Seifenlösung Säure gibst?
++ Unlösliche Fettsäure fällt aus
+- Die Seife wäscht besser
+- Es entsteht ein Fett
+! $\mathrm{R{-}COO^- + H_3O^+ \rightarrow R{-}COOH + H_2O}$.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.2 1

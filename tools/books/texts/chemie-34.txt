@@ -1,0 +1,163 @@
+# Funktionelle Gruppen | 🏷️
+SUM An der funktionellen Gruppe erkennst du Alkohole, Carbonsäuren, Ester, Amine und Aminosäuren.
+SRC Serlo – Nomenklatur funktioneller Gruppen | https://de.serlo.org/chemie/160297/nomenklatur-funktioneller-gruppen
+SRC Serlo – Alkohole | https://de.serlo.org/chemie/158562/alkohole-x
+SRC Wikibooks – Organische Chemie für Schüler, Alkohole | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Alkohole
+SRC Wikibooks – Organische Chemie für Schüler, Carbonsäuren | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Carbonsäuren
+SRC Wikibooks – Organische Chemie für Schüler, Ester | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Ester
+SRC Wikibooks – Organische Chemie für Schüler, Aminosäuren, Eiweiss, Enzyme und die Biokatalyse | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Aminosäuren,_Eiwei%C3%9F,_Enzyme_und_die_Biokatalyse
+LIC CC BY-SA 4.0
+
+== Alkohole, Carbonsäuren und Ester
+FROM 1 2 3 4 5
+HOOK Ein einziges Sauerstoff-Atom an der richtigen Stelle entscheidet: Schnaps, Essig oder Fruchtaroma.
+GOAL Du erkennst Alkohole, Carbonsäuren und Ester an ihrer funktionellen Gruppe.
+T Eine **funktionelle Gruppe** ist eine Atomgruppe, die das Verhalten eines Moleküls stark bestimmt. Der Rest des Moleküls ist ein Kohlenwasserstoffrest. Man kürzt ihn mit **R** ab.
+T **Alkohole** tragen eine **Hydroxygruppe** $\mathrm{{-}OH}$ an einem C mit Einfachbindungen: $\mathrm{R{-}OH}$. Die Gruppe ist polar und bildet Wasserstoffbrücken. Darum mischt sich Ethanol mit Wasser.
+T **Carbonsäuren** tragen die **Carboxygruppe** $\mathrm{{-}COOH}$. Am selben C-Atom hängen ein doppelt gebundenes O und eine OH-Gruppe. Das H dieser OH-Gruppe kann als Proton abgegeben werden.
+T Ein **Ester** hat die Gruppe $\mathrm{{-}COO{-}}$ zwischen zwei Resten: $\mathrm{R{-}COO{-}R'}$. Das H der Säure ist durch einen Kohlenwasserstoffrest ersetzt. Kleine Ester riechen oft fruchtig.
+K Alkohol: $\mathrm{R{-}OH}$.
+K Carbonsäure: $\mathrm{R{-}COOH}$, gibt ein Proton ab.
+K Ester: $\mathrm{R{-}COO{-}R'}$, kein H am Sauerstoff.
+E Drei Stoffe :: Ethanol $\mathrm{CH_3{-}CH_2{-}OH}$, Essigsäure $\mathrm{CH_3{-}COOH}$, Essigsäuremethylester $\mathrm{CH_3{-}COO{-}CH_3}$
+D Hydroxygruppe :: die Gruppe $\mathrm{{-}OH}$, Kennzeichen der Alkohole
+D Carboxygruppe :: die Gruppe $\mathrm{{-}COOH}$, Kennzeichen der Carbonsäuren
+D Estergruppe :: die Gruppe $\mathrm{{-}COO{-}}$ zwischen zwei Kohlenwasserstoffresten
+D Rest R :: Platzhalter für einen beliebigen Kohlenwasserstoffrest
+S Alkohol oder Säure?
+N Beide Gruppen enthalten ein OH. Schau darum auf das C-Atom, an dem es hängt. Trägt dieses C auch ein **doppelt gebundenes O**, ist es eine Carbonsäure. Sonst ist es ein Alkohol.
+N Die Kurzschreibweise $\mathrm{COOH}$ bedeutet: ein C mit $\mathrm{{=}O}$ und mit $\mathrm{{-}OH}$. Die beiden O sind nicht miteinander verbunden.
+Q Welcher Stoff ist eine Carbonsäure?
++ $\mathrm{CH_3{-}CH_2{-}COOH}$
+- $\mathrm{CH_3{-}CH_2{-}CH_2{-}OH}$
+- $\mathrm{CH_3{-}COO{-}CH_3}$
+! Die Gruppe $\mathrm{{-}COOH}$ steht am Ende der Kette.
+P Glycerin ist $\mathrm{CH_2OH{-}CHOH{-}CH_2OH}$. Zu welcher Klasse gehört es?
++ Alkohole
+- Carbonsäuren
+- Ester
+! Es hat drei Hydroxygruppen, aber kein C=O.
+P# Wie viele O-Atome enthält eine Carboxygruppe? :: 2 ! Eines ist doppelt gebunden, eines gehört zur OH-Gruppe.
+S Der Ester
+N Im Ester sitzt ein O **zwischen zwei C-Atomen**. Das eine dieser C-Atome trägt noch ein doppelt gebundenes O. Ein H am Sauerstoff gibt es nicht mehr.
+N Darum kann ein Ester kein Proton abgeben, und er bildet mit seinesgleichen keine Wasserstoffbrücken. Ester sieden tiefer als Säuren mit ähnlicher Masse.
+Q Was unterscheidet $\mathrm{R{-}COO{-}R'}$ von $\mathrm{R{-}COOH}$?
++ Statt des H sitzt ein Kohlenwasserstoffrest am O
+- Statt des doppelt gebundenen O sitzt ein H am C
+- Dem Ester fehlt eines der beiden O-Atome
+! Die Estergruppe entsteht, wenn das H der Carboxygruppe durch einen Rest ersetzt ist.
+P Ordne zu: $\mathrm{CH_3{-}CH_2{-}COO{-}CH_3}$.
++ Ester
+- Carbonsäure
+- Alkohol
+! Rechts vom $\mathrm{COO}$ hängt ein $\mathrm{CH_3}$, kein H.
+W Carbonsäuren reagieren mit Wasser sauer. :: Das H am Sauerstoff wird als Proton abgegeben.
+W Die Hydroxygruppe macht kurze Alkohole wasserlöslich. :: Sie bildet Wasserstoffbrücken mit Wasser.
+F Jeder Stoff mit einer OH-Gruppe ist ein Alkohol. :: In $\mathrm{{-}COOH}$ gehört das OH zur Carboxygruppe.
+F Die Gruppe $\mathrm{{-}COOH}$ enthält eine O–O-Bindung. :: Beide O hängen am C-Atom.
+C Die Gruppe $\mathrm{{-}COOH}$ heisst ___. :: Carboxygruppe :: Sie gehört zu den Carbonsäuren.
+Z Welche Gruppe haben Alkohole?
++ $\mathrm{{-}OH}$
+- $\mathrm{{-}COOH}$
+- $\mathrm{{-}COO{-}}$
+! Hydroxygruppe an einem C mit Einfachbindungen.
+X Zu welcher Klasse gehört $\mathrm{H{-}COO{-}C_2H_5}$?
++ Ester
+- Carbonsäure
+- Alkohol
+! Am zweiten O hängt ein Ethylrest. Links steht als Rest nur ein H.
+X Welcher Stoff kann in Wasser als Säure reagieren?
++ $\mathrm{CH_3{-}COOH}$
+- $\mathrm{CH_3{-}COO{-}CH_3}$
+- $\mathrm{CH_3{-}CH_3}$
+! Nur die Carboxygruppe gibt hier ein Proton ab.
+X Welcher Stoff ist ein Alkohol?
++ $\mathrm{CH_3{-}CHOH{-}CH_3}$
+- $\mathrm{CH_3{-}O{-}CH_3}$
+- $\mathrm{HCOOH}$
+! Die OH-Gruppe sitzt am mittleren C. $\mathrm{HCOOH}$ ist Ameisensäure.
+X Was bedeutet R in $\mathrm{R{-}OH}$?
++ irgendein Kohlenwasserstoffrest
+- ein Radium-Atom
+- ein Atom mit Ladung
+! R ist ein Platzhalter.
+FIG 1.0 intro
+FIG 1.2 0
+FIG 1.3 1 :: Methylester der Essigsäure: links der Rest der Säure, rechts der Rest des Alkohols Methanol (gelb).
+
+== Amine und Aminosäuren
+FROM 1 6
+HOOK Ein Molekül mit einem basischen und einem sauren Ende: daraus bestehen alle Proteine.
+GOAL Du erkennst die Aminogruppe und die zwei funktionellen Gruppen der Aminosäuren.
+T **Amine** leiten sich vom Ammoniak $\mathrm{NH_3}$ ab. Ein oder mehrere H sind durch Kohlenwasserstoffreste ersetzt. Die **Aminogruppe** ist $\mathrm{{-}NH_2}$.
+T Der Stickstoff hat ein freies Elektronenpaar. Damit kann er ein Proton aufnehmen. Amine sind darum **Basen**, wie Ammoniak.
+T **Aminosäuren** haben zwei funktionelle Gruppen: eine Aminogruppe und eine Carboxygruppe. In den Aminosäuren der Proteine hängen beide am selben C-Atom. Man nennt sie $\alpha$-Aminosäuren.
+T In Wasser gibt die Carboxygruppe ihr Proton an die Aminogruppe ab. Es entsteht ein **Zwitterion** mit einem positiven und einem negativen Ende.
+K Amin: $\mathrm{R{-}NH_2}$, eine Base.
+K Aminosäure: $\mathrm{{-}NH_2}$ und $\mathrm{{-}COOH}$ im selben Molekül.
+K Zwitterion: $\mathrm{{-}NH_3^+}$ und $\mathrm{{-}COO^-}$, als Ganzes neutral.
+E Glycin :: $\mathrm{H_2N{-}CH_2{-}COOH}$, die kleinste Aminosäure
+D Aminogruppe :: die Gruppe $\mathrm{{-}NH_2}$
+D Amin :: Abkömmling von Ammoniak, in dem H-Atome durch Kohlenwasserstoffreste ersetzt sind
+D Aminosäure :: Molekül mit Aminogruppe und Carboxygruppe
+D Zwitterion :: Teilchen mit einer positiven und einer negativen Ladung, als Ganzes neutral
+S Vom Ammoniak zum Amin
+N Ersetzt du in $\mathrm{NH_3}$ ein H durch $\mathrm{CH_3}$, erhältst du Methylamin $\mathrm{CH_3{-}NH_2}$. Amine riechen oft nach Fisch.
+N Mit Wasser reagiert es wie Ammoniak: $\mathrm{CH_3{-}NH_2 + H_2O \rightleftharpoons CH_3{-}NH_3^+ + OH^-}$. Die Lösung wird **basisch**.
+Q Warum ist Methylamin eine Base?
++ Das freie Elektronenpaar am N bindet ein Proton
+- Das C-Atom gibt ein Proton an das Wasser ab
+- Die Gruppe $\mathrm{{-}NH_2}$ zerfällt und setzt $\mathrm{OH^-}$ frei
+! Genau wie bei Ammoniak. Das $\mathrm{OH^-}$ stammt vom Wasser.
+P Welcher Stoff ist ein Amin?
++ $\mathrm{C_2H_5{-}NH_2}$
+- $\mathrm{C_2H_5{-}OH}$
+- $\mathrm{NH_4Cl}$
+! $\mathrm{NH_4Cl}$ ist ein Salz ohne Kohlenwasserstoffrest.
+S Zwei Gruppen in einem Molekül
+N In Glycin sitzt zwischen den beiden Gruppen ein einziges C-Atom. Bei den $\alpha$-Aminosäuren ist das immer so. An diesem C hängt ausserdem die **Seitenkette**, bei Alanin zum Beispiel $\mathrm{CH_3}$.
+N Manche Aminosäuren haben in der Seitenkette nochmals eine funktionelle Gruppe. Glutaminsäure trägt dort eine zweite Carboxygruppe.
+Q Welcher Stoff ist eine Aminosäure?
++ $\mathrm{H_2N{-}CH(CH_3){-}COOH}$
+- $\mathrm{H_2N{-}CH_2{-}CH_3}$
+- $\mathrm{HO{-}CH_2{-}COOH}$
+! Es braucht beide Gruppen. Das ist Alanin.
+P Was passiert in Wasser mit dem H der Carboxygruppe von Glycin?
++ Es geht als $\mathrm{H^+}$ an die Aminogruppe
+- Es geht als $\mathrm{H^-}$ an die Aminogruppe
+- Es bleibt immer am Sauerstoff
+! So entsteht das Zwitterion $\mathrm{^+H_3N{-}CH_2{-}COO^-}$.
+P# Welche Gesamtladung hat ein Zwitterion mit einer $\mathrm{{-}NH_3^+}$- und einer $\mathrm{{-}COO^-}$-Gruppe? :: 0 ! $+1$ und $-1$ heben sich auf.
+W Eine Aminosäure kann Protonen abgeben und aufnehmen. :: Die Carboxygruppe ist sauer, die Aminogruppe basisch. Sie ist ein Ampholyt.
+W In $\alpha$-Aminosäuren hängen beide Gruppen am selben C-Atom. :: An diesem C hängen noch ein H und die Seitenkette.
+F Amine reagieren mit Wasser sauer. :: Sie nehmen ein Proton auf und bilden $\mathrm{OH^-}$.
+F Ein Zwitterion ist als Ganzes positiv geladen. :: Plus und Minus heben sich auf.
+C Die Gruppe $\mathrm{{-}NH_2}$ heisst ___. :: Aminogruppe :: Sie enthält Stickstoff.
+Z Welche zwei Gruppen hat jede Aminosäure?
++ $\mathrm{{-}NH_2}$ und $\mathrm{{-}COOH}$
+- $\mathrm{{-}NH_2}$ und $\mathrm{{-}OH}$
+- $\mathrm{{-}NO_2}$ und $\mathrm{{-}COOH}$
+! Der Name sagt es: Amino und Säure.
+X Zu welcher Klasse gehört $\mathrm{CH_3{-}CH_2{-}CH_2{-}NH_2}$?
++ Amine
+- Aminosäuren
+- Alkohole
+! Nur eine Aminogruppe, keine Carboxygruppe.
+X Welche funktionellen Gruppen hat $\mathrm{HO{-}CH_2{-}CH(NH_2){-}COOH}$?
++ Hydroxy-, Amino- und Carboxygruppe
+- Ester- und Aminogruppe
+- zwei Hydroxygruppen und eine Aminogruppe
+! Das ist die Aminosäure Serin. Das OH in $\mathrm{{-}COOH}$ zählt zur Carboxygruppe.
+X Wie sieht Glycin in neutralem Wasser vor allem aus?
++ $\mathrm{^+H_3N{-}CH_2{-}COO^-}$
+- $\mathrm{H_2N{-}CH_2{-}COOH}$
+- $\mathrm{^-HN{-}CH_2{-}COOH_2^+}$
+! Das Proton wandert von der sauren zur basischen Gruppe.
+X Von welchem Stoff leiten sich die Amine ab?
++ Ammoniak
+- Salpetersäure
+- Blausäure
+! Ein H von $\mathrm{NH_3}$ wird durch einen Rest ersetzt.
+FIG 2.1 0 :: Vom Ammoniak zum Amin: Ein H am N wird durch den Ethylrest ersetzt (gelb). :: Karte A => Ethylamin
+FIG 2.0 intro
+FIG 2.3 1
