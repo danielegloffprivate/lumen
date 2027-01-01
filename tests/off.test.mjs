@@ -26,11 +26,11 @@ test('every lesson that is on names a page of a book or a free textbook in each 
 test('an older lesson leaves the device, its progress and your own material stay', async () => {
   await emptyDevice();
   await store.setMatura({ ...structuredClone(DEFAULT_CONFIG), configured: true, dates: { part1: '2027-08-20', part2: '2028-01-20' } });
-  const found = { slot: 'geschichte', option: 'geschichte', lz: 'geschichte-40', via: 'bundled', hash: 'x' };
-  await db.put('topics', { id: 'rm-geschichte-geschichte-40', title: 'Old', subjectId: 'geschichte', groups: [{ id: 'g', blockIds: ['rm-geschichte-geschichte-40-1'] }], found });
-  await db.put('blocks', { id: 'rm-geschichte-geschichte-40-1', topicId: 'rm-geschichte-geschichte-40', title: 'Old', order: 0 });
+  const found = { slot: 'erstsprache', option: 'deutsch', lz: 'deutsch-19', via: 'bundled', hash: 'x' };
+  await db.put('topics', { id: 'rm-deutsch-deutsch-19', title: 'Old', subjectId: 'deutsch', groups: [{ id: 'g', blockIds: ['rm-deutsch-deutsch-19-1'] }], found });
+  await db.put('blocks', { id: 'rm-deutsch-deutsch-19-1', topicId: 'rm-deutsch-deutsch-19', title: 'Old', order: 0 });
   await store.saveTopic({ id: 'mine', title: 'Mine', groups: [] }, [{ id: 'mine-1', topicId: 'mine', title: 'Mine', order: 0 }]);
-  await store.updateProgress('rm-geschichte-geschichte-40-1', (p) => { p.storyDone = true; });
+  await store.updateProgress('rm-deutsch-deutsch-19-1', (p) => { p.storyDone = true; });
   await db.put('kv', { key: 'dayGoal', value: { asked: {} } });
   let told = 0;
   const stop = ready.onReady(() => { told++; });
@@ -41,7 +41,7 @@ test('an older lesson leaves the device, its progress and your own material stay
   assert.equal(await db.get('kv', 'dayGoal'), undefined, 'the goal of the day is worked out anew');
   assert.deepEqual((await db.all('topics')).map((t) => t.id).sort(), ['mine']);
   assert.deepEqual((await db.all('blocks')).map((b) => b.id), ['mine-1']);
-  assert.ok((await store.getProgress('rm-geschichte-geschichte-40-1')).storyDone);
+  assert.ok((await store.getProgress('rm-deutsch-deutsch-19-1')).storyDone);
 });
 
 test('the plan works when a subject has lessons for some or none of its Lernziele', async () => {
