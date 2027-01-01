@@ -1,0 +1,146 @@
+# Lire à haute voix et résumer un extrait | 🔊
+SUM Bien lire un court passage devant les examinateurs, puis dire l’essentiel avec ses propres mots.
+SRC Wikipedia – Französische Sprache | https://de.wikipedia.org/wiki/Französische_Sprache
+SRC Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen | https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen
+SRC Wikipedia – Symbolismus (Literatur) | https://de.wikipedia.org/wiki/Symbolismus_(Literatur)
+LIC CC BY-SA 4.0
+
+== Lire à haute voix
+FROM 1 3
+HOOK Un texte lu sans pause est comme une rue sans feux rouges.
+GOAL Tu prépares un extrait et tu le lis avec des groupes, des pauses et la bonne intonation.
+T À l’oral, tu lis une partie d’un **extrait** (Auszug) d’une œuvre. Ici, tu apprends à **préparer** la lecture. Pour la voix, entraîne-toi vraiment: lis à haute voix, enregistre-toi (nimm dich auf) et demande un avis.
+T Coupe la phrase en **groupes de sens** avec un trait: «Quand il arriva, | la maison | était vide.» On respire (atmet) entre les groupes, jamais au milieu. L’accent est à la fin de chaque groupe.
+T **L’intonation**: la voix **monte** à la fin d’un groupe si la phrase continue, et dans une question fermée: «Tu viens?» Elle **descend** à la fin d’une phrase.
+T Dans ta préparation, marque les **liaisons**, les lettres muettes difficiles et les mots inconnus. Lis **lentement**: la vitesse ne donne pas de points. Dans un poème, respecte les vers, leurs sons et leur musique.
+K Groupes, pauses, accent à la fin
+K La voix monte: ça continue. Elle descend: c’est fini.
+K Marquer les liaisons avant de lire
+E Une phrase préparée :: Les‿enfants | attendaient dehors, | sous la pluie.
+D l’extrait (m) :: der Auszug
+D à haute voix :: laut
+D le groupe de sens :: die Sinneinheit
+D respirer :: atmen
+D l’intonation (f) :: die Satzmelodie
+D s’enregistrer :: sich aufnehmen
+S Couper en groupes
+N Phrase: «Le soir où tout changea, mon oncle lisait près du feu.»
+Q Quelle version a les bonnes pauses?
++ Le soir où tout changea, | mon oncle lisait | près du feu.
+- Le soir où tout | changea, mon | oncle lisait près du feu.
+- Le | soir où tout changea, mon oncle | lisait près du | feu.
+! Chaque groupe a un sens complet. On ne sépare pas mon et oncle.
+P «Mon oncle lisait près du feu.» Où faut-il faire une liaison?
++ entre «mon» et «oncle»
+- entre «oncle» et «lisait»
+- entre «du» et «feu»
+! Mon‿oncle: le n se lie à la voyelle.
+S Monter ou descendre
+N «Il ouvrit la porte, / regarda la table / et s’assit. \» Les deux premiers groupes montent, la fin descend.
+Q Que fait la voix à la fin de «Elle ne revint jamais.»?
++ Elle descend.
+- Elle monte.
+- Elle s’arrête au milieu.
+! C’est la fin d’une phrase qui affirme quelque chose.
+G On respire entre deux ___ de sens. :: groupes | unités :: Pluriel ! Une pause au milieu d’un groupe gêne la compréhension.
+W Lire lentement aide les examinateurs à comprendre. :: La clarté compte plus que la vitesse.
+W Dans une question fermée, la voix monte souvent à la fin. :: «Tu viens?»
+F On fait une pause après chaque mot. :: On la fait après un groupe de sens.
+F Il ne faut rien écrire sur sa feuille de préparation. :: Marque les pauses et les liaisons, si les règles le permettent.
+C On lit à ___ voix. (laut) :: haute :: Féminin de haut
+C Une virgule demande souvent une petite ___. (Pause) :: pause :: Comme en allemand
+O Mets la préparation dans l’ordre :: lire en silence pour comprendre :: marquer les groupes et les liaisons :: lire lentement à mi-voix :: lire à haute voix avec expression
+Z Quelle habitude aide le plus?
++ s’enregistrer et s’écouter
+- lire aussi vite que possible
+- apprendre tout le livre par cœur
+! On entend soi-même ses erreurs.
+X Dans «Les hommes arrivent», quelle prononciation est juste?
++ [lezɔm aʁiv]
+- [leɔm aʁivent]
+- [lesɔm aʁivɑ̃]
+! Liaison en [z] après les, et -ent est muet.
+X Que fait la voix après «Quand il pleut, …»?
++ Elle reste haute.
+- Elle descend tout en bas.
+- Elle se tait pour finir.
+! La phrase n’est pas finie, la voix l’annonce.
+X Tu te trompes de mot en lisant. Que fais-tu?
++ Je reprends le groupe calmement.
+- Je recommence tout l’extrait.
+- Je m’excuse pendant une minute.
+! Une petite correction suffit, puis on continue.
+X Que respecte-t-on en lisant un poème?
++ les vers et leur rythme
+- seulement le sens de chaque mot
+- la largeur de la page
+! La musique des vers fait partie du sens.
+
+== Résumer un extrait
+FROM 2
+HOOK Après la lecture, on te demande: «De quoi s’agit-il?» Tu as une minute.
+GOAL Tu résumes un passage en quatre ou cinq phrases claires.
+T Un résumé oral a trois parties. **Situer** (einordnen): «Cet extrait se trouve au début du roman.» **Résumer**: qui, où, que se passe-t-il? **Ouvrir**: «Ce passage est important, car …».
+T Utilise **le présent** et la troisième personne. Ne lis pas des phrases du texte, **reformule**. Garde deux ou trois idées centrales.
+T Des débuts utiles: «Il s’agit de …» (es geht um), «Dans ce passage, …», «Le narrateur raconte que …», «On assiste à …» (man erlebt mit).
+T Attention: **il s’agit de** est impersonnel. On ne dit pas «le texte s’agit de», mais «**dans ce texte, il s’agit de** …» ou «le texte **parle de** …».
+K Situer, résumer, ouvrir
+K Présent, troisième personne, propres mots
+K Dans ce texte, il s’agit de …
+E Un résumé modèle :: Cet extrait se trouve à la fin du récit. Un homme rentre après la guerre. Sa maison est habitée par des inconnus. Ce passage montre qu’il a tout perdu.
+D il s’agit de :: es geht um
+D situer :: einordnen
+D le passage :: die Textstelle
+D assister à :: miterleben, beiwohnen
+D l’idée centrale :: die Kernidee
+S Un extrait à résumer
+N Texte inventé: «Le facteur monta les quatre étages. Madame Roy l’attendait, comme chaque lundi. “Rien pour vous”, dit-il. Elle sourit et lui tendit une tasse de café. “Alors, à lundi.”»
+Q Quel est le meilleur résumé?
++ Une femme seule attend le facteur pour avoir un peu de compagnie.
+- Un facteur monte quatre étages, dit «Rien pour vous» et boit du café le lundi matin.
+- Un facteur oublie une lettre importante pour Madame Roy et s’excuse.
+! Il donne l’idée centrale et ne recopie pas le texte.
+P «Le facteur monta quatre étages. Madame Roy l’attendait, comme chaque lundi.» Quel détail peut-on laisser dans un résumé?
++ les quatre étages
+- la visite du facteur
+- l’attente de Madame Roy
+! Le nombre d’étages ne change pas le sens de la scène.
+S Bien commencer
+N Phrase d’élève: «Le texte s’agit d’une femme.» C’est une faute très fréquente.
+Q Quelle phrase est correcte?
++ Dans ce texte, il s’agit d’une femme seule.
+- Ce texte s’agit sur une femme seule.
+- Dans ce texte, elle s’agit d’être seule.
+! Il s’agit de est toujours impersonnel, avec il.
+G Cet extrait se ___ au milieu du roman. (befindet sich) :: trouve | situe :: Verbe réfléchi ! Se trouver ou se situer: on place le passage dans l’œuvre.
+W Un résumé utilise le présent. :: «Un homme rentre et trouve sa maison occupée.»
+W On peut dire «le texte parle de». :: C’est simple et correct.
+F Un bon résumé contient toutes les informations. :: Il garde seulement l’essentiel.
+F On commence un résumé par son opinion. :: On situe d’abord l’extrait.
+C Dans ce passage, il s’___ d’un voyage. (es geht um) :: agit :: Es geht um
+C Le texte ___ d’une amitié. (parler, présent) :: parle :: Verbe en -er
+Z Quelle phrase «ouvre» à la fin du résumé?
++ Cette scène annonce déjà la fin du roman.
+- Cette scène se trouve à la page douze du livre.
+- Cette scène compte neuf phrases et un dialogue.
+! Elle explique pourquoi le passage est important.
+X Quelle phrase situe un extrait?
++ Nous sommes au début du deuxième acte.
+- Le héros est triste et en colère.
+- J’ai trouvé ce passage très beau.
+! Elle dit où le passage se trouve dans la pièce.
+X Quel résumé utilise la bonne personne? Texte: «J’ai peur, dit Marc.»
++ Marc dit qu’il a peur.
+- Marc dit que j’ai peur.
+- J’ai peur et Marc le dit.
+! On passe à la troisième personne.
+X Combien d’idées garde-t-on pour un court extrait?
++ deux ou trois
+- une par ligne
+- au moins dix
+! Un résumé choisit les idées centrales.
+X Que veut dire «On assiste à une dispute»?
++ On voit deux personnes se disputer.
+- On aide deux personnes à se disputer.
+- On quitte la salle après une dispute.
+! Assister à: miterleben. Aider quelqu’un: assister quelqu’un, sans à.

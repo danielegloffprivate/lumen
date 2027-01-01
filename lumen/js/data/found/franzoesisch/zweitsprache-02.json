@@ -1,1 +1,749 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Analyser un texte et trouver ses idées clés","emoji":"📚","summary":"Repérer le thème, l'idée principale et les idées secondaires d'un texte en français, puis les reformuler avec tes propres mots.","sources":[{"kind":"url","name":"Dégager l'idée principale d'un texte – Digischool","url":"https://www.digischool.fr/cours/degager-l-idee-principale-d-un-texte"},{"kind":"url","name":"Idées principales dans un texte : guide pratique – Les Sherpas","url":"https://sherpas.com/blog/idees-principales-texte/"}]},"groups":[{"title":"Compréhension écrite : les idées clés","blocks":[{"title":"Thème, idée principale, idées secondaires","emoji":"🔍","lernziele":["zweitsprache-02"],"sources":[{"source":1,"location":"Définitions, étapes, exemples"},{"source":2,"location":"Intention de l'auteur, phrases-clés, structure argumentative"}],"overview":["Chaque texte parle d'un sujet : c'est le **thème**. Il répond à la question « De qui ou de quoi parle le texte ? ».","L'**idée principale** va plus loin. C'est ce que l'auteur affirme sur ce thème. Les autres phrases l'appuient ou l'illustrent.","Les **idées secondaires** expliquent, détaillent ou illustrent l'idée principale. Les exemples en font partie. Si tu les enlèves, le sens reste. Si tu enlèves l'idée principale, le paragraphe perd son propos.","L'idée principale peut être **explicite** : une phrase du texte la dit. Elle peut aussi être **implicite** : tu dois la formuler toi-même. Elle se trouve au début, au milieu ou à la fin d'un paragraphe.","Pour la trouver : cherche le sujet, puis l'**intention** de l'auteur (informer, persuader, divertir). Relie les idées, garde les plus importantes et résume tout en une phrase, avec tes propres mots."],"intro":{"hook":"Un texte, c'est comme une pizza : le thème, c'est « pizza ». L'idée principale, c'est « cette pizza est la meilleure du quartier ». La garniture, ce sont les exemples.","why":"À la Matura, tu dois montrer que tu comprends un texte français. Il ne suffit pas de traduire les mots. Tu dois dire ce que l'auteur veut vraiment dire.","goals":["Tu peux distinguer le thème de l'idée principale.","Tu peux séparer l'idée principale des idées secondaires et des exemples.","Tu peux formuler une idée principale implicite en une phrase, avec tes propres mots."]},"keyPoints":["Thème = de qui ou de quoi parle le texte.","Idée principale = ce que l'auteur affirme sur ce thème.","Idées secondaires = détails, explications, exemples qui soutiennent l'idée principale.","Explicite = écrite dans le texte ; implicite = à formuler soi-même.","Demande-toi d'abord : l'auteur veut-il informer, persuader ou divertir ?","Toujours reformuler l'idée principale avec ses propres mots, en une phrase."],"examples":[{"concept":"Thème vs idée principale","example":"Texte sur les jardins partagés. Thème : le jardin partagé. Idée principale : ces jardins changent la vie d'un quartier."},{"concept":"Idées secondaires","example":"Dans le même texte, les rencontres entre voisins et les repas en commun illustrent l'idée principale. Ce sont des idées secondaires."},{"concept":"Idée principale implicite","example":"Un paragraphe cite trois menaces pour le panda géant : la déforestation, le manque de bambou et le braconnage. Aucune phrase ne résume. Tu formules : « Le panda est menacé par trois facteurs. »"},{"concept":"Intention de l'auteur","example":"Un texte sur les accidents de la route montre qu'ils viennent surtout de facteurs humains, comme l'alcool et la vitesse. L'auteur veut justifier plus de prévention : son intention est de persuader."}],"story":{"title":"L'épreuve de compréhension","setting":"Tu es en examen de français. Devant toi, quelques paragraphes en français. Une question : « Quelle est l'idée principale ? »","ending":"Tu as identifié le thème, l'intention, l'idée principale et ses appuis. Ta réponse tient en une phrase claire, dans tes mots. Bien joué !","scenes":[{"heading":"Le premier coup d'œil","narration":["Le titre dit : « Les jardins partagés ». Le texte parle de potagers cultivés ensemble dans une ville.","Tu dois d'abord nommer le thème.","Le **thème** est le sujet, sans jugement. Il répond à la question « De qui ou de quoi parle le texte ? ». C'est toujours ta première étape : identifier le sujet."],"challenge":{"prompt":"Quel est le thème ?","options":["Les repas entre voisins","Le jardin partagé","Les jardins partagés changent le quartier"],"answer":1,"explain":"Le thème répond à « de quoi parle le texte ? ». Les repas sont un détail, et la 3e option est déjà l'idée principale."},"practice":[{"type":"gap","prompt":"Le thème dit seulement de quoi parle le texte. Il ne contient pas encore l'___ de l'auteur.","answers":["opinion","avis","idée","idée principale","affirmation","intention"],"hint":"Ce que l'auteur pense du sujet.","explain":"Le thème est neutre. Dès qu'il y a un jugement, on est déjà à l'idée principale."},{"type":"choice","prompt":"Un texte dit que les pesticides tuent les abeilles et qu'il faut les interdire. Quel est le thème ?","options":["Il faut interdire les pesticides","Les pesticides sont un poison","Les abeilles et les pesticides","Une ruche vide au bord d'un champ"],"answer":2,"explain":"Le thème nomme le sujet sans jugement. « Il faut interdire » est déjà l'idée de l'auteur."}]},{"heading":"Ce que l'auteur affirme","narration":["Une phrase dit que ces jardins « changent la vie d'un quartier ».","Puis viennent les rencontres entre voisins et les repas en commun.","L'**idée principale** est le message essentiel de l'auteur : ce qu'il affirme sur le thème. « Les jardins partagés » est un thème ; « les bienfaits de ces jardins » dit déjà ce que l'auteur en pense.","Les **idées secondaires** l'expliquent ou l'illustrent. Les exemples en font partie. Fais le test : sans une idée secondaire, le sens reste ; sans l'idée principale, le paragraphe perd son propos."],"challenge":{"prompt":"Laquelle est l'idée principale ?","options":["Les voisins se rencontrent au jardin.","On y organise des repas en commun.","Les jardins partagés changent le quartier."],"answer":2,"explain":"C'est l'affirmation que les autres phrases soutiennent. Les rencontres et les repas l'illustrent."},"practice":[{"type":"gap","prompt":"Sans une idée secondaire, le paragraphe garde son sens. Sans l'idée ___, il perd son propos.","answers":["principale"],"hint":"Le contraire de « secondaire ».","explain":"C'est le test : enlève une phrase et regarde si le paragraphe tient encore."},{"type":"choice","prompt":"« Le chien rappelle à Léo ses repas. Il le calme la nuit. Un chien change la vie d'un enfant malade. Léo rit de nouveau. » Quelle est l'idée principale ?","options":["Un chien change la vie d'un enfant malade.","Le chien calme Léo la nuit.","Léo rit de nouveau.","Le chien rappelle à Léo ses repas."],"answer":0,"explain":"Les trois autres phrases illustrent cette affirmation. Elle se trouve ici au milieu du paragraphe."}]},{"heading":"Le paragraphe sans résumé","narration":["Paragraphe suivant : le panda perd sa forêt, le bambou devient rare, des braconniers le chassent.","Aucune phrase ne résume le tout.","Une idée principale **explicite** est dite directement dans une phrase. Cette phrase peut se trouver au début, au milieu ou à la fin du paragraphe. Une idée **implicite** n'est écrite nulle part.","Le bambou et les braconniers sont des facteurs, donc des idées secondaires. Cherche ce qu'ils ont en commun."],"challenge":{"prompt":"Que fais-tu ?","options":["Je formule moi-même l'idée : le panda est menacé par trois facteurs.","Je recopie la première phrase, elle est forcément l'idée principale.","Je choisis la menace la plus frappante, le braconnage."],"answer":0,"explain":"L'idée principale est implicite. Tu relies les idées et tu la formules toi-même. Elle n'est pas toujours au début."},"practice":[{"type":"gap","prompt":"Aucune phrase du paragraphe ne dit l'idée principale. Tu dois la formuler toi-même : elle est ___.","answers":["implicite"],"hint":"Le contraire d'« explicite ».","explain":"On relie les idées secondaires et on cherche ce qu'elles ont en commun."},{"type":"choice","prompt":"« L'école a fermé. Le dernier magasin est vide. Les jeunes partent en ville. » Quelle est l'idée principale implicite ?","options":["Les jeunes partent vivre en ville.","Le village perd peu à peu sa vie.","L'école du village a fermé.","Les villes sont trop chères."],"answer":1,"explain":"Cette phrase relie les trois faits. Les deux faits cités sont des idées secondaires, et le prix des villes n'est pas dans le texte."}]},{"heading":"Le texte qui veut convaincre","narration":["Dernier texte : les accidents de la route viennent presque toujours de facteurs humains, surtout l'alcool et la vitesse.","L'auteur conclut qu'il faut renforcer la prévention.","Avant de choisir l'idée principale, demande-toi quelle est l'**intention** de l'auteur. Veut-il informer, persuader ou divertir ? S'il informe, cherche le fait central. S'il veut persuader, cherche l'argument principal.","Un texte argumentatif commence souvent par une affirmation. Viennent ensuite des appuis, illustrés par des exemples."],"challenge":{"prompt":"Quelle est l'intention de l'auteur ?","options":["Divertir le lecteur avec une anecdote","Persuader qu'il faut plus de prévention","Raconter un accident précis en détail"],"answer":1,"explain":"L'auteur avance un argument et en tire une conclusion. Il veut persuader."},"practice":[{"type":"gap","prompt":"Un texte peut persuader ou divertir. S'il donne surtout des faits, son but est d'___ le lecteur.","answers":["informer","instruire"],"hint":"Le verbe de la famille d'« information ».","explain":"Dans un tel texte, on cherche le fait central, pas un argument."},{"type":"choice","prompt":"« Le lynx vit dans le Jura et dans les Alpes. Il chasse surtout la nuit. » Que cherches-tu dans ce texte ?","options":["L'argument principal, car l'auteur veut persuader","La blague centrale, car l'auteur veut divertir","La conclusion, car l'auteur défend le lynx","Le fait central, car l'auteur veut informer"],"answer":3,"explain":"Le texte donne des faits sans prendre position : l'intention est d'informer."}]},{"heading":"La réponse écrite","narration":["Il te reste à écrire ta réponse.","Le correcteur veut voir que tu as compris, pas que tu sais copier."],"challenge":{"prompt":"Quelle réponse est la meilleure ?","options":["Une longue citation du texte entre guillemets","Une liste de tous les exemples du texte","Une phrase courte, avec tes mots, sur l'essentiel"],"answer":2,"explain":"On reformule l'idée principale en une phrase, avec ses propres mots. Les exemples ne sont que des appuis."},"practice":[{"type":"gap","prompt":"Redire l'idée principale avec tes propres mots, sans changer le sens, c'est ___.","answers":["reformuler","la reformuler","une reformulation"],"hint":"Le verbe commence par « re- ».","explain":"Copier montre que tu as trouvé la phrase, pas que tu l'as comprise."},{"type":"choice","prompt":"« Le loup tue des moutons, mais il aide la forêt, car il mange les cerfs qui abîment les jeunes arbres. » Quelle réponse donne le mieux l'idée principale ?","options":["Il mange les cerfs qui abîment les jeunes arbres.","Malgré ses attaques, le loup est utile à la forêt.","Ce texte parle du loup et des moutons.","Je pense que le loup est trop dangereux."],"answer":1,"explain":"La phrase est courte et personnelle, et elle garde l'essentiel. Les autres sont une copie, un thème et un avis."}]}]},"terms":[{"term":"le thème","definition":"Le sujet du texte : de qui ou de quoi on parle."},{"term":"l'idée principale","definition":"L'information la plus importante que l'auteur veut transmettre sur le thème."},{"term":"les idées secondaires","definition":"Les phrases qui expliquent, détaillent ou illustrent l'idée principale."},{"term":"explicite","definition":"Dit directement dans une phrase du texte."},{"term":"implicite","definition":"Pas dit directement ; le lecteur doit le formuler lui-même."},{"term":"l'intention de l'auteur","definition":"Ce que l'auteur veut faire : informer, persuader ou divertir."},{"term":"reformuler","definition":"Redire une idée avec ses propres mots."}],"facts":[{"statement":"Le thème répond à la question « De qui ou de quoi parle le texte ? ».","isTrue":true,"explain":"C'est la définition du thème."},{"statement":"Le thème et l'idée principale sont la même chose.","isTrue":false,"explain":"Le thème est le sujet. L'idée principale est ce que l'auteur affirme sur ce sujet."},{"statement":"L'idée principale d'un paragraphe est toujours dans la première phrase.","isTrue":false,"explain":"Elle peut être au début, au milieu ou à la fin."},{"statement":"Une idée principale peut être implicite.","isTrue":true,"explain":"Dans ce cas, aucune phrase ne la dit : tu dois la formuler toi-même."},{"statement":"Les exemples sont en général des idées secondaires.","isTrue":true,"explain":"Ils illustrent l'idée principale."},{"statement":"Si on enlève une idée secondaire, le paragraphe perd son propos.","isTrue":false,"explain":"C'est l'inverse : sans idée secondaire, le sens reste. Sans idée principale, il se perd."},{"statement":"Pour un texte qui veut persuader, on cherche surtout l'argument principal.","isTrue":true,"explain":"Informer met en avant le fait central ; persuader, l'argument principal."},{"statement":"Il vaut mieux recopier une phrase du texte que reformuler l'idée principale.","isTrue":false,"explain":"On reformule avec ses propres mots, surtout quand l'idée est implicite."}],"quiz":[{"question":"Qu'est-ce que l'idée principale ?","options":["Le sujet général dont parle le texte","Le message essentiel que l'auteur transmet","Le premier exemple donné dans le texte","Le titre ou le chapeau du texte"],"answer":1,"explain":"Les autres phrases soutiennent ou illustrent cette information."},{"question":"Une idée principale implicite…","options":["est écrite en gras","se trouve toujours à la fin","doit être formulée par le lecteur","n'existe que dans les poèmes"],"answer":2,"explain":"Elle n'est pas dite directement : tu la formules toi-même."},{"question":"Quelle est la première étape de la méthode ?","options":["Identifier le sujet du texte","Écrire la phrase de résumé","Choisir les exemples","Compter les paragraphes"],"answer":0,"explain":"On commence par le sujet : de qui ou de quoi parle le texte."},{"question":"Quelles intentions de l'auteur sont citées ?","options":["Copier, traduire, résumer","Décrire, compter, comparer","Questionner, répondre, conclure","Informer, persuader, divertir"],"answer":3,"explain":"L'intention guide ce qu'on cherche : le fait central ou l'argument principal."},{"question":"Dans un texte sur le panda, « le bambou devient rare » est…","options":["le thème","une idée secondaire","l'idée générale","l'intention de l'auteur"],"answer":1,"explain":"C'est un des facteurs qui soutiennent l'idée principale : le panda est menacé."},{"question":"Comment un texte argumentatif est-il souvent construit ?","options":["Une affirmation, puis des appuis et exemples","Une suite d'exemples, sans affirmation claire","Une liste de faits dans l'ordre chronologique","Un dialogue entre deux personnages"],"answer":0,"explain":"L'affirmation initiale est suivie d'appuis, souvent illustrés d'exemples."}],"cloze":[{"sentence":"Le ___ répond à la question « De quoi parle le texte ? ».","answer":"thème","hint":"Le sujet du texte"},{"sentence":"Une idée principale ___ est dite directement dans une phrase du texte.","answer":"explicite","hint":"Le contraire d'implicite"},{"sentence":"Les exemples sont en général des idées ___.","answer":"secondaires","hint":"Elles soutiennent l'idée principale"},{"sentence":"Avant de choisir l'idée principale, vérifie le sujet et l'___ de l'auteur.","answer":"intention","hint":"Informer, persuader ou divertir"},{"sentence":"On formule l'idée principale en une phrase, avec ses propres ___.","answer":"mots","hint":"Reformuler, pas recopier"}],"sequences":[{"prompt":"Mets les étapes pour dégager l'idée principale dans l'ordre.","items":["Identifier le sujet du texte","Identifier l'intention de l'auteur","Relier les idées entre elles","Garder les idées les plus importantes","Formuler l'essentiel en une phrase"]}],"exam":[{"question":"Paragraphe : « Le vélo réduit le bruit en ville. Il ne pollue pas l'air. Il prend peu de place. » Quelle est l'idée principale implicite ?","options":["Le vélo prend peu de place en ville.","Le vélo a plusieurs atouts pour la ville.","La pollution de l'air est grave en ville.","Le bruit est un problème en ville."],"answer":1,"explain":"Chaque phrase donne un avantage. Aucune ne résume : tu relies les idées et tu formules l'idée commune."},{"question":"Paragraphe : « Le vélo réduit le bruit en ville. Il ne pollue pas l'air. Il prend peu de place. » Quel est le thème ?","options":["Les avantages du vélo","Le bruit","Le vélo en ville","La pollution"],"answer":2,"explain":"Le thème est le sujet. « Les avantages du vélo » dit déjà ce que l'auteur affirme : c'est l'idée principale."},{"question":"Un élève répond : « L'idée principale, c'est que les voisins font des repas ensemble. » Le texte dit que les jardins partagés changent la vie du quartier. Quelle est son erreur ?","options":["Il a confondu le thème et l'intention de l'auteur.","Il a recopié le titre du texte.","Rien, sa réponse est juste.","Il a pris un détail pour l'idée principale."],"answer":3,"explain":"Les repas illustrent l'idée principale. Ce sont des détails, pas le message central."},{"question":"Un auteur affirme que les accidents de la route ont surtout des causes humaines et appelle à plus de prévention. Que cherches-tu en priorité ?","options":["L'argument principal","Le nombre de paragraphes","Le passage le plus drôle","La liste de tous les mots inconnus"],"answer":0,"explain":"L'intention est de persuader. On cherche donc l'argument principal."},{"question":"Dans un paragraphe, la phrase qui résume tout est la dernière. Que peux-tu en conclure ?","options":["Le paragraphe n'a pas d'idée principale.","C'est normal : l'idée principale peut être à la fin.","L'idée principale est forcément la première phrase.","Il faut ignorer cette phrase."],"answer":1,"explain":"L'idée principale peut se trouver au début, au milieu ou à la fin."},{"question":"Quel test aide à vérifier qu'une phrase est l'idée principale ?","options":["Elle contient le plus de mots du paragraphe.","Elle contient un chiffre ou une date précise.","Sans elle, le paragraphe perd son propos.","Elle est la première phrase du paragraphe."],"answer":2,"explain":"On peut enlever une idée secondaire sans perdre le sens, mais pas l'idée principale."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Analyser un texte",
+  "emoji": "🔍",
+  "summary": "Découper un texte, séparer l’essentiel des détails et reconnaître le ton et l’intention de l’auteur.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Erörterung",
+    "url": "https://de.wikipedia.org/wiki/Erörterung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Argument",
+    "url": "https://de.wikipedia.org/wiki/Argument"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Französische Literatur",
+    "url": "https://de.wikipedia.org/wiki/Französische_Literatur"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Voltaire",
+    "url": "https://de.wikipedia.org/wiki/Voltaire"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Analyser un texte",
+   "blocks": [
+    {
+     "title": "La structure d’un texte",
+     "lernziele": [
+      "zweitsprache-02"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Beaucoup de textes ont **trois parties**: l’introduction présente le sujet, le développement (Hauptteil) explique les idées, la conclusion termine et donne souvent une opinion.",
+      "Une nouvelle partie commence quand **quelque chose change**: le lieu, le temps, le personnage ou l’idée. Les mots comme «d’abord», «mais», «un jour», «enfin» sont des signaux.",
+      "Note à côté de chaque partie un **titre court**, trois ou quatre mots. À la fin, tu lis seulement tes titres: tu as le plan (Gliederung) du texte.",
+      "Dans un récit, le moment le plus important est souvent une **rupture** (Bruch): «Soudain …», «Ce jour-là …». Tout est différent après."
+     ],
+     "intro": {
+      "hook": "Un texte difficile devient facile quand on le coupe en morceaux.",
+      "why": "",
+      "goals": [
+       "Tu divises un texte en parties et tu donnes un titre à chaque partie."
+      ]
+     },
+     "keyPoints": [
+      "Introduction, développement, conclusion",
+      "Une nouvelle partie = un changement",
+      "Un titre court pour chaque partie"
+     ],
+     "examples": [
+      {
+       "concept": "Les titres d’un petit récit",
+       "example": "1. Une vie calme. 2. La lettre. 3. Le départ."
+      }
+     ],
+     "story": {
+      "title": "La structure d’un texte",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Trouver la rupture",
+        "narration": [
+         "Texte inventé: «Hugo travaillait à la banque depuis vingt ans. Il prenait le même bus, mangeait le même sandwich. Un matin, le bus n’est pas venu. Hugo a marché. Il a découvert un parc, un marché, une rivière. Il n’est jamais arrivé à la banque.»"
+        ],
+        "challenge": {
+         "prompt": "Où commence la deuxième partie?",
+         "options": [
+          "à «Un matin»",
+          "à «Il prenait»",
+          "à «Hugo a marché»",
+          "à «Il n’est jamais»"
+         ],
+         "answer": 0,
+         "explain": "«Un matin» annonce un événement: l’habitude s’arrête."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "«Hugo prenait chaque jour le même bus et mangeait le même sandwich.» Quel titre va avec ce passage?",
+          "options": [
+           "La colère de Hugo",
+           "Hugo perd son travail",
+           "La routine de Hugo"
+          ],
+          "answer": 2,
+          "explain": "Le même bus, le même sandwich: c’est la routine."
+         },
+         {
+          "type": "gap",
+          "prompt": "«Il prenait toujours le même bus.» L’imparfait décrit ici une ___. (Gewohnheit)",
+          "answers": [
+           "habitude",
+           "routine"
+          ],
+          "hint": "Ce qu’on fait toujours",
+          "explain": "Une habitude se raconte à l’imparfait, un événement au passé composé.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Les mots signaux",
+        "narration": [
+         "**D’abord** ouvre une série. **Cependant** annonce un contraste. **En conclusion** ferme le texte."
+        ],
+        "challenge": {
+         "prompt": "Que fait l’auteur après «Cependant»?",
+         "options": [
+          "Il montre un autre aspect.",
+          "Il répète la même idée.",
+          "Il termine le texte."
+         ],
+         "answer": 0,
+         "explain": "Cependant (jedoch) introduit une idée opposée."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Pour finir un texte, on écrit souvent: «En ___, …»",
+          "answers": [
+           "conclusion",
+           "résumé",
+           "somme",
+           "bref"
+          ],
+          "hint": "La dernière partie",
+          "explain": "En conclusion annonce la fin du texte.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "l’introduction (f)",
+       "definition": "die Einleitung"
+      },
+      {
+       "term": "le développement",
+       "definition": "der Hauptteil"
+      },
+      {
+       "term": "la conclusion",
+       "definition": "der Schluss"
+      },
+      {
+       "term": "la partie",
+       "definition": "der Teil"
+      },
+      {
+       "term": "le paragraphe",
+       "definition": "der Abschnitt"
+      },
+      {
+       "term": "soudain",
+       "definition": "plötzlich"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Un changement de lieu peut commencer une nouvelle partie.",
+       "isTrue": true,
+       "explain": "Lieu, temps, personnage ou idée peuvent changer."
+      },
+      {
+       "statement": "L’introduction présente le sujet.",
+       "isTrue": true,
+       "explain": "Elle prépare le lecteur."
+      },
+      {
+       "statement": "Chaque phrase forme une partie.",
+       "isTrue": false,
+       "explain": "Une partie réunit plusieurs phrases avec la même idée."
+      },
+      {
+       "statement": "Le développement est la dernière partie.",
+       "isTrue": false,
+       "explain": "La dernière partie est la conclusion."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quel mot annonce une rupture dans un récit?",
+       "options": [
+        "toujours",
+        "soudain",
+        "aussi"
+       ],
+       "answer": 1,
+       "explain": "Soudain (plötzlich) annonce un événement."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "La première partie d’un texte est l’___. (Einleitung)",
+       "answer": "introduction",
+       "hint": "Einleitung",
+       "exact": true
+      },
+      {
+       "sentence": "Un texte est divisé en plusieurs ___. (Abschnitte, para…)",
+       "answer": "paragraphes",
+       "hint": "Au pluriel",
+       "exact": true
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Mets dans l’ordre le travail d’analyse",
+       "items": [
+        "lire le texte en entier",
+        "marquer les changements",
+        "diviser le texte en parties",
+        "donner un titre à chaque partie"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Quel est un bon titre pour un paragraphe sur les prix des appartements qui montent?",
+       "options": [
+        "Des loyers trop chers",
+        "Le texte parle de beaucoup de choses",
+        "Introduction et conclusion"
+       ],
+       "answer": 0,
+       "explain": "Un bon titre est court et précis."
+      },
+      {
+       "question": "Que trouve-t-on dans la conclusion d’un texte argumentatif?",
+       "options": [
+        "la présentation du sujet",
+        "le résultat de la réflexion",
+        "le premier exemple"
+       ],
+       "answer": 1,
+       "explain": "L’auteur termine avec son résultat ou son opinion."
+      },
+      {
+       "question": "Quel signal annonce une nouvelle étape dans le temps?",
+       "options": [
+        "dix ans plus tard",
+        "par exemple",
+        "c’est-à-dire"
+       ],
+       "answer": 0,
+       "explain": "L’histoire saute dix ans."
+      },
+      {
+       "question": "Que veut dire «le plan d’un texte»?",
+       "options": [
+        "der Stadtplan",
+        "der Titel",
+        "die Gliederung"
+       ],
+       "answer": 2,
+       "explain": "Le plan montre l’ordre des idées."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Idée principale, argument, exemple",
+     "lernziele": [
+      "zweitsprache-02"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Wikipedia – Argument, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**L’idée principale** est ce que l’auteur veut dire. Dans un texte argumentatif, on l’appelle **la thèse**.",
+      "**Un argument** est une raison qui soutient la thèse. Il répond à la question «pourquoi?». **Un exemple** montre un cas concret. Il répond à «où le voit-on?».",
+      "Fais un test: peux-tu supprimer (streichen) la phrase? Si le texte garde son sens, c’est un **détail** ou un exemple.",
+      "L’idée principale se trouve souvent **au début ou à la fin** du paragraphe. Les chiffres, les noms et les histoires personnelles sont souvent des exemples."
+     ],
+     "intro": {
+      "hook": "Enlève l’exemple: le texte tient encore. Enlève l’idée principale: il ne reste rien.",
+      "why": "",
+      "goals": [
+       "Tu sépares l’idée principale, les arguments et les exemples."
+      ]
+     },
+     "keyPoints": [
+      "Thèse: que pense l’auteur?",
+      "Argument: pourquoi?",
+      "Exemple: où le voit-on?"
+     ],
+     "examples": [
+      {
+       "concept": "Les trois niveaux",
+       "example": "Thèse: lire est utile. Argument: la lecture développe l’imagination. Exemple: un enfant invente les images d’un conte."
+      }
+     ],
+     "story": {
+      "title": "Idée principale, argument, exemple",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Un texte argumentatif",
+        "narration": [
+         "Texte inventé: «Les villes ont besoin d’arbres. En été, les arbres font baisser la température, car ils donnent de l’ombre. Dans ma rue, il y a deux grands platanes: tout le quartier s’y retrouve en juillet.»"
+        ],
+        "challenge": {
+         "prompt": "Quelle est la thèse?",
+         "options": [
+          "Les villes ont besoin d’arbres.",
+          "Il y a deux platanes dans la rue.",
+          "Il fait chaud en juillet.",
+          "L’ombre est agréable."
+         ],
+         "answer": 0,
+         "explain": "La phrase générale du début est la thèse. Le reste la soutient."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "«Les villes ont besoin d’arbres. Dans ma rue, deux platanes réunissent tout le quartier.» Quel rôle jouent les deux platanes?",
+          "options": [
+           "un exemple",
+           "la thèse",
+           "une critique"
+          ],
+          "answer": 0,
+          "explain": "C’est un cas concret, dans une rue précise."
+         },
+         {
+          "type": "gap",
+          "prompt": "Thèse: «Les villes ont besoin d’arbres.» Raison: «Les arbres font baisser la température.» Cette raison est un ___.",
+          "answers": [
+           "argument"
+          ],
+          "hint": "La réponse à «pourquoi?»",
+          "explain": "L’argument explique pourquoi les arbres sont utiles.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Essentiel ou détail?",
+        "narration": [
+         "Texte inventé: «Le 3 mai, à 8 h 15, Nora, une étudiante de Fribourg avec un manteau rouge, a trouvé un portefeuille avec mille francs. Elle l’a rendu.»"
+        ],
+        "challenge": {
+         "prompt": "Quelle information est essentielle?",
+         "options": [
+          "Nora portait un manteau rouge.",
+          "Il était huit heures et quart.",
+          "Nora a rendu l’argent trouvé."
+         ],
+         "answer": 2,
+         "explain": "Sans cette information, l’histoire n’a plus de sens."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "«Le 3 mai, à 8 h 15, Nora, étudiante, a trouvé mille francs. Elle les a rendus.» Quel résumé est le meilleur?",
+          "options": [
+           "Une étudiante rend l’argent qu’elle a trouvé.",
+           "Le 3 mai à 8 h 15, une étudiante sort en manteau rouge.",
+           "Une étudiante a besoin de mille francs pour ses études."
+          ],
+          "answer": 0,
+          "explain": "Il garde l’action et laisse les détails."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "la thèse",
+       "definition": "die These, die Behauptung"
+      },
+      {
+       "term": "l’argument (m)",
+       "definition": "das Argument"
+      },
+      {
+       "term": "la preuve",
+       "definition": "der Beweis"
+      },
+      {
+       "term": "soutenir une idée",
+       "definition": "eine Idee stützen"
+      },
+      {
+       "term": "supprimer",
+       "definition": "streichen, entfernen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Un argument donne une raison.",
+       "isTrue": true,
+       "explain": "Il répond à «pourquoi?»."
+      },
+      {
+       "statement": "L’idée principale se trouve souvent au début ou à la fin du paragraphe.",
+       "isTrue": true,
+       "explain": "C’est là que l’auteur présente ou résume."
+      },
+      {
+       "statement": "Un exemple est plus important que la thèse.",
+       "isTrue": false,
+       "explain": "L’exemple sert seulement à illustrer."
+      },
+      {
+       "statement": "Dans un résumé, il faut garder tous les chiffres.",
+       "isTrue": false,
+       "explain": "On garde l’essentiel."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quelle phrase est un argument pour «Il faut apprendre des langues»?",
+       "options": [
+        "Ma cousine habite à Lugano.",
+        "Le cours a lieu le mardi.",
+        "On comprend mieux les autres cultures."
+       ],
+       "answer": 2,
+       "explain": "Cette phrase répond à «pourquoi?»."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "L’opinion que l’auteur défend s’appelle la ___. (Behauptung, t…)",
+       "answer": "thèse",
+       "hint": "Cinq lettres",
+       "exact": true
+      },
+      {
+       "sentence": "Un cas concret qui illustre une idée est un ___. (Beispiel)",
+       "answer": "exemple",
+       "hint": "Beispiel",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "«Le sport est bon pour le moral. Mon voisin sourit toujours après son jogging.» Que fait la deuxième phrase?",
+       "options": [
+        "Elle donne un exemple.",
+        "Elle présente la thèse.",
+        "Elle critique le sport."
+       ],
+       "answer": 0,
+       "explain": "Le voisin est un cas concret."
+      },
+      {
+       "question": "Comment reconnaît-on un détail?",
+       "options": [
+        "Il est toujours au début.",
+        "Il contient le mot «donc».",
+        "On peut le supprimer."
+       ],
+       "answer": 2,
+       "explain": "Le texte garde son sens sans ce détail."
+      },
+      {
+       "question": "Que fait «soutenir une thèse»?",
+       "options": [
+        "montrer qu’elle est fausse",
+        "donner des raisons pour elle",
+        "la répéter trois fois"
+       ],
+       "answer": 1,
+       "explain": "Un argument soutient la thèse."
+      },
+      {
+       "question": "Thèse: «Les écrans fatiguent les yeux.» Quelle phrase est une preuve?",
+       "options": [
+        "Les écrans sont aussi très chers.",
+        "Une étude le montre chez 200 élèves.",
+        "J’ai acheté un écran hier matin."
+       ],
+       "answer": 1,
+       "explain": "Une étude donne des faits sur la fatigue des yeux."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Le ton et l’intention de l’auteur",
+     "lernziele": [
+      "zweitsprache-02"
+     ],
+     "sources": [
+      {
+       "source": 4,
+       "location": "Wikipedia – Voltaire, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Französische Literatur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Le ton** est la manière de parler. Il peut être neutre, humoristique, triste, critique, admiratif (bewundernd) ou ironique.",
+      "**L’ironie**: l’auteur dit le contraire de ce qu’il pense, et le lecteur doit le comprendre. Voltaire utilise souvent l’ironie, par exemple dans *Candide*, pour se moquer (sich lustig machen) des idées trop optimistes.",
+      "Pour reconnaître l’ironie, compare **les mots** et **les faits**. Si les mots sont très positifs et la situation terrible, le texte est sans doute ironique.",
+      "**L’intention** est ce que l’auteur veut provoquer chez le lecteur: le faire rire, l’informer, l’inquiéter, le faire réfléchir (zum Nachdenken bringen). Regarde les adjectifs: «un petit progrès» et «un progrès énorme» ne disent pas la même chose."
+     ],
+     "intro": {
+      "hook": "«Quelle idée brillante!» peut être un compliment, ou tout le contraire.",
+      "why": "",
+      "goals": [
+       "Tu reconnais le ton d’un texte, surtout l’ironie, et tu expliques l’intention de l’auteur."
+      ]
+     },
+     "keyPoints": [
+      "Ton: comment l’auteur parle",
+      "Ironie: mots positifs, faits négatifs",
+      "Intention: l’effet sur le lecteur"
+     ],
+     "examples": [
+      {
+       "concept": "Ironie",
+       "example": "«Trois heures de retard. Merci pour ce service parfait!» La personne est en réalité fâchée."
+      }
+     ],
+     "story": {
+      "title": "Le ton et l’intention de l’auteur",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Comparer les mots et les faits",
+        "narration": [
+         "Texte inventé: «Le maire est un homme généreux. Il a fermé la bibliothèque pour que les habitants puissent enfin se reposer de la lecture.»"
+        ],
+        "challenge": {
+         "prompt": "Quel est le ton de ce texte?",
+         "options": [
+          "admiratif",
+          "neutre",
+          "ironique",
+          "triste"
+         ],
+         "answer": 2,
+         "explain": "Le mot est positif (généreux), mais le fait est négatif: la bibliothèque est fermée."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "«Le maire est si généreux: il a fermé la bibliothèque!» Quelle est l’intention de l’auteur?",
+          "options": [
+           "critiquer la décision du maire",
+           "remercier le maire de son travail",
+           "donner les heures d’ouverture"
+          ],
+          "answer": 0,
+          "explain": "L’ironie sert ici à critiquer."
+         }
+        ]
+       },
+       {
+        "heading": "Les mots qui jugent",
+        "narration": [
+         "«Une foule **bruyante**» (lärmend) est négatif. «Une foule **joyeuse**» est positif. L’adjectif montre l’opinion."
+        ],
+        "challenge": {
+         "prompt": "Quelle phrase est neutre?",
+         "options": [
+          "Le film dure deux longues heures.",
+          "Le film dure deux heures.",
+          "Le film passe trop vite."
+         ],
+         "answer": 1,
+         "explain": "Elle donne un fait, sans adjectif qui juge."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "«Cette triste idée» montre une opinion ___. (positive ou négative?)",
+          "answers": [
+           "négative"
+          ],
+          "hint": "Regarde «triste»",
+          "explain": "L’adjectif triste juge l’idée: l’opinion est négative.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "le ton",
+       "definition": "der Ton"
+      },
+      {
+       "term": "l’ironie (f)",
+       "definition": "die Ironie"
+      },
+      {
+       "term": "se moquer de",
+       "definition": "sich lustig machen über"
+      },
+      {
+       "term": "l’intention (f)",
+       "definition": "die Absicht"
+      },
+      {
+       "term": "faire réfléchir",
+       "definition": "zum Nachdenken bringen"
+      },
+      {
+       "term": "admiratif, admirative",
+       "definition": "bewundernd"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "L’ironie demande un lecteur attentif.",
+       "isTrue": true,
+       "explain": "Il doit comprendre que l’auteur pense le contraire."
+      },
+      {
+       "statement": "Le choix des adjectifs montre l’opinion de l’auteur.",
+       "isTrue": true,
+       "explain": "Petit, énorme, triste, brillant: ces mots jugent."
+      },
+      {
+       "statement": "Dans *Candide*, Voltaire défend l’optimisme.",
+       "isTrue": false,
+       "explain": "Il se moque d’un optimisme naïf."
+      },
+      {
+       "statement": "Un ton neutre contient beaucoup de jugements.",
+       "isTrue": false,
+       "explain": "Un ton neutre donne des faits."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quel mot décrit un ton?",
+       "options": [
+        "humoristique",
+        "imprimé",
+        "traduit"
+       ],
+       "answer": 0,
+       "explain": "Un ton humoristique fait sourire."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Dire le contraire de ce qu’on pense pour critiquer, c’est l’___. (i…)",
+       "answer": "ironie",
+       "hint": "Comme en allemand",
+       "exact": true
+      },
+      {
+       "sentence": "L’auteur se ___ des gens trop sûrs d’eux. (se moquer, présent)",
+       "answer": "moque",
+       "hint": "Verbe en -er",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "«Bravo, tu as encore oublié tes clés!» Que veut dire la personne?",
+       "options": [
+        "Elle félicite un ami.",
+        "Elle critique l’oubli.",
+        "Elle cherche ses clés."
+       ],
+       "answer": 1,
+       "explain": "Bravo est positif, mais l’oubli est négatif: c’est ironique."
+      },
+      {
+       "question": "Un texte finit par: «Et vous, qu’auriez-vous fait?» Quelle est l’intention?",
+       "options": [
+        "informer sur un horaire",
+        "décrire un paysage",
+        "faire réfléchir le lecteur"
+       ],
+       "answer": 2,
+       "explain": "La question s’adresse directement au lecteur."
+      },
+      {
+       "question": "Quelle expression montre une critique?",
+       "options": [
+        "une décision absurde",
+        "une décision récente",
+        "une décision du Parlement"
+       ],
+       "answer": 0,
+       "explain": "Absurde juge la décision. Récent (kürzlich) donne seulement un fait."
+      },
+      {
+       "question": "Dans quel livre Voltaire utilise-t-il l’ironie contre l’optimisme naïf?",
+       "options": [
+        "Candide",
+        "Germinal",
+        "Phèdre"
+       ],
+       "answer": 0,
+       "explain": "Candide est un conte de Voltaire. Germinal est de Zola et Phèdre de Racine."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

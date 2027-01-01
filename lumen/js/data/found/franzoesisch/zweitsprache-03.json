@@ -1,1 +1,507 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Comprendre un débat à plusieurs voix","emoji":"🗣️","summary":"Stratégies pour suivre une discussion entre plusieurs intervenants : qui parle, quelle opinion, quels arguments, et comment prendre des notes.","sources":[{"kind":"url","name":"Fiche méthode – Développer les stratégies d'accès au sens en compréhension de l'oral (Académie d'Orléans-Tours)","url":"https://pedagogie.ac-orleans-tours.fr/documents/pdf/fiche_developper_les_strategies_d_acces_au_sens_en_co.pdf"},{"kind":"url","name":"Fiche méthodologique de l'enseignant : entraînement à l'épreuve de compréhension de l'oral du baccalauréat, B1-B2 (Académie de la Guyane)","url":"https://interlangues.dis.ac-guyane.fr/IMG/pdf/b1_b2_bac.pdf"}]},"groups":[{"title":"Suivre une discussion","blocks":[{"title":"Qui dit quoi dans un débat ?","emoji":"🎧","lernziele":["zweitsprache-03"],"sources":[{"source":1,"location":"Stratégies, CECRL, Prendre des notes"},{"source":2,"location":"Stratégies, étapes 2 à 6"}],"overview":["Dans un débat, plusieurs personnes parlent. Chacune défend **une opinion**. Ton travail : relever, pour chaque intervenant, son opinion et ses **arguments**.","La première écoute est **globale**. Tu repères la situation : qui parle, où, quand, de quoi. Les écoutes suivantes servent aux détails : par thème, par locuteur, par point de vue.","Les voix t'aident à séparer les locuteurs : sexe, âge, nombre. Le **ton** et l'intonation révèlent les émotions, comme la colère ou la déception.","Les **connecteurs** logiques et les transitions montrent la structure. Ils signalent le passage d'une partie à l'autre ou d'un argument à l'autre.","Au niveau B2, tu dois **distinguer les faits des opinions**. Un fait est rapporté. Une opinion est le point de vue de quelqu'un."],"intro":{"hook":"Imagine une table ronde à la radio : quatre voix, un sujet chaud, et personne ne se présente deux fois.","why":"À l'oral de la Matura, tu dois montrer que tu sais qui pense quoi, et pourquoi. Sans méthode, les voix se mélangent.","goals":["Tu peux identifier les intervenants et relier chaque parole à la bonne personne.","Tu peux relever l'opinion et les arguments de chaque intervenant.","Tu peux distinguer un fait d'une opinion."]},"keyPoints":["Écoute 1 : la situation d'énonciation (qui ? à qui ? où ? quand ? de quoi ?).","Débat = pour chaque intervenant, son opinion et ses arguments.","Voix, ton et intonation aident à distinguer les locuteurs et leurs émotions.","Connecteurs, transitions et temps verbaux montrent les parties du document.","Prends des notes, pas des phrases ; accepte les zones d'ombre.","Fais des hypothèses avant l'écoute, puis confirme-les ou infirme-les."],"examples":[{"concept":"Prise de notes par locuteur","example":"Tu tires un trait à chaque changement d'interlocuteur. Ainsi, à la deuxième écoute, tu sais où chaque voix commence."},{"concept":"Fait ou opinion","example":"« Le projet coûte deux millions » rapporte un chiffre. « Ce projet est une folie » exprime un point de vue."},{"concept":"Tableau de notes","example":"Lignes = les intervenants ou les thèmes. Colonnes = une par écoute. Tu complètes au fil des écoutes."},{"concept":"Inférence","example":"Un mot inconnu revient souvent ? Tu devines son sens grâce au contexte et à ce que tu connais déjà."}],"story":{"title":"La table ronde sur la voiture en ville","setting":"Tu écoutes une émission de radio en français. Trois invités discutent : faut-il interdire les voitures au centre-ville ?","ending":"Tu rends un compte rendu clair : chaque invité, son opinion, ses arguments. Le chaos des voix est devenu un tableau net.","scenes":[{"heading":"Avant d'écouter","narration":["Le titre s'affiche : « Centre-ville sans voitures ? ». Tu as quelques secondes avant le début.","Tu penses à des mots comme bouchons, pollution, commerçants, vélo.","Tu notes deux **hypothèses** : l'un sera pour, un commerçant sera contre. Pendant l'écoute, tu les vérifies. Ensuite, tu les confirmes ou tu les infirmes, c'est-à-dire que tu les rejettes."],"challenge":{"prompt":"Que fais-tu de ces quelques secondes ?","options":["Rien, tu attends que l'audio commence.","Tu anticipes le contenu à partir du titre.","Tu écris déjà ton avis sur le sujet."],"answer":1,"explain":"Anticiper avec le titre et ses connaissances prépare l'écoute. Les hypothèses seront vérifiées ensuite."},"practice":[{"type":"gap","prompt":"Pendant l'écoute, une hypothèse juste est confirmée. Une hypothèse fausse est ___.","answers":["infirmée","rejetée","écartée","abandonnée"],"hint":"Le mot ressemble à « confirmée », avec un autre début.","explain":"Infirmer, c'est rejeter : l'écoute montre que l'hypothèse ne tient pas."},{"type":"choice","prompt":"Tu lis le titre d'une émission : « Faut-il tirer sur le loup ? » Quelle hypothèse prépare le mieux ton écoute ?","options":["L'émission sera sûrement trop difficile pour moi.","Je suis contre, donc les invités auront tort.","Un berger sera sans doute pour, un écologiste contre.","Le mot « loup » reviendra peut-être une fois."],"answer":2,"explain":"Tu prévois qui parle et quelle position il défend. Tu peux ensuite vérifier cela pendant l'écoute."}]},{"heading":"Première écoute","narration":["Une femme parle vite. Puis un homme plus âgé. Puis une troisième voix, jeune.","Tu ne comprends pas tout. Ton cœur s'accélère.","Cette première écoute est **globale**. Tu cherches la situation : qui parle, à qui, où, quand et de quoi. Les détails viennent aux écoutes suivantes.","Tu rates une phrase. Pas de panique : tu acceptes cette zone d'ombre, tu continues d'écouter et tu notes l'essentiel. Le sens d'un mot inconnu se devine souvent grâce au contexte."],"challenge":{"prompt":"Quel est ton objectif pendant cette première écoute ?","options":["Noter chaque phrase mot à mot.","Comprendre chaque mot avant de continuer.","Repérer qui parle, combien, et de quoi."],"answer":2,"explain":"La première écoute est globale. On accepte les zones d'ombre et on repère la situation d'énonciation."},"practice":[{"type":"gap","prompt":"Qui parle, à qui, où, quand et de quoi ? À la première écoute, tu cherches la ___ d'énonciation.","answers":["situation"],"hint":"Le lieu, le moment et les personnes, tout ensemble.","explain":"L'écoute globale donne ce cadre. Les détails viennent aux écoutes suivantes."},{"type":"choice","prompt":"Tu entends des bruits de foule et : « Trois francs les pommes, madame ! » Que notes-tu après la première écoute ?","options":["Un vendeur parle à une cliente, au marché","Une phrase complète, avec le prix exact","Seulement les mots que je ne connais pas","Mon avis sur le prix des pommes"],"answer":0,"explain":"La première écoute repère qui parle, à qui et où. Le prix exact est un détail."}]},{"heading":"Les voix","narration":["L'homme âgé hausse le ton : « C'est la mort de nos commerces ! »","Sa voix est tendue, presque en colère.","Pour séparer les locuteurs, tu compares leurs voix : femme ou homme, âge, nombre de personnes.","**Le ton** peut même **contredire les mots**. Si quelqu'un dit « Bravo, quelle réussite ! » d'une voix ironique, en appuyant sur « réussite », il critique."],"challenge":{"prompt":"Que t'apprend surtout son ton ?","options":["Son émotion : colère, il est contre l'interdiction.","Le nombre exact d'habitants de la ville concernée.","Rien : dans un débat, le ton ne compte pas."],"answer":0,"explain":"Le ton et l'intonation permettent de déduire une émotion, et souvent l'attitude du locuteur."},"practice":[{"type":"gap","prompt":"Quelqu'un dit « Bravo, quelle réussite ! », mais il pense le contraire. Son ton est ___.","answers":["ironique","sarcastique","moqueur"],"hint":"Il dit le contraire de ce qu'il pense, pour critiquer.","explain":"Le ton peut contredire les mots : sous le compliment se cache une critique."},{"type":"choice","prompt":"D'une voix lente qui tremble, une femme dit : « Tout va très bien. » Que notes-tu ?","options":["Elle va bien, car ses mots sont clairs.","Elle est ironique et se moque des autres.","Son ton contredit ses mots : elle semble inquiète.","Son ton ne compte pas, seuls les mots comptent."],"answer":2,"explain":"La voix qui tremble trahit une émotion que les mots cachent."}]},{"heading":"Le tableau","narration":["Deuxième écoute. Tu traces un tableau avec une colonne par locuteur. Dans un débat, tu relèves pour chacun son **opinion** et ses **arguments**.","Tu notes des mots-clés, pas des phrases complètes : tu n'aurais pas le temps de rédiger. À chaque changement d'interlocuteur, tu tires un trait.","Deux voix se ressemblent ? Le trait marque le changement, et les **mots-clés** te disent à qui appartient la réplique. « Clients » et « vitrine » : c'est encore le commerçant."],"challenge":{"prompt":"Deux hommes ont presque la même voix. L'un a parlé de « clients », l'autre de « pistes cyclables ». Tu entends : « Et ma vitrine, qui la regarde encore ? » Que notes-tu ?","options":["Un troisième homme vient d'arriver","La phrase va dans la colonne du premier","Impossible de savoir, tu laisses un vide"],"answer":1,"explain":"« Vitrine » va avec « clients » : c'est le commerçant. Les mots-clés t'aident quand les voix se ressemblent."},"practice":[{"type":"choice","prompt":"Un commerçant dit : « Depuis l'interdiction, j'ai perdu un tiers de mes clients. C'est injuste ! » Quelle note est la meilleure ?","options":["Commerçant : contre ; 1/3 clients perdus","Il dit que depuis l'interdiction il a perdu un tiers de ses clients","Clients, ville, voitures, débat","Le commerçant exagère, je ne le crois pas"],"answer":0,"explain":"Tu notes qui parle, son opinion et son argument, en mots-clés. Une phrase complète prend trop de temps."}]},{"heading":"Les mots qui relient","narration":["Tu entends aussi « d'abord », « en revanche », « donc ». Ces **connecteurs logiques** montrent la structure : ils annoncent une nouvelle partie ou un nouvel argument.","Tu les ranges selon leur fonction. **Ajouter** : « de plus », « en outre », « par ailleurs ». **Opposer** : « cependant », « pourtant ». **Conclure** : « en conclusion », « pour finir »."],"challenge":{"prompt":"Une voix dit : « En revanche, les livraisons deviennent difficiles. » Que t'annonce « en revanche » ?","options":["Un nouveau locuteur","La fin de l'émission","Un argument opposé"],"answer":2,"explain":"« En revanche » marque une opposition. Le connecteur te montre comment l'argumentation avance.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"« Cependant » et « pourtant » servent à opposer. « De plus » et « en outre » servent à ___.","answers":["ajouter","additionner"],"hint":"Comme le signe + en maths.","explain":"Ces connecteurs annoncent un argument supplémentaire qui va dans le même sens."}]},{"heading":"Fait ou opinion ?","narration":["La jeune voix dit : « Selon la mairie, le trafic a baissé de 20 % dans la zone test. »","Puis elle ajoute : « Pour moi, c'est la meilleure idée de la décennie. »","Séparer les faits des opinions, c'est une capacité du niveau **B2**. Un **fait** peut se vérifier : une durée, un nombre, une signature. Une **opinion** est un jugement personnel. Des mots comme « injuste » ou « magnifique » la trahissent, même sans « pour moi »."],"challenge":{"prompt":"Laquelle de ces deux phrases est une opinion ?","options":["Celle sur la baisse mesurée du trafic.","Celle qui commence par « Pour moi… ».","Aucune : les deux sont des faits."],"answer":1,"explain":"Le chiffre attribué à la mairie est un fait rapporté. « Pour moi… » marque un point de vue personnel."},"practice":[{"type":"gap","prompt":"Une durée, un nombre ou une signature sont des faits, car on peut les ___.","answers":["vérifier","contrôler","prouver"],"hint":"Regarder si c'est vrai.","explain":"Un fait peut se vérifier. Une opinion est un jugement personnel."},{"type":"choice","prompt":"Quelle phrase donne un fait et non une opinion ?","options":["Le nouveau tram est une réussite magnifique.","Le nouveau tram roule depuis le mois de mars.","Le nouveau tram coûte beaucoup trop cher.","Le nouveau tram est injuste pour les villages."],"answer":1,"explain":"On peut vérifier la date. « Magnifique », « trop » et « injuste » sont des jugements, même sans « pour moi »."}]},{"heading":"Le compte rendu","narration":["Tu as trois écoutes de notes. Il faut maintenant rendre compte du débat.","Tu hésites sur la forme.","Tu classes les informations par importance, **par intervenant** et par thème, pas dans l'ordre où tu les as notées.","Tu ouvres avec une **présentation neutre** : « Il s'agit d'une émission de radio sur… ». Tu évites « je pense que » et « à mon avis », car ton opinion n'a pas sa place ici."],"challenge":{"prompt":"Comment structures-tu ton compte rendu ?","options":["Ton avis d'abord : « À mon avis, ils ont tort ».","Les phrases l'une après l'autre, sans liens.","Par intervenant, arguments reliés par connecteurs."],"answer":2,"explain":"Un compte rendu valide la compréhension : pas de commentaire personnel, mais une structure articulée avec des connecteurs."},"practice":[{"type":"gap","prompt":"Un compte rendu ne montre jamais ce que tu penses toi-même : son ton doit rester ___.","answers":["neutre","objectif","impersonnel"],"hint":"Comme la Suisse entre deux camps.","explain":"Tu rapportes les positions des intervenants, sans « à mon avis »."},{"type":"choice","prompt":"Quelle phrase convient dans un compte rendu de débat ?","options":["Le commerçant a raison de s'opposer à ce mauvais projet.","À mon avis, le commerçant craint à tort pour ses ventes.","D'abord un homme a parlé, puis une femme, puis encore l'homme.","Le commerçant s'oppose au projet, car il craint pour ses ventes."],"answer":3,"explain":"Elle donne une position et son argument, sans commentaire. L'ordre de parole seul ne dit rien du contenu."}]}]},"terms":[{"term":"intervenant","definition":"Une personne qui prend la parole dans un débat ou une discussion."},{"term":"situation d'énonciation","definition":"Le cadre de la parole : qui parle, à qui, où, quand, de quoi."},{"term":"connecteur logique","definition":"Un mot qui relie les idées et montre la structure du discours."},{"term":"inférence","definition":"Déduire une information non dite à partir du contexte et d'indices."},{"term":"point de vue","definition":"L'opinion d'un locuteur, distincte des faits qu'il rapporte."},{"term":"zones d'ombre","definition":"Les passages qu'on ne comprend pas tout de suite et qu'on accepte de laisser ouverts."},{"term":"compte rendu","definition":"Une restitution détaillée et structurée du contenu, sans commentaire personnel."}],"facts":[{"statement":"Dans un débat, on relève l'opinion de chaque intervenant et ses arguments.","isTrue":true,"explain":"C'est exactement l'information à chercher dans un débat."},{"statement":"La première écoute sert surtout à noter tous les détails.","isTrue":false,"explain":"La première écoute est globale : situation d'énonciation, thème, sujet principal."},{"statement":"Le ton de la voix peut révéler l'émotion d'un locuteur.","isTrue":true,"explain":"Les tons et l'intonation permettent de déduire des émotions comme la joie ou la colère."},{"statement":"Pendant l'écoute, il faut rédiger des phrases complètes.","isTrue":false,"explain":"On prend des notes : on n'a pas le temps de rédiger des phrases."},{"statement":"Distinguer les faits des opinions est un descripteur du niveau B2.","isTrue":true,"explain":"Le CECRL place cette capacité au niveau B2."},{"statement":"Dans un compte rendu, on doit ajouter « je pense que » pour montrer sa compréhension.","isTrue":false,"explain":"Le compte rendu n'est pas un commentaire : pas de « je pense que » ni de « à mon avis »."},{"statement":"Les connecteurs aident à repérer les différentes parties d'un document oral.","isTrue":true,"explain":"Avec les transitions et les temps verbaux, ils montrent la structure."},{"statement":"Si on ne comprend pas un mot, il vaut mieux arrêter d'écouter.","isTrue":false,"explain":"On accepte les zones d'ombre et on infère le sens grâce au contexte."}],"quiz":[{"question":"Que cherches-tu en priorité lors de la première écoute ?","options":["La situation et le sujet principal","L'orthographe des noms propres","Ton propre avis sur le sujet","Chaque chiffre et chaque date cités"],"answer":0,"explain":"La première écoute est globale : qui parle, où, quand, de quoi."},{"question":"Comment distinguer plusieurs locuteurs ?","options":["Par la longueur de leurs phrases uniquement","En discriminant leurs voix : sexe, âge, nombre","En attendant qu'ils se présentent","C'est impossible à l'oral"],"answer":1,"explain":"Discriminer les voix aide à identifier les locuteurs."},{"question":"Quel outil de notes convient bien à un débat à plusieurs voix ?","options":["Un texte rédigé au propre","Une liste dans l'ordre d'écoute","Un tableau classé par locuteur","Une traduction mot à mot"],"answer":2,"explain":"Les notes peuvent être organisées par locuteur, sous forme de tableau ou de carte heuristique."},{"question":"Quelle phrase exprime une opinion ?","options":["La réunion a duré deux heures.","Trois invités sont présents.","Le maire a signé le projet hier.","Cette décision est injuste."],"answer":3,"explain":"« Injuste » est un jugement personnel, donc une opinion."},{"question":"À quoi servent les connecteurs logiques à l'écoute ?","options":["À repérer la structure de l'argumentation","À reconnaître l'âge et l'origine du locuteur","À deviner la date de l'émission","À noter le vocabulaire difficile"],"answer":0,"explain":"Ils signalent l'articulation du discours."},{"question":"Que fais-tu de tes hypothèses de départ ?","options":["Tu les gardes quoi qu'il arrive","Tu les vérifies, puis tu les confirmes ou les infirmes","Tu les écris dans le compte rendu comme des faits","Tu les oublies"],"answer":1,"explain":"Les hypothèses de pré-écoute doivent être validées ou invalidées."}],"cloze":[{"sentence":"Dans un débat, on relève l'opinion de chaque intervenant et ses ___.","answer":"arguments","hint":"Ce qui justifie une opinion."},{"sentence":"La première écoute est généralement ___.","answer":"globale","hint":"Le contraire de « détaillée »."},{"sentence":"Au niveau B2, on peut distinguer les faits des ___.","answer":"opinions","hint":"Les points de vue."},{"sentence":"On tire un trait à chaque changement d'___ dans ses notes.","answer":"interlocuteur","hint":"La personne qui parle."},{"sentence":"Un compte rendu ne contient pas de « à mon ___ ».","answer":"avis","hint":"Expression d'une opinion personnelle."}],"sequences":[{"prompt":"Remets les étapes de l'écoute dans l'ordre.","items":["Anticiper : faire des hypothèses à partir du titre","Écoute globale : repérer la situation d'énonciation","Écoutes suivantes : relever opinions et arguments par locuteur","Rendre compte : restitution structurée avec des connecteurs"]}],"exam":[{"question":"Un intervenant dit : « D'après l'étude, 60 % des jeunes lisent moins. C'est dramatique. » Que fais-tu dans tes notes ?","options":["Tu notes le chiffre et « dramatique » comme des faits","Tu notes seulement « dramatique », c'est le message","Chiffre = fait rapporté, « dramatique » = son opinion","Tu ne notes que le chiffre, l'avis ne compte pas"],"answer":2,"explain":"Il faut séparer le fait rapporté (le chiffre de l'étude) du point de vue du locuteur."},{"question":"Deux voix d'hommes du même âge parlent. Tu les confonds. Quelle stratégie aide le plus à la deuxième écoute ?","options":["Noter chaque mot plus vite pour tout garder","Marquer les changements de voix, relier par mots-clés","Ne suivre qu'une seule des deux voix","Attribuer les répliques en alternance stricte"],"answer":1,"explain":"Les traits de changement d'interlocuteur créent des repères ; on relie ensuite les paroles aux personnages."},{"question":"Après trois écoutes, ton relevé est désordonné. Comment hiérarchiser l'information ?","options":["Par importance, par intervenant et par thème","Par ordre alphabétique des mots-clés","Selon ton intérêt personnel pour chaque point","Dans l'ordre exact où tu as tout noté"],"answer":0,"explain":"La mise en commun hiérarchise : importance, ordre des intervenants, thème principal puis secondaires."},{"question":"Une invitée parle d'une voix ironique et accentue le mot « génial ». Que peux-tu inférer ?","options":["Elle est sincèrement enthousiaste","L'accent sur un mot n'a pas de sens","Elle change simplement de sujet","Elle est sans doute critique (ton, accent)"],"answer":3,"explain":"Le ton, l'accentuation et l'intonation aident à déduire une attitude ou une intention."},{"question":"Dans un débat rapide, tu rates une partie. Quelle est la meilleure réaction ?","options":["Tu arrêtes de noter jusqu'à la fin","Tu acceptes le trou et notes l'essentiel","Tu devines et complètes la partie manquée","Tu notes ton propre avis à la place"],"answer":1,"explain":"Il faut accepter les zones d'ombre et rester concentré sur les informations à relever."},{"question":"Quelle phrase convient le mieux pour ouvrir un compte rendu d'un débat ?","options":["Je pense que ce débat est plutôt inutile.","À mon avis, le deuxième invité a raison.","Il s'agit d'un débat radio entre trois invités sur…","Ce débat était long et un peu ennuyeux."],"answer":2,"explain":"On présente le document (« il s'agit de… ») sans commentaire personnel."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Suivre une discussion",
+  "emoji": "👥",
+  "summary": "Comprendre qui pense quoi quand plusieurs personnes parlent. Ici, tu t’entraînes avec des dialogues écrits.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen",
+    "url": "https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Argument",
+    "url": "https://de.wikipedia.org/wiki/Argument"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Erörterung",
+    "url": "https://de.wikipedia.org/wiki/Erörterung"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Suivre une discussion",
+   "blocks": [
+    {
+     "title": "Qui pense quoi?",
+     "lernziele": [
+      "zweitsprache-03"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Argument, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Au niveau B2, on suit une discussion assez longue si le thème est connu. **Important**: cette application n’a pas de sons. Entraîne ton oreille ailleurs, avec la radio, des podcasts ou des films en français.",
+      "Pendant la discussion, fais un petit **tableau**: une ligne par personne. Note trois choses: **pour ou contre**, **la raison**, **un mot-clé** (Stichwort).",
+      "Écoute les formules d’opinion: «je trouve que», «à mon avis», «pour moi», «je suis pour», «je suis contre», «ça dépend».",
+      "Une personne peut **changer d’avis**. Écoute alors des mots comme «finalement», «tu as raison», «c’est vrai, mais …»."
+     ],
+     "intro": {
+      "hook": "Trois personnes parlent, deux sont d’accord. Mais lesquelles?",
+      "why": "",
+      "goals": [
+       "Tu notes l’opinion et la raison de chaque personne dans une discussion."
+      ]
+     },
+     "keyPoints": [
+      "Une ligne par personne: avis, raison, mot-clé",
+      "«Ça dépend» = ni oui ni non",
+      "«Finalement» annonce souvent un changement"
+     ],
+     "examples": [
+      {
+       "concept": "Une note rapide",
+       "example": "Léo: contre, trop cher. Ana: pour, bon pour le climat."
+      }
+     ],
+     "story": {
+      "title": "Qui pense quoi?",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Une classe sans téléphone",
+        "narration": [
+         "Dialogue inventé. **Inès**: Je suis pour l’interdiction du téléphone à l’école. On se parlerait davantage (mehr). **Karim**: Moi, je suis contre. J’en ai besoin pour mes recherches. **Julie**: Ça dépend. En classe, non. À la pause, pourquoi pas?"
+        ],
+        "challenge": {
+         "prompt": "Qui est contre l’interdiction?",
+         "options": [
+          "Inès",
+          "Julie",
+          "Karim"
+         ],
+         "answer": 2,
+         "explain": "Karim dit: «Moi, je suis contre.»"
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Inès: «Je suis pour une école sans téléphones. On se parlerait davantage.» Quelle est sa raison?",
+          "options": [
+           "Les téléphones coûtent cher.",
+           "On ferait plus de recherches.",
+           "On discuterait plus souvent."
+          ],
+          "answer": 2,
+          "explain": "Elle dit: «On se parlerait davantage.» Davantage veut dire «plus», ici «plus souvent»."
+         },
+         {
+          "type": "gap",
+          "prompt": "Julie dit: «Le téléphone? Pas en classe, mais entre deux cours, oui.» Elle l’accepte à la ___.",
+          "answers": [
+           "pause",
+           "récréation",
+           "récré"
+          ],
+          "hint": "Entre deux cours",
+          "explain": "Entre deux cours, c’est la pause.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Un changement d’avis",
+        "narration": [
+         "Dialogue inventé. **Marc**: Le train de nuit, c’est trop lent. – **Lina**: Mais tu dors pendant le voyage, tu ne perds pas de temps! – **Marc**: C’est vrai. Finalement, c’est une bonne idée."
+        ],
+        "challenge": {
+         "prompt": "Que pense Marc à la fin?",
+         "options": [
+          "Il est pour le train de nuit.",
+          "Il est contre le train de nuit.",
+          "Il préfère prendre l’avion."
+         ],
+         "answer": 0,
+         "explain": "«C’est vrai. Finalement, c’est une bonne idée»: il a changé d’avis."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Marc trouve le train de nuit trop lent. Lina: «Mais tu dors pendant le voyage!» Marc: «C’est vrai.» Quel argument l’a convaincu?",
+          "options": [
+           "Le billet est bon marché.",
+           "On dort pendant le trajet.",
+           "Le train est très rapide."
+          ],
+          "answer": 1,
+          "explain": "Lina explique qu’on ne perd pas de temps."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "être pour, être contre",
+       "definition": "dafür sein, dagegen sein"
+      },
+      {
+       "term": "l’avis (m)",
+       "definition": "die Meinung"
+      },
+      {
+       "term": "changer d’avis",
+       "definition": "seine Meinung ändern"
+      },
+      {
+       "term": "ça dépend",
+       "definition": "es kommt darauf an"
+      },
+      {
+       "term": "le mot-clé",
+       "definition": "das Stichwort"
+      },
+      {
+       "term": "finalement",
+       "definition": "schliesslich, letztlich"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Ça dépend» veut dire que la réponse n’est pas la même dans tous les cas.",
+       "isTrue": true,
+       "explain": "Es kommt darauf an."
+      },
+      {
+       "statement": "Une personne peut changer d’avis pendant une discussion.",
+       "isTrue": true,
+       "explain": "«Finalement» ou «tu as raison» le montrent."
+      },
+      {
+       "statement": "Il faut noter chaque phrase mot à mot.",
+       "isTrue": false,
+       "explain": "L’avis, la raison et un mot-clé suffisent."
+      },
+      {
+       "statement": "«Je suis contre» veut dire «je suis à côté».",
+       "isTrue": false,
+       "explain": "Cela veut dire: ich bin dagegen."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quelle phrase exprime une position neutre?",
+       "options": [
+        "Il y a du pour et du contre.",
+        "C’est une très mauvaise idée.",
+        "Je suis tout à fait pour."
+       ],
+       "answer": 0,
+       "explain": "La personne voit des avantages et des inconvénients."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "À mon ___, c’est une erreur. (Meinung, a…)",
+       "answer": "avis",
+       "hint": "Même forme au pluriel",
+       "exact": true
+      },
+      {
+       "sentence": "Elle a ___ d’avis: maintenant, elle est pour. (changer)",
+       "answer": "changé",
+       "hint": "Participe passé",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "«Franchement, je ne vois pas l’intérêt.» Que pense la personne?",
+       "options": [
+        "Elle trouve cela passionnant.",
+        "Elle trouve cela inutile.",
+        "Elle n’a pas ses lunettes."
+       ],
+       "answer": 1,
+       "explain": "Ne pas voir l’intérêt: keinen Sinn darin sehen."
+      },
+      {
+       "question": "Quel mot annonce souvent un changement d’avis?",
+       "options": [
+        "premièrement",
+        "finalement",
+        "toujours"
+       ],
+       "answer": 1,
+       "explain": "Finalement veut dire «après réflexion»."
+      },
+      {
+       "question": "«Pour moi, c’est non.» Que fait la personne?",
+       "options": [
+        "Elle hésite.",
+        "Elle accepte.",
+        "Elle refuse."
+       ],
+       "answer": 2,
+       "explain": "Elle dit clairement non."
+      },
+      {
+       "question": "Que note-t-on d’abord pour chaque personne?",
+       "options": [
+        "son âge",
+        "son avis",
+        "ses vêtements"
+       ],
+       "answer": 1,
+       "explain": "On veut savoir qui est pour et qui est contre."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Entendre les nuances",
+     "lernziele": [
+      "zweitsprache-03"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Dans une vraie discussion, les gens disent rarement un simple oui ou non. Ils donnent un **accord partiel** (teilweise Zustimmung): «Tu as raison sur ce point, mais …». L’idée importante vient **après le «mais»**.",
+      "**Le doute** (Zweifel): «Je n’en suis pas sûr», «Tu crois?», «Peut-être …». **L’objection polie** (höflicher Einwand): «Je comprends ton idée, pourtant …».",
+      "À l’oral, on parle vite et on supprime des sons: «je ne sais pas» devient «j’sais pas», «tu as» devient «t’as». Souvent, le **«ne»** disparaît: «C’est pas vrai». On ne l’écrit pas ainsi dans un devoir.",
+      "Les petits mots comme «bon», «ben», «enfin», «du coup» (also) donnent du temps à la personne. Ils ne portent pas beaucoup de sens."
+     ],
+     "intro": {
+      "hook": "«Oui, mais …» veut souvent dire non.",
+      "why": "",
+      "goals": [
+       "Tu comprends un accord partiel, un doute et une objection polie."
+      ]
+     },
+     "keyPoints": [
+      "Après «mais» vient l’idée importante.",
+      "À l’oral, «ne» disparaît souvent.",
+      "«Ben», «bon», «enfin»: petits mots pour réfléchir"
+     ],
+     "examples": [
+      {
+       "concept": "Oral et écrit",
+       "example": "Oral: «J’sais pas, c’est pas facile.» Écrit: «Je ne sais pas, ce n’est pas facile.»"
+      }
+     ],
+     "story": {
+      "title": "Entendre les nuances",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Oui, mais …",
+        "narration": [
+         "Dialogue inventé. **Mme Roch**: Une école sans notes, c’est moins de stress. – **M. Diallo**: Vous avez raison pour le stress. Mais comment voir ses progrès sans notes?"
+        ],
+        "challenge": {
+         "prompt": "Que pense Monsieur Diallo?",
+         "options": [
+          "Il est tout à fait d’accord.",
+          "Il n’a pas compris l’idée.",
+          "Il a des doutes."
+         ],
+         "answer": 2,
+         "explain": "Il accepte un point, puis il pose une question critique après «mais»."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "M. Diallo: «Vous avez raison, les notes stressent. Mais comment voir les progrès?» Sur quel point est-il d’accord?",
+          "options": [
+           "Les notes créent du stress.",
+           "Les notes montrent les progrès.",
+           "L’école est trop facile."
+          ],
+          "answer": 0,
+          "explain": "Il dit: «Vous avez raison pour le stress.»"
+         }
+        ]
+       },
+       {
+        "heading": "La langue parlée",
+        "narration": [
+         "«T’as vu? Y a plus de place.» À l’écrit: «Tu as vu? Il **n’**y a plus de place.»"
+        ],
+        "challenge": {
+         "prompt": "Comment écrit-on correctement «C’est pas grave»?",
+         "options": [
+          "C’est ne pas grave.",
+          "Ce est pas grave.",
+          "Ce n’est pas grave."
+         ],
+         "answer": 2,
+         "explain": "À l’écrit, la négation a deux parties: ne … pas."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Oral: «J’ai pas le temps.» Écrit: «Je ___ pas le temps.»",
+          "answers": [
+           "n’ai"
+          ],
+          "hint": "Ajoute le mot qui manque",
+          "explain": "La négation complète: Je n’ai pas le temps.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Oral: «T’es prêt?» Écrit: «___ prêt?»",
+          "answers": [
+           "Tu es",
+           "Es-tu"
+          ],
+          "hint": "Deux mots",
+          "explain": "À l’oral, tu perd souvent son u devant une voyelle.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "l’accord (m)",
+       "definition": "die Zustimmung, die Einigung"
+      },
+      {
+       "term": "l’objection (f)",
+       "definition": "der Einwand"
+      },
+      {
+       "term": "le doute",
+       "definition": "der Zweifel"
+      },
+      {
+       "term": "la nuance",
+       "definition": "die Nuance, der feine Unterschied"
+      },
+      {
+       "term": "du coup",
+       "definition": "also, darum (mündlich)"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Dans «oui, mais», l’idée importante vient souvent après «mais».",
+       "isTrue": true,
+       "explain": "Le début est une politesse."
+      },
+      {
+       "statement": "À l’oral, beaucoup de gens ne disent pas le «ne».",
+       "isTrue": true,
+       "explain": "«Je sais pas» est courant."
+      },
+      {
+       "statement": "«Ben» et «enfin» sont des arguments.",
+       "isTrue": false,
+       "explain": "Ce sont des petits mots pour réfléchir."
+      },
+      {
+       "statement": "Dans un devoir, on peut écrire «j’sais pas».",
+       "isTrue": false,
+       "explain": "À l’écrit, il faut «je ne sais pas»."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quelle phrase est une objection polie?",
+       "options": [
+        "Tu dis toujours des bêtises, comme hier.",
+        "Je comprends, pourtant je vois un risque.",
+        "Oui, exactement, tu as tout à fait raison."
+       ],
+       "answer": 1,
+       "explain": "La personne montre du respect, puis elle donne son objection."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "«Je n’en suis pas sûr» exprime un ___. (Zweifel)",
+       "answer": "doute",
+       "hint": "Zweifel",
+       "exact": true
+      },
+      {
+       "sentence": "Je suis d’___ avec toi. (einverstanden)",
+       "answer": "accord",
+       "hint": "Einverstanden",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "«Tu crois vraiment?» Que montre cette question?",
+       "options": [
+        "un ordre",
+        "une promesse",
+        "un doute"
+       ],
+       "answer": 2,
+       "explain": "La personne n’est pas convaincue."
+      },
+      {
+       "question": "«Du coup, on reste.» Que veut dire «du coup»?",
+       "options": [
+        "plötzlich geschlagen",
+        "also",
+        "trotzdem"
+       ],
+       "answer": 1,
+       "explain": "Du coup annonce une conséquence dans la langue parlée."
+      },
+      {
+       "question": "Quelle réponse est un accord complet?",
+       "options": [
+        "Tout à fait.",
+        "Si tu veux.",
+        "Pas forcément."
+       ],
+       "answer": 0,
+       "explain": "Tout à fait: ganz genau. Pas forcément: nicht unbedingt."
+      },
+      {
+       "question": "«C’est intéressant, mais est-ce possible?» Que pense sans doute la personne?",
+       "options": [
+        "Le projet est déjà terminé.",
+        "Le projet ne l’intéresse pas.",
+        "Le projet lui paraît difficile."
+       ],
+       "answer": 2,
+       "explain": "Le compliment est suivi d’une question critique."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,1 +1,759 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Texterklärung écrite : répondre avec ses propres mots","emoji":"📚","summary":"Lire un texte de 700–800 mots, comprendre les questions et répondre en phrases complètes, sans recopier le texte.","sources":[{"kind":"url","name":"Comment répondre à une question par écrit ? – Schoolmouv","url":"https://www.schoolmouv.fr/cours/comment-repondre-a-des-questions-de-lecture-/"},{"kind":"url","name":"Méthode de la compréhension écrite – L'Etudiant","url":"https://www.letudiant.fr/lycee/methodologie-lycee/article/la-comprehension-ecrite.html"}]},"groups":[{"title":"Compréhension écrite","blocks":[{"title":"Lire, comprendre, reformuler","emoji":"🔍","lernziele":["zweitsprache-04"],"sources":[{"source":1,"location":"1. Comprendre le texte – 4. Les réponses implicites"},{"source":2,"location":"Méthodologie : trois lectures, rédiger ses réponses, types de questions"}],"overview":["Répondre à une question écrite, c'est **prouver** que tu as compris le texte. Recopier une phrase ne prouve rien. Tu dois **reformuler** avec tes propres mots.","Lis le texte en **trois temps**. D'abord en entier, sans t'arrêter sur les mots inconnus : thème, nature, auteur, date, et les questions Qui, Quoi, Où, Quand, Comment, Pourquoi. Ensuite avec les consignes en tête. Enfin activement : connecteurs, mots-clés, marques du point de vue de l'auteur.","Chaque question contient un indice. Le **mot interrogatif** dit ce qu'on attend : « qui » une personne, « où » un lieu, « quand » un moment, « pourquoi » une raison, « comment » une explication, « combien » une quantité.","Réponds par une **phrase complète** : majuscule, point, et la question reprise dans ta phrase. Quelqu'un qui n'a pas lu le texte doit comprendre. Si tu cites, mets des **guillemets** et le numéro de ligne.","Certaines réponses sont **implicites** : le texte ne les dit pas, mais il donne des indices. Rassemble-les, même s'ils sont éloignés. À la fin, vérifie que tu as répondu à toutes les questions et relis-toi."],"intro":{"hook":"Le texte fait 800 mots. La réponse est là, ligne 23. Tentant de la copier ? C'est justement ce qui ne compte pas.","why":"À la Matura, on veut voir que tu as compris, pas que tu sais copier. Une réponse recopiée ne montre pas ta compréhension.","goals":["Tu sais lire un long texte en trois étapes.","Tu sais décoder une question grâce au mot interrogatif.","Tu sais écrire une réponse complète avec tes propres mots."]},"keyPoints":["Première lecture : tout le texte, sans bloquer sur les mots inconnus.","Le mot interrogatif (qui, où, quand, pourquoi, comment, combien) indique le type de réponse.","Une bonne réponse est une phrase complète qui reprend la question.","Écris avec tes propres mots ; ne te contente pas de reprendre le texte.","Une citation va entre guillemets, avec le numéro de ligne.","Les infos implicites se déduisent d'indices du texte."],"examples":[{"concept":"Reprise de la question","example":"Question : « Pourquoi Léa quitte-t-elle Paris ? » Réponse : « Léa quitte Paris parce qu'elle a trouvé un travail à Lyon. »"},{"concept":"Reformuler au lieu de copier","example":"Texte : « Il ne put retenir ses larmes. » Réponse personnelle : « Il était si triste qu'il a pleuré. »"},{"concept":"Information implicite","example":"Julie revient du ski avec un bras dans le plâtre. Le texte ne le dit pas, mais on déduit qu'elle est tombée en skiant."},{"concept":"Mot inconnu","example":"Tu ne connais pas « inlassablement ». Tu vois « lasser » dedans et le contexte : quelqu'un travaille sans jamais se fatiguer."}],"story":{"title":"L'épreuve de 9 h","setting":"Salle d'examen. Devant toi : un article français de 780 mots et six questions.","ending":"Tu rends ta copie. Chaque réponse est à toi : claire, complète, et pas une seule phrase volée au texte.","scenes":[{"heading":"Le premier regard","narration":["Tu commences à lire. Ligne 4, un mot inconnu : « bouleversé ». Ton stylo s'arrête.","Tu te rappelles la méthode en trois lectures. La première sert à repérer l'essentiel : le thème, l'auteur, qui fait quoi. La deuxième se fait avec les questions en tête. La troisième est la **lecture active**."],"challenge":{"prompt":"Que fais-tu ?","options":["Tu bloques jusqu'à trouver le sens exact.","Tu continues ta lecture jusqu'au bout.","Tu sautes directement aux questions."],"answer":1,"explain":"En première lecture, on lit tout sans s'arrêter sur les mots inconnus. Le but est de saisir l'essentiel."},"practice":[{"type":"gap","prompt":"La troisième lecture d'un texte, celle où tu soulignes et entoures, s'appelle la lecture ___.","answers":["active"],"hint":"Le contraire de « passive ».","explain":"La 1re lecture donne l'essentiel, la 2e se fait avec les questions, la 3e est active."},{"type":"choice","prompt":"Tu as lu le texte une première fois et tu connais le thème. Que fais-tu pendant la deuxième lecture ?","options":["Je cherche tous les mots dans ma mémoire.","Je relis avec les questions en tête.","J'écris un résumé de chaque paragraphe.","Je recopie les phrases les plus belles."],"answer":1,"explain":"La deuxième lecture est dirigée par les questions : tu sais ce que tu cherches."}]},{"heading":"Décoder la question","narration":["Question 2 : « Où l'auteur a-t-il grandi ? »","Le **mot interrogatif** te dit ce qu'on attend. « Qui » demande une personne, « quand » un moment, « combien » un nombre ou une quantité.","« Pourquoi » demande une raison ; « comment » demande une explication ou une manière. Si ta réponse à « pourquoi » ne contient aucune raison, elle est hors sujet."],"challenge":{"prompt":"Quel type de réponse est attendu ?","options":["Une raison.","Un moment.","Un lieu."],"answer":2,"explain":"« Où » demande un lieu. « Pourquoi » demanderait une raison, « quand » un moment."},"practice":[{"type":"gap","prompt":"Trouve le mot interrogatif : « ___ le voleur est-il entré ? — Il est entré en cassant une vitre. »","answers":["Comment"],"hint":"La réponse donne une manière.","explain":"« En cassant une vitre » dit la manière. « Pourquoi » demanderait une raison."},{"type":"choice","prompt":"Question : « Pourquoi Nadia vend-elle sa maison ? » Quelle réponse est hors sujet ?","options":["Nadia la vend parce qu'elle est trop grande.","Nadia la vend, car elle part à l'étranger.","Nadia la vend en mars, à un voisin.","Nadia la vend pour payer ses dettes."],"answer":2,"explain":"Elle dit quand et à qui, mais elle ne donne aucune raison."}]},{"heading":"La tentation","narration":["Question 3. La réponse est ligne 23 : « Il ne supportait plus le bruit incessant de la ville. »","Recopier ne prouve rien. **Reformuler**, c'est redire l'idée avec ses propres mots, sans en changer le sens.","Ta réponse est une **phrase complète** : une majuscule au début, un point à la fin. Tu y fais la **reprise de la question**, c'est-à-dire que tu réutilises ses mots. Quelqu'un qui n'a pas lu le texte doit te comprendre."],"challenge":{"prompt":"Quelle réponse écris-tu ?","options":["« Il quitte la ville parce que le bruit permanent le dérangeait trop. »","« Il ne supportait plus le bruit incessant de la ville. »","« Ligne 23. »"],"answer":0,"explain":"Tu reprends la question et tu reformules avec tes mots. Recopier la phrase ou donner une ligne ne montre pas ta compréhension."},"practice":[{"type":"gap","prompt":"Tu réutilises les mots de la question au début de ta réponse. C'est la ___ de la question.","answers":["reprise"],"hint":"Le nom qui vient de « reprendre ».","explain":"Ainsi, ta réponse se comprend même sans la question."},{"type":"choice","prompt":"Texte : « Elle n'arrivait plus à payer son loyer. » Question : « Pourquoi cherche-t-elle un second travail ? » Quelle réponse est la meilleure ?","options":["Elle cherche un second travail, car elle manque d'argent.","Parce qu'elle n'arrivait plus à payer son loyer.","Elle cherche un second travail, car elle aime travailler.","Manque d'argent."],"answer":0,"explain":"Il y a la reprise de la question, une phrase complète et tes propres mots, sans changer le sens."}]},{"heading":"Le mot qui bloque","narration":["Troisième lecture, la lecture active. Tu soulignes les **connecteurs** (« d'abord », « pourtant », « donc »), qui montrent la structure du texte. Tu entoures les mots-clés et les marques du point de vue de l'auteur.","Un mot important te résiste : « inoubliable ». Tu ne le sautes pas. Tu le décomposes : *in-* (pas), *oubli*, *-able* (qu'on peut). Tu reconnais une racine connue.","Puis tu relis la phrase entière, car le **contexte** aide : « Ce jour inoubliable, il en parle encore. » Le sens est clair."],"challenge":{"prompt":"Tu ne connais pas « ensoleillé ». Que fais-tu d'abord ?","options":["Je cherche une racine connue dans le mot","Je saute la question qui le contient","Je le recopie tel quel dans ma réponse"],"answer":0,"explain":"Dans « ensoleillé », tu reconnais « soleil ». Le contexte confirme ensuite le sens.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"« D'abord », « pourtant » et « donc » montrent la structure d'un texte. Ce sont des ___.","answers":["connecteurs","connecteurs logiques","mots de liaison"],"hint":"Ils connectent les idées.","explain":"Pendant la lecture active, tu les soulignes pour suivre le chemin des idées."},{"type":"gap","prompt":"Décompose le mot : une écriture « illisible » est une écriture qu'on ne peut pas ___.","answers":["lire","déchiffrer"],"hint":"Cherche la racine : il- (pas), -ible (qu'on peut).","explain":"Le préfixe veut dire « pas », le suffixe « qu'on peut ». Au milieu, tu reconnais une forme de « lire »."}]},{"heading":"Lire entre les lignes","narration":["Question 4 : « Comment se sent la mère ? » Le texte dit seulement qu'elle serre la lettre, ferme la porte et ne parle plus de la soirée.","Une information **implicite** n'est pas écrite noir sur blanc. Tu peux pourtant répondre : rassemble les gestes et les détails, puis demande-toi ce qu'ils montrent ensemble."],"challenge":{"prompt":"Comment trouves-tu la réponse ?","options":["Tu écris que le texte ne le dit pas.","Tu déduis son sentiment des indices.","Tu recopies les phrases qui le décrivent."],"answer":1,"explain":"C'est une information implicite. On la déduit d'indices du texte, parfois éloignés les uns des autres."},"practice":[{"type":"gap","prompt":"Un geste, un regard, une porte fermée : pour trouver une information implicite, tu rassembles ces ___.","answers":["indices","détails"],"hint":"Un détective en cherche aussi.","explain":"L'information n'est pas écrite, mais plusieurs indices ensemble la montrent."},{"type":"choice","prompt":"« Il relit trois fois son message, l'efface, puis pose son téléphone loin de lui. » Que peux-tu déduire ?","options":["Il ne sait pas utiliser son téléphone.","Il a déjà envoyé trois messages.","Il n'ose pas envoyer son message.","On ne peut rien dire, le texte est muet."],"answer":2,"explain":"Relire, effacer et éloigner le téléphone montrent ensemble l'hésitation."}]},{"heading":"La preuve","narration":["Question 5 : « L'auteur regrette-t-il son départ ? Justifiez par le texte. » Cette fois, on veut une **citation**.","Tu réponds d'abord avec tes mots. Ensuite, tu cites un court passage exact, entre **guillemets**, avec le numéro de ligne. Ainsi, le correcteur peut le vérifier.","Tu écris : « L'auteur regrette son départ, car il pense encore à sa rue : « je revois chaque porte » (l. 41). »"],"challenge":{"prompt":"Que manque-t-il ici ? L'auteur aime sa grand-mère : « elle était ma lumière ».","options":["Le résumé du texte","Le numéro de ligne","Une deuxième citation"],"answer":1,"explain":"La reformulation et les guillemets sont là. Il manque la ligne, qui permet de retrouver le passage.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Après une citation, tu écris « (l. 12) ». Dans cette référence, « l. » veut dire ___.","answers":["ligne","la ligne"],"hint":"Elle est numérotée dans la marge du texte.","explain":"Le numéro permet au correcteur de retrouver et de vérifier le passage."},{"type":"choice","prompt":"Texte, ligne 8 : « Ses mains tremblaient sur la rampe. » Tu justifies que Paul a peur. Quelle réponse est correcte ?","options":["Paul a peur : « Ses mains tremblaient » (l. 8).","Paul a peur : ses mains tremblaient (l. 8).","Paul a peur : « Il tremblait des mains » (l. 8).","Paul a peur, cela se voit à la ligne 8."],"answer":0,"explain":"Le passage est exact, entre guillemets et avec la ligne. « Il tremblait des mains » n'est pas dans le texte."}]},{"heading":"Les dernières minutes","narration":["Il reste cinq minutes. Tes six réponses sont écrites."],"challenge":{"prompt":"Pourquoi te relire avant de rendre ta copie ?","options":["Pour allonger chaque réponse.","Pour recopier la question 1 en entier.","Pour repérer oublis et fautes."],"answer":2,"explain":"Dernière étape de la méthode : vérifier qu'aucune question n'est oubliée, puis relire ses réponses."},"practice":[{"type":"gap","prompt":"Avant de rendre ta copie, tu vérifies d'abord que tu n'as oublié aucune ___.","answers":["question","réponse"],"hint":"Elles sont numérotées sur la feuille d'examen.","explain":"Un oubli coûte plus de points qu'une petite faute. Ensuite, tu relis tes phrases."},{"type":"gap","prompt":"Tu relis ta copie : « Léa part parce que elle a peur. » Corrige : « Léa part parce ___ a peur. »","answers":["qu'elle"],"hint":"Deux voyelles se suivent : il faut une apostrophe.","explain":"Devant une voyelle, « que » devient « qu' ». La relecture sert à trouver ces fautes."}]}]},"terms":[{"term":"Reformuler","definition":"Redire une idée du texte avec ses propres mots."},{"term":"Reprise de la question","definition":"Réutiliser les mots de la question dans la phrase de réponse."},{"term":"Mot interrogatif","definition":"Mot de la question (qui, où, quand…) qui indique le type de réponse attendu."},{"term":"Implicite","definition":"Information non dite clairement, mais que des indices du texte permettent de déduire."},{"term":"Citation","definition":"Passage repris tel quel, entre guillemets, avec son numéro de ligne."},{"term":"Connecteur","definition":"Mot de liaison qui aide à voir la structure du texte."},{"term":"Mot-clé","definition":"Mot qui porte une idée directrice du texte."}],"facts":[{"statement":"En première lecture, il faut lire le texte en entier sans s'arrêter sur les mots inconnus.","isTrue":true,"explain":"La première lecture sert à repérer l'essentiel."},{"statement":"« Pourquoi » demande une explication de la manière.","isTrue":false,"explain":"« Pourquoi » demande une raison ; « comment » demande une explication."},{"statement":"Une bonne réponse doit être compréhensible sans avoir lu le texte.","isTrue":true,"explain":"C'est le critère d'une phrase complète et claire."},{"statement":"Recopier la phrase exacte du texte est la meilleure preuve de compréhension.","isTrue":false,"explain":"Il faut répondre de façon personnelle, sans se contenter de reprendre le texte."},{"statement":"Une citation se met entre guillemets avec le numéro de ligne.","isTrue":true,"explain":"Ainsi, le correcteur retrouve le passage."},{"statement":"Si une information n'est pas écrite noir sur blanc, on ne peut pas répondre.","isTrue":false,"explain":"Les informations implicites se déduisent d'indices du texte."},{"statement":"Les connecteurs aident à comprendre la structure du texte.","isTrue":true,"explain":"On les repère lors de la lecture active."},{"statement":"Pour un mot inconnu, il faut toujours ignorer le contexte.","isTrue":false,"explain":"Au contraire : on s'aide du contexte, ou on décompose le mot pour trouver une racine connue."}],"quiz":[{"question":"Que demande le mot « quand » ?","options":["Un lieu","Un moment","Une personne","Une quantité"],"answer":1,"explain":"« Quand » appelle un moment."},{"question":"Quel est le but de la première lecture ?","options":["Repérer l'essentiel du texte","Traduire chaque mot inconnu","Noter déjà les réponses","Souligner chaque détail"],"answer":0,"explain":"On saisit le thème et les infos clés, sans bloquer."},{"question":"Qu'est-ce que la « reprise de la question » ?","options":["Recopier la question telle quelle sans répondre","Réutiliser les mots de la question dans sa réponse","Poser une nouvelle question","Citer la ligne du texte"],"answer":1,"explain":"La réponse devient une phrase complète et claire."},{"question":"Que repère-t-on pendant la lecture active ?","options":["Uniquement les dates et chiffres","Chaque mot inconnu à traduire","Les fautes de style de l'auteur","Connecteurs, mots-clés, point de vue"],"answer":3,"explain":"Ces éléments montrent la structure et les idées directrices."},{"question":"Comment présenter une citation ?","options":["Sans guillemets, en italique","Résumée dans tes propres mots","Entre guillemets, avec la ligne","En majuscules, sans la ligne"],"answer":2,"explain":"Guillemets et ligne rendent la citation vérifiable."},{"question":"Que faire en dernier ?","options":["Vérifier tout et se relire","Relire uniquement le texte source","Ajouter des citations partout","Raccourcir toutes les réponses"],"answer":0,"explain":"La vérification finale évite d'oublier une question."}],"cloze":[{"sentence":"Reformuler, c'est redire une idée avec ses ___ mots.","answer":"propres","hint":"Pas ceux du texte."},{"sentence":"Le mot interrogatif « ___ » demande une raison.","answer":"pourquoi","hint":"On y répond souvent avec « parce que »."},{"sentence":"Une information ___ n'est pas dite clairement mais se déduit d'indices.","answer":"implicite","hint":"Le contraire d'explicite."},{"sentence":"Une citation se met entre ___ avec le numéro de ligne.","answer":"guillemets","hint":"« … »"},{"sentence":"Une réponse commence par une majuscule et finit par un ___.","answer":"point","hint":"Signe de ponctuation final."}],"sequences":[{"prompt":"Remets la méthode dans l'ordre.","items":["Lire tout le texte sans s'arrêter","Relire avec les consignes en tête","Repérer connecteurs et mots-clés","Rédiger les réponses avec ses mots","Vérifier et se relire"]}],"exam":[{"question":"Texte : « Les habitants ont fini par abandonner le village. » Question : « Qu'ont fait les habitants ? » Quelle réponse est la meilleure ?","options":["« Ont fini par abandonner le village. »","« Le village, comme dit à la ligne 12. »","« Ils ont quitté le village pour de bon. »","« Ils ont fini par rénover le village. »"],"answer":2,"explain":"Phrase complète, question reprise, formulation personnelle."},{"question":"Question : « Combien d'enfants a la famille Martin ? » Quel type de réponse ?","options":["Un nombre","Un lieu","Un sentiment","Une date"],"answer":0,"explain":"« Combien » appelle un nombre ou une quantité."},{"question":"Le texte décrit un homme qui regarde sa montre, tape du pied et soupire. Question : « Dans quel état est-il ? » Que fais-tu ?","options":["Tu réponds que le texte ne le dit pas.","Tu recopies les trois actions décrites.","Tu dis qu'il est fatigué et va dormir.","Tu déduis des indices qu'il est impatient."],"answer":3,"explain":"C'est implicite : on rassemble les indices pour en tirer une conclusion."},{"question":"On te demande de justifier une idée par le texte. Quelle forme est correcte ?","options":["Tu cites le passage sans guillemets.","Tu reformules, puis cites avec guillemets et ligne.","Tu cites de mémoire, approximativement.","Tu recopies tout le paragraphe concerné."],"answer":1,"explain":"Ta réponse d'abord, puis une citation courte, entre guillemets, avec la ligne."},{"question":"Un mot important t'est inconnu : « déraciné ». Meilleure stratégie ?","options":["Le décomposer (« racine ») et lire le contexte","Sauter la question qui le contient","Le recopier tel quel dans la réponse","Le remplacer par un mot allemand proche"],"answer":0,"explain":"Décomposer le mot et utiliser le contexte : deux stratégies de la méthode."},{"question":"Question : « Pourquoi Marc refuse-t-il l'offre ? » Quelle réponse convient ?","options":["« Marc refuse l'offre qu'on lui fait. »","« Il ne veut pas de cette offre. »","« Il refuse car le salaire est trop bas. »","« Le salaire, à la ligne 8. »"],"answer":2,"explain":"« Pourquoi » demande une raison, dans une phrase complète qui reprend la question."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Répondre à des questions sur un texte",
+  "emoji": "✍️",
+  "summary": "Comprendre la consigne, reformuler avec ses propres mots et s’entraîner avec un texte d’examen plus court.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen",
+    "url": "https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Argument",
+    "url": "https://de.wikipedia.org/wiki/Argument"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Erörterung",
+    "url": "https://de.wikipedia.org/wiki/Erörterung"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Répondre à des questions sur un texte",
+   "blocks": [
+    {
+     "title": "Comprendre la question",
+     "lernziele": [
+      "zweitsprache-04"
+     ],
+     "sources": [
+      {
+       "source": 3,
+       "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "À l’examen écrit, tu lis un texte d’environ 700 à 800 mots, puis tu réponds à des questions. Lis **d’abord les questions**: tu sauras ce que tu cherches.",
+      "Le verbe de la consigne (Aufgabenstellung) décide. **Relevez** ou **citez**: copiez des mots du texte. **Décrivez**: dites comment c’est. **Expliquez**: dites pourquoi. **Comparez**: montrez ce qui est pareil et différent. **Commentez**: donnez votre avis avec des raisons.",
+      "Souligne aussi **le mot interrogatif**: pourquoi (une raison), comment (une manière), dans quel but (une intention), en quoi (un aspect).",
+      "Beaucoup de questions ont **deux parties**: «Que fait le personnage et pourquoi?» Réponds aux deux."
+     ],
+     "intro": {
+      "hook": "Beaucoup de points sont perdus avant même d’écrire: on a mal lu la question.",
+      "why": "",
+      "goals": [
+       "Tu comprends la consigne et tu sais quel type de réponse elle demande."
+      ]
+     },
+     "keyPoints": [
+      "Lire les questions avant le texte",
+      "Le verbe de la consigne décide",
+      "Une question double demande deux réponses"
+     ],
+     "examples": [
+      {
+       "concept": "Deux consignes",
+       "example": "«Relevez deux adjectifs»: tu copies deux mots. «Expliquez ces adjectifs»: tu écris des phrases."
+      }
+     ],
+     "story": {
+      "title": "Comprendre la question",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Quel travail demande la question?",
+        "narration": [
+         "Consigne: «**Expliquez** pourquoi le vieil homme refuse l’aide de son fils.»"
+        ],
+        "challenge": {
+         "prompt": "Que faut-il faire?",
+         "options": [
+          "donner les raisons du refus",
+          "raconter toute l’histoire",
+          "citer un adjectif",
+          "décrire le fils"
+         ],
+         "answer": 0,
+         "explain": "«Expliquez pourquoi» demande des raisons."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Consigne: «Relevez deux expressions qui montrent la peur.» Que faut-il faire?",
+          "options": [
+           "copier deux expressions du texte",
+           "inventer deux expressions de peur",
+           "expliquer ce qu’est la peur"
+          ],
+          "answer": 0,
+          "explain": "Relever: herausschreiben. On copie exactement les mots du texte."
+         }
+        ]
+       },
+       {
+        "heading": "Les questions doubles",
+        "narration": [
+         "«Où se passe la scène et quelle atmosphère y règne (herrscht)?» Il y a deux questions: le lieu et l’atmosphère."
+        ],
+        "challenge": {
+         "prompt": "«Comment réagit Clara, et pourquoi?» Quelle réponse est complète?",
+         "options": [
+          "Elle part très vite sans dire un mot.",
+          "Elle part, car elle se sent trahie.",
+          "Elle se sent trahie par son ami."
+         ],
+         "answer": 1,
+         "explain": "La réponse donne la réaction et la raison. Trahi: verraten."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "«Dans quel ___ l’auteur écrit-il?» (Ziel, Absicht)",
+          "answers": [
+           "but"
+          ],
+          "hint": "Trois lettres",
+          "explain": "Le but est l’intention de l’auteur.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "la consigne",
+       "definition": "die Aufgabenstellung"
+      },
+      {
+       "term": "relever",
+       "definition": "herausschreiben"
+      },
+      {
+       "term": "expliquer",
+       "definition": "erklären"
+      },
+      {
+       "term": "comparer",
+       "definition": "vergleichen"
+      },
+      {
+       "term": "commenter",
+       "definition": "kommentieren, Stellung nehmen"
+      },
+      {
+       "term": "dans quel but",
+       "definition": "mit welcher Absicht"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Relevez» demande de copier des mots du texte.",
+       "isTrue": true,
+       "explain": "C’est le même travail que «citez»."
+      },
+      {
+       "statement": "«En quoi» demande un aspect précis.",
+       "isTrue": true,
+       "explain": "En quoi cette ville est-elle différente?"
+      },
+      {
+       "statement": "«Décrivez» et «expliquez» demandent la même chose.",
+       "isTrue": false,
+       "explain": "Décrire dit comment, expliquer dit pourquoi."
+      },
+      {
+       "statement": "Dans une question double, une seule réponse suffit.",
+       "isTrue": false,
+       "explain": "Il faut répondre aux deux parties."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quelle consigne demande ton opinion?",
+       "options": [
+        "Commentez cette phrase.",
+        "Relevez trois verbes.",
+        "Résumez le paragraphe."
+       ],
+       "answer": 0,
+       "explain": "Commenter: donner son avis avec des raisons."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "«Pourquoi» demande une ___. (Grund, r…)",
+       "answer": "raison",
+       "hint": "Parce que …",
+       "exact": true
+      },
+      {
+       "sentence": "«___» veut dire «donnez votre avis avec des raisons». (commenter, forme avec vous)",
+       "answer": "Commentez",
+       "hint": "Forme avec vous",
+       "exact": true
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Mets les étapes dans l’ordre",
+       "items": [
+        "lire les questions",
+        "lire le texte en entier",
+        "marquer les passages utiles",
+        "écrire les réponses",
+        "relire les réponses"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "«Comparez les deux frères.» Que faut-il écrire?",
+       "options": [
+        "les points communs et les différences",
+        "seulement le portrait du frère aîné",
+        "une nouvelle fin pour le récit"
+       ],
+       "answer": 0,
+       "explain": "Comparer: montrer ce qui est pareil et ce qui est différent."
+      },
+      {
+       "question": "Quelle question demande une manière?",
+       "options": [
+        "Comment voyage-t-il?",
+        "Pourquoi voyage-t-il?",
+        "Quand voyage-t-il?"
+       ],
+       "answer": 0,
+       "explain": "Comment: auf welche Art."
+      },
+      {
+       "question": "Pourquoi lit-on d’abord les questions?",
+       "options": [
+        "On sait ce qu’on cherche.",
+        "On n’a plus besoin du texte.",
+        "On gagne des points."
+       ],
+       "answer": 0,
+       "explain": "Les questions guident la lecture."
+      },
+      {
+       "question": "Que veut dire «Justifiez votre réponse»?",
+       "options": [
+        "Écrivez plus court.",
+        "Donnez des preuves.",
+        "Soulignez le titre."
+       ],
+       "answer": 1,
+       "explain": "Justifier: begründen. Utilise des éléments du texte."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Répondre avec ses propres mots",
+     "lernziele": [
+      "zweitsprache-04"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Argument, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "À l’examen, on demande de répondre **sans copier** le texte. Il faut **reformuler** (umformulieren): garder l’idée, changer les mots.",
+      "Quatre techniques: utiliser **un synonyme**, utiliser **le contraire avec une négation** (il est pauvre: il n’est pas riche), changer **la construction** (un nom devient un verbe), ou **résumer** plusieurs détails en un mot.",
+      "Commence par reprendre **la question** dans ta réponse: «Pourquoi part-il?» «**Il part parce qu’**il ne supporte plus le silence.» Ta réponse se comprend alors toute seule.",
+      "Une bonne réponse a **trois parties**: la réponse directe, l’explication et un élément du texte. Si tu copies des mots exacts, mets-les entre guillemets (Anführungszeichen): «…»."
+     ],
+     "intro": {
+      "hook": "Copier une phrase du texte ne prouve pas que tu l’as comprise.",
+      "why": "",
+      "goals": [
+       "Tu reformules une idée du texte et tu écris une réponse complète."
+      ]
+     },
+     "keyPoints": [
+      "Garder l’idée, changer les mots",
+      "Reprendre la question dans la réponse",
+      "Réponse, explication, élément du texte"
+     ],
+     "examples": [
+      {
+       "concept": "Reformuler",
+       "example": "Texte: «Il dépensait sans compter.» Réponse: Il ne faisait pas attention à son argent."
+      }
+     ],
+     "story": {
+      "title": "Répondre avec ses propres mots",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Garder l’idée, changer les mots",
+        "narration": [
+         "Texte inventé: «Depuis la mort de son mari, Jeanne ne recevait plus personne.»"
+        ],
+        "challenge": {
+         "prompt": "Quelle phrase reformule bien cette idée?",
+         "options": [
+          "Veuve, Jeanne vit sans visites.",
+          "Jeanne ne recevait plus personne depuis la mort.",
+          "Jeanne invite souvent ses amis depuis ce jour.",
+          "Jeanne est morte après son mari."
+         ],
+         "answer": 0,
+         "explain": "Une veuve est une femme dont le mari est mort. L’idée reste, les mots changent."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Reformule avec une négation: «Il est triste.» Il n’est pas ___.",
+          "answers": [
+           "heureux",
+           "content",
+           "joyeux",
+           "gai"
+          ],
+          "hint": "Le contraire",
+          "explain": "Le contraire avec une négation garde à peu près le sens.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Une réponse complète",
+        "narration": [
+         "Question: «Pourquoi Jeanne ferme-t-elle ses volets (Fensterläden)?»"
+        ],
+        "challenge": {
+         "prompt": "Quelle réponse est la mieux écrite?",
+         "options": [
+          "Parce que le monde et les volets et voilà.",
+          "Pour ça, car c’est écrit comme ça dans le texte.",
+          "Elle les ferme pour se protéger du monde."
+         ],
+         "answer": 2,
+         "explain": "Elle reprend la question, elle est claire et elle donne la raison."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Tu utilises trois mots exacts du texte. Que fais-tu?",
+          "options": [
+           "Je les mets entre guillemets.",
+           "Je les traduis en allemand.",
+           "Je ne dis rien au correcteur."
+          ],
+          "answer": 0,
+          "explain": "Les guillemets montrent que c’est une citation."
+         },
+         {
+          "type": "gap",
+          "prompt": "___ le texte, Jeanne est une femme seule. (Laut)",
+          "answers": [
+           "Selon",
+           "D’après",
+           "Suivant"
+          ],
+          "hint": "Cinq lettres ou deux mots",
+          "explain": "Selon et d’après indiquent la source.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "reformuler",
+       "definition": "umformulieren"
+      },
+      {
+       "term": "copier",
+       "definition": "abschreiben"
+      },
+      {
+       "term": "entre guillemets",
+       "definition": "in Anführungszeichen"
+      },
+      {
+       "term": "la phrase complète",
+       "definition": "der vollständige Satz"
+      },
+      {
+       "term": "selon le texte",
+       "definition": "laut dem Text"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "On peut reformuler avec un synonyme.",
+       "isTrue": true,
+       "explain": "«Il débute» devient «il commence»."
+      },
+      {
+       "statement": "Une réponse doit se comprendre sans la question.",
+       "isTrue": true,
+       "explain": "C’est pourquoi on reprend la question dans la réponse."
+      },
+      {
+       "statement": "Reformuler veut dire changer l’idée.",
+       "isTrue": false,
+       "explain": "On garde l’idée et on change les mots."
+      },
+      {
+       "statement": "Une bonne réponse commence toujours par «Parce que».",
+       "isTrue": false,
+       "explain": "Reprends plutôt le sujet: «Il part parce que …»"
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quelle technique est utilisée? «Il est bavard» devient «Il parle beaucoup».",
+       "options": [
+        "une négation du mot",
+        "une autre construction",
+        "une citation du mot"
+       ],
+       "answer": 1,
+       "explain": "L’adjectif devient un verbe. Bavard (gesprächig): qui parle beaucoup."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Mes ___ mots: meine eigenen Worte.",
+       "answer": "propres",
+       "hint": "Aussi: sauber",
+       "exact": true
+      },
+      {
+       "sentence": "Une citation se met entre ___. (Anführungszeichen)",
+       "answer": "guillemets",
+       "hint": "Au pluriel",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Texte: «La vie coûtait cher.» Quelle reformulation est juste?",
+       "options": [
+        "Les prix étaient élevés.",
+        "La vie était très précieuse.",
+        "Les gens étaient chers."
+       ],
+       "answer": 0,
+       "explain": "Cher parle ici de l’argent, pas de la valeur de la vie."
+      },
+      {
+       "question": "Texte: «Il n’a pas prononcé un mot.» Quelle reformulation est juste?",
+       "options": [
+        "Il est resté silencieux.",
+        "Il a mal prononcé un mot.",
+        "Il a oublié un mot."
+       ],
+       "answer": 0,
+       "explain": "Ne pas dire un mot: rester silencieux."
+      },
+      {
+       "question": "Quel début reprend bien la question «Pourquoi l’auteur critique-t-il l’école?»",
+       "options": [
+        "Parce que, selon moi, l’école est très …",
+        "C’est à cause de lui et de ça que …",
+        "L’auteur critique l’école parce que …"
+       ],
+       "answer": 2,
+       "explain": "Le sujet et le verbe de la question reviennent dans la réponse."
+      },
+      {
+       "question": "Le texte cite des pommes, du pain et du fromage. Quel mot résume ces détails?",
+       "options": [
+        "des fruits",
+        "de la nourriture",
+        "des boissons"
+       ],
+       "answer": 1,
+       "explain": "Un mot général réunit les trois. Le pain n’est pas un fruit."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "S’entraîner: un texte et ses questions",
+     "lernziele": [
+      "zweitsprache-04"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Tu vas lire un **texte inventé** en trois parties. À l’examen, le texte est plus long, mais la méthode est la même: questions, lecture, réponse, contrôle.",
+      "Pour chaque partie, demande-toi: **qui, où, quand, que se passe-t-il, pourquoi?** Ensuite seulement, réponds.",
+      "Écris aussi une réponse complète dans ton cahier pour la question «Que représente la boutique pour le quartier?». Fais relire ton texte par une personne qui parle bien français."
+     ],
+     "intro": {
+      "hook": "Une boutique ferme, une rue change. Lis, puis réponds sans copier.",
+      "why": "",
+      "goals": [
+       "Tu lis un texte en plusieurs parties et tu réponds à des questions de compréhension."
+      ]
+     },
+     "keyPoints": [
+      "Qui, où, quand, quoi, pourquoi?",
+      "La réponse se trouve parfois entre les lignes.",
+      "Écrire aussi des réponses sur papier"
+     ],
+     "examples": [
+      {
+       "concept": "Entre les lignes",
+       "example": "«Il regarda trois fois sa montre.» Le texte ne dit pas le mot, mais l’homme est impatient."
+      }
+     ],
+     "story": {
+      "title": "S’entraîner: un texte et ses questions",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Partie 1: La boutique",
+        "narration": [
+         "Texte inventé: «Depuis quarante ans, Monsieur Blanc réparait les chaussures du quartier. Sa boutique était minuscule, si petite que deux clients ne pouvaient pas y entrer ensemble. On attendait dehors, et c’est dehors qu’on parlait: des enfants, des impôts, de la pluie.»"
+        ],
+        "challenge": {
+         "prompt": "Pourquoi les clients se parlaient-ils?",
+         "options": [
+          "Ils attendaient ensemble dans la rue.",
+          "Ils travaillaient tous dans la boutique.",
+          "Ils se connaissaient depuis l’école."
+         ],
+         "answer": 0,
+         "explain": "La boutique était trop petite, donc on attendait dehors et on parlait."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "«La boutique était minuscule: deux clients ne pouvaient pas y entrer ensemble.» Minuscule veut dire très ___.",
+          "answers": [
+           "petit",
+           "petite"
+          ],
+          "hint": "Il n’y a pas de place.",
+          "explain": "Deux personnes sont déjà trop: la boutique est très petite.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Partie 2: La lettre",
+        "narration": [
+         "«Un jour de mars, il reçut une lettre. Le loyer allait doubler. Il la lut deux fois, la plia et la mit sous une pile de semelles (Sohlen), comme on cache une mauvaise note. À sa femme, il ne dit rien.»"
+        ],
+        "challenge": {
+         "prompt": "Que se passera-t-il avec le loyer?",
+         "options": [
+          "Il coûtera moins cher.",
+          "Il coûtera deux fois plus.",
+          "Il sera payé par sa femme."
+         ],
+         "answer": 1,
+         "explain": "Doubler: sich verdoppeln."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "«Il cacha la lettre comme on cache une mauvaise note. À sa femme, il ne dit rien.» Que ressent cet homme?",
+          "options": [
+           "de la honte et de l’inquiétude",
+           "de la joie et de la fierté",
+           "de l’ennui et de la fatigue"
+          ],
+          "answer": 0,
+          "explain": "Il cache la lettre «comme on cache une mauvaise note» et il ne dit rien."
+         }
+        ]
+       },
+       {
+        "heading": "Partie 3: Après",
+        "narration": [
+         "«Aujourd’hui, on vend des téléphones à cet endroit. La boutique est claire, les portes s’ouvrent toutes seules. Personne n’attend plus dehors. Les gens du quartier se saluent encore, mais de loin.»"
+        ],
+        "challenge": {
+         "prompt": "Qu’a perdu le quartier?",
+         "options": [
+          "un magasin de téléphones",
+          "une porte automatique",
+          "un lieu de rencontre"
+         ],
+         "answer": 2,
+         "explain": "On n’attend plus dehors et on se salue de loin: les gens ne se parlent plus."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "«Les gens du quartier se saluent encore, mais de loin. Personne n’attend plus dehors.» Quel est le ton de ce passage?",
+          "options": [
+           "mélancolique",
+           "joyeux",
+           "menaçant"
+          ],
+          "answer": 0,
+          "explain": "Le contact a disparu: le ton est un peu triste."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "la boutique",
+       "definition": "das kleine Geschäft"
+      },
+      {
+       "term": "la cordonnerie",
+       "definition": "die Schuhmacherei"
+      },
+      {
+       "term": "réparer",
+       "definition": "reparieren"
+      },
+      {
+       "term": "le client, la cliente",
+       "definition": "der Kunde, die Kundin"
+      },
+      {
+       "term": "entre les lignes",
+       "definition": "zwischen den Zeilen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Les informations importantes ne sont pas toujours écrites directement.",
+       "isTrue": true,
+       "explain": "Il faut parfois lire entre les lignes."
+      },
+      {
+       "statement": "«Le loyer va doubler» veut dire qu’il sera deux fois plus élevé.",
+       "isTrue": true,
+       "explain": "Double: zweimal so viel."
+      },
+      {
+       "statement": "Dans une réponse, il faut recopier la phrase du texte.",
+       "isTrue": false,
+       "explain": "Il faut utiliser ses propres mots."
+      },
+      {
+       "statement": "«Se saluer de loin» montre une grande amitié.",
+       "isTrue": false,
+       "explain": "La distance montre que le contact est plus froid."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quelle phrase dit entre les lignes que Paul est pauvre?",
+       "options": [
+        "Il prenait le train pour aller chez sa mère.",
+        "Il lisait le journal du matin au café.",
+        "Il comptait ses pièces avant d’acheter du pain."
+       ],
+       "answer": 2,
+       "explain": "Il doit compter même pour du pain."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Chaque jour, il ___ des chaussures cassées. (réparer, présent)",
+       "answer": "répare",
+       "hint": "Verbe en -er",
+       "exact": true
+      },
+      {
+       "sentence": "Il cache sa peur: il faut lire entre les ___. (Zeilen)",
+       "answer": "lignes",
+       "hint": "Zeilen",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Un personnage reçoit une lettre et la cache. Quelle question aide à comprendre?",
+       "options": [
+        "Pourquoi la cache-t-il?",
+        "Combien coûte le timbre?",
+        "Qui a inventé la lettre?"
+       ],
+       "answer": 0,
+       "explain": "La raison montre ses sentiments."
+      },
+      {
+       "question": "«Elle posa la tasse si fort que le café sauta.» Que ressent-elle?",
+       "options": [
+        "de la joie",
+        "de la colère",
+        "de la fatigue"
+       ],
+       "answer": 1,
+       "explain": "Le geste brusque montre la colère."
+      },
+      {
+       "question": "«Il travaille ici depuis quarante ans.» Quelle reformulation est juste?",
+       "options": [
+        "Il a travaillé jusqu’à quarante ans.",
+        "Il travaillera encore quarante ans.",
+        "Il a commencé il y a quarante ans."
+       ],
+       "answer": 2,
+       "explain": "Depuis indique une action qui a commencé dans le passé et qui continue."
+      },
+      {
+       "question": "Que vérifies-tu à la fin d’une réponse?",
+       "options": [
+        "si j’ai copié assez de phrases",
+        "si j’ai répondu à toute la question",
+        "si j’ai utilisé des mots très rares"
+       ],
+       "answer": 1,
+       "explain": "Une réponse incomplète perd des points."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

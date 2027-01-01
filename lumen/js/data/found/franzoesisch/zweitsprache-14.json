@@ -1,1 +1,489 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Converser spontanément en français","emoji":"🗣️","summary":"Les stratégies d'interaction orale du CECR pour suivre une vraie conversation avec des francophones : prendre la parole, montrer qu'on suit, faire clarifier, compenser un mot manquant.","sources":[{"kind":"url","name":"Kucharczyk (2011) : Franchir l'infranchissable – stratégies d'interaction orale en classe de FLE, Studia Romanica Posnaniensia","url":"https://pressto.amu.edu.pl/index.php/srp/article/download/3124/3104/5884"},{"kind":"url","name":"Cadre européen commun de référence pour les langues – Wikipédia","url":"https://fr.wikipedia.org/wiki/Cadre_européen_commun_de_référence_pour_les_langues"}]},"groups":[{"title":"L'interaction orale spontanée","blocks":[{"title":"Tenir une conversation avec des francophones","emoji":"💬","lernziele":["zweitsprache-14"],"sources":[{"source":1,"location":"3. L'interaction orale ; 4. Enseigner les stratégies ; 5. Stratégies sur le marché didactique ; 6. Étude de cas"},{"source":2,"location":"Niveaux communs de référence"}],"overview":["Le **CECR** date de 2001 et vient du Conseil de l'Europe. Il distingue quatre activités : réception, production, **interaction** et médiation. L'interaction y devient une compétence à part entière.","Dans une interaction, au moins deux personnes échangent. On parle et on écoute **en alternance**. Parfois les deux se chevauchent. Pendant que l'autre parle, on anticipe déjà sa réponse.","Au niveau **B2**, on communique avec assez de spontanéité et d'aisance pour une interaction normale avec un locuteur natif. Au niveau C1, on parle spontanément sans trop chercher ses mots.","Le CECR décrit quatre groupes de stratégies d'interaction : **planification, exécution, évaluation, remédiation**. Quand un mot manque, on utilise des stratégies de compensation, par exemple la **paraphrase**.","Les **phatèmes** sont de petits mots comme « oui », « enfin », « je ne sais pas ». Ils donnent un instant pour réfléchir. Ils montrent aussi qu'on suit et ils aident à garder la parole."],"intro":{"hook":"Tu es à Lausanne. Ton interlocuteur parle vite. Un mot t'échappe. Tu te tais… ou tu as une stratégie ?","why":"Une conversation se passe en temps réel. Sans stratégies, tu bloques. Avec elles, tu restes dans l'échange même si ton vocabulaire a des trous.","goals":["Tu peux nommer les quatre groupes de stratégies d'interaction du CECR.","Tu peux montrer que tu suis et demander une clarification en français.","Tu peux contourner un mot manquant au lieu d'abandonner ton idée."]},"keyPoints":["L'interaction alterne production et réception, en temps réel.","B2 : interaction normale avec un locuteur natif grâce à la spontanéité et à l'aisance.","Quatre groupes de stratégies : planification, exécution, évaluation, remédiation.","Faire clarifier et clarifier : on demande une explication quand on ne comprend pas.","Stratégies de réalisation (paraphrase, généralisation, gestes) plutôt que d'évitement.","Phatèmes et petites réactions (« Ah bon ? », « En effet ») montrent qu'on suit."],"examples":[{"concept":"Montrer qu'on suit","example":"Ton amie raconte son week-end. Tu hoches la tête et tu dis : « Ah bon ? Vraiment ? »"},{"concept":"Approuver","example":"Quelqu'un dit que le train est cher. Tu réponds : « En effet, c'est vrai. »"},{"concept":"Paraphrase (stratégie de réalisation)","example":"Tu as oublié « tire-bouchon ». Tu dis : « le truc pour ouvrir une bouteille de vin »."},{"concept":"Phatème pour gagner du temps","example":"On te pose une question difficile. Tu commences par : « Oui, enfin… je ne sais pas, je pense que… »"}],"story":{"title":"Un soir chez la famille Dubois","setting":"Tu passes une semaine d'échange à Genève. Au souper, toute la famille parle français, vite et en même temps.","ending":"À la fin du repas, Madame Dubois te dit que tu parles avec beaucoup d'aisance. Tu n'as pas tout su dire. Mais tu n'as jamais lâché la conversation.","scenes":[{"heading":"Dans le train pour Genève","narration":["En route, tu lis ta fiche sur le **CECR**, le cadre européen des langues, publié en 2001 par le Conseil de l'Europe. Il distingue quatre activités : réception, production, **interaction** et **médiation** (transmettre un message entre des personnes)."],"challenge":{"prompt":"À la gare, tu écoutes une annonce au haut-parleur. Quelle activité est-ce ?","options":["La médiation","L'interaction","La réception"],"answer":2,"explain":"Tu reçois un message, tu ne réponds pas et tu ne le transmets à personne : c'est la réception."},"practice":[{"type":"choice","prompt":"Ta grand-mère ne parle qu'allemand, ton correspondant que français. Tu transmets à chacun ce que dit l'autre. Quelle activité du CECR est-ce surtout ?","options":["La réception","La médiation","La production","L'évaluation"],"answer":1,"explain":"Transmettre un message entre des personnes, c'est la médiation. L'évaluation est une stratégie d'interaction, pas une activité."}]},{"heading":"Parler et écouter à la fois","narration":["L'interaction est une compétence à part entière, pas une simple partie de la production. Les participants construisent le discours ensemble, **en direct**. On parle, on écoute, et parfois les deux se chevauchent : tu prépares ta réponse pendant que l'autre parle."],"challenge":{"prompt":"Pourquoi une conversation est-elle plus difficile qu'un exposé préparé ?","options":["Il faut parler plus longtemps","Il faut réagir en direct à l'autre","Il faut connaître tous les mots"],"answer":1,"explain":"Dans l'interaction, on écoute, on parle et on prépare sa réponse en même temps.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Parler avec quelqu'un en direct et construire le discours ensemble : pour le CECR, cette activité s'appelle l'___.","answers":["interaction","interaction orale"],"hint":"Le mot contient « action » et l'idée d'échange.","explain":"L'interaction est une compétence à part entière : on écoute, on parle et on prépare sa réponse presque en même temps."}]},{"heading":"B2 ou C1 ?","narration":["Au niveau **B2**, tu as assez de spontanéité et d'aisance pour une interaction normale avec un locuteur natif. Au niveau **C1**, on s'exprime spontanément et couramment, presque sans chercher ses mots."],"challenge":{"prompt":"Nina discute avec des Genevois. Elle ne cherche presque jamais ses mots. Quel niveau cela montre-t-il ?","options":["C1","A2","B2"],"answer":0,"explain":"Au C1, on parle couramment, presque sans chercher ses mots. Au B2, l'échange est normal, mais on cherche encore parfois."},"practice":[]},{"heading":"Quatre groupes d'outils","narration":["Le CECR décrit **quatre groupes** de stratégies d'interaction. Tu les notes dans l'ordre d'une conversation.","**Planification**, avant : que sait déjà l'autre ? Quelles informations manquent ? **Exécution**, pendant : tu prends ton tour de parole et tu coopères.","**Évaluation** : tu contrôles si ton message a bien passé et si ton but est atteint. **Remédiation** : tu répares, par exemple en demandant une explication."],"challenge":{"prompt":"Tu observes le visage de l'autre pour voir s'il a compris. Quel groupe est-ce ?","options":["L'évaluation","La planification","La remédiation"],"answer":0,"explain":"Tu contrôles l'effet de ton message. Si l'autre n'a pas compris, tu passes à la remédiation.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Le CECR décrit quatre groupes de stratégies d'interaction : la planification, l'exécution, l'évaluation et la ___.","answers":["remédiation"],"hint":"On répare : pense au « remède ».","explain":"La remédiation répare l'échange, par exemple quand on demande une explication."},{"type":"choice","prompt":"Tu penses d'abord à ce que ton amie sait déjà. Puis tu parles et tu vois qu'elle fronce les sourcils. Tu expliques alors autrement. Quelles stratégies suis-tu après l'exécution ?","options":["Planification, puis évaluation","Remédiation, puis planification","Évaluation, puis remédiation"],"answer":2,"explain":"Voir que l'autre n'a pas compris, c'est évaluer. Expliquer autrement, c'est réparer, donc la remédiation."}]},{"heading":"Le récit du père","narration":["Monsieur Dubois raconte une panne de voiture. Tu ne veux pas l'interrompre. Mais tu veux montrer que tu écoutes.","Parfois, un mouvement de tête ou une mimique suffit, sans un mot."],"challenge":{"prompt":"Que fais-tu ?","options":["Tu restes silencieux et immobile.","Tu hoches la tête et tu dis « Ah bon ? Et alors ? »","Tu changes de sujet pour parler de ton école."],"answer":1,"explain":"Un mouvement de tête et une petite réaction comme « Ah bon ? » signalent qu'on suit."},"practice":[{"type":"gap","prompt":"Tu écoutes un long récit. Sans dire un mot, tu montres que tu suis : tu hoches la ___.","answers":["tête"],"hint":"Une partie du corps.","explain":"Un mouvement de tête ou une mimique suffit souvent. Tu n'interromps pas la personne."},{"type":"choice","prompt":"Ton hôte raconte son accident de vélo. Quelle réaction lui prend la parole au lieu de montrer que tu l'écoutes ?","options":["« Moi, l'an dernier, je suis tombé aussi, écoute… »","« Ah bon ? Et ensuite ? »","« Oh là là ! »"],"answer":0,"explain":"Raconter ta propre histoire coupe son récit. Une petite réaction ou une question courte l'aide à continuer."}]},{"heading":"Un mot inconnu","narration":["La sœur dit qu'elle a raté le « Léman Express ». Tu ne sais pas ce que c'est. Sans ce mot, tu perds le fil.","On demande alors une **clarification**. Faire clarifier, et clarifier soi-même quand l'autre ne comprend pas, c'est la **remédiation** : on répare l'échange."],"challenge":{"prompt":"Quelle stratégie choisis-tu ?","options":["Pardon, c'est quoi, le Léman Express ?","Tu fais semblant d'avoir compris.","Tu passes à l'allemand."],"answer":0,"explain":"C'est la remédiation : faire clarifier. On demande une explication pour pouvoir continuer l'échange."},"practice":[{"type":"gap","prompt":"Tu entends un mot inconnu et tu fais clarifier : « Pardon, qu'est-ce que ça veut ___, “bouchon” ? »","answers":["dire"],"hint":"Un verbe du 3e groupe, à l'infinitif, qu'on utilise aussi pour parler.","explain":"« Qu'est-ce que ça veut dire ? » demande une clarification. Tu répares l'échange et tu gardes le fil."},{"type":"choice","prompt":"Tu parles du « Röstigraben ». Ton amie québécoise ne comprend pas. Quelle réponse est une remédiation ?","options":["Tu continues, elle comprendra plus tard.","Tu répètes le mot plus fort.","Tu expliques : « C'est la différence de mentalité entre deux régions suisses. »","Tu changes vite de sujet."],"answer":2,"explain":"Clarifier soi-même quand l'autre ne comprend pas, c'est aussi de la remédiation. Répéter plus fort n'explique rien."}]},{"heading":"Le trou de mémoire","narration":["Tu veux raconter que tu as cassé ton parapluie. Le mot « parapluie » ne vient pas.","Décrire un objet dont on a oublié le nom, c'est une **paraphrase**. Prendre un mot plus général, « une fleur » pour « une jonquille », c'est une **généralisation**. On peut aussi mimer ou créer un mot.","Ce sont des stratégies de **réalisation** : tu gardes ton but, et c'est ce que les enseignants recommandent. L'**évitement**, au contraire, change ou abandonne ce qu'on voulait dire."],"challenge":{"prompt":"Quelle stratégie de réalisation utilises-tu ?","options":["Tu abandonnes ton histoire et changes de sujet.","Tu réponds seulement « non, rien, laisse tomber, ce n'est rien ».","Tu paraphrases (« le truc pour la pluie ») et tu mimes."],"answer":2,"explain":"Paraphrase et moyens paralinguistiques sont des stratégies de réalisation. Abandonner son idée serait de l'évitement."},"practice":[{"type":"gap","prompt":"Un mot te manque. Tu abandonnes ton idée et tu parles d'autre chose : c'est une stratégie d'___.","answers":["évitement"],"hint":"Le nom vient du verbe « éviter ».","explain":"L'évitement change ou abandonne le message. Les stratégies de réalisation, elles, gardent le but."},{"type":"choice","prompt":"Tu as oublié le mot « tire-bouchon ». Quelle solution est une paraphrase ?","options":["« Un outil. »","« L'objet qui sert à ouvrir une bouteille de vin. »","« Bon, laissons ça, parlons du dessert. »"],"answer":1,"explain":"La paraphrase décrit l'objet. « Un outil » est une généralisation, et changer de sujet est un évitement."}]},{"heading":"Approuver ou douter","narration":["Monsieur Dubois affirme que le jet d'eau de Genève monte à 140 mètres. Chacun réagit à sa façon.","Pour **approuver** ou accepter l'idée : « En effet. », « C'est vrai. », « C'est possible. »","Pour montrer un **doute**, on pose une petite question : « Tu crois ? », « Vraiment ? ». Pour montrer la surprise : « Ah tiens ? ». « Pardon ? » demande de répéter."],"challenge":{"prompt":"La sœur dit : « Il va neiger demain. » Tu es d'accord. Que dis-tu ?","options":["Ah tiens ?","Pardon ?","C'est vrai."],"answer":2,"explain":"« C'est vrai » approuve. Les deux autres réactions sont des questions.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Tu approuves ce que dit ton hôte. Au lieu de « C'est vrai », tu réponds : « En ___. »","answers":["effet"],"hint":"Deux syllabes. Le mot désigne aussi le résultat d'une cause.","explain":"« En effet » approuve une idée, comme « C'est vrai »."},{"type":"choice","prompt":"Une amie dit : « Le dernier bus part à 23 h 10. » Tu n'as pas entendu l'heure. Que dis-tu ?","options":["« En effet. »","« Ah tiens ? »","« C'est possible. »","« Pardon ? »"],"answer":3,"explain":"« Pardon ? » demande de répéter. « Ah tiens ? » montre la surprise, les deux autres acceptent l'idée."}]},{"heading":"La question piège","narration":["Le fils te demande : « Tu préfères Genève ou Zurich ? » Tu as besoin d'une seconde pour réfléchir.","Les **phatèmes** sont de petits mots comme « oui », « enfin », « tu vois », « je ne sais pas ». Ils font gagner du temps, gardent la parole et montrent qu'on suit.","Le chercheur Kucharczyk a observé des étudiants polonais. Dans leur langue, ces petits mots venaient tout seuls. En français, ils étaient rares et sonnaient artificiels, un peu « scolaires ». Donc : entraîne-les !"],"challenge":{"prompt":"Comment commences-tu ta réponse ?","options":["Tu attends dix secondes en silence total.","« Oui, enfin… je dirais que… »","« Next question, please. »"],"answer":1,"explain":"Les phatèmes donnent un instant de répit et gardent la parole sans silence gênant."},"practice":[{"type":"gap","prompt":"« Enfin », « tu vois », « je ne sais pas » : ces petits mots te font gagner du ___ pendant que tu cherches ta réponse.","answers":["temps"],"hint":"On le mesure en secondes.","explain":"Les phatèmes donnent un instant de répit, et tu gardes la parole."},{"type":"choice","prompt":"Dans quelle phrase « tu vois » est-il un phatème ?","options":["« Tu vois le bateau, là-bas ? »","« Moi, tu vois, je préfère le train. »","« Demain, tu vois ta sœur ? »"],"answer":1,"explain":"Ici, « tu vois » ne parle pas de la vue ni d'une rencontre. Il garde le contact et la parole."}]},{"heading":"Ton tour de parler","narration":["La discussion porte sur les voitures en ville. Tout le monde a donné son avis. Personne ne te regarde."],"challenge":{"prompt":"Que fais-tu pour participer ?","options":["Tu prends ton tour : « Moi, je trouve que… »","Tu attends qu'on te pose une question directe.","Tu quittes la table."],"answer":0,"explain":"Prendre son tour est une stratégie d'exécution. Elle fait avancer l'échange."},"practice":[{"type":"gap","prompt":"Personne ne te demande ton avis. Tu dis : « Moi, je trouve que… ». Tu prends ton ___ de parole.","answers":["tour"],"hint":"Comme dans un jeu, quand c'est à toi de jouer.","explain":"Prendre son tour de parole est une stratégie d'exécution."},{"type":"choice","prompt":"Dans une discussion sur les voitures en ville, quelle phrase prend la parole et coopère avec les autres ?","options":["« Silence, c'est moi qui parle maintenant. »","« Au fait, j'ai un nouveau téléphone. »","« Je suis d'accord avec Léa, et j'ajoute que le bus est moins cher. »"],"answer":2,"explain":"Tu relies ton idée à celle de Léa : tu prends ton tour et tu coopères. Les autres phrases bloquent ou quittent le sujet."}]}]},"terms":[{"term":"Interaction","definition":"Échange où au moins deux personnes alternent production et réception, souvent en temps réel."},{"term":"Planification","definition":"Prévoir les schémas possibles de l'échange et repérer ce que l'autre sait ou ne sait pas."},{"term":"Exécution","definition":"Gérer l'échange en cours : prendre son tour, coopérer, demander de l'aide pour formuler."},{"term":"Évaluation","definition":"Contrôler si l'échange suit le schéma prévu et si on atteint son but."},{"term":"Remédiation","definition":"Réparer la communication, par exemple en faisant clarifier ou en clarifiant."},{"term":"Stratégie de réalisation","definition":"Surmonter un obstacle avec ses moyens : paraphrase, généralisation, transfert, création de mots, gestes."},{"term":"Phatème","definition":"Petit mot comme « oui », « enfin » ou « je ne sais pas » qui laisse un instant pour réfléchir."}],"facts":[{"statement":"Le CECR a été publié en 2001 par le Conseil de l'Europe.","isTrue":true,"explain":"C'est la date et l'éditeur institutionnel du Cadre."},{"statement":"Le CECR traite l'interaction comme une simple partie de la production.","isTrue":false,"explain":"Le CECR en fait une compétence autonome, à côté de la réception et de la production."},{"statement":"Au niveau B2, on peut avoir une interaction normale avec un locuteur natif.","isTrue":true,"explain":"Le descripteur B2 parle de spontanéité et d'aisance rendant possible une interaction normale avec un locuteur natif."},{"statement":"Les stratégies d'évitement sont celles que l'enseignement recommande le plus.","isTrue":false,"explain":"On recommande les stratégies de réalisation, qui gardent le but communicatif."},{"statement":"« Faire clarifier et clarifier » appartient à la remédiation.","isTrue":true,"explain":"La remédiation au niveau linguistique comprend les demandes de clarification."},{"statement":"Dans une interaction orale, production et réception ne se chevauchent jamais.","isTrue":false,"explain":"À l'oral, elles peuvent se chevaucher. L'auditeur prépare déjà sa réponse."},{"statement":"Une mimique ou un mouvement de tête peut suffire à montrer qu'on suit.","isTrue":true,"explain":"On peut réagir sans parler, ou avec de petites expressions comme « Ah oui ? »."},{"statement":"Le CECR distingue seulement deux groupes de stratégies d'interaction.","isTrue":false,"explain":"Il y en a quatre : planification, exécution, évaluation et remédiation."}],"quiz":[{"question":"Quel niveau du CECR décrit une interaction normale avec un locuteur natif ?","options":["A2","B1","B2","C2"],"answer":2,"explain":"C'est le descripteur B2 : spontanéité et aisance."},{"question":"Quelle expression sert à approuver ?","options":["Ah tiens ?","En effet.","Tu crois ?","Pardon ?"],"answer":1,"explain":"« En effet » approuve. Les autres posent une question ou marquent un doute."},{"question":"Tu ne trouves pas un mot et tu le décris. C'est…","options":["une paraphrase","un évitement","une planification","un faux départ"],"answer":0,"explain":"La paraphrase est une stratégie de réalisation."},{"question":"À quel groupe appartient « prendre son tour » ?","options":["Planification","Évaluation","Remédiation","Exécution"],"answer":3,"explain":"La prise de parole se fait pendant l'exécution de l'échange."},{"question":"À quoi servent les phatèmes ?","options":["À remplacer les structures grammaticales","À gagner du temps et garder la parole","À signaler la fin de la conversation","À corriger les erreurs de l'autre"],"answer":1,"explain":"Ils donnent un répit, montrent qu'on suit et rendent l'échange plus authentique."},{"question":"Quelle est une stratégie d'évitement ?","options":["Mimer un objet","Utiliser un mot plus général","Abandonner ce qu'on voulait dire","Créer un mot"],"answer":2,"explain":"L'évitement modifie ou abandonne le but communicatif."}],"cloze":[{"sentence":"Au niveau C1, on s'exprime ___ et couramment sans trop chercher ses mots.","answer":"spontanément","hint":"Sans préparation."},{"sentence":"Quand on ne comprend pas, on demande une ___ pour continuer l'échange.","answer":"clarification","hint":"Faire clarifier."},{"sentence":"Décrire un objet dont on a oublié le nom s'appelle une ___.","answer":"paraphrase","hint":"Dire autrement."},{"sentence":"« Oui, enfin, je ne sais pas » sont des exemples de ___.","answer":"phatèmes","hint":"Petits mots de répit."},{"sentence":"Le CECR distingue réception, production, interaction et ___.","answer":"médiation","hint":"Quatrième activité langagière."}],"sequences":[{"prompt":"Mets les groupes de stratégies d'interaction dans l'ordre où le CECR les présente.","items":["Planification","Exécution","Évaluation","Remédiation"]}],"exam":[{"question":"Avant un entretien, tu te demandes ce que ton interlocuteur sait déjà du sujet. Quelle stratégie utilises-tu ?","options":["Remédiation","Planification","Évaluation","Évitement"],"answer":1,"explain":"Repérer les lacunes d'information et estimer ce qui est acquis relève de la planification."},{"question":"Après ta question, l'autre parle d'autre chose. Tu remarques que ton but n'est pas atteint. Quelle stratégie est active ?","options":["Évaluation","Planification","Phatème","Généralisation"],"answer":0,"explain":"Contrôler l'effet et le succès de son action, c'est l'évaluation."},{"question":"Tu as oublié « perceuse » et tu dis « un outil ». Quelle stratégie de réalisation est-ce ?","options":["Création de mots","Transfert","Généralisation","Évitement"],"answer":2,"explain":"Remplacer par un mot plus général est une généralisation."},{"question":"Un ami raconte une nouvelle surprenante. Quelle réaction marque un doute ?","options":["C'est possible.","En effet.","C'est vrai.","Tu crois ?"],"answer":3,"explain":"« Tu crois ? » pose une question et marque un doute. Les autres approuvent."},{"question":"Pourquoi l'interaction demande-t-elle plus que recevoir et produire des énoncés ?","options":["Parce qu'on construit le discours ensemble, en direct","Parce qu'elle se fait surtout par écrit, sans contact","Parce qu'elle exclut l'écoute de l'interlocuteur","Parce qu'elle se prépare entièrement à l'avance"],"answer":0,"explain":"Les participants alternent, se chevauchent, anticipent et négocient ensemble le sens."},{"question":"Dans l'étude de Kucharczyk, comment les étudiants utilisaient-ils les phatèmes en français ?","options":["Très souvent et naturellement","Rarement et de façon artificielle","Mieux qu'en polonais","Jamais en jeu de rôle, seulement à l'écrit"],"answer":1,"explain":"Les phatèmes apparaissaient rarement et de manière « scolaire », alors qu'en langue maternelle c'était facile."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Participer à une conversation",
+  "emoji": "💬",
+  "summary": "Commencer, réagir, demander de répéter et finir une conversation. Ici, tu t’entraînes avec des dialogues écrits.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen",
+    "url": "https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Romandie",
+    "url": "https://de.wikipedia.org/wiki/Romandie"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Participer à une conversation",
+   "blocks": [
+    {
+     "title": "Entrer dans la conversation",
+     "lernziele": [
+      "zweitsprache-14"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Romandie, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Au niveau B2, on parle avec des personnes francophones de manière assez **spontanée**. Lire ne suffit pas: **parle à haute voix** et cherche une personne pour pratiquer, par exemple en tandem ou en Suisse romande. Cette application ne peut pas écouter.",
+      "**Tu ou vous?** Tu: amis, famille, enfants, jeunes du même âge. Vous: adultes que tu ne connais pas, professeurs, examinateurs. Pour passer au tu: «On peut se tutoyer?»",
+      "**Commencer**: «Excusez-moi, …», «Dis, …», «Vous êtes d’ici?». Pour finir: «Bonne journée!» ou «À bientôt!».",
+      "**Relancer** (am Laufen halten): réponds, puis pose une question: «Et toi?», «Et vous, qu’en pensez-vous?». Une réponse d’un mot arrête la conversation."
+     ],
+     "intro": {
+      "hook": "Un silence après «Ça va?» Trois petites phrases suffisent pour continuer.",
+      "why": "",
+      "goals": [
+       "Tu commences une conversation, tu choisis tu ou vous et tu relances."
+      ]
+     },
+     "keyPoints": [
+      "Inconnus adultes: vous",
+      "Répondre + ajouter un détail + poser une question",
+      "Pratiquer à haute voix, avec de vraies personnes"
+     ],
+     "examples": [
+      {
+       "concept": "Une réponse qui relance",
+       "example": "– Tu viens d’où? – De Lucerne, au bord du lac. Et toi, tu as toujours habité ici?"
+      }
+     ],
+     "story": {
+      "title": "Entrer dans la conversation",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Tu ou vous?",
+        "narration": [
+         "Dans un train pour Lausanne, une dame d’environ soixante ans cherche sa place."
+        ],
+        "challenge": {
+         "prompt": "Que dis-tu?",
+         "options": [
+          "Tu cherches ta place, Madame?",
+          "Vous cherchez votre place, Madame?",
+          "Cherche ta place, s’il te plaît!"
+         ],
+         "answer": 1,
+         "explain": "C’est une adulte inconnue: on dit vous."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Quand deux personnes se disent «tu», elles se ___.",
+          "answers": [
+           "tutoient"
+          ],
+          "hint": "Verbe, pluriel",
+          "explain": "Se tutoyer: ils se tutoient, avec i.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Relancer",
+        "narration": [
+         "Dialogue inventé. – Tu fais du sport? – Oui. – Ah. (Silence.)"
+        ],
+        "challenge": {
+         "prompt": "Quelle réponse garde la conversation vivante?",
+         "options": [
+          "Oui, un peu.",
+          "Oui, je fais du sport, moi.",
+          "Oui, de l’escalade. Tu en as déjà fait?"
+         ],
+         "answer": 2,
+         "explain": "Elle ajoute un détail et pose une question."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Quelqu’un te dit: «Je reviens de Bretagne.» Quelle question relance bien?",
+          "options": [
+           "Ah bon, d’accord, très bien.",
+           "Ah, qu’est-ce qui t’a plu là-bas?",
+           "Moi, je n’aime pas la pluie du tout."
+          ],
+          "answer": 1,
+          "explain": "Une question ouverte demande plus que oui ou non."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "tutoyer",
+       "definition": "duzen"
+      },
+      {
+       "term": "vouvoyer",
+       "definition": "siezen"
+      },
+      {
+       "term": "relancer",
+       "definition": "wieder in Gang bringen"
+      },
+      {
+       "term": "francophone",
+       "definition": "französischsprachig"
+      },
+      {
+       "term": "Enchanté, enchantée!",
+       "definition": "Freut mich!"
+      },
+      {
+       "term": "Et toi? Et vous?",
+       "definition": "Und du? Und Sie?"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "On dit «vous» à un examinateur.",
+       "isTrue": true,
+       "explain": "C’est un adulte dans une situation officielle."
+      },
+      {
+       "statement": "Une question ouverte aide à continuer.",
+       "isTrue": true,
+       "explain": "On ne peut pas y répondre par oui ou non."
+      },
+      {
+       "statement": "Une réponse d’un mot est la plus polie.",
+       "isTrue": false,
+       "explain": "Elle arrête souvent la conversation."
+      },
+      {
+       "statement": "Lire des dialogues suffit pour apprendre à parler.",
+       "isTrue": false,
+       "explain": "Il faut aussi parler avec des personnes."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quelle question est ouverte?",
+       "options": [
+        "Tu aimes ce quartier?",
+        "Tu habites ce quartier?",
+        "Comment trouves-tu ce quartier?"
+       ],
+       "answer": 2,
+       "explain": "Comment demande une description."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "On peut se ___? (sich duzen)",
+       "answer": "tutoyer",
+       "hint": "Infinitif",
+       "exact": true
+      },
+      {
+       "sentence": "J’habite à Coire. Et ___, Monsieur, où habitez-vous? (Sie)",
+       "answer": "vous",
+       "hint": "Forme polie",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Deux élèves du même âge se rencontrent. Que disent-ils?",
+       "options": [
+        "Bonjour Monsieur, quelle est votre classe?",
+        "Veuillez me dire votre classe, je vous prie.",
+        "Salut, tu es dans quelle classe?"
+       ],
+       "answer": 2,
+       "explain": "Entre jeunes, on se tutoie."
+      },
+      {
+       "question": "On te présente quelqu’un. Que dis-tu?",
+       "options": [
+        "Santé!",
+        "Enchanté!",
+        "Bon appétit!"
+       ],
+       "answer": 1,
+       "explain": "Enchanté, enchantée: freut mich. Santé se dit quand on boit ensemble."
+      },
+      {
+       "question": "Que veut dire «Je vous en prie» après «Merci»?",
+       "options": [
+        "gern geschehen",
+        "ich bete für Sie",
+        "nein danke"
+       ],
+       "answer": 0,
+       "explain": "C’est une réponse polie à un merci."
+      },
+      {
+       "question": "Quelle phrase commence bien une question à un inconnu?",
+       "options": [
+        "Toi là-bas, viens ici une minute!",
+        "Une minute, c’est tout ce que tu as?",
+        "Excusez-moi, vous avez une minute?"
+       ],
+       "answer": 2,
+       "explain": "Excusez-moi et vous sont polis."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Comprendre, réagir, interrompre",
+     "lernziele": [
+      "zweitsprache-14"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Personne ne comprend tout. Dis-le simplement: «**Pardon?**», «Vous pouvez répéter, s’il vous plaît?», «Plus lentement, s’il vous plaît», «**Que veut dire** ce mot?».",
+      "Pour vérifier: «**Si j’ai bien compris**, vous …». C’est une très bonne phrase à l’examen oral.",
+      "**Réagir** montre que tu écoutes: «Ah bon?» (Ach ja?), «C’est vrai?», «Quel dommage!» (Wie schade!), «Génial!», «Je vois» (ich verstehe).",
+      "**Prendre la parole**: «Je peux ajouter quelque chose?», «Excuse-moi de t’interrompre, mais …». **Gagner du temps**: «C’est une bonne question …», «Comment dire …».",
+      "Si un mot te manque, **décris-le**: «C’est un objet qui sert à …», «C’est le contraire de …»."
+     ],
+     "intro": {
+      "hook": "«Pardon?» est la phrase la plus utile du français.",
+      "why": "",
+      "goals": [
+       "Tu demandes de répéter, tu montres ta réaction et tu prends la parole poliment."
+      ]
+     },
+     "keyPoints": [
+      "Demander de répéter n’est pas une faute.",
+      "Si j’ai bien compris, …",
+      "Un mot manque? On le décrit."
+     ],
+     "examples": [
+      {
+       "concept": "Décrire un mot oublié",
+       "example": "«Comment dit-on … c’est une chose pour ouvrir les bouteilles.» – «Un tire-bouchon!»"
+      }
+     ],
+     "story": {
+      "title": "Comprendre, réagir, interrompre",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Je n’ai pas compris",
+        "narration": [
+         "Dialogue inventé. – Le guichet est fermé, il faut prendre les billets au distributeur. – …"
+        ],
+        "challenge": {
+         "prompt": "Tu ne connais pas «distributeur». Que dis-tu?",
+         "options": [
+          "Oui, oui, merci beaucoup, au revoir.",
+          "Je ne parle pas avec les distributeurs.",
+          "Pardon, que veut dire «distributeur»?"
+         ],
+         "answer": 2,
+         "explain": "On demande simplement le sens du mot. Ici: der Automat."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Si j’ai bien ___, le train part à midi. (verstanden)",
+          "answers": [
+           "compris"
+          ],
+          "hint": "Participe de comprendre",
+          "explain": "Cette formule sert à vérifier une information.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Réagir au bon moment",
+        "narration": [
+         "Dialogue inventé. – J’ai raté mon permis de conduire (Führerausweis). – …"
+        ],
+        "challenge": {
+         "prompt": "Quelle réaction convient?",
+         "options": [
+          "Génial, félicitations!",
+          "Oh, quel dommage!",
+          "Ça m’est égal."
+         ],
+         "answer": 1,
+         "explain": "C’est une mauvaise nouvelle: on montre de la compassion (Mitgefühl)."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Ton amie dit: «J’ai trouvé une place d’apprentissage!» Que réponds-tu?",
+          "options": [
+           "Quel dommage, pauvre Anna!",
+           "Pardon, ce n’est pas grave.",
+           "Bravo, je suis content pour toi!"
+          ],
+          "answer": 2,
+          "explain": "C’est une bonne nouvelle."
+         },
+         {
+          "type": "gap",
+          "prompt": "Excuse-moi de t’___, mais le bus arrive. (unterbrechen)",
+          "answers": [
+           "interrompre"
+          ],
+          "hint": "Infinitif",
+          "explain": "Interrompre: unterbrechen.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "répéter",
+       "definition": "wiederholen"
+      },
+      {
+       "term": "interrompre",
+       "definition": "unterbrechen"
+      },
+      {
+       "term": "prendre la parole",
+       "definition": "das Wort ergreifen"
+      },
+      {
+       "term": "Quel dommage!",
+       "definition": "Wie schade!"
+      },
+      {
+       "term": "Je vois.",
+       "definition": "Ich verstehe."
+      },
+      {
+       "term": "Si j’ai bien compris …",
+       "definition": "Wenn ich richtig verstanden habe …"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "On peut demander de répéter pendant un examen oral.",
+       "isTrue": true,
+       "explain": "C’est mieux que de répondre à côté de la question."
+      },
+      {
+       "statement": "Quand un mot manque, on peut le décrire.",
+       "isTrue": true,
+       "explain": "«C’est un objet qui sert à …»"
+      },
+      {
+       "statement": "«Ah bon?» veut dire «C’est bon».",
+       "isTrue": false,
+       "explain": "Cela exprime la surprise: Ach ja?"
+      },
+      {
+       "statement": "«Je vois» parle seulement des yeux.",
+       "isTrue": false,
+       "explain": "Cela veut aussi dire «je comprends»."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quelle phrase sert à gagner du temps?",
+       "options": [
+        "Je ne veux pas répondre.",
+        "Au revoir, à demain.",
+        "C’est une bonne question …"
+       ],
+       "answer": 2,
+       "explain": "Pendant ce temps, on réfléchit."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Vous pouvez ___, s’il vous plaît? (wiederholen, rép…)",
+       "answer": "répéter",
+       "hint": "Infinitif",
+       "exact": true
+      },
+      {
+       "sentence": "Je peux prendre la ___? (das Wort ergreifen)",
+       "answer": "parole",
+       "hint": "Féminin",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Tu veux parler, mais quelqu’un parle encore. Que dis-tu?",
+       "options": [
+        "Silence, c’est à moi maintenant!",
+        "Je peux ajouter quelque chose?",
+        "Tu parles trop longtemps, arrête!"
+       ],
+       "answer": 1,
+       "explain": "La question est polie."
+      },
+      {
+       "question": "Tu as oublié le mot «parapluie» (Regenschirm). Comment le décris-tu?",
+       "options": [
+        "C’est une sorte de météo grise.",
+        "C’est le contraire du soleil.",
+        "C’est un objet contre la pluie."
+       ],
+       "answer": 2,
+       "explain": "On dit à quoi sert l’objet."
+      },
+      {
+       "question": "Quelle phrase vérifie une information?",
+       "options": [
+        "Demain, je me lève à dix heures.",
+        "Je déteste les rendez-vous à dix heures.",
+        "Donc, c’est bien demain à dix heures?"
+       ],
+       "answer": 2,
+       "explain": "«Donc, c’est bien …?» demande une confirmation."
+      },
+      {
+       "question": "Que veut dire «Ça m’est égal»?",
+       "options": [
+        "Das ist gleich gross.",
+        "Das ist ungerecht.",
+        "Das ist mir egal."
+       ],
+       "answer": 2,
+       "explain": "Cette phrase montre qu’on n’a pas de préférence."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

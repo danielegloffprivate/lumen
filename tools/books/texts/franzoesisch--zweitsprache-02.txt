@@ -1,0 +1,226 @@
+# Analyser un texte | 🔍
+SUM Découper un texte, séparer l’essentiel des détails et reconnaître le ton et l’intention de l’auteur.
+SRC Wikipedia – Erörterung | https://de.wikipedia.org/wiki/Erörterung
+SRC Wikipedia – Argument | https://de.wikipedia.org/wiki/Argument
+SRC Wikipedia – Französische Literatur | https://de.wikipedia.org/wiki/Französische_Literatur
+SRC Wikipedia – Voltaire | https://de.wikipedia.org/wiki/Voltaire
+LIC CC BY-SA 4.0
+
+== La structure d’un texte
+FROM 1
+HOOK Un texte difficile devient facile quand on le coupe en morceaux.
+GOAL Tu divises un texte en parties et tu donnes un titre à chaque partie.
+T Beaucoup de textes ont **trois parties**: l’introduction présente le sujet, le développement (Hauptteil) explique les idées, la conclusion termine et donne souvent une opinion.
+T Une nouvelle partie commence quand **quelque chose change**: le lieu, le temps, le personnage ou l’idée. Les mots comme «d’abord», «mais», «un jour», «enfin» sont des signaux.
+T Note à côté de chaque partie un **titre court**, trois ou quatre mots. À la fin, tu lis seulement tes titres: tu as le plan (Gliederung) du texte.
+T Dans un récit, le moment le plus important est souvent une **rupture** (Bruch): «Soudain …», «Ce jour-là …». Tout est différent après.
+K Introduction, développement, conclusion
+K Une nouvelle partie = un changement
+K Un titre court pour chaque partie
+E Les titres d’un petit récit :: 1. Une vie calme. 2. La lettre. 3. Le départ.
+D l’introduction (f) :: die Einleitung
+D le développement :: der Hauptteil
+D la conclusion :: der Schluss
+D la partie :: der Teil
+D le paragraphe :: der Abschnitt
+D soudain :: plötzlich
+S Trouver la rupture
+N Texte inventé: «Hugo travaillait à la banque depuis vingt ans. Il prenait le même bus, mangeait le même sandwich. Un matin, le bus n’est pas venu. Hugo a marché. Il a découvert un parc, un marché, une rivière. Il n’est jamais arrivé à la banque.»
+Q Où commence la deuxième partie?
++ à «Un matin»
+- à «Il prenait»
+- à «Hugo a marché»
+- à «Il n’est jamais»
+! «Un matin» annonce un événement: l’habitude s’arrête.
+P «Hugo prenait chaque jour le même bus et mangeait le même sandwich.» Quel titre va avec ce passage?
++ La routine de Hugo
+- La colère de Hugo
+- Hugo perd son travail
+! Le même bus, le même sandwich: c’est la routine.
+G «Il prenait toujours le même bus.» L’imparfait décrit ici une ___. (Gewohnheit) :: habitude | routine :: Ce qu’on fait toujours ! Une habitude se raconte à l’imparfait, un événement au passé composé.
+S Les mots signaux
+N **D’abord** ouvre une série. **Cependant** annonce un contraste. **En conclusion** ferme le texte.
+Q Que fait l’auteur après «Cependant»?
++ Il montre un autre aspect.
+- Il répète la même idée.
+- Il termine le texte.
+! Cependant (jedoch) introduit une idée opposée.
+G Pour finir un texte, on écrit souvent: «En ___, …» :: conclusion | résumé | somme | bref :: La dernière partie ! En conclusion annonce la fin du texte.
+W Un changement de lieu peut commencer une nouvelle partie. :: Lieu, temps, personnage ou idée peuvent changer.
+W L’introduction présente le sujet. :: Elle prépare le lecteur.
+F Chaque phrase forme une partie. :: Une partie réunit plusieurs phrases avec la même idée.
+F Le développement est la dernière partie. :: La dernière partie est la conclusion.
+C La première partie d’un texte est l’___. (Einleitung) :: introduction :: Einleitung
+C Un texte est divisé en plusieurs ___. (Abschnitte, para…) :: paragraphes :: Au pluriel
+O Mets dans l’ordre le travail d’analyse :: lire le texte en entier :: marquer les changements :: diviser le texte en parties :: donner un titre à chaque partie
+Z Quel mot annonce une rupture dans un récit?
++ soudain
+- toujours
+- aussi
+! Soudain (plötzlich) annonce un événement.
+X Quel est un bon titre pour un paragraphe sur les prix des appartements qui montent?
++ Des loyers trop chers
+- Le texte parle de beaucoup de choses
+- Introduction et conclusion
+! Un bon titre est court et précis.
+X Que trouve-t-on dans la conclusion d’un texte argumentatif?
++ le résultat de la réflexion
+- la présentation du sujet
+- le premier exemple
+! L’auteur termine avec son résultat ou son opinion.
+X Quel signal annonce une nouvelle étape dans le temps?
++ dix ans plus tard
+- par exemple
+- c’est-à-dire
+! L’histoire saute dix ans.
+X Que veut dire «le plan d’un texte»?
++ die Gliederung
+- der Stadtplan
+- der Titel
+! Le plan montre l’ordre des idées.
+
+== Idée principale, argument, exemple
+FROM 2 1
+HOOK Enlève l’exemple: le texte tient encore. Enlève l’idée principale: il ne reste rien.
+GOAL Tu sépares l’idée principale, les arguments et les exemples.
+T **L’idée principale** est ce que l’auteur veut dire. Dans un texte argumentatif, on l’appelle **la thèse**.
+T **Un argument** est une raison qui soutient la thèse. Il répond à la question «pourquoi?». **Un exemple** montre un cas concret. Il répond à «où le voit-on?».
+T Fais un test: peux-tu supprimer (streichen) la phrase? Si le texte garde son sens, c’est un **détail** ou un exemple.
+T L’idée principale se trouve souvent **au début ou à la fin** du paragraphe. Les chiffres, les noms et les histoires personnelles sont souvent des exemples.
+K Thèse: que pense l’auteur?
+K Argument: pourquoi?
+K Exemple: où le voit-on?
+E Les trois niveaux :: Thèse: lire est utile. Argument: la lecture développe l’imagination. Exemple: un enfant invente les images d’un conte.
+D la thèse :: die These, die Behauptung
+D l’argument (m) :: das Argument
+D la preuve :: der Beweis
+D soutenir une idée :: eine Idee stützen
+D supprimer :: streichen, entfernen
+S Un texte argumentatif
+N Texte inventé: «Les villes ont besoin d’arbres. En été, les arbres font baisser la température, car ils donnent de l’ombre. Dans ma rue, il y a deux grands platanes: tout le quartier s’y retrouve en juillet.»
+Q Quelle est la thèse?
++ Les villes ont besoin d’arbres.
+- Il y a deux platanes dans la rue.
+- Il fait chaud en juillet.
+- L’ombre est agréable.
+! La phrase générale du début est la thèse. Le reste la soutient.
+P «Les villes ont besoin d’arbres. Dans ma rue, deux platanes réunissent tout le quartier.» Quel rôle jouent les deux platanes?
++ un exemple
+- la thèse
+- une critique
+! C’est un cas concret, dans une rue précise.
+G Thèse: «Les villes ont besoin d’arbres.» Raison: «Les arbres font baisser la température.» Cette raison est un ___. :: argument :: La réponse à «pourquoi?» ! L’argument explique pourquoi les arbres sont utiles.
+S Essentiel ou détail?
+N Texte inventé: «Le 3 mai, à 8 h 15, Nora, une étudiante de Fribourg avec un manteau rouge, a trouvé un portefeuille avec mille francs. Elle l’a rendu.»
+Q Quelle information est essentielle?
++ Nora a rendu l’argent trouvé.
+- Nora portait un manteau rouge.
+- Il était huit heures et quart.
+! Sans cette information, l’histoire n’a plus de sens.
+P «Le 3 mai, à 8 h 15, Nora, étudiante, a trouvé mille francs. Elle les a rendus.» Quel résumé est le meilleur?
++ Une étudiante rend l’argent qu’elle a trouvé.
+- Le 3 mai à 8 h 15, une étudiante sort en manteau rouge.
+- Une étudiante a besoin de mille francs pour ses études.
+! Il garde l’action et laisse les détails.
+W Un argument donne une raison. :: Il répond à «pourquoi?».
+W L’idée principale se trouve souvent au début ou à la fin du paragraphe. :: C’est là que l’auteur présente ou résume.
+F Un exemple est plus important que la thèse. :: L’exemple sert seulement à illustrer.
+F Dans un résumé, il faut garder tous les chiffres. :: On garde l’essentiel.
+C L’opinion que l’auteur défend s’appelle la ___. (Behauptung, t…) :: thèse :: Cinq lettres
+C Un cas concret qui illustre une idée est un ___. (Beispiel) :: exemple :: Beispiel
+Z Quelle phrase est un argument pour «Il faut apprendre des langues»?
++ On comprend mieux les autres cultures.
+- Ma cousine habite à Lugano.
+- Le cours a lieu le mardi.
+! Cette phrase répond à «pourquoi?».
+X «Le sport est bon pour le moral. Mon voisin sourit toujours après son jogging.» Que fait la deuxième phrase?
++ Elle donne un exemple.
+- Elle présente la thèse.
+- Elle critique le sport.
+! Le voisin est un cas concret.
+X Comment reconnaît-on un détail?
++ On peut le supprimer.
+- Il est toujours au début.
+- Il contient le mot «donc».
+! Le texte garde son sens sans ce détail.
+X Que fait «soutenir une thèse»?
++ donner des raisons pour elle
+- montrer qu’elle est fausse
+- la répéter trois fois
+! Un argument soutient la thèse.
+X Thèse: «Les écrans fatiguent les yeux.» Quelle phrase est une preuve?
++ Une étude le montre chez 200 élèves.
+- Les écrans sont aussi très chers.
+- J’ai acheté un écran hier matin.
+! Une étude donne des faits sur la fatigue des yeux.
+
+== Le ton et l’intention de l’auteur
+FROM 4 3
+HOOK «Quelle idée brillante!» peut être un compliment, ou tout le contraire.
+GOAL Tu reconnais le ton d’un texte, surtout l’ironie, et tu expliques l’intention de l’auteur.
+T **Le ton** est la manière de parler. Il peut être neutre, humoristique, triste, critique, admiratif (bewundernd) ou ironique.
+T **L’ironie**: l’auteur dit le contraire de ce qu’il pense, et le lecteur doit le comprendre. Voltaire utilise souvent l’ironie, par exemple dans *Candide*, pour se moquer (sich lustig machen) des idées trop optimistes.
+T Pour reconnaître l’ironie, compare **les mots** et **les faits**. Si les mots sont très positifs et la situation terrible, le texte est sans doute ironique.
+T **L’intention** est ce que l’auteur veut provoquer chez le lecteur: le faire rire, l’informer, l’inquiéter, le faire réfléchir (zum Nachdenken bringen). Regarde les adjectifs: «un petit progrès» et «un progrès énorme» ne disent pas la même chose.
+K Ton: comment l’auteur parle
+K Ironie: mots positifs, faits négatifs
+K Intention: l’effet sur le lecteur
+E Ironie :: «Trois heures de retard. Merci pour ce service parfait!» La personne est en réalité fâchée.
+D le ton :: der Ton
+D l’ironie (f) :: die Ironie
+D se moquer de :: sich lustig machen über
+D l’intention (f) :: die Absicht
+D faire réfléchir :: zum Nachdenken bringen
+D admiratif, admirative :: bewundernd
+S Comparer les mots et les faits
+N Texte inventé: «Le maire est un homme généreux. Il a fermé la bibliothèque pour que les habitants puissent enfin se reposer de la lecture.»
+Q Quel est le ton de ce texte?
++ ironique
+- admiratif
+- neutre
+- triste
+! Le mot est positif (généreux), mais le fait est négatif: la bibliothèque est fermée.
+P «Le maire est si généreux: il a fermé la bibliothèque!» Quelle est l’intention de l’auteur?
++ critiquer la décision du maire
+- remercier le maire de son travail
+- donner les heures d’ouverture
+! L’ironie sert ici à critiquer.
+S Les mots qui jugent
+N «Une foule **bruyante**» (lärmend) est négatif. «Une foule **joyeuse**» est positif. L’adjectif montre l’opinion.
+Q Quelle phrase est neutre?
++ Le film dure deux heures.
+- Le film dure deux longues heures.
+- Le film passe trop vite.
+! Elle donne un fait, sans adjectif qui juge.
+G «Cette triste idée» montre une opinion ___. (positive ou négative?) :: négative :: Regarde «triste» ! L’adjectif triste juge l’idée: l’opinion est négative.
+W L’ironie demande un lecteur attentif. :: Il doit comprendre que l’auteur pense le contraire.
+W Le choix des adjectifs montre l’opinion de l’auteur. :: Petit, énorme, triste, brillant: ces mots jugent.
+F Dans *Candide*, Voltaire défend l’optimisme. :: Il se moque d’un optimisme naïf.
+F Un ton neutre contient beaucoup de jugements. :: Un ton neutre donne des faits.
+C Dire le contraire de ce qu’on pense pour critiquer, c’est l’___. (i…) :: ironie :: Comme en allemand
+C L’auteur se ___ des gens trop sûrs d’eux. (se moquer, présent) :: moque :: Verbe en -er
+Z Quel mot décrit un ton?
++ humoristique
+- imprimé
+- traduit
+! Un ton humoristique fait sourire.
+X «Bravo, tu as encore oublié tes clés!» Que veut dire la personne?
++ Elle critique l’oubli.
+- Elle félicite un ami.
+- Elle cherche ses clés.
+! Bravo est positif, mais l’oubli est négatif: c’est ironique.
+X Un texte finit par: «Et vous, qu’auriez-vous fait?» Quelle est l’intention?
++ faire réfléchir le lecteur
+- informer sur un horaire
+- décrire un paysage
+! La question s’adresse directement au lecteur.
+X Quelle expression montre une critique?
++ une décision absurde
+- une décision récente
+- une décision du Parlement
+! Absurde juge la décision. Récent (kürzlich) donne seulement un fait.
+X Dans quel livre Voltaire utilise-t-il l’ironie contre l’optimisme naïf?
++ Candide
+- Germinal
+- Phèdre
+! Candide est un conte de Voltaire. Germinal est de Zola et Phèdre de Racine.

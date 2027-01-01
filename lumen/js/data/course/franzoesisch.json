@@ -7,7 +7,7 @@
     "zweitsprache-10",
     "zweitsprache-11"
    ],
-   "minutes": 98,
+   "minutes": 32,
    "prep": [
     3
    ]
@@ -17,14 +17,14 @@
    "after": [
     "zweitsprache-01"
    ],
-   "minutes": 27
+   "minutes": 38
   },
   "zweitsprache-03": {
    "level": 3,
    "after": [
     "zweitsprache-01"
    ],
-   "minutes": 33
+   "minutes": 25
   },
   "zweitsprache-04": {
    "level": 3,
@@ -32,7 +32,7 @@
     "zweitsprache-02",
     "zweitsprache-12"
    ],
-   "minutes": 33
+   "minutes": 40
   },
   "zweitsprache-05": {
    "level": 3,
@@ -49,7 +49,7 @@
     "zweitsprache-24",
     "zweitsprache-19"
    ],
-   "minutes": 144,
+   "minutes": 31,
    "prep": [
     2,
     3
@@ -90,7 +90,7 @@
    "after": [
     "zweitsprache-12"
    ],
-   "minutes": 41
+   "minutes": 25
   },
   "zweitsprache-14": {
    "level": 4,
@@ -99,21 +99,21 @@
     "zweitsprache-15",
     "zweitsprache-12"
    ],
-   "minutes": 48
+   "minutes": 31
   },
   "zweitsprache-15": {
    "level": 2,
    "after": [
     "zweitsprache-10"
    ],
-   "minutes": 71
+   "minutes": 31
   },
   "zweitsprache-16": {
    "level": 3,
    "after": [
     "zweitsprache-01"
    ],
-   "minutes": 151,
+   "minutes": 36,
    "prep": [
     3
    ]
@@ -144,7 +144,7 @@
   "zweitsprache-22": {
    "level": 1,
    "after": [],
-   "minutes": 29
+   "minutes": 26
   },
   "zweitsprache-23": {
    "level": 4,
@@ -152,7 +152,7 @@
     "zweitsprache-22",
     "zweitsprache-16"
    ],
-   "minutes": 45
+   "minutes": 46
   },
   "zweitsprache-24": {
    "level": 3,
@@ -160,7 +160,7 @@
     "zweitsprache-01",
     "zweitsprache-18"
    ],
-   "minutes": 31
+   "minutes": 37
   },
   "zweitsprache-25": {
    "level": 4,
@@ -170,7 +170,7 @@
     "zweitsprache-16",
     "zweitsprache-06"
    ],
-   "minutes": 48
+   "minutes": 45
   },
   "zweitsprache-26": {
    "level": 3,
@@ -178,7 +178,7 @@
     "zweitsprache-15",
     "zweitsprache-02"
    ],
-   "minutes": 36
+   "minutes": 25
   },
   "zweitsprache-27": {
    "level": 5,
@@ -188,7 +188,7 @@
     "zweitsprache-16",
     "zweitsprache-06"
    ],
-   "minutes": 57
+   "minutes": 55
   },
   "zweitsprache-28": {
    "level": 4,
@@ -197,7 +197,7 @@
     "zweitsprache-24",
     "zweitsprache-16"
    ],
-   "minutes": 52
+   "minutes": 31
   },
   "zweitsprache-30": {
    "level": 5,
@@ -205,7 +205,7 @@
     "zweitsprache-14",
     "zweitsprache-13"
    ],
-   "minutes": 48
+   "minutes": 38
   }
  }
 }

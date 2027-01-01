@@ -1,1 +1,738 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Contexte historique et figures de style","emoji":"📚","summary":"Situer une œuvre dans son époque et son mouvement, puis repérer, nommer et expliquer ses figures de style.","sources":[{"kind":"url","name":"Situer le texte dans son contexte formel et historique (Digischool)","url":"https://www.digischool.fr/cours/situer-le-texte-dans-son-contexte-formel-et-historique-yg5b"},{"kind":"url","name":"Figure de style — Wikipédia","url":"https://fr.wikipedia.org/wiki/Figure_de_style"},{"kind":"url","name":"Mouvement littéraire — Wikipédia","url":"https://fr.wikipedia.org/wiki/Mouvement_littéraire"}]},"groups":[{"title":"Analyser une œuvre du programme","blocks":[{"title":"Contexte historique et stylistique d'une œuvre","emoji":"🖋️","lernziele":["zweitsprache-25"],"sources":[{"source":1,"location":"Questions, étapes et exemples (Phèdre, Germinal, Verlaine)"},{"source":2,"location":"Définition et classement des figures"},{"source":3,"location":"Définition, rupture entre mouvements"}],"overview":["Un texte porte la **trace de son époque**. Pour le comprendre, tu le replaces dans son contexte. Ce contexte a deux faces : la forme (genre, courant) et l'histoire (société, culture, public).","Un **mouvement littéraire** réunit des auteurs et des œuvres aux traits communs. Il est souvent défini par un manifeste. Chaque mouvement rompt avec le précédent : le romantisme rompt par exemple avec le classicisme.","Une **figure de style** s'écarte de l'usage ordinaire de la langue. Elle rend le propos plus expressif. On les classe selon ce qu'elles touchent : le sens des mots, leur place, les sons, la syntaxe ou le discours.","L'analyse croise **étude interne** et étude externe. Interne : les procédés du texte. Externe : l'histoire, la société, la culture. La question clé : pourquoi l'auteur écrit-il ainsi, à ce moment-là ?","Pour chaque procédé, tu fais trois gestes : **identifier et nommer**, citer le texte, expliquer l'effet. Un procédé nommé sans effet expliqué ne vaut presque rien."],"intro":{"hook":"Pourquoi Racine écrit-il des passions si contrôlées, et Zola des mines si sombres ? La réponse est dans leur siècle.","why":"À l'oral de maturité, on te demande d'expliquer le contexte et les procédés de tes œuvres. Ce bloc te donne la méthode et les outils.","goals":["Tu peux situer une œuvre dans son mouvement et son époque.","Tu peux nommer les figures de style principales et citer un exemple.","Tu peux relier un procédé du texte à son contexte historique."]},"keyPoints":["Contexte formel = genre ou courant et ses codes ; contexte historique = époque, public, enjeux.","Questions clés : quel courant ? quelles conventions respectées ou contestées ? quels débats de l'époque ?","Chaque mouvement littéraire marque une rupture avec le précédent.","Une figure de style s'écarte de l'usage ordinaire pour donner plus d'expressivité.","Analyse d'un procédé : l'identifier, le nommer, citer le texte, expliquer l'effet.","Le contexte sert l'interprétation : on se demande pourquoi l'auteur écrit ainsi à ce moment précis."],"examples":[{"concept":"Tragédie classique (XVIIᵉ s.)","example":"Phèdre de Racine respecte les trois unités, la vraisemblance et la bienséance. Ces règles reflètent l'idéal d'ordre et de mesure de la cour de Louis XIV."},{"concept":"Roman naturaliste (XIXᵉ s.)","example":"Dans Germinal, Zola montre l'hérédité et le milieu de façon scientifique. Le roman reflète l'industrialisation, les luttes ouvrières et la misère."},{"concept":"Poésie symboliste (fin XIXᵉ s.)","example":"Verlaine préfère la suggestion et la musicalité au réalisme descriptif. Son vers « Je fais souvent ce rêve étrange et pénétrant » joue sur l'assonance."},{"concept":"Antithèse","example":"Louise Labé : « Je vis, je meurs ; je me brûle et me noie ». Les contraires opposés traduisent le déchirement amoureux."}],"story":{"title":"Le dossier de l'oral","setting":"Tu prépares ton oral de français. Ta prof te donne quatre extraits et dix minutes par extrait.","ending":"Tu relies chaque procédé à son époque. Ta prof sourit : « Enfin une analyse, pas une liste ! »","scenes":[{"heading":"La tragédie de cour","narration":["Premier extrait : Phèdre de Racine. Une seule intrigue, un seul lieu, une seule journée.","Aucune violence n'est montrée sur scène. Le public est la cour de Louis XIV.","Le courant de Racine s'appelle le **classicisme**. Le mot est plus jeune que lui : il n'apparaît qu'en 1820, pour nommer un courant du XVIIe siècle."],"challenge":{"prompt":"Comment expliques-tu ces choix formels ?","options":["Racine manque d'idées pour varier les lieux.","Les règles classiques traduisent l'idéal d'ordre et de mesure de l'époque.","Le naturalisme impose de montrer la société scientifiquement."],"answer":1,"explain":"Les trois unités, la vraisemblance et la bienséance reflètent l'ordre et la mesure valorisés sous Louis XIV."},"practice":[{"type":"gap","prompt":"Une seule intrigue, un seul lieu, une seule journée : la tragédie classique respecte la règle des trois ___.","answers":["unités"],"hint":"Le nom vient du chiffre « un ».","explain":"Action, lieu et temps : ces trois unités reflètent l'idéal d'ordre du XVIIe siècle."},{"type":"choice","prompt":"Dans une tragédie classique, un personnage meurt. Comment le public l'apprend-il en général ?","options":["Un personnage le raconte sur scène.","On voit le combat et le sang sur scène.","Le narrateur l'explique entre deux actes."],"answer":0,"explain":"La violence n'est pas montrée : c'est la bienséance. Et au théâtre classique, il n'y a pas de narrateur."}]},{"heading":"Au fond de la mine","narration":["Deuxième extrait : Germinal. De longues descriptions du coron et des corps épuisés.","Zola veut une méthode presque scientifique.","Il observe l'influence de l'**hérédité** et du **milieu** sur ses personnages, comme un savant. La misère des mineurs donne au roman une dimension politique.","Zola n'est pas seul : des écrivains, dont Maupassant, se réunissent autour de lui à Médan. On les appelle le Cercle de Médan."],"challenge":{"prompt":"Quel contexte éclaire ces descriptions ?","options":["L'industrialisation, les luttes ouvrières et le positivisme.","La cour de Versailles et l'idéal de bienséance.","Le refus du réalisme et la recherche de l'indicible."],"answer":0,"explain":"Le naturalisme de Zola s'appuie sur la méthode scientifique et peint la misère de l'ère industrielle."},"practice":[{"type":"gap","prompt":"Dans *Germinal*, Zola étudie l'influence de deux forces sur ses personnages : le milieu et l'___.","answers":["hérédité"],"hint":"Ce que les parents transmettent à leurs enfants.","explain":"Zola observe l'hérédité et le milieu presque comme un savant."},{"type":"choice","prompt":"Quelle phrase pourrait venir d'un roman naturaliste ?","options":["« Mon âme est un oiseau que le vent emporte. »","« Fils d'ivrogne, il buvait déjà, et l'usine achevait de l'user. »","« Une horloge molle chantait dans la mer. »"],"answer":1,"explain":"L'hérédité (le père) et le milieu (l'usine) expliquent le personnage. C'est la méthode de Zola."}]},{"heading":"Le jeu des ruptures","narration":["Ta prof trace une ligne du temps. Chaque mouvement rompt avec le précédent. Le romantisme, par exemple, rompt avec le classicisme. Si une œuvre conteste les anciennes règles, ce n'est pas une faute : cette rupture dit quelque chose de son époque.","Souvent, un **manifeste** annonce la rupture. En 1549, Joachim du Bellay publie *La Défense et illustration de la langue française*. Cet humaniste défend le français face au latin. On y voit souvent un premier manifeste littéraire.","En 1886, Jean Moréas publie le Manifeste du symbolisme dans Le Figaro. En 1924, André Breton lance celui du surréalisme."],"challenge":{"prompt":"Ton œuvre refuse les trois unités. Que dis-tu au jury ?","options":["L'auteur connaissait mal les règles","L'œuvre rompt avec le classicisme","L'œuvre n'a pas de contexte"],"answer":1,"explain":"Une règle refusée est un indice : elle montre avec quel mouvement l'œuvre rompt.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"choice","prompt":"Quel couple « manifeste – mouvement » est correct ?","options":["Moréas, 1886 – romantisme","Du Bellay, 1549 – classicisme","Breton, 1924 – surréalisme"],"answer":2,"explain":"Breton lance le surréalisme en 1924. Moréas, c'est le symbolisme, et Du Bellay défend le français en humaniste."},{"type":"gap","prompt":"En 1549, Du Bellay défend la langue française face au ___, la langue des savants.","answers":["latin"],"hint":"La langue des anciens Romains.","explain":"*La Défense et illustration de la langue française* est souvent vue comme un premier manifeste littéraire."}]},{"heading":"Le vers qui chante","narration":["Troisième extrait : « Je fais souvent ce rêve étrange et pénétrant ».","Tu entends un même son de voyelle revenir.","Ce vers est de Verlaine. Le **symbolisme** de la fin du XIXe siècle préfère la suggestion et la musicalité. Il refuse le réalisme descriptif. Il s'oppose aussi au **positivisme** et au rationalisme, qui veulent tout expliquer par la science.","L'autre jeu de sons est l'**allitération** : elle répète une consonne."],"challenge":{"prompt":"Quelle figure repères-tu ?","options":["Une allitération","Un chiasme","Une assonance"],"answer":2,"explain":"La répétition d'une voyelle est une assonance. Elle sert la musicalité chère aux symbolistes."},"practice":[{"type":"gap","prompt":"À la fin du XIXe siècle, Verlaine préfère la suggestion et la musicalité. Son mouvement est le ___.","answers":["symbolisme"],"hint":"Le mouvement du manifeste de Moréas.","explain":"Le symbolisme refuse de tout décrire et de tout expliquer par la science."},{"type":"choice","prompt":"Quel vers contient surtout une assonance ?","options":["« Le train traverse trois tristes tunnels. »","« Tout doux, le loup court sous la lune rousse. »","« Le soleil est comme une orange. »"],"answer":1,"explain":"Le son voyelle « ou » revient. Le premier vers répète des consonnes et le troisième est une comparaison."}]},{"heading":"Avec ou sans « comme »","narration":["Ta prof vide une boîte de cartes. La **comparaison** rapproche deux choses avec un outil, souvent « comme » : « fort comme un lion ». La **métaphore** les rapproche sans outil : « cet homme est un lion »."],"challenge":{"prompt":"Tu veux changer « Il court comme le vent » en métaphore. Que dis-tu ?","options":["« Il court aussi vite que le vent. »","« Il ressemble au vent. »","« Cet homme est le vent. »"],"answer":2,"explain":"La métaphore rapproche sans outil. « Aussi… que » et « ressemble à » font encore une comparaison."},"practice":[]},{"heading":"Deux contraires ensemble","narration":["L'**antithèse** oppose deux idées contraires dans une phrase. Elle peut montrer un cœur déchiré. L'**oxymore** serre les contraires dans un même groupe de mots : « un silence bruyant »."],"challenge":{"prompt":"« Cette obscure clarté qui tombe des étoiles » (Corneille). Quelle carte prends-tu ?","options":["Oxymore","Métonymie","Anaphore"],"answer":0,"explain":"« Obscure » et « clarté » sont contraires et forment un seul groupe de mots.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[]},{"heading":"Répéter ou croiser","narration":["L'**anaphore** répète un mot en tête de phrases ou de vers : « Paris ! Paris outragé ! Paris brisé ! » Elle insiste, donne du rythme et suscite l'émotion.","Le **chiasme** croise les termes selon le schéma A B B A : « manger pour vivre, et non vivre pour manger »."],"challenge":{"prompt":"« Blanc bonnet, bonnet blanc. » Quelle figure est-ce ?","options":["Une anaphore","Un chiasme","Une antithèse"],"answer":1,"explain":"Les deux mots se croisent selon le schéma A B B A : c'est un chiasme."},"practice":[]},{"heading":"Le chapeau et le verre","narration":["Le **zeugme** relie à un verbe deux compléments mal assortis, souvent pour rire : « il prit son chapeau et la fuite ».","La **métonymie** remplace un terme par un autre qui lui est logiquement lié : « boire un verre » (le contenant pour le contenu), « Berne décide » (le lieu pour le gouvernement)."],"challenge":{"prompt":"« Toute la salle rit. » Que remplace ici « la salle » ?","options":["Les spectateurs","Les murs","Le théâtre voisin"],"answer":0,"explain":"C'est une métonymie : le lieu est nommé à la place des gens qui s'y trouvent."},"practice":[{"type":"gap","prompt":"« Il ouvrit la porte et son cœur. » Un verbe, deux compléments mal assortis : c'est un ___.","answers":["zeugme","zeugma"],"hint":"Il commence par la dernière lettre de l'alphabet.","explain":"« Ouvrir » est concret pour la porte et figuré pour le cœur. L'effet est souvent drôle."},{"type":"choice","prompt":"« J'ai lu tout Zola pendant l'été. » Quelle figure est « lu tout Zola » ?","options":["Une métaphore","Une anaphore","Une métonymie","Un oxymore"],"answer":2,"explain":"Le nom de l'auteur remplace ses livres. Les deux sont logiquement liés : c'est une métonymie."}]},{"heading":"L'aveu détourné","narration":["Quatrième extrait : Corneille. Chimène dit à Rodrigue : « Va, je ne te hais point ».","Elle dit moins pour faire entendre plus.","Ne la confonds pas avec l'**euphémisme**, qui atténue une réalité pour ne pas heurter : « il nous a quittés » pour « il est mort ». L'**hyperbole** fait l'inverse : elle exagère, comme « mourir de rire »."],"challenge":{"prompt":"Quel procédé et quel effet ?","options":["Une hyperbole qui exagère la haine.","Une litote qui suggère l'amour.","Une métonymie qui remplace le mot amour."],"answer":1,"explain":"La litote dit moins, souvent par une négation, pour suggérer davantage : ici « je t'aime »."},"practice":[{"type":"gap","prompt":"Le film était excellent, et tu dis : « Ce n'était pas mauvais. » Tu dis moins pour faire comprendre plus : c'est une ___.","answers":["litote"],"hint":"La figure de Chimène dans « Je ne te hais point ».","explain":"La litote passe souvent par une négation. L'euphémisme, lui, adoucit une réalité dure."},{"type":"choice","prompt":"« Je t'ai attendu mille ans devant la gare ! » Quelle figure est-ce ?","options":["Une litote","Une hyperbole","Un euphémisme"],"answer":1,"explain":"Mille ans, c'est exagéré : l'hyperbole. La litote et l'euphémisme atténuent."}]},{"heading":"L'analyse complète","narration":["Tu veux conclure : « Il y a une litote. » Ta prof attend la suite. « Nommer ne suffit pas. Identifie et nomme le procédé, cite le texte, puis explique son effet. »","Regarder les procédés du texte, c'est l'**étude interne**. Regarder l'histoire, la société et le public, c'est l'**étude externe**. Une bonne analyse croise les deux : pourquoi l'auteur écrit-il ainsi, à ce moment-là ?"],"challenge":{"prompt":"Quelle phrase est une analyse complète ?","options":["« Le texte contient une très belle hyperbole. »","« L'auteur vivait à Paris et aimait les figures. »","« L'hyperbole “mille morts” rend la peur immense. »"],"answer":2,"explain":"La figure est nommée, le texte est cité et l'effet est expliqué.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Regarder l'histoire, la société et le public autour d'une œuvre, c'est l'étude ___.","answers":["externe"],"hint":"Le contraire de « interne ».","explain":"L'étude interne regarde les procédés du texte. Une bonne analyse croise les deux."},{"type":"choice","prompt":"« La métaphore “un océan de blé” est jolie. » Que manque-t-il à cette analyse ?","options":["Le nom du procédé","La citation du texte","L'explication de l'effet"],"answer":2,"explain":"« Jolie » est un avis. Il faut dire que l'image rend le champ immense, par exemple."}]}]},"terms":[{"term":"Mouvement littéraire","definition":"Ensemble d'auteurs et d'œuvres aux caractéristiques communes, souvent exposées dans un manifeste."},{"term":"Figure de style","definition":"Procédé d'écriture qui s'écarte de l'usage ordinaire de la langue pour rendre le propos plus expressif."},{"term":"Métaphore","definition":"Image qui rapproche deux réalités sans outil de comparaison."},{"term":"Litote","definition":"Dire moins pour suggérer davantage, souvent avec une tournure négative."},{"term":"Anaphore","definition":"Reprise d'un mot en tête de constructions semblables, pour le rythme et l'insistance."},{"term":"Chiasme","definition":"Construction croisée sur le modèle A B B A."},{"term":"Étude interne / externe","definition":"Interne : les procédés du texte. Externe : le contexte historique, social et culturel."}],"facts":[{"statement":"Chaque mouvement littéraire marque une rupture avec le mouvement précédent.","isTrue":true,"explain":"Le romantisme, par exemple, rompt avec le classicisme."},{"statement":"Le mot « classicisme » est apparu au XVIIᵉ siècle, en même temps que le courant.","isTrue":false,"explain":"Le terme n'apparaît qu'en 1820 pour nommer un courant du XVIIᵉ siècle."},{"statement":"Le manifeste du symbolisme de Jean Moréas paraît en 1886 dans Le Figaro.","isTrue":true,"explain":"Il est publié le 18 septembre 1886 dans le supplément littéraire du Figaro."},{"statement":"Une comparaison rapproche deux réalités sans outil de comparaison.","isTrue":false,"explain":"C'est la métaphore. La comparaison utilise un outil comme « comme »."},{"statement":"L'allitération répète une consonne.","isTrue":true,"explain":"La répétition d'une voyelle, elle, est une assonance."},{"statement":"Le symbolisme privilégie le réalisme descriptif et la précision scientifique.","isTrue":false,"explain":"Il privilégie la suggestion et la musicalité, et refuse le réalisme descriptif."},{"statement":"Dans Germinal, Zola met en avant l'hérédité et le milieu.","isTrue":true,"explain":"Il veut représenter la société de façon scientifique, avec ses déterminismes."},{"statement":"L'euphémisme exagère une réalité pour frapper le lecteur.","isTrue":false,"explain":"L'euphémisme atténue une réalité. C'est l'hyperbole qui exagère."}],"quiz":[{"question":"Quelle figure trouve-t-on dans « La musique souvent me prend comme une mer » (Baudelaire) ?","options":["Métaphore","Comparaison","Oxymore","Chiasme"],"answer":1,"explain":"Le mot « comme » est un outil de comparaison."},{"question":"« Parler en mangeant, manger en parlant » (Balzac) est un exemple de :","options":["anaphore","litote","euphémisme","chiasme"],"answer":3,"explain":"Les termes se croisent selon le schéma A B B A."},{"question":"Quelles règles respecte la tragédie classique comme Phèdre ?","options":["Les trois unités, la vraisemblance et la bienséance","La suggestion et la musicalité","Les déterminismes de l'hérédité et du milieu","L'écriture automatique"],"answer":0,"explain":"Ces règles traduisent l'idéal d'ordre et de mesure du XVIIᵉ siècle."},{"question":"À quoi s'oppose le symbolisme au XIXᵉ siècle ?","options":["À la monarchie absolue de droit divin","À l'humanisme de la Renaissance","Au positivisme et au rationalisme","À la tragédie grecque antique"],"answer":2,"explain":"Il cherche l'indicible et de nouvelles voies spirituelles et artistiques."},{"question":"« L'Élysée a fait savoir » contient une :","options":["métonymie","hyperbole","assonance","antithèse"],"answer":0,"explain":"Le lieu remplace la présidence : un terme est remplacé par un autre qui lui est logiquement lié."},{"question":"Quelle œuvre de 1549 est souvent considérée comme un premier manifeste littéraire ?","options":["Le Roman expérimental d'Émile Zola","Le Manifeste du symbolisme de Jean Moréas","La Défense et illustration de la langue française","Le Premier Manifeste du surréalisme d'André Breton"],"answer":2,"explain":"Il s'agit de l'œuvre de Joachim du Bellay, liée à l'humanisme."}],"cloze":[{"sentence":"Une antithèse à l'intérieur d'un même groupe de mots s'appelle un ___.","answer":"oxymore","hint":"Exemple : « Le superflu, chose très nécessaire »."},{"sentence":"L'étude des procédés du texte est l'étude ___.","answer":"interne","hint":"Le contraire de l'étude externe."},{"sentence":"Le romantisme rompt avec le ___.","answer":"classicisme","hint":"Le courant du XVIIᵉ siècle."},{"sentence":"L'___ atténue une réalité pour ne pas heurter.","answer":"euphémisme","hint":"« La Parque t'a tuée, et cendres tu reposes »."},{"sentence":"Le groupe d'écrivains réunis autour de Zola s'appelle le Cercle de ___.","answer":"Médan","hint":"Un nom de lieu."}],"sequences":[{"prompt":"Classe ces mouvements du plus ancien au plus récent.","items":["Humanisme (XVIᵉ s.)","Classicisme (XVIIᵉ s.)","Lumières (XVIIIᵉ s.)","Symbolisme (fin XIXᵉ s.)"]}],"exam":[{"question":"Tu analyses un poème plein d'images floues et de sonorités douces, écrit en 1890. Quelle explication relie le mieux forme et contexte ?","options":["Le classicisme impose les trois unités pour plaire à la cour du roi.","Le symbolisme préfère la suggestion au réalisme, fin de siècle.","Le naturalisme exige des descriptions précises, quasi scientifiques.","L'humanisme défend la langue française face au latin."],"answer":1,"explain":"Le flou et la musicalité s'expliquent par l'esthétique symboliste et son refus du réalisme."},{"question":"Un élève écrit : « Il y a une anaphore ligne 3. » Que manque-t-il à son analyse ?","options":["Rien : nommer la figure et la ligne suffit.","Le nom de l'éditeur et l'année de l'œuvre.","La citation du texte et l'explication de l'effet.","Une deuxième figure de style repérée au même endroit."],"answer":2,"explain":"Une analyse complète identifie, nomme, cite et explique l'effet du procédé."},{"question":"« Je vis, je meurs ; je me brûle et me noie. » Quel effet produit l'antithèse ici ?","options":["Elle exprime un sentiment déchiré entre des contraires.","Elle atténue une réalité choquante.","Elle crée une rime intérieure purement décorative.","Elle remplace un mot par un lieu."],"answer":0,"explain":"L'opposition de termes contraires rend la passion contradictoire et violente."},{"question":"Pourquoi Germinal prend-il une dimension politique ?","options":["Parce qu'il glorifie la monarchie absolue de Louis XIV et sa cour.","Parce qu'il respecte la bienséance classique.","Parce qu'il refuse toute description réaliste.","Parce qu'il montre la misère ouvrière de l'ère industrielle."],"answer":3,"explain":"Le roman s'inscrit dans les luttes ouvrières et la misère sociale de son temps."},{"question":"Dans « Puisque le juste est dans l'abîme », Hugo répète « Puisque » en tête de vers. Quel effet vises-tu dans ton commentaire ?","options":["Un effet comique, comme le zeugme.","Une insistance rythmique qui suscite l'émotion.","Une atténuation de la douleur.","Un rapprochement sans outil de comparaison."],"answer":1,"explain":"L'anaphore crée un effet d'insistance qui suscite l'émotion."},{"question":"Ton œuvre conteste les règles du mouvement précédent. Que peux-tu en conclure pour ton exposé ?","options":["C'est une erreur de l'auteur, à signaler clairement au jury.","Elle n'a donc aucun lien avec son époque.","Elle illustre une rupture entre mouvements, liée à l'époque.","Elle appartient forcément au classicisme."],"answer":2,"explain":"Chaque mouvement rompt avec le précédent ; se demander quelles conventions sont contestées fait partie de l'analyse."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Contexte historique et style",
+  "emoji": "🖋️",
+  "summary": "Lire une œuvre avec l’histoire de son temps et nommer les procédés de style.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Französische Literatur",
+    "url": "https://de.wikipedia.org/wiki/Französische_Literatur"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Naturalismus (Literatur)",
+    "url": "https://de.wikipedia.org/wiki/Naturalismus_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Symbolismus (Literatur)",
+    "url": "https://de.wikipedia.org/wiki/Symbolismus_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Voltaire",
+    "url": "https://de.wikipedia.org/wiki/Voltaire"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Französische Klassik",
+    "url": "https://de.wikipedia.org/wiki/Französische_Klassik"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Contexte historique et style",
+   "blocks": [
+    {
+     "title": "Le contexte historique",
+     "lernziele": [
+      "zweitsprache-25"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Französische Literatur, CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Französische Klassik, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Naturalismus (Literatur), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Le roi absolu**: Louis XIV règne au XVIIe siècle. La cour aime le théâtre et protège les artistes, mais l’auteur dépend du pouvoir et de la censure.",
+      "**1789, la Révolution**: la société des privilèges disparaît. Au XIXe siècle, la France change souvent de régime: empire, monarchie, république.",
+      "**L’industrie et la ville** au XIXe siècle: la bourgeoisie devient puissante, les ouvriers vivent dans la misère. C’est le monde de Balzac et de Zola.",
+      "**Les deux guerres mondiales** (1914–1918, 1939–1945): beaucoup d’écrivains ne croient plus au progrès. Le surréalisme, l’existentialisme et l’absurde répondent à cette crise. Ajoute aussi la **décolonisation** après 1945."
+     ],
+     "intro": {
+      "hook": "Sans la Révolution, l’industrie et les guerres, on ne comprend pas la moitié des livres.",
+      "why": "",
+      "goals": [
+       "Tu relies les grandes dates de l’histoire de France à la littérature."
+      ]
+     },
+     "keyPoints": [
+      "XVIIe: le roi. 1789: la Révolution. XIXe: l’industrie. XXe: les guerres.",
+      "Un fait historique doit expliquer quelque chose dans le texte."
+     ],
+     "examples": [
+      {
+       "concept": "Du fait au texte",
+       "example": "Fait: la Première Guerre mondiale a détruit la confiance dans la raison. Texte: les surréalistes préfèrent le rêve."
+      }
+     ],
+     "story": {
+      "title": "Le contexte historique",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Relier une date et un texte",
+        "narration": [
+         "Fiche: un roman de 1835 raconte l’histoire d’un jeune homme de province qui veut devenir riche à Paris."
+        ],
+        "challenge": {
+         "prompt": "Quel contexte aide à le comprendre?",
+         "options": [
+          "la cour de Louis XIV",
+          "le début de la Seconde Guerre mondiale",
+          "la montée de la bourgeoisie"
+         ],
+         "answer": 2,
+         "explain": "Au XIXe siècle, l’argent devient plus important que la naissance noble."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Pourquoi un auteur du XVIIe siècle devait-il être prudent?",
+          "options": [
+           "Il ne savait pas écrire en français.",
+           "Il n’y avait pas encore de théâtre.",
+           "Il dépendait du roi et de la censure."
+          ],
+          "answer": 2,
+          "explain": "Une pièce pouvait être interdite."
+         }
+        ]
+       },
+       {
+        "heading": "Après les guerres",
+        "narration": [
+         "En 1950, sur scène, des personnages parlent sans se comprendre. Le public est surpris."
+        ],
+        "challenge": {
+         "prompt": "Quel lien peut-on faire avec l’histoire?",
+         "options": [
+          "Après la guerre, beaucoup de gens doutent du sens du monde.",
+          "Après la guerre, les acteurs ont oublié leur texte.",
+          "Après la guerre, le roi interdit les comédies."
+         ],
+         "answer": 0,
+         "explain": "Le théâtre de l’absurde montre ce doute."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "La Révolution française commence en ___. (année)",
+          "answers": [
+           "1789"
+          ],
+          "hint": "XVIIIe siècle",
+          "explain": "1789: la prise de la Bastille.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "régner",
+       "definition": "herrschen"
+      },
+      {
+       "term": "la cour",
+       "definition": "der (Königs-)Hof"
+      },
+      {
+       "term": "la censure",
+       "definition": "die Zensur"
+      },
+      {
+       "term": "la bourgeoisie",
+       "definition": "das Bürgertum"
+      },
+      {
+       "term": "la misère",
+       "definition": "das Elend"
+      },
+      {
+       "term": "la décolonisation",
+       "definition": "die Entkolonialisierung"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Au XIXe siècle, la France change souvent de régime.",
+       "isTrue": true,
+       "explain": "Empire, monarchie et république se suivent."
+      },
+      {
+       "statement": "Un fait historique est utile s’il éclaire le texte.",
+       "isTrue": true,
+       "explain": "Sinon, c’est seulement une date."
+      },
+      {
+       "statement": "Zola décrit la cour de Louis XIV.",
+       "isTrue": false,
+       "explain": "Il décrit la société du XIXe siècle."
+      },
+      {
+       "statement": "Les deux guerres mondiales ont renforcé partout la confiance dans le progrès.",
+       "isTrue": false,
+       "explain": "Beaucoup d’écrivains en ont douté."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quel événement est du XXe siècle?",
+       "options": [
+        "la décolonisation de l’Afrique",
+        "la Révolution française",
+        "le règne de Louis XIV"
+       ],
+       "answer": 0,
+       "explain": "La plupart des pays africains deviennent indépendants vers 1960."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Louis XIV ___ sur la France au XVIIe siècle. (régner, présent)",
+       "answer": "règne",
+       "hint": "Verbe en -er",
+       "exact": true
+      },
+      {
+       "sentence": "Les ouvriers vivent dans la ___. (Elend, m…)",
+       "answer": "misère",
+       "hint": "Féminin",
+       "exact": true
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Mets les événements dans l’ordre",
+       "items": [
+        "le règne de Louis XIV",
+        "la Révolution française",
+        "l’industrialisation",
+        "la Première Guerre mondiale"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Quel contexte explique un roman sur les usines?",
+       "options": [
+        "la Renaissance italienne",
+        "l’industrialisation",
+        "les croisades"
+       ],
+       "answer": 1,
+       "explain": "Les usines se développent au XIXe siècle."
+      },
+      {
+       "question": "Quelle phrase utilise bien le contexte?",
+       "options": [
+        "La censure existait, et la pièce a cinq actes.",
+        "La censure explique pourquoi la critique est cachée.",
+        "La censure est un mot féminin qui finit par un e."
+       ],
+       "answer": 1,
+       "explain": "Elle explique un élément du texte par l’histoire."
+      },
+      {
+       "question": "À quoi répond le surréalisme?",
+       "options": [
+        "à la mort du roi Louis XIV à Versailles",
+        "à la crise après la Première Guerre mondiale",
+        "à l’invention de l’imprimerie"
+       ],
+       "answer": 1,
+       "explain": "Le manifeste de Breton date de 1924."
+      },
+      {
+       "question": "Que veut dire «la bourgeoisie»?",
+       "options": [
+        "der Bauernstand",
+        "die Burgen",
+        "das Bürgertum"
+       ],
+       "answer": 2,
+       "explain": "C’est la classe des gens aisés (wohlhabend) des villes: commerçants, banquiers, avocats."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Les figures de style",
+     "lernziele": [
+      "zweitsprache-25"
+     ],
+     "sources": [
+      {
+       "source": 3,
+       "location": "Wikipedia – Symbolismus (Literatur), CC BY-SA 4.0"
+      },
+      {
+       "source": 4,
+       "location": "Wikipedia – Voltaire, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Tu connais déjà la **comparaison** (avec comme) et la **métaphore** (sans comme). Voici d’autres procédés (Stilmittel).",
+      "**Personnification**: une chose agit comme une personne («Le vent pleure»). **Hyperbole**: une exagération (Übertreibung; «Je meurs de faim»). **Euphémisme**: on dit une chose dure avec douceur («Il nous a quittés»).",
+      "**Anaphore**: le même mot au début de plusieurs phrases. **Antithèse**: deux idées opposées côte à côte (jour et nuit). **Énumération**: une liste. **Question rhétorique**: une question sans vraie réponse.",
+      "Nommer la figure **ne suffit pas**. Dis toujours **l’effet**: «Cette hyperbole montre que …». En poésie, écoute aussi les sons et le rythme: les symbolistes cherchent la **musique** des mots."
+     ],
+     "intro": {
+      "hook": "«Je meurs de faim»: tu utilises déjà des figures de style sans le savoir.",
+      "why": "",
+      "goals": [
+       "Tu reconnais neuf procédés et tu décris leur effet."
+      ]
+     },
+     "keyPoints": [
+      "Nommer, citer, dire l’effet",
+      "Personnification, hyperbole, euphémisme, anaphore",
+      "Antithèse, énumération, question rhétorique"
+     ],
+     "examples": [
+      {
+       "concept": "Nommer et expliquer",
+       "example": "«Paris dort» est une personnification. La ville semble vivante et calme."
+      }
+     ],
+     "story": {
+      "title": "Les figures de style",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Nommer la figure",
+        "narration": [
+         "Texte inventé: «Toujours la pluie. Toujours la même rue. Toujours ton absence.»"
+        ],
+        "challenge": {
+         "prompt": "Quelle figure voit-on ici?",
+         "options": [
+          "un euphémisme",
+          "une anaphore",
+          "une comparaison",
+          "une antithèse"
+         ],
+         "answer": 1,
+         "explain": "Le mot «toujours» revient au début de chaque phrase."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "«Toujours la pluie. Toujours la même rue. Toujours ton absence.» Quel est l’effet de l’anaphore?",
+          "options": [
+           "Elle montre la monotonie et la douleur.",
+           "Elle rend le texte drôle et léger.",
+           "Elle donne une information exacte."
+          ],
+          "answer": 0,
+          "explain": "La répétition fait sentir que rien ne change."
+         }
+        ]
+       },
+       {
+        "heading": "Dire l’effet",
+        "narration": [
+         "Texte inventé: «La montagne nous regardait passer et gardait le silence.»"
+        ],
+        "challenge": {
+         "prompt": "Quelle figure voit-on dans cette phrase?",
+         "options": [
+          "une personnification",
+          "une hyperbole",
+          "une énumération"
+         ],
+         "answer": 0,
+         "explain": "Une montagne ne regarde pas: elle agit ici comme une personne."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "«Je te l’ai dit mille fois!» est une ___. (figure de style)",
+          "answers": [
+           "hyperbole",
+           "exagération"
+          ],
+          "hint": "On dit beaucoup plus que la réalité",
+          "explain": "Mille fois est exagéré: la personne est impatiente.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "le procédé de style",
+       "definition": "das Stilmittel"
+      },
+      {
+       "term": "la personnification",
+       "definition": "die Personifikation"
+      },
+      {
+       "term": "l’hyperbole (f)",
+       "definition": "die Hyperbel, die Übertreibung"
+      },
+      {
+       "term": "l’euphémisme (m)",
+       "definition": "der Euphemismus"
+      },
+      {
+       "term": "l’anaphore (f)",
+       "definition": "die Anapher"
+      },
+      {
+       "term": "l’effet (m)",
+       "definition": "die Wirkung"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Il s’est endormi pour toujours» est un euphémisme.",
+       "isTrue": true,
+       "explain": "On parle de la mort avec douceur."
+      },
+      {
+       "statement": "Une question rhétorique n’attend pas de réponse.",
+       "isTrue": true,
+       "explain": "Elle veut faire réfléchir ou convaincre."
+      },
+      {
+       "statement": "Il suffit de nommer la figure de style.",
+       "isTrue": false,
+       "explain": "Il faut aussi expliquer son effet."
+      },
+      {
+       "statement": "Une antithèse répète le même mot au début des phrases.",
+       "isTrue": false,
+       "explain": "C’est l’anaphore. L’antithèse oppose deux idées."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quelle phrase contient une antithèse?",
+       "options": [
+        "Il rit comme un enfant devant un gâteau.",
+        "Il rit de ses malheurs et pleure de ses joies.",
+        "Il rit, il rit, il rit encore."
+       ],
+       "answer": 1,
+       "explain": "Rire et pleurer, malheurs et joies s’opposent."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Une ___ est une exagération. (Stilmittel, h…)",
+       "answer": "hyperbole",
+       "hint": "Übertreibung",
+       "exact": true
+      },
+      {
+       "sentence": "Une chose agit comme une personne: c’est une ___. (Personifikation)",
+       "answer": "personnification",
+       "hint": "Person",
+       "exact": true
+      },
+      {
+       "sentence": "Deux idées opposées côte à côte forment une ___. (a…)",
+       "answer": "antithèse",
+       "hint": "Anti-",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "«Des cartons, des valises, des lampes, des chats: tout était dans l’escalier.» Quelle figure voit-on?",
+       "options": [
+        "une métaphore",
+        "un euphémisme",
+        "une énumération"
+       ],
+       "answer": 2,
+       "explain": "La liste donne une impression de désordre."
+      },
+      {
+       "question": "«Qui pourrait accepter cela?» Quel est l’effet?",
+       "options": [
+        "L’auteur cherche un nom dans une liste.",
+        "Le lecteur doit écrire une réponse.",
+        "La réponse paraît évidente: personne."
+       ],
+       "answer": 2,
+       "explain": "C’est une question rhétorique."
+      },
+      {
+       "question": "«Ce n’est pas très malin» pour «c’est idiot». Quel est l’effet?",
+       "options": [
+        "La critique devient plus forte.",
+        "La critique devient plus douce.",
+        "La critique disparaît tout à fait."
+       ],
+       "answer": 1,
+       "explain": "On dit moins que ce qu’on pense."
+      },
+      {
+       "question": "Que cherchent les poètes symbolistes dans les mots?",
+       "options": [
+        "la statistique",
+        "la musique",
+        "la publicité"
+       ],
+       "answer": 1,
+       "explain": "Les sons et le rythme suggèrent un sentiment."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Le rythme du récit",
+     "lernziele": [
+      "zweitsprache-25"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Französische Literatur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**L’ordre**: un récit peut revenir en arrière, c’est un **retour en arrière** (Rückblende), ou annoncer la suite, c’est une **anticipation** (Vorausdeutung).",
+      "**La vitesse**: un **résumé** va vite («Dix ans passèrent»). Une **scène** avec dialogue va au rythme de la vie. Une **description** arrête le temps.",
+      "**Les phrases**: des phrases courtes donnent de la tension (Spannung) ou de la froideur. Des phrases longues peuvent montrer une pensée compliquée, une rêverie (Träumerei) ou de l’ennui.",
+      "**Les paroles**: le **discours direct** («Viens!») est vivant. Le **discours indirect** (il lui dit de venir) met une distance."
+     ],
+     "intro": {
+      "hook": "Dix ans en une ligne, dix secondes en trois pages: l’auteur est maître du temps.",
+      "why": "",
+      "goals": [
+       "Tu décris comment un récit joue avec le temps, le point de vue et les phrases."
+      ]
+     },
+     "keyPoints": [
+      "Retour en arrière et anticipation",
+      "Résumé, scène, description",
+      "Phrases courtes: tension. Phrases longues: pensée, rêverie."
+     ],
+     "examples": [
+      {
+       "concept": "Deux vitesses",
+       "example": "«Il vécut vingt ans à Brest. Un soir, il ouvrit la porte, lentement, et vit la lettre.»"
+      }
+     ],
+     "story": {
+      "title": "Le rythme du récit",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Phrases courtes",
+        "narration": [
+         "Texte inventé: «Un bruit. Elle s’arrêta. Rien. Elle avança. La porte était ouverte.»"
+        ],
+        "challenge": {
+         "prompt": "Quel est l’effet de ces phrases?",
+         "options": [
+          "de la tension",
+          "de la joie",
+          "de l’humour"
+         ],
+         "answer": 0,
+         "explain": "Les phrases coupées font sentir la peur et l’attente."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "«Un bruit. Elle s’arrêta. Rien.» Ces phrases sont très ___. (kurz)",
+          "answers": [
+           "courtes",
+           "brèves"
+          ],
+          "hint": "Féminin pluriel",
+          "explain": "Des phrases courtes: le rythme devient rapide et nerveux.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Jouer avec l’ordre",
+        "narration": [
+         "Texte inventé: «Il regarda la mer. Trente ans plus tôt, ici même, son père lui avait appris à nager.»"
+        ],
+        "challenge": {
+         "prompt": "Quel procédé voit-on ici?",
+         "options": [
+          "une anticipation",
+          "une question rhétorique",
+          "un retour en arrière"
+         ],
+         "answer": 2,
+         "explain": "«Trente ans plus tôt» et le plus-que-parfait nous ramènent dans le passé."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Quelle phrase est une anticipation?",
+          "options": [
+           "Il se souvenait encore de leur mariage.",
+           "Il ne savait pas encore qu’il la perdrait.",
+           "Il mangea une pomme et sortit."
+          ],
+          "answer": 1,
+          "explain": "Elle annonce un événement futur."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "le retour en arrière",
+       "definition": "die Rückblende"
+      },
+      {
+       "term": "l’anticipation (f)",
+       "definition": "die Vorausdeutung"
+      },
+      {
+       "term": "la tension",
+       "definition": "die Spannung"
+      },
+      {
+       "term": "le discours direct",
+       "definition": "die direkte Rede"
+      },
+      {
+       "term": "ralentir",
+       "definition": "verlangsamen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Trois années passèrent» est un résumé rapide.",
+       "isTrue": true,
+       "explain": "Beaucoup de temps en peu de mots."
+      },
+      {
+       "statement": "Le discours direct rend une scène vivante.",
+       "isTrue": true,
+       "explain": "On entend les personnages."
+      },
+      {
+       "statement": "Une description accélère l’action.",
+       "isTrue": false,
+       "explain": "Elle ralentit ou arrête l’action."
+      },
+      {
+       "statement": "Un récit suit toujours l’ordre du temps.",
+       "isTrue": false,
+       "explain": "Il peut revenir en arrière ou anticiper."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quel passage va le plus vite?",
+       "options": [
+        "Dix hivers passèrent sans nouvelles.",
+        "«Tu viens?» – «Attends encore un instant.»",
+        "La table était ronde, en bois clair."
+       ],
+       "answer": 0,
+       "explain": "Dix ans tiennent en une seule phrase."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Une longue description ___ le récit. (ralentir, présent)",
+       "answer": "ralentit",
+       "hint": "Comme finir",
+       "exact": true
+      },
+      {
+       "sentence": "La peur monte: la ___ augmente. (Spannung, t…)",
+       "answer": "tension",
+       "hint": "Féminin",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Quel temps du verbe accompagne souvent un retour en arrière?",
+       "options": [
+        "le conditionnel présent",
+        "le plus-que-parfait",
+        "l’impératif"
+       ],
+       "answer": 1,
+       "explain": "Il raconte ce qui s’est passé avant."
+      },
+      {
+       "question": "Que peuvent montrer de très longues phrases?",
+       "options": [
+        "une pensée compliquée",
+        "un danger très soudain",
+        "un ordre bref"
+       ],
+       "answer": 0,
+       "explain": "Le lecteur suit tous les détours de la pensée."
+      },
+      {
+       "question": "«Il lui demanda de partir.» Comment rendre la scène plus vivante?",
+       "options": [
+        "Il lui demanda de bien vouloir partir.",
+        "Il avait demandé son départ.",
+        "Il cria: «Pars!»"
+       ],
+       "answer": 2,
+       "explain": "Le discours direct fait entendre la voix."
+      },
+      {
+       "question": "Un roman commence par la mort du héros, puis raconte sa vie. Que fait l’auteur?",
+       "options": [
+        "Il change l’ordre du temps.",
+        "Il fait une faute de grammaire.",
+        "Il écrit une pièce de théâtre."
+       ],
+       "answer": 0,
+       "explain": "Le récit est un grand retour en arrière."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

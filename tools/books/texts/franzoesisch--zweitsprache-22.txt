@@ -1,0 +1,225 @@
+# Choisir ses œuvres: genres et époques | 📚
+SUM Composer sa liste de lectures et classer une œuvre: auteur, titre, genre et époque. Avec un petit tour des siècles.
+SRC Wikipedia – Französische Literatur | https://de.wikipedia.org/wiki/Französische_Literatur
+SRC Wikipedia – Französische Klassik | https://de.wikipedia.org/wiki/Französische_Klassik
+SRC Wikipedia – Realismus (Literatur) | https://de.wikipedia.org/wiki/Realismus_(Literatur)
+SRC Wikipedia – Naturalismus (Literatur) | https://de.wikipedia.org/wiki/Naturalismus_(Literatur)
+SRC Wikipedia – Surrealismus | https://de.wikipedia.org/wiki/Surrealismus
+SRC Wikipedia – Absurdes Theater | https://de.wikipedia.org/wiki/Absurdes_Theater
+SRC Wikipedia – Molière | https://de.wikipedia.org/wiki/Molière
+LIC CC BY-SA 4.0
+
+== Composer sa liste et reconnaître les genres
+FROM 1
+HOOK Trois livres bien choisis valent mieux que dix livres à moitié lus.
+GOAL Tu connais les règles de la liste et tu classes une œuvre dans un genre.
+T Pour l’examen oral au niveau normal, tu prépares au moins **trois œuvres de trois auteurs différents**. Elles doivent venir d’au moins **deux époques** et de **deux genres**, et avoir ensemble au moins **400 pages**. Vérifie toujours la liste de lecture officielle et valable.
+T **Le récit en prose**: le roman (long), la nouvelle (courte), le conte. **Le théâtre**: la tragédie (fin malheureuse, personnages nobles), la comédie (fait rire), le drame (mélange les deux). **La poésie**: vers (Verse), strophes, rimes.
+T Autres genres: **la fable** (un petit récit avec une morale, souvent avec des animaux), **l’essai** (un texte de réflexion), **l’autobiographie** (l’auteur raconte sa vie), **le roman par lettres** (Briefroman).
+T Pour chaque œuvre, fais une **fiche** (Karteikarte): auteur, titre, année, genre, époque. Choisis des livres qui t’intéressent vraiment: tu devras en parler.
+K 3 œuvres, 3 auteurs, 2 époques, 2 genres, 400 pages
+K Roman, théâtre, poésie: trois grandes familles
+K Une fiche par œuvre
+E Une fiche :: Molière, *Le Misanthrope*, 1666, comédie, classicisme.
+D l’œuvre (f) :: das Werk
+D le genre :: die Gattung
+D le roman :: der Roman
+D la comédie :: die Komödie
+D la tragédie :: die Tragödie
+D l’essai (m) :: der Essay
+D la fiche :: die Karteikarte
+S Vérifier une liste
+N Une élève choisit: 1. un roman de Zola (XIXe siècle), 2. un autre roman de Zola, 3. un roman de Camus (XXe siècle). En tout: 900 pages.
+Q Quel est le problème de cette liste?
++ Deux auteurs et un seul genre
+- Une seule époque
+- Pas assez de pages
+! Il faut trois auteurs différents et au moins deux genres. Ici, il y a seulement des romans.
+P Une liste contient deux romans de Zola et un roman de Camus. Quelle œuvre peut remplacer un roman de Zola?
++ une comédie de Molière
+- un roman court de Zola
+- un autre roman de Camus
+! Il manque un troisième auteur et un deuxième genre.
+S Reconnaître le genre
+N Texte inventé: «Un renard (Fuchs) promit à une oie (Gans) de garder ses petits. Elle le crut. Morale: ne confie pas ta porte à celui qui a faim.»
+Q À quel genre appartient ce texte?
++ à la fable
+- à la tragédie
+- à l’essai
+! Des animaux qui parlent et une morale: c’est une fable.
+G Un texte où l’auteur raconte sa propre vie est une ___. :: autobiographie :: auto- = soi-même ! Auto (soi-même) + bio (vie) + graphie (écrire).
+W La liste doit contenir au moins deux genres. :: Par exemple un roman et une pièce de théâtre.
+W Une nouvelle est plus courte qu’un roman. :: Les deux sont des récits en prose.
+F Trois romans du même auteur suffisent. :: Il faut trois auteurs différents.
+F Une tragédie finit en général par une fête. :: Elle finit mal pour les héros.
+C Une pièce de théâtre qui fait rire est une ___. (Komödie) :: comédie :: Féminin
+C Un récit court en prose s’appelle une ___. (Novelle) :: nouvelle :: Aussi die Neuigkeit
+Z Combien de pages faut-il au moins lire en tout, au niveau normal?
++ 400
+- 100
+- 1000
+! Au moins 400 pages, réparties sur trois œuvres ou plus.
+X Quel trio respecte les règles des genres et des auteurs?
++ Molière (théâtre), Zola (roman), Camus (roman)
+- Zola (roman), Zola (roman), Camus (roman)
+- Hugo (roman), Balzac (roman), Flaubert (roman)
+! Trois auteurs et deux genres: roman et théâtre.
+X Qu’est-ce qu’un roman par lettres?
++ un récit fait de lettres
+- un roman très court
+- un livre pour apprendre à écrire
+! L’histoire est racontée par les lettres des personnages.
+X Quels éléments trouve-t-on dans un poème classique?
++ des vers et des rimes
+- des actes et des scènes
+- des chapitres et un narrateur
+! Actes et scènes: théâtre. Chapitres: roman.
+X Quel genre présente surtout une réflexion personnelle?
++ l’essai
+- le conte
+- la comédie
+! Montaigne a donné son nom au genre avec ses *Essais*.
+
+== Du Moyen Âge aux Lumières
+FROM 1 2 7
+HOOK Des chevaliers, des savants, un roi-soleil et des philosophes: sept siècles en quatre étapes.
+GOAL Tu places les grands auteurs avant 1800 dans leur époque.
+T **Moyen Âge** (Mittelalter): on chante les exploits des chevaliers (Ritter), par exemple dans *La Chanson de Roland* (vers 1100). Chrétien de Troyes écrit des romans sur la cour du roi Arthur.
+T **Renaissance** (XVIe siècle): on redécouvre l’Antiquité et l’être humain. Rabelais écrit *Gargantua*, Montaigne ses *Essais*, et les poètes de la **Pléiade** (Ronsard, Du Bellay) défendent la langue française.
+T **Classicisme** (XVIIe siècle): sous Louis XIV, on aime l’ordre, la raison et les règles. Théâtre: **Corneille**, **Racine** (*Phèdre*) et **Molière** (*Tartuffe*, *Le Malade imaginaire*). La Fontaine écrit ses *Fables*. L’Académie française existe depuis 1635.
+T **Lumières** (XVIIIe siècle): on critique le pouvoir et les préjugés. **Montesquieu** (*Lettres persanes*), **Voltaire** (*Candide*), **Rousseau**, **Diderot** (l’*Encyclopédie*), **Beaumarchais** au théâtre.
+K Moyen Âge: chevaliers. Renaissance: l’être humain.
+K XVIIe: ordre et règles. XVIIIe: raison et critique.
+K XVIIe siècle = les années 1601 à 1700
+E Siècle et années :: Molière meurt en 1673: c’est le XVIIe siècle. Candide paraît en 1759: c’est le XVIIIe.
+D le siècle :: das Jahrhundert
+D le Moyen Âge :: das Mittelalter
+D le classicisme :: die Klassik (17. Jahrhundert)
+D la règle :: die Regel
+D le chevalier :: der Ritter
+D redécouvrir :: wiederentdecken
+S Placer une œuvre
+N Fiche: «Les *Lettres persanes*, 1721. Deux Persans visitent Paris et s’étonnent des habitudes françaises. Le livre critique la société.»
+Q À quelle époque appartient cette œuvre?
++ aux Lumières
+- au classicisme
+- à la Renaissance
+- au Moyen Âge
+! 1721 est au XVIIIe siècle, et la critique de la société est typique des Lumières.
+G Molière meurt en 1673, donc au ___ siècle. (en lettres) :: dix-septième | 17e | XVIIe | 17ème :: 1601 à 1700 ! On ajoute un: 16 + 1 = 17.
+S Une idée par époque
+N Au XVIIe siècle, une tragédie doit se passer en un seul lieu et en un seul jour. Ce sont les **règles** du théâtre classique.
+Q Quel mot résume le mieux le classicisme?
++ l’ordre
+- la révolte
+- le hasard
+! On respecte des règles et on cherche l’équilibre.
+P Qui a écrit les *Essais*?
++ Montaigne
+- Molière
+- Montesquieu
+! Montaigne écrit ses *Essais* à la fin du XVIe siècle.
+W Molière et Racine appartiennent au XVIIe siècle. :: Ils écrivent sous Louis XIV.
+W Voltaire est un auteur des Lumières. :: *Candide* paraît au XVIIIe siècle.
+F *La Chanson de Roland* est un texte de la Renaissance. :: C’est un texte du Moyen Âge.
+F L’année 1789 est au XVIIe siècle. :: 1789 est au XVIIIe siècle.
+C Racine a écrit des ___ comme *Phèdre*. (Tragödie, pluriel) :: tragédies :: Fin malheureuse, pluriel
+C La Fontaine est connu pour ses ___ avec des animaux. (Fabeln) :: fables :: Pluriel
+O Mets les époques dans l’ordre :: le Moyen Âge :: la Renaissance :: le classicisme :: les Lumières
+Z Quel auteur écrit des comédies sous Louis XIV?
++ Molière
+- Voltaire
+- Rabelais
+! Molière meurt en 1673, pendant le règne de Louis XIV.
+X Quel projet est lié à Diderot?
++ l’Encyclopédie
+- l’Académie française
+- la Chanson de Roland
+! L’*Encyclopédie* réunit le savoir du XVIIIe siècle.
+X Que veut la Renaissance?
++ redécouvrir l’Antiquité
+- oublier les Grecs et les Romains
+- interdire le théâtre
+! Renaissance veut dire «nouvelle naissance».
+X Une œuvre de 1580 appartient …
++ au XVIe siècle
+- au XVe siècle
+- au XVIIe siècle
+! 1501 à 1600: le XVIe siècle.
+X Quelle question est typique des Lumières?
++ Ce pouvoir est-il juste?
+- Comment servir mon seigneur?
+- Comment respecter les règles du vers?
+! Les philosophes critiquent le pouvoir au nom de la raison.
+
+== Du romantisme à aujourd’hui
+FROM 1 3 4 5 6
+HOOK Après 1800, chaque génération veut écrire autrement que la précédente.
+GOAL Tu places les auteurs des XIXe, XXe et XXIe siècles dans leur mouvement.
+T **Première moitié du XIXe siècle**: le **romantisme** (Victor Hugo, Chateaubriand, Lamartine). Le moi, les sentiments et la nature sont au centre.
+T **À partir de 1830 environ**: le **réalisme** (Stendhal, **Balzac**, **Flaubert**) veut montrer la société comme elle est. Vers 1880, le **naturalisme** (**Zola**, Maupassant) va plus loin: le roman observe l’homme presque comme un scientifique. En poésie: **Baudelaire**, Verlaine, Rimbaud, Mallarmé et le **symbolisme**.
+T **Première moitié du XXe siècle**: Proust et Gide; le **surréalisme** (André Breton, manifeste de 1924) explore le rêve. Puis l’**existentialisme** (**Sartre**, Simone de Beauvoir) et, proche de lui, **Camus**.
+T **À partir de 1950**: le **théâtre de l’absurde** (**Beckett**, **Ionesco**) et le **nouveau roman** (Sarraute, Robbe-Grillet). Aujourd’hui: **Annie Ernaux**, Patrick Modiano, Marie NDiaye, Leïla Slimani.
+K Romantisme: moi et sentiments. Réalisme: la société.
+K Naturalisme: observer comme un scientifique
+K XXe: rêve, liberté, absurde, nouvelles formes
+E Trois manières de décrire la pluie :: Romantique: elle pleure avec moi. Réaliste: elle salit les rues. Surréaliste: elle parle dans un rêve.
+D le mouvement littéraire :: die literarische Strömung
+D le romantisme :: die Romantik
+D le réalisme :: der Realismus
+D le rêve :: der Traum
+D la société :: die Gesellschaft
+D contemporain, contemporaine :: zeitgenössisch
+S Quel mouvement?
+N Fiche: «*Germinal*, 1885. Zola décrit la vie dure des mineurs (Bergleute), leur travail et leur grève (Streik). Il a visité une mine avant d’écrire.»
+Q À quel mouvement appartient ce roman?
++ au naturalisme
+- au romantisme
+- au surréalisme
+- au classicisme
+! Zola observe un milieu social avec précision, comme un enquêteur.
+P Quel mot-clé va avec le surréalisme?
++ le rêve
+- la raison
+- la statistique
+! Les surréalistes explorent le rêve et l’inconscient (das Unbewusste).
+S Placer un auteur
+N *En attendant Godot*: deux hommes attendent quelqu’un qui ne vient pas. Presque rien ne se passe.
+Q À quel mouvement appartient cette pièce de Beckett?
++ au théâtre de l’absurde
+- à la tragédie classique
+- au drame romantique
+! L’attente sans fin et sans raison montre l’absurde.
+G L’auteur de *Madame Bovary* est Gustave ___. :: Flaubert :: Réalisme ! Flaubert est un grand auteur réaliste.
+W Le romantisme met les sentiments au centre. :: Le moi et la nature sont des thèmes importants.
+W Simone de Beauvoir est liée à l’existentialisme. :: Comme Jean-Paul Sartre.
+F Balzac est un auteur du XXe siècle. :: Il écrit dans la première moitié du XIXe siècle.
+F Le nouveau roman est un mouvement du Moyen Âge. :: Il apparaît dans les années 1950.
+C André Breton publie en 1924 le manifeste du ___. (s…) :: surréalisme :: Mouvement du rêve
+C Balzac veut montrer la ___ comme elle est. (Gesellschaft) :: société :: Gesellschaft
+O Mets les mouvements dans l’ordre :: le romantisme :: le naturalisme :: le surréalisme :: le nouveau roman
+Z Quel auteur est naturaliste?
++ Zola
+- Hugo
+- Sartre
+! Hugo est romantique, Sartre existentialiste.
+X Quelle autrice est contemporaine?
++ Annie Ernaux
+- Madame de Staël
+- Madame de La Fayette
+! Annie Ernaux écrit aux XXe et XXIe siècles.
+X Quel est le but du réalisme?
++ montrer la société telle qu’elle est
+- raconter seulement des rêves
+- faire parler des animaux
+! Le romancier observe les gens, l’argent, les métiers.
+X Quel poète est lié au symbolisme?
++ Verlaine
+- Ronsard
+- La Fontaine
+! Ronsard appartient à la Renaissance, La Fontaine au XVIIe siècle.
+X Tu as déjà deux romans du XIXe siècle. Quelle œuvre complète le mieux ta liste?
++ une pièce de Ionesco
+- un roman de Flaubert
+- un roman de Stendhal
+! Elle apporte un autre genre et une autre époque.

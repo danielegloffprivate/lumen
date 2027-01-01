@@ -1,1 +1,753 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Extrait, œuvre et mouvement littéraire","emoji":"📚","summary":"Situer un extrait dans l'œuvre entière et dans un mouvement littéraire pendant l'oral.","sources":[{"kind":"url","name":"Mouvement littéraire — Wikipédia","url":"https://fr.wikipedia.org/wiki/Mouvement_littéraire"},{"kind":"url","name":"Réussir l'explication linéaire de texte à l'oral — Kartable","url":"https://kartable.fr/ressources/francais/methodologie/reussir-lexplication-lineaire-de-texte-a-loral/64358"},{"kind":"url","name":"Liste des mouvements littéraires — Wikipédia","url":"https://fr.wikipedia.org/wiki/Liste_des_mouvements_littéraires"}]},"groups":[{"title":"Relier l'extrait au tout","blocks":[{"title":"De l'extrait à l'œuvre et au mouvement","emoji":"🧭","lernziele":["zweitsprache-27"],"sources":[{"source":1,"location":"Définition, Caractéristiques, Manifestes, Succession"},{"source":2,"location":"Introduction, Conclusion"},{"source":3,"location":"Liste par siècle"}],"overview":["À l'oral, tu reçois un **extrait** d'une vingtaine de lignes. Le jury veut voir que tu connais aussi l'œuvre, l'auteur, le siècle et le genre. Un extrait seul est comme une pièce de puzzle. Ta tâche : montrer où elle se place dans l'image entière.","L'introduction se fait en quatre temps. D'abord, tu présentes l'auteur et l'œuvre dans leur **contexte historique**. Ensuite, tu indiques la **situation de l'extrait** dans l'œuvre et tu le résumes vite. Puis tu annonces les mouvements du texte. Enfin, tu poses une problématique.","Un **mouvement littéraire** réunit des auteurs et des œuvres qui partagent des traits communs. Il a parfois un manifeste et peut alors s'appeler une « école ». Un **courant** n'a pas d'école organisée, mais garde une unité esthétique et idéologique.","Les mouvements se suivent dans l'histoire. Chacun se définit souvent **en rupture** avec le précédent. Exemple : le romantisme s'oppose au classicisme du XVIIe siècle. Un mouvement dépend aussi de son contexte historique, social, philosophique et culturel.","En conclusion, tu réponds à la problématique. Puis tu fais une **ouverture** vers un autre texte lié à l'extrait. C'est un deuxième moment pour relier ton passage à un ensemble plus large."],"intro":{"hook":"Imagine qu'on te montre une seule scène d'un film. Pour l'expliquer, tu dois dire de quel film elle vient, à quel moment elle arrive et de quel genre de cinéma il s'agit.","why":"À l'oral, le jury évalue aussi ta connaissance de l'œuvre, de l'auteur, du siècle et du genre. Relier l'extrait au tout prouve que tu comprends vraiment le texte.","goals":["Tu peux situer un extrait dans l'œuvre dont il vient.","Tu peux définir un mouvement littéraire et le distinguer d'un courant.","Tu peux placer les grands mouvements dans le bon siècle."]},"keyPoints":["L'introduction suit quatre temps : œuvre et contexte, situation de l'extrait, mouvements du texte, problématique.","Situer l'extrait, c'est dire où il se trouve dans l'œuvre et le résumer rapidement.","Un mouvement littéraire regroupe des auteurs aux traits communs, parfois autour d'un manifeste.","Un courant a une unité esthétique et idéologique, mais pas d'école structurée.","Chaque mouvement se définit souvent en rupture avec le précédent, comme le romantisme face au classicisme.","La conclusion répond à la problématique, puis ouvre sur un autre texte lié à l'extrait."],"examples":[{"concept":"Mouvement en rupture","example":"Le romantisme s'oppose au classicisme, apparu au XVIIe siècle. Si ton extrait est romantique, tu peux dire contre quoi il réagit."},{"concept":"Manifeste","example":"Le « Manifeste du symbolisme » de Jean Moréas paraît le 18 septembre 1886 dans le supplément littéraire du Figaro."},{"concept":"Groupe d'écrivains","example":"Le cercle de Médan se réunit autour d'Émile Zola. Ses membres parlent d'art et se lisent leurs récits entre eux."},{"concept":"Mouvement et siècle","example":"L'humanisme appartient au XVIe siècle, le classicisme au XVIIe, les Lumières au XVIIIe, le romantisme et le symbolisme au XIXe."}],"story":{"title":"Vingt minutes devant le jury","setting":"Tu passes l'oral de français. L'examinateur te tend un extrait que tu as étudié pendant l'année.","ending":"Tu as relié ton extrait à l'œuvre, au siècle et au mouvement. Le jury voit que tu comprends l'ensemble, pas seulement vingt lignes.","scenes":[{"heading":"Le premier mot","narration":["Tu as l'extrait sous les yeux. Tu dois commencer ton introduction. Plusieurs idées se bousculent.","Tu connais le plan. L'introduction d'une explication a quatre temps : 1. l'auteur et l'œuvre dans leur contexte, 2. la situation de l'extrait, 3. les mouvements du texte, c'est-à-dire ses parties, 4. la **problématique**, la question qui guide ton analyse."],"challenge":{"prompt":"Par quoi commences-tu ton introduction ?","options":["Par les figures de style du premier vers du texte","Par l'auteur et l'œuvre dans leur contexte historique","Par l'ouverture vers un autre texte célèbre du même auteur"],"answer":1,"explain":"Le premier temps de l'introduction replace l'auteur et l'œuvre dans leur contexte historique."},"practice":[{"type":"gap","prompt":"La question qui guide toute ton analyse et ferme ton introduction s'appelle la ___.","answers":["problématique"],"hint":"Le mot vient de « problème ».","explain":"L'introduction suit cet ordre : auteur et œuvre, situation de l'extrait, mouvements du texte, problématique."},{"type":"choice","prompt":"Tu dis : « Nous verrons d'abord la dispute, puis la réconciliation. » À quel temps de l'introduction es-tu ?","options":["Au premier : l'auteur et l'œuvre","Au deuxième : la situation de l'extrait","Au troisième : les mouvements du texte","Au quatrième : la problématique"],"answer":2,"explain":"Les mouvements sont les parties du texte. La problématique vient ensuite, sous forme de question."}]},{"heading":"La pièce du puzzle","narration":["Tu as présenté l'auteur et l'œuvre. Maintenant, il faut parler du passage lui-même.","Situer, c'est dire où le passage se trouve et ce qui se passe : « Cette scène arrive juste après le bal ; l'héroïne découvre la lettre. » Dire que le style est beau ou que l'auteur est célèbre ne situe rien."],"challenge":{"prompt":"Que fais-tu à cette étape ?","options":["Tu situes l'extrait dans l'œuvre et tu le résumes vite","Tu racontes en détail toute la vie de l'auteur choisi","Tu donnes tout de suite ta conclusion sur le texte entier"],"answer":0,"explain":"Le deuxième temps présente l'extrait : sa situation dans l'œuvre et un résumé rapide."},"practice":[{"type":"choice","prompt":"Quelle phrase situe un extrait de théâtre ?","options":["« Nous sommes à l'acte II : le père vient de refuser le mariage. »","« Cette pièce est très belle et bien écrite. »","« L'auteur a reçu beaucoup de prix. »"],"answer":0,"explain":"Tu dis où se trouve le passage et ce qui se passe. Une louange ne situe rien."},{"type":"gap","prompt":"Dans l'introduction, tu dis où l'extrait se trouve dans l'œuvre et ce qui vient de se passer. En un mot : tu ___ l'extrait.","answers":["situes"],"hint":"Le verbe est de la famille de « situation ».","explain":"Situer, c'est donner la place du passage et un résumé rapide."}]},{"heading":"Le bon mot","narration":["Ton auteur fait partie d'un groupe qui a publié un manifeste. Tu veux nommer ce groupe correctement.","Un **mouvement littéraire** réunit des auteurs et des œuvres aux traits communs. En école, ils partagent aussi une doctrine, des idées sur l'art. Au **cercle de Médan**, par exemple, des écrivains se réunissent autour d'Émile Zola et se lisent leurs récits.","Un **courant** garde une unité esthétique et idéologique, mais il n'a pas d'école structurée."],"challenge":{"prompt":"Quel mot convient pour un mouvement organisé avec un manifeste ?","options":["Un courant","Un genre","Une école"],"answer":2,"explain":"Un mouvement avec un manifeste peut être qualifié d'« école ». Un courant, lui, n'a pas d'école structurée."},"practice":[{"type":"gap","prompt":"Des œuvres ont une même esthétique, mais les auteurs n'ont pas d'école structurée. On parle alors d'un ___.","answers":["courant","courant littéraire"],"hint":"Le mot désigne aussi l'eau qui coule ou l'électricité.","explain":"Un courant garde une unité d'idées. Une école est organisée et partage une doctrine."},{"type":"choice","prompt":"Quel fait montre le mieux qu'un groupe d'écrivains forme une école ?","options":["Ils sont nés la même année.","Ils publient ensemble un texte qui fixe leurs principes.","Ils écrivent tous des romans."],"answer":1,"explain":"Un programme commun ou un manifeste montre une doctrine partagée. L'âge ou le genre ne suffit pas."}]},{"heading":"La frise du jury","narration":["L'examinateur te montre une frise vide. Tu la remplis. XVIe siècle : l'**humanisme** et la Pléiade. XVIIe : le classicisme. XVIIIe : les **Lumières**. XIXe : romantisme, réalisme, naturalisme, puis **symbolisme**. XXe : le **surréalisme**.","« Et pourquoi ces changements ? » Tu réponds : un mouvement ne naît pas du seul goût d'un auteur. Il naît d'un contexte historique, social, philosophique et culturel."],"challenge":{"prompt":"Ton extrait date de 1530, à la Renaissance. À quel mouvement penses-tu d'abord ?","options":["Au classicisme","À l'humanisme","Au symbolisme"],"answer":1,"explain":"1530, c'est le XVIe siècle, l'époque de l'humanisme.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"choice","prompt":"Quel couple « extrait – mouvement » est possible ?","options":["Extrait de 1670 – romantisme","Extrait de 1760 – surréalisme","Extrait de 1880 – naturalisme"],"answer":2,"explain":"Le naturalisme est du XIXe siècle. 1670 correspond au classicisme et 1760 aux Lumières."},{"type":"gap","prompt":"Au XXe siècle, la frise littéraire montre un mouvement lancé par Breton : le ___.","answers":["surréalisme"],"hint":"Le rêve y compte plus que la raison.","explain":"Le surréalisme est du XXe siècle. Le symbolisme ferme le XIXe siècle."}]},{"heading":"Le premier manifeste","narration":["L'examinateur insiste : « Quel est le **premier manifeste** ? » Tu nuances. En 1549 déjà, Du Bellay défend la langue française dans *La Défense et illustration de la langue française*. C'est peut-être l'un des premiers manifestes.","Mais le premier à porter ce mot **dans son titre** est plus récent. C'est le *Manifeste du symbolisme* de Jean Moréas, publié en 1886 dans Le Figaro. À cause de son titre, on le cite souvent comme le premier."],"challenge":{"prompt":"Pourquoi peut-on hésiter entre ces deux textes ?","options":["L'un est plus ancien, l'autre porte le mot « manifeste »","L'un est français, l'autre est anglais","L'un est un roman, l'autre est une pièce"],"answer":0,"explain":"Du Bellay joue déjà ce rôle en 1549, mais le mot figure dans le titre de Moréas en 1886.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"number","prompt":"En quelle année Du Bellay publie-t-il *La Défense et illustration de la langue française* ?","kind":"number","exprs":["1549"],"vars":[],"explain":"1549 : le texte joue déjà le rôle d'un manifeste. Le mot apparaît dans un titre avec Moréas, en 1886."},{"type":"choice","prompt":"Un camarade dit : « Avant 1886, aucun texte n'a annoncé un programme littéraire. » Que réponds-tu ?","options":["C'est vrai, car le mot « manifeste » n'existait pas.","C'est faux : Du Bellay défend déjà ses idées en 1549.","C'est faux : Breton publie son manifeste avant Moréas."],"answer":1,"explain":"Un texte peut jouer le rôle d'un manifeste sans porter ce nom. Breton vient plus tard, en 1924."}]},{"heading":"D'autres programmes","narration":["D'autres textes jouent le même rôle. En 1674, Boileau fixe les règles du **classicisme** dans *L'Art poétique*. En 1827, Hugo les attaque dans la *Préface de Cromwell* : c'est le programme du **romantisme**.","Zola explique sa méthode dans *Le Roman expérimental*, en 1880. Breton publie le *Manifeste du surréalisme* en 1924. En 1963, Robbe-Grillet défend ses idées dans *Pour un nouveau roman*."],"challenge":{"prompt":"Tu présentes un roman des années 1960 sans intrigue classique. Quel texte cites-tu ?","options":["*Le Roman expérimental*","*Préface de Cromwell*","*Pour un nouveau roman*"],"answer":2,"explain":"Robbe-Grillet publie ce texte en 1963. Zola écrit en 1880 et Hugo en 1827, bien avant."},"practice":[{"type":"gap","prompt":"En 1674, *L'Art poétique* fixe les règles du classicisme. Son auteur est ___.","answers":["Boileau","Nicolas Boileau"],"hint":"Son nom contient « eau ».","explain":"Boileau fixe les règles. Hugo les attaque en 1827 dans la *Préface de Cromwell*."},{"type":"choice","prompt":"Quel texte explique la méthode du naturalisme ?","options":["*Le Roman expérimental* de Zola","*Pour un nouveau roman* de Robbe-Grillet","La *Préface de Cromwell* de Hugo"],"answer":0,"explain":"Zola publie *Le Roman expérimental* en 1880. Hugo défend le romantisme, Robbe-Grillet le nouveau roman."}]},{"heading":"Des textes et des actions","narration":["Tu ajoutes des événements. Dans les années 1660, Molière joue pour Louis XIV. En 1751 paraît le premier tome de l'*Encyclopédie*. En 1830, *Hernani* de Hugo provoque une **bataille** dans la salle.","En 1880, le cercle de Médan publie un **recueil commun**, *Les Soirées de Médan*. Un groupe se montre donc par ses textes, mais aussi par ses actions."],"challenge":{"prompt":"Pourquoi le public se dispute-t-il en 1830 devant *Hernani* ?","options":["La pièce se moque de Zola","La pièce défend Boileau","La pièce brise les règles classiques"],"answer":2,"explain":"Trois ans après la *Préface de Cromwell*, Hugo applique son programme romantique sur scène.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[]},{"heading":"Contre qui ?","narration":["Ton extrait vient d'une œuvre romantique. Tu veux montrer ce que ce mouvement refuse.","Le nom « classicisme » est plus tardif que le courant : il n'apparaît qu'en 1820.","Dire « c'est romantique » ne suffit pas. Tu montres les traits dans le texte : le « moi », les **émotions**, la nature. Puis tu montres ce que l'auteur refuse : les **règles strictes** du classicisme."],"challenge":{"prompt":"À quel mouvement le romantisme s'oppose-t-il selon ta source ?","options":["Au symbolisme","Au classicisme","Au surréalisme"],"answer":1,"explain":"Le romantisme s'oppose au classicisme, apparu au XVIIe siècle."},"practice":[{"type":"choice","prompt":"Tu veux prouver qu'un extrait est romantique. Quelle phrase est la plus solide ?","options":["« L'auteur est né au XIXe siècle, donc il est romantique. »","« Le texte parle d'amour, donc il est romantique. »","« Le “je” confie sa peine à la forêt, loin de la mesure classique. »"],"answer":2,"explain":"Tu montres des traits (le « moi », l'émotion, la nature) et ce que l'auteur refuse."},{"type":"gap","prompt":"Le romantisme refuse les ___ strictes du classicisme, par exemple au théâtre.","answers":["règles","normes","lois"],"hint":"Un jeu en a aussi.","explain":"Pour situer un mouvement, dis aussi contre quoi il se définit."}]},{"heading":"La dernière minute","narration":["Tu as répondu à ta problématique. Il te reste une minute pour conclure. Il manque encore un dernier geste vers un autre texte. Cette dernière étape de la conclusion s'appelle l'**ouverture**."],"challenge":{"prompt":"Comment termines-tu ?","options":["Tu relis l'extrait à voix haute","Tu annonces les mouvements du texte","Tu ouvres sur un autre texte lié à l'extrait"],"answer":2,"explain":"La conclusion répond à la problématique, puis ouvre sur un autre texte en lien avec l'extrait."},"practice":[{"type":"choice","prompt":"Tu as analysé une lettre d'amour de roman. Quelle phrase est une bonne ouverture ?","options":["« Voilà, j'ai fini mon explication. »","« Cette lettre rappelle les aveux des *Liaisons dangereuses*. »","« Je répète que l'extrait compte trois parties. »"],"answer":1,"explain":"L'ouverture mène vers un autre texte qui a un lien avec l'extrait."},{"type":"gap","prompt":"La conclusion a deux temps : d'abord, tu réponds à la ___ de l'introduction, puis tu fais une ouverture.","answers":["problématique","question"],"hint":"Elle a guidé toute ton analyse.","explain":"Sans réponse à cette question, ton analyse reste sans résultat."}]}]},"terms":[{"term":"Mouvement littéraire","definition":"Ensemble d'auteurs et d'œuvres qui partagent des caractéristiques communes."},{"term":"École","definition":"Mouvement organisé, souvent avec une doctrine commune et parfois un manifeste."},{"term":"Courant littéraire","definition":"Groupe sans école structurée, mais avec une unité esthétique et idéologique."},{"term":"Manifeste","definition":"Texte qui présente le programme d'un mouvement, comme celui du symbolisme en 1886."},{"term":"Situation de l'extrait","definition":"La place du passage dans l'œuvre, présentée avec un résumé rapide."},{"term":"Problématique","definition":"Question ou projet de lecture qui guide toute l'explication."},{"term":"Ouverture","definition":"Fin de la conclusion qui relie l'extrait à un autre texte."}],"facts":[{"statement":"Le jury évalue aussi la connaissance de l'œuvre, de l'auteur, du siècle et du genre.","isTrue":true,"explain":"La compréhension du passage seul ne suffit pas."},{"statement":"Un courant littéraire a toujours une école structurée et un manifeste.","isTrue":false,"explain":"Un courant se distingue justement par l'absence d'école structurée."},{"statement":"Le romantisme se définit en partie contre le classicisme.","isTrue":true,"explain":"La source donne cet exemple de rupture entre mouvements."},{"statement":"Le Manifeste du symbolisme de Jean Moréas paraît en 1886 dans le Figaro.","isTrue":true,"explain":"Il paraît le 18 septembre 1886 dans le supplément littéraire du Figaro."},{"statement":"Le cercle de Médan s'est réuni autour de Victor Hugo.","isTrue":false,"explain":"Le cercle de Médan se réunissait autour d'Émile Zola."},{"statement":"Les Lumières sont un mouvement du XVIIe siècle.","isTrue":false,"explain":"Les Lumières appartiennent au XVIIIe siècle."},{"statement":"Le mot « classicisme » existait déjà au XVIIe siècle.","isTrue":false,"explain":"Le nom n'apparaît qu'en 1820, bien après le courant lui-même."},{"statement":"La Défense et illustration de la langue française de Du Bellay date de 1549.","isTrue":true,"explain":"Elle pourrait être l'un des premiers manifestes."}],"quiz":[{"question":"Combien de temps compte l'introduction de l'explication linéaire ?","options":["Deux","Trois","Quatre","Six"],"answer":2,"explain":"Œuvre et contexte, situation de l'extrait, mouvements du texte, problématique."},{"question":"Que signifie « situer l'extrait » ?","options":["Donner le nombre de lignes et de paragraphes","Dire où il se trouve dans l'œuvre et le résumer","Citer et expliquer toutes les figures de style du passage","Raconter la fin du livre en détail"],"answer":1,"explain":"Situer, c'est indiquer la place du passage dans l'œuvre et le résumer vite."},{"question":"Qu'est-ce qui distingue un courant d'un mouvement organisé en école ?","options":["Le courant n'a pas d'école structurée","Le courant n'a aucune unité","Le courant est toujours plus ancien","Le courant n'existe qu'en poésie"],"answer":0,"explain":"Le courant garde une unité esthétique et idéologique, sans école structurée."},{"question":"À quel siècle appartient l'humanisme ?","options":["XVIIIe siècle","XIXe siècle","XVIIe siècle","XVIe siècle"],"answer":3,"explain":"L'humanisme apparaît au XVIe siècle, à la Renaissance."},{"question":"Quel texte est souvent vu comme le premier manifeste, à cause de son titre ?","options":["La Défense et illustration de la langue française","Le Manifeste du symbolisme de Moréas","Le Serment des Horaces","Un récit du cercle de Médan"],"answer":1,"explain":"Le « Manifeste du symbolisme » (1886) est souvent considéré comme le premier en raison de son titre."},{"question":"Que fais-tu après avoir répondu à la problématique en conclusion ?","options":["Tu fais une ouverture vers un autre texte","Tu relis le texte","Tu poses une nouvelle problématique","Tu présentes l'auteur"],"answer":0,"explain":"La conclusion se termine par une ouverture vers un autre texte lié à l'extrait."}],"cloze":[{"sentence":"Un mouvement littéraire avec un manifeste peut être appelé une ___.","answer":"école","hint":"Comme un lieu où l'on apprend"},{"sentence":"Le romantisme s'oppose au ___ du XVIIe siècle.","answer":"classicisme","hint":"Mouvement du XVIIe siècle"},{"sentence":"Le Manifeste du symbolisme a été publié en ___.","answer":"1886","hint":"Fin du XIXe siècle"},{"sentence":"Le cercle de Médan se réunissait autour d'Émile ___.","answer":"Zola","hint":"Nom de famille en quatre lettres"},{"sentence":"La conclusion se termine par une ___ vers un autre texte.","answer":"ouverture","hint":"Le contraire de fermeture"}],"sequences":[{"prompt":"Remets les quatre temps de l'introduction dans l'ordre.","items":["Présenter l'auteur et l'œuvre dans leur contexte","Situer l'extrait dans l'œuvre et le résumer","Annoncer les mouvements du texte","Formuler la problématique"]}],"exam":[{"question":"Ton extrait vient du milieu d'un roman. Quelle phrase situe le mieux le passage ?","options":["« Ce passage contient beaucoup d'adjectifs et de métaphores. »","« L'auteur de ce roman est très connu en France. »","« Ce passage suit une scène clé et montre la réaction du héros. »","« Ce passage est sans doute le plus beau et le plus émouvant du roman. »"],"answer":2,"explain":"Situer l'extrait, c'est donner sa place dans l'œuvre et résumer vite ce qui s'y passe."},{"question":"Ton extrait est romantique. Comment le relier au mouvement de façon utile ?","options":["Dire seulement « c'est du romantisme » et passer à l'analyse","Montrer ce qu'il a de romantique et son refus du classicisme","Réciter la liste des mouvements dans l'ordre chronologique","Raconter la vie de l'auteur sans revenir au texte"],"answer":1,"explain":"Un mouvement se définit par des traits communs et souvent par une rupture avec le précédent. Le relier, c'est le montrer dans le texte."},{"question":"Un camarade dit : « Le symbolisme est un mouvement du XVIIe siècle. » Que corriges-tu ?","options":["Rien, c'est exact, c'est l'époque du classicisme","Il est du XVIIIe siècle, comme les Lumières","Il est du XXe siècle, comme le surréalisme","Il est du XIXe siècle, avec un manifeste en 1886"],"answer":3,"explain":"Le symbolisme est un mouvement du XIXe siècle. Le manifeste de Moréas date de 1886."},{"question":"Pourquoi le contexte historique compte-t-il pour relier un extrait à son mouvement ?","options":["Un mouvement naît d'un contexte historique, social et culturel","Le contexte peut remplacer l'analyse détaillée du texte","Les mouvements suivent surtout le goût personnel de chaque auteur","Le jury veut surtout entendre des dates précises"],"answer":0,"explain":"La source souligne le lien entre mouvements et contexte de leur époque."},{"question":"Ton auteur a fréquenté un groupe d'écrivains qui se lisaient leurs récits et partageaient une même doctrine. Comment le présentes-tu ?","options":["Comme un auteur isolé, sans lien avec les autres","Comme le fondateur d'un tout nouveau genre littéraire","Comme membre d'une école, avec une doctrine commune","Comme un simple ami des autres écrivains"],"answer":2,"explain":"Un mouvement s'organise souvent en école, avec une doctrine et une poétique communes, comme le cercle de Médan autour de Zola."},{"question":"Ton extrait date du XVIIIe siècle. Quel mouvement de ce siècle cites-tu d'abord comme piste ?","options":["Le surréalisme","Les Lumières","Le symbolisme","La Pléiade"],"answer":1,"explain":"Les Lumières sont le mouvement du XVIIIe siècle parmi ces choix. Les autres appartiennent au XVIe, XIXe ou XXe siècle."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Relier l’extrait, l’œuvre et le mouvement",
+  "emoji": "🔗",
+  "summary": "Placer un passage dans l’œuvre entière et montrer les traits d’un mouvement littéraire.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Realismus (Literatur)",
+    "url": "https://de.wikipedia.org/wiki/Realismus_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Naturalismus (Literatur)",
+    "url": "https://de.wikipedia.org/wiki/Naturalismus_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Symbolismus (Literatur)",
+    "url": "https://de.wikipedia.org/wiki/Symbolismus_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Surrealismus",
+    "url": "https://de.wikipedia.org/wiki/Surrealismus"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Existentialismus",
+    "url": "https://de.wikipedia.org/wiki/Existentialismus"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Absurdes Theater",
+    "url": "https://de.wikipedia.org/wiki/Absurdes_Theater"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Nouveau roman",
+    "url": "https://de.wikipedia.org/wiki/Nouveau_roman"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Victor Hugo",
+    "url": "https://de.wikipedia.org/wiki/Victor_Hugo"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Französische Literatur",
+    "url": "https://de.wikipedia.org/wiki/Französische_Literatur"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Relier l’extrait, l’œuvre et le mouvement",
+   "blocks": [
+    {
+     "title": "De l’extrait à l’œuvre entière",
+     "lernziele": [
+      "zweitsprache-27"
+     ],
+     "sources": [
+      {
+       "source": 9,
+       "location": "Wikipedia – Französische Literatur, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Victor Hugo, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Réponds à trois questions. **Où** se trouve l’extrait? **Que se passe-t-il** avant et après? **À quoi sert** ce passage?",
+      "Un passage peut avoir plusieurs **fonctions**: présenter un personnage, créer un conflit, préparer la suite, être un **tournant** (Wendepunkt), ou donner la leçon de l’œuvre.",
+      "Cherche dans l’extrait **un thème ou un motif** de toute l’œuvre. Dis: «On retrouve ici le thème de …, qui traverse (durchzieht) tout le roman.»",
+      "Le **début** d’un roman mérite une attention spéciale: il présente le lieu, le temps, les personnages et le ton. La **fin** répond au début: qu’est-ce qui a changé?"
+     ],
+     "intro": {
+      "hook": "Un extrait est une fenêtre: à toi de montrer toute la maison.",
+      "why": "",
+      "goals": [
+       "Tu expliques la place et la fonction d’un passage dans l’œuvre."
+      ]
+     },
+     "keyPoints": [
+      "Où? Avant et après? À quoi ça sert?",
+      "Le tournant change la direction de l’histoire",
+      "Le début et la fin se répondent"
+     ],
+     "examples": [
+      {
+       "concept": "Une phrase de liaison",
+       "example": "Ce passage est un tournant, car le héros apprend enfin la vérité."
+      }
+     ],
+     "story": {
+      "title": "De l’extrait à l’œuvre entière",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "La fonction d’un passage",
+        "narration": [
+         "Chez Victor Hugo, l’ancien bagnard (Sträfling) Jean Valjean reçoit le pardon d’un évêque. Jusqu’ici, la société l’avait seulement puni. Après, il commence une nouvelle vie."
+        ],
+        "challenge": {
+         "prompt": "Quelle est la fonction de ce passage?",
+         "options": [
+          "C’est la fin du roman.",
+          "C’est un tournant.",
+          "C’est une description du lieu."
+         ],
+         "answer": 1,
+         "explain": "Le personnage change de direction: avant la haine, après le bien."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Jean Valjean a volé un évêque, mais l’évêque lui pardonne. Quel thème des *Misérables* trouve-t-on ici?",
+          "options": [
+           "la beauté des voyages en mer",
+           "la peur de la vieillesse",
+           "la bonté face à l’injustice"
+          ],
+          "answer": 2,
+          "explain": "La société punit, l’évêque pardonne."
+         }
+        ]
+       },
+       {
+        "heading": "Le début et la fin",
+        "narration": [
+         "Texte inventé. Début: «Je ne quitterai jamais cette île.» Dernière phrase: «Le bateau partit, et je ne me retournai pas.»"
+        ],
+        "challenge": {
+         "prompt": "Que montre la comparaison?",
+         "options": [
+          "Le personnage a oublié l’île.",
+          "Le personnage a changé.",
+          "Le roman n’a pas de fin."
+         ],
+         "answer": 1,
+         "explain": "Il ne voulait pas partir, et il part sans regarder en arrière."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Cette scène ___ déjà la mort du héros. (kündigt an)",
+          "answers": [
+           "annonce"
+          ],
+          "hint": "Verbe en -er",
+          "explain": "Annoncer: un signe prépare le lecteur à la suite.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "la fonction",
+       "definition": "die Funktion, die Aufgabe"
+      },
+      {
+       "term": "le tournant",
+       "definition": "der Wendepunkt"
+      },
+      {
+       "term": "traverser",
+       "definition": "durchziehen, durchqueren"
+      },
+      {
+       "term": "annoncer",
+       "definition": "ankündigen"
+      },
+      {
+       "term": "l’œuvre entière",
+       "definition": "das ganze Werk"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Un extrait peut préparer la suite de l’histoire.",
+       "isTrue": true,
+       "explain": "Il annonce un événement."
+      },
+      {
+       "statement": "Le début d’un roman donne souvent le ton.",
+       "isTrue": true,
+       "explain": "Le lecteur sait à quoi s’attendre."
+      },
+      {
+       "statement": "Pour situer un extrait, il suffit de dire la page.",
+       "isTrue": false,
+       "explain": "Il faut dire ce qui se passe avant et après."
+      },
+      {
+       "statement": "Un tournant est un passage sans importance.",
+       "isTrue": false,
+       "explain": "C’est un moment où tout change."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quelle phrase relie l’extrait à l’œuvre?",
+       "options": [
+        "Il y a douze lignes et deux dialogues ici.",
+        "Le papier de cette édition est très blanc.",
+        "On retrouve ici le thème central du roman."
+       ],
+       "answer": 2,
+       "explain": "Elle montre un lien avec le livre entier."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Le thème de la solitude ___ tout le roman. (traverser, présent)",
+       "answer": "traverse",
+       "hint": "Verbe en -er",
+       "exact": true
+      },
+      {
+       "sentence": "Le moment où tout change est un ___. (Wendepunkt)",
+       "answer": "tournant",
+       "hint": "Comme «tourner»",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Quelle est la fonction probable de la première scène d’une pièce?",
+       "options": [
+        "donner la solution",
+        "faire le bilan",
+        "présenter les personnages"
+       ],
+       "answer": 2,
+       "explain": "Le public doit comprendre qui est qui et quel est le problème."
+      },
+      {
+       "question": "Quelle question faut-il se poser après «Que se passe-t-il dans l’extrait?»",
+       "options": [
+        "Qu’est-ce que cela change pour la suite?",
+        "Combien de mots compte cet extrait?",
+        "Qui a choisi la couverture du livre?"
+       ],
+       "answer": 0,
+       "explain": "On cherche la fonction du passage."
+      },
+      {
+       "question": "Une scène joyeuse précède une catastrophe. À quoi sert-elle?",
+       "options": [
+        "à remplir des pages",
+        "à finir l’histoire",
+        "à créer un contraste"
+       ],
+       "answer": 2,
+       "explain": "Le malheur paraît plus grand après la joie."
+      },
+      {
+       "question": "Comment dire «Diese Stelle befindet sich nach dem Streit»?",
+       "options": [
+        "Ce passage se situe avant la dispute.",
+        "Ce passage se situe après la dispute.",
+        "Ce passage s’assied après la dispute."
+       ],
+       "answer": 1,
+       "explain": "Se situer: sich befinden. S’asseoir: sich setzen."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "XIXe siècle: romantisme, réalisme, naturalisme, symbolisme",
+     "lernziele": [
+      "zweitsprache-27"
+     ],
+     "sources": [
+      {
+       "source": 8,
+       "location": "Wikipedia – Victor Hugo, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Realismus (Literatur), CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Naturalismus (Literatur), CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Symbolismus (Literatur), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Romantisme**: un «je» sensible, des sentiments forts, une nature qui partage ces sentiments. Hugo demande la **liberté** dans l’art, contre les règles classiques (préface de *Cromwell*, 1827).",
+      "**Réalisme**: des gens ordinaires, des lieux précis, des détails matériels (argent, vêtements, métiers). Le ton est souvent objectif.",
+      "**Naturalisme**: on garde la précision du réalisme, mais on ajoute une méthode presque scientifique. Le milieu et l’hérédité (Vererbung) déterminent l’homme. On montre aussi la misère et la laideur (Hässlichkeit).",
+      "**Symbolisme**: une réaction contre ce goût des faits. Des images mystérieuses, des sons, des correspondances. Verlaine écrit: «Rien de plus cher que la chanson grise / Où l’Indécis au Précis se joint.» L’**indécis** est ce qui n’est pas clair."
+     ],
+     "intro": {
+      "hook": "La même mine de charbon (Kohle) peut être un enfer, un fait ou une chanson.",
+      "why": "",
+      "goals": [
+       "Tu reconnais quatre mouvements du XIXe siècle dans un extrait."
+      ]
+     },
+     "keyPoints": [
+      "Romantisme: je, sentiments, nature",
+      "Réalisme: détails; naturalisme: milieu et science",
+      "Symbolisme: suggérer, musique"
+     ],
+     "examples": [
+      {
+       "concept": "Comment conclure",
+       "example": "«Les détails sur le salaire et le logement montrent que cet extrait est réaliste.»"
+      }
+     ],
+     "story": {
+      "title": "XIXe siècle: romantisme, réalisme, naturalisme, symbolisme",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Quel mouvement?",
+        "narration": [
+         "Texte inventé, à la manière d’un mouvement: «Ô forêt, toi seule comprends ma peine! Tes arbres pleurent avec moi, et mon cœur est un orage.»"
+        ],
+        "challenge": {
+         "prompt": "Quel mouvement reconnaît-on?",
+         "options": [
+          "le réalisme",
+          "le romantisme",
+          "le naturalisme"
+         ],
+         "answer": 1,
+         "explain": "Un «je» plein de sentiments parle à une nature qui les partage."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Texte inventé: «Le loyer coûtait vingt francs. La chambre, au cinquième, avait une table et deux chaises.» Quel mouvement reconnaît-on?",
+          "options": [
+           "le romantisme",
+           "le réalisme",
+           "le symbolisme"
+          ],
+          "answer": 1,
+          "explain": "Des détails matériels précis et un ton neutre."
+         }
+        ]
+       },
+       {
+        "heading": "Une différence fine",
+        "narration": [
+         "Le naturaliste veut **expliquer**: «Son père buvait, son grand-père buvait. Dans cette rue, tout le monde buvait.» (texte inventé)"
+        ],
+        "challenge": {
+         "prompt": "Quelle idée naturaliste voit-on ici?",
+         "options": [
+          "l’influence de la famille et du milieu",
+          "la liberté totale de chaque homme",
+          "la beauté secrète des choses"
+         ],
+         "answer": 0,
+         "explain": "Le père, le grand-père: l’hérédité. La rue: le milieu."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Le vers de Verlaine préfère «la chanson grise» aux faits précis: c’est le ___.",
+          "answers": [
+           "symbolisme"
+          ],
+          "hint": "Mot avec «symbole»",
+          "explain": "On suggère au lieu de tout dire clairement.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "objectif, objective",
+       "definition": "sachlich, objektiv"
+      },
+      {
+       "term": "déterminer",
+       "definition": "bestimmen"
+      },
+      {
+       "term": "ordinaire",
+       "definition": "gewöhnlich"
+      },
+      {
+       "term": "mystérieux, mystérieuse",
+       "definition": "geheimnisvoll"
+      },
+      {
+       "term": "la laideur",
+       "definition": "die Hässlichkeit"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Le naturalisme prolonge le réalisme.",
+       "isTrue": true,
+       "explain": "Il ajoute une méthode presque scientifique."
+      },
+      {
+       "statement": "Pour Hugo, l’artiste doit être libre.",
+       "isTrue": true,
+       "explain": "Il le dit dans la préface de *Cromwell*."
+      },
+      {
+       "statement": "Le symbolisme veut décrire les faits avec exactitude.",
+       "isTrue": false,
+       "explain": "Il préfère suggérer par des images et des sons."
+      },
+      {
+       "statement": "Le réalisme parle surtout de dieux et de héros.",
+       "isTrue": false,
+       "explain": "Il montre des gens ordinaires."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quel indice montre le romantisme?",
+       "options": [
+        "une liste exacte des prix du marché",
+        "une tempête qui reflète la passion",
+        "une étude sur l’alcool dans un quartier"
+       ],
+       "answer": 1,
+       "explain": "La nature exprime ici les sentiments."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Le ton réaliste est souvent ___: l’auteur ne juge pas. (sachlich, ob…)",
+       "answer": "objectif",
+       "hint": "Contraire de subjectif",
+       "exact": true
+      },
+      {
+       "sentence": "Pour Zola, le milieu ___ l’homme. (déterminer, présent)",
+       "answer": "détermine",
+       "hint": "Verbe en -er",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Quel mot-clé va avec le naturalisme?",
+       "options": [
+        "le rêve",
+        "l’hérédité",
+        "la rime"
+       ],
+       "answer": 1,
+       "explain": "Zola s’intéresse à l’influence de la famille et du milieu."
+      },
+      {
+       "question": "Texte inventé: «Le soir violet chantait une odeur ancienne.» Quel mouvement reconnaît-on?",
+       "options": [
+        "le naturalisme",
+        "le symbolisme",
+        "le réalisme"
+       ],
+       "answer": 1,
+       "explain": "Couleur, son et odeur se mélangent dans une image mystérieuse."
+      },
+      {
+       "question": "Contre quoi les romantiques se battent-ils au théâtre?",
+       "options": [
+        "contre les sentiments forts",
+        "contre la liberté de l’artiste",
+        "contre les règles classiques"
+       ],
+       "answer": 2,
+       "explain": "Ils veulent mélanger les genres et changer de lieu."
+      },
+      {
+       "question": "Quel extrait est sans doute réaliste?",
+       "options": [
+        "Un ange noir buvait la lumière des étoiles.",
+        "Ô mer, emporte mon âme avec tes vagues!",
+        "Madame Bonnard comptait ses œufs avant le marché."
+       ],
+       "answer": 2,
+       "explain": "Une personne ordinaire, un geste concret, un lieu quotidien."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "XXe siècle: surréalisme, existentialisme, absurde, nouveau roman",
+     "lernziele": [
+      "zweitsprache-27"
+     ],
+     "sources": [
+      {
+       "source": 4,
+       "location": "Wikipedia – Surrealismus, CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Existentialismus, CC BY-SA 4.0"
+      },
+      {
+       "source": 6,
+       "location": "Wikipedia – Absurdes Theater, CC BY-SA 4.0"
+      },
+      {
+       "source": 7,
+       "location": "Wikipedia – Nouveau roman, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Surréalisme** (dès 1924, André Breton): le rêve, le hasard, l’inconscient, des images surprenantes. On écrit parfois sans contrôler sa pensée: c’est **l’écriture automatique**.",
+      "**Existentialisme** (Sartre, Beauvoir, autour de 1945): l’homme est **libre** et **responsable** de ses choix. Il n’a pas de destin fixé d’avance. Ne pas choisir est aussi un choix.",
+      "**Théâtre de l’absurde** (années 1950, Beckett, Ionesco): presque pas d’action, des dialogues qui tournent en rond (sich im Kreis drehen), une situation sans explication. C’est drôle et triste à la fois.",
+      "**Nouveau roman** (dès les années 1950, Sarraute, Robbe-Grillet, Butor): on refuse le héros classique et l’intrigue bien construite. Des objets sont décrits longuement, le lecteur doit chercher le sens lui-même."
+     ],
+     "intro": {
+      "hook": "Que reste-t-il du roman quand l’histoire, le héros et le sens disparaissent?",
+      "why": "",
+      "goals": [
+       "Tu reconnais quatre mouvements du XXe siècle dans un extrait."
+      ]
+     },
+     "keyPoints": [
+      "Surréalisme: rêve et hasard",
+      "Existentialisme: liberté et responsabilité",
+      "Absurde: langage vide. Nouveau roman: ni héros ni intrigue classiques."
+     ],
+     "examples": [
+      {
+       "concept": "Le même café, deux façons",
+       "example": "Existentialiste: «Partir ou rester? Lui seul pouvait décider.» Nouveau roman: «La tasse est à gauche. Le bord est cassé. La tasse est à gauche.»"
+      }
+     ],
+     "story": {
+      "title": "XXe siècle: surréalisme, existentialisme, absurde, nouveau roman",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Quel mouvement?",
+        "narration": [
+         "Texte inventé: «– Quelle heure est-il? – Oui. – Ah, merci. – De rien. – Quelle heure est-il? (Silence. Ils regardent la pendule sans aiguilles.)»"
+        ],
+        "challenge": {
+         "prompt": "Quel mouvement reconnaît-on?",
+         "options": [
+          "la tragédie classique en vers",
+          "le théâtre de l’absurde",
+          "le romantisme",
+          "le naturalisme"
+         ],
+         "answer": 1,
+         "explain": "Les personnages ne communiquent plus et le dialogue tourne en rond."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Texte inventé: «Une montre de neige mangeait mon prénom.» Quel mouvement reconnaît-on?",
+          "options": [
+           "l’existentialisme",
+           "le nouveau roman",
+           "le surréalisme"
+          ],
+          "answer": 2,
+          "explain": "Une image de rêve, impossible dans la réalité."
+         }
+        ]
+       },
+       {
+        "heading": "La liberté",
+        "narration": [
+         "Texte inventé: «On lui avait dit d’obéir. Mais c’est lui qui avait signé. Il ne pouvait plus accuser personne.»"
+        ],
+        "challenge": {
+         "prompt": "Quelle idée existentialiste voit-on ici?",
+         "options": [
+          "Le destin décide de tout.",
+          "Les rêves disent la vérité.",
+          "Chacun est responsable de ses actes."
+         ],
+         "answer": 2,
+         "explain": "Même sous la pression, il a choisi de signer."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Pour les existentialistes, l’homme est ___ de choisir.",
+          "answers": [
+           "libre"
+          ],
+          "hint": "Cinq lettres",
+          "explain": "L’homme est libre, et donc responsable.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "l’inconscient (m)",
+       "definition": "das Unbewusste"
+      },
+      {
+       "term": "le hasard",
+       "definition": "der Zufall"
+      },
+      {
+       "term": "responsable",
+       "definition": "verantwortlich"
+      },
+      {
+       "term": "tourner en rond",
+       "definition": "sich im Kreis drehen"
+      },
+      {
+       "term": "le destin",
+       "definition": "das Schicksal"
+      },
+      {
+       "term": "surprenant, surprenante",
+       "definition": "überraschend"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Dans le théâtre de l’absurde, il y a souvent peu d’action.",
+       "isTrue": true,
+       "explain": "Les personnages attendent ou répètent les mêmes phrases."
+      },
+      {
+       "statement": "Le nouveau roman demande un lecteur actif.",
+       "isTrue": true,
+       "explain": "Il doit construire le sens lui-même."
+      },
+      {
+       "statement": "Le surréalisme veut montrer la réalité sociale avec des chiffres.",
+       "isTrue": false,
+       "explain": "Il explore le rêve et l’inconscient."
+      },
+      {
+       "statement": "Pour Sartre, le destin est fixé à la naissance.",
+       "isTrue": false,
+       "explain": "L’homme se construit par ses choix."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quel élément est typique du nouveau roman?",
+       "options": [
+        "une longue description d’objets",
+        "un héros courageux, beau et parfait",
+        "une morale claire à la fin"
+       ],
+       "answer": 0,
+       "explain": "L’objet prend la place du héros."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Breton s’intéresse au rêve et à l’___. (das Unbewusste)",
+       "answer": "inconscient",
+       "hint": "in- + conscient",
+       "exact": true
+      },
+      {
+       "sentence": "Celui qui choisit est ___ de ses actes. (verantwortlich)",
+       "answer": "responsable",
+       "hint": "En -able",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Pourquoi le théâtre de l’absurde apparaît-il après 1945?",
+       "options": [
+        "La guerre a détruit beaucoup de certitudes.",
+        "Les théâtres n’avaient plus assez de lumière.",
+        "Le roi a interdit les tragédies."
+       ],
+       "answer": 0,
+       "explain": "Les auteurs montrent un monde qui a perdu son sens."
+      },
+      {
+       "question": "Qu’est-ce que l’écriture automatique?",
+       "options": [
+        "écrire sans contrôler sa pensée",
+        "écrire avec une vieille machine",
+        "copier le texte d’un autre"
+       ],
+       "answer": 0,
+       "explain": "Les surréalistes veulent laisser parler l’inconscient."
+      },
+      {
+       "question": "Quel thème est existentialiste?",
+       "options": [
+        "la chevalerie",
+        "le choix",
+        "la faune"
+       ],
+       "answer": 1,
+       "explain": "Choisir, c’est être libre et responsable."
+      },
+      {
+       "question": "Dans une pièce, deux hommes attendent pendant deux actes. Personne ne vient. Que montre cette attente?",
+       "options": [
+        "un retard de train",
+        "une grande fête surprise",
+        "un monde sans réponse"
+       ],
+       "answer": 2,
+       "explain": "C’est la situation de *En attendant Godot* de Beckett."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

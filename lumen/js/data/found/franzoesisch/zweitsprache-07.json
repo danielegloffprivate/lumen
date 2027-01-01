@@ -1,1 +1,713 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Texterklärung : s'exprimer librement par écrit sur le thème du texte","emoji":"✍️","summary":"Construire une réponse argumentée d'au moins 330 mots : thèse, arguments, exemples, connecteurs, introduction et conclusion.","sources":[{"kind":"url","name":"La dissertation – L'Etudiant","url":"https://www.letudiant.fr/lycee/methodologie-lycee/article/la-dissertation.html"},{"kind":"url","name":"De l'argumentation à la dissertation – Nomad Education","url":"https://www.nomadeducation.fr/revisions/3e-ci-lb52ef90/de-largumentation-a-la-dissertation-cyff8f41"}]},"groups":[{"title":"Expression écrite libre","blocks":[{"title":"Argumenter par écrit sur le thème du texte","emoji":"✍️","lernziele":["zweitsprache-07"],"sources":[{"source":1,"location":"Analyser le sujet, problématique, plan, introduction, développement, conclusion"},{"source":2,"location":"Argumentation, paragraphe argumentatif, connecteurs logiques, dissertation"}],"overview":["Après le texte, tu dois donner **ton avis** sur son thème. Ta réponse fait au moins 330 mots. Pour ça, il te faut une méthode, pas de l'inspiration.","Argumenter, c'est donner son opinion et l'appuyer par des preuves. La **thèse** est ton idée principale. Les **arguments** la soutiennent. Les **exemples** les rendent concrets : faits, anecdotes, chiffres.","Avant d'écrire, lis bien la consigne et repère les **mots clés**. Reformule le problème posé : c'est la **problématique**. Elle doit montrer un enjeu, pas appeler un simple oui ou non.","Ton texte a trois parties. L'**introduction** amène le sujet, pose le problème et annonce le plan. Le **développement** suit ce plan. La **conclusion** fait le bilan et peut ouvrir sur une autre question.","Les **connecteurs logiques** relient tes idées : cause, conséquence, opposition, addition, illustration. Ils rendent ta progression visible pour le correcteur."],"intro":{"hook":"Une page blanche et 330 mots à écrire ? Avec un plan, ce ne sont que quelques paragraphes bien construits.","why":"À l'examen, l'expression libre teste si tu sais défendre une idée en français, de façon claire et organisée.","goals":["Tu peux formuler une thèse et la soutenir par des arguments et des exemples.","Tu peux construire une introduction, un développement et une conclusion.","Tu peux choisir le bon connecteur logique selon sa fonction."]},"keyPoints":["Thèse = idée principale ; arguments = idées qui la soutiennent ; exemples = preuves concrètes.","Paragraphe argumentatif : une idée, un argument qui la justifie, un exemple, puis le lien avec le sujet.","Introduction : amener le sujet, poser le problème, annoncer le plan.","Conclusion : bilan qui répond à la problématique, puis ouverture éventuelle (pas obligatoire).","Plan progressif : de l'idée la plus évidente vers la moins évidente.","Connecteurs par fonction : car (cause), donc (conséquence), cependant (opposition), en outre (addition), par exemple (illustration)."],"examples":[{"concept":"Thèse, argument, exemple","example":"Thèse : protéger l'environnement est indispensable. Argument : l'avenir de l'humanité dépend des conditions de vie sur Terre. Exemple : certaines régions deviennent invivables."},{"concept":"Problématique","example":"Sujet : « Molière ne cherche-t-il qu'à faire rire ? » Problématique : comment le comique divertit-il tout en critiquant la société ?"},{"concept":"Connecteur d'opposition","example":"« Les réseaux sociaux rapprochent les gens. Cependant, ils peuvent aussi isoler. »"},{"concept":"Conditionnel pour nuancer","example":"Indicatif : « Cette mesure est efficace. » Conditionnel : « Cette mesure serait efficace. » Le second exprime une réserve."}],"story":{"title":"330 mots contre la montre","setting":"Tu es à l'examen écrit de français. Le texte parle des écrans chez les jeunes. Maintenant, tu dois t'exprimer librement sur ce thème.","ending":"Ton texte a une thèse claire, des arguments illustrés et une conclusion qui répond au problème. Les 330 mots sont dépassés sans effort.","scenes":[{"heading":"Lire la consigne","narration":["La consigne demande : « Pensez-vous que les écrans nuisent aux jeunes ? » Tu soulignes les mots clés : écrans, nuire, jeunes.","Une **problématique** reformule le sujet et montre un enjeu. Des tournures comme « en quoi » ou « dans quelle mesure » aident. Une question **fermée**, à laquelle on répond par oui ou non, ne suffit pas."],"challenge":{"prompt":"Quelle problématique est la meilleure ?","options":["Les écrans sont-ils bons ou mauvais pour les jeunes en général ?","Dans quelle mesure les écrans, utiles, nuisent-ils aux jeunes ?","Les jeunes passent beaucoup de temps devant les écrans."],"answer":1,"explain":"Une bonne problématique montre une tension. Elle ne se réduit pas à un oui ou un non."},"practice":[{"type":"gap","prompt":"« Dans quelle ___ le tourisme aide-t-il les villages ? » Complète cette tournure de problématique.","answers":["mesure"],"hint":"Un mot féminin, aussi utilisé pour une longueur ou une taille.","explain":"« Dans quelle mesure » invite à nuancer. On ne peut pas répondre par oui ou non."},{"type":"choice","prompt":"Sujet : « Faut-il des villes sans voitures ? » Quelle problématique montre un enjeu ?","options":["Est-ce que les voitures sont interdites dans les villes ?","En quoi une ville sans voitures est-elle un progrès et un risque ?","Combien de voitures roulent chaque jour en ville ?","Les villes sans voitures sont-elles une bonne chose ?"],"answer":1,"explain":"Elle montre une tension entre progrès et risque. Les autres se règlent par oui, non ou un chiffre."}]},{"heading":"Trouver la thèse","narration":["Tu penses que les écrans posent problème surtout quand on en abuse. Tu notes cette idée en haut du brouillon.","Tout le reste du texte servira à la soutenir. Si tu voulais au contraire t'opposer à une thèse et montrer qu'elle est fausse, tu ferais une **réfutation**."],"challenge":{"prompt":"Qu'est-ce que tu viens d'écrire ?","options":["Un exemple","Une conclusion","La thèse"],"answer":2,"explain":"La thèse est l'idée principale qui oriente toute la réflexion."},"practice":[{"type":"gap","prompt":"Tu notes ta thèse en haut du brouillon. Tous tes arguments servent ensuite à la ___.","answers":["soutenir","défendre","justifier","prouver","appuyer","étayer","démontrer"],"hint":"Le contraire de « réfuter ».","explain":"La thèse oriente toute la réflexion : une idée qui ne l'aide pas n'a pas sa place."},{"type":"choice","prompt":"Sujet : « L'argent de poche est-il utile ? » Quelle phrase est une thèse ?","options":["Beaucoup de jeunes reçoivent de l'argent de poche.","Combien d'argent de poche faut-il donner ?","Ma cousine reçoit vingt francs par semaine.","L'argent de poche est utile s'il y a des règles claires."],"answer":3,"explain":"Elle prend position. Les autres phrases sont un constat, une question et un cas particulier."}]},{"heading":"Le plan au brouillon","narration":["Ton **introduction** a trois étapes : une **amorce** qui amène le sujet, la problématique, puis l'annonce du **plan**.","Le **développement** suit cette annonce : si tu annonces deux parties, tu en écris deux ; si tu en annonces trois, trois. Il n'y a pas de nombre fixe.","Pour l'ordre, tu choisis un **plan progressif** : de l'idée la plus évidente vers la moins évidente. Le lecteur entre facilement dans ton texte et finit sur l'idée la plus fine."],"challenge":{"prompt":"Tu annonces deux parties. Que fais-tu dans le développement ?","options":["J'en écris trois, c'est la règle","J'en écris une seule, plus longue","J'écris les deux parties annoncées"],"answer":2,"explain":"L'annonce est une promesse : le développement suit le plan annoncé.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"La phrase qui amène le sujet, tout au début de l'introduction, s'appelle l'___.","answers":["amorce","accroche"],"hint":"Le mot commence par « a » et vient avant la problématique.","explain":"Ordre de l'introduction : amorce, problématique, annonce du plan."},{"type":"choice","prompt":"Tu écris sur les réseaux sociaux. Quelle phrase est une bonne amorce ?","options":["Nous verrons d'abord les risques, puis les avantages.","Dans le bus, presque tous les regards sont fixés sur un écran.","Dans quelle mesure les réseaux nous isolent-ils ?","En somme, les réseaux nous rapprochent et nous isolent."],"answer":1,"explain":"Elle amène le sujet par une scène. Les autres sont l'annonce du plan, la problématique et un bilan."}]},{"heading":"Écrire un paragraphe","narration":["Argument : l'abus d'écrans réduit le sommeil. Il te manque une preuve concrète.","Un paragraphe complet a trois éléments : un **argument** (la raison), une **explication** (pourquoi c'est vrai), puis un **exemple** (un fait, une anecdote, un chiffre). Sans explication ni exemple, l'argument reste une simple affirmation, même s'il commence par « par exemple »."],"challenge":{"prompt":"Que dois-tu ajouter ?","options":["Un exemple précis : fait ou anecdote","Une deuxième thèse opposée","L'annonce du plan du devoir"],"answer":0,"explain":"Chaque argument s'appuie sur un exemple concret pour convaincre."},"practice":[{"type":"gap","prompt":"Dans un paragraphe, l'argument donne la raison. Ensuite, l'___ montre pourquoi elle est vraie.","answers":["explication"],"hint":"Le nom de la famille d'« expliquer ».","explain":"Un paragraphe complet : argument, explication, exemple."},{"type":"choice","prompt":"« (1) Le vélo est bon pour la santé. (2) Il fait travailler le cœur et les muscles. (3) Depuis un an, ma tante roule et ne s'essouffle plus. » Quel est le rôle de la phrase 2 ?","options":["Elle donne l'argument","Elle donne un exemple","Elle explique l'argument","Elle réfute l'argument"],"answer":2,"explain":"(1) est l'argument, (2) dit pourquoi c'est vrai, (3) donne un cas concret."}]},{"heading":"Relier les idées","narration":["Phrase 1 : « Les écrans aident à apprendre. » Phrase 2 : « Ils peuvent distraire pendant les devoirs. » Les deux idées s'opposent."],"challenge":{"prompt":"Quel connecteur choisis-tu ?","options":["donc","toutefois","parce que"],"answer":1,"explain":"« Toutefois » marque l'opposition. « Donc » indique une conséquence, « parce que » une cause."},"practice":[{"type":"gap","prompt":"« Toutefois » marque une opposition. « Donc » marque une ___.","answers":["conséquence","conclusion"],"hint":"Le résultat d'un fait.","explain":"« Il pleut, donc je reste » : rester est le résultat de la pluie."},{"type":"choice","prompt":"« Il pleuvait ; ___, le match a eu lieu. » Quel mot convient ?","options":["toutefois","donc","parce que"],"answer":0,"explain":"Avec la pluie, on attend l'annulation. Le match a lieu quand même : c'est une opposition."}]},{"heading":"La boîte à connecteurs","narration":["Tu ranges tes **connecteurs logiques** par fonction. Cause : « car », « parce que », « vu que ». Conséquence : « donc », « par conséquent ».","Opposition : « mais », « cependant », « toutefois », « en revanche ». Addition : « en outre », « de plus ». Illustration : « par exemple ». Conclusion : « bref », « en somme »."],"challenge":{"prompt":"« Les écrans fatiguent les yeux ; ___, ils troublent le sommeil. » Tu ajoutes un second effet. Quel mot ?","options":["en outre","par conséquent","en revanche"],"answer":0,"explain":"Le deuxième effet s'ajoute au premier : il faut un connecteur d'addition.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"« Bref » et « en somme » ne servent pas à ajouter une idée, mais à ___.","answers":["conclure","résumer","terminer","finir"],"hint":"On le fait à la fin du texte.","explain":"Pour ajouter une idée, tu prends « de plus » ou « en outre »."}]},{"heading":"Montrer le vrai lien","narration":["Avant de choisir, demande-toi quel lien existe entre les deux phrases. Le connecteur doit montrer ce lien, pas en inventer un autre.","Deux outils de plus. « En effet » introduit une justification. « **Certes**… mais » sert à la **concession** : tu admets un point de l'autre camp, puis tu y réponds. « Certes, les écrans sont utiles, mais ils prennent beaucoup de temps. »"],"challenge":{"prompt":"« Certes, le vélo est lent, mais il ne pollue pas. » Que fait l'auteur ?","options":["Il hésite et ne choisit aucun camp","Il admet un défaut, puis défend le vélo","Il rejette le vélo, trop lent pour lui"],"answer":1,"explain":"« Certes » accorde un point à l'autre camp. Ce qui suit « mais » donne l'avis de l'auteur."},"practice":[{"type":"choice","prompt":"« Le train est écologique. ___, il rejette très peu de CO₂. » Quel connecteur convient ?","options":["Cependant","Par conséquent","En effet","Bref"],"answer":2,"explain":"La deuxième phrase justifie la première. Elle ne s'y oppose pas et n'en est pas le résultat."}]},{"heading":"Nuancer","narration":["Tu as écrit : « Cette règle améliore les notes. » En es-tu vraiment sûr ? L'**indicatif** présente l'idée comme une certitude.","Le **conditionnel** exprime une réserve : « Cette règle améliorerait les notes. » Le correcteur comprend que tu restes prudent.","Tu l'utilises pour les affirmations que tu ne peux pas prouver."],"challenge":{"prompt":"Quelle phrase montre que tu n'es pas certain ?","options":["Ce projet créera des emplois.","Ce projet créerait des emplois.","Ce projet a créé des emplois."],"answer":1,"explain":"« Créerait » est un conditionnel : l'idée est présentée avec réserve.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Mets au conditionnel pour rester prudent : « Cette mesure ___ la pollution. » (réduire)","answers":["réduirait"],"hint":"La forme finit par -ait.","explain":"Le conditionnel exprime une réserve : tu ne peux pas prouver cet effet."},{"type":"choice","prompt":"La police a compté : 10 % d'accidents en moins cette année. Comment écris-tu ce fait vérifié ?","options":["Le nombre d'accidents a baissé de 10 %.","Le nombre d'accidents aurait baissé de 10 %.","Le nombre d'accidents baisserait de 10 %.","Le nombre d'accidents pourrait baisser de 10 %."],"answer":0,"explain":"Un fait prouvé se dit à l'indicatif. Le conditionnel montrerait un doute."}]},{"heading":"Conclure","narration":["Il reste cinq minutes. Tu écris la conclusion.","Le **bilan** reprend l'essentiel en d'autres mots. Recopier tes arguments n'apporte rien. L'**ouverture**, une question plus large, n'est pas obligatoire : on la garde seulement si elle est pertinente."],"challenge":{"prompt":"Que doit-elle contenir d'abord ?","options":["Un nouvel argument encore plus fort","Un bilan qui répond à la problématique","Une reprise mot à mot de l'introduction"],"answer":1,"explain":"La conclusion fait le bilan et répond au problème, sans répéter le développement. L'ouverture vient ensuite, si elle est utile."},"practice":[{"type":"gap","prompt":"À la fin de la conclusion, une question plus large sur le sujet s'appelle une ___.","answers":["ouverture"],"hint":"Le nom de la famille d'« ouvrir ».","explain":"Elle n'est pas obligatoire et vient après le bilan."},{"type":"choice","prompt":"Ton texte montre que le téléphone distrait les élèves. Quelle ouverture est pertinente ?","options":["Le téléphone distrait-il vraiment les élèves ?","Les adultes savent-ils, eux aussi, poser leur écran ?","Qui a inventé le premier téléphone portable ?","Quel est le prix d'un bon téléphone aujourd'hui ?"],"answer":1,"explain":"Elle élargit le sujet à un autre groupe. Reposer la question déjà traitée n'ouvre rien."}]}]},"terms":[{"term":"thèse","definition":"Idée principale défendue, qui oriente toute la réflexion."},{"term":"argument","definition":"Idée secondaire qui justifie et renforce la thèse."},{"term":"exemple","definition":"Preuve concrète qui illustre un argument : fait, anecdote, chiffre."},{"term":"problématique","definition":"Reformulation du problème posé par le sujet, qui fait ressortir un enjeu."},{"term":"connecteur logique","definition":"Mot de liaison qui exprime le rapport entre deux idées (cause, conséquence, opposition…)."},{"term":"réfutation","definition":"Fait de s'opposer à une thèse."},{"term":"ouverture","definition":"Fin de la conclusion qui élargit vers une question voisine."}],"facts":[{"statement":"La thèse est l'idée principale qui oriente toute la réflexion.","isTrue":true,"explain":"Les arguments et les exemples servent tous à la soutenir."},{"statement":"« Cependant » est un connecteur de conséquence.","isTrue":false,"explain":"« Cependant » marque l'opposition. Pour la conséquence : donc, par conséquent."},{"statement":"L'introduction se termine par l'annonce du plan.","isTrue":true,"explain":"Elle amène le sujet, pose le problème, puis annonce les parties."},{"statement":"L'ouverture est une partie obligatoire de la conclusion.","isTrue":false,"explain":"Elle n'est utile que si elle est pertinente."},{"statement":"Une bonne problématique peut se résumer à une question fermée (oui/non).","isTrue":false,"explain":"Elle doit faire ressortir un enjeu ou une tension."},{"statement":"Le conditionnel permet d'exprimer une réserve.","isTrue":true,"explain":"L'indicatif présent exprime la certitude, le conditionnel la nuance."},{"statement":"Le plan progressif commence par l'idée la moins évidente.","isTrue":false,"explain":"C'est l'inverse : de la plus évidente vers la moins évidente."},{"statement":"« Car » et « parce que » expriment la cause.","isTrue":true,"explain":"Ils introduisent la raison d'un fait."}],"quiz":[{"question":"Quel est le rôle d'un exemple ?","options":["Annoncer le plan du devoir","Prouver concrètement un argument","Remplacer la thèse défendue","Clore le paragraphe"],"answer":1,"explain":"Un exemple est un fait, une anecdote ou un chiffre qui illustre l'argument."},{"question":"Quel connecteur exprime l'addition ?","options":["en revanche","car","en outre","bref"],"answer":2,"explain":"« En outre » ajoute une idée. « En revanche » oppose, « car » donne une cause, « bref » conclut."},{"question":"Quelles sont les étapes de l'introduction ?","options":["Bilan, puis ouverture","Amorce, problématique, plan","Thèse, exemple, citation","Argument, explication, exemple"],"answer":1,"explain":"Ces trois étapes préparent le lecteur au développement."},{"question":"Combien de parties compte le développement ?","options":["Toujours exactement cinq","Une seule, toujours","Autant que de parties annoncées","Toujours trois, sans exception"],"answer":2,"explain":"Chaque point annoncé correspond à une partie du développement."},{"question":"Quel connecteur introduit une conséquence ?","options":["par conséquent","toutefois","vu que","par exemple"],"answer":0,"explain":"« Par conséquent » indique le résultat de ce qui précède."},{"question":"Que doit faire le bilan de la conclusion ?","options":["Ajouter un nouvel argument","Recopier le développement","Répondre à la problématique","Poser une nouvelle thèse"],"answer":2,"explain":"Le bilan reprend la progression et répond au problème, sans répéter."}],"cloze":[{"sentence":"L'idée principale défendue s'appelle la ___.","answer":"thèse","hint":"Elle oriente toute la réflexion."},{"sentence":"« Mais », « cependant » et « en revanche » expriment l'___.","answer":"opposition","hint":"Le contraire d'un accord."},{"sentence":"L'introduction se termine par l'annonce du ___.","answer":"plan","hint":"Les parties du développement."},{"sentence":"La conclusion commence par un ___ de la réflexion.","answer":"bilan","hint":"On fait le point."},{"sentence":"S'opposer à une thèse, c'est faire une ___.","answer":"réfutation","hint":"Mot proche de « réfuter »."}],"sequences":[{"prompt":"Mets les étapes du travail dans l'ordre.","items":["Analyser la consigne et les mots clés","Formuler la problématique","Chercher les arguments et faire le plan","Rédiger l'introduction, le développement et la conclusion","Relire"]}],"exam":[{"question":"Sujet : « Le sport à l'école est-il indispensable ? » Quelle problématique est la plus adaptée ?","options":["Le sport à l'école, est-ce une bonne chose ?","Faut-il faire du sport tous les jours ?","En quoi le sport, jugé secondaire, forme-t-il l'élève ?","Le sport existe dans toutes les écoles suisses."],"answer":2,"explain":"Elle reformule le sujet et fait apparaître une tension, au lieu d'appeler un oui ou un non."},{"question":"« Les transports publics réduisent la pollution ; ___, ils coûtent cher à la collectivité. » Quel connecteur convient ?","options":["donc","en revanche","car","par exemple"],"answer":1,"explain":"Les deux idées s'opposent : il faut un connecteur d'opposition."},{"question":"Un élève écrit : « Le télétravail est positif. Par exemple, il fait gagner du temps. » Que manque-t-il pour un paragraphe complet ?","options":["Une explication et un exemple concret","Une ouverture vers un autre sujet","L'annonce du plan du devoir","Une seconde thèse opposée"],"answer":0,"explain":"« Il fait gagner du temps » est un argument. Il faut l'expliquer puis l'illustrer par un fait ou une anecdote précis."},{"question":"Tu veux nuancer : « Cette loi réduit le chômage. » Quelle reformulation exprime une réserve ?","options":["Cette loi réduit vraiment le chômage.","Cette loi réduirait le chômage.","Cette loi a réduit le chômage.","Cette loi réduit le chômage !"],"answer":1,"explain":"Le conditionnel exprime une réserve, l'indicatif la certitude."},{"question":"Ta conclusion répète mot pour mot tes trois arguments. Quel est le problème ?","options":["Aucun, c'est ce qu'on attend","Il manque une nouvelle thèse","La conclusion est trop courte","Il faut résumer sans répéter"],"answer":3,"explain":"Le bilan dégage l'essentiel et répond à la problématique, sans recopier."},{"question":"Tu as trois arguments : un évident, un plus subtil, un intermédiaire. Dans quel ordre les places-tu ?","options":["Évident, intermédiaire, subtil","Subtil, intermédiaire, évident","Intermédiaire, subtil, évident","L'ordre n'a pas d'importance"],"answer":0,"explain":"Le plan progressif va de l'idée la plus évidente vers la moins évidente."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Écrire un texte libre",
+  "emoji": "📝",
+  "summary": "Trouver des idées, construire un plan, rédiger et corriger un texte sur le thème d’un texte d’examen.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Erörterung",
+    "url": "https://de.wikipedia.org/wiki/Erörterung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen",
+    "url": "https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Argument",
+    "url": "https://de.wikipedia.org/wiki/Argument"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Écrire un texte libre",
+   "blocks": [
+    {
+     "title": "Trouver des idées et faire un plan",
+     "lernziele": [
+      "zweitsprache-07"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "À l’examen, tu écris aussi un texte personnel sur le thème du texte lu. Toutes tes réponses ensemble doivent avoir au moins **330 mots** au niveau normal.",
+      "D’abord, lis bien **le sujet** et souligne les mots-clés. Note ensuite toutes tes idées sans trier (ordnen): expériences, exemples, questions.",
+      "Puis **choisis**: garde deux ou trois idées fortes. Une idée expliquée vaut mieux que cinq idées seulement nommées.",
+      "Le plan: **l’introduction** amène le sujet, **le développement** présente une idée par paragraphe, **la conclusion** donne ton résultat. Mets ta meilleure idée **à la fin** du développement: on s’en souvient mieux."
+     ],
+     "intro": {
+      "hook": "Dix minutes de plan font gagner une demi-heure d’écriture.",
+      "why": "",
+      "goals": [
+       "Tu passes d’un sujet à un plan clair en trois parties."
+      ]
+     },
+     "keyPoints": [
+      "Sujet, idées, choix, plan",
+      "Une idée = un paragraphe",
+      "La meilleure idée à la fin"
+     ],
+     "examples": [
+      {
+       "concept": "Un plan rapide",
+       "example": "Sujet: «Faut-il vivre à la campagne?» 1. Le calme. 2. Les trajets (Wege) longs. 3. Mon avis: cela dépend du travail."
+      }
+     ],
+     "story": {
+      "title": "Trouver des idées et faire un plan",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Choisir ses idées",
+        "narration": [
+         "Sujet: «Les voyages nous changent-ils?» Idées notées: 1. On rencontre d’autres gens. 2. Mon sac est bleu. 3. On découvre ses propres limites. 4. L’avion pollue."
+        ],
+        "challenge": {
+         "prompt": "Quelle idée faut-il supprimer en premier?",
+         "options": [
+          "Mon sac est bleu.",
+          "On rencontre d’autres gens.",
+          "On découvre ses propres limites."
+         ],
+         "answer": 0,
+         "explain": "Cette idée n’a aucun rapport avec la question."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Sujet: «Les voyages nous changent-ils?» Pourquoi l’idée «L’avion pollue» est-elle faible?",
+          "options": [
+           "Elle est trop courte pour un texte.",
+           "Elle ne répond pas à la question.",
+           "Elle est fausse."
+          ],
+          "answer": 1,
+          "explain": "La question parle du changement des personnes, pas du climat."
+         }
+        ]
+       },
+       {
+        "heading": "L’ordre des parties",
+        "narration": [
+         "Une introduction possible: «Beaucoup de gens rêvent de partir. Mais revient-on différent d’un voyage?» On amène le sujet, puis on pose la question."
+        ],
+        "challenge": {
+         "prompt": "Que doit faire l’introduction?",
+         "options": [
+          "donner tous les exemples",
+          "répéter le titre trois fois",
+          "amener le sujet"
+         ],
+         "answer": 2,
+         "explain": "Elle conduit le lecteur vers la question."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Chaque paragraphe développe une seule ___. (Idee)",
+          "answers": [
+           "idée"
+          ],
+          "hint": "Un mot avec un accent",
+          "explain": "Une idée par paragraphe: le texte reste clair.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "le brouillon",
+       "definition": "der Entwurf"
+      },
+      {
+       "term": "le plan",
+       "definition": "die Gliederung"
+      },
+      {
+       "term": "rédiger",
+       "definition": "schreiben, verfassen"
+      },
+      {
+       "term": "le mot-clé",
+       "definition": "das Schlüsselwort"
+      },
+      {
+       "term": "le paragraphe",
+       "definition": "der Abschnitt"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "On note d’abord beaucoup d’idées, puis on choisit.",
+       "isTrue": true,
+       "explain": "Trier vient après."
+      },
+      {
+       "statement": "Une idée forte placée à la fin du développement a plus d’effet.",
+       "isTrue": true,
+       "explain": "Le lecteur s’en souvient mieux."
+      },
+      {
+       "statement": "Plus il y a d’idées, meilleur est le texte.",
+       "isTrue": false,
+       "explain": "Il vaut mieux bien expliquer deux ou trois idées."
+      },
+      {
+       "statement": "La conclusion présente un tout nouveau sujet.",
+       "isTrue": false,
+       "explain": "Elle termine la réflexion commencée."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quelle phrase va bien dans une conclusion?",
+       "options": [
+        "En somme, partir nous apprend à douter.",
+        "Premièrement, il faut définir le mot voyage.",
+        "Par exemple, mon oncle est allé en Inde."
+       ],
+       "answer": 0,
+       "explain": "«En somme» (alles in allem) résume et termine."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Le premier texte, pas encore corrigé, s’appelle le ___. (Entwurf, b…)",
+       "answer": "brouillon",
+       "hint": "Entwurf",
+       "exact": true
+      },
+      {
+       "sentence": "La dernière partie d’un texte est la ___. (Schluss, c…)",
+       "answer": "conclusion",
+       "hint": "Schluss",
+       "exact": true
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Mets dans l’ordre",
+       "items": [
+        "lire le sujet",
+        "noter des idées",
+        "choisir et ordonner les idées",
+        "rédiger le texte",
+        "corriger les fautes"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Combien de mots faut-il au moins écrire à l’examen, au niveau normal?",
+       "options": [
+        "330",
+        "100",
+        "800"
+       ],
+       "answer": 0,
+       "explain": "Les réponses ont au moins 330 mots. Le texte à lire a environ 700 à 800 mots."
+      },
+      {
+       "question": "Quelle est la meilleure première étape?",
+       "options": [
+        "bien lire le sujet",
+        "écrire la conclusion",
+        "compter les mots"
+       ],
+       "answer": 0,
+       "explain": "Un texte hors sujet (Themaverfehlung) perd beaucoup de points."
+      },
+      {
+       "question": "Quel plan est logique?",
+       "options": [
+        "mon avis, le titre, pour",
+        "pour, contre, mon avis",
+        "conclusion, contre, introduction"
+       ],
+       "answer": 1,
+       "explain": "On présente les deux côtés, puis on conclut."
+      },
+      {
+       "question": "Que veut dire «hors sujet»?",
+       "options": [
+        "am Thema vorbei",
+        "ohne Titel",
+        "zu kurz"
+       ],
+       "answer": 0,
+       "explain": "Le texte ne répond pas à la question posée."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Rédiger: paragraphes et phrases",
+     "lernziele": [
+      "zweitsprache-07"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Argument, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "La recette d’un paragraphe: **l’idée** en une phrase, **l’explication**, **un exemple**, puis **une petite conclusion** ou un lien avec la suite.",
+      "Varie le **début des phrases**. Pas toujours «Je …» ou «Il y a …». Commence par un temps («Depuis quelques années, …»), un lieu ou un mot de liaison («En revanche, …»).",
+      "Mélange des phrases **courtes** et des phrases **longues**. Une phrase courte après une longue attire l’attention.",
+      "Remplace les mots pauvres. **Faire, dire, avoir, chose, bien** reviennent trop souvent: «faire un film» devient «tourner un film», «une chose importante» devient «une question importante»."
+     ],
+     "intro": {
+      "hook": "Un bon paragraphe suit toujours la même recette.",
+      "why": "",
+      "goals": [
+       "Tu écris un paragraphe complet et tu varies tes phrases."
+      ]
+     },
+     "keyPoints": [
+      "Idée, explication, exemple, lien",
+      "Varier le début des phrases",
+      "Remplacer «chose», «faire», «dire»"
+     ],
+     "examples": [
+      {
+       "concept": "Un paragraphe",
+       "example": "La lecture apaise (beruhigt). En effet, on oublie le bruit du monde. Après une dispute, j’ouvre un roman. Vingt pages plus tard, ma colère est partie."
+      }
+     ],
+     "story": {
+      "title": "Rédiger: paragraphes et phrases",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Compléter un paragraphe",
+        "narration": [
+         "Texte inventé: «Travailler à côté de l’école rend plus autonome (selbständig). On apprend à gérer son temps et son argent. ___ Ainsi, on se prépare à la vie adulte.»"
+        ],
+        "challenge": {
+         "prompt": "Quelle phrase manque?",
+         "options": [
+          "L’école commence à huit heures dans mon village.",
+          "Ma sœur, serveuse le samedi, paie seule ses vacances.",
+          "En conclusion, le travail est toujours une mauvaise idée."
+         ],
+         "answer": 1,
+         "explain": "Il manque l’exemple entre l’explication et la conclusion."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "On relie les idées avec des mots de ___. (Verknüpfung)",
+          "answers": [
+           "liaison",
+           "transition"
+          ],
+          "hint": "Aussi un mot de la prononciation",
+          "explain": "Les mots de liaison (donc, mais, en effet) relient les phrases.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Mieux dire",
+        "narration": [
+         "«L’auteur **dit** une chose importante sur la famille.» Mieux: «L’auteur **pose** une question importante sur la famille.»"
+        ],
+        "challenge": {
+         "prompt": "Quelle phrase a le meilleur style?",
+         "options": [
+          "Ce voyage m’a ouvert les yeux.",
+          "Ce voyage a fait une chose à moi.",
+          "Ce voyage, c’était bien et bien."
+         ],
+         "answer": 0,
+         "explain": "Elle est précise et naturelle."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Comment éviter trois phrases qui commencent par «Il y a»?",
+          "options": [
+           "écrire plus petit",
+           "supprimer tous les verbes",
+           "changer le début des phrases"
+          ],
+          "answer": 2,
+          "explain": "On peut commencer par un lieu, un temps ou un autre sujet."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "varier",
+       "definition": "abwechseln"
+      },
+      {
+       "term": "le mot de liaison",
+       "definition": "das Verknüpfungswort"
+      },
+      {
+       "term": "tourner un film",
+       "definition": "einen Film drehen"
+      },
+      {
+       "term": "attirer l’attention",
+       "definition": "Aufmerksamkeit erregen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Un exemple rend une idée plus claire.",
+       "isTrue": true,
+       "explain": "Le lecteur voit un cas concret."
+      },
+      {
+       "statement": "Une phrase courte peut avoir beaucoup de force.",
+       "isTrue": true,
+       "explain": "Surtout après une phrase longue."
+      },
+      {
+       "statement": "Un bon texte utilise seulement de longues phrases.",
+       "isTrue": false,
+       "explain": "Il mélange phrases courtes et longues."
+      },
+      {
+       "statement": "Le mot «chose» est très précis.",
+       "isTrue": false,
+       "explain": "Il est vague. Cherche un mot plus exact."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quel début de phrase indique un contraste?",
+       "options": [
+        "De plus, …",
+        "En revanche, …",
+        "Ainsi, …"
+       ],
+       "answer": 1,
+       "explain": "En revanche: dagegen."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Depuis quelques ___, beaucoup de jeunes voyagent seuls. (année, pluriel)",
+       "answer": "années",
+       "hint": "Un temps au début",
+       "exact": true
+      },
+      {
+       "sentence": "Pour illustrer une idée, on donne un ___. (Beispiel)",
+       "answer": "exemple",
+       "hint": "Beispiel",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Remplace «faire»: «Elle fait un gâteau.»",
+       "options": [
+        "Elle pratique un gâteau.",
+        "Elle fabrique un gâteau à la machine.",
+        "Elle prépare un gâteau."
+       ],
+       "answer": 2,
+       "explain": "On dit préparer un gâteau ou un repas."
+      },
+      {
+       "question": "Quelle phrase peut commencer un paragraphe sur les avantages?",
+       "options": [
+        "Voilà pourquoi je termine ici.",
+        "Cependant, tout est négatif.",
+        "Le premier avantage est le calme."
+       ],
+       "answer": 2,
+       "explain": "Elle annonce l’idée du paragraphe."
+      },
+      {
+       "question": "Que manque-t-il? «Le sport unit les gens. En effet, on partage un but. Ainsi, on se fait des amis.»",
+       "options": [
+        "une idée",
+        "une explication",
+        "un exemple"
+       ],
+       "answer": 2,
+       "explain": "L’idée, l’explication et la conclusion sont là. Il manque un cas concret."
+      },
+      {
+       "question": "Quel verbe remplace bien «dire» dans «L’auteur dit que la ville est triste»?",
+       "options": [
+        "chante",
+        "parle",
+        "affirme"
+       ],
+       "answer": 2,
+       "explain": "Affirmer que: behaupten. «Parler» ne va pas avec «que»."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Corriger son texte",
+     "lernziele": [
+      "zweitsprache-07"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Relis ton texte **plusieurs fois**, chaque fois avec **une seule question**. On ne voit pas tout en même temps.",
+      "Première lecture, **le sens**: ai-je répondu au sujet? Deuxième lecture, **les verbes**: la bonne terminaison, le bon temps, être ou avoir? Troisième lecture, **les accords**: le pluriel, le féminin, le participe.",
+      "Dernière lecture, **les petites choses**: les accents, a et à, ou et où, ces et ses, la ponctuation (Zeichensetzung).",
+      "Fais une **liste personnelle** de tes fautes fréquentes. À chaque texte, cherche d’abord ces fautes-là. Lis aussi ton texte à voix basse: l’oreille entend parfois la faute."
+     ],
+     "intro": {
+      "hook": "Garde quinze minutes pour relire: c’est là que tu gagnes des points.",
+      "why": "",
+      "goals": [
+       "Tu relis ton texte avec une liste et tu trouves tes fautes typiques."
+      ]
+     },
+     "keyPoints": [
+      "Une lecture, une question",
+      "Sens, verbes, accords, petits mots",
+      "Ta liste personnelle de fautes"
+     ],
+     "examples": [
+      {
+       "concept": "a ou à?",
+       "example": "Remplace par «avait». Si ça marche, c’est «a»: il a (avait) faim. Sinon, c’est «à»: à Paris."
+      }
+     ],
+     "story": {
+      "title": "Corriger son texte",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Les verbes et les accords",
+        "narration": [
+         "Phrase d’élève: «Les personnage principale est parti tôt.» Il faut regarder ensemble l’article, le nom, l’adjectif et le verbe. Phrase corrigée: «**Le personnage principal** est parti tôt.»"
+        ],
+        "challenge": {
+         "prompt": "Quelle phrase est correcte?",
+         "options": [
+          "Les deux amies sont rentré tard.",
+          "Les deux amies ont rentrées tard.",
+          "Les deux amies sont rentrées tard.",
+          "Les deux amie sont rentrées tard."
+         ],
+         "answer": 2,
+         "explain": "Rentrer prend être, et le participe s’accorde avec «amies»."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Corrige: «Les gens pense trop.» Les gens ___ trop.",
+          "answers": [
+           "pensent"
+          ],
+          "hint": "Pluriel",
+          "explain": "Le sujet «les gens» est au pluriel: pensent.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Les petits mots",
+        "narration": [
+         "**Ses** livres (seine Bücher), **ces** livres (diese Bücher). **Ou** (oder), **où** (wo): remplace par «ou bien» pour vérifier."
+        ],
+        "challenge": {
+         "prompt": "Où a et à sont-ils bien écrits?",
+         "options": [
+          "Il à oublié ses clés a l’école.",
+          "Il a oublié ces clés a l’école.",
+          "Il a oublié ses clés à l’école."
+         ],
+         "answer": 2,
+         "explain": "Il a (avait) oublié: sans accent. À l’école: avec accent."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Quel test aide pour «ou» et «où»?",
+          "options": [
+           "remplacer par «avait»",
+           "remplacer par «ou bien»",
+           "remplacer par «mes»"
+          ],
+          "answer": 1,
+          "explain": "Si «ou bien» va dans la phrase, on écrit ou sans accent."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "relire",
+       "definition": "nochmals lesen"
+      },
+      {
+       "term": "corriger",
+       "definition": "korrigieren"
+      },
+      {
+       "term": "la faute",
+       "definition": "der Fehler"
+      },
+      {
+       "term": "la terminaison",
+       "definition": "die Endung"
+      },
+      {
+       "term": "la ponctuation",
+       "definition": "die Zeichensetzung"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Il est utile de relire plusieurs fois.",
+       "isTrue": true,
+       "explain": "Chaque lecture cherche un autre type de faute."
+      },
+      {
+       "statement": "Pour choisir entre «a» et «à», on essaie «avait».",
+       "isTrue": true,
+       "explain": "Si la phrase reste juste, c’est le verbe avoir."
+      },
+      {
+       "statement": "Il faut tout corriger en une seule lecture.",
+       "isTrue": false,
+       "explain": "On voit mieux avec une question par lecture."
+      },
+      {
+       "statement": "Les fautes d’accord se voient toujours à l’oral.",
+       "isTrue": false,
+       "explain": "Souvent, on ne les entend pas: rentré, rentrées."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Où est la faute? «Ma sœur et moi a choisi ce film.»",
+       "options": [
+        "dans «ce»",
+        "dans «film»",
+        "dans le verbe"
+       ],
+       "answer": 2,
+       "explain": "Ma sœur et moi = nous: nous avons choisi."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Je cherche les fautes: je ___ mon texte. (relire, présent)",
+       "answer": "relis",
+       "hint": "Comme lire",
+       "exact": true
+      },
+      {
+       "sentence": "Elle est ___ à midi. (arriver)",
+       "answer": "arrivée",
+       "hint": "Accord avec elle",
+       "exact": true
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Mets les lectures dans l’ordre proposé",
+       "items": [
+        "vérifier le sens",
+        "vérifier les verbes",
+        "vérifier les accords",
+        "vérifier les accents"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Quelle phrase est juste?",
+       "options": [
+        "Je ne sais pas ou il habite.",
+        "Je ne sais pas où il habite.",
+        "Je ne sais pas où il habites."
+       ],
+       "answer": 1,
+       "explain": "Où avec accent indique un lieu, et il habite n’a pas de -s."
+      },
+      {
+       "question": "Corrige: «C’est une problème important.»",
+       "options": [
+        "C’est un problème important.",
+        "C’est une problème importante.",
+        "C’est un problème importante."
+       ],
+       "answer": 0,
+       "explain": "Problème est masculin: un problème important."
+      },
+      {
+       "question": "Quelle faute trouve-t-on dans «Il a aller au cinéma»?",
+       "options": [
+        "un accent",
+        "le pluriel",
+        "la forme du verbe"
+       ],
+       "answer": 2,
+       "explain": "On dit il est allé: avec être et le participe."
+      },
+      {
+       "question": "Quelle phrase est correcte?",
+       "options": [
+        "Ses enfants on perdu leur parents.",
+        "Ces enfants ont perdu leurs parent.",
+        "Ces enfants ont perdu leurs parents."
+       ],
+       "answer": 2,
+       "explain": "Ont (avaient) est le verbe avoir, et parents est au pluriel."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

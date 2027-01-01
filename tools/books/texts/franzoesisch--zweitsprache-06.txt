@@ -1,0 +1,152 @@
+# Interpréter un texte | 💡
+SUM Donner un sens à un texte et prouver son idée avec des éléments précis.
+SRC Wikipedia – Argument | https://de.wikipedia.org/wiki/Argument
+SRC Wikipedia – Symbolismus (Literatur) | https://de.wikipedia.org/wiki/Symbolismus_(Literatur)
+SRC Wikipedia – Albert Camus | https://de.wikipedia.org/wiki/Albert_Camus
+SRC Wikipedia – Erörterung | https://de.wikipedia.org/wiki/Erörterung
+LIC CC BY-SA 4.0
+
+== Une idée, une preuve, une explication
+FROM 1 4
+HOOK «Je pense qu’il est triste.» Et comment le sais-tu?
+GOAL Tu construis une interprétation en trois étapes.
+T **Interpréter** (deuten), c’est dire ce que le texte signifie et pourquoi. Un résumé répond à «quoi?», une interprétation répond à «qu’est-ce que cela montre?».
+T Utilise toujours trois étapes. **L’idée**: ce que tu veux montrer. **La preuve**: un mot ou un passage du texte. **L’explication**: pourquoi ce passage prouve ton idée.
+T La troisième étape est souvent oubliée. Une citation ne parle pas toute seule. Écris: «Ce mot montre que …», «Cette image suggère (legt nahe) que …», «On comprend alors que …».
+T Plusieurs interprétations sont possibles. Mais une interprétation est fausse si le texte dit **le contraire**. Sois prudent: «sans doute», «il semble que» (es scheint, dass).
+K Idée, preuve, explication
+K Ce mot montre que … Cette image suggère que …
+K Le texte a toujours le dernier mot.
+E Les trois étapes :: Le personnage a peur (idée). Il ferme la porte «à double tour» (preuve). Il se protège donc d’un danger (explication).
+D interpréter :: deuten, interpretieren
+D la citation :: das Zitat
+D montrer :: zeigen
+D suggérer :: nahelegen, andeuten
+D le passage :: die Textstelle
+D signifier :: bedeuten
+S Construire une preuve
+N Texte inventé: «Elle relut la lettre, la posa, la reprit, la relut encore. Dehors, le taxi klaxonnait.»
+Q Quelle interprétation est bien prouvée?
++ Elle hésite, car elle relit sans cesse la lettre.
+- Elle est heureuse, car le taxi est arrivé.
+- Elle hésite, car c’est dans son caractère.
+! La preuve vient du texte: elle pose et reprend la lettre.
+P «Elle relisait la lettre. Dehors, le taxi klaxonnait.» Que montre le taxi qui klaxonne (hupt)?
++ Le temps presse.
+- Le taxi est en panne.
+- La rue est vide.
+! Quelqu’un attend dehors: elle doit se décider vite.
+S L’étape oubliée
+N «Le père est froid. Il dit: “Bonjour, Monsieur” à son fils.» Il manque l’explication: on ne dit pas «Monsieur» à son fils. Cela montre une grande distance.
+Q Quelle phrase est une explication?
++ Ce mot poli montre la distance entre eux.
+- Le père dit «Monsieur» à la ligne douze.
+- Le père est un homme qui a un fils.
+! Elle dit ce que la citation signifie.
+G Cette image ___ que le personnage est seul. (zeigt) :: montre | suggère | signifie | indique | prouve | révèle | exprime :: Verbe pour expliquer ! On relie la preuve et l’idée avec un verbe comme montrer.
+W Une interprétation a besoin d’une preuve dans le texte. :: Sans preuve, c’est seulement une impression.
+W Deux interprétations différentes peuvent être possibles. :: Chacune doit être prouvée par le texte.
+F Un bon résumé est déjà une interprétation. :: Le résumé raconte, l’interprétation donne un sens.
+F Une citation explique tout sans commentaire. :: Il faut dire ce qu’elle montre.
+C Après la citation vient l’___. (Erklärung) :: explication :: Troisième étape
+C Une phrase copiée du texte entre guillemets est une ___. (Zitat) :: citation :: Zitat
+O Mets les étapes dans l’ordre :: donner son idée :: citer un passage :: expliquer la citation
+Z Quelle phrase est prudente?
++ Il semble que le héros ait peur.
+- Il est absolument sûr qu’il a peur.
+- Tout le monde voit sa peur.
+! «Il semble que» laisse la place à une autre lecture.
+X Quelle question demande une interprétation?
++ Que représente la mer dans ce texte?
+- Dans quelle ville habite le héros?
+- Combien de frères a le héros?
+! «Que représente» demande un sens, pas une information.
+X Idée: «Le narrateur admire sa mère.» Quelle preuve convient?
++ «Rien ne lui faisait peur.»
+- «Elle avait quarante ans.»
+- «Elle prit le bus de midi.»
+! Cette phrase dit une qualité. Les autres donnent seulement des faits.
+X Quand une interprétation est-elle fausse?
++ quand le texte la contredit
+- quand elle est courte
+- quand un ami en a une autre
+! Contredire: widersprechen.
+X Comment relier une citation à une idée?
++ «Cette expression montre que …»
+- «Cette expression est à la page …»
+- «Cette expression est longue et …»
+! Il faut dire ce que l’expression signifie.
+
+== Narrateur, images et symboles
+FROM 2 3
+HOOK Celui qui dit «je» n’est pas l’auteur.
+GOAL Tu analyses la voix du narrateur, les images et les symboles.
+T **L’auteur** est la vraie personne qui écrit. **Le narrateur** est la voix qui raconte. Dans *L’Étranger* de Camus, le narrateur est Meursault, pas Camus.
+T Un narrateur **à la première personne** (je) connaît seulement ses propres pensées. Un narrateur **à la troisième personne** (il, elle) peut parfois connaître les pensées de tous.
+T Une **comparaison** utilise «comme»: «Il est seul comme une île.» Une **métaphore** n’a pas de «comme»: «Cet homme est une île.» Les deux créent une **image**.
+T Au XIXe siècle, les poètes **symbolistes** ne veulent pas décrire les choses directement. Ils préfèrent suggérer par des images et des sons. Demande-toi toujours: quels sentiments cette image éveille-t-elle?
+K Auteur: la vraie personne. Narrateur: la voix du récit.
+K Comparaison avec «comme», métaphore sans «comme»
+K Image: que ressent-on?
+E Une métaphore expliquée :: «La ville était un four.» Un four (Ofen) est très chaud: on étouffe dans la ville.
+D le narrateur :: der Erzähler
+D la comparaison :: der Vergleich
+D la métaphore :: die Metapher
+D la voix :: die Stimme
+D éveiller un sentiment :: ein Gefühl wecken
+S Qui parle?
+N Texte inventé: «Je n’ai jamais compris pourquoi mon frère pleurait. Il avait tout.»
+Q Que sait-on du narrateur?
++ Il ne connaît pas les sentiments de son frère.
+- Il connaît toutes les pensées de sa famille.
+- Il est l’auteur du livre.
+! Il dit «je n’ai jamais compris»: sa vision est limitée.
+P Un narrateur dit: «Mon frère pleurait, mais il avait tout.» Quelle question faut-il se poser?
++ Le frère avait-il vraiment tout?
+- Le frère avait-il un vélo?
+- Le narrateur sait-il écrire?
+! Le narrateur peut se tromper. Il manquait sans doute quelque chose à son frère.
+S Lire une image
+N Texte inventé: «Entre eux, le silence était un mur.»
+Q Quelle figure de style voit-on ici?
++ une métaphore
+- une comparaison
+- une répétition
+! Il n’y a pas de «comme»: le silence est directement un mur.
+P «Entre eux, le silence était un mur.» Que signifie cette image?
++ Ils ne peuvent plus se parler.
+- Ils construisent une maison.
+- Ils aiment le calme.
+! Un mur sépare: le silence les sépare.
+G Pour faire une comparaison: «Le silence était ___ un mur.» :: comme | pareil à | semblable à | tel | tel qu’ :: Un petit mot ! Avec comme, la métaphore devient une comparaison.
+W Un narrateur peut se tromper. :: Surtout s’il dit «je»: il ne sait pas tout.
+W «Il pleut des cordes» est une image. :: Il n’y a pas de vraies cordes (Seile): il pleut très fort.
+F Meursault est l’auteur de *L’Étranger*. :: L’auteur est Albert Camus. Meursault raconte.
+F Une métaphore contient toujours «comme». :: «Comme» se trouve dans la comparaison.
+C «Fort comme un lion» est une ___. (Vergleich) :: comparaison :: Avec «comme»
+C La voix qui raconte l’histoire est le ___. (Erzähler) :: narrateur :: Pas l’auteur
+Z Quelle phrase contient une comparaison?
++ Ses yeux brillaient comme des étoiles.
+- Ses yeux étaient deux étoiles.
+- Ses yeux regardaient les étoiles.
+! «Comme» relie les yeux et les étoiles.
+X Que préfèrent les poètes symbolistes?
++ suggérer par des images
+- décrire exactement les objets
+- donner des leçons de morale
+! Ils évitent de nommer directement les choses.
+X «Son cœur est de pierre.» Que veut dire l’image?
++ Il ne montre aucune pitié.
+- Il est malade du cœur.
+- Il aime la montagne.
+! La pierre est dure et froide. Pitié: Mitleid.
+X Un texte dit «elle pensa que personne ne viendrait, et lui espérait le contraire». Quel est le narrateur?
++ un narrateur qui connaît plusieurs pensées
+- un narrateur qui dit toujours «je» dans le texte
+- un personnage qui ne comprend rien
+! Il sait ce qu’elle pense et ce qu’il espère.
+X Que représente souvent une route dans un récit?
++ la vie et ses choix
+- la colère des dieux
+- le prix de l’essence
+! On avance, on choisit un chemin: la route devient le symbole de la vie.

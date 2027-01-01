@@ -1,0 +1,221 @@
+# Prononcer correctement | 🗣️
+SUM Les lettres muettes, les voyelles nasales, la liaison et le rythme de la phrase française.
+SRC Wikipedia – Französische Sprache | https://de.wikipedia.org/wiki/Französische_Sprache
+SRC Wikibooks – Französisch: La prononciation | https://de.wikibooks.org/wiki/Französisch:_La_prononciation
+LIC CC BY-SA 4.0
+
+== Les lettres muettes
+FROM 1 2
+HOOK «Ils parlent»: on écrit dix lettres, mais on dit seulement [il paʁl].
+GOAL Tu sais quelles lettres on écrit sans les prononcer.
+T **Important**: cette application n’a pas de sons. Apprends ici les règles, puis écoute des enregistrements (Aufnahmen), répète à haute voix et fais-toi corriger par une personne qui parle bien français.
+T Les signes entre crochets [ ] sont l’**alphabet phonétique** (Lautschrift): ils montrent ce qu’on entend, pas ce qu’on écrit.
+T À la fin d’un mot, **la plupart des consonnes sont muettes** (stumm): peti**t**, gran**d**, troi**s**, beaucou**p**, ne**z**. Souvent, on prononce **c, r, f, l**: sac, mer, neuf, sel. Mais le r de **-er** à l’infinitif est muet: parler [paʁle].
+T **Le e final** est muet, mais il fait entendre la consonne: petit [pəti], petite [pətit]. **-ent** est muet quand c’est la terminaison d’un verbe: ils parlent [il paʁl]. **Le h** seul est toujours muet (mais ch = [ʃ] et ph = [f]).
+K Consonnes finales: souvent muettes
+K Le e final fait entendre la consonne: grand, grande
+K Le pluriel -s et le -ent des verbes ne s’entendent pas.
+E Masculin et féminin à l’oreille :: grand [ɡʁɑ̃], grande [ɡʁɑ̃d]
+D muet, muette :: stumm
+D la consonne :: der Konsonant
+D la voyelle :: der Vokal
+D prononcer :: aussprechen
+D la syllabe :: die Silbe
+S Ce qu’on entend
+N «Ma petite amie» et «mon petit frère»: dans petite, on entend le t. Dans petit, devant une consonne, on ne l’entend pas.
+Q Quelles formes de «parler» ont la même prononciation?
++ je parle, tu parles, ils parlent
+- je parle, nous parlons, ils parlent
+- tu parles, vous parlez, il parle
+! Les terminaisons -e, -es et -ent sont muettes.
+P Dans quel mot entend-on la dernière consonne écrite?
++ sac
+- trop
+- dent
+- gris
+! Le c final se prononce souvent: [sak]. Dans trop, dent et gris, la dernière lettre est muette.
+S Attention à -er et -ent
+N Parl**er**, parl**é**, parl**ez** se prononcent tous [paʁle]. À l’écrit, il faut réfléchir.
+Q Dans quel mot «-ent» se prononce-t-il?
++ vent
+- ils chantent
+- elles aiment
+! Vent (Wind) est un nom: [vɑ̃]. Dans les verbes à la troisième personne du pluriel, -ent est muet.
+G Écris l’infinitif de [ʃɑ̃te]: ___. (singen) :: chanter :: -er, r muet ! Le r de l’infinitif en -er ne s’entend pas.
+W Le h au début d’un mot français est muet. :: On dit [ɔm] pour homme.
+W On n’entend pas le -s du pluriel dans «des tables». :: C’est l’article des qui montre le pluriel.
+F On prononce le -ent dans «ils mangent». :: On dit [il mɑ̃ʒ], comme il mange.
+F Le e final de «grande» ne change rien à la prononciation. :: Il fait entendre le d.
+C Une lettre qu’on écrit sans la prononcer est ___. (stumm, m…) :: muette :: Féminin
+C Le féminin de [pəti] s’écrit ___. (klein) :: petite :: On entend le t.
+Z Comment se prononce «beaucoup»?
++ [boku]
+- [bokup]
+- [beauku]
+! Le p final est muet, et eau se prononce [o].
+X Quels mots se prononcent de la même manière?
++ parler et parlez
+- parle et parlé
+- parlons et parlent
+! Les deux se prononcent [paʁle].
+X Dans «trois petits chats», combien de -s finaux entend-on?
++ zéro
+- un
+- deux
+- trois
+! Devant une consonne ou à la fin, ces -s sont muets.
+X Que fait le e final dans «verte»?
++ Il fait entendre le t.
+- Il se prononce comme é.
+- Il rend le t muet.
+! Vert [vɛʁ], verte [vɛʁt].
+X Quel mot a un r final muet?
++ donner
+- hiver
+- mer
+! Le r est muet dans les infinitifs en -er. Dans mer et hiver, on l’entend.
+
+== Voyelles nasales et sons difficiles
+FROM 1 2
+HOOK Vin, vent, vont: trois mots, trois sons, et aucun n à prononcer.
+GOAL Tu distingues les voyelles nasales et les sons ou, u et eu.
+T Pour une **voyelle nasale**, l’air passe aussi par le nez. Le n ou le m ne se prononce pas: il indique seulement le son.
+T Il y a quatre nasales: **[ɑ̃]** an, am, en, em (chambre, vent); **[ɔ̃]** on, om (pont, nom); **[ɛ̃]** in, im, ain, ein, ien (vin, pain, bien); **[œ̃]** un (brun). Beaucoup de gens prononcent aujourd’hui [œ̃] comme [ɛ̃].
+T Il n’y a **pas de nasale** si une voyelle ou un deuxième n ou m suit dans le mot: bon [bɔ̃], mais bonne [bɔn]; un [œ̃], mais une [yn].
+T **ou** se prononce [u] comme le u allemand (vous), **u** se prononce [y] comme le ü allemand (tu). **oi** se dit [wa] (moi), **au, eau** se disent [o], **ai** se dit souvent [ɛ] (lait), **ch** se dit [ʃ] (chat), **gn** se dit [ɲ] (montagne).
+K an, en = [ɑ̃]; on = [ɔ̃]; in, ain = [ɛ̃]
+K Voyelle + nn ou n + voyelle: pas de nasale
+K ou = [u], u = [y]
+E Une seule lettre change tout :: dessous [dəsu] (darunter), dessus [dəsy] (darauf)
+D la voyelle nasale :: der Nasalvokal
+D le son :: der Laut
+D distinguer :: unterscheiden
+D l’oreille (f) :: das Ohr
+S Nasale ou non?
+N Un musicien [myzisjɛ̃], une musicienne [myzisjɛn]. Le féminin n’a plus de nasale.
+Q Quel mot contient une voyelle nasale?
++ italien
+- italienne
+- fine
+- bonne
+! Dans italien, le n est à la fin: [italjɛ̃]. Ailleurs, une voyelle ou un deuxième n suit.
+P Quels mots ont la même voyelle?
++ pain et vin
+- pont et pain
+- vent et vin
+! Pain [pɛ̃] et vin [vɛ̃] ont la nasale [ɛ̃].
+S Ou, u, oi
+N Pour dire [y], mets la langue comme pour «i» et les lèvres (Lippen) comme pour «u».
+Q Comment se prononce le u de «rue»?
++ [y], comme ü
+- [u], comme u
+- [ø], comme ö
+! Rue se dit [ʁy]. Roue (Rad) se dit [ʁu].
+G Le contraire de «dessus» est «___» (on entend [u]). :: dessous :: Deux lettres pour [u] ! Dessous s’écrit avec ou: darunter.
+G [mwa] s’écrit «___». (mir, mich) :: moi :: oi = [wa] ! Les lettres oi se prononcent [wa].
+W Dans «bonne», il n’y a pas de voyelle nasale. :: Deux n suivent: [bɔn].
+W «En» et «an» se prononcent souvent de la même façon. :: Les deux donnent [ɑ̃].
+F Dans «pont», il faut prononcer le n et le t. :: On dit [pɔ̃].
+F «Tu» se prononce comme «tout». :: Tu a le son [y], tout a le son [u].
+C Dans «cham-pi-gnon», il y a deux voyelles ___. (n…) :: nasales :: Féminin pluriel
+C Le son [u] de «vous» s’écrit avec deux ___. (Buchstaben) :: lettres :: o et u
+Z Quel mot se prononce [vɑ̃]?
++ vent
+- vin
+- vont
+! Vent a la nasale [ɑ̃], vin [ɛ̃], vont [ɔ̃].
+X Pourquoi «une» n’a-t-il pas de nasale?
++ Une voyelle suit le n.
+- Le mot est trop court.
+- Le u est muet.
+! Après le n, il y a un e: [yn].
+X Quel mot contient le son [ɲ]?
++ montagne
+- manger
+- longue
+! Gn se prononce [ɲ], comme dans «Kognak».
+X Comment se prononce «chaud»?
++ [ʃo]
+- [tʃaud]
+- [ʃod]
+- [kau]
+! Ch = [ʃ], au = [o], et le d est muet.
+X Quelle paire change seulement entre [u] et [y]?
++ roue, rue
+- rue, rie
+- roi, rue
+! Roue [ʁu], rue [ʁy].
+
+== La liaison et le rythme
+FROM 1
+HOOK Ils ont [z], ils sont [s]: une seule consonne sépare «haben» et «sein».
+GOAL Tu fais les liaisons obligatoires et tu accentues à la fin du groupe.
+T **La liaison**: une consonne finale muette se prononce quand le mot suivant commence par une **voyelle** ou un h muet: les‿amis [lezami], un‿homme [œ̃nɔm], vous‿avez [vuzave].
+T Elle est **obligatoire** après l’article (les‿enfants), le pronom (ils‿ont), l’adjectif devant le nom (petit‿ami) et après en, dans, très ou chez. En liaison, **s et x** se disent **[z]**, **d** se dit **[t]**: grand‿arbre [ɡʁɑ̃taʁbʁ].
+T **Pas de liaison** après «et» (un café et | une eau), ni après un nom au singulier (un étudiant | anglais), ni devant le **h aspiré**: les | haricots (Bohnen), la | haine (Hass). Devant ces mots, il n’y a pas non plus d’apostrophe.
+T **Le rythme**: en allemand, chaque mot a son accent. En français, on accentue seulement **la dernière syllabe du groupe**: «Il a acheté une petite mai**son**.» Les mots s’enchaînent sans pause.
+K Consonne muette + voyelle = liaison
+K s et x = [z]; d = [t]
+K Accent sur la dernière syllabe du groupe
+E Haben oder sein? :: ils‿ont [ilzɔ̃] (sie haben), ils sont [ilsɔ̃] (sie sind)
+D la liaison :: die Bindung (zweier Wörter)
+D obligatoire :: obligatorisch
+D le h aspiré :: das «gehauchte» h (trennt, bleibt aber stumm)
+D le rythme :: der Rhythmus
+D accentuer :: betonen
+S Faire la liaison
+N Nous‿habitons dans‿un petit‿appartement. Trois liaisons: [z], [z], [t].
+Q Où faut-il faire la liaison?
++ deux enfants
+- deux filles
+- les haricots
+- toi et elle
+! Deux est suivi d’une voyelle: [døzɑ̃fɑ̃]. Filles commence par une consonne, haricot a un h aspiré, et après et on ne lie pas.
+P Comment se prononce le d dans «un grand homme»?
++ comme un t
+- comme un z
+- Il est muet.
+! En liaison, le d se prononce [t].
+S Le h aspiré et le rythme
+N On dit **l’**hôtel (h muet), mais **le** héros (h aspiré). Le dictionnaire marque le h aspiré, souvent par une étoile.
+Q Quelle forme est correcte?
++ le haricot
+- l’haricot
+- le’haricot
+! Haricot a un h aspiré: pas d’apostrophe.
+P Où est l’accent dans «Je voudrais un café»?
++ sur -fé
+- sur vou-
+- sur je
+! L’accent est sur la dernière syllabe du groupe.
+W Dans «vous êtes», on entend [z]. :: Le s de vous se lie à la voyelle.
+W Un h aspiré est muet, lui aussi. :: Mais il empêche la liaison et l’apostrophe.
+F Après «et», on fait toujours la liaison. :: On ne la fait jamais après et.
+F En français, on accentue fortement le début de chaque mot. :: L’accent est à la fin du groupe de mots.
+C Dans «héros», le h est ___: il empêche la liaison. (a…) :: aspiré :: Contraire du h muet, ici
+C En liaison, le x de «dix amis» se prononce comme la lettre ___. :: z :: Une lettre
+Z Que signifie [ilzɔ̃]?
++ sie haben
+- sie sind
+- sie singen
+! Ils‿ont avec [z]: avoir. Ils sont avec [s]: être.
+X Quelle expression n’a pas de liaison?
++ les héros
+- les hôtels
+- les hommes
+! Héros a un h aspiré. Hôtel et homme ont un h muet.
+X Quel son entend-on entre «très» et «important»?
++ [z]
+- [s]
+- [t]
+! En liaison, le s se prononce [z].
+X Une élève accentue chaque mot comme en allemand. Que lui conseilles-tu?
++ Accentue la fin du groupe.
+- Accentue le début des noms.
+- Parle le plus vite possible.
+! Le français met l’accent sur la dernière syllabe du groupe.
+X Comment prononce-t-on «un ami»?
++ [œ̃nami]
+- [œ̃ami]
+- [ynami]
+! Le n se lie à la voyelle. [ynami] s’écrit «une amie».
