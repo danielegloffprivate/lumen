@@ -4,10 +4,14 @@ SRC Wikipedia – Argument | https://de.wikipedia.org/wiki/Argument
 SRC Wikipedia – Symbolismus (Literatur) | https://de.wikipedia.org/wiki/Symbolismus_(Literatur)
 SRC Wikipedia – Albert Camus | https://de.wikipedia.org/wiki/Albert_Camus
 SRC Wikipedia – Erörterung | https://de.wikipedia.org/wiki/Erörterung
+SRC Wikipedia – Gedichtinterpretation | https://de.wikipedia.org/wiki/Gedichtinterpretation
+SRC Wikipedia – Erzählperspektive | https://de.wikipedia.org/wiki/Erzählperspektive
+SRC Wikipedia – Liste rhetorischer Stilmittel | https://de.wikipedia.org/wiki/Liste_rhetorischer_Stilmittel
 LIC CC BY-SA 4.0
 
 == Une idée, une preuve, une explication
-FROM 1 4
+FROM 1 4 5
+BEYOND die französischen Wendungen zum Deuten
 HOOK «Je pense qu’il est triste.» Et comment le sais-tu?
 GOAL Tu construis une interprétation en trois étapes.
 T **Interpréter** (deuten), c’est dire ce que le texte signifie et pourquoi. Un résumé répond à «quoi?», une interprétation répond à «qu’est-ce que cela montre?».
@@ -78,7 +82,7 @@ X Comment relier une citation à une idée?
 ! Il faut dire ce que l’expression signifie.
 
 == Narrateur, images et symboles
-FROM 2 3
+FROM 2 3 6 7
 HOOK Celui qui dit «je» n’est pas l’auteur.
 GOAL Tu analyses la voix du narrateur, les images et les symboles.
 T **L’auteur** est la vraie personne qui écrit. **Le narrateur** est la voix qui raconte. Dans *L’Étranger* de Camus, le narrateur est Meursault, pas Camus.

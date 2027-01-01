@@ -6,10 +6,13 @@ SRC Wikipedia – Amerikanische Literatur | https://de.wikipedia.org/wiki/Amerik
 SRC Wikipedia – Hermeneutik | https://de.wikipedia.org/wiki/Hermeneutik
 SRC Wikipedia – Elisabethanisches Theater | https://de.wikipedia.org/wiki/Elisabethanisches_Theater
 SRC Wikipedia – American Dream | https://de.wikipedia.org/wiki/American_Dream
+SRC Wikipedia – Gedichtinterpretation | https://de.wikipedia.org/wiki/Gedichtinterpretation
+SRC Wikipedia – Charles Dickens | https://de.wikipedia.org/wiki/Charles_Dickens
 LIC CC BY-SA 4.0
 
 == The author's life: a key, not the answer
-FROM 4 3
+FROM 3 7
+BEYOND die Warnung, ein Werk nicht als Tagebuch des Autors zu lesen
 HOOK The poet wrote “I am dying of love”. Maybe he just had a deadline.
 GOAL You can use facts from an author's life carefully and only where they help.
 FIG 1.1 intro :: The short cut from the life to the meaning flies over the work itself.
@@ -78,7 +81,8 @@ X When is a fact from the author's life useful in the exam?
 ! Otherwise it only costs time.
 
 == The age in the work, the work in its age
-FROM 1 2 3 5 6
+FROM 1 2 3 5 8
+BEYOND die drei Beziehungen von Werk und Zeit (spiegeln, kritisieren, beeinflussen)
 HOOK A book is a child of its time. Sometimes it is a child that talks back.
 GOAL You can explain how a work reflects its age, criticises it or even changes it.
 FIG 1.0 intro :: Author and book both stand inside the age they belong to.
@@ -125,7 +129,7 @@ Z Which verb says that a book changed something?
 + to influence
 - to describe
 ! To influence = beeinflussen.
-X A play shows witches around 1606. What should you know about the time?
+X A play shows witches in the early 1600s. What should you know about the time?
 + Many people really believed in witches.
 - Witches were invented by the cinema.
 - Nobody was interested in magic.

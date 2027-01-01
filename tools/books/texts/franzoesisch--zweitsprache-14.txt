@@ -2,10 +2,12 @@
 SUM Commencer, réagir, demander de répéter et finir une conversation. Ici, tu t’entraînes avec des dialogues écrits.
 SRC Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen | https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen
 SRC Wikipedia – Romandie | https://de.wikipedia.org/wiki/Romandie
+SRC Wikibooks – Französisch: leçon 2 - grammaire | https://de.wikibooks.org/wiki/Französisch:_leçon_2_-_grammaire
 LIC CC BY-SA 4.0
 
 == Entrer dans la conversation
-FROM 1 2
+FROM 1 3
+BEYOND die Wendungen, um ein Gespräch zu beginnen und in Gang zu halten
 HOOK Un silence après «Ça va?» Trois petites phrases suffisent pour continuer.
 GOAL Tu commences une conversation, tu choisis tu ou vous et tu relances.
 T Au niveau B2, on parle avec des personnes francophones de manière assez **spontanée**. Lire ne suffit pas: **parle à haute voix** et cherche une personne pour pratiquer, par exemple en tandem ou en Suisse romande. Cette application ne peut pas écouter.
@@ -76,6 +78,7 @@ X Quelle phrase commence bien une question à un inconnu?
 
 == Comprendre, réagir, interrompre
 FROM 1
+BEYOND die Wendungen zum Nachfragen, Reagieren und Zeitgewinnen
 HOOK «Pardon?» est la phrase la plus utile du français.
 GOAL Tu demandes de répéter, tu montres ta réaction et tu prends la parole poliment.
 T Personne ne comprend tout. Dis-le simplement: «**Pardon?**», «Vous pouvez répéter, s’il vous plaît?», «Plus lentement, s’il vous plaît», «**Que veut dire** ce mot?».

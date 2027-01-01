@@ -3,10 +3,12 @@ SUM Choisir le bon niveau de langue, trouver le mot précis et donner des nuance
 SRC Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen | https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen
 SRC Wikipedia – Französische Sprache | https://de.wikipedia.org/wiki/Französische_Sprache
 SRC Wikipedia – Erörterung | https://de.wikipedia.org/wiki/Erörterung
+SRC Wikibooks – Französisch: leçon 2 - grammaire | https://de.wikibooks.org/wiki/Französisch:_leçon_2_-_grammaire
 LIC CC BY-SA 4.0
 
 == Le bon niveau de langue
-FROM 1 2
+FROM 1 2 4
+BEYOND die drei Sprachebenen und die umgangssprachlichen Wörter
 HOOK «Salut, t’as deux minutes?» À ton ami, oui. À ton examinateur, non.
 GOAL Tu choisis entre la langue familière, courante et soutenue.
 T Le français a plusieurs **niveaux de langue** (registres). **Familier** (umgangssprachlich): avec les amis. **Courant** (Standard): avec tout le monde. **Soutenu** (gehoben): dans la littérature et les lettres officielles.
@@ -76,7 +78,8 @@ X Que veut dire «soutenu» quand on parle de la langue?
 ! On trouve cette langue dans la littérature et les lettres officielles.
 
 == Des mots précis et des nuances
-FROM 1 3
+FROM 1
+BEYOND die Wörter für Menge, Häufigkeit und Wahrscheinlichkeit
 HOOK Entre «tous» et «aucun», il y a beaucoup de place.
 GOAL Tu rends tes phrases plus précises et plus prudentes.
 T Au niveau B2, on s’exprime avec **clarté et nuance**. Une phrase trop absolue est facile à attaquer: «Les jeunes ne lisent plus.» Mieux: «**Beaucoup de** jeunes lisent **moins** de romans **qu’avant**.»

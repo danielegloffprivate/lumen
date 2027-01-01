@@ -3,10 +3,12 @@ SUM Comprendre qui pense quoi quand plusieurs personnes parlent. Ici, tu t’ent
 SRC Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen | https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen
 SRC Wikipedia – Argument | https://de.wikipedia.org/wiki/Argument
 SRC Wikipedia – Erörterung | https://de.wikipedia.org/wiki/Erörterung
+SRC Wikipedia – Französische Sprache | https://de.wikipedia.org/wiki/Französische_Sprache
 LIC CC BY-SA 4.0
 
 == Qui pense quoi?
 FROM 1 2
+BEYOND die Wendungen zur Meinung, die Notiztabelle
 HOOK Trois personnes parlent, deux sont d’accord. Mais lesquelles?
 GOAL Tu notes l’opinion et la raison de chaque personne dans une discussion.
 T Au niveau B2, on suit une discussion assez longue si le thème est connu. **Important**: cette application n’a pas de sons. Entraîne ton oreille ailleurs, avec la radio, des podcasts ou des films en français.
@@ -81,7 +83,8 @@ X Que note-t-on d’abord pour chaque personne?
 ! On veut savoir qui est pour et qui est contre.
 
 == Entendre les nuances
-FROM 1 3
+FROM 1 4
+BEYOND die Wendungen für Teilzustimmung, Zweifel und Einwand, die Füllwörter
 HOOK «Oui, mais …» veut souvent dire non.
 GOAL Tu comprends un accord partiel, un doute et une objection polie.
 T Dans une vraie discussion, les gens disent rarement un simple oui ou non. Ils donnent un **accord partiel** (teilweise Zustimmung): «Tu as raison sur ce point, mais …». L’idée importante vient **après le «mais»**.

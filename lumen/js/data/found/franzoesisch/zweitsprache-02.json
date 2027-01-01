@@ -25,6 +25,11 @@
     "kind": "url",
     "name": "Wikipedia – Voltaire",
     "url": "https://de.wikipedia.org/wiki/Voltaire"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Liste rhetorischer Stilmittel",
+    "url": "https://de.wikipedia.org/wiki/Liste_rhetorischer_Stilmittel"
    }
   ]
  },
@@ -278,7 +283,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "neue Abschnitte erkennen und mit Kurztiteln festhalten"
     },
     {
      "title": "Idée principale, argument, exemple",
@@ -513,7 +519,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Probe durch Weglassen, der Platz der Hauptidee im Abschnitt"
     },
     {
      "title": "Le ton et l’intention de l’auteur",
@@ -526,8 +533,8 @@
        "location": "Wikipedia – Voltaire, CC BY-SA 4.0"
       },
       {
-       "source": 3,
-       "location": "Wikipedia – Französische Literatur, CC BY-SA 4.0"
+       "source": 5,
+       "location": "Wikipedia – Liste rhetorischer Stilmittel, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -741,7 +748,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "Ton und Absicht eines Textes an den Wörtern erkennen"
     }
    ]
   }

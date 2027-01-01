@@ -6,10 +6,16 @@ SRC Wikipedia – Voltaire | https://de.wikipedia.org/wiki/Voltaire
 SRC Wikipedia – Émile Zola | https://de.wikipedia.org/wiki/Émile_Zola
 SRC Wikipedia – Albert Camus | https://de.wikipedia.org/wiki/Albert_Camus
 SRC Wikipedia – Aufklärung | https://de.wikipedia.org/wiki/Aufklärung
+SRC Wikipedia – Gedichtinterpretation | https://de.wikipedia.org/wiki/Gedichtinterpretation
+SRC Wikipedia – Tartuffe | https://de.wikipedia.org/wiki/Tartuffe
+SRC Wikipedia – Candide oder der Optimismus | https://de.wikipedia.org/wiki/Candide_oder_der_Optimismus
+SRC Wikipedia – Die Pest | https://de.wikipedia.org/wiki/Die_Pest
+SRC Wikipedia – Naturalismus (Literatur) | https://de.wikipedia.org/wiki/Naturalismus_(Literatur)
 LIC CC BY-SA 4.0
 
 == Relier la vie et l’œuvre: la méthode
-FROM 2 1 5
+FROM 2 1 5 7
+BEYOND der Grundsatz, dass Figur und Autor nicht dasselbe sind
 HOOK Un auteur n’est pas son personnage, mais il ne sort pas de nulle part.
 GOAL Tu relies une œuvre à la vie et au temps de l’auteur avec des faits utiles.
 T Pose trois questions. **L’auteur**: quelles expériences et quelles idées comptent pour ce livre? **Le temps**: que se passe-t-il dans la société? **L’œuvre**: où voit-on ces éléments dans le texte?
@@ -79,7 +85,7 @@ X Hugo a vécu en exil. Quel lien avec son œuvre est prudent?
 ! «A pu» laisse une place au doute. Hugo a vécu en exil pendant des années.
 
 == Deux exemples avant 1800: Molière et Voltaire
-FROM 1 3 6
+FROM 1 3 6 8 9
 HOOK Une comédie interdite pendant cinq ans: de quoi avait-on si peur?
 GOAL Tu expliques le lien entre *Tartuffe*, *Candide* et leur époque.
 T **Molière** (1622–1673) s’appelait en réalité Jean-Baptiste Poquelin. Il était auteur, acteur et chef de troupe. Le roi **Louis XIV** le protégeait.
@@ -148,7 +154,7 @@ X Que signifie «cultiver notre jardin» dans *Candide*?
 ! Le travail concret remplace les grandes théories.
 
 == Deux exemples après 1800: Zola et Camus
-FROM 4 5
+FROM 4 5 10 11
 HOOK L’un étudie la société, l’autre demande si la vie a un sens.
 GOAL Tu expliques le lien entre Zola, Camus et leur temps.
 T Au XIXe siècle, l’**industrie** change la France: usines, mines, grandes villes, mais aussi misère. **Émile Zola** (1840–1902) veut montrer cette réalité.

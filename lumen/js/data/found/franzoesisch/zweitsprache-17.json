@@ -25,6 +25,11 @@
     "kind": "url",
     "name": "Wikipedia – Romandie",
     "url": "https://de.wikipedia.org/wiki/Romandie"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Schweizer Französisch",
+    "url": "https://de.wikipedia.org/wiki/Schweizer_Französisch"
    }
   ]
  },
@@ -261,7 +266,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "der Vergleich mit dem Deutschen: Nebensatz, zusammengesetzte Nomen, Grossschreibung"
     },
     {
      "title": "Verben, die sich anders verhalten",
@@ -519,6 +525,10 @@
       {
        "source": 2,
        "location": "Wikipedia – Französische Sprache, CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Schweizer Französisch, CC BY-SA 4.0"
       }
      ],
      "overview": [

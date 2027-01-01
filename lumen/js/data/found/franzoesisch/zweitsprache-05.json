@@ -30,6 +30,21 @@
     "kind": "url",
     "name": "Wikibooks – Französisch: Le gérondif",
     "url": "https://de.wikibooks.org/wiki/Französisch:_Le_gérondif"
+   },
+   {
+    "kind": "url",
+    "name": "Wikibooks – Französisch: leçon 2 - grammaire",
+    "url": "https://de.wikibooks.org/wiki/Französisch:_leçon_2_-_grammaire"
+   },
+   {
+    "kind": "url",
+    "name": "Wikibooks – Französisch: Le subjonctif",
+    "url": "https://de.wikibooks.org/wiki/Französisch:_Le_subjonctif"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Schweizer Französisch",
+    "url": "https://de.wikipedia.org/wiki/Schweizer_Französisch"
    }
   ]
  },
@@ -46,6 +61,10 @@
       {
        "source": 1,
        "location": "Wikipedia – Falscher Freund, CC BY-SA 4.0"
+      },
+      {
+       "source": 6,
+       "location": "Wikibooks – Französisch: leçon 2 - grammaire, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -299,7 +318,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Nachsilben für Nomen aus Verben und Adjektiven (-ment, -ance, -esse …)"
     },
     {
      "title": "Wörter ersetzen: Synonym, Gegenteil, Umschreibung",
@@ -556,7 +576,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "Synonyme, Gegenteile und das Umschreiben, das Wörterbuchverbot"
     },
     {
      "title": "Sätze umformen",
@@ -839,7 +860,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Nominalisierung (augmenter: l’augmentation), à cause de, grâce à, malgré"
     },
     {
      "title": "Verknüpfungswörter: Grund, Folge, Gegensatz",
@@ -850,6 +872,10 @@
       {
        "source": 4,
        "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
+      },
+      {
+       "source": 7,
+       "location": "Wikibooks – Französisch: Le subjonctif, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -1103,7 +1129,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Bedeutung der Verknüpfungswörter (puisque, cependant, même si …)"
     },
     {
      "title": "Falsche Freunde",
@@ -1118,6 +1145,10 @@
       {
        "source": 2,
        "location": "Wikipedia – Liste falscher Freunde, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Schweizer Französisch, CC BY-SA 4.0"
       }
      ],
      "overview": [

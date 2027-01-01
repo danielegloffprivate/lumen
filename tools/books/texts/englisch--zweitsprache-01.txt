@@ -5,10 +5,13 @@ SRC Wikipedia – Erzählperspektive | https://de.wikipedia.org/wiki/Erzählpers
 SRC Wikipedia – Kurzgeschichte | https://de.wikipedia.org/wiki/Kurzgeschichte
 SRC Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen | https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen
 SRC Wikipedia – Hermeneutik | https://de.wikipedia.org/wiki/Hermeneutik
+SRC Wikipedia – Drama | https://de.wikipedia.org/wiki/Drama
+SRC Wikipedia – Liste rhetorischer Stilmittel | https://de.wikipedia.org/wiki/Liste_rhetorischer_Stilmittel
 LIC CC BY-SA 4.0
 
 == What kind of text is this?
-FROM 1 3 4
+FROM 1 3 4 6 7
+BEYOND die Lesearten skimming, scanning und close reading
 HOOK A recipe, a poem and a speech all use words. But you read them in three different ways.
 GOAL You can recognise the kind of text and choose the right way to read it.
 T **Two big families.** **Factual texts** (Sachtexte) inform, explain or argue about the real world: news reports, essays, interviews. **Literary texts** create a world of their own: stories, plays, poems.
@@ -81,7 +84,8 @@ X What should you do first with a long text?
 ! First get the general idea. Details come later.
 
 == Between the lines
-FROM 5 3
+FROM 5 3 4 7
+BEYOND Schlüsse aus Hinweisen ziehen und am Text belegen
 HOOK “Nice haircut”, she said, and looked away quickly. Did she like it?
 GOAL You can understand what a text suggests without saying it directly.
 FIG 1.0 intro :: What the text says is only the tip. Most of the meaning lies below the surface.
@@ -156,6 +160,7 @@ X A story often mentions that a character's shoes are broken. What should you do
 
 == Who is telling the story?
 FROM 2
+BEYOND der unzuverlässige Erzähler
 HOOK The author is 45 and lives in London. The “I” in the book is twelve and lives on a ship.
 GOAL You can recognise the narrator and the point of view and say what effect they have.
 FIG 2.0 intro :: The voice that tells a story can sit inside a character, stand next to one, or look down on all of them.

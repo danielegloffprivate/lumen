@@ -8,7 +8,8 @@ SRC Wikipedia – Liste falscher Freunde | https://de.wikipedia.org/wiki/Liste_f
 LIC CC BY-SA 4.0
 
 == Menschen und Gefühle
-FROM 1 5
+FROM 2
+BEYOND der Wortschatz zu Charakter und Gefühlen, der Unterschied von -ed und -ing
 HOOK Good, nice, bad: Mit drei Wörtern kommst du weit, aber nicht durch die Matura.
 GOAL Du kannst Aussehen, Charakter und Gefühle genau beschreiben.
 FIG 1.0 intro :: Ein Wort kennen heisst mehr als die Übersetzung wissen: Schreibung, Klang, Partner und Grammatik gehören dazu.
@@ -80,7 +81,8 @@ X «He is very ambitious.» Was will er?
 ! Ambitious = ehrgeizig.
 
 == Alltag, Wohnen und Essen
-FROM 1 3 4
+FROM 4 5
+BEYOND der übrige Wortschatz zu Wohnen, Haushalt, Essen und Einkaufen
 HOOK Flat oder apartment, biscuit oder cookie? Zwei Länder, zwei Wörter, beides richtig.
 GOAL Du kannst über Wohnen, Haushalt, Essen und Einkaufen sprechen und kennst britische und amerikanische Wörter.
 T **Wohnen.** flat (Wohnung, US: apartment), ground floor (Erdgeschoss, US: first floor), neighbour (Nachbar), landlord (Vermieter), rent (Miete), furniture (Möbel), move in / move out (ein-, ausziehen).
@@ -162,7 +164,8 @@ X These shoes don't …. They are too small.
 ! Die Grösse passt nicht: fit.
 
 == Körper, Gesundheit und Sport
-FROM 1 5
+FROM 2
+BEYOND der Wortschatz zu Körper, Gesundheit und Sport
 HOOK Beim Arzt solltest du nicht nach einem physicist fragen. Der erklärt dir nur die Schwerkraft.
 GOAL Du kannst über Beschwerden, Gesundheit und Sport sprechen.
 T **Körper.** shoulder (Schulter), knee (Knie, k ist stumm), ankle (Fussknöchel), throat (Hals innen), neck (Hals aussen, Nacken), stomach (Magen), chest (Brust), skin (Haut).
@@ -226,7 +229,8 @@ X «You'd better see a doctor.» Was ist das?
 ! Had better + Grundform: Du solltest besser …
 
 == Schule, Arbeit und Geld
-FROM 1 2 5
+FROM 2
+BEYOND der Wortschatz zu Schule, Arbeit und Geld
 HOOK Ein Gymnasium ist auf Englisch eine Turnhalle. Wie erzählst du also von deiner Schule?
 GOAL Du kannst über Ausbildung, Beruf und Geld sprechen.
 T **Schule.** subject (Fach), mark (Note, US: grade), pass / fail an exam (bestehen / nicht bestehen), take an exam (ablegen), knowledge (Wissen), skills (Fähigkeiten), degree (Studienabschluss). Gymnasium: grammar school (UK) oder academic high school.
@@ -303,7 +307,8 @@ X Welcher Satz ist richtig?
 ! Knowledge ist nicht zählbar. Man sagt gain knowledge.
 
 == Reisen, Stadt und Umwelt
-FROM 1 3
+FROM 2
+BEYOND der Wortschatz zu Reisen, Stadt und Umwelt
 HOOK Travel, trip, journey, voyage: vier Wörter für «Reise», aber nicht beliebig austauschbar.
 GOAL Du kannst über Reisen, Verkehr, Natur und Umweltschutz sprechen.
 T **Reisen.** **trip** (hin und zurück, oft kurz), **journey** (der Weg), **travel** (Verb: reisen; allgemein), **voyage** (lange Seereise). go on holiday (US: vacation), book a flight, luggage (Gepäck, nicht zählbar), platform (Gleis), delay (Verspätung).
@@ -373,7 +378,8 @@ X Was ist die amerikanische Form von «on holiday»?
 ! In den USA meint holiday meist einen Feiertag.
 
 == Gesellschaft, Politik und Medien
-FROM 1 2
+FROM 2
+BEYOND der Wortschatz zu Gesellschaft, Politik und Medien
 HOOK Maturatexte sprechen selten über Haustiere. Öfter geht es um Rechte, Medien und Macht.
 GOAL Du verstehst und brauchst Wörter zu Gesellschaft, Politik und Medien.
 T **Gesellschaft.** society (Gesellschaft), population (Bevölkerung), poverty (Armut), wealth (Reichtum), equality (Gleichheit), discrimination, prejudice (Vorurteil), diversity (Vielfalt), refugee (Flüchtling), immigrant (Einwanderin), citizen (Bürger).
@@ -439,7 +445,8 @@ X He checks his phone every two minutes. He is … to it.
 ! Addicted to = süchtig nach.
 
 == Verbindungswörter und genaue Verben
-FROM 2 1
+FROM 2
+BEYOND die Verbindungswörter und die Verben des Sagens
 HOOK Ein guter Text klebt zusammen. Der Leim heisst however, therefore, although.
 GOAL Du kannst Gedanken klar verbinden und Texte mit genauen Verben wiedergeben.
 T **Aufzählen und ergänzen.** first(ly), in addition (ausserdem), moreover (darüber hinaus), also, finally (schliesslich).

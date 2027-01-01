@@ -6,10 +6,14 @@ SRC Wikipedia – Gattung (Literatur) | https://de.wikipedia.org/wiki/Gattung_(L
 SRC Wikipedia – William Shakespeare | https://de.wikipedia.org/wiki/William_Shakespeare
 SRC Wikipedia – Kurzgeschichte | https://de.wikipedia.org/wiki/Kurzgeschichte
 SRC Wikipedia – Elisabethanisches Theater | https://de.wikipedia.org/wiki/Elisabethanisches_Theater
+SRC Wikipedia – Sonett | https://de.wikipedia.org/wiki/Sonett
+SRC Wikipedia – Tragödie | https://de.wikipedia.org/wiki/Tragödie
+SRC Wikipedia – Novelle | https://de.wikipedia.org/wiki/Novelle
 LIC CC BY-SA 4.0
 
 == The identity card of a book
-FROM 1 3 5
+FROM 1 3 5 7 8 9
+BEYOND die Regeln zur Leseliste
 HOOK “It's a book by a man about a girl.” With four small facts you sound like an expert.
 GOAL You can choose works that fulfil the exam rules and introduce each one in two sentences.
 FIG 1.0 intro :: Four facts are the address of a book: author, title, genre, period.
@@ -18,7 +22,7 @@ T **Choosing your works.** You choose from the official reading list (Literaturl
 T **Genres.** **Novel** (Roman): long story in prose. **Novella:** shorter. **Short story:** can be read in one sitting. **Play** (Drama): written for the stage, as **tragedy** (unhappy ending) or **comedy**. **Poem** (Gedicht), for example the **sonnet** with 14 lines.
 T **False friends.** A **novel** is a Roman, not a Novelle. A **play** is a Theaterstück. And a **roman** does not exist as a genre in English: Roman means römisch.
 K Title in italics or underlined, author's name spelt correctly, genre with the exact word.
-E Introducing :: “Macbeth” is a tragedy by William Shakespeare from the Renaissance, written around 1606 under James I.
+E Introducing :: “Macbeth” is a tragedy by William Shakespeare from the Renaissance, written under James I and first printed in 1623.
 E Choosing :: one play by Shakespeare, one Victorian novel, one modern American play
 E Practical tip :: Choose books you really want to read twice.
 D genre :: kind of literary work: novel, play, poem …

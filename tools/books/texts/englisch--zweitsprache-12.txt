@@ -7,7 +7,8 @@ SRC Wikipedia – Englische Sprache | https://de.wikipedia.org/wiki/Englische_Sp
 LIC CC BY-SA 4.0
 
 == The right tone for the right person
-FROM 1 4
+FROM 1 2
+BEYOND die Stilebenen, die Grussformeln in E-Mails, die höflichen Bitten
 HOOK “Hey, what's up?” is fine for a friend. For the head teacher it is a small disaster.
 GOAL You can switch between informal, neutral and formal English in speech and writing.
 FIG 1.0 intro :: The same message in two registers: one for friends, one for official situations.
@@ -77,7 +78,8 @@ X Which sentence is neutral?
 ! Gonna and grab are slang. Purchase nourishment sounds much too formal.
 
 == Say it exactly
-FROM 1 4
+FROM 1
+BEYOND die starken Adjektive und das Umschreiben unbekannter Wörter
 HOOK The food was good, the film was good, the day was good. So nobody knows anything.
 GOAL You can replace weak words by exact ones and explain a word you do not know.
 T **Weak words.** good, bad, nice, thing, big, get, make. They are not wrong, but they say little. Ask: good **in what way?**
@@ -152,6 +154,7 @@ X Which sentence gives the clearest picture?
 
 == Typical mistakes of German speakers
 FROM 2 3
+BEYOND die Fehler bei Präpositionen, there is und want + Person + to
 HOOK Ten mistakes give almost every German speaker away. Get rid of them, and you sound one level better.
 GOAL You can recognise and correct the most frequent transfer mistakes.
 T **Verbs.** “He have” → He **has**. “I am here since Monday” → I **have been** here since Monday. “I have seen him yesterday” → I **saw** him yesterday.

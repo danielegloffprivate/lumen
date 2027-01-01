@@ -35,6 +35,16 @@
     "kind": "url",
     "name": "Wikipedia – Absurdes Theater",
     "url": "https://de.wikipedia.org/wiki/Absurdes_Theater"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Innerer Monolog",
+    "url": "https://de.wikipedia.org/wiki/Innerer_Monolog"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Frankenstein (Roman)",
+    "url": "https://de.wikipedia.org/wiki/Frankenstein_(Roman)"
    }
   ]
  },
@@ -63,6 +73,10 @@
       {
        "source": 6,
        "location": "Wikipedia – Absurdes Theater, CC BY-SA 4.0"
+      },
+      {
+       "source": 7,
+       "location": "Wikipedia – Innerer Monolog, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -277,7 +291,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Kette Weltbild – Thema – Stil"
     },
     {
      "title": "Placing a work: with reasons and limits",
@@ -298,8 +313,8 @@
        "location": "Wikipedia – Realismus (Literatur), CC BY-SA 4.0"
       },
       {
-       "source": 5,
-       "location": "Wikipedia – Elisabethanisches Theater, CC BY-SA 4.0"
+       "source": 8,
+       "location": "Wikipedia – Frankenstein (Roman), CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -514,7 +529,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Grenzen einer Einordnung, die Wendungen dazu"
     }
    ]
   }

@@ -19,10 +19,15 @@ SRC Wikibooks – Französisch: Le gérondif | https://de.wikibooks.org/wiki/Fra
 SRC Wikipedia – Passé simple | https://de.wikipedia.org/wiki/Passé_simple
 SRC Wikibooks – Französisch: Les prépositions | https://de.wikibooks.org/wiki/Französisch:_Les_prépositions
 SRC Wikibooks – Französisch: Le pluriel | https://de.wikibooks.org/wiki/Französisch:_Le_pluriel
+SRC Wikibooks – Französisch: leçon 2 - grammaire | https://de.wikibooks.org/wiki/Französisch:_leçon_2_-_grammaire
+SRC Wikipedia – Inversion (Sprache) | https://de.wikipedia.org/wiki/Inversion_(Sprache)
+SRC Wikipedia – Falscher Freund | https://de.wikipedia.org/wiki/Falscher_Freund
+SRC Wikipedia – Indirekte Rede | https://de.wikipedia.org/wiki/Indirekte_Rede
 LIC CC BY-SA 4.0
 
 == Nomen: männlich oder weiblich, Einzahl oder Mehrzahl
-FROM 1 19
+FROM 1 19 20
+BEYOND die Endungen -ette, -ment und -eau als Hinweis auf das Geschlecht
 HOOK Der Mond ist auf Französisch eine «sie», die Sonne ein «er».
 GOAL Du erkennst das Geschlecht vieler Nomen an der Endung und bildest den Plural.
 T Ein französisches Nomen ist **männlich** (masculin) oder **weiblich** (féminin). Ein «das» gibt es nicht. Das Geschlecht ist oft anders als im Deutschen: la lune (der Mond), le soleil (die Sonne).
@@ -94,7 +99,8 @@ X Welches Nomen ändert sich im Plural nicht?
 ! Le nez endet auf -z und bleibt gleich. Die anderen werden zu chapeaux und hôpitaux.
 
 == Artikel und Teilungsartikel: le, un, du, de
-FROM 2 1
+FROM 2 1 18 20
+BEYOND die Artikel nach aimer und préférer, la plupart des
 HOOK «Ich trinke Wasser» geht im Französischen nicht ohne kleines Wort vor dem Wasser.
 GOAL Du setzt den richtigen Artikel, auch bei Mengen und nach einer Verneinung.
 T Der **bestimmte Artikel** heisst le, la, l’ und les. Der **unbestimmte** heisst un, une und im Plural **des**. Dieses des gibt es im Deutschen nicht: des livres heisst einfach «Bücher».
@@ -581,7 +587,8 @@ X Was heisst «Ni Paul ni Julie ne sont venus»?
 ! Ni … ni heisst «weder … noch».
 
 == Fragen stellen: drei Wege
-FROM 1
+FROM 1 21
+BEYOND das -t- in aime-t-il, die Fragewörter
 HOOK Dieselbe Frage kann salopp, normal oder elegant klingen.
 GOAL Du stellst Fragen mit Betonung, mit est-ce que und mit Inversion.
 T **Weg 1: die Betonung.** Tu viens? Die Stimme geht nach oben. Das ist gesprochene Sprache.
@@ -657,7 +664,7 @@ X Was heisst «Was ist passiert?»
 ! «Was» ist Subjekt: qu’est-ce qui.
 
 == Objektpronomen: le, la, les, lui, leur
-FROM 4 1
+FROM 4 1 22
 HOOK Je le vois, je lui parle: Wer den Unterschied kennt, macht weniger Fehler als die meisten.
 GOAL Du ersetzt ein Objekt durch das richtige Pronomen und stellst es vor das Verb.
 T Ein **direktes Objekt** (COD) steht ohne Präposition: Je vois **Paul**. Du ersetzt es durch **le, la, l’** oder **les**: Je **le** vois.
@@ -736,6 +743,7 @@ X Was ist richtig?
 
 == Die Pronomen y und en und ihre Reihenfolge
 FROM 4
+BEYOND wofür y und en stehen, die Ausnahme bei Personen
 HOOK Zwei winzige Wörter sparen dir ganze Satzteile.
 GOAL Du brauchst y und en richtig und setzt mehrere Pronomen in die richtige Reihenfolge.
 T **Y** ersetzt einen **Ort** (à, dans, en, chez, sur …) und **à + Sache**: Tu vas à Berne? – J’**y** vais. Je pense à mon examen. – J’**y** pense.
@@ -1120,6 +1128,7 @@ FIG {"scene": "intro", "cap": "Quand je suis arrivé, le film avait déjà comme
 
 == Futur: je vais partir, je partirai
 FROM 9 10 1
+BEYOND das Futur nach quand
 HOOK Zwei Arten, über morgen zu sprechen. Beide kommen an der Prüfung vor.
 GOAL Du bildest Futur composé und Futur simple, auch mit unregelmässigem Stamm.
 T Das **Futur composé** ist einfach: aller im Präsens + Infinitiv. Je vais partir. Die Verneinung umschliesst aller: Je **ne** vais **pas** partir. Es steht für Pläne und für die nahe Zukunft, vor allem gesprochen.
@@ -1192,6 +1201,7 @@ X Welche Form ist richtig?
 
 == Conditionnel und Sätze mit si
 FROM 11 1
+BEYOND die höfliche Bitte und der Ratschlag
 HOOK Si j’avais su … «Hätte ich das gewusst»: Drei Muster reichen für die meisten Wenn-Sätze.
 GOAL Du bildest das Conditionnel und wählst in si-Sätzen die richtige Zeit.
 T Das **Conditionnel présent** heisst «würde». Du nimmst den **Stamm des Futurs** und die **Endungen des Imparfait**: je parler**ais**, tu ser**ais**, il aur**ait**, nous fer**ions**, vous ir**iez**, ils viendr**aient**.
@@ -1439,7 +1449,7 @@ X Was passt? «Mes parents veulent que je ___ un métier.»
 FIG {"scene": "intro", "cap": "Was vor «que» steht, entscheidet: links folgt der Subjonctif, rechts der Indikativ.", "alt": "Zwei Spalten. Subjonctif nach Wille, Gefühl, Bewertung, Zweifel und nach pour que, bien que. Indikativ nach Tatsache, Aussage, Meinung, Hoffnung und nach parce que, après que.", "view": [0, 10.1, 0.5, 9], "items": [{"k": "rect", "at": [0.1, 1.55], "wh": [4.8, 7.3], "c": "a", "lw": 1.5}, {"k": "rect", "at": [5.2, 1.55], "wh": [4.8, 7.3], "c": "b", "lw": 1.5}, {"k": "text", "at": [2.5, 8.35], "s": "Subjonctif", "pos": "c", "size": 15}, {"k": "text", "at": [7.6, 8.35], "s": "Indikativ", "pos": "c", "size": 15}, {"k": "text", "at": [2.5, 7.55], "s": "Wille", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [2.5, 7.1], "s": "vouloir que", "pos": "c"}, {"k": "text", "at": [2.5, 6.3], "s": "Gefühl", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [2.5, 5.85], "s": "avoir peur que", "pos": "c"}, {"k": "text", "at": [2.5, 5.05], "s": "Bewertung", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [2.5, 4.6], "s": "il est important que", "pos": "c"}, {"k": "text", "at": [2.5, 3.8], "s": "Zweifel", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [2.5, 3.35], "s": "douter que", "pos": "c"}, {"k": "text", "at": [2.5, 2.55], "s": "Konjunktion", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [2.5, 2.1], "s": "pour que, bien que", "pos": "c"}, {"k": "text", "at": [7.6, 7.55], "s": "Tatsache", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [7.6, 7.1], "s": "savoir que", "pos": "c"}, {"k": "text", "at": [7.6, 6.3], "s": "Aussage", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [7.6, 5.85], "s": "dire que", "pos": "c"}, {"k": "text", "at": [7.6, 5.05], "s": "Meinung", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [7.6, 4.6], "s": "penser que", "pos": "c"}, {"k": "text", "at": [7.6, 3.8], "s": "Hoffnung", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [7.6, 3.35], "s": "espérer que", "pos": "c"}, {"k": "text", "at": [7.6, 2.55], "s": "Konjunktion", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [7.6, 2.1], "s": "parce que, après que", "pos": "c"}, {"k": "text", "at": [2.5, 0.95], "s": "Je veux qu’il vienne.", "pos": "c"}, {"k": "text", "at": [7.6, 0.95], "s": "Je sais qu’il vient.", "pos": "c"}]}
 
 == Imperativ: bitten und befehlen
-FROM 14 1
+FROM 14
 HOOK Dis-le-moi! In der Bitte tauschen die Pronomen ihren Platz.
 GOAL Du bildest den Imperativ mit und ohne Verneinung und mit Pronomen.
 T Der **Imperativ** hat drei Formen ohne Subjekt: **tu** (Finis!), **nous** (Finissons! «Lasst uns …»), **vous** (Finissez!). Es sind die Formen des Präsens.
@@ -1586,7 +1596,8 @@ X Was passt? «Il est parti sans ___ au revoir.»
 ! Nach sans steht der Infinitiv, nicht das Gérondif.
 
 == Relativsätze: qui, que, où, dont
-FROM 4
+FROM 4 5
+BEYOND lequel und auquel, ce qui, ce que und ce dont
 HOOK Ein Wort macht aus zwei kurzen Sätzen einen guten.
 GOAL Du verbindest Sätze mit dem richtigen Relativpronomen.
 T **Qui** ist **Subjekt**: l’homme **qui** parle. Danach folgt das Verb. **Que** ist **direktes Objekt**: l’homme **que** je connais. Danach folgt ein Subjekt. Que wird vor Vokal zu qu’, qui bleibt immer qui.
@@ -1679,6 +1690,7 @@ X Was passt? «La raison pour ___ il est parti est simple.»
 
 == Vergleichen und Adverbien
 FROM 1
+BEYOND moins und aussi … que, die Adverbien auf -ment, bien und mieux, autant de
 HOOK Meilleur oder mieux? Beides heisst «besser».
 GOAL Du vergleichst mit plus, moins, aussi und unterscheidest Adjektiv und Adverb.
 T **Vergleich**: plus … que (mehr), moins … que (weniger), aussi … que (gleich). Il est **plus grand que** moi. Elle est **aussi** rapide **que** lui.
@@ -1762,6 +1774,7 @@ X Was ist richtig?
 
 == Das Passiv
 FROM 1
+BEYOND de statt par, der Ersatz durch on und se
 HOOK La décision a été prise: Wer hat entschieden? Das Passiv sagt es nicht.
 GOAL Du setzt Sätze vom Aktiv ins Passiv und umgekehrt.
 T Im **Passiv** steht im Vordergrund, was geschieht. Du bildest es mit **être + participe passé**: La lettre **est écrite par** Marie.
@@ -1835,7 +1848,8 @@ X Welche Form steht im Imparfait?
 ! Die Zeit erkennt man an être: était.
 
 == Indirekte Rede: er sagt, dass …
-FROM 1 11
+FROM 1 23
+BEYOND Präsens wird Imparfait, die Zeitangaben, Fragen mit si, Befehle mit de
 HOOK Im Deutschen wechselt man in der indirekten Rede den Modus. Im Französischen wechselt die Zeit.
 GOAL Du gibst wieder, was jemand gesagt oder gefragt hat.
 T Direkt: Il dit: «Je suis malade.» Indirekt: Il dit **qu’il est** malade. Du brauchst immer **que**, und die Personen passen sich an.
@@ -1990,7 +2004,8 @@ X Was heisst «Il dut partir»?
 ! Il dut gehört zu devoir, vergleiche das Partizip dû.
 
 == Präpositionen: à, de, en, chez
-FROM 18 1
+FROM 18
+BEYOND die Präpositionen bei Ländern, chez, die Zeitangaben, die Verben mit à und de
 HOOK Ein Verb, ein kleines Wort: commencer à, essayer de. Dieses Paar lernst du zusammen.
 GOAL Du setzt die Präposition bei Orten, Zeiten und vor dem Infinitiv.
 T **Städte**: à Genève. **Weibliche Länder** und solche mit Vokal am Anfang: **en** Suisse, en Italie, en Iran. **Männliche Länder**: **au** Canada. **Plural**: **aux** Pays-Bas. Herkunft: **de** Suisse, **du** Canada, **des** Pays-Bas.
@@ -2068,7 +2083,8 @@ X Was passt? «Je continue ___ apprendre le vocabulaire.»
 ! Continuer steht mit à (auch de ist möglich: continuer d’apprendre).
 
 == C’est, il est oder il y a?
-FROM 1 2
+FROM 1 20
+BEYOND die Wahl zwischen c’est und il est, die Uhrzeit, das Wetter
 HOOK Dreimal «es ist» oder «es gibt», und jedes Mal ein anderer Anfang.
 GOAL Du wählst sicher zwischen c’est, il est und il y a.
 T **Il y a** heisst «es gibt» oder «es hat». Es bleibt immer gleich, auch im Plural: Il y a **un** problème. Il y a **des** problèmes.

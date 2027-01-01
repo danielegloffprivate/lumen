@@ -49,12 +49,8 @@
      ],
      "sources": [
       {
-       "source": 2,
-       "location": "Wikipedia – Molière, CC BY-SA 4.0"
-      },
-      {
-       "source": 3,
-       "location": "Wikipedia – Albert Camus, CC BY-SA 4.0"
+       "source": 1,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
       },
       {
        "source": 6,
@@ -281,7 +277,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Angaben zur Prüfung, der Aufbau einer Antwort, das Merkblatt"
     },
     {
      "title": "Les questions sur l’histoire et l’époque",
@@ -512,7 +509,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "der Dreischritt Tatsache – Verbindung – Wirkung"
     }
    ]
   }

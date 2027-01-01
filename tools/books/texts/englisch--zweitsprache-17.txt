@@ -5,10 +5,12 @@ SRC Wikipedia – Falscher Freund | https://de.wikipedia.org/wiki/Falscher_Freun
 SRC Wikipedia – Englische Grammatik | https://de.wikipedia.org/wiki/Englische_Grammatik
 SRC Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen | https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen
 SRC Wikipedia – Indirekte Rede | https://de.wikipedia.org/wiki/Indirekte_Rede
+SRC Wikipedia – Aussprache der englischen Sprache | https://de.wikipedia.org/wiki/Aussprache_der_englischen_Sprache
 LIC CC BY-SA 4.0
 
 == Zwei verwandte Sprachen
-FROM 1 2
+FROM 1 2 6
+BEYOND die formellen Wortpaare wie begin und commence
 HOOK Water, Wasser. Two, zwei. Ripe, reif. Das ist kein Zufall, das ist Familie.
 GOAL Du kannst Verwandtschaften zwischen Englisch und Deutsch erkennen und zum Lernen nutzen.
 T **Verwandt.** Englisch und Deutsch sind beide **westgermanische** Sprachen. Darum gleichen sich viele Alltagswörter: bed – Bett, night – Nacht, house – Haus.
@@ -76,6 +78,7 @@ X «Ich rufe dich aufs Handy an.» Auf britisches Englisch:
 
 == Wo die Grammatik auseinandergeht
 FROM 3 5
+BEYOND Höflichkeit ohne ein Wort für «Sie»
 HOOK Du denkst deutsch und sprichst englisch. Genau dort entstehen die meisten Fehler.
 GOAL Du kennst die wichtigsten Grammatik-Unterschiede und kannst typische Fehler vermeiden.
 FIG 1.0 intro :: Im deutschen Satz steht das Verb vor dem Subjekt, im englischen bleibt das Subjekt vorne. Darum kreuzen sich die Linien.
@@ -144,6 +147,7 @@ X Warum ist die Wortstellung im Englischen strenger als im Deutschen?
 
 == Sprache, Kultur und ich
 FROM 1 4
+BEYOND die Beispiele zu Begrüssung und Kritik
 HOOK «How are you?» Wer jetzt ehrlich von seinem Rücken erzählt, hat die Frage wörtlich genommen.
 GOAL Du kannst über deine eigene sprachliche und kulturelle Prägung nachdenken und auf Englisch darüber sprechen.
 T **Sprache ist mehr als Wörter.** Wie man grüsst, lobt, ablehnt oder schweigt, lernt man mit der Sprache. Was sich **normal** anfühlt, ist oft nur das **Gewohnte**.

@@ -35,6 +35,21 @@
     "kind": "url",
     "name": "Wikipedia – Elisabethanisches Theater",
     "url": "https://de.wikipedia.org/wiki/Elisabethanisches_Theater"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Sonett",
+    "url": "https://de.wikipedia.org/wiki/Sonett"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Tragödie",
+    "url": "https://de.wikipedia.org/wiki/Tragödie"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Novelle",
+    "url": "https://de.wikipedia.org/wiki/Novelle"
    }
   ]
  },
@@ -59,6 +74,18 @@
       {
        "source": 5,
        "location": "Wikipedia – Kurzgeschichte, CC BY-SA 4.0"
+      },
+      {
+       "source": 7,
+       "location": "Wikipedia – Sonett, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Tragödie, CC BY-SA 4.0"
+      },
+      {
+       "source": 9,
+       "location": "Wikipedia – Novelle, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -80,7 +107,7 @@
      "examples": [
       {
        "concept": "Introducing",
-       "example": "“Macbeth” is a tragedy by William Shakespeare from the Renaissance, written around 1606 under James I."
+       "example": "“Macbeth” is a tragedy by William Shakespeare from the Renaissance, written under James I and first printed in 1623."
       },
       {
        "concept": "Choosing",
@@ -285,7 +312,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Regeln zur Leseliste"
     },
     {
      "title": "From Beowulf to Gulliver",

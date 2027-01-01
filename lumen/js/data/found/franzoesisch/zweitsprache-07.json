@@ -20,6 +20,11 @@
     "kind": "url",
     "name": "Wikipedia – Argument",
     "url": "https://de.wikipedia.org/wiki/Argument"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Französische Grammatik",
+    "url": "https://de.wikipedia.org/wiki/Französische_Grammatik"
    }
   ]
  },
@@ -255,7 +260,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Vorgabe von 330 Wörtern"
     },
     {
      "title": "Rédiger: paragraphes et phrases",
@@ -475,7 +481,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "Satzanfänge und Satzlängen abwechseln, blasse Wörter ersetzen"
     },
     {
      "title": "Corriger son texte",
@@ -484,8 +491,8 @@
      ],
      "sources": [
       {
-       "source": 2,
-       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+       "source": 4,
+       "location": "Wikipedia – Französische Grammatik, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -705,7 +712,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "das Überarbeiten in mehreren Durchgängen, a und à, ou und où"
     }
    ]
   }

@@ -35,6 +35,11 @@
     "kind": "url",
     "name": "Wikipedia – Absurdes Theater",
     "url": "https://de.wikipedia.org/wiki/Absurdes_Theater"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Liste rhetorischer Stilmittel",
+    "url": "https://de.wikipedia.org/wiki/Liste_rhetorischer_Stilmittel"
    }
   ]
  },
@@ -49,12 +54,12 @@
      ],
      "sources": [
       {
-       "source": 1,
-       "location": "Wikipedia – Drama, CC BY-SA 4.0"
-      },
-      {
        "source": 2,
        "location": "Wikipedia – Hermeneutik, CC BY-SA 4.0"
+      },
+      {
+       "source": 7,
+       "location": "Wikipedia – Liste rhetorischer Stilmittel, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -269,7 +274,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Aufgaben eines Ausschnitts im ganzen Werk"
     },
     {
      "title": "Traces of a literary movement",

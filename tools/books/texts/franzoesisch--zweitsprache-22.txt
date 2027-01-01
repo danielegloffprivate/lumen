@@ -7,10 +7,16 @@ SRC Wikipedia – Naturalismus (Literatur) | https://de.wikipedia.org/wiki/Natur
 SRC Wikipedia – Surrealismus | https://de.wikipedia.org/wiki/Surrealismus
 SRC Wikipedia – Absurdes Theater | https://de.wikipedia.org/wiki/Absurdes_Theater
 SRC Wikipedia – Molière | https://de.wikipedia.org/wiki/Molière
+SRC Wikipedia – Tragödie | https://de.wikipedia.org/wiki/Tragödie
+SRC Wikipedia – Komödie | https://de.wikipedia.org/wiki/Komödie
+SRC Wikipedia – Novelle | https://de.wikipedia.org/wiki/Novelle
+SRC Wikipedia – Existentialismus | https://de.wikipedia.org/wiki/Existentialismus
+SRC Wikipedia – Nouveau roman | https://de.wikipedia.org/wiki/Nouveau_roman
 LIC CC BY-SA 4.0
 
 == Composer sa liste et reconnaître les genres
-FROM 1
+FROM 1 8 9 10
+BEYOND die Regeln zur Leseliste
 HOOK Trois livres bien choisis valent mieux que dix livres à moitié lus.
 GOAL Tu connais les règles de la liste et tu classes une œuvre dans un genre.
 T Pour l’examen oral au niveau normal, tu prépares au moins **trois œuvres de trois auteurs différents**. Elles doivent venir d’au moins **deux époques** et de **deux genres**, et avoir ensemble au moins **400 pages**. Vérifie toujours la liste de lecture officielle et valable.
@@ -153,7 +159,7 @@ X Quelle question est typique des Lumières?
 ! Les philosophes critiquent le pouvoir au nom de la raison.
 
 == Du romantisme à aujourd’hui
-FROM 1 3 4 5 6
+FROM 1 3 4 5 6 11 12
 HOOK Après 1800, chaque génération veut écrire autrement que la précédente.
 GOAL Tu places les auteurs des XIXe, XXe et XXIe siècles dans leur mouvement.
 T **Première moitié du XIXe siècle**: le **romantisme** (Victor Hugo, Chateaubriand, Lamartine). Le moi, les sentiments et la nature sont au centre.

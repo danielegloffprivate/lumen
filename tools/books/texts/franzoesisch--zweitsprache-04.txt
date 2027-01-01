@@ -7,6 +7,7 @@ LIC CC BY-SA 4.0
 
 == Comprendre la question
 FROM 3 1
+BEYOND die Angaben zur Prüfung, die Aufgabenwörter (relevez, expliquez …)
 HOOK Beaucoup de points sont perdus avant même d’écrire: on a mal lu la question.
 GOAL Tu comprends la consigne et tu sais quel type de réponse elle demande.
 T À l’examen écrit, tu lis un texte d’environ 700 à 800 mots, puis tu réponds à des questions. Lis **d’abord les questions**: tu sauras ce que tu cherches.
@@ -78,7 +79,8 @@ X Que veut dire «Justifiez votre réponse»?
 ! Justifier: begründen. Utilise des éléments du texte.
 
 == Répondre avec ses propres mots
-FROM 1 2
+FROM 1
+BEYOND die Techniken des Umformulierens, der Aufbau einer Antwort
 HOOK Copier une phrase du texte ne prouve pas que tu l’as comprise.
 GOAL Tu reformules une idée du texte et tu écris une réponse complète.
 T À l’examen, on demande de répondre **sans copier** le texte. Il faut **reformuler** (umformulieren): garder l’idée, changer les mots.
@@ -149,7 +151,7 @@ X Le texte cite des pommes, du pain et du fromage. Quel mot résume ces détails
 ! Un mot général réunit les trois. Le pain n’est pas un fruit.
 
 == S’entraîner: un texte et ses questions
-FROM 1
+FROM 1 3
 HOOK Une boutique ferme, une rue change. Lis, puis réponds sans copier.
 GOAL Tu lis un texte en plusieurs parties et tu réponds à des questions de compréhension.
 T Tu vas lire un **texte inventé** en trois parties. À l’examen, le texte est plus long, mais la méthode est la même: questions, lecture, réponse, contrôle.

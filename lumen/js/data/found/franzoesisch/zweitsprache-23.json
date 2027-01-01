@@ -35,6 +35,31 @@
     "kind": "url",
     "name": "Wikipedia – Aufklärung",
     "url": "https://de.wikipedia.org/wiki/Aufklärung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Gedichtinterpretation",
+    "url": "https://de.wikipedia.org/wiki/Gedichtinterpretation"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Tartuffe",
+    "url": "https://de.wikipedia.org/wiki/Tartuffe"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Candide oder der Optimismus",
+    "url": "https://de.wikipedia.org/wiki/Candide_oder_der_Optimismus"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Die Pest",
+    "url": "https://de.wikipedia.org/wiki/Die_Pest"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Naturalismus (Literatur)",
+    "url": "https://de.wikipedia.org/wiki/Naturalismus_(Literatur)"
    }
   ]
  },
@@ -59,6 +84,10 @@
       {
        "source": 5,
        "location": "Wikipedia – Albert Camus, CC BY-SA 4.0"
+      },
+      {
+       "source": 7,
+       "location": "Wikipedia – Gedichtinterpretation, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -271,7 +300,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "der Grundsatz, dass Figur und Autor nicht dasselbe sind"
     },
     {
      "title": "Deux exemples avant 1800: Molière et Voltaire",
@@ -290,6 +320,14 @@
       {
        "source": 6,
        "location": "Wikipedia – Aufklärung, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Tartuffe, CC BY-SA 4.0"
+      },
+      {
+       "source": 9,
+       "location": "Wikipedia – Candide oder der Optimismus, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -513,6 +551,14 @@
       {
        "source": 5,
        "location": "Wikipedia – Albert Camus, CC BY-SA 4.0"
+      },
+      {
+       "source": 10,
+       "location": "Wikipedia – Die Pest, CC BY-SA 4.0"
+      },
+      {
+       "source": 11,
+       "location": "Wikipedia – Naturalismus (Literatur), CC BY-SA 4.0"
       }
      ],
      "overview": [

@@ -35,6 +35,16 @@
     "kind": "url",
     "name": "Wikipedia – American Dream",
     "url": "https://de.wikipedia.org/wiki/American_Dream"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Gedichtinterpretation",
+    "url": "https://de.wikipedia.org/wiki/Gedichtinterpretation"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Charles Dickens",
+    "url": "https://de.wikipedia.org/wiki/Charles_Dickens"
    }
   ]
  },
@@ -49,12 +59,12 @@
      ],
      "sources": [
       {
-       "source": 4,
-       "location": "Wikipedia – Hermeneutik, CC BY-SA 4.0"
-      },
-      {
        "source": 3,
        "location": "Wikipedia – Amerikanische Literatur, CC BY-SA 4.0"
+      },
+      {
+       "source": 7,
+       "location": "Wikipedia – Gedichtinterpretation, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -271,7 +281,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Warnung, ein Werk nicht als Tagebuch des Autors zu lesen"
     },
     {
      "title": "The age in the work, the work in its age",
@@ -296,8 +307,8 @@
        "location": "Wikipedia – Elisabethanisches Theater, CC BY-SA 4.0"
       },
       {
-       "source": 6,
-       "location": "Wikipedia – American Dream, CC BY-SA 4.0"
+       "source": 8,
+       "location": "Wikipedia – Charles Dickens, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -468,13 +479,13 @@
      ],
      "exam": [
       {
-       "question": "A play shows witches around 1606. What should you know about the time?",
+       "question": "A play shows witches in the early 1600s. What should you know about the time?",
        "options": [
-        "Many people really believed in witches.",
         "Witches were invented by the cinema.",
+        "Many people really believed in witches.",
         "Nobody was interested in magic."
        ],
-       "answer": 0,
+       "answer": 1,
        "explain": "For the audience, witches were a real danger and not a fairy tale."
       },
       {
@@ -513,7 +524,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die drei Beziehungen von Werk und Zeit (spiegeln, kritisieren, beeinflussen)"
     }
    ]
   }

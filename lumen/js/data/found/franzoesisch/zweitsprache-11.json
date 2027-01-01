@@ -100,6 +100,26 @@
     "kind": "url",
     "name": "Wikibooks – Französisch: Le pluriel",
     "url": "https://de.wikibooks.org/wiki/Französisch:_Le_pluriel"
+   },
+   {
+    "kind": "url",
+    "name": "Wikibooks – Französisch: leçon 2 - grammaire",
+    "url": "https://de.wikibooks.org/wiki/Französisch:_leçon_2_-_grammaire"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Inversion (Sprache)",
+    "url": "https://de.wikipedia.org/wiki/Inversion_(Sprache)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Falscher Freund",
+    "url": "https://de.wikipedia.org/wiki/Falscher_Freund"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Indirekte Rede",
+    "url": "https://de.wikipedia.org/wiki/Indirekte_Rede"
    }
   ]
  },
@@ -120,6 +140,10 @@
       {
        "source": 19,
        "location": "Wikibooks – Französisch: Le pluriel, CC BY-SA 4.0"
+      },
+      {
+       "source": 20,
+       "location": "Wikibooks – Französisch: leçon 2 - grammaire, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -357,7 +381,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Endungen -ette, -ment und -eau als Hinweis auf das Geschlecht"
     },
     {
      "title": "Artikel und Teilungsartikel: le, un, du, de",
@@ -372,6 +397,14 @@
       {
        "source": 1,
        "location": "Wikipedia – Französische Grammatik, CC BY-SA 4.0"
+      },
+      {
+       "source": 18,
+       "location": "Wikibooks – Französisch: Les prépositions, CC BY-SA 4.0"
+      },
+      {
+       "source": 20,
+       "location": "Wikibooks – Französisch: leçon 2 - grammaire, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -652,7 +685,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Artikel nach aimer und préférer, la plupart des"
     },
     {
      "title": "Begleiter: ce, cette, mon, son, leur",
@@ -2050,6 +2084,10 @@
       {
        "source": 1,
        "location": "Wikipedia – Französische Grammatik, CC BY-SA 4.0"
+      },
+      {
+       "source": 21,
+       "location": "Wikipedia – Inversion (Sprache), CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -2288,7 +2326,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "das -t- in aime-t-il, die Fragewörter"
     },
     {
      "title": "Objektpronomen: le, la, les, lui, leur",
@@ -2303,6 +2342,10 @@
       {
        "source": 1,
        "location": "Wikipedia – Französische Grammatik, CC BY-SA 4.0"
+      },
+      {
+       "source": 22,
+       "location": "Wikipedia – Falscher Freund, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -2811,7 +2854,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "wofür y und en stehen, die Ausnahme bei Personen"
     },
     {
      "title": "Passé composé: avoir oder être?",
@@ -4125,7 +4169,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "das Futur nach quand"
     },
     {
      "title": "Conditionnel und Sätze mit si",
@@ -4400,7 +4445,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die höfliche Bitte und der Ratschlag"
     },
     {
      "title": "Subjonctif: die Formen",
@@ -4970,10 +5016,6 @@
       {
        "source": 14,
        "location": "Wikibooks – Französisch: L’impératif, CC BY-SA 4.0"
-      },
-      {
-       "source": 1,
-       "location": "Wikipedia – Französische Grammatik, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -5465,6 +5507,10 @@
       {
        "source": 4,
        "location": "Wikibooks – Französisch: Les pronoms, CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Passé composé, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -5736,7 +5782,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "lequel und auquel, ce qui, ce que und ce dont"
     },
     {
      "title": "Vergleichen und Adverbien",
@@ -6024,7 +6071,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "moins und aussi … que, die Adverbien auf -ment, bien und mieux, autant de"
     },
     {
      "title": "Das Passiv",
@@ -6259,7 +6307,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "de statt par, der Ersatz durch on und se"
     },
     {
      "title": "Indirekte Rede: er sagt, dass …",
@@ -6272,8 +6321,8 @@
        "location": "Wikipedia – Französische Grammatik, CC BY-SA 4.0"
       },
       {
-       "source": 11,
-       "location": "Wikibooks – Französisch: Le conditionnel, CC BY-SA 4.0"
+       "source": 23,
+       "location": "Wikipedia – Indirekte Rede, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -6513,7 +6562,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "Präsens wird Imparfait, die Zeitangaben, Fragen mit si, Befehle mit de"
     },
     {
      "title": "Passé simple erkennen und verstehen",
@@ -6785,10 +6835,6 @@
       {
        "source": 18,
        "location": "Wikibooks – Französisch: Les prépositions, CC BY-SA 4.0"
-      },
-      {
-       "source": 1,
-       "location": "Wikipedia – Französische Grammatik, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -7041,7 +7087,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Präpositionen bei Ländern, chez, die Zeitangaben, die Verben mit à und de"
     },
     {
      "title": "C’est, il est oder il y a?",
@@ -7054,8 +7101,8 @@
        "location": "Wikipedia – Französische Grammatik, CC BY-SA 4.0"
       },
       {
-       "source": 2,
-       "location": "Wikibooks – Französisch: Les articles, CC BY-SA 4.0"
+       "source": 20,
+       "location": "Wikibooks – Französisch: leçon 2 - grammaire, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -7348,7 +7395,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Wahl zwischen c’est und il est, die Uhrzeit, das Wetter"
     }
    ]
   }

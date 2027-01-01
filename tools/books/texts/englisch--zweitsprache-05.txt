@@ -6,10 +6,14 @@ SRC Wikipedia – Falscher Freund | https://de.wikipedia.org/wiki/Falscher_Freun
 SRC Wikibooks – Englisch: Grammatik/ Aktiv und Passiv | https://de.wikibooks.org/wiki/Englisch:_Grammatik/_Aktiv_und_Passiv
 SRC Wikibooks – Englisch: Grammatik/ present perfect | https://de.wikibooks.org/wiki/Englisch:_Grammatik/_present_perfect
 SRC Wikipedia – Englische Sprache | https://de.wikipedia.org/wiki/Englische_Sprache
+SRC Wikibooks – Englisch: Grammatik/ Eigenschaftswörter | https://de.wikibooks.org/wiki/Englisch:_Grammatik/_Eigenschaftswörter
+SRC Wikipedia – Präposition | https://de.wikipedia.org/wiki/Präposition
+SRC Wikipedia – Gerundium | https://de.wikipedia.org/wiki/Gerundium
 LIC CC BY-SA 4.0
 
 == Wortbildung: aus einem Wort viele machen
-FROM 1 6
+FROM 1
+BEYOND die Nachsilben (-ness, -ment, -ful …) und die Vorsilben (un-, in-, dis- …)
 HOOK happy, unhappy, happiness, happily: Ein Wort gelernt, vier gewonnen. In der Prüfung sollst du genau das zeigen.
 GOAL Du kannst aus einem Grundwort das passende Nomen, Adjektiv, Adverb oder Gegenteil bilden.
 FIG 1.0 intro :: Viele Wörter sind aus Bausteinen gebaut: Vorsilbe, Kern, Endung.
@@ -93,7 +97,8 @@ X Which word is a noun?
 ! -sion macht aus dem Verb decide ein Nomen.
 
 == Umformen: gleicher Sinn, neuer Satz
-FROM 1 4 5
+FROM 1 4 5 7
+BEYOND because of, although, despite, too und enough, wish
 HOOK Die Aufgabe gibt dir den Anfang. Du sagst dasselbe noch einmal, nur anders.
 GOAL Du kannst Sätze so umformen, dass der Sinn gleich bleibt.
 T **Die Aufgabe.** Ein Satz steht da, dazu ein neuer Anfang: «I last saw him in May. → I haven't …» Lösung: «I haven't **seen him since May**.» Nichts weglassen, nichts dazuerfinden.
@@ -174,7 +179,8 @@ X «I didn't go because I was ill.» = If I hadn't been ill, …
 ! Typ 3: would have + 3. Form.
 
 == Feste Wortpaare und Präpositionen
-FROM 1 6
+FROM 8
+BEYOND make und do, die festen Wortpaare und Präpositionen, die phrasal verbs
 HOOK Heavy rain, aber strong wind. Warum? Weil man es so sagt.
 GOAL Du kennst häufige Wortpaare und Präpositionen und lernst neue gleich als Paar.
 FIG 3.0 intro :: Manche Wörter gehören fest zusammen.
@@ -328,7 +334,8 @@ X Welches Wort passt? «Können Sie mir die aktuellen Zahlen schicken?» the …
 ! Aktuell = current. Actual = tatsächlich.
 
 == Lückentext: Schritt für Schritt
-FROM 1 5
+FROM 1 5 9
+BEYOND die Verbindungswörter (however, although, unless, instead of)
 HOOK Ein Text mit zwanzig Lücken. Wer einfach vorne beginnt, verliert Punkte.
 GOAL Du kannst einen Lückentext planvoll lösen und deine Antworten prüfen.
 T **Zuerst lesen.** Lies den ganzen Text einmal ohne zu schreiben. Worum geht es? In welcher **Zeit** wird erzählt?

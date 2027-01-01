@@ -5,10 +5,12 @@ SRC Wikipedia – Drama | https://de.wikipedia.org/wiki/Drama
 SRC Wikipedia – Erzählperspektive | https://de.wikipedia.org/wiki/Erzählperspektive
 SRC Wikipedia – Argument | https://de.wikipedia.org/wiki/Argument
 SRC Wikipedia – Bürgerrechtsbewegung | https://de.wikipedia.org/wiki/Bürgerrechtsbewegung
+SRC Wikipedia – Typologisches Modell der Erzählsituationen | https://de.wikipedia.org/wiki/Typologisches_Modell_der_Erzählsituationen
 LIC CC BY-SA 4.0
 
 == Questions about content
-FROM 2 3 4
+FROM 4 6
+BEYOND die Angaben zur Prüfung, die Fragewörter
 HOOK “Why does she stay with him?” – “Erm … because it's in the book?” There is a better way.
 GOAL You can answer questions about events, reasons and order clearly and support them.
 FIG 1.0 intro :: Who, what, where, when: these facts must be ready at once.
@@ -80,6 +82,7 @@ X Which sentence gives an example from a work?
 
 == Questions about the historical background
 FROM 1 5
+BEYOND Zeit der Handlung und Zeit der Entstehung
 HOOK The story is set in 1935 and was written in 1960. Which time is it about? Both.
 GOAL You can answer questions about the time of the story and the time of writing.
 T **Two times.** The **time of the action** (when it is set) and the **time of writing** (when it was created). Often an author speaks about the past in order to say something about the **present**.

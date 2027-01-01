@@ -5,10 +5,16 @@ SRC Wikipedia – Victor Hugo | https://de.wikipedia.org/wiki/Victor_Hugo
 SRC Wikipedia – Albert Camus | https://de.wikipedia.org/wiki/Albert_Camus
 SRC Wikipedia – Voltaire | https://de.wikipedia.org/wiki/Voltaire
 SRC Wikipedia – Symbolismus (Literatur) | https://de.wikipedia.org/wiki/Symbolismus_(Literatur)
+SRC Wikipedia – Regeldrama | https://de.wikipedia.org/wiki/Regeldrama
+SRC Wikipedia – Die Elenden | https://de.wikipedia.org/wiki/Die_Elenden
+SRC Wikipedia – Der Fremde | https://de.wikipedia.org/wiki/Der_Fremde
+SRC Wikipedia – Motiv (Literatur) | https://de.wikipedia.org/wiki/Motiv_(Literatur)
+SRC Wikipedia – Leitmotiv | https://de.wikipedia.org/wiki/Leitmotiv
 LIC CC BY-SA 4.0
 
 == L’intrigue: raconter l’essentiel
-FROM 1 4 3
+FROM 4 6
+BEYOND die fünf Schritte einer Erzählung, das Nacherzählen im Präsens
 HOOK Peux-tu raconter trois cents pages en une minute?
 GOAL Tu résumes une intrigue en cinq étapes, au présent.
 T **L’intrigue** (die Handlung) est la suite des événements importants. On la raconte **au présent**: «Candide **quitte** le château et **voyage**.»
@@ -80,7 +86,8 @@ X Que veut dire «l’histoire se déroule en hiver»?
 ! Se dérouler: sich abspielen.
 
 == Les personnages et leur psychologie
-FROM 3 2 1
+FROM 3 2 7 8
+BEYOND das Porträt in drei Teilen, wie man eine Figur erschliesst
 HOOK Un personnage parle par ses mots, mais aussi par ses silences.
 GOAL Tu décris un personnage, ses relations et son évolution.
 T Un **portrait** complet a trois aspects: **physique** (le corps), **social** (métier, famille, argent) et **moral** (caractère, valeurs, peurs).
@@ -151,7 +158,7 @@ X Quel rôle joue l’évêque pour Jean Valjean?
 ! Il le protège devant la police.
 
 == Thèmes et motifs
-FROM 3 5
+FROM 2 4 9 10 8
 HOOK Le soleil brûle dans L’Étranger: ce n’est pas une simple question de météo.
 GOAL Tu suis un motif dans une œuvre et tu le relies à un thème.
 T Le **thème** est une idée générale: la justice, l’amour, la mort, la liberté. Le **motif** est un élément concret qui **revient**: le soleil, une clé, une chanson, la pluie.

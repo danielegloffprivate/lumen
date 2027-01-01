@@ -20,6 +20,21 @@
     "kind": "url",
     "name": "Wikipedia – Erörterung",
     "url": "https://de.wikipedia.org/wiki/Erörterung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Gattung (Literatur)",
+    "url": "https://de.wikipedia.org/wiki/Gattung_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Drama",
+    "url": "https://de.wikipedia.org/wiki/Drama"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Liste rhetorischer Stilmittel",
+    "url": "https://de.wikipedia.org/wiki/Liste_rhetorischer_Stilmittel"
    }
   ]
  },
@@ -34,16 +49,16 @@
      ],
      "sources": [
       {
-       "source": 2,
-       "location": "Wikipedia – Französische Literatur, CC BY-SA 4.0"
-      },
-      {
        "source": 3,
        "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
       },
       {
-       "source": 1,
-       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+       "source": 4,
+       "location": "Wikipedia – Gattung (Literatur), CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Drama, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -258,7 +273,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die vier Absichten eines Textes (erzählen, beschreiben, informieren, überzeugen)"
     },
     {
      "title": "Comprendre sans dictionnaire",
@@ -498,7 +514,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "das Wörterbuchverbot, das Erschliessen von Wörtern (Zusammenhang, Wortfamilie)"
     },
     {
      "title": "Du concret à l’abstrait: trouver le thème",
@@ -511,8 +528,8 @@
        "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
       },
       {
-       "source": 2,
-       "location": "Wikipedia – Französische Literatur, CC BY-SA 4.0"
+       "source": 6,
+       "location": "Wikipedia – Liste rhetorischer Stilmittel, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -729,7 +746,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "der Unterschied von sujet und thème, die Suche nach Wiederholungen und Gegensätzen"
     }
    ]
   }

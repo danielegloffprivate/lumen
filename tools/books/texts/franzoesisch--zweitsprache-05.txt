@@ -5,10 +5,14 @@ SRC Wikipedia – Liste falscher Freunde | https://de.wikipedia.org/wiki/Liste_f
 SRC Wikipedia – Französische Grammatik | https://de.wikipedia.org/wiki/Französische_Grammatik
 SRC Wikipedia – Erörterung | https://de.wikipedia.org/wiki/Erörterung
 SRC Wikibooks – Französisch: Le gérondif | https://de.wikibooks.org/wiki/Französisch:_Le_gérondif
+SRC Wikibooks – Französisch: leçon 2 - grammaire | https://de.wikibooks.org/wiki/Französisch:_leçon_2_-_grammaire
+SRC Wikibooks – Französisch: Le subjonctif | https://de.wikibooks.org/wiki/Französisch:_Le_subjonctif
+SRC Wikipedia – Schweizer Französisch | https://de.wikipedia.org/wiki/Schweizer_Französisch
 LIC CC BY-SA 4.0
 
 == Wortfamilien: Nomen, Verb, Adjektiv
-FROM 1
+FROM 1 6
+BEYOND die Nachsilben für Nomen aus Verben und Adjektiven (-ment, -ance, -esse …)
 HOOK Wer «décider» kennt, kennt auch «la décision». Ein Stamm, mehrere Wörter.
 GOAL Du bildest zu einem Wort das passende Nomen, Verb oder Adjektiv.
 T Eine häufige Aufgabe heisst: «Donnez le nom qui correspond au verbe» (Nenne das Nomen zum Verb). Die Wörter haben den **gleichen Stamm**, aber eine andere **Endung**.
@@ -82,6 +86,7 @@ X Was ist das Gegenteil von «honnête»?
 
 == Wörter ersetzen: Synonym, Gegenteil, Umschreibung
 FROM 2
+BEYOND Synonyme, Gegenteile und das Umschreiben, das Wörterbuchverbot
 HOOK «Remplacez le mot souligné»: Du brauchst kein Wörterbuch, der Satz hilft dir.
 GOAL Du ersetzt ein Wort durch ein passendes und prüfst, ob der Satz noch stimmt.
 T In der Prüfung ist kein Wörterbuch erlaubt. Du erschliesst die Bedeutung aus dem **Satz**, aus dem **Wortstamm** und aus **verwandten Wörtern**.
@@ -159,6 +164,7 @@ X Was bedeutet «ampoule»? «J’ai trop marché, j’ai une ampoule au pied.»
 
 == Sätze umformen
 FROM 3 5
+BEYOND die Nominalisierung (augmenter: l’augmentation), à cause de, grâce à, malgré
 HOOK «Transformez la phrase»: gleicher Sinn, andere Form.
 GOAL Du formst Sätze um, ohne den Sinn zu ändern.
 T Bei einer **Umformung** (transformation) bleibt der **Sinn** gleich. Oft ist der Anfang des neuen Satzes vorgegeben.
@@ -241,7 +247,8 @@ X Was ist die Nomengruppe zu «On a construit un pont»?
 ! Construire: la construction, danach de.
 
 == Verknüpfungswörter: Grund, Folge, Gegensatz
-FROM 4
+FROM 4 7
+BEYOND die Bedeutung der Verknüpfungswörter (puisque, cependant, même si …)
 HOOK Ein einziges Wort zeigt, ob ein Grund oder ein Einwand folgt.
 GOAL Du erkennst und verwendest die wichtigsten Verknüpfungswörter.
 T Ein Gedankengang hat Behauptung, Grund, Beispiel und Folgerung. **Verknüpfungswörter** (connecteurs) zeigen, was als Nächstes kommt.
@@ -326,7 +333,7 @@ X Was passt? «Elle parle bien anglais. ___, elle a vécu dix ans à Londres.»
 ! Der zweite Satz erklärt den ersten: en effet (nämlich).
 
 == Falsche Freunde
-FROM 1 2
+FROM 1 2 8
 HOOK Wer im Café «une dose de cola» bestellt, erntet fragende Blicke.
 GOAL Du erkennst Wörter, die deutsch klingen, aber etwas anderes bedeuten.
 T Ein **falscher Freund** (faux ami) sieht aus wie ein deutsches Wort, hat aber eine andere Bedeutung. Un **baiser** ist ein Kuss, **la batterie** in der Musik ist das Schlagzeug.

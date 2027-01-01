@@ -5,10 +5,12 @@ SRC Wikipedia – Französische Grammatik | https://de.wikipedia.org/wiki/Franz�
 SRC Wikipedia – Romandie | https://de.wikipedia.org/wiki/Romandie
 SRC Wikipedia – Liste falscher Freunde | https://de.wikipedia.org/wiki/Liste_falscher_Freunde
 SRC Wikipedia – Laizismus | https://de.wikipedia.org/wiki/Laizismus
+SRC Wikipedia – Schweizer Französisch | https://de.wikipedia.org/wiki/Schweizer_Französisch
 LIC CC BY-SA 4.0
 
 == Wörter lernen, die bleiben: feste Verbindungen
-FROM 1 2
+FROM 1
+BEYOND die festen Verbindungen mit avoir, faire, prendre und mettre
 HOOK Ein Wort allein vergisst du schnell. Ein Paar bleibt hängen.
 GOAL Du lernst Wörter zusammen mit ihrem Partner und kennst die häufigsten Wendungen mit avoir, faire, prendre und mettre.
 T Für das Niveau **B2** musst du klar über viele Themen sprechen können. Dafür brauchst du nicht seltene Wörter, sondern die häufigen, und zwar sicher.
@@ -84,6 +86,7 @@ X Was heisst «mettre fin à un conflit»?
 
 == Menschen, Familie und Beziehungen
 FROM 1
+BEYOND der Wortschatz zu Beziehungen und Charakter
 HOOK Fast jeder literarische Text erzählt von Menschen, die sich lieben, streiten oder trennen.
 GOAL Du beschreibst Menschen, ihre Beziehungen und ihren Charakter.
 T Person und Familie gehören zu den ersten Themen auf dem Weg zum freien Sprechen. In der Prüfung brauchst du sie für **Figuren** in Romanen und Theaterstücken.
@@ -162,7 +165,8 @@ X Was heisst «un enfant sensible»?
 ! Sensible heisst empfindsam, feinfühlig. Vernünftig heisst raisonnable.
 
 == Alltag, Wohnen, Zahlen und Zeit
-FROM 2 3
+FROM 2 3 6
+BEYOND die Mengen- und Häufigkeitswörter, der Wortschatz zum Wohnen
 HOOK Nonante oder quatre-vingt-dix? In der Schweiz zählt man einfacher.
 GOAL Du nennst Zahlen und Zeiten und sprichst über Wohnen und Alltag.
 T In Frankreich zählt man ab 70 in Zwanzigern: soixante-dix (70), quatre-vingts (80), quatre-vingt-dix (90). In der Westschweiz sagt man **septante** (70) und **nonante** (90). **Huitante** (80) sagt man in den Kantonen Waadt, Freiburg und Wallis. Beides ist richtig.
@@ -242,7 +246,8 @@ X Ordne nach der Häufigkeit, von selten zu oft. Was stimmt?
 ! Rarement ist selten, parfois manchmal, souvent oft.
 
 == Schule, Arbeit und Geld
-FROM 1 3 4
+FROM 1
+BEYOND der Wortschatz zu Ausbildung, Arbeit und Geld
 HOOK Un examen, un métier, un salaire: drei Wörter aus deinem eigenen Leben.
 GOAL Du sprichst über Ausbildung, Beruf und Geld.
 T **Ausbildung**: la formation, l’apprentissage (die Lehre), la maturité (die Matura, in Frankreich le baccalauréat), passer un examen (eine Prüfung **machen**), réussir un examen (eine Prüfung **bestehen**), échouer (durchfallen).
@@ -319,7 +324,8 @@ X Was heisst «un poste à mi-temps»?
 ! À mi-temps heisst halbtags. Un poste ist hier eine Stelle.
 
 == Denken, fühlen, sagen: Verben für Texte
-FROM 1 4
+FROM 1
+BEYOND die Verben des Sagens und Meinens, die Wörter für Gefühle
 HOOK Nicht immer «il dit»: Der Autor behauptet, bedauert, kritisiert.
 GOAL Du beschreibst Gefühle und gibst genau wieder, was ein Autor tut.
 T Für Antworten zu einem Text brauchst du genaue Verben. Statt «l’auteur dit» schreibst du: **affirme** (behauptet), **explique** (erklärt), **souligne** (betont), **critique**, **décrit** (beschreibt), **constate** (stellt fest), **compare**, **reproche à quelqu’un de** (wirft jemandem vor).
@@ -399,6 +405,7 @@ X Welches Nomen gehört zu «déçu»?
 
 == Gesellschaft und Politik
 FROM 5 1
+BEYOND der Wortschatz zu Staat, Werten und Problemen
 HOOK Viele Prüfungstexte handeln davon, wie Menschen zusammenleben.
 GOAL Du verstehst und verwendest die Wörter für Staat, Recht und gesellschaftliche Fragen.
 T **Staat**: l’État (der Staat, mit grossem É), le gouvernement (die Regierung), la loi (das Gesetz), le droit (das Recht), voter (abstimmen, wählen), le citoyen, la citoyenne (Bürger, Bürgerin).
@@ -477,6 +484,7 @@ X Welches Nomen gehört zu «gouverner»?
 
 == Umwelt, Medien und Gesundheit
 FROM 1
+BEYOND der Wortschatz zu Umwelt, Medien und Gesundheit
 HOOK Drei Themen, zu denen du an der Prüfung fast sicher etwas sagen kannst.
 GOAL Du sprichst über Klima, Medien und Gesundheit mit den richtigen Verbindungen.
 T **Umwelt**: l’environnement, le climat, le réchauffement climatique (die Klimaerwärmung), la pollution, les déchets (der Abfall), trier (trennen), protéger la nature, l’énergie, consommer (verbrauchen).

@@ -4,10 +4,12 @@ SRC Wikipedia – Erörterung | https://de.wikipedia.org/wiki/Erörterung
 SRC Wikipedia – Argument | https://de.wikipedia.org/wiki/Argument
 SRC Wikipedia – Französische Literatur | https://de.wikipedia.org/wiki/Französische_Literatur
 SRC Wikipedia – Voltaire | https://de.wikipedia.org/wiki/Voltaire
+SRC Wikipedia – Liste rhetorischer Stilmittel | https://de.wikipedia.org/wiki/Liste_rhetorischer_Stilmittel
 LIC CC BY-SA 4.0
 
 == La structure d’un texte
 FROM 1
+BEYOND neue Abschnitte erkennen und mit Kurztiteln festhalten
 HOOK Un texte difficile devient facile quand on le coupe en morceaux.
 GOAL Tu divises un texte en parties et tu donnes un titre à chaque partie.
 T Beaucoup de textes ont **trois parties**: l’introduction présente le sujet, le développement (Hauptteil) explique les idées, la conclusion termine et donne souvent une opinion.
@@ -81,6 +83,7 @@ X Que veut dire «le plan d’un texte»?
 
 == Idée principale, argument, exemple
 FROM 2 1
+BEYOND die Probe durch Weglassen, der Platz der Hauptidee im Abschnitt
 HOOK Enlève l’exemple: le texte tient encore. Enlève l’idée principale: il ne reste rien.
 GOAL Tu sépares l’idée principale, les arguments et les exemples.
 T **L’idée principale** est ce que l’auteur veut dire. Dans un texte argumentatif, on l’appelle **la thèse**.
@@ -155,7 +158,8 @@ X Thèse: «Les écrans fatiguent les yeux.» Quelle phrase est une preuve?
 ! Une étude donne des faits sur la fatigue des yeux.
 
 == Le ton et l’intention de l’auteur
-FROM 4 3
+FROM 4 5
+BEYOND Ton und Absicht eines Textes an den Wörtern erkennen
 HOOK «Quelle idée brillante!» peut être un compliment, ou tout le contraire.
 GOAL Tu reconnais le ton d’un texte, surtout l’ironie, et tu expliques l’intention de l’auteur.
 T **Le ton** est la manière de parler. Il peut être neutre, humoristique, triste, critique, admiratif (bewundernd) ou ironique.

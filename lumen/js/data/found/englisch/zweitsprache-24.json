@@ -35,6 +35,21 @@
     "kind": "url",
     "name": "Wikipedia – Stoff (Literatur)",
     "url": "https://de.wikipedia.org/wiki/Stoff_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Regeldrama",
+    "url": "https://de.wikipedia.org/wiki/Regeldrama"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Tragödie",
+    "url": "https://de.wikipedia.org/wiki/Tragödie"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Liste rhetorischer Stilmittel",
+    "url": "https://de.wikipedia.org/wiki/Liste_rhetorischer_Stilmittel"
    }
   ]
  },
@@ -49,12 +64,12 @@
      ],
      "sources": [
       {
-       "source": 1,
-       "location": "Wikipedia – Drama, CC BY-SA 4.0"
+       "source": 7,
+       "location": "Wikipedia – Regeldrama, CC BY-SA 4.0"
       },
       {
-       "source": 2,
-       "location": "Wikipedia – Roman, CC BY-SA 4.0"
+       "source": 8,
+       "location": "Wikipedia – Tragödie, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -269,7 +284,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "äusserer und innerer Konflikt, das Nacherzählen"
     },
     {
      "title": "Characters: who are they really?",
@@ -280,10 +296,6 @@
       {
        "source": 1,
        "location": "Wikipedia – Drama, CC BY-SA 4.0"
-      },
-      {
-       "source": 2,
-       "location": "Wikipedia – Roman, CC BY-SA 4.0"
       },
       {
        "source": 5,
@@ -513,7 +525,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "direkte und indirekte Charakterisierung, runde und flache Figuren, Beweggründe"
     },
     {
      "title": "Themes, motifs and symbols",
@@ -532,6 +545,10 @@
       {
        "source": 6,
        "location": "Wikipedia – Stoff (Literatur), CC BY-SA 4.0"
+      },
+      {
+       "source": 9,
+       "location": "Wikipedia – Liste rhetorischer Stilmittel, CC BY-SA 4.0"
       }
      ],
      "overview": [

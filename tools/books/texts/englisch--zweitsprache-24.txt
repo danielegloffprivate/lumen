@@ -6,10 +6,14 @@ SRC Wikipedia – Motiv (Literatur) | https://de.wikipedia.org/wiki/Motiv_(Liter
 SRC Wikipedia – Leitmotiv | https://de.wikipedia.org/wiki/Leitmotiv
 SRC Wikipedia – Erzählperspektive | https://de.wikipedia.org/wiki/Erzählperspektive
 SRC Wikipedia – Stoff (Literatur) | https://de.wikipedia.org/wiki/Stoff_(Literatur)
+SRC Wikipedia – Regeldrama | https://de.wikipedia.org/wiki/Regeldrama
+SRC Wikipedia – Tragödie | https://de.wikipedia.org/wiki/Tragödie
+SRC Wikipedia – Liste rhetorischer Stilmittel | https://de.wikipedia.org/wiki/Liste_rhetorischer_Stilmittel
 LIC CC BY-SA 4.0
 
 == Plot: what happens and why
-FROM 1 2
+FROM 7 8
+BEYOND äusserer und innerer Konflikt, das Nacherzählen
 HOOK “And then … and then … and then …” Your listeners fall asleep. Try “and so”.
 GOAL You can describe the plot of a work through its conflict and its turning point.
 FIG 2.0 intro :: In a list of events the dominoes stand alone. In a plot each one makes the next one fall.
@@ -79,7 +83,8 @@ X Which sentence belongs in a short plot summary?
 ! This event changes her life. Clothes and your sister do not matter.
 
 == Characters: who are they really?
-FROM 1 2 5
+FROM 1 5
+BEYOND direkte und indirekte Charakterisierung, runde und flache Figuren, Beweggründe
 HOOK Nobody tells you that he is selfish. He just takes the last piece of cake.
 GOAL You can describe characters and their motives and prove it with the text.
 T **Telling and showing.** **Direct** characterisation: the narrator says it (“She was kind”). **Indirect:** we see it in **actions, words, thoughts** and in what **others** say. In drama there is mostly no narrator, so almost everything is indirect.
@@ -150,7 +155,7 @@ X Which question leads you to a motive?
 ! Fears and wishes explain actions.
 
 == Themes, motifs and symbols
-FROM 3 4 6
+FROM 3 4 6 9
 HOOK A green light, a closed window, a white whale. When something keeps coming back, pay attention.
 GOAL You can name the themes of a work and explain how motifs and symbols support them.
 T **Theme:** the big question or idea of a work: guilt, freedom, love and power. Say it as a **sentence**: “The novel shows that guilt cannot be hidden.”

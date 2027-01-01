@@ -30,6 +30,11 @@
     "kind": "url",
     "name": "Wikipedia – Indirekte Rede",
     "url": "https://de.wikipedia.org/wiki/Indirekte_Rede"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Aussprache der englischen Sprache",
+    "url": "https://de.wikipedia.org/wiki/Aussprache_der_englischen_Sprache"
    }
   ]
  },
@@ -50,6 +55,10 @@
       {
        "source": 2,
        "location": "Wikipedia – Falscher Freund, CC BY-SA 4.0"
+      },
+      {
+       "source": 6,
+       "location": "Wikipedia – Aussprache der englischen Sprache, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -261,7 +270,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die formellen Wortpaare wie begin und commence"
     },
     {
      "title": "Wo die Grammatik auseinandergeht",
@@ -488,7 +498,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "Höflichkeit ohne ein Wort für «Sie»"
     },
     {
      "title": "Sprache, Kultur und ich",
@@ -717,7 +728,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Beispiele zu Begrüssung und Kritik"
     }
    ]
   }

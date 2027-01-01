@@ -3,10 +3,14 @@ SUM Reconnaître le type d’un texte, comprendre sans dictionnaire et trouver l
 SRC Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen | https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen
 SRC Wikipedia – Französische Literatur | https://de.wikipedia.org/wiki/Französische_Literatur
 SRC Wikipedia – Erörterung | https://de.wikipedia.org/wiki/Erörterung
+SRC Wikipedia – Gattung (Literatur) | https://de.wikipedia.org/wiki/Gattung_(Literatur)
+SRC Wikipedia – Drama | https://de.wikipedia.org/wiki/Drama
+SRC Wikipedia – Liste rhetorischer Stilmittel | https://de.wikipedia.org/wiki/Liste_rhetorischer_Stilmittel
 LIC CC BY-SA 4.0
 
 == Reconnaître le type de texte
-FROM 2 3 1
+FROM 3 4 5
+BEYOND die vier Absichten eines Textes (erzählen, beschreiben, informieren, überzeugen)
 HOOK Un roman, un article, un poème: on ne les lit pas de la même manière.
 GOAL Tu reconnais le type d’un texte et tu sais ce que tu dois y chercher.
 T Avant de lire, pose-toi une question: **que veut ce texte?** Il peut raconter, décrire, informer ou convaincre (überzeugen).
@@ -78,6 +82,7 @@ X Quel est le but principal d’un mode d’emploi (Gebrauchsanweisung)?
 
 == Comprendre sans dictionnaire
 FROM 1
+BEYOND das Wörterbuchverbot, das Erschliessen von Wörtern (Zusammenhang, Wortfamilie)
 HOOK Tu ne connais pas un mot? Continue à lire: la phrase suivante l’explique souvent.
 GOAL Tu devines le sens d’un mot inconnu grâce au contexte et à sa famille.
 T À l’examen, le dictionnaire est interdit. Au niveau B2, on n’a pas besoin de comprendre chaque mot. On doit comprendre **l’essentiel** (das Wesentliche).
@@ -149,7 +154,8 @@ X «Il est avare: il ne paie jamais un café à ses amis.» Que veut dire «avar
 ! L’exemple après les deux points explique le mot: il ne paie jamais.
 
 == Du concret à l’abstrait: trouver le thème
-FROM 1 2
+FROM 1 6
+BEYOND der Unterschied von sujet und thème, die Suche nach Wiederholungen und Gegensätzen
 HOOK Une valise, une gare, un adieu: le texte parle peut-être de la liberté.
 GOAL Tu trouves le thème abstrait d’un texte à partir de détails concrets.
 T Un texte littéraire montre des **choses concrètes**: une maison, un repas, un voyage. Mais il parle souvent d’une **idée abstraite**: la solitude, la liberté, l’injustice, le temps qui passe.

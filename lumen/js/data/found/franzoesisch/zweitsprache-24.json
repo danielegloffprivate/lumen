@@ -30,6 +30,31 @@
     "kind": "url",
     "name": "Wikipedia – Symbolismus (Literatur)",
     "url": "https://de.wikipedia.org/wiki/Symbolismus_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Regeldrama",
+    "url": "https://de.wikipedia.org/wiki/Regeldrama"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Die Elenden",
+    "url": "https://de.wikipedia.org/wiki/Die_Elenden"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Der Fremde",
+    "url": "https://de.wikipedia.org/wiki/Der_Fremde"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Motiv (Literatur)",
+    "url": "https://de.wikipedia.org/wiki/Motiv_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Leitmotiv",
+    "url": "https://de.wikipedia.org/wiki/Leitmotiv"
    }
   ]
  },
@@ -44,16 +69,12 @@
      ],
      "sources": [
       {
-       "source": 1,
-       "location": "Wikipedia – Molière, CC BY-SA 4.0"
-      },
-      {
        "source": 4,
        "location": "Wikipedia – Voltaire, CC BY-SA 4.0"
       },
       {
-       "source": 3,
-       "location": "Wikipedia – Albert Camus, CC BY-SA 4.0"
+       "source": 6,
+       "location": "Wikipedia – Regeldrama, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -278,7 +299,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die fünf Schritte einer Erzählung, das Nacherzählen im Präsens"
     },
     {
      "title": "Les personnages et leur psychologie",
@@ -295,8 +317,12 @@
        "location": "Wikipedia – Victor Hugo, CC BY-SA 4.0"
       },
       {
-       "source": 1,
-       "location": "Wikipedia – Molière, CC BY-SA 4.0"
+       "source": 7,
+       "location": "Wikipedia – Die Elenden, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Der Fremde, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -512,7 +538,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "das Porträt in drei Teilen, wie man eine Figur erschliesst"
     },
     {
      "title": "Thèmes et motifs",
@@ -521,12 +548,24 @@
      ],
      "sources": [
       {
-       "source": 3,
-       "location": "Wikipedia – Albert Camus, CC BY-SA 4.0"
+       "source": 2,
+       "location": "Wikipedia – Victor Hugo, CC BY-SA 4.0"
       },
       {
-       "source": 5,
-       "location": "Wikipedia – Symbolismus (Literatur), CC BY-SA 4.0"
+       "source": 4,
+       "location": "Wikipedia – Voltaire, CC BY-SA 4.0"
+      },
+      {
+       "source": 9,
+       "location": "Wikipedia – Motiv (Literatur), CC BY-SA 4.0"
+      },
+      {
+       "source": 10,
+       "location": "Wikipedia – Leitmotiv, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Der Fremde, CC BY-SA 4.0"
       }
      ],
      "overview": [

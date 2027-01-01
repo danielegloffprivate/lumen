@@ -4,10 +4,12 @@ SRC Wikipedia – Französische Grammatik | https://de.wikipedia.org/wiki/Franz�
 SRC Wikipedia – Französische Sprache | https://de.wikipedia.org/wiki/Französische_Sprache
 SRC Wikipedia – Falscher Freund | https://de.wikipedia.org/wiki/Falscher_Freund
 SRC Wikipedia – Romandie | https://de.wikipedia.org/wiki/Romandie
+SRC Wikipedia – Schweizer Französisch | https://de.wikipedia.org/wiki/Schweizer_Französisch
 LIC CC BY-SA 4.0
 
 == Der Satz: Was steht wo?
 FROM 1 2
+BEYOND der Vergleich mit dem Deutschen: Nebensatz, zusammengesetzte Nomen, Grossschreibung
 HOOK «Morgen gehe ich» und «Demain, je vais»: Im Französischen bleibt das Subjekt vor dem Verb.
 GOAL Du kennst die wichtigsten Unterschiede im Satzbau und vermeidest typische Fehler.
 T Die Grundordnung im Französischen ist **Subjekt – Verb – Objekt**. Sie bleibt auch nach einer Zeitangabe: **Demain, je vais** à Berne. Im Deutschen steht das Verb an zweiter Stelle: Morgen **gehe ich** nach Bern.
@@ -153,7 +155,7 @@ X Was passt? «Elle a menti ___ sa mère.»
 ! Mentir à quelqu’un: jemanden anlügen.
 
 == Zwei Sprachen, eine Schweiz: Identität vergleichen
-FROM 4 2
+FROM 4 2 5
 HOOK Zwischen Bern und Freiburg verläuft eine Grenze, die auf keiner Strassentafel steht.
 GOAL Du vergleichst die sprachliche und kulturelle Identität von Deutsch- und Westschweiz und beurteilst sie.
 T Die **Romandie** ist die französischsprachige Schweiz: die Kantone Genf, Waadt, Neuenburg und Jura sowie Teile von Bern, Freiburg und Wallis. Rund ein Viertel der Bevölkerung lebt dort.

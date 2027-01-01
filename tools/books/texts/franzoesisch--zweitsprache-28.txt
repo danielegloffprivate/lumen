@@ -9,7 +9,8 @@ SRC Wikipedia – Argument | https://de.wikipedia.org/wiki/Argument
 LIC CC BY-SA 4.0
 
 == Les questions sur le contenu
-FROM 2 3 6
+FROM 1 6
+BEYOND die Angaben zur Prüfung, der Aufbau einer Antwort, das Merkblatt
 HOOK «Et pourquoi fait-il cela?» C’est la question que tu vas entendre le plus souvent.
 GOAL Tu réponds à une question de contenu avec une idée et un exemple de l’œuvre.
 T L’examen oral dure **quinze minutes**, avec un temps de préparation. Après l’extrait, les examinateurs posent des questions sur l’œuvre entière.
@@ -81,6 +82,7 @@ X Combien de temps dure l’examen oral?
 
 == Les questions sur l’histoire et l’époque
 FROM 4 5 2
+BEYOND der Dreischritt Tatsache – Verbindung – Wirkung
 HOOK «Ce livre est-il encore actuel aujourd’hui?» Voilà une question cadeau.
 GOAL Tu réponds à une question historique et tu relies l’œuvre au présent.
 T Pour une question historique, utilise la formule: **fait, lien, effet**. «À cette époque, … C’est pourquoi l’auteur … Le lecteur de l’époque comprend que …»

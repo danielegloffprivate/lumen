@@ -4,10 +4,12 @@ SRC Wikipedia – Englische Grammatik | https://de.wikipedia.org/wiki/Englische_
 SRC Wikipedia – Gerundium | https://de.wikipedia.org/wiki/Gerundium
 SRC Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen | https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen
 SRC Wikipedia – Englische Sprache | https://de.wikipedia.org/wiki/Englische_Sprache
+SRC Wikipedia – Inversion (Sprache) | https://de.wikipedia.org/wiki/Inversion_(Sprache)
 LIC CC BY-SA 4.0
 
 == Careful, precise, neutral
-FROM 3 4
+FROM 3 1
+BEYOND vorsichtiges Formulieren (tend to, seem to), genaue Wörter, Stilebenen
 HOOK “Everybody always lies” is easy to attack. “Most people lie now and then” is not.
 GOAL You can express degrees of certainty and choose words that fit a formal text.
 T **Careful statements** (hedging). Use **may, might, tend to, seem to, probably, in many cases**: “Teenagers **tend to** sleep late.” It sounds more exact and is harder to attack.
@@ -75,7 +77,8 @@ X Which pair is “informal – formal”?
 ! Kids is informal, children is neutral and fits every text.
 
 == Elegant sentences
-FROM 1 2
+FROM 1 2 5
+BEYOND It is … that, What-Sätze, das gleiche Subjekt bei Partizipialsätzen
 HOOK Never have I seen such a short trick with such a big effect.
 GOAL You can use participle clauses, emphasis and inversion correctly.
 T **Participle clauses** shorten sentences. “Because she felt tired, she went home.” → “**Feeling** tired, she went home.” The subject must be the **same** in both parts.
@@ -146,7 +149,8 @@ X How often should you use inversion in an exam essay?
 ! It is very formal. Too much of it sounds artificial.
 
 == Words that build each other
-FROM 4 1
+FROM 4
+BEYOND Nominalisierung, zusammenfassende Wörter, Adverb-Adjektiv-Paare
 HOOK decide, decision, decisive, indecisive: refined English often needs a noun where simple English has a verb.
 GOAL You can use noun phrases, word families and synonyms to write more densely and without repetition.
 T **Verb to noun.** “People use phones more. This worries parents.” → “The **growing use** of phones worries parents.” Written English likes such **noun phrases**. But too many make a text heavy.

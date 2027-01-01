@@ -20,6 +20,16 @@
     "kind": "url",
     "name": "Wikipedia – Symbolismus (Literatur)",
     "url": "https://de.wikipedia.org/wiki/Symbolismus_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Französische Grammatik",
+    "url": "https://de.wikipedia.org/wiki/Französische_Grammatik"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Erörterung",
+    "url": "https://de.wikipedia.org/wiki/Erörterung"
    }
   ]
  },
@@ -40,6 +50,10 @@
       {
        "source": 3,
        "location": "Wikipedia – Symbolismus (Literatur), CC BY-SA 4.0"
+      },
+      {
+       "source": 4,
+       "location": "Wikipedia – Französische Grammatik, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -263,7 +277,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "Sinngruppen und Pausen, die steigende und fallende Stimme"
     },
     {
      "title": "Résumer un extrait",
@@ -274,6 +289,10 @@
       {
        "source": 2,
        "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -483,7 +502,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "der Aufbau einer mündlichen Zusammenfassung, il s’agit de"
     }
    ]
   }

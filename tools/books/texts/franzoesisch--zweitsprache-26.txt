@@ -3,10 +3,13 @@ SUM Bien lire un court passage devant les examinateurs, puis dire l’essentiel 
 SRC Wikipedia – Französische Sprache | https://de.wikipedia.org/wiki/Französische_Sprache
 SRC Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen | https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen
 SRC Wikipedia – Symbolismus (Literatur) | https://de.wikipedia.org/wiki/Symbolismus_(Literatur)
+SRC Wikipedia – Französische Grammatik | https://de.wikipedia.org/wiki/Französische_Grammatik
+SRC Wikipedia – Erörterung | https://de.wikipedia.org/wiki/Erörterung
 LIC CC BY-SA 4.0
 
 == Lire à haute voix
-FROM 1 3
+FROM 1 3 4
+BEYOND Sinngruppen und Pausen, die steigende und fallende Stimme
 HOOK Un texte lu sans pause est comme une rue sans feux rouges.
 GOAL Tu prépares un extrait et tu le lis avec des groupes, des pauses et la bonne intonation.
 T À l’oral, tu lis une partie d’un **extrait** (Auszug) d’une œuvre. Ici, tu apprends à **préparer** la lecture. Pour la voix, entraîne-toi vraiment: lis à haute voix, enregistre-toi (nimm dich auf) et demande un avis.
@@ -77,7 +80,8 @@ X Que respecte-t-on en lisant un poème?
 ! La musique des vers fait partie du sens.
 
 == Résumer un extrait
-FROM 2
+FROM 2 5
+BEYOND der Aufbau einer mündlichen Zusammenfassung, il s’agit de
 HOOK Après la lecture, on te demande: «De quoi s’agit-il?» Tu as une minute.
 GOAL Tu résumes un passage en quatre ou cinq phrases claires.
 T Un résumé oral a trois parties. **Situer** (einordnen): «Cet extrait se trouve au début du roman.» **Résumer**: qui, où, que se passe-t-il? **Ouvrir**: «Ce passage est important, car …».

@@ -50,6 +50,21 @@
     "kind": "url",
     "name": "Wikipedia – Französische Literatur",
     "url": "https://de.wikipedia.org/wiki/Französische_Literatur"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Hermeneutik",
+    "url": "https://de.wikipedia.org/wiki/Hermeneutik"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Regeldrama",
+    "url": "https://de.wikipedia.org/wiki/Regeldrama"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Romantik",
+    "url": "https://de.wikipedia.org/wiki/Romantik"
    }
   ]
  },
@@ -64,12 +79,12 @@
      ],
      "sources": [
       {
-       "source": 9,
-       "location": "Wikipedia – Französische Literatur, CC BY-SA 4.0"
+       "source": 10,
+       "location": "Wikipedia – Hermeneutik, CC BY-SA 4.0"
       },
       {
-       "source": 8,
-       "location": "Wikipedia – Victor Hugo, CC BY-SA 4.0"
+       "source": 11,
+       "location": "Wikipedia – Regeldrama, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -278,7 +293,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Aufgaben eines Ausschnitts, Anfang und Schluss eines Romans"
     },
     {
      "title": "XIXe siècle: romantisme, réalisme, naturalisme, symbolisme",
@@ -301,6 +317,10 @@
       {
        "source": 3,
        "location": "Wikipedia – Symbolismus (Literatur), CC BY-SA 4.0"
+      },
+      {
+       "source": 12,
+       "location": "Wikipedia – Romantik, CC BY-SA 4.0"
       }
      ],
      "overview": [

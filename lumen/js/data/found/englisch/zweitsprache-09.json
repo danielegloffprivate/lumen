@@ -25,6 +25,11 @@
     "kind": "url",
     "name": "Wikipedia – Englische Sprache",
     "url": "https://de.wikipedia.org/wiki/Englische_Sprache"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Inversion (Sprache)",
+    "url": "https://de.wikipedia.org/wiki/Inversion_(Sprache)"
    }
   ]
  },
@@ -43,8 +48,8 @@
        "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
       },
       {
-       "source": 4,
-       "location": "Wikipedia – Englische Sprache, CC BY-SA 4.0"
+       "source": 1,
+       "location": "Wikipedia – Englische Grammatik, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -260,7 +265,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "vorsichtiges Formulieren (tend to, seem to), genaue Wörter, Stilebenen"
     },
     {
      "title": "Elegant sentences",
@@ -275,6 +281,10 @@
       {
        "source": 2,
        "location": "Wikipedia – Gerundium, CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Inversion (Sprache), CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -513,7 +523,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "It is … that, What-Sätze, das gleiche Subjekt bei Partizipialsätzen"
     },
     {
      "title": "Words that build each other",
@@ -524,10 +535,6 @@
       {
        "source": 4,
        "location": "Wikipedia – Englische Sprache, CC BY-SA 4.0"
-      },
-      {
-       "source": 1,
-       "location": "Wikipedia – Englische Grammatik, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -729,7 +736,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "Nominalisierung, zusammenfassende Wörter, Adverb-Adjektiv-Paare"
     }
    ]
   }

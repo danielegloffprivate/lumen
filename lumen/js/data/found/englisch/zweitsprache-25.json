@@ -232,13 +232,13 @@
      ],
      "exam": [
       {
-       "question": "In a play from about 1606 a king is murdered, and the next day it stays dark. How do you explain this?",
+       "question": "In a play from the early 1600s a king is murdered, and the next day it stays dark. How do you explain this?",
        "options": [
         "The theatre had no lamps.",
-        "The murder destroys the natural order.",
-        "It was winter in Scotland."
+        "It was winter in Scotland.",
+        "The murder destroys the natural order."
        ],
-       "answer": 1,
+       "answer": 2,
        "explain": "People believed that king and nature belong to one order."
       },
       {
@@ -277,7 +277,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die feste Weltordnung um 1600"
     },
     {
      "title": "Stylistic devices and their effect",
@@ -531,7 +532,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die dramatische Ironie, der Blankvers bei Shakespeare"
     }
    ]
   }

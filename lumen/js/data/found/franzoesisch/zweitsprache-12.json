@@ -20,6 +20,11 @@
     "kind": "url",
     "name": "Wikipedia – Erörterung",
     "url": "https://de.wikipedia.org/wiki/Erörterung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikibooks – Französisch: leçon 2 - grammaire",
+    "url": "https://de.wikibooks.org/wiki/Französisch:_leçon_2_-_grammaire"
    }
   ]
  },
@@ -40,6 +45,10 @@
       {
        "source": 2,
        "location": "Wikipedia – Französische Sprache, CC BY-SA 4.0"
+      },
+      {
+       "source": 4,
+       "location": "Wikibooks – Französisch: leçon 2 - grammaire, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -252,7 +261,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die drei Sprachebenen und die umgangssprachlichen Wörter"
     },
     {
      "title": "Des mots précis et des nuances",
@@ -263,10 +273,6 @@
       {
        "source": 1,
        "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
-      },
-      {
-       "source": 3,
-       "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -479,7 +485,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Wörter für Menge, Häufigkeit und Wahrscheinlichkeit"
     }
    ]
   }

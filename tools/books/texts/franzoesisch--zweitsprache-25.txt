@@ -5,10 +5,14 @@ SRC Wikipedia – Naturalismus (Literatur) | https://de.wikipedia.org/wiki/Natur
 SRC Wikipedia – Symbolismus (Literatur) | https://de.wikipedia.org/wiki/Symbolismus_(Literatur)
 SRC Wikipedia – Voltaire | https://de.wikipedia.org/wiki/Voltaire
 SRC Wikipedia – Französische Klassik | https://de.wikipedia.org/wiki/Französische_Klassik
+SRC Wikipedia – Liste rhetorischer Stilmittel | https://de.wikipedia.org/wiki/Liste_rhetorischer_Stilmittel
+SRC Wikipedia – Typologisches Modell der Erzählsituationen | https://de.wikipedia.org/wiki/Typologisches_Modell_der_Erzählsituationen
+SRC Wikipedia – Indirekte Rede | https://de.wikipedia.org/wiki/Indirekte_Rede
 LIC CC BY-SA 4.0
 
 == Le contexte historique
 FROM 1 5 2
+BEYOND die wechselnden Staatsformen im 19. Jahrhundert, die Entkolonialisierung
 HOOK Sans la Révolution, l’industrie et les guerres, on ne comprend pas la moitié des livres.
 GOAL Tu relies les grandes dates de l’histoire de France à la littérature.
 T **Le roi absolu**: Louis XIV règne au XVIIe siècle. La cour aime le théâtre et protège les artistes, mais l’auteur dépend du pouvoir et de la censure.
@@ -78,7 +82,7 @@ X Que veut dire «la bourgeoisie»?
 ! C’est la classe des gens aisés (wohlhabend) des villes: commerçants, banquiers, avocats.
 
 == Les figures de style
-FROM 3 4
+FROM 3 6
 HOOK «Je meurs de faim»: tu utilises déjà des figures de style sans le savoir.
 GOAL Tu reconnais neuf procédés et tu décris leur effet.
 T Tu connais déjà la **comparaison** (avec comme) et la **métaphore** (sans comme). Voici d’autres procédés (Stilmittel).
@@ -150,7 +154,8 @@ X Que cherchent les poètes symbolistes dans les mots?
 ! Les sons et le rythme suggèrent un sentiment.
 
 == Le rythme du récit
-FROM 1
+FROM 7 6 8
+BEYOND das Tempo (Zusammenfassung, Szene, Beschreibung), die Wirkung der Satzlänge
 HOOK Dix ans en une ligne, dix secondes en trois pages: l’auteur est maître du temps.
 GOAL Tu décris comment un récit joue avec le temps, le point de vue et les phrases.
 T **L’ordre**: un récit peut revenir en arrière, c’est un **retour en arrière** (Rückblende), ou annoncer la suite, c’est une **anticipation** (Vorausdeutung).

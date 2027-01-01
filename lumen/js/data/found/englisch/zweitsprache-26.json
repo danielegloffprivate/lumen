@@ -25,6 +25,11 @@
     "kind": "url",
     "name": "Wikipedia – Argument",
     "url": "https://de.wikipedia.org/wiki/Argument"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Erörterung",
+    "url": "https://de.wikipedia.org/wiki/Erörterung"
    }
   ]
  },
@@ -41,14 +46,6 @@
       {
        "source": 1,
        "location": "Wikipedia – Aussprache der englischen Sprache, CC BY-SA 4.0"
-      },
-      {
-       "source": 2,
-       "location": "Wikipedia – Erzählperspektive, CC BY-SA 4.0"
-      },
-      {
-       "source": 3,
-       "location": "Wikipedia – Drama, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -259,7 +256,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "das Vorlesen: Zeichen im Text, Stimmen und Stimmung"
     },
     {
      "title": "From excerpt to summary",
@@ -268,12 +266,8 @@
      ],
      "sources": [
       {
-       "source": 2,
-       "location": "Wikipedia – Erzählperspektive, CC BY-SA 4.0"
-      },
-      {
-       "source": 4,
-       "location": "Wikipedia – Argument, CC BY-SA 4.0"
+       "source": 5,
+       "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -484,7 +478,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "Aufbau und Regeln einer mündlichen Zusammenfassung"
     }
    ]
   }

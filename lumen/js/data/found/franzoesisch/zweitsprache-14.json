@@ -15,6 +15,11 @@
     "kind": "url",
     "name": "Wikipedia – Romandie",
     "url": "https://de.wikipedia.org/wiki/Romandie"
+   },
+   {
+    "kind": "url",
+    "name": "Wikibooks – Französisch: leçon 2 - grammaire",
+    "url": "https://de.wikibooks.org/wiki/Französisch:_leçon_2_-_grammaire"
    }
   ]
  },
@@ -33,8 +38,8 @@
        "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
       },
       {
-       "source": 2,
-       "location": "Wikipedia – Romandie, CC BY-SA 4.0"
+       "source": 3,
+       "location": "Wikibooks – Französisch: leçon 2 - grammaire, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -247,7 +252,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Wendungen, um ein Gespräch zu beginnen und in Gang zu halten"
     },
     {
      "title": "Comprendre, réagir, interrompre",
@@ -481,7 +487,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Wendungen zum Nachfragen, Reagieren und Zeitgewinnen"
     }
    ]
   }

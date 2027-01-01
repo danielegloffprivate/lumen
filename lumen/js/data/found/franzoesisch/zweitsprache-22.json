@@ -40,6 +40,31 @@
     "kind": "url",
     "name": "Wikipedia – Molière",
     "url": "https://de.wikipedia.org/wiki/Molière"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Tragödie",
+    "url": "https://de.wikipedia.org/wiki/Tragödie"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Komödie",
+    "url": "https://de.wikipedia.org/wiki/Komödie"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Novelle",
+    "url": "https://de.wikipedia.org/wiki/Novelle"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Existentialismus",
+    "url": "https://de.wikipedia.org/wiki/Existentialismus"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Nouveau roman",
+    "url": "https://de.wikipedia.org/wiki/Nouveau_roman"
    }
   ]
  },
@@ -56,6 +81,18 @@
       {
        "source": 1,
        "location": "Wikipedia – Französische Literatur, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Tragödie, CC BY-SA 4.0"
+      },
+      {
+       "source": 9,
+       "location": "Wikipedia – Komödie, CC BY-SA 4.0"
+      },
+      {
+       "source": 10,
+       "location": "Wikipedia – Novelle, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -272,7 +309,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Regeln zur Leseliste"
     },
     {
      "title": "Du Moyen Âge aux Lumières",
@@ -544,6 +582,14 @@
       {
        "source": 6,
        "location": "Wikipedia – Absurdes Theater, CC BY-SA 4.0"
+      },
+      {
+       "source": 11,
+       "location": "Wikipedia – Existentialismus, CC BY-SA 4.0"
+      },
+      {
+       "source": 12,
+       "location": "Wikipedia – Nouveau roman, CC BY-SA 4.0"
       }
      ],
      "overview": [

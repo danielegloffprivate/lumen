@@ -25,6 +25,21 @@
     "kind": "url",
     "name": "Wikipedia – Erörterung",
     "url": "https://de.wikipedia.org/wiki/Erörterung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Gedichtinterpretation",
+    "url": "https://de.wikipedia.org/wiki/Gedichtinterpretation"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Erzählperspektive",
+    "url": "https://de.wikipedia.org/wiki/Erzählperspektive"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Liste rhetorischer Stilmittel",
+    "url": "https://de.wikipedia.org/wiki/Liste_rhetorischer_Stilmittel"
    }
   ]
  },
@@ -45,6 +60,10 @@
       {
        "source": 4,
        "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Gedichtinterpretation, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -272,7 +291,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die französischen Wendungen zum Deuten"
     },
     {
      "title": "Narrateur, images et symboles",
@@ -287,6 +307,14 @@
       {
        "source": 3,
        "location": "Wikipedia – Albert Camus, CC BY-SA 4.0"
+      },
+      {
+       "source": 6,
+       "location": "Wikipedia – Erzählperspektive, CC BY-SA 4.0"
+      },
+      {
+       "source": 7,
+       "location": "Wikipedia – Liste rhetorischer Stilmittel, CC BY-SA 4.0"
       }
      ],
      "overview": [
