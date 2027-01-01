@@ -8,8 +8,10 @@ const store = await app('core/store.js');
 const mega = await app('matura/mega.js');
 const choose = await app('matura/choose.js');
 const NOW = new Date(2026, 10, 10, 18).getTime();
+// Exams soon enough that one subject alone gives a day well above the shortest one (10 minutes).
+const SOON = { part1: '2027-04-20', part2: '2027-09-20' };
 const at = (ms) => { mock.timers.reset(); mock.timers.enable({ apis: ['Date'], now: ms }); };
-before(async () => { at(NOW); await emptyDevice(); await student(['chemie']); });
+before(async () => { at(NOW); await emptyDevice(); await student(['chemie'], SOON); });
 test.after(() => mock.timers.reset());
 const study = (min) => store.logActivity({ type: 'game', ms: min * 6e4, blockId: 'rm-chemie-chemie-01-1', topicId: 'rm-chemie-chemie-01' });
 const today = async () => { const ctx = await context(); return { ctx, ep: await mega.episodeToday(ctx.plan) }; };
@@ -94,7 +96,7 @@ test('the block exam comes after the story, and passing it leads on', async () =
 
 test('a failed exam rests for today; the next day come the mistakes, then the exam, or first the story if you chose that', async (t) => {
   t.after(() => at(NOW));
-  await emptyDevice(); await student(['chemie']);
+  await emptyDevice(); await student(['chemie'], SOON);
   const { recordAnswers, keyFor } = await app('core/memory.js');
   const id = 'rm-chemie-chemie-01-1', lb = await db.get('blocks', id);
   const step = async () => (await context()).plan.subjects.find((s) => s.subject.optionId === 'chemie').next;
@@ -125,7 +127,7 @@ test('after the first exam part, its work leaves the day at once', async () => {
 
 test('a wrong calculation in a failed exam is asked again the next day, before the next try', async (t) => {
   t.after(() => at(NOW));
-  await emptyDevice(); await student(['chemie']);
+  await emptyDevice(); await student(['chemie'], SOON);
   const drafts = await app('core/drafts.js'), id = 'rm-chemie-chemie-01-1';
   const planned = async () => (await context()).plan.subjects.find((s) => s.subject.optionId === 'chemie').next;
   const { handsOnFor } = await app('core/registry.js');
@@ -165,7 +167,7 @@ test('the time left between the steps is the one Home shows, also right after so
 /* ---- the numbers of the plan ---- */
 test('no day is longer than five hours; what does not fit is said, and the order takes the important blocks first', async (t) => {
   t.after(() => at(NOW));
-  await emptyDevice(); await student(['chemie']);
+  await emptyDevice(); await student(['chemie'], SOON);
   const cfg = await store.getMatura(), { MAX_DAY } = await app('matura/plan.js'), { coreFirst } = await app('matura/course.js');
   assert.equal((await context()).plan.total.short, 0);
   await store.setMatura({ ...cfg, dates: { part1: '2026-11-15', part2: '2026-11-15' } });
@@ -233,7 +235,7 @@ test('today\'s learning is done: the rest of the day is for repetition; near an 
 
 test('all blocks are done early: the day stays as long as questions wait, then it is short', async (t) => {
   t.after(() => at(NOW));
-  await emptyDevice(); await student(['chemie']);
+  await emptyDevice(); await student(['chemie'], SOON);
   const blocks = (await db.all('blocks')), { recordAnswers, itemsOf } = await app('core/memory.js');
   const first = (await context()).plan.total.perDay;
   for (const b of blocks) await store.updateProgress(b.id, (p) => Object.assign(p, { storyDone: true, storyStep: 99, examPassed: true, mathSecure: true, lastPlayed: Date.now() }));

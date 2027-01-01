@@ -78,6 +78,7 @@ X Statt eines einzelnen Drahts liegen $50$ Windungen im selben Magnetfeld, mit g
 ! $F=n\cdot I\cdot l\cdot B$.
 FIG 1.0 intro
 FIG 1.1 0
+FIG {"scene": 0, "cap": "Rechte Hand, alle drei Finger senkrecht zueinander: Strom nach rechts, Feld von dir weg ins Blatt, Kraft nach oben.", "alt": "Drei Pfeile von einem Punkt aus, alle senkrecht zueinander. Der Strom I (Daumen) zeigt nach rechts, das Feld B (Zeigefinger) nach hinten ins Blatt, die Kraft F (Mittelfinger) nach oben.", "view": [-4.8, 4.9, -1.7, 2.7], "items": [{"k": "poly", "pts": [[-1.6, -1.3], [0.4, -1.3], [1.64, -0.3], [-0.36, -0.3]], "c": "m", "w": 0.01}, {"k": "line", "pts": [[-0.75, -1.3], [-0.223, -0.875], [-1.073, -0.875]], "c": "m", "w": 1.4}, {"k": "line", "pts": [[-1.22, -1.3], [-1.22, -0.92], [-1.6, -0.92]], "c": "m", "w": 1.4}, {"k": "line", "pts": [[-1.073, -0.875], [-1.073, -0.025], [-1.6, -0.45]], "c": "m", "w": 1.4}, {"k": "arrow", "from": [-1.6, -1.3], "to": [0.198, 0.15], "c": "b", "w": 3.5}, {"k": "arrow", "from": [-1.6, -1.3], "to": [1.7, -1.3], "c": "c", "w": 3.5}, {"k": "arrow", "from": [-1.6, -1.3], "to": [-1.6, 1.6], "c": "a", "w": 3.5}, {"k": "text", "at": [1.7, -1.3], "s": ["Daumen:", "Strom $I$"], "pos": "e"}, {"k": "text", "at": [0.198, 0.15], "s": ["Zeigefinger:", "Feld $\\vec B$ (ins Blatt)"], "pos": "ne"}, {"k": "text", "at": [-1.6, 1.6], "s": ["Mittelfinger:", "Kraft $\\vec F$"], "pos": "w"}]}
 TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:h1
 
 == Motor, Lautsprecher und Co.
