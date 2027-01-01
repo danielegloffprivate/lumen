@@ -65,23 +65,20 @@ export function download(filename, data) {
 
 export const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50) || 'topic';
 
-/** Where a block comes from: "Seite 64, Geografie – Rotation". Only for blocks made from a book; null for the others. */
+// A page of a book, or one of the free sources (tools/found/build_index.py has the same rule).
+const NAMED_SOURCE = /^(Seiten? \d|(Serlo|Grund-Wissen|Wikibooks) – )/;
+/** Where a block comes from: "Seite 64, Geografie – Rotation" or "Serlo – Mitternachtsformel, CC BY-SA 4.0", with a link. Null for other blocks. */
 export function sourceLine(lb) {
-  const pages = (lb?.sources || []).map((r) => r.location).filter((l) => /^Seiten? \d/.test(l || ''));
-  return pages.length ? h('p', { class: 'small muted source-line', lang: 'de' }, pages.join(' · ')) : null;
+  const named = (lb?.sources || []).filter((r) => NAMED_SOURCE.test(r.location || ''));
+  return named.length ? h('p', { class: 'small muted source-line', lang: 'de' }, named.map((r, i) => [i ? ' · ' : '',
+    /^https?:/.test(r.url || '') ? h('a', { href: r.url, target: '_blank', rel: 'noopener' }, r.location) : r.location])) : null;
 }
 
-const MADE = {
-  notes: 'Questions: made by fixed rules from your own notes',
-  patterns: 'Number tasks: patterns written by Claude, numbers and results worked out by Lumen',
-};
 /** Below a lesson, its exercises and its exam: where it comes from, and a way to say that something is wrong. */
 export function lessonFoot(lb, stage) {
   const from = sourceLine(lb);
   return h('div', { class: 'lesson-foot' }, from,
-    from && h('p', { class: 'small muted source-line' }, MADE[lb.madeBy] || 'Tasks and answers: written by Claude, checked against the book'),
-    lb.madeBy && h('a', { class: 'btn ghost small', href: `#/book/${lb.lernziele[0]}` }, 'Change page or notes'),
-    !(lb.madeBy && lb.terms.length) && h('button', { class: 'btn ghost small', onclick: async () => {
+    from && h('p', { class: 'small muted source-line' }, 'Lesson, tasks and answers: written by Claude from this source and checked against it'), h('button', { class: 'btn ghost small', onclick: async () => {
     try {
       const undo = await flagPlace(lb, stage.innerText);
       toast('Noted. You find all notes in Settings, under Learning.', '', { label: 'Undo', onclick: undo });

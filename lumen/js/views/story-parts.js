@@ -199,7 +199,6 @@ export function introScreen(lb, { lang, startLabel, onStart, onMore }) {
     h('h1', { lang }, lb.story.title || lb.title),
     hookOf(lb) ? h('p', { class: 'narration', lang }, rich(hookOf(lb))) : null,
     sourceLine(lb) ? h('div', { class: 'narration theory', lang }, lb.overview.map((t) => h('p', null, rich(t)))) : null,
-    lb.bookUrl ? h('a', { class: 'btn block', href: lb.bookUrl, target: '_blank', rel: 'noopener' }, icon('external', 18), 'Open the book') : null,
     goal ? h('p', { class: 'intro-goal', lang }, h('b', { lang: 'en' }, lb.intro?.goals?.length ? 'Goal: ' : 'In short: '), rich(goal)) : null,
     h('div', { class: 'intro-picture' }, drawingSlot(lb.id, (figs) => {
       const d = figs.find((x) => x.scene === 'intro') || figs.find((x) => x.scene === 0);

@@ -1,0 +1,313 @@
+# Die Lösungsformel für quadratische Gleichungen | 🗝️
+SUM Quadratische Gleichungen erkennen, mit der Diskriminante die Anzahl Lösungen bestimmen, mit der Formel lösen und die Formel herleiten.
+SRC Serlo – Mitternachtsformel | https://de.serlo.org/mathe/1549/mitternachtsformel-quadratische-loesungsformel
+SRC Serlo – Quadratische Gleichung | https://de.serlo.org/mathe/1821/quadratische-gleichung
+LIC CC BY-SA 4.0
+
+== Quadratische Gleichungen erkennen und ordnen
+FROM 2 1
+HOOK Bevor du eine Formel brauchst, musst du drei Zahlen sicher ablesen können.
+GOAL Du bringst eine quadratische Gleichung auf die Form $ax^2+bx+c=0$ und liest $a$, $b$ und $c$ ab.
+T Eine Gleichung heisst **quadratisch**, wenn du sie auf die Form $ax^2+bx+c=0$ bringen kannst und dabei $a \neq 0$ ist. Das $x^2$ muss also übrig bleiben.
+T Die Zahlen $a$, $b$ und $c$ heissen **Koeffizienten**. $a$ steht vor $x^2$, $b$ steht vor $x$, und $c$ ist die Zahl ohne $x$. Das Vorzeichen gehört immer dazu.
+T Steht nicht schon $0$ auf einer Seite, bringst du zuerst alles auf dieselbe Seite. Dann fasst du gleichartige Terme zusammen. Erst danach liest du ab.
+K Quadratisch heisst: Form $ax^2+bx+c=0$ mit $a \neq 0$.
+K Das Vorzeichen gehört zum Koeffizienten.
+K Fehlt ein Glied, ist sein Koeffizient $0$.
+E Ablesen :: $4x^2-x+6=0$ hat $a=4$, $b=-1$ und $c=6$.
+D quadratische Gleichung :: Gleichung, die sich auf $ax^2+bx+c=0$ mit $a \neq 0$ bringen lässt
+D Koeffizient :: Zahl, die als Faktor vor einer Potenz von $x$ steht
+D gleichartige Terme :: Terme mit derselben Potenz von $x$, zum Beispiel $3x$ und $-5x$
+M Allgemeine Form :: ax^2+bx+c=0 \quad (a \neq 0) :: Auf diese Form bringst du jede quadratische Gleichung.
+S Drei Zahlen ablesen
+N In $4x^2-x+6=0$ steht vor dem $x$ nur ein Minus. Gemeint ist $-1 \cdot x$, also ist $b=-1$.
+N Fehlt ein Glied ganz, ist der **Koeffizient null**: $5x^2-20=0$ hat $b=0$.
+Q Welche Koeffizienten hat $2x^2-7x-3=0$?
++ $a=2$, $b=-7$, $c=-3$
+- $a=2$, $b=7$, $c=3$
+- $a=-3$, $b=-7$, $c=2$
+! Das Vorzeichen vor einer Zahl gehört zu ihr. Deshalb sind $b$ und $c$ negativ.
+P# Wie gross ist $b$ in $3x^2+12=0$? :: 0 ! Es gibt kein Glied mit $x$, also ist $b=0$.
+P# Wie gross ist $c$ in $x^2+8x=0$? :: 0 ! Es steht keine Zahl ohne $x$ da, also ist $c=0$.
+S Zuerst alles auf eine Seite
+N Aus $6x+2x^2=x^2-5$ wird Schritt für Schritt: $6x+2x^2-x^2+5=0$, dann $x^2+6x+5=0$.
+N Beim Wechsel auf die andere Seite **dreht das Vorzeichen**. Aus $-5$ rechts wird $+5$ links.
+Q Wie lautet $3x^2=4x+1$ in der allgemeinen Form?
++ $3x^2-4x-1=0$
+- $3x^2+4x+1=0$
+- $3x^2-4x+1=0$
+! $4x$ und $1$ werden beide subtrahiert. Darum haben links beide ein Minus.
+P# Bringe $5x^2+2x=2x^2-9$ auf die Form $ax^2+bx+c=0$, ohne zu kürzen, mit allem auf der linken Seite. Wie gross ist $a$? :: 3 ! $5x^2-2x^2=3x^2$. Die ganze Gleichung heisst $3x^2+2x+9=0$.
+P Ist $x^2+3x=x^2-6$ eine quadratische Gleichung?
++ Nein, $x^2$ fällt beim Umformen weg
+- Ja, denn auf beiden Seiten kommt $x^2$ vor
+- Ja, denn es kommen $x^2$, $x$ und eine Zahl vor
+! Es bleibt $3x+6=0$. Das ist eine lineare Gleichung, weil $a=0$ wäre.
+W $8x^2=27$ ist eine quadratische Gleichung. :: Umgeformt heisst sie $8x^2-27=0$, mit $a=8$, $b=0$ und $c=-27$.
+W In $x^2-x=0$ ist $a=1$. :: Ein fehlender Faktor vor $x^2$ bedeutet $1$.
+F In $-x^2+4x=0$ ist $a=1$. :: Das Minus gehört dazu, also ist $a=-1$.
+F Jede Gleichung, in der $x^2$ vorkommt, ist quadratisch. :: Fällt $x^2$ beim Umformen weg, ist sie es nicht.
+C Die Zahl $a$ vor $x^2$ darf nicht ___ sein. :: 0 :: Sonst verschwindet das Glied mit $x^2$.
+O Bringe die Reihenfolge in Ordnung: eine Gleichung für die Formel vorbereiten :: alles auf eine Seite bringen :: gleichartige Terme zusammenfassen :: $a$, $b$ und $c$ ablesen
+Z Welche Gleichung ist quadratisch?
++ $x(x+2)=5$
+- $2(x+2)=5x$
+- $x^3+x^2=5$
+! Ausmultipliziert steht da $x^2+2x-5=0$.
+X Welche Koeffizienten hat $7-x^2+2x=0$?
++ $a=-1$, $b=2$, $c=7$
+- $a=7$, $b=-1$, $c=2$
+- $a=1$, $b=2$, $c=7$
+! Massgebend ist, was vor $x^2$, vor $x$ und ohne $x$ steht, nicht die Reihenfolge.
+X Was ist $2x^2+3x-8=x^2-x$ in der allgemeinen Form?
++ $x^2+4x-8=0$
+- $x^2+2x-8=0$
+- $3x^2+2x-8=0$
+! $2x^2-x^2=x^2$ und $3x+x=4x$.
+X Warum verlangt man $a \neq 0$?
++ Sonst bleibt nur eine lineare Gleichung
+- Sonst ist die Gleichung nie lösbar
+- Sonst sind beide Lösungen gleich gross
+! Mit $a=0$ fällt $x^2$ weg und es bleibt $bx+c=0$.
+X In welcher Gleichung ist $b=0$?
++ $3x^2=12$
+- $3x^2=12x$
+- $3x^2+x=12$
+! Umgeformt: $3x^2-12=0$. Es gibt kein Glied mit $x$.
+
+== Mit der Diskriminante die Lösungen zählen
+FROM 1
+HOOK Eine kurze Rechnung verrät, ob sich das Lösen überhaupt lohnt.
+GOAL Du berechnest $D=b^2-4ac$ und sagst damit, wie viele Lösungen es gibt.
+T Die Zahl $D=b^2-4ac$ heisst **Diskriminante**. Sie steht in der Lösungsformel unter der Wurzel. Darum entscheidet sie über die Anzahl der Lösungen.
+T Ist $D>0$, gibt es zwei Lösungen. Ist $D=0$, gibt es genau eine. Ist $D<0$, gibt es keine reelle Lösung, denn aus einer negativen Zahl kannst du keine reelle Wurzel ziehen.
+T Beim Einsetzen kommen negative Zahlen in Klammern. So geht kein Vorzeichen verloren.
+K $D>0$: zwei Lösungen. $D=0$: eine. $D<0$: keine reelle Lösung.
+K Negative Zahlen beim Einsetzen in Klammern schreiben.
+E Keine Lösung :: $2x^2+x+1=0$: $D=1^2-4\cdot 2\cdot 1=-7<0$
+D Diskriminante :: der Ausdruck $b^2-4ac$ unter der Wurzel der Lösungsformel
+D reelle Lösung :: Lösung, die auf dem Zahlenstrahl liegt
+D doppelte Lösung :: die einzige Lösung im Fall $D=0$
+M Diskriminante :: D = b^2-4ac :: Ihr Vorzeichen zeigt die Anzahl der reellen Lösungen.
+S Die Diskriminante berechnen
+N Für $x^2-4x-5=0$ ist $a=1$, $b=-4$ und $c=-5$. Also $D=(-4)^2-4\cdot 1\cdot(-5)=16+20=36$.
+N Zwei Stellen gehen oft schief: $(-4)^2$ ist **positiv**, und aus $-4ac$ wird ein Plus, wenn genau eine der Zahlen $a$ und $c$ negativ ist.
+Q# Berechne $D$ für $x^2-3x-2=0$. :: 17 ! $D=(-3)^2-4\cdot 1\cdot(-2)=9+8=17$.
+P# Berechne $D$ für $2x^2+5x+4=0$. :: -7 ! $D=25-4\cdot 2\cdot 4=25-32=-7$.
+P Jemand rechnet für $x^2-6x+2=0$: $D=-36-8=-44$. Was ist falsch?
++ $(-6)^2$ ist $+36$
+- Es müsste $-36+8$ heissen
+- Es müsste $-12-8$ heissen
+! Ein Quadrat ist nie negativ. Richtig ist $D=36-8=28$.
+S Drei Fälle
+N $D=28$ bedeutet **zwei Lösungen**. Bei $x^2-2x+1=0$ ist $D=4-4=0$: **eine Lösung**.
+N Bei $3x^2+4x+5=0$ ist $D=16-60=-44$: **keine reelle Lösung**. Hier kannst du aufhören zu rechnen.
+Q Wie viele reelle Lösungen hat $x^2+6x+9=0$?
++ Genau eine
+- Zwei
+- Keine
+! $D=36-4\cdot 1\cdot 9=0$.
+P Wie viele reelle Lösungen hat $5x^2-2x+1=0$?
++ Keine
+- Genau eine
+- Zwei
+! $D=(-2)^2-4\cdot 5\cdot 1=4-20=-16<0$.
+P# Für welche Zahl $c$ hat $x^2+10x+c=0$ genau eine Lösung? :: 25 ! $D=100-4c=0$, also $c=25$.
+W Ist $c$ negativ und $a$ positiv, gibt es immer zwei Lösungen. :: Dann ist $-4ac$ positiv, also $D>0$.
+W Bei $D=0$ gibt es genau eine Lösung. :: Unter der Wurzel steht $0$, das $\pm$ ändert nichts.
+F Bei $D<0$ sind beide Lösungen negativ. :: Es gibt gar keine reelle Lösung.
+F Die Diskriminante ist selbst eine Lösung der Gleichung. :: Sie sagt nur, wie viele Lösungen es gibt.
+C Ist die Diskriminante grösser als null, gibt es ___ Lösungen. :: zwei :: Denk an das Zeichen $\pm$ vor der Wurzel.
+Z Was sagt $D=49$ über die Gleichung?
++ Sie hat zwei Lösungen
+- Sie hat die Lösung $49$
+- Sie hat die Lösungen $7$ und $-7$
+! Nur das Vorzeichen von $D$ zählt für die Anzahl.
+X Wie gross ist $D$ bei $3x^2-2x-1=0$?
++ $16$
+- $-8$
+- $8$
+! $D=4-4\cdot 3\cdot(-1)=4+12=16$.
+X Welche Gleichung hat keine reelle Lösung?
++ $x^2+x+1=0$
+- $x^2+x-1=0$
+- $x^2+2x+1=0$
+! $D=1-4=-3$. Die anderen haben $D=5$ und $D=0$.
+X Für welche $k$ hat $x^2+4x+k=0$ zwei Lösungen?
++ $k<4$
+- $k>4$
+- $k=4$
+! $D=16-4k>0$ bedeutet $k<4$.
+X Warum gibt es bei $D<0$ keine reelle Lösung?
++ Unter der Wurzel steht eine negative Zahl
+- Im Nenner der Formel steht dann null
+- Der Koeffizient $a$ ist dann negativ
+! Quadrate reeller Zahlen sind nie negativ, also gibt es keine reelle Wurzel daraus.
+FIG 1.4 1
+TPL 1:t1 1:t2 1:h1 1:h2
+
+== Mit der Formel lösen
+FROM 1
+HOOK Ein Rezept für jede quadratische Gleichung: ablesen, einsetzen, ausrechnen.
+GOAL Du löst quadratische Gleichungen mit der Lösungsformel.
+T Jede quadratische Gleichung $ax^2+bx+c=0$ löst du mit derselben Formel: $x_{1,2}=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$.
+T Das Zeichen **$\pm$** steht für zwei Rechnungen: einmal mit Plus, einmal mit Minus. So entstehen die beiden Lösungen $x_1$ und $x_2$.
+T Geht die Wurzel nicht auf, lässt du sie stehen. $\sqrt{32}$ kannst du vereinfachen: $\sqrt{16\cdot 2}=4\sqrt{2}$. Das ist die exakte Lösung.
+T Ist $a=1$, kannst du auch die **pq-Formel** brauchen. Sie ist dieselbe Formel, nur kürzer geschrieben.
+K Ablesen, einsetzen, $D$ ausrechnen, beide Lösungen bestimmen.
+K Der Bruchstrich geht unter den ganzen Zähler, auch unter $-b$.
+E Exakte Lösung :: $x^2+2x-7=0$: $x=\frac{-2\pm\sqrt{32}}{2}=-1\pm 2\sqrt{2}$
+D Lösungsformel :: Formel, die aus $a$, $b$ und $c$ die Lösungen berechnet; auch Mitternachtsformel
+D pq-Formel :: Lösungsformel für Gleichungen der Form $x^2+px+q=0$
+D exakte Lösung :: Lösung mit Bruch oder Wurzel, ohne zu runden
+M Lösungsformel :: x_{1,2}=\frac{-b\pm\sqrt{b^2-4ac}}{2a} :: Löst $ax^2+bx+c=0$ mit $a \neq 0$.
+M pq-Formel :: x_{1,2}=-\frac{p}{2}\pm\sqrt{\left(\frac{p}{2}\right)^2-q} :: Löst $x^2+px+q=0$.
+B Zwei Lösungen :: Löse $2x^2+5x-3=0$. :: $x_1=\frac{1}{2}$, $x_2=-3$
+B> Koeffizienten ablesen. :: a=2,\ b=5,\ c=-3
+B> In die Formel einsetzen. :: x_{1,2}=\frac{-5\pm\sqrt{25-4\cdot 2\cdot(-3)}}{4}=\frac{-5\pm\sqrt{49}}{4}
+B> Einmal mit Plus. :: x_1=\frac{-5+7}{4}=\frac{1}{2}
+B> Einmal mit Minus. :: x_2=\frac{-5-7}{4}=-3
+S Einsetzen und ausrechnen
+N Nimm $x^2-4x-5=0$ mit $D=36$. Dann ist $x_{1,2}=\frac{-(-4)\pm\sqrt{36}}{2}=\frac{4\pm 6}{2}$.
+N Mit Plus: $x_1=5$. Mit Minus: $x_2=-1$. **Probe**: $25-20-5=0$ stimmt.
+Q# Löse $x^2-7x+10=0$. Gib beide Lösungen an. :: 2;5 ! $D=49-40=9$, also $x=\frac{7\pm 3}{2}$.
+P# Löse $2x^2-3x-2=0$. Gib beide Lösungen an. :: 2;-1/2 ! $D=9+16=25$, also $x=\frac{3\pm 5}{4}$.
+P Jemand schreibt für $x^2+6x+5=0$: $x=-6\pm\frac{4}{2}$. Was ist falsch?
++ Auch $-6$ muss durch $2$ geteilt werden
+- Statt $-6$ müsste im Zähler $+6$ stehen
+- Unter der Wurzel käme $56$ heraus
+! Der Bruchstrich gilt für den ganzen Zähler: $x=\frac{-6\pm 4}{2}$, also $-1$ und $-5$.
+S Wenn die Wurzel nicht aufgeht
+N Bei $x^2+2x-7=0$ ist $D=32$. Du schreibst $\sqrt{32}=4\sqrt{2}$ und kürzt: $\frac{-2\pm 4\sqrt{2}}{2}=-1\pm 2\sqrt{2}$.
+N Beim Kürzen musst du **jeden Summanden** im Zähler teilen.
+Q Wie lauten die Lösungen von $x^2-4x+1=0$?
++ $2\pm\sqrt{3}$
+- $4\pm\sqrt{3}$
+- $2\pm 2\sqrt{3}$
+! $D=12$ und $\sqrt{12}=2\sqrt{3}$. Also $\frac{4\pm 2\sqrt{3}}{2}=2\pm\sqrt{3}$.
+P# Löse $x^2+2x-4=0$ exakt. Gib beide Lösungen an. :: -1+sqrt(5);-1-sqrt(5) ! $D=20$ und $\sqrt{20}=2\sqrt{5}$.
+S Die kurze Formel für $a=1$
+N In $x^2+px+q=0$ heissen die Koeffizienten $p$ und $q$. Dann gilt $x_{1,2}=-\frac{p}{2}\pm\sqrt{\left(\frac{p}{2}\right)^2-q}$.
+N Steht eine andere Zahl vor $x^2$, teilst du **zuerst alles** durch diese Zahl.
+Q Was steht bei $x^2-8x+7=0$ in der pq-Formel?
++ $4\pm\sqrt{16-7}$
+- $-4\pm\sqrt{16-7}$
+- $4\pm\sqrt{16+7}$
+! $p=-8$, also $-\frac{p}{2}=4$. Von $16$ wird $q=7$ abgezogen.
+P# Teile $2x^2+12x+10=0$ durch $2$ und löse. Gib beide Lösungen an. :: -1;-5 ! $x^2+6x+5=0$: $x=-3\pm\sqrt{9-5}=-3\pm 2$.
+W Die Lösungsformel gilt auch, wenn $b=0$ ist. :: $b$ und $c$ dürfen null sein, nur $a$ nicht.
+W Vor der pq-Formel muss vor $x^2$ eine $1$ stehen. :: Sonst teilst du zuerst durch $a$.
+F $\frac{6\pm 2\sqrt{5}}{2}=6\pm\sqrt{5}$ :: Beide Summanden werden geteilt: $3\pm\sqrt{5}$.
+F Ist $b=-4$, beginnt der Zähler mit $-4$. :: $-b=-(-4)=+4$.
+C Unter dem Bruchstrich der Lösungsformel steht ___. :: 2a :: Das Doppelte eines Koeffizienten.
+O Bringe die Schritte beim Lösen in Ordnung :: auf die Form $ax^2+bx+c=0$ bringen :: $a$, $b$ und $c$ ablesen :: in die Formel einsetzen :: einmal mit Plus und einmal mit Minus rechnen
+Z Welche Zahlen lösen $x^2-9x+14=0$?
++ $2$ und $7$
+- $-2$ und $-7$
+- $5$ und $9$
+! $D=81-56=25$, also $x=\frac{9\pm 5}{2}$.
+X Löse $3x^2+2x-1=0$.
++ $x=\frac{1}{3}$ und $x=-1$
+- $x=-\frac{1}{3}$ und $x=1$
+- $x=2$ und $x=-6$
+! $D=4+12=16$, also $x=\frac{-2\pm 4}{6}$.
+X Löse $x^2=6x-9$.
++ $x=3$
+- $x=-3$
+- $x=3$ und $x=-3$
+! $x^2-6x+9=0$ hat $D=0$, also nur $x=\frac{6}{2}=3$.
+X Wie lautet $\frac{-6\pm\sqrt{8}}{2}$ vereinfacht?
++ $-3\pm\sqrt{2}$
+- $-3\pm\sqrt{8}$
+- $-3\pm 2\sqrt{2}$
+! $\sqrt{8}=2\sqrt{2}$, und beide Summanden werden durch $2$ geteilt.
+X Ein Rechteck ist $3$ m länger als breit und hat $40\ \mathrm{m^2}$ Fläche. Wie breit ist es?
++ $5$ m
+- $8$ m
+- $10$ m
+! $x(x+3)=40$ gibt $x=5$ oder $x=-8$. Eine Breite ist nicht negativ.
+FIG 1.3 intro
+TPL 2:t4 2:t5 2:t6 2:t7 1:t3 2:h1 2:h2 2:h3
+
+== Woher die Formel kommt
+FROM 1
+HOOK An der Prüfung sollst du die Formel auch erklären können. Der ganze Trick ist ein Quadrat.
+GOAL Du leitest die Lösungsformel mit der quadratischen Ergänzung her.
+T Eine Gleichung wie $(x+3)^2=16$ löst du sofort: Wurzel ziehen, fertig. Die Idee der Herleitung ist, **jede** quadratische Gleichung in diese Form zu bringen.
+T Dafür fehlt links meist eine Zahl. Zu $x^2+mx$ gehört $\left(\frac{m}{2}\right)^2$, denn $x^2+mx+\left(\frac{m}{2}\right)^2=\left(x+\frac{m}{2}\right)^2$. Dieses Hinzufügen heisst **quadratische Ergänzung**.
+T Machst du das mit Buchstaben statt Zahlen, ist $m=\frac{b}{a}$. Am Schluss steht die Lösungsformel da.
+K Ziel: links ein Quadrat, rechts eine Zahl.
+K Ergänzt wird das Quadrat der halben Zahl vor $x$, und zwar auf beiden Seiten.
+E Ergänzen :: $x^2+10x=-9$ wird mit $+25$ zu $(x+5)^2=16$.
+D quadratische Ergänzung :: auf beiden Seiten eine Zahl addieren, damit links ein vollständiges Quadrat steht
+D vollständiges Quadrat :: Term, der sich als $(x+d)^2$ schreiben lässt
+D erste binomische Formel :: $(u+v)^2=u^2+2uv+v^2$
+M Quadratische Ergänzung :: x^2+mx+\left(\frac{m}{2}\right)^2=\left(x+\frac{m}{2}\right)^2 :: Ergänzt wird das Quadrat der halben Zahl vor $x$.
+B Die Herleitung :: Löse $ax^2+bx+c=0$ nach $x$ auf ($a \neq 0$). :: $x_{1,2}=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$
+B> Bringe $c$ nach rechts und teile durch $a$. :: x^2+\frac{b}{a}x=-\frac{c}{a}
+B> Ergänze auf beiden Seiten das Quadrat der halben Zahl vor $x$. :: x^2+\frac{b}{a}x+\left(\frac{b}{2a}\right)^2=\left(\frac{b}{2a}\right)^2-\frac{c}{a}
+B> Links steht ein Quadrat. Rechts auf einen Bruch bringen. :: \left(x+\frac{b}{2a}\right)^2=\frac{b^2-4ac}{4a^2}
+B> Wurzel ziehen, mit beiden Vorzeichen. :: x+\frac{b}{2a}=\pm\frac{\sqrt{b^2-4ac}}{2a}
+B> $\frac{b}{2a}$ nach rechts bringen und zusammenfassen. :: x_{1,2}=\frac{-b\pm\sqrt{b^2-4ac}}{2a}
+S Mit Zahlen
+N $x^2+6x-7=0$ wird zu $x^2+6x=7$. Die Hälfte von $6$ ist $3$, also addierst du **auf beiden Seiten** $3^2=9$.
+N Jetzt steht da $(x+3)^2=16$. Die Wurzel gibt $x+3=\pm 4$, also $x=1$ oder $x=-7$.
+Q# Welche Zahl ergänzt $x^2+12x$ zu einem vollständigen Quadrat? :: 36 ! Die Hälfte von $12$ ist $6$, und $6^2=36$.
+P Was wird aus $x^2-4x=5$ nach der quadratischen Ergänzung?
++ $(x-2)^2=9$
+- $(x-2)^2=5$
+- $(x-4)^2=21$
+! Auf beiden Seiten kommt $4$ dazu. Rechts steht dann $9$.
+P# Löse $(x-2)^2=9$. Gib beide Lösungen an. :: 5;-1 ! $x-2=3$ oder $x-2=-3$.
+S Mit Buchstaben
+N Aus $ax^2+bx+c=0$ wird zuerst $x^2+\frac{b}{a}x=-\frac{c}{a}$. Die halbe Zahl vor $x$ ist $\frac{b}{2a}$.
+N Nach dem Ergänzen steht rechts $\frac{b^2}{4a^2}-\frac{c}{a}$. Auf dem **gemeinsamen Nenner** $4a^2$ ist das $\frac{b^2-4ac}{4a^2}$. Da ist die Diskriminante.
+N Die Wurzel aus dem Nenner $4a^2$ gibt $2a$ oder $-2a$. Das spielt keine Rolle, weil vor der Wurzel ohnehin $\pm$ steht.
+Q Warum wird bei der Herleitung durch $a$ geteilt?
++ Damit vor $x^2$ eine $1$ steht
+- Damit rechts eine $0$ steht
+- Damit $b$ aus der Gleichung verschwindet
+! Nur mit einer $1$ vor $x^2$ passt die Ergänzung mit der halben Zahl vor $x$.
+P Womit erweiterst du $\frac{c}{a}$, um den Nenner $4a^2$ zu erhalten?
++ mit $4a$
+- mit $4$
+- mit $4a^2$
+! $\frac{c\cdot 4a}{a\cdot 4a}=\frac{4ac}{4a^2}$.
+P Woher kommt das $\pm$ in der Formel?
++ vom Wurzelziehen
+- vom Teilen durch $a$
+- vom Ergänzen des Quadrats
+! Zu jeder positiven Zahl gibt es zwei Zahlen mit diesem Quadrat, eine positive und eine negative.
+W Ergänzt wird immer auf beiden Seiten. :: Sonst ändern sich die Lösungen der Gleichung.
+W $x^2-10x+25=(x-5)^2$ :: Die Hälfte von $-10$ ist $-5$, und $(-5)^2=25$.
+F Aus $(x+1)^2=4$ folgt nur $x=1$. :: Auch $x+1=-2$ ist möglich, also $x=-3$.
+F $x^2+8x$ wird mit $64$ zu einem vollständigen Quadrat. :: Es braucht $4^2=16$.
+C Zu $x^2+14x$ ergänzt du die Zahl ___. :: 49 :: Halbieren, dann quadrieren.
+O Bringe die Herleitung in Ordnung :: $c$ nach rechts bringen und durch $a$ teilen :: das Quadrat der halben Zahl vor $x$ addieren :: links als Quadrat schreiben :: Wurzel ziehen :: nach $x$ auflösen
+Z Welche Form ist das Ziel der quadratischen Ergänzung?
++ $(x+d)^2=e$
+- $x(x+d)=e$
+- $(x+d)(x+e)=0$
+! Dann musst du nur noch die Wurzel ziehen.
+X Welche Zahl ergänzt $x^2-5x$ zu einem vollständigen Quadrat?
++ $\frac{25}{4}$
+- $\frac{5}{2}$
+- $25$
+! Die Hälfte von $-5$ ist $-\frac{5}{2}$, ihr Quadrat ist $\frac{25}{4}$.
+X Welche Zahl addiert man in der Herleitung auf beiden Seiten?
++ $\left(\frac{b}{2a}\right)^2$
+- $\left(\frac{b}{a}\right)^2$
+- $\frac{b}{2a}$
+! Vor $x$ steht $\frac{b}{a}$. Davon die Hälfte, quadriert.
+X $x^2+2x=8$: Was steht nach der Ergänzung da?
++ $(x+1)^2=9$
+- $(x+1)^2=8$
+- $(x+2)^2=12$
+! Auf beiden Seiten kommt $1$ dazu.
+X Was ist $\frac{b^2}{4a^2}-\frac{c}{a}$ als ein Bruch?
++ $\frac{b^2-4ac}{4a^2}$
+- $\frac{b^2-c}{4a^2}$
+- $\frac{b^2-c}{4a^2-a}$
+! $\frac{c}{a}$ wird mit $4a$ erweitert.
+FIG 1.1 1
+TPL 1:h4

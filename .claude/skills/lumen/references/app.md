@@ -31,7 +31,6 @@ Plain JavaScript modules, no framework, no build step, no outside servers for co
 |---|---|
 | `core/` | storage, progress, returning questions, backup, updates |
 | `matura/` | daily plan, Mega Story, ready-made lessons, journeys |
-| `book/` | blocks from a book page and the learner's own notes, made by fixed rules (for books Lumen may not read, such as Klett) |
 | `games/` | minigames; `maths/` and `hands/` hold the bigger exercises |
 | `math/` | reading and checking typed answers, exercise templates |
 | `views/` | the screens |
@@ -39,7 +38,6 @@ Plain JavaScript modules, no framework, no build step, no outside servers for co
 | `data/` | subjects, `lernziele/` (exam goals), `found/` (lessons), `course/` (order), `exercises/`, `figures/` |
 
 Easy to break:
-- A block with `madeBy` holds the learner's notes on a book whose publisher forbids AI. Nothing from it may be sent to Claude: every new Claude feature has to leave these blocks out. Never open or read Klett books either.
 - Block ids are fixed (`rm-<subject>-<lernziel>-1`, `-2` and so on). Progress hangs on them.
 - If a lesson's scenes are cut differently, `matura/recut.js` has to find the learner's place again.
 - Some files are generated, such as `data/found-index.json` and `games/list.js`. Run the tool that writes them; do not edit them by hand.
@@ -63,7 +61,7 @@ Passing checks do not prove that a lesson is right. That is the accuracy agents'
 ## Accuracy sources
 
 - Exam goals: `lumen/js/data/lernziele/`.
-- Rules for lessons and their sources: `tools/found/AGENT_BRIEF.md`. Lessons are built only from real, named sources, in our own words. Only lessons from the learner's books are on (rules: `tools/books/BRIEF.md`): every block names its page. The older ones from web sources stand under `off` in `found-index.json` and are not shown; the tests still use them. What the books lack is in `tools/books/gaps.json`.
+- Rules for lessons and their sources: `tools/found/AGENT_BRIEF.md`. Lessons are built only from real, named sources, in our own words. Only lessons from the learner's books or from free textbooks (Serlo, Grund-Wissen, Wikibooks) are on (rules: `tools/books/BRIEF.md`): every block names its page and licence. Klett, hep/Orell Füssli, Edubase and Compendio books are not read or used for new lessons without the publisher's written permission; once it is there, `tools/books/refs/<option>.json` adds their pages to the lessons. The older ones from web sources stand under `off` in `found-index.json` and are not shown; the tests still use them. What the books lack is in `tools/books/gaps.json`.
 - Exercise formats: `tools/exercises/FORMAT.md`. Drawings: `tools/figures/FORMAT.md`.
 
 ## Look and language

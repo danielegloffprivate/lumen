@@ -25,8 +25,9 @@ export const rmTopicId = (optionId, lzId) => `rm-${optionId}-${lzId}`;
 
 // Index: v2 = { v: 2, packs: { option: { lzId: hash } } }; v1 (older app files) = { option: [lzId] }.
 let indexP = null;
+let bookPages = {}; // pages of the learner's own books, added to a lesson that was written from a free source
 const normIndex = (d) => {
-  if (d?.v === 2) return d.packs || {};
+  if (d?.v === 2) { bookPages = d.books || {}; return d.packs || {}; }
   const out = {};
   for (const [o, ids] of Object.entries(d || {})) if (Array.isArray(ids)) out[o] = Object.fromEntries(ids.map((i) => [i, '']));
   return out;
@@ -102,10 +103,26 @@ async function packFile(option, lzId, hash) {
   return r.json();
 }
 
+/** Adds the pages of a book to the blocks of a pack: refs = { "1": [["Seite 64, Title – Section", "https://…"], …] }, by block number. */
+export function withBookPages(pack, refs) {
+  if (!refs) return pack;
+  const sources = [...(pack.topic.sources || [])];
+  let n = 0;
+  const groups = pack.groups.map((g) => ({ ...g, blocks: g.blocks.map((b) => {
+    const mine = (refs[++n] || []).map(([location, url = '']) => {
+      let at = sources.findIndex((s) => s.name === location);
+      if (at < 0) at = sources.push({ kind: 'url', name: location, url }) - 1;
+      return { source: at + 1, location };
+    });
+    return mine.length ? { ...b, sources: [...mine, ...(b.sources || [])] } : b;
+  }) }));
+  return { ...pack, topic: { ...pack.topic, sources }, groups };
+}
+
 /** Fetch a pack and turn it into a topic and blocks with their fixed ids. Nothing is saved yet. */
 async function buildPack(subject, lz, hash) {
   const tid = rmTopicId(subject.optionId, lz.id);
-  const { topic, blocks } = packToTopic(await packFile(subject.optionId, lz.id, hash));
+  const { topic, blocks } = packToTopic(withBookPages(await packFile(subject.optionId, lz.id, hash), bookPages[lz.id]));
   const old = await db.get('topics', tid);
   const ids = new Map(blocks.map((b, i) => [b.id, `${tid}-${i + 1}`]));
   const gids = new Map(topic.groups.map((g, i) => [g.id, `${tid}-g${i + 1}`]));
@@ -115,6 +132,7 @@ async function buildPack(subject, lz, hash) {
   blocks.forEach((b) => {
     b.id = ids.get(b.id); b.topicId = tid; b.groupId = gids.get(b.groupId) || b.groupId; b.lernziele = [lz.id];
     if (effort && !b.effort?.minutes) b.effort = effort;
+    b.sources?.forEach((r) => { const url = topic.sources[r.source]?.url; if (url) r.url = url; }); // the source line links there
   });
   topic.groups.forEach((g) => { g.id = gids.get(g.id); g.blockIds = g.blockIds.map((id) => ids.get(id)); });
   // Blocks added later to fill a knowledge gap sit at the end of the pack (so ids — and your progress — stay

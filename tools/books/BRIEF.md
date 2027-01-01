@@ -1,4 +1,4 @@
-# Brief: blocks from a book
+# Brief: blocks from a book or a free textbook
 
 One pack per Lernziel: `lumen/js/data/found/<option>/<lernziel>.json`. Model to follow in form and tone:
 `lumen/js/data/found/geographie/geographie-05.json`. Read it once, then work.
@@ -23,3 +23,19 @@ One pack per Lernziel: `lumen/js/data/found/<option>/<lernziel>.json`. Model to 
     a right answer that is clearly the longest (allowed in at most a third of the choice questions: count them), numbers in a drawing that differ from the text, key points that echo the book.
 
 Check: `python3 tools/found/check_pack.py <file>`.
+
+## From a free textbook
+
+Used as long as the publishers of the books have not given permission: Serlo (CC BY-SA 4.0), Grund-Wissen
+(CC BY-NC-SA 3.0), German Wikibooks (CC BY-SA 4.0). The rules above stay, with these differences:
+
+1. Write a short text file, not JSON: `python3 tools/found/write.py` explains the format at the top of the file and turns
+   it into the lesson. Model: `tools/books/texts/mathematik-02.txt`.
+2. Source of a block: `SRC Serlo – <title of the page> | <address>` and `LIC CC BY-SA 4.0`. One Lernziel uses pages with
+   the same licence only. If a Lernziel needs both, each block names pages of one licence, with `FROM 1 @ <place>, <licence>`.
+3. A free page is often short. Short steps in between, an own example or a usual rule may be added when they can be
+   worked out or are common knowledge. Everything else that the sources lack is left out and reported as a gap.
+4. Number tasks and drawings of the former lesson can be taken over (`TPL`, `FIG`, see `write.py show <lernziel>`) when the
+   block teaches all they need and their text has no character of an old story in it.
+5. When permission for a book arrives, the lessons stay. Add the pages in `tools/books/refs/<option>.json` (format in
+   `tools/found/build_index.py`) and run that script: every block then shows its page of the book first.

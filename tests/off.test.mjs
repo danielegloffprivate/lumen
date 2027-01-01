@@ -1,4 +1,4 @@
-// What a learner gets: only lessons from the books. The older ones are off and leave the device.
+// What a learner gets: only lessons from books and free textbooks. The older ones are off and leave the device.
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { app, context, db, emptyDevice, packs, readJson } from './app.mjs';
@@ -8,14 +8,14 @@ const store = await app('core/store.js'), ready = await app('matura/readymade.js
 const { DEFAULT_CONFIG } = await app('data/matura.js');
 const index = await readJson('js/data/found-index.json');
 
-test('every lesson that is on names a page of a book in each block', async () => {
+test('every lesson that is on names a page of a book or a free textbook in each block', async () => {
   let n = 0;
   for (const [option, list] of Object.entries(index.packs)) {
     for (const lz of Object.keys(list)) {
       const pack = await readJson(`js/data/found/${option}/${lz}.json`);
       for (const b of pack.groups.flatMap((g) => g.blocks)) {
         n++;
-        assert.ok(b.sources.some((s) => /^Seite \d/.test(s.location) && pack.topic.sources[s.source - 1]), `${lz}: ${b.title}`);
+        assert.ok(b.sources.some((s) => /^(Seite \d|(Serlo|Grund-Wissen|Wikibooks) – .+, CC BY)/.test(s.location) && pack.topic.sources[s.source - 1]), `${lz}: ${b.title}`);
       }
       assert.ok(!(lz in (index.off[option] || {})), lz);
     }
@@ -53,4 +53,18 @@ test('the plan works when a subject has lessons for some or none of its Lernziel
   const topics = await db.all('topics');
   assert.ok(topics.some((t) => t.found?.option === 'geographie'));
   assert.ok(!topics.some((t) => t.found?.option === 'physik'));
+});
+
+test('pages of a book can be added to a lesson from a free source, without touching it', () => {
+  const block = (title) => ({ title, sources: [{ source: 1, location: 'Serlo – A, CC BY-SA 4.0' }] });
+  const pack = { topic: { title: 'T', sources: [{ name: 'Serlo – A', url: 'https://x.example/a' }] }, groups: [{ blocks: [block('a')] }, { blocks: [block('b'), block('c')] }] };
+  const before = structuredClone(pack), page = ['Seite 64–65, Buch – Kapitel', 'https://x.example/b'];
+  const got = ready.withBookPages(pack, { 2: [page], 3: [page] });
+  assert.deepEqual(pack, before);
+  assert.deepEqual(got.topic.sources.map((s) => s.url), ['https://x.example/a', 'https://x.example/b']);
+  const [a, b, c] = got.groups.flatMap((g) => g.blocks);
+  assert.deepEqual(a.sources, before.groups[0].blocks[0].sources);
+  assert.deepEqual(b.sources[0], { source: 2, location: page[0] });
+  assert.deepEqual(c.sources.map((s) => s.source), [2, 1]);
+  assert.equal(ready.withBookPages(pack, undefined), pack);
 });

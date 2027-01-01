@@ -14,13 +14,15 @@ Everything the app ships that isn't written by hand in `lumen/js` comes from her
 | `node tools/exercises/check.js <id\|all>` | maths exercises: checks many fresh tasks and plays them in a browser |
 | `node tools/exercises/play.js <id\|all>` | plays every hands-on task in a browser |
 | **Lessons** | rules in [found/AGENT_BRIEF.md](found/AGENT_BRIEF.md) |
+| `python3 tools/found/write.py <text.txt>` | turns a short text into a lesson (rules: [books/BRIEF.md](books/BRIEF.md)) |
+| `python3 tools/books/merge.py <option> <figures.json> <NN …>` | puts finished lessons into the app |
 | `python3 tools/found/check_pack.py <file …>` | checks lessons |
 | `python3 tools/found/coverage.py` | does each story teach everything its exam asks? |
 | `python3 tools/found/scenes.py` | length of the scenes, key words, missing questions |
 | `python3 tools/found/practice.py` | the two extra tasks of each scene |
 | `node tools/found/hard.mjs` | exam-level calculations |
 | `python3 tools/found/estimate_course.py` | minutes per Lernziel; run it before `build_index.py` |
-| `python3 tools/found/build_index.py` | writes the index of the lessons; devices load changed ones again. Only lessons from the books are on, the older ones are listed as off |
+| `python3 tools/found/build_index.py` | writes the index of the lessons; devices load changed ones again. Only lessons from books and free textbooks are on, the older ones are listed as off |
 | **Drawings** | format in [figures/FORMAT.md](figures/FORMAT.md) |
 | `node tools/figures/check.js <file> <folder>` | draws every illustration as a picture |
 | `python3 tools/figures/geo.py` | map outlines as drawing items (needs downloaded map data) |
