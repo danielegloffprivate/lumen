@@ -77,6 +77,7 @@ X Was passiert mit der Determinante, wenn du die Vektoren vertauschst?
 - Sie halbiert sich
 - Sie bleibt genau gleich
 ! Aus $a_1b_2-a_2b_1$ wird $b_1a_2-b_2a_1$.
+FIG {"scene": 0, "cap": "Die Vektoren $\\vec a$ und $\\vec b$ spannen ein Parallelogramm mit der Fläche $18$ auf. Die Diagonale teilt es in zwei gleiche Dreiecke, jedes mit der Fläche $9$.", "alt": "Im Koordinatennetz gehen von einem Punkt die Vektoren a (5 nach rechts, 2 nach oben) und b (1 nach rechts, 4 nach oben) aus. Sie spannen ein Parallelogramm auf. Die Diagonale teilt es in zwei gleiche Dreiecke, eines ist gelb gefärbt.", "view": [-1.4, 7.9, -0.8, 6.6], "axes": {"x": "$x$", "y": "$y$", "xs": 1, "ys": 1, "grid": true, "equal": true}, "items": [{"k": "poly", "pts": [[0, 0], [5, 2], [1, 4]], "c": "a", "w": 0.01}, {"k": "poly", "pts": [[5, 2], [6, 6], [1, 4]], "c": "m", "w": 0.01}, {"k": "line", "pts": [[5, 2], [6, 6]], "c": "m", "dash": true}, {"k": "line", "pts": [[1, 4], [6, 6]], "c": "m", "dash": true}, {"k": "line", "pts": [[5, 2], [1, 4]], "c": "t"}, {"k": "arrow", "from": [0, 0], "to": [5, 2], "c": "a", "w": 3, "label": "$\\vec a$", "side": -1}, {"k": "arrow", "from": [0, 0], "to": [1, 4], "c": "b", "w": 3, "label": "$\\vec b$", "side": -1, "at": 0.66}, {"k": "text", "at": [2, 2], "s": "$9$", "pos": "c", "size": 16}, {"k": "text", "at": [4, 4], "s": "$9$", "pos": "c", "size": 16}]}
 TPL 2:t6 2:t9
 
 == Flächen aus Eckpunkten
@@ -227,4 +228,5 @@ X Welche Formel gibt die Fläche des Dreiecks aus $\vec a$ und $\vec b$?
 - $\frac12|\vec a||\vec b|\cos\varphi$
 - $|\vec a||\vec b|\sin\varphi$
 ! Ohne den Faktor $\frac12$ ist es die Fläche des Parallelogramms.
+FIG {"scene": "intro", "cap": "Die Höhe auf $\\vec a$ steht im rechtwinkligen Dreieck dem Winkel $\\varphi$ gegenüber. Darum ist sie $|\\vec b|\\cdot\\sin\\varphi$ lang. Grundseite mal Höhe gibt die Fläche.", "alt": "Parallelogramm aus den Vektoren a (waagrecht) und b (schräg nach oben) mit dem Winkel Phi dazwischen. Von der Spitze von b führt die Höhe senkrecht auf a. Sie ist mit Betrag von b mal Sinus Phi beschriftet.", "view": [-0.9, 9.3, -0.9, 4], "items": [{"k": "poly", "pts": [[0, 0], [6, 0], [8.5858, 3.3096], [2.5858, 3.3096]], "c": "m", "w": 1.5}, {"k": "angle", "at": [0, 0], "from": 0, "to": 52, "c": "t", "r": 30, "label": "$\\varphi$"}, {"k": "angle", "at": [2.5858, 0], "from": 0, "to": 90, "right": true, "c": "t", "r": 13}, {"k": "line", "pts": [[2.5858, 0], [2.5858, 3.3096]], "c": "c", "w": 3, "label": "$|\\vec b|\\cdot\\sin\\varphi$", "side": -1}, {"k": "arrow", "from": [0, 0], "to": [6, 0], "c": "a", "w": 3, "label": "$\\vec a$", "side": -1}, {"k": "arrow", "from": [0, 0], "to": [2.5858, 3.3096], "c": "b", "w": 3, "label": "$\\vec b$"}]}
 TPL 1:t5

@@ -82,6 +82,7 @@ X Zwei Geraden haben die Steigungen $m_1=-1$ und $m_2=0{,}5$. Wie gross ist $\ta
 - $1$
 - $\frac13$
 ! $\left|\frac{-1{,}5}{1-0{,}5}\right|=3$.
+FIG {"scene": "intro", "cap": "Zwei Geraden bilden vier Winkel, je zwei sind gleich. Der kleinere heisst Zwischenwinkel $\\varphi$. Mit seinem Nebenwinkel ergibt er $180^\\circ$.", "alt": "Zwei Geraden g und h schneiden sich. Zwischen ihnen liegt zweimal der Winkel 70 Grad und zweimal der Winkel 110 Grad.", "view": [-5, 5, -2.9, 2.9], "items": [{"k": "angle", "at": [0, 0], "from": 10, "to": 80, "c": "a", "r": 44, "w": 3}, {"k": "angle", "at": [0, 0], "from": 190, "to": 260, "c": "a", "r": 44, "w": 3}, {"k": "angle", "at": [0, 0], "from": 80, "to": 190, "c": "b", "r": 30}, {"k": "angle", "at": [0, 0], "from": 260, "to": 370, "c": "b", "r": 30}, {"k": "text", "at": [1.0253, 1.0253], "s": "$\\varphi=70^\\circ$", "pos": "e"}, {"k": "text", "at": [-1.0253, -1.0253], "s": "$70^\\circ$", "pos": "w"}, {"k": "text", "at": [-0.7071, 0.7071], "s": "$110^\\circ$", "pos": "nw"}, {"k": "text", "at": [0.7071, -0.7071], "s": "$110^\\circ$", "pos": "se"}, {"k": "line", "pts": [[-4.6286, -0.8161], [4.6286, 0.8161]], "c": "t"}, {"k": "line", "pts": [[-0.4862, -2.7575], [0.4862, 2.7575]], "c": "t"}, {"k": "text", "at": [4.3332, 0.7641], "s": "$g$", "pos": "n"}, {"k": "text", "at": [0.4515, 2.5605], "s": "$h$", "pos": "w"}]}
 TPL 1:t1 1:t2 1:t3 1:t4
 
 == Der Abstand eines Punktes von einer Geraden
@@ -155,6 +156,7 @@ X Für welche $q$ hat der Ursprung von $3x-4y=q$ den Abstand $2$?
 - nur $q=10$
 - $q=2$ und $q=-2$
 ! $\frac{|q|}{5}=2$.
+FIG {"scene": "intro", "cap": "Der kürzeste Weg von $Q$ zur Geraden ist das Lot. Es trifft sie im Lotfusspunkt $F$ unter einem rechten Winkel. Jeder andere Weg ist länger, zum Beispiel der zu $P$.", "alt": "Über einer Geraden liegt der Punkt Q. Das Lot von Q trifft die Gerade senkrecht im Punkt F. Eine schräge, gestrichelte Strecke führt zu einem anderen Punkt P der Geraden und ist länger.", "view": [-5, 5, -1.5, 4.2], "items": [{"k": "angle", "at": [0, 0], "from": 14.036, "to": 104.036, "right": true, "c": "t", "r": 14}, {"k": "line", "pts": [[-4.5597, -1.1399], [4.6567, 1.1642]], "c": "t"}, {"k": "line", "pts": [[-0.8731, 3.4925], [2.9104, 0.7276]], "c": "m", "dash": true}, {"k": "line", "pts": [[-0.8731, 3.4925], [0, 0]], "c": "a", "w": 3, "label": "Lot", "side": -1}, {"k": "dot", "at": [-0.8731, 3.4925], "c": "b", "label": "$Q$", "pos": "n"}, {"k": "dot", "at": [0, 0], "c": "a", "label": "$F$", "pos": "s"}, {"k": "dot", "at": [2.9104, 0.7276], "c": "m", "label": "$P$", "pos": "s"}, {"k": "text", "at": [-3.3955, -0.8489], "s": "Gerade", "pos": "n"}]}
 TPL 2:t5 2:t6 2:t7
 
 == Winkelhalbierende zweier Geraden
@@ -237,4 +239,5 @@ X Welche Gerade ist eine Winkelhalbierende von $x+y=2$ und $x-y=0$?
 - $x=2$
 - $y=x$
 ! $x+y-2=\pm(x-y)$: Minus gibt $x=1$, Plus gibt $y=1$.
+FIG {"scene": "intro", "cap": "Die gelben Geraden sind die beiden Winkelhalbierenden. Jede teilt einen Winkel in zwei gleiche Teile. Zusammen bilden sie einen rechten Winkel.", "alt": "Zwei weisse Geraden schneiden sich in einem Scheitel. Zwei gelbe Geraden durch denselben Punkt halbieren den spitzen und den stumpfen Winkel. Die gelben Geraden stehen senkrecht aufeinander.", "view": [-5, 5, -3, 3.4], "items": [{"k": "angle", "at": [0, 0], "from": 0, "to": 26.565, "c": "b", "r": 46}, {"k": "angle", "at": [0, 0], "from": 26.565, "to": 53.13, "c": "b", "r": 46}, {"k": "angle", "at": [0, 0], "from": 53.13, "to": 116.565, "c": "c", "r": 32}, {"k": "angle", "at": [0, 0], "from": 116.565, "to": 180, "c": "c", "r": 32}, {"k": "angle", "at": [0, 0], "from": 206.565, "to": 296.565, "right": true, "c": "a", "r": 17}, {"k": "line", "pts": [[-4.8, 0.0], [4.8, 0.0]], "c": "t"}, {"k": "line", "pts": [[-2.1, -2.8], [2.34, 3.12]], "c": "t"}, {"k": "line", "pts": [[-4.2933, -2.1466], [4.2933, 2.1466]], "c": "a", "w": 3}, {"k": "line", "pts": [[1.4311, -2.8622], [-1.5652, 3.1305]], "c": "a", "w": 3}, {"k": "text", "at": [-3.9, 0], "s": "1. Gerade", "pos": "n"}, {"k": "text", "at": [2.25, 2.7], "s": "2. Gerade", "pos": "e"}, {"k": "text", "at": [-1.7, 2.5], "s": ["Winkel-", "halbierende"], "pos": "w", "c": "a"}, {"k": "text", "at": [3.95, 0.68], "s": ["Winkel-", "halbierende"], "pos": "c", "c": "a"}]}
 TPL 2:t8 1:h4

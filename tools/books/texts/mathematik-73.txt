@@ -159,6 +159,7 @@ X Eine Gerade hat den Steigungswinkel $45^\circ$ und geht durch $(0 \mid -3)$. W
 - $y=45x-3$
 - $y=-3x+1$
 ! $\tan 45^\circ=1$.
+FIG {"scene": "intro", "cap": "Der Richtungsvektor $\\vec u$ ist die lange Seite eines Steigungsdreiecks: $u_1=5$ nach rechts, $u_2=2$ nach oben. Das gibt die Steigung $m=\\frac{u_2}{u_1}=\\frac25$.", "alt": "Eine steigende Gerade im Koordinatennetz. Auf ihr liegt der Vektor u vom Punkt (2|3) zum Punkt (7|5). Darunter bilden eine waagrechte Strecke der Länge 5 und eine senkrechte Strecke der Länge 2 ein rechtwinkliges Dreieck.", "view": [-1, 9.8, -0.7, 6.6], "axes": {"x": "$x$", "y": "$y$", "xs": 1, "ys": 1, "grid": true, "equal": true}, "items": [{"k": "fn", "f": "0.4*x+2.2", "from": 0, "to": 9.5, "c": "m"}, {"k": "poly", "pts": [[2, 3], [7, 3], [7, 5]], "c": "m", "w": 0.01}, {"k": "angle", "at": [7, 3], "from": 90, "to": 180, "right": true, "c": "t", "r": 11}, {"k": "line", "pts": [[2, 3], [7, 3]], "c": "b", "w": 3, "label": "$u_1=5$", "side": -1}, {"k": "line", "pts": [[7, 3], [7, 5]], "c": "c", "w": 3, "label": "$u_2=2$", "side": -1}, {"k": "arrow", "from": [2, 3], "to": [7, 5], "c": "a", "w": 3, "label": "$\\vec u$"}]}
 TPL 1:t3 1:t5 1:t4 1:h3
 
 == Normalenvektor und Normalenform
