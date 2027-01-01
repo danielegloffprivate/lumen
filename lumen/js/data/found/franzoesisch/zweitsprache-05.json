@@ -1,1 +1,1386 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Texterklärung : morphosyntaxe et lexique","emoji":"📚","summary":"Analyser la forme, la fonction et la formation des mots dans un texte d'examen.","sources":[{"kind":"url","name":"Analyse morphosyntaxique — Wikipédia","url":"https://fr.wikipedia.org/wiki/Morphosyntaxe"},{"kind":"url","name":"Fonction syntaxique — Wikipédia","url":"https://fr.wikipedia.org/wiki/Fonction_syntaxique"},{"kind":"url","name":"Dérivation lexicale — Wikipédia","url":"https://fr.wikipedia.org/wiki/Dérivation_lexicale"}]},"groups":[{"title":"Analyser un texte : forme, fonction, mots","blocks":[{"title":"Morphosyntaxe et lexique dans un texte d'examen","emoji":"🔍","lernziele":["zweitsprache-05"],"sources":[{"source":1,"location":"Analyse traditionnelle, groupes fonctionnels"},{"source":2,"location":"Fonctions principales et secondaires"},{"source":3,"location":"Préfixation, suffixation, conversion, parasynthèse"}],"overview":["Analyser un mot, c'est regarder deux choses. Sa **forme** : nature, genre, nombre, personne. Sa **fonction** : son rôle dans la phrase.","Pour un verbe, on ajoute trois infos : le **mode**, le **temps** et la **voix**.","Le verbe est le **noyau** de la proposition. Les autres mots tournent autour de lui comme des satellites.","La phrase complexe relie des propositions. Elle le fait par **coordination** ou par **subordination**.","Côté lexique, on forme des mots par **dérivation** : on ajoute un affixe à un radical. Exemple : re- + donner → redonner."],"intro":{"hook":"Un mot du texte est souligné. La question : « Nature ? Fonction ? Formation ? » Trois réponses, trois points.","why":"À l'examen écrit, tu dois prouver que tu sais décortiquer les mots et les phrases du texte.","goals":["Tu peux distinguer la nature et la fonction d'un mot.","Tu peux nommer les fonctions principales : sujet, COD, COI, attribut, épithète, complément du nom.","Tu peux expliquer comment un mot est formé : préfixe, suffixe, conversion, parasynthèse."]},"keyPoints":["Analyse du mot : nature, puis genre, nombre, personne ; pour le verbe aussi mode, temps, voix.","Le verbe est le noyau de la proposition ; les autres éléments sont ses satellites.","Sujet et prédicat sont les fonctions principales ; COD, COI, épithète, complément du nom, etc. sont secondaires.","Une proposition subordonnée peut remplir une fonction : relative (satellite d'un nom) ou conjonctive (satellite du verbe).","Dérivation = affixe + radical. Le préfixe change le sens, pas la catégorie (redonner).","Conversion (dérivation impropre) : la catégorie change sans affixe (manger → le manger)."],"examples":[{"concept":"Subordonnée conjonctive","example":"« Le chat dort sur le canapé depuis que tu es parti. » « depuis que tu es parti » est satellite du verbe « dort »."},{"concept":"Subordonnée relative","example":"« Le chat que j'ai recueilli dort. » « que j'ai recueilli » est satellite du nom « chat »."},{"concept":"Attribut du COD","example":"« Je la crois intelligente. » « intelligente » dit quelque chose du COD « la »."},{"concept":"Parasynthèse","example":"a- + peur + -é → apeuré. Ni « apeur » ni « peuré » n'existent."}],"story":{"title":"L'épreuve du texte souligné","setting":"Salle d'examen. Devant toi : un texte français avec des mots soulignés.","ending":"Tu rends ta copie. Chaque mot souligné a reçu sa nature, sa fonction ou sa formation. Bien joué.","scenes":[{"heading":"Le premier mot","narration":["Phrase 1 : « Jean rougit. » Le mot « Jean » est souligné.","Tu prépares ton analyse. La **nature** d'un mot dit ce qu'il est : nom, verbe, adjectif… La **fonction** dit son rôle dans la phrase. On précise aussi le genre, le nombre et la personne. Pour un verbe, on ajoute le **mode**, le **temps** et la **voix**."],"challenge":{"prompt":"À côté de « Jean », tu écris : « nom propre, masculin singulier ». Qu'est-ce qui manque encore à ton analyse ?","options":["Sa nature","Sa voix","Sa fonction"],"answer":2,"explain":"« Nom propre » donne la nature, « masculin singulier » le genre et le nombre. Il manque son rôle dans la phrase, la fonction."},"practice":[]},{"heading":"Le verbe au centre","narration":["Le verbe est le **noyau** de la proposition. Le sujet et les autres éléments sont ses satellites : ils tournent autour de lui. Pour trouver le sujet, on demande « qui est-ce qui ? » ou « qu'est-ce qui ? ».","Pour « Jean rougit », tu poses la question : « Qui est-ce qui rougit ? »"],"challenge":{"prompt":"Quelle est la fonction de « Jean » ?","options":["Complément d'objet direct","Sujet","Épithète"],"answer":1,"explain":"La question « qui est-ce qui ? » repère le sujet. Jean est celui dont on dit qu'il rougit."},"practice":[]},{"heading":"Actif ou passif ?","narration":["Et la voix ? À la **voix passive**, le sujet subit l'action : « La branche est cassée par le vent. » Attention : « Elle est partie » est actif. « Être » sert ici seulement à former le passé composé."],"challenge":{"prompt":"« Nous sommes arrivés hier. » Pourquoi ce verbe est-il à la voix active ?","options":["« Être » forme seulement le passé composé","Le sujet « nous » subit l'action","« Être » est ici le seul verbe de la phrase"],"answer":0,"explain":"« Nous » fait l'action d'arriver. « Sommes » est l'auxiliaire du passé composé, comme dans « Elle est partie »."},"practice":[{"type":"gap","prompt":"« La lettre est écrite par Léa. » Le sujet subit l'action : le verbe est à la voix ___.","answers":["passive"],"hint":"Le contraire d'« active ».","explain":"La lettre ne fait rien : c'est Léa qui écrit."},{"type":"choice","prompt":"Quelle phrase est à la voix active ?","options":["Le pont est fermé par la police.","Les invités sont arrivés en retard.","Les pommes sont cueillies par des étudiants.","La vitre est cassée par un ballon."],"answer":1,"explain":"« Sont arrivés » est un passé composé avec « être » : les invités font l'action."}]},{"heading":"Le gâteau","narration":["Phrase 2 : « Maman prépare un gâteau. »","« un gâteau » est souligné. Il suit directement le verbe, **sans préposition**.","Le **COD** répond à « quoi ? » ou « qui ? ». Tous les compléments sans préposition ne sont pas des COD : dans « Il loge place du Marché », le groupe répond à « où ? ». C'est aussi un complément du verbe, car il complète « loge »."],"challenge":{"prompt":"Quelle fonction remplit « un gâteau » ?","options":["Complément d'objet indirect","Attribut du sujet","Complément d'objet direct"],"answer":2,"explain":"Il complète le verbe « prépare » sans préposition : c'est un COD."},"practice":[{"type":"gap","prompt":"« Nora achète trois livres à la gare. » « Trois livres » suit le verbe sans préposition : c'est un complément d'objet ___.","answers":["direct"],"hint":"Le contraire de ce mot commence par « in- ».","explain":"Achète quoi ? trois livres, sans préposition. « À la gare » répond à « où ? »."},{"type":"choice","prompt":"Quelle phrase contient un COD ?","options":["Le facteur habite rue Neuve.","Le facteur arrive ce matin.","Le facteur travaille la nuit.","Le facteur apporte un paquet."],"answer":3,"explain":"Apporte quoi ? un paquet. « Rue Neuve » répond à « où ? », « ce matin » et « la nuit » à « quand ? »."}]},{"heading":"À qui, à quoi ?","narration":["« Léa parle à son frère. » Ici, le complément est introduit par une préposition, « à » : c'est un **complément d'objet indirect** (COI).","Le pronom « y » peut remplacer un COI avec « à » : « Ce projet, elle y pense » (penser *à* quelque chose). Ici, « y » n'indique pas un lieu."],"challenge":{"prompt":"« Cette règle, tu y obéis. » Quelle est la fonction de « y » ?","options":["Complément de lieu","Complément d'objet indirect","Complément d'objet direct"],"answer":1,"explain":"On obéit à une règle. « y » reprend ce complément avec « à » : c'est un COI.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[]},{"heading":"Le complément du nom","narration":["« Le vélo de Marc est rouge. » Attention : « de Marc » ne complète pas le verbe. Il complète le nom « vélo » : c'est un **complément du nom**."],"challenge":{"prompt":"Dans quelle phrase « de Paul » est-il un complément du nom ?","options":["« Je parle de Paul. »","« Je prends le sac de Paul. »","« Je me souviens de Paul. »"],"answer":1,"explain":"« De Paul » complète le nom « sac ». Dans les deux autres phrases, il complète le verbe."},"practice":[{"type":"gap","prompt":"« La clé de la cave est perdue. » Le groupe « de la cave » est un complément du ___.","answers":["nom"],"hint":"Demande quel mot il complète : « clé ».","explain":"Il complète le nom « clé », pas le verbe : ce n'est donc pas un COI."}]},{"heading":"Le piège des pronoms","narration":["Autre piège, les pronoms : « Le vélo est contre le mur. Il faut le gonfler. » Que remplace « le » ? Le **sens du verbe** décide : on gonfle un vélo, pas un mur."],"challenge":{"prompt":"« La lampe est sur la table. Il faut l'allumer. » Qu'est-ce qui te montre que « l' » remplace « la lampe » ?","options":["Le genre : « table » est un nom masculin","La place : c'est le dernier nom cité","Le sens : on allume une lampe, pas une table"],"answer":2,"explain":"Les deux noms sont féminins singuliers, le pronom ne suffit donc pas. C'est le verbe « allumer » qui décide."},"practice":[{"type":"choice","prompt":"« Le couteau est à côté du pain. Il faut l'aiguiser. » Que remplace « l' » ?","options":["Le pain, car c'est le nom le plus proche","Le couteau, car on aiguise un couteau","La phrase entière, car elle vient avant","Personne, car « l' » est un article"],"answer":1,"explain":"Le sens du verbe décide, pas la distance : on n'aiguise pas un pain."}]},{"heading":"La voiture","narration":["Phrase 3 : « La voiture électrique ne pollue pas l'air. »","Tu peux enlever « électrique » : la phrase reste correcte. Un adjectif placé à côté du nom, sans verbe entre les deux, s'appelle une **épithète**."],"challenge":{"prompt":"Quelle est la fonction de « électrique » ?","options":["Épithète","Sujet","Complément circonstanciel"],"answer":0,"explain":"L'adjectif est collé au nom « voiture » et facultatif : c'est une épithète."},"practice":[{"type":"gap","prompt":"Dans « un long voyage », l'adjectif « long » est collé au nom et facultatif. Sa fonction est ___.","answers":["épithète","l'épithète","épithète du nom"],"hint":"Le mot commence par « épi- ».","explain":"On peut dire « un voyage » : l'adjectif collé au nom est une épithète."},{"type":"choice","prompt":"Quelle phrase contient une épithète ?","options":["Il mange une pomme vite.","Il mange une pomme à midi.","Il mange une pomme verte.","Il mange une pomme et du pain."],"answer":2,"explain":"« Verte » est un adjectif collé au nom. « Vite » est un adverbe qui complète le verbe."}]},{"heading":"L'attribut","narration":["« La voiture est électrique. » Même adjectif, autre fonction ! Il est relié au nom par le verbe « être ». C'est un **attribut du sujet**.","« Être », « sembler », « devenir » sont des **copules** : elles ne disent pas une action, elles relient le sujet à une qualité.","« Je trouve ce film drôle. » « Drôle » dit quelque chose du COD « ce film ». Avec un pronom : « Je le trouve drôle ». C'est un **attribut du COD**."],"challenge":{"prompt":"« Ce livre semble difficile. » Quelle est la fonction de « difficile » ?","options":["Épithète","COD","Attribut du sujet"],"answer":2,"explain":"« Semble » est une copule : elle relie « difficile » au sujet « ce livre ».","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"« Être », « sembler » et « devenir » relient le sujet à une qualité. Ces verbes sont des ___.","answers":["copules","verbes d'état","copule"],"hint":"Le mot ressemble à « couple » : il unit deux choses.","explain":"Ils ne disent pas une action. L'adjectif qui suit est attribut du sujet."},{"type":"choice","prompt":"« Le jury trouve ce projet excellent. » Quelle est la fonction de « excellent » ?","options":["Attribut du COD","Attribut du sujet","Épithète du nom « jury »","Complément d'objet direct"],"answer":0,"explain":"« Le jury le trouve excellent » : l'adjectif reste hors du pronom et qualifie le COD « ce projet »."}]},{"heading":"Relier des propositions","narration":["La phrase suivante a deux verbes. Une phrase complexe relie des **propositions** par **coordination** (« et », « mais ») ou par **subordination**. Étudier ces relations, c'est l'**analyse logique**. L'analyse grammaticale, elle, étudie chaque mot."],"challenge":{"prompt":"Quelle remarque sur « Il pleut, mais Léo sort » appartient à l'analyse logique ?","options":["« Mais » relie deux propositions coordonnées","« Léo » est un nom propre, masculin singulier","« Sort » est un verbe à la 3e personne"],"answer":0,"explain":"L'analyse logique étudie les relations entre les propositions. Les deux autres remarques analysent un seul mot."},"practice":[{"type":"gap","prompt":"« Elle chante et il danse. » Les deux propositions sont reliées par « et » : c'est une ___.","answers":["coordination"],"hint":"L'autre façon de les relier est la subordination.","explain":"« Et » et « mais » coordonnent. « Que », « quand » ou « parce que » subordonnent."}]},{"heading":"La relative","narration":["« Le livre que tu lis est long. » La proposition « que tu lis » complète le nom « livre ». C'est une **subordonnée relative** : elle est satellite d'un nom."],"challenge":{"prompt":"« La fille qui chante est ma cousine. » Analyse « qui chante ».","options":["Relative, satellite du nom « fille »","Conjonctive, satellite du verbe « est »","Proposition principale de la phrase"],"answer":0,"explain":"« Qui chante » dit de quelle fille on parle : la relative complète un nom.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[]},{"heading":"La conjonctive","narration":["« Je lis pendant que tu cuisines. » La proposition commence par une conjonction, « pendant que ». Elle dépend du verbe « lis ». C'est une **subordonnée conjonctive**, satellite du verbe. « Depuis que », « parce que » ou « quand » fonctionnent de la même façon."],"challenge":{"prompt":"Dans quelle phrase la subordonnée est-elle satellite du verbe ?","options":["« Le train qui arrive est vide. »","« Il rentre parce qu'il pleut. »","« Je cherche la clé que tu as perdue. »"],"answer":1,"explain":"« Parce qu'il pleut » dépend du verbe « rentre ». Les deux autres subordonnées complètent un nom : « train » et « clé »."},"practice":[{"type":"choice","prompt":"« Je sors quand la pluie s'arrête. » Analyse « quand la pluie s'arrête ».","options":["Relative, satellite du nom « pluie »","Relative, satellite du verbe « sors »","Conjonctive, satellite du verbe « sors »","Coordonnée, sans lien avec « sors »"],"answer":2,"explain":"Elle commence par la conjonction « quand » et dit quand je sors. Une relative compléterait un nom."}]},{"heading":"Le mot nouveau","narration":["Phrase 4 : « L'enfant sautillait dans la cour. »","On te demande la formation de « sautiller ».","Former un mot en ajoutant un **affixe** à un **radical** (ou base), c'est la **dérivation**. Le **préfixe** se place avant la base : *re-* + *faire* → *refaire*. Il change le sens, mais pas la catégorie : c'est toujours un verbe."],"challenge":{"prompt":"« Défaire » vient de « faire ». Qu'est-ce que le préfixe a changé ?","options":["Le sens et la catégorie","Seulement la catégorie","Seulement le sens"],"answer":2,"explain":"« Défaire » veut dire autre chose que « faire », mais c'est toujours un verbe."},"practice":[]},{"heading":"Le suffixe, après la base","narration":["Le **suffixe** se place après la base : *nation* + *-al* → *national*. Attention : le *-er* de l'infinitif n'est pas un suffixe de dérivation. C'est une marque de **flexion**, c'est-à-dire une terminaison de conjugaison."],"challenge":{"prompt":"Comment « sautiller » est-il formé ?","options":["Par préfixation","Par suffixation","Par conversion"],"answer":1,"explain":"Le suffixe -iller s'ajoute après la base « sauter »."},"practice":[]},{"heading":"Le sens des préfixes","narration":["Le **préfixe** *in-* veut dire « pas » et s'adapte à la lettre suivante : *im*possible, *ir*régulier. *Dé-* défait une action : *dé*coller. *Mal-* et *sur-* sont aussi des préfixes."],"challenge":{"prompt":"Tu ne connais pas « débrancher ». Que t'apprend le préfixe ?","options":["On défait l'action de brancher","On branche encore une fois","On branche de la mauvaise façon"],"answer":0,"explain":"*Dé-* défait une action, comme dans « décoller ». « De la mauvaise façon » demanderait *mal-*."},"practice":[{"type":"gap","prompt":"Le préfixe in- (« pas ») s'adapte à la lettre suivante. Ce qui n'est pas légal est ___.","answers":["illégal","illégale"],"hint":"Comme « impossible » et « irrégulier » : regarde la première lettre de la base.","explain":"Devant « l », in- devient il-. L'adjectif reste un adjectif."}]},{"heading":"Le travail des suffixes","narration":["Chaque **suffixe** a son travail. *-eur* nomme une personne (chanteur), *-age* et *-ation* une action (lavage, formation), *-ité* une qualité (rapidité). *-ment*, ajouté au féminin de l'adjectif, donne un adverbe : lente → lentement."],"challenge":{"prompt":"Tu cherches un nom pour l'action de « coller ». Quel suffixe ajoutes-tu ?","options":["*-ité*","*-age*","*-eur*"],"answer":1,"explain":"*-age* nomme une action : le collage. *-eur* nommerait une personne, *-ité* une qualité."},"practice":[{"type":"choice","prompt":"Quel mot est formé par suffixation ?","options":["arrosage","relire","déplier","impoli"],"answer":0,"explain":"« Arroser » + -age nomme une action. Les autres mots ont un préfixe : re-, dé-, im-."}]},{"heading":"Deux affixes à la fois","narration":["Mot suivant : « embellir ». Tu vois un préfixe, *em-*, et un suffixe, *-ir*, autour de « bel ». Ici, on compte la terminaison du verbe comme un suffixe.","Tu testes les étapes : « embel » n'existe pas, « bellir » non plus. Les deux affixes sont donc arrivés ensemble. C'est la **parasynthèse**.","« Apeuré » se construit de la même manière autour de « peur ». Le test est toujours le même : aucune forme intermédiaire n'existe."],"challenge":{"prompt":"« Refaire » est-il un mot parasynthétique ?","options":["Oui, car il a un préfixe","Non, car « faire » existe déjà","Oui, car c'est un verbe"],"answer":1,"explain":"« Faire » existe seul : on a seulement ajouté un préfixe. Ce n'est pas une parasynthèse.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Un préfixe et un suffixe arrivent en même temps sur la base. Ce procédé s'appelle la ___.","answers":["parasynthèse"],"hint":"Il commence par « para- ».","explain":"Aucune forme intermédiaire n'existe : ni « embel », ni « bellir » pour « embellir »."},{"type":"choice","prompt":"Quel mot est parasynthétique ?","options":["impossible","enrichir","relecture","lentement"],"answer":1,"explain":"« Enrich » et « richir » n'existent pas. Mais « possible », « lecture » et « lente » existent seuls."}]},{"heading":"Le dernier piège","narration":["Phrase 5 : « Son rire remplit la salle. »","Le nom « rire » vient du verbe « rire ». Aucun affixe n'est ajouté.","Le mot passe donc dans une autre catégorie sans changer de forme : « dîner » → « le dîner », ou l'adjectif « petite » → « ma petite », un nom. On parle aussi de **dérivation impropre**."],"challenge":{"prompt":"Quel procédé explique le nom « rire » ?","options":["Parasynthèse","Préfixation","Conversion"],"answer":2,"explain":"La catégorie change (verbe → nom) sans ajout d'affixe : c'est une conversion."},"practice":[{"type":"gap","prompt":"« Le pouvoir rend fou. » Le nom « pouvoir » vient, sans aucun affixe, du ___ « pouvoir ».","answers":["verbe","verbe à l'infinitif"],"hint":"La classe de mots qui se conjugue.","explain":"Le mot change de catégorie, mais pas de forme : c'est une conversion."},{"type":"choice","prompt":"Quel nom est formé par conversion ?","options":["le lavage","le chanteur","la rapidité","le rouge"],"answer":3,"explain":"L'adjectif « rouge » devient un nom sans changer de forme. Les autres ont un suffixe : -age, -eur, -ité."}]}]},"terms":[{"term":"Nature (catégorie)","definition":"La classe d'un mot : nom, verbe, adjectif, etc."},{"term":"Fonction syntaxique","definition":"Le rôle d'un mot ou groupe de mots dans la phrase, par rapport aux autres éléments."},{"term":"Proposition","definition":"Premier niveau d'organisation de la phrase, organisé autour d'un verbe."},{"term":"Syntagme","definition":"Groupe fonctionnel formé d'un noyau et de satellites."},{"term":"Dérivation","definition":"Ajout d'un affixe (préfixe, suffixe…) à un radical pour former un mot."},{"term":"Conversion","definition":"Changement de catégorie sans affixe, aussi appelé dérivation impropre (orange fruit → orange couleur)."},{"term":"Parasynthèse","definition":"Ajout simultané d'un préfixe et d'un suffixe (a- + peur + -é → apeuré)."}],"facts":[{"statement":"Pour un verbe, l'analyse grammaticale précise aussi le mode, le temps et la voix.","isTrue":true,"explain":"Ces trois infos s'ajoutent au genre, nombre et personne."},{"statement":"Dans une proposition, le noyau est le nom sujet.","isTrue":false,"explain":"Le noyau de la proposition est le verbe."},{"statement":"Une subordonnée relative peut être satellite d'un nom.","isTrue":true,"explain":"« que j'ai recueilli » complète le nom « chat »."},{"statement":"Un préfixe change toujours la catégorie grammaticale du mot.","isTrue":false,"explain":"Le préfixe change le sens, pas la catégorie : donner → redonner reste un verbe."},{"statement":"La terminaison -er d'un verbe à l'infinitif est un suffixe de dérivation.","isTrue":false,"explain":"C'est une marque de flexion, pas un suffixe."},{"statement":"« le manger » est un exemple de conversion.","isTrue":true,"explain":"Le verbe devient nom sans affixe."},{"statement":"Dans « La sœur de Jean rougit », « de Jean » est un complément d'objet indirect.","isTrue":false,"explain":"« de Jean » complète le nom « sœur » : c'est un complément du nom."},{"statement":"Les phrases complexes relient leurs propositions par coordination ou subordination.","isTrue":true,"explain":"C'est l'objet de l'analyse logique de la phrase."}],"quiz":[{"question":"Quelle question aide à trouver le sujet ?","options":["« À qui ? »","« Qui est-ce qui ? »","« Où ? »","« Quand ? »"],"answer":1,"explain":"Grevisse et Goosse recommandent « qui est-ce qui ? » et « qu'est-ce qui ? »."},{"question":"Dans « J'habite rue Danton », « rue Danton » est :","options":["un complément du verbe","une épithète","un sujet","un attribut du COD"],"answer":0,"explain":"Il complète le verbe « habite »."},{"question":"« final » vient de « fin » + -al. C'est :","options":["une conversion","une parasynthèse","une préfixation","une suffixation"],"answer":3,"explain":"Le suffixe -al est ajouté après la base « fin »."},{"question":"Où se place un préfixe ?","options":["Après la base","À l'intérieur de la base","Avant la base","Il n'existe pas en français"],"answer":2,"explain":"Préfixe = avant la base, suffixe = après."},{"question":"Quelle analyse étudie les relations entre propositions ?","options":["L'analyse logique","L'analyse grammaticale","L'analyse lexicale","L'analyse phonétique"],"answer":0,"explain":"L'analyse de la phrase (logique) étudie coordination et subordination."},{"question":"Dans « Le chat dort sur le vieux banc. Il faudra le repeindre », « le » désigne :","options":["le chat","le canapé","le banc","personne"],"answer":2,"explain":"Le verbe « repeindre » montre qu'il s'agit du banc."}],"cloze":[{"sentence":"Le verbe est le ___ de la proposition.","answer":"noyau","hint":"Le centre autour duquel tout s'organise."},{"sentence":"La dérivation est l'ajout d'un ___ à un radical.","answer":"affixe","hint":"Terme général pour préfixe et suffixe."},{"sentence":"Dans « Je la crois intelligente », « intelligente » est attribut du ___.","answer":"COD","hint":"Il qualifie « la »."},{"sentence":"La conversion s'appelle aussi dérivation ___.","answer":"impropre","hint":"Contraire de « propre »."},{"sentence":"« apeuré » est formé par ___.","answer":"parasynthèse","hint":"Préfixe et suffixe en même temps."}],"sequences":[{"prompt":"Remets l'analyse ascendante dans l'ordre (du plus petit au plus grand).","items":["Le mot","Le groupe fonctionnel (syntagme)","La proposition","La phrase complexe"]}],"exam":[{"question":"« Le chat que j'ai recueilli dort profondément. » Analyse « que j'ai recueilli ».","options":["Subordonnée conjonctive, satellite du verbe « dort »","Subordonnée relative, satellite du nom « chat »","COD du verbe « dort »","Proposition principale"],"answer":1,"explain":"La relative complète le nom « chat »."},{"question":"« Il est parti depuis que tu dors. » Quelle est la nature de « depuis que tu dors » ?","options":["Subordonnée relative","Complément du nom","Subordonnée conjonctive","Épithète"],"answer":2,"explain":"Introduite par « depuis que », elle est conjonctive et dépend du verbe."},{"question":"Pourquoi « apeuré » est-il analysé comme parasynthèse ?","options":["Car « apeur » et « peuré » n'existent pas","Car c'est un nom devenu adjectif par conversion","Car il est formé d'un seul suffixe, -é","Car c'est un emprunt direct au latin"],"answer":0,"explain":"Préfixe et suffixe s'ajoutent ensemble : aucune étape intermédiaire n'existe."},{"question":"« Cette loi, il faut s'y conformer. » Quelle fonction a « y » ?","options":["Sujet du verbe","Complément d'objet direct","Complément circonstanciel de lieu","Complément d'objet indirect"],"answer":3,"explain":"« y » reprend le complément introduit par « à » : c'est un COI."},{"question":"« grand » dans « mon grand » est :","options":["un adjectif épithète","un nom (par conversion)","un adjectif attribut","un pronom possessif"],"answer":1,"explain":"L'adjectif devient nom sans affixe : conversion."},{"question":"« Pierre est heureux. » Comment analyser « heureux » ?","options":["COD du verbe « est »","Épithète de « Pierre »","Attribut du sujet","Complément d'agent"],"answer":2,"explain":"Après une copule comme « être », l'adjectif est attribut du sujet."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Aufgaben zu Grammatik und Wortschatz",
+  "emoji": "🔧",
+  "summary": "Die typischen Sprachaufgaben zu einem Prüfungstext: Wortfamilien, Ersatzwörter, Umformungen, Verknüpfungen und falsche Freunde.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Falscher Freund",
+    "url": "https://de.wikipedia.org/wiki/Falscher_Freund"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Liste falscher Freunde",
+    "url": "https://de.wikipedia.org/wiki/Liste_falscher_Freunde"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Französische Grammatik",
+    "url": "https://de.wikipedia.org/wiki/Französische_Grammatik"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Erörterung",
+    "url": "https://de.wikipedia.org/wiki/Erörterung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikibooks – Französisch: Le gérondif",
+    "url": "https://de.wikibooks.org/wiki/Französisch:_Le_gérondif"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Aufgaben zu Grammatik und Wortschatz",
+   "blocks": [
+    {
+     "title": "Wortfamilien: Nomen, Verb, Adjektiv",
+     "lernziele": [
+      "zweitsprache-05"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Falscher Freund, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Eine häufige Aufgabe heisst: «Donnez le nom qui correspond au verbe» (Nenne das Nomen zum Verb). Die Wörter haben den **gleichen Stamm**, aber eine andere **Endung**.",
+      "Verb wird Nomen: oft **-tion** (créer, la création), **-ment** (changer, le changement), **-ance** oder **-ence** (tolérer, la tolérance; exister, l’existence), **-age** (passer, le passage). Manchmal bleibt nur der Stamm: choisir, le choix; essayer, l’essai.",
+      "Adjektiv wird Nomen: oft **-té** (libre, la liberté), **-esse** (jeune, la jeunesse), **-eur** (long, la longueur), **-ie** (fou, la folie).",
+      "Personen enden oft auf **-eur, -teur, -ien, -iste**: le compositeur (Komponist), le chirurgien (Chirurg). Die deutsche Endung passt oft nicht: das Zitat heisst **la citation**.",
+      "Die Endung zeigt dir auch das **Geschlecht**: -tion, -té, -ance, -esse sind fast immer weiblich, -ment und -age meist männlich."
+     ],
+     "intro": {
+      "hook": "Wer «décider» kennt, kennt auch «la décision». Ein Stamm, mehrere Wörter.",
+      "why": "",
+      "goals": [
+       "Du bildest zu einem Wort das passende Nomen, Verb oder Adjektiv."
+      ]
+     },
+     "keyPoints": [
+      "Gleicher Stamm, andere Endung",
+      "-tion, -té, -ance, -ence, -esse: fast immer weiblich",
+      "Gib das Nomen immer mit Artikel an."
+     ],
+     "examples": [
+      {
+       "concept": "Eine ganze Familie",
+       "example": "la force (die Kraft), fort (stark), fortement (stark), renforcer (verstärken)"
+      }
+     ],
+     "story": {
+      "title": "Wortfamilien: Nomen, Verb, Adjektiv",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Vom Verb zum Nomen",
+        "narration": [
+         "évoluer: l’**évolution**; développer: le **développement**; naître: la **naissance**; partir: le **départ**; arriver: l’**arrivée**."
+        ],
+        "challenge": {
+         "prompt": "Welches Nomen gehört zu «réfléchir»?",
+         "options": [
+          "la réflexion",
+          "le réfléchissement",
+          "la réflectation"
+         ],
+         "answer": 0,
+         "explain": "Das Nomen heisst la réflexion (die Überlegung)."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Le verbe est «augmenter», le nom est l’___ (die Zunahme).",
+          "answers": [
+           "augmentation"
+          ],
+          "hint": "Endung -tion",
+          "explain": "Augmenter: l’augmentation.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Le verbe est «perdre», le nom est la ___ (der Verlust).",
+          "answers": [
+           "perte"
+          ],
+          "hint": "Kurz, mit t",
+          "explain": "Perdre: la perte (der Verlust).",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Le verbe est «mourir», le nom est la ___ (der Tod).",
+          "answers": [
+           "mort"
+          ],
+          "hint": "Wie das Partizip",
+          "explain": "Mourir: la mort (der Tod).",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Vom Adjektiv zum Nomen und zurück",
+        "narration": [
+         "pauvre: la **pauvreté**; riche: la **richesse**; égal: l’**égalité**; triste: la **tristesse**; seul: la **solitude**.",
+         "Gegenteile bildet man oft mit **in-, im-, ir-, mal-, dé-**: possible, **im**possible; heureux, **mal**heureux; faire, **dé**faire."
+        ],
+        "challenge": {
+         "prompt": "Welches Nomen gehört zu «libre»?",
+         "options": [
+          "la liberté",
+          "la libération",
+          "le libre"
+         ],
+         "answer": 0,
+         "explain": "Libre: la liberté. La libération (Befreiung) gehört zum Verb libérer."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "L’adjectif est «jeune», le nom est la ___ (die Jugend).",
+          "answers": [
+           "jeunesse"
+          ],
+          "hint": "Endung -esse",
+          "explain": "Jeune: la jeunesse.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Le contraire de «possible» est «___».",
+          "answers": [
+           "impossible"
+          ],
+          "hint": "Eine Vorsilbe",
+          "explain": "Vor p wird in- zu im-.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "la connaissance",
+       "definition": "die Kenntnis (connaître)"
+      },
+      {
+       "term": "la croissance",
+       "definition": "das Wachstum (croître)"
+      },
+      {
+       "term": "la réussite",
+       "definition": "der Erfolg (réussir)"
+      },
+      {
+       "term": "la perte",
+       "definition": "der Verlust (perdre)"
+      },
+      {
+       "term": "le choix",
+       "definition": "die Wahl (choisir)"
+      },
+      {
+       "term": "la beauté",
+       "definition": "die Schönheit (beau)"
+      },
+      {
+       "term": "la vérité",
+       "definition": "die Wahrheit (vrai)"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die Endung -tion zeigt ein weibliches Nomen.",
+       "isTrue": true,
+       "explain": "La création, la citation."
+      },
+      {
+       "statement": "«La solitude» gehört zu «seul».",
+       "isTrue": true,
+       "explain": "Der Stamm ist leicht verändert."
+      },
+      {
+       "statement": "Das Nomen zu «choisir» heisst «la choisition».",
+       "isTrue": false,
+       "explain": "Es heisst le choix."
+      },
+      {
+       "statement": "Das deutsche Wort «Zitat» heisst auf Französisch «le citat».",
+       "isTrue": false,
+       "explain": "Es heisst la citation."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welches Verb gehört zu «la croyance» (der Glaube)?",
+       "options": [
+        "croire",
+        "créer",
+        "croître"
+       ],
+       "answer": 0,
+       "explain": "Croire: la croyance. Créer gehört zu la création."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Le nom du verbe «naître» est la ___. (die Geburt)",
+       "answer": "naissance",
+       "hint": "-ance",
+       "exact": true
+      },
+      {
+       "sentence": "Le nom de l’adjectif «beau» est la ___. (die Schönheit)",
+       "answer": "beauté",
+       "hint": "-té",
+       "exact": true
+      },
+      {
+       "sentence": "Le nom du verbe «changer» est le ___. (die Änderung)",
+       "answer": "changement",
+       "hint": "-ment",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Welches Nomen gehört zu «connaître»?",
+       "options": [
+        "la connaissance",
+        "la connaissement",
+        "la connaition"
+       ],
+       "answer": 0,
+       "explain": "Connaître: la connaissance (die Kenntnis, der Bekannte)."
+      },
+      {
+       "question": "Welches Adjektiv gehört zu «le danger»?",
+       "options": [
+        "dangerant",
+        "dangerif",
+        "dangereux"
+       ],
+       "answer": 2,
+       "explain": "Le danger: dangereux."
+      },
+      {
+       "question": "Welches Wort gehört nicht zur Familie von «vivre»?",
+       "options": [
+        "la vie",
+        "la ville",
+        "vivant"
+       ],
+       "answer": 1,
+       "explain": "La ville heisst die Stadt. La vie (das Leben) und vivant (lebendig) gehören zu vivre."
+      },
+      {
+       "question": "Was ist das Gegenteil von «honnête»?",
+       "options": [
+        "inhonnête",
+        "déshonnêteté",
+        "malhonnête"
+       ],
+       "answer": 2,
+       "explain": "Die Vorsilbe heisst hier mal-: malhonnête (unehrlich)."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Wörter ersetzen: Synonym, Gegenteil, Umschreibung",
+     "lernziele": [
+      "zweitsprache-05"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Wikipedia – Liste falscher Freunde, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "In der Prüfung ist kein Wörterbuch erlaubt. Du erschliesst die Bedeutung aus dem **Satz**, aus dem **Wortstamm** und aus **verwandten Wörtern**.",
+      "Ein **Synonym** hat fast dieselbe Bedeutung: débuter und commencer. Ein **Antonym** ist das Gegenteil: augmenter und diminuer.",
+      "Das Ersatzwort muss in den Satz **passen**: gleiche Wortart, gleiche Zeit, gleiche Person. Le concert **débuta** à huit heures wird zu Le concert **commença** à huit heures.",
+      "Viele Wörter haben **mehrere Bedeutungen**. Une ampoule ist eine Glühlampe oder eine Blase am Fuss. Un bureau ist ein Büro oder ein Schreibtisch. Der Zusammenhang entscheidet.",
+      "Kennst du kein Synonym, **umschreibe**: c’est-à-dire (das heisst), une personne qui …, une chose qui sert à …"
+     ],
+     "intro": {
+      "hook": "«Remplacez le mot souligné»: Du brauchst kein Wörterbuch, der Satz hilft dir.",
+      "why": "",
+      "goals": [
+       "Du ersetzt ein Wort durch ein passendes und prüfst, ob der Satz noch stimmt."
+      ]
+     },
+     "keyPoints": [
+      "Gleiche Wortart, gleiche Form",
+      "Zuerst den ganzen Satz lesen, dann ersetzen",
+      "Umschreiben: une personne qui, une chose qui sert à"
+     ],
+     "examples": [
+      {
+       "concept": "Umschreiben",
+       "example": "un facteur: une personne qui distribue le courrier (ein Briefträger)"
+      }
+     ],
+     "story": {
+      "title": "Wörter ersetzen: Synonym, Gegenteil, Umschreibung",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Synonyme",
+        "narration": [
+         "**habiter**: vivre, résider. **Important**: essentiel. **Rapidement**: vite. **Utiliser**: employer, se servir de. **Aussitôt**: tout de suite."
+        ],
+        "challenge": {
+         "prompt": "Welches Wort ersetzt «essentiel»? «Le sommeil est essentiel pour la santé.»",
+         "options": [
+          "presque inutile",
+          "indispensable",
+          "intéressant",
+          "secondaire"
+         ],
+         "answer": 1,
+         "explain": "Essentiel heisst «unbedingt wichtig». Indispensable (unentbehrlich) sagt fast dasselbe."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Remplacez «permet»: «La loi ___ cette activité.» (autoriser)",
+          "answers": [
+           "autorise"
+          ],
+          "hint": "Gleiche Zeit, gleiche Person",
+          "explain": "Permettre ist Präsens, darum autorise.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "Welches Wort ersetzt «aussitôt»? «Il répondit aussitôt.»",
+          "options": [
+           "plus tard",
+           "rarement",
+           "autant",
+           "immédiatement"
+          ],
+          "answer": 3,
+          "explain": "Aussitôt heisst sofort: immédiatement, tout de suite."
+         }
+        ]
+       },
+       {
+        "heading": "Gegenteile",
+        "narration": [
+         "accepter – **refuser**; plein – **vide**; gagner – **perdre**; ancien – **récent**; rare – **fréquent**; la paix – **la guerre**."
+        ],
+        "challenge": {
+         "prompt": "Was ist das Gegenteil von «gratuit» (gratis)?",
+         "options": [
+          "payant",
+          "précieux",
+          "volontaire"
+         ],
+         "answer": 0,
+         "explain": "Was nichts kostet, ist gratuit. Was etwas kostet, ist payant."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Le contraire de «vide» est «___». (voll)",
+          "answers": [
+           "plein",
+           "rempli"
+          ],
+          "hint": "Un verre …",
+          "explain": "Un verre plein, un verre vide.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Le contraire de «la guerre» est «la ___». (der Frieden)",
+          "answers": [
+           "paix"
+          ],
+          "hint": "Endet auf -x",
+          "explain": "La guerre ist der Krieg, la paix der Frieden.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "débuter",
+       "definition": "beginnen (= commencer)"
+      },
+      {
+       "term": "achever",
+       "definition": "beenden (= terminer, finir)"
+      },
+      {
+       "term": "diminuer",
+       "definition": "abnehmen (Gegenteil: augmenter)"
+      },
+      {
+       "term": "autoriser",
+       "definition": "erlauben (= permettre)"
+      },
+      {
+       "term": "interdire",
+       "definition": "verbieten (Gegenteil: autoriser)"
+      },
+      {
+       "term": "c’est-à-dire",
+       "definition": "das heisst"
+      },
+      {
+       "term": "presque",
+       "definition": "fast"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Ein Ersatzwort muss dieselbe Wortart haben.",
+       "isTrue": true,
+       "explain": "Ein Verb ersetzt man durch ein Verb."
+      },
+      {
+       "statement": "«Un bureau» kann ein Raum oder ein Möbel sein.",
+       "isTrue": true,
+       "explain": "Der Satz zeigt, was gemeint ist."
+      },
+      {
+       "statement": "«Autoriser» und «interdire» sind Synonyme.",
+       "isTrue": false,
+       "explain": "Sie sind Gegenteile: erlauben und verbieten."
+      },
+      {
+       "statement": "Beim Ersetzen darf sich die Zeit ändern.",
+       "isTrue": false,
+       "explain": "Die Zeit bleibt gleich, nur das Wort wechselt."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Wörter sind Synonyme?",
+       "options": [
+        "finir und achever",
+        "acheter und vendre",
+        "monter und descendre"
+       ],
+       "answer": 0,
+       "explain": "Achever heisst beenden. Die anderen Paare sind Gegenteile."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Une personne ___ enseigne est un professeur. (die unterrichtet)",
+       "answer": "qui",
+       "hint": "Umschreibung",
+       "exact": true
+      },
+      {
+       "sentence": "Le contraire de «toujours» est «___». (nie)",
+       "answer": "jamais",
+       "hint": "Sechs Buchstaben",
+       "exact": true
+      },
+      {
+       "sentence": "Un couteau est une chose qui ___ à couper. (dient)",
+       "answer": "sert",
+       "hint": "Servir à",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Welches Wort passt für «un enfant curieux»?",
+       "options": [
+        "un enfant qui veut tout savoir",
+        "un enfant qui est malade",
+        "un enfant qui est paresseux"
+       ],
+       "answer": 0,
+       "explain": "Curieux heisst hier neugierig."
+      },
+      {
+       "question": "Ersetze «se servir de»: «Il se sert de son téléphone.»",
+       "options": [
+        "Il offre son téléphone.",
+        "Il utilise son téléphone.",
+        "Il sert à son téléphone."
+       ],
+       "answer": 1,
+       "explain": "Se servir de heisst «benutzen»: utiliser, employer."
+      },
+      {
+       "question": "Was ist das Gegenteil von «l’augmentation»?",
+       "options": [
+        "la production",
+        "la construction",
+        "la diminution"
+       ],
+       "answer": 2,
+       "explain": "Augmenter und diminuer sind Gegenteile, die Nomen auch."
+      },
+      {
+       "question": "Was bedeutet «ampoule»? «J’ai trop marché, j’ai une ampoule au pied.»",
+       "options": [
+        "eine Glühlampe",
+        "eine Blase",
+        "ein kleines Fläschchen"
+       ],
+       "answer": 1,
+       "explain": "Der Zusammenhang (marcher, pied) zeigt die Bedeutung."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Sätze umformen",
+     "lernziele": [
+      "zweitsprache-05"
+     ],
+     "sources": [
+      {
+       "source": 3,
+       "location": "Wikipedia – Französische Grammatik, CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikibooks – Französisch: Le gérondif, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Bei einer **Umformung** (transformation) bleibt der **Sinn** gleich. Oft ist der Anfang des neuen Satzes vorgegeben.",
+      "Die häufigsten Arten: Aktiv und Passiv, direkte und indirekte Rede, zwei Sätze zu einem verbinden, ein Nomen durch ein Pronomen ersetzen, den Satz in eine andere Zeit setzen.",
+      "Dazu kommt die **Nominalisierung**: Aus einem Satz mit Verb wird eine Nomengruppe. «Le prix **augmente**» wird zu «**l’augmentation du** prix».",
+      "Gehe immer gleich vor. Erstens: Welche **Zeit** hat das Verb? Zweitens: Was wird **Subjekt**? Drittens: Was musst du **anpassen** (Endung, Pronomen)?"
+     ],
+     "intro": {
+      "hook": "«Transformez la phrase»: gleicher Sinn, andere Form.",
+      "why": "",
+      "goals": [
+       "Du formst Sätze um, ohne den Sinn zu ändern."
+      ]
+     },
+     "keyPoints": [
+      "Sinn und Zeit bleiben gleich.",
+      "Nominalisierung: Verb wird Nomen, dann de",
+      "Am Schluss die Endungen prüfen"
+     ],
+     "examples": [
+      {
+       "concept": "Grund umformen",
+       "example": "Il est absent parce qu’il est malade. Il est absent à cause de sa maladie."
+      }
+     ],
+     "story": {
+      "title": "Sätze umformen",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Zwei Sätze verbinden",
+        "narration": [
+         "Mit Relativpronomen: «C’est un roman. Je l’ai lu en deux jours.» wird zu «C’est un roman **que** j’ai lu en deux jours.»",
+         "Mit Gérondif (gleiches Subjekt): «Il sourit et il ouvre la porte.» wird zu «Il ouvre la porte **en souriant**.»"
+        ],
+        "challenge": {
+         "prompt": "Verbinde: «Cette ville est célèbre. Son musée est très visité.»",
+         "options": [
+          "Cette ville, dont le musée est très visité, est célèbre.",
+          "Cette ville, que le musée est très visité, est célèbre.",
+          "Cette ville, qui le musée est très visité, est célèbre."
+         ],
+         "answer": 0,
+         "explain": "Son musée heisst le musée de la ville. De + Nomen wird zu dont."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Verbinde mit Gérondif: «Il travaille et il écoute la radio.» Il travaille en ___ la radio.",
+          "answers": [
+           "écoutant"
+          ],
+          "hint": "Nous écoutons",
+          "explain": "Gleiches Subjekt: en écoutant.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Satz und Nomengruppe",
+        "narration": [
+         "**Parce que** + Satz wird zu **à cause de** + Nomen. **Bien que** + Satz wird zu **malgré** + Nomen: Bien qu’il pleuve, ils jouent. **Malgré la pluie**, ils jouent."
+        ],
+        "challenge": {
+         "prompt": "Forme um: «Les loyers baissent.» Was ist die Nomengruppe?",
+         "options": [
+          "le baissement des loyers",
+          "les loyers de la baisse",
+          "la baisse des loyers"
+         ],
+         "answer": 2,
+         "explain": "Baisser: la baisse. Danach de + les loyers: des loyers."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Forme um: «Bien qu’il fasse froid, elle sort.» ___ le froid, elle sort.",
+          "answers": [
+           "Malgré"
+          ],
+          "hint": "Trotz",
+          "explain": "Bien que + Satz wird zu malgré + Nomen.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "«Le train arrive à midi.» Nomengruppe: l’___ du train à midi.",
+          "answers": [
+           "arrivée"
+          ],
+          "hint": "Weiblich, wie das Partizip",
+          "explain": "Arriver: l’arrivée.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Zeit und Person ändern",
+        "narration": [
+         "«Il **va** chez elle.» ins Passé composé: «Il **est allé** chez elle.» Achte auf Hilfsverb und Endung."
+        ],
+        "challenge": {
+         "prompt": "Setze ins Passé composé: «Elles descendent du train.»",
+         "options": [
+          "Elles ont descendu du train.",
+          "Elles sont descendu du train.",
+          "Elles descendaient du train.",
+          "Elles sont descendues du train."
+         ],
+         "answer": 3,
+         "explain": "Ohne direktes Objekt steht être, und das Partizip ist weiblich Plural."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Setze ins Passiv: «Un journaliste a posé cette question.»",
+          "options": [
+           "Cette question a été posée par un journaliste.",
+           "Cette question est posée par un journaliste.",
+           "Cette question a posé par un journaliste."
+          ],
+          "answer": 0,
+          "explain": "Die Zeit bleibt: Passé composé von être, dazu posée."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "transformer",
+       "definition": "umformen"
+      },
+      {
+       "term": "remplacer",
+       "definition": "ersetzen"
+      },
+      {
+       "term": "relier",
+       "definition": "verbinden"
+      },
+      {
+       "term": "à cause de",
+       "definition": "wegen (negativ oder neutral)"
+      },
+      {
+       "term": "grâce à",
+       "definition": "dank (positiv)"
+      },
+      {
+       "term": "malgré",
+       "definition": "trotz"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Malgré» steht mit einem Nomen.",
+       "isTrue": true,
+       "explain": "Malgré la pluie. Mit einem Satz steht bien que."
+      },
+      {
+       "statement": "«Grâce à» nennt einen positiven Grund.",
+       "isTrue": true,
+       "explain": "Grâce à ton aide, j’ai réussi."
+      },
+      {
+       "statement": "Bei einer Umformung darf sich der Sinn leicht ändern.",
+       "isTrue": false,
+       "explain": "Der Sinn muss gleich bleiben."
+      },
+      {
+       "statement": "Aus «parce que» wird «à cause que».",
+       "isTrue": false,
+       "explain": "À cause de steht mit einem Nomen: à cause du bruit."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welcher Satz sagt dasselbe? «Il n’a que vingt ans.»",
+       "options": [
+        "Il a seulement vingt ans.",
+        "Il n’a pas encore vingt ans.",
+        "Il a plus de vingt ans."
+       ],
+       "answer": 0,
+       "explain": "Ne … que heisst «nur»: seulement."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "«Il part demain.» Nomengruppe: son ___ demain. (seine Abreise)",
+       "answer": "départ",
+       "hint": "Männlich",
+       "exact": true
+      },
+      {
+       "sentence": "___ à toi, j’ai trouvé la solution. (Dank dir)",
+       "answer": "Grâce",
+       "hint": "Ein positiver Grund",
+       "exact": true
+      },
+      {
+       "sentence": "J’ai mal dormi à ___ du bruit. (wegen)",
+       "answer": "cause",
+       "hint": "Ein negativer Grund",
+       "exact": true
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Schritte beim Umformen",
+       "items": [
+        "den Satz lesen und verstehen",
+        "die Zeit des Verbs bestimmen",
+        "das neue Subjekt setzen",
+        "Endungen und Pronomen prüfen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Forme um: «Il est tombé parce que le sol était mouillé.»",
+       "options": [
+        "Il est tombé grâce au sol mouillé.",
+        "Il est tombé malgré le sol mouillé.",
+        "Il est tombé à cause du sol mouillé."
+       ],
+       "answer": 2,
+       "explain": "Ein negativer Grund mit Nomen: à cause de."
+      },
+      {
+       "question": "Ersetze beide Objekte: «Le maire remet le prix aux élèves.»",
+       "options": [
+        "Le maire leur le remet.",
+        "Le maire les lui remet.",
+        "Le maire le leur remet."
+       ],
+       "answer": 2,
+       "explain": "Le prix wird zu le, aux élèves zu leur. Le steht vor leur."
+      },
+      {
+       "question": "Forme um: «Si tu travailles, tu réussiras.» En …",
+       "options": [
+        "En travaillé, tu réussiras.",
+        "En travaillant, tu réussiras.",
+        "En travailler, tu réussiras."
+       ],
+       "answer": 1,
+       "explain": "Eine Bedingung mit gleichem Subjekt: Gérondif."
+      },
+      {
+       "question": "Was ist die Nomengruppe zu «On a construit un pont»?",
+       "options": [
+        "la construction d’un pont",
+        "le construit d’un pont",
+        "la constructivité du pont"
+       ],
+       "answer": 0,
+       "explain": "Construire: la construction, danach de."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Verknüpfungswörter: Grund, Folge, Gegensatz",
+     "lernziele": [
+      "zweitsprache-05"
+     ],
+     "sources": [
+      {
+       "source": 4,
+       "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Ein Gedankengang hat Behauptung, Grund, Beispiel und Folgerung. **Verknüpfungswörter** (connecteurs) zeigen, was als Nächstes kommt.",
+      "**Grund**: parce que, car, puisque (da ja), comme (da, am Satzanfang), en effet (nämlich). **Folge**: donc, alors, c’est pourquoi, par conséquent, ainsi.",
+      "**Gegensatz**: mais, pourtant, cependant, toutefois (jedoch), par contre, en revanche (dagegen), tandis que (während). **Einräumung**: bien que, malgré, même si.",
+      "**Ergänzung**: de plus, en outre (ausserdem), aussi. **Beispiel**: par exemple, notamment (insbesondere), comme.",
+      "Achte auf die Grammatik: Nach bien que steht der Subjonctif, nach **même si** der Indikativ. **Car** steht im Aufsatz nicht am Satzanfang, **comme** (da) fast immer."
+     ],
+     "intro": {
+      "hook": "Ein einziges Wort zeigt, ob ein Grund oder ein Einwand folgt.",
+      "why": "",
+      "goals": [
+       "Du erkennst und verwendest die wichtigsten Verknüpfungswörter."
+      ]
+     },
+     "keyPoints": [
+      "Grund: car, parce que. Folge: donc, c’est pourquoi.",
+      "Gegensatz: pourtant, cependant, par contre",
+      "bien que + Subjonctif, même si + Indikativ"
+     ],
+     "examples": [
+      {
+       "concept": "Grund oder Folge",
+       "example": "Il pleut, donc je reste. Je reste, car il pleut."
+      }
+     ],
+     "story": {
+      "title": "Verknüpfungswörter: Grund, Folge, Gegensatz",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Grund und Folge",
+        "narration": [
+         "Probe: Kannst du «weil» sagen? Dann ist es ein **Grund**. Kannst du «darum» sagen? Dann ist es eine **Folge**."
+        ],
+        "challenge": {
+         "prompt": "Was passt? «Elle a raté son bus. ___ elle est arrivée en retard.»",
+         "options": [
+          "Pourtant",
+          "C’est pourquoi",
+          "Parce que",
+          "En revanche"
+         ],
+         "answer": 1,
+         "explain": "Die Verspätung ist die Folge des verpassten Busses."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Je ne sors pas, ___ je suis malade. (denn, drei Buchstaben)",
+          "answers": [
+           "car"
+          ],
+          "hint": "Ein Grund",
+          "explain": "Car heisst «denn».",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "Was passt am Anfang? «___ il était tard, nous sommes rentrés.»",
+          "options": [
+           "Comme",
+           "Car",
+           "Donc"
+          ],
+          "answer": 0,
+          "explain": "Am Satzanfang steht comme für «da, weil»."
+         }
+        ]
+       },
+       {
+        "heading": "Gegensatz und Einräumung",
+        "narration": [
+         "Il est riche. **Pourtant**, il n’est pas heureux. **Même s’**il est riche, il n’est pas heureux. **Bien qu’**il **soit** riche, il n’est pas heureux."
+        ],
+        "challenge": {
+         "prompt": "Was passt? «Ce roman est long, ___ il se lit vite.»",
+         "options": [
+          "car",
+          "donc",
+          "ainsi",
+          "mais"
+         ],
+         "answer": 3,
+         "explain": "Lang und doch schnell gelesen: ein Gegensatz."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "___ si tu ne comprends pas tout, continue à lire. (Auch wenn)",
+          "answers": [
+           "Même"
+          ],
+          "hint": "Danach steht si.",
+          "explain": "Même si heisst «auch wenn».",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "Was passt? «Il travaille beaucoup, ___ son frère ne fait rien.»",
+          "options": [
+           "à condition que",
+           "tandis que",
+           "pour que"
+          ],
+          "answer": 1,
+          "explain": "Zwei Personen werden gegenübergestellt: tandis que."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "car",
+       "definition": "denn"
+      },
+      {
+       "term": "donc",
+       "definition": "also, folglich"
+      },
+      {
+       "term": "cependant",
+       "definition": "jedoch"
+      },
+      {
+       "term": "pourtant",
+       "definition": "trotzdem, und doch"
+      },
+      {
+       "term": "c’est pourquoi",
+       "definition": "deshalb"
+      },
+      {
+       "term": "de plus",
+       "definition": "ausserdem"
+      },
+      {
+       "term": "puisque",
+       "definition": "da ja"
+      },
+      {
+       "term": "même si",
+       "definition": "auch wenn"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Donc» leitet eine Folge ein.",
+       "isTrue": true,
+       "explain": "Je pense, donc je réponds."
+      },
+      {
+       "statement": "Nach «même si» steht der Indikativ.",
+       "isTrue": true,
+       "explain": "Même s’il est tard, je sors."
+      },
+      {
+       "statement": "Im Aufsatz kann ein Satz mit «car» beginnen.",
+       "isTrue": false,
+       "explain": "Car verbindet einen Grund mit dem Satz davor."
+      },
+      {
+       "statement": "«Cependant» heisst «gleichzeitig» und nennt einen Grund.",
+       "isTrue": false,
+       "explain": "Es heisst «jedoch» und zeigt einen Gegensatz."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welches Wort zeigt einen Gegensatz?",
+       "options": [
+        "cependant",
+        "ainsi",
+        "car"
+       ],
+       "answer": 0,
+       "explain": "Cependant heisst jedoch."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Il fait beau. ___ plus, c’est dimanche. (Ausserdem)",
+       "answer": "De",
+       "hint": "Zwei Buchstaben",
+       "exact": true
+      },
+      {
+       "sentence": "Beaucoup de sports sont bon marché, par ___ la course à pied. (zum Beispiel)",
+       "answer": "exemple",
+       "hint": "Nomen mit ex-",
+       "exact": true
+      },
+      {
+       "sentence": "Tu sais la réponse, ___ tu as lu le livre. (da ja)",
+       "answer": "puisque",
+       "hint": "Ein bekannter Grund",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Was drückt «par conséquent» aus?",
+       "options": [
+        "einen Grund",
+        "ein Beispiel",
+        "einen Gegensatz",
+        "eine Folge"
+       ],
+       "answer": 3,
+       "explain": "Par conséquent heisst «folglich»."
+      },
+      {
+       "question": "Was passt? «Il a continué ___ ses parents soient contre.»",
+       "options": [
+        "même si",
+        "parce que",
+        "bien que"
+       ],
+       "answer": 2,
+       "explain": "Soient ist Subjonctif: bien que. Nach même si stünde sont."
+      },
+      {
+       "question": "Was passt? «Les villes sont bruyantes. ___, elles offrent beaucoup de travail.»",
+       "options": [
+        "En effet",
+        "C’est pourquoi",
+        "En revanche",
+        "Par exemple"
+       ],
+       "answer": 2,
+       "explain": "Nachteil und Vorteil stehen einander gegenüber."
+      },
+      {
+       "question": "Was passt? «Elle parle bien anglais. ___, elle a vécu dix ans à Londres.»",
+       "options": [
+        "En effet",
+        "Pourtant",
+        "Donc",
+        "Par contre"
+       ],
+       "answer": 0,
+       "explain": "Der zweite Satz erklärt den ersten: en effet (nämlich)."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Falsche Freunde",
+     "lernziele": [
+      "zweitsprache-05"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Falscher Freund, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Liste falscher Freunde, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Ein **falscher Freund** (faux ami) sieht aus wie ein deutsches Wort, hat aber eine andere Bedeutung. Un **baiser** ist ein Kuss, **la batterie** in der Musik ist das Schlagzeug.",
+      "Manche deutschen Wörter klingen französisch, aber im Französischen sagt man es anders: der Friseur heisst **le coiffeur**, das Parterre **le rez-de-chaussée**.",
+      "Lerne sie am besten vom Deutschen her: Wie sage ich «Gymnasium»? In Frankreich **le lycée**. In der Westschweiz sagt man auch **le gymnase**. In Frankreich ist un gymnase eine Turnhalle.",
+      "Auch **Verben** können täuschen: **Jemandem folgen** heisst suivre **quelqu’un**, **sich bedanken bei** heisst remercier **quelqu’un**."
+     ],
+     "intro": {
+      "hook": "Wer im Café «une dose de cola» bestellt, erntet fragende Blicke.",
+      "why": "",
+      "goals": [
+       "Du erkennst Wörter, die deutsch klingen, aber etwas anderes bedeuten."
+      ]
+     },
+     "keyPoints": [
+      "Ähnliche Form, andere Bedeutung",
+      "Im Text: Passt die deutsche Bedeutung in den Satz? Wenn nicht, denk an einen falschen Freund.",
+      "Vom Deutschen zum Französischen lernen"
+     ],
+     "examples": [
+      {
+       "concept": "Ein Satz mit Falle",
+       "example": "C’est un homme brave. (Er ist mutig, nicht brav. Brav heisst sage. Vor dem Nomen ist es anders: un brave homme, ein anständiger Mann.)"
+      }
+     ],
+     "story": {
+      "title": "Falsche Freunde",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Nomen mit Falle",
+        "narration": [
+         "Klavier: le **piano**. Weste: le **gilet**. Rakete: la **fusée**. Regisseur: le **metteur en scène**. Koffer: la **valise**. Konkurs: la **faillite**. Blatt: la **feuille** (une blatte ist eine Schabe)."
+        ],
+        "challenge": {
+         "prompt": "Was ist «une raquette»?",
+         "options": [
+          "eine Rakete",
+          "ein Schläger",
+          "eine Rechnung"
+         ],
+         "answer": 1,
+         "explain": "Une raquette de tennis ist ein Tennisschläger. Die Rakete heisst la fusée."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was heisst «Elle a acheté une veste»?",
+          "options": [
+           "Sie hat eine Jacke gekauft.",
+           "Sie hat eine Weste gekauft.",
+           "Sie hat ein Fest besucht."
+          ],
+          "answer": 0,
+          "explain": "Die Weste heisst le gilet."
+         },
+         {
+          "type": "gap",
+          "prompt": "Meine Koffer sind schwer: Mes ___ sont lourdes.",
+          "answers": [
+           "valises"
+          ],
+          "hint": "Nicht coffres",
+          "explain": "Der Koffer heisst la valise. Le coffre ist der Kofferraum oder die Truhe.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Adjektive und andere Fallen",
+        "narration": [
+         "**Désintéressé** heisst uneigennützig, nicht desinteressiert. **Étrange** heisst seltsam. **Une caméra** ist eine Filmkamera, der Fotoapparat heisst un **appareil photo**."
+        ],
+        "challenge": {
+         "prompt": "Was heisst «un problème actuel»?",
+         "options": [
+          "ein tatsächliches Problem",
+          "ein kleines Problem",
+          "ein heutiges Problem"
+         ],
+         "answer": 2,
+         "explain": "Actuel heisst gegenwärtig."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Jemand sagt: «Les ouvriers organisent une manifestation.» Was tun die Arbeiter?",
+          "options": [
+           "Sie führen eine Maschine vor.",
+           "Sie demonstrieren.",
+           "Sie schreiben ein Manifest."
+          ],
+          "answer": 1,
+          "explain": "Une manifestation ist eine Demonstration."
+         },
+         {
+          "type": "gap",
+          "prompt": "Du wartest beim Zahnarzt und brauchst eine Tablette gegen Schmerzen: un ___",
+          "answers": [
+           "comprimé",
+           "cachet",
+           "médicament",
+           "antidouleur",
+           "calmant",
+           "analgésique"
+          ],
+          "hint": "Nicht une tablette",
+          "explain": "Tablette heisst un comprimé. Une tablette ist ein kleines Regalbrett, eine Tafel Schokolade oder ein Tablet.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "actuel, actuellement",
+       "definition": "gegenwärtig, zurzeit"
+      },
+      {
+       "term": "un appartement",
+       "definition": "eine Wohnung"
+      },
+      {
+       "term": "un clavier",
+       "definition": "eine Tastatur"
+      },
+      {
+       "term": "une veste",
+       "definition": "eine Jacke"
+      },
+      {
+       "term": "le milieu",
+       "definition": "die Mitte; auch: die Umgebung"
+      },
+      {
+       "term": "une démonstration",
+       "definition": "eine Vorführung (eine Demo: une manifestation)"
+      },
+      {
+       "term": "curieux",
+       "definition": "neugierig"
+      },
+      {
+       "term": "un concours",
+       "definition": "ein Wettbewerb, eine Aufnahmeprüfung"
+      },
+      {
+       "term": "une serviette",
+       "definition": "ein Handtuch, eine Aktentasche, eine Serviette"
+      },
+      {
+       "term": "un régisseur",
+       "definition": "ein Verwalter (ein Regisseur: un metteur en scène)"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Un gymnase» ist in Frankreich eine Turnhalle.",
+       "isTrue": true,
+       "explain": "In der Westschweiz ist es auch eine Schule."
+      },
+      {
+       "statement": "«Le coiffeur» ist das französische Wort für Friseur.",
+       "isTrue": true,
+       "explain": "«Friseur» klingt französisch, man sagt es dort aber nicht."
+      },
+      {
+       "statement": "«Un clavier» ist ein Klavier.",
+       "isTrue": false,
+       "explain": "Un clavier ist eine Tastatur, das Klavier heisst le piano."
+      },
+      {
+       "statement": "«Un enfant brave» ist ein braves Kind.",
+       "isTrue": false,
+       "explain": "Brave heisst mutig. Brav heisst sage."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist «une blatte»?",
+       "options": [
+        "eine Schabe",
+        "ein Blatt Papier",
+        "eine Platte"
+       ],
+       "answer": 0,
+       "explain": "Ein Blatt heisst une feuille."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Mon ___ a trois chambres et une cuisine. (Wohnung, beginnt mit a)",
+       "answer": "appartement",
+       "hint": "Ein falscher Freund",
+       "exact": true
+      },
+      {
+       "sentence": "J’habite au rez-de-___. (Parterre)",
+       "answer": "chaussée",
+       "hint": "Nicht au parterre",
+       "exact": true
+      },
+      {
+       "sentence": "Il joue du ___. (Klavier)",
+       "answer": "piano",
+       "hint": "Nicht clavier",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Was heisst «Elle a réussi le concours»?",
+       "options": [
+        "Sie hat den Konkurs überlebt.",
+        "Sie hat den Kurs bezahlt.",
+        "Sie hat die Aufnahmeprüfung bestanden."
+       ],
+       "answer": 2,
+       "explain": "Un concours ist ein Wettbewerb oder eine Aufnahmeprüfung."
+      },
+      {
+       "question": "Wie heisst «Regisseur» auf Französisch?",
+       "options": [
+        "le régisseur",
+        "le dirigeant",
+        "le metteur en scène"
+       ],
+       "answer": 2,
+       "explain": "Un régisseur ist ein Verwalter, un dirigeant ein Leiter."
+      },
+      {
+       "question": "Was heisst «un geste désintéressé»?",
+       "options": [
+        "eine gelangweilte Geste",
+        "eine uneigennützige Geste",
+        "eine unwichtige Geste"
+       ],
+       "answer": 1,
+       "explain": "Désintéressé heisst uneigennützig, also ohne Gedanken an den eigenen Vorteil."
+      },
+      {
+       "question": "Was heisst «J’ai deux cours au milieu de la journée»?",
+       "options": [
+        "Ich habe zwei Kurse über das Milieu.",
+        "Ich habe zwei Kurse in der Umgebung.",
+        "Ich habe zwei Lektionen mitten am Tag."
+       ],
+       "answer": 2,
+       "explain": "Le milieu heisst die Mitte."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}
