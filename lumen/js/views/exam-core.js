@@ -38,7 +38,8 @@ function questionsFrom(lb, lang, { exam = Infinity, quiz = 0, facts = 0, cloze =
 }
 
 const mixed = (qs) => shuffle(qs).map((q) => (q.fixed ? q : { ...q, ...shuffleOptions(q.options, q.answer) }));
-export const blockQuestions = (lb, lang) => mixed(questionsFrom(lb, lang, { exam: 10, quiz: 2, facts: 2, cloze: 2, gen: 4 }));
+// A block with nothing but number tasks gets more of those.
+export const blockQuestions = (lb, lang) => mixed(questionsFrom(lb, lang, { exam: 10, quiz: 2, facts: 2, cloze: 2, gen: lb.exam?.length ? 4 : 10 }));
 export function topicQuestions(blocks, lang) {
   const per = Math.max(2, Math.ceil(30 / Math.max(1, blocks.length)));
   return mixed(blocks.flatMap((b) => questionsFrom(b, lang, { exam: per - 1, facts: 1, gen: 1 }))).slice(0, 40);

@@ -36,6 +36,7 @@ const profile = (name) => () => import('./views/profile.js').then((m) => {
 /* ---------------- screens ---------------- */
 const formulas = () => mathReady(); // KaTeX
 const views = {
+  book: () => import('./views/book.js').then((m) => m.default),
   add: () => Promise.all([import('./views/add.js'), import('./sources/index.js')]).then(([m]) => m.default),
   block: () => import('./views/block.js').then((m) => m.default),
   exam: () => import('./views/exam.js').then((m) => m.default),
@@ -94,6 +95,7 @@ route('/lb/:id', lazy(views.block, withMath));
 route('/story/:id', lazy(views.story, withMath), { immersive: true });
 route('/play/:id/:game', lazy(views.play, withMath), { immersive: true });
 route('/exam/:kind/:id', lazy(views.exam, withMath), { immersive: true });
+route('/book/:lz', lazy(views.book, withMath));
 route('/add', lazy(views.add));
 route('/settings', lazy(views.settings));
 route('/sync', lazy(views.sync));
@@ -155,7 +157,7 @@ onSyncedData(async () => {
   syncReady(); // switches may have changed on another device
   const gone = await purgeClaudeWritten().catch(() => 0);
   if (gone && !isBusy()) return render();
-  const setup = location.hash.startsWith('#/matura/setup') || /^#\/add/.test(location.hash); // forms, also between two fields
+  const setup = location.hash.startsWith('#/matura/setup') || /^#\/(add|book)/.test(location.hash); // forms, also between two fields
   if (setup || !refresh()) toast('Synced new data from another device');
 });
 // Ask the browser not to evict our offline data.

@@ -31,6 +31,7 @@ Plain JavaScript modules, no framework, no build step, no outside servers for co
 |---|---|
 | `core/` | storage, progress, returning questions, backup, updates |
 | `matura/` | daily plan, Mega Story, ready-made lessons, journeys |
+| `book/` | blocks from a book page and the learner's own notes, made by fixed rules (for books Lumen may not read, such as Klett) |
 | `games/` | minigames; `maths/` and `hands/` hold the bigger exercises |
 | `math/` | reading and checking typed answers, exercise templates |
 | `views/` | the screens |
@@ -38,6 +39,7 @@ Plain JavaScript modules, no framework, no build step, no outside servers for co
 | `data/` | subjects, `lernziele/` (exam goals), `found/` (lessons), `course/` (order), `exercises/`, `figures/` |
 
 Easy to break:
+- A block with `madeBy` holds the learner's notes on a book whose publisher forbids AI. Nothing from it may be sent to Claude: every new Claude feature has to leave these blocks out. Never open or read Klett books either.
 - Block ids are fixed (`rm-<subject>-<lernziel>-1`, `-2` and so on). Progress hangs on them.
 - If a lesson's scenes are cut differently, `matura/recut.js` has to find the learner's place again.
 - Some files are generated, such as `data/found-index.json` and `games/list.js`. Run the tool that writes them; do not edit them by hand.

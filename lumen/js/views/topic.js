@@ -64,6 +64,8 @@ export default async function topicView(root, { id }) {
   const button = on ? stepButton(on) : after ? stepButton({ label: 'Next block', title: after.title, href: `#/lb/${after.id}` }) : null;
   if (button) { button.classList.add('topic-next'); root.append(button); }
 
+  if (topic.book) root.append(h('a', { class: 'btn block topic-edit', href: `#/book/${topic.book.lz}` }, 'Change page or notes'));
+
   // Where these blocks come from: the learner's books, or web sources found with Claude. Say so plainly.
   if (topic.found) {
     root.append(h('div', { class: 'card small mt3' },

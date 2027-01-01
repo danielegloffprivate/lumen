@@ -1414,3 +1414,10 @@ dialog.lightbox:not([open]) { display: none; }
 .gap-2 { gap: var(--s2); }
 /* core/speech.js */
 .speak-btn { min-height: 52px; }
+
+/* ---------- a block from a book page and your own notes (views/book.js) ---------- */
+.book-form > section { margin-top: var(--s5); }
+.book-term { display: grid; gap: var(--s2); padding: var(--s3); }
+.book-term textarea.input { min-height: 100px; field-sizing: content; }
+.topic-edit { margin-top: var(--s3); }
+.book-term .btn { justify-self: end; }

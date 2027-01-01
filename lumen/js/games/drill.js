@@ -260,7 +260,7 @@ export default {
       return h('div', { class: 'stack' },
         same ? h('button', { class: 'btn primary block', onclick: () => { lastId = type.id; show({ ex: make(same), isHard: type.isHard }); } },
           'Same type, new numbers') : next('btn primary block'),
-        h('div', { class: 'btn-row' }, same ? next('btn') : null, h('button', { class: 'btn', onclick: harder }, 'Exam level')),
+        h('div', { class: 'btn-row' }, same ? next('btn') : null, lb.madeBy && !exam.length ? null : h('button', { class: 'btn', onclick: harder }, 'Exam level')),
         secure && !enough ? h('button', { class: 'btn ghost block', onclick: end }, 'Finish, the trainer is done') : null);
     }
 

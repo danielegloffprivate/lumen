@@ -73,7 +73,7 @@ const [games, exercises] = await page.evaluate(() => Promise.all(['games/list.js
 const blockFor = (g) => (g.blocks ? `rm-${g.blocks.split(' ')[0]}` : g.hands
   ? `rm-${Object.keys(exercises).find((k) => /^(chemie|geschichte)/.test(k) && exercises[k].split(' ').includes(g.id)) || ''}` : block('mathematik'));
 
-const paths = ['/', '/matura', '/plan', '/matura/mega', '/matura/setup', '/profile', '/settings', '/sync', '/knowledge', '/add', '/stats',
+const paths = ['/', '/matura', '/plan', '/matura/mega', '/matura/setup', '/profile', '/settings', '/sync', '/knowledge', '/add', '/book/mathematik-02', '/book/biologie-09', '/stats',
   ...ready.map((slot) => `/subject/${slot}`), `/oral/${ready[2]}`, '/topic/rm-physik-physik-01', `/exam/topic/rm-physik-physik-01`,
   ...['physik', 'mathematik'].flatMap((o) => [`/lb/${block(o)}`, `/story/${block(o)}`, `/exam/lb/${block(o)}`]),
   ...games.map((g) => [g, blockFor(g)]).filter(([, id]) => id !== 'rm-').map(([g, id]) => `/play/${id}/${g.id}`), '/mega', '/nothing-here'];

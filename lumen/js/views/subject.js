@@ -22,6 +22,7 @@ import { subjectWork, fmtMin } from '../matura/plan.js';
 import { getMega } from '../matura/mega.js';
 import { mark, subjectKey } from './subject-mark.js';
 import { OFFICIAL } from '../data/matura.js';
+import { BOOKS, bookLernziele, bookTopicId } from '../book/books.js';
 import { go, query, render } from '../core/router.js';
 
 // Lessons that Claude makes from web sources, for Lernziele without a pack. Off: only the learner's own books and
@@ -98,7 +99,8 @@ async function topicsTab(body, ctx) {
         h('a', { class: 'btn block', href: addHref }, 'Add my own material'),
       ] : [
         h('p', null, 'There are no blocks from your books for this subject yet. You can add a chapter, a script or an article yourself, and Lumen makes blocks from it that follow the official Lernziele.'),
-        h('a', { class: 'btn primary block', href: addHref }, 'Add my own material'),
+        bookLernziele(subject.optionId).map((id) => h('a', { class: 'btn primary block two-line', href: `#/book/${id}` }, h('b', null, 'Make it from my book'), de(BOOKS[id].title))),
+        h('a', { class: `btn block ${bookLernziele(subject.optionId).length ? '' : 'primary'}`, href: addHref }, 'Add my own material'),
       ],
       h('a', { class: 'btn ghost block', href: `#/subject/${subject.slot}?tab=lernziele` }, `See the ${st.total} Lernziele`)));
     return;
@@ -208,7 +210,7 @@ async function lernzieleTab(body, ctx) {
     if (el.open) fill();
     body.append(el);
   }
-  if (st.topics.some((t) => !isFound(t))) body.append(coverageCheck(ctx, settings));
+  if (st.topics.some((t) => !isFound(t) && !t.book)) body.append(coverageCheck(ctx, settings));
   body.append(h('p', { class: 'small muted subject-more' }, `Lernziele summarised from the ${st.syllabus.source}. `,
     h('a', { href: OFFICIAL.richtlinien, target: '_blank', rel: 'noopener' }, 'Official document'), '.'));
 
@@ -230,9 +232,13 @@ async function lernzieleTab(body, ctx) {
       head.setAttribute('aria-expanded', String(!details.hidden));
     } }, h('span', { class: lz.mastered ? 'is-good' : s.cls, role: 'img', 'aria-label': state }, icon(lz.mastered ? 'award' : s.icon, 18)),
     h('span', { class: 'grow' }, de(lz.text), lz.ext ? de(' erweitert', 'span', 'chip') : null));
-    return h('div', { class: 'card lz' }, h('div', { class: 'row lz-top' }, head, lzSwitch(c, lz)), lzWorkLine(c, lz), details);
+    return h('div', { class: 'card lz' }, h('div', { class: 'row lz-top' }, head, lzSwitch(c, lz)), lzWorkLine(c, lz), bookLink(c, lz), details);
   }
 }
+
+/** For a Lernziel that can be made from a page of your book (js/book). */
+const bookLink = ({ st }, { id }) => (BOOKS[id] ? h('a', { class: 'btn block', href: `#/book/${id}` }, icon('knowledge', 18),
+  st.topics.some((t) => t.id === bookTopicId(id)) ? 'Change page or notes' : 'Make it from my book') : null);
 
 /** Claude compares your own blocks with every Lernziel. Only useful with own material, so it stands at the end. */
 function coverageCheck({ subject, st }, settings) {
@@ -244,7 +250,7 @@ function coverageCheck({ subject, st }, settings) {
     btn.disabled = true;
     btn.replaceChildren(h('span', { class: 'spinner' }), ' Checking…');
     try {
-      const results = await checkCoverage(subject.name, st.syllabus.lernziele, st.blocks);
+      const results = await checkCoverage(subject.name, st.syllabus.lernziele, st.blocks.filter((b) => !b.madeBy));
       const map = Object.fromEntries(results.map((r) => [r.id, { status: r.status, blocks: r.blocks, note: r.note }]));
       await setCoverage(subject.slot, { ...st.coverage, checkedAt: Date.now(), results: map });
       toast('Check finished', 'good');

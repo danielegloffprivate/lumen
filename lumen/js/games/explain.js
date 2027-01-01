@@ -32,7 +32,7 @@ export default {
       : sample(lb.keyPoints, ROUND).map((k) => ({ concept: k, reference: k, key: null })));
     const store = `explain:${lb.id}`;
     let state = { prompts: draw(), i: 0, score: 0, text: '' };
-    let mic = null, gone = false, lang = 'de', online = false;
+    let mic = null, gone = false, lang = 'de', online = false; // online: Claude may read along (never on notes from a book)
     const saver = autosave(store, () => state);
     const top = h('div', { class: 'exam-line' });
     const stage = h('div');
@@ -112,7 +112,7 @@ export default {
 
     Promise.all([getTopic(lb.topicId), canAsk(), loadDraft(store, { sameDay: true }).catch(() => null)]).then(([topic, ask, draft]) => {
       if (gone) return;
-      lang = langOf(topic); online = ask;
+      lang = langOf(topic); online = ask && !lb.madeBy;
       if (draft?.prompts?.length) state = draft;
       show();
       saver.now(); // a reload asks the same question again

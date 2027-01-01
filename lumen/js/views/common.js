@@ -71,11 +71,17 @@ export function sourceLine(lb) {
   return pages.length ? h('p', { class: 'small muted source-line', lang: 'de' }, pages.join(' · ')) : null;
 }
 
+const MADE = {
+  notes: 'Questions: made by fixed rules from your own notes',
+  patterns: 'Number tasks: patterns written by Claude, numbers and results worked out by Lumen',
+};
 /** Below a lesson, its exercises and its exam: where it comes from, and a way to say that something is wrong. */
 export function lessonFoot(lb, stage) {
   const from = sourceLine(lb);
   return h('div', { class: 'lesson-foot' }, from,
-    from && h('p', { class: 'small muted source-line' }, 'Tasks and answers: written by Claude, checked against the book'), h('button', { class: 'btn ghost small', onclick: async () => {
+    from && h('p', { class: 'small muted source-line' }, MADE[lb.madeBy] || 'Tasks and answers: written by Claude, checked against the book'),
+    lb.madeBy && h('a', { class: 'btn ghost small', href: `#/book/${lb.lernziele[0]}` }, 'Change page or notes'),
+    !(lb.madeBy && lb.terms.length) && h('button', { class: 'btn ghost small', onclick: async () => {
     try {
       const undo = await flagPlace(lb, stage.innerText);
       toast('Noted. You find all notes in Settings, under Learning.', '', { label: 'Undo', onclick: undo });

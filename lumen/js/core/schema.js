@@ -240,6 +240,7 @@ export function normalizeBlock(raw, extra = {}, { sourceCount = 1 } = {}) {
     math: normMath(r.math),
     figures,
     effort,
+    ...(r.madeBy === 'notes' || r.madeBy === 'patterns' ? { madeBy: r.madeBy } : {}), // from a book and your own notes (js/book): Claude never sees it
   };
   if (figureRequests.length) lb._figureRequests = figureRequests; // consumed by the generator, never stored
   return { ...lb, ...extra, id: lb.id };

@@ -41,7 +41,7 @@ export const KV_KINDS = {
   'flag:': { sync: true, backup: true },        // "Something is wrong here" (core/flags.js)
   'draft:': { park: true, move: true },         // half-finished exams, stories and rounds (core/drafts.js)
   'parked:': { move: true },                    // those of a saved journey, until it is loaded again
-  'draft:add': {}, 'draft:add:': {}, 'draft:add-files:': {}, 'draft:chat:': {}, 'draft:matura-setup': {}, // half-filled forms
+  'draft:add': {}, 'draft:add:': {}, 'draft:add-files:': {}, 'draft:chat:': {}, 'draft:matura-setup': {}, 'draft:book:': {}, // half-filled forms
   speed: { reset: true, move: true }, dayGoal: { reset: true, move: true }, // worked out again from the progress; gone when that is cleared
   settings: {}, syncConfig: {}, syncState: {}, usage: {}, backupState: {}, // this device only
 };

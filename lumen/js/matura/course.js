@@ -160,7 +160,8 @@ export function chartStale(entries, courses) {
     const { apiKey } = await getSettings();
     if (!apiKey || !navigator.onLine) return 0;
     let n = 0;
-    for (const e of entries) {
+    for (const all of entries) {
+      const e = { ...all, blocks: all.blocks.filter((b) => !b.madeBy) }; // notes on a book stay away from Claude
       if (!courseStale(courses[e.subject.slot], e.blocks)) continue;
       try { await buildCourse(e); n++; } catch (err) { if (err?.name !== 'AbortError') notice(`Couldn’t plan the order of ${e.subject.name} (${err?.message || 'error'}) — Lumen tries again next time.`); }
     }
