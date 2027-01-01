@@ -1,0 +1,161 @@
+# DNA: Bau und Replikation | 🧬
+SUM Woraus die DNA besteht, warum sie eine Doppelhelix bildet und wie die Zelle sie fehlerarm kopiert.
+SRC Serlo – DNA - Was ist das? | https://de.serlo.org/biologie/70762/dna-was-ist-das
+SRC Serlo – Replikation - DNA kopieren | https://de.serlo.org/biologie/70822/replikation-dna-kopieren
+LIC CC BY-SA 4.0
+
+== Bau der DNA
+FROM 1
+HOOK Vier Buchstaben reichen, um den Bauplan eines Bakteriums, einer Tanne und deiner selbst zu schreiben.
+GOAL Du beschreibst Bestandteile und Struktur der DNA.
+T **DNA** (Desoxyribonukleinsäure) speichert die Erbinformation. Sie ist eine lange Kette aus Bausteinen, den **Nukleotiden**. Jedes Nukleotid hat drei Teile: eine **Phosphatgruppe**, den Zucker **Desoxyribose** und eine **Base**.
+T Es gibt vier Basen: **Adenin (A), Thymin (T), Guanin (G), Cytosin (C)**. Ihre Reihenfolge, die **Basensequenz**, ist die Information.
+T Zwei Ketten liegen einander gegenüber wie die Holme einer Leiter. Die Sprossen sind Basenpaare: **A mit T** und **G mit C**. Wasserstoffbrücken halten sie zusammen. Die Leiter ist verdreht: Das ist die **Doppelhelix**.
+T Das Modell stammt von James Watson und Francis Crick (1953). Grundlage waren auch Röntgenbilder von Rosalind Franklin und Maurice Wilkins.
+K Nukleotid = Phosphat + Desoxyribose + Base.
+K A–T mit zwei, G–C mit drei Wasserstoffbrücken.
+K Die Stränge sind komplementär und antiparallel.
+E Ergänzen :: Gegenüber von 5'-ATGC-3' liegt 3'-TACG-5'.
+D Nukleotid :: Baustein der DNA aus Phosphat, Zucker und Base
+D komplementär :: zueinander passend: A zu T, G zu C
+D antiparallel :: Die beiden Stränge laufen in entgegengesetzter Richtung
+D Doppelhelix :: zwei umeinander gewundene Stränge
+S Bausteine und Paare
+N Das **Rückgrat** jedes Strangs besteht abwechselnd aus Zucker und Phosphat. Es ist überall gleich. Nur die Basen wechseln.
+N A und G sind **Purine** mit zwei Ringen, C und T **Pyrimidine** mit einem Ring. Immer paart sich ein grosses mit einem kleinen. Darum ist die Leiter überall gleich breit.
+Q Welche Base liegt in der DNA gegenüber von Guanin?
++ Cytosin
+- Adenin
+- Thymin
+! G paart mit C, A mit T.
+G Gegenüber von ATTG liegt in der DNA die Folge ___. :: TAAC :: Ergänze Buchstabe für Buchstabe. ! A–T, T–A, T–A, G–C.
+P# In einer DNA sind 30 Prozent der Basen Adenin. Wie viel Prozent sind Thymin? :: 30 ! Zu jedem A gehört ein T.
+P# In einer DNA sind 30 Prozent der Basen Adenin. Wie viel Prozent sind Guanin? :: 20 ! A und T zusammen 60 Prozent, bleiben 40 Prozent für G und C, je 20.
+S Zwei Stränge, zwei Richtungen
+N Jeder Strang hat zwei verschiedene Enden. Sie heissen **5'-Ende** (fünf Strich) und **3'-Ende** (drei Strich). Die beiden Stränge liegen **antiparallel**: Wo der eine sein 5'-Ende hat, hat der andere sein 3'-Ende.
+N Eine ganze Windung umfasst rund 10 Basenpaare und ist etwa 3,4 nm lang. Zwischen den Strängen liegen eine breite und eine schmale Furche, in denen Proteine die DNA erkennen.
+Q Was bedeutet antiparallel?
++ Die Stränge laufen in Gegenrichtung
+- Die Stränge tragen gleiche Basen
+- Die Stränge kreuzen sich in der Mitte
+! Ein Strang läuft von 5' nach 3', der andere von 3' nach 5'.
+P# Ein DNA-Stück hat 50 Basenpaare. Eine Windung umfasst 10 Basenpaare. Wie viele Windungen sind es? :: 5 ! $50:10=5$.
+P DNA mit vielen G–C-Paaren lässt sich schwerer trennen als DNA mit vielen A–T-Paaren. Warum?
++ G–C hat drei Wasserstoffbrücken statt zwei
+- G–C hat kein Phosphat im Rückgrat
+- G und C sind beide besonders gross
+! Mehr Brücken pro Paar halten die Stränge fester zusammen.
+W Die Information der DNA liegt in der Reihenfolge der Basen. :: Zucker und Phosphat sind immer gleich.
+W Kennst du einen Strang, kennst du auch den anderen. :: Die Basen sind komplementär.
+F Ein Nukleotid besteht nur aus einer Base. :: Dazu gehören auch Zucker und Phosphat.
+F Basen sind durch Phosphat miteinander gepaart. :: Die Paare halten durch Wasserstoffbrücken. Phosphat gehört zum Rückgrat.
+C Der Zucker der DNA heisst ___. :: Desoxyribose :: Er steckt im D von DNA.
+Z Was bildet die Sprossen der DNA-Leiter?
++ Basenpaare
+- Zucker und Phosphat
+- Aminosäuren
+! Zucker und Phosphat bilden die Holme.
+X Welche Aussage über Basenpaare stimmt?
++ Immer ein Purin mit einem Pyrimidin
+- Immer zwei Purine miteinander
+- Immer zwei gleiche Basen miteinander
+! A und G sind Purine, T und C Pyrimidine.
+X Ein DNA-Doppelstrang hat 15 Prozent Cytosin. Wie viel Adenin enthält er?
++ 35 Prozent
+- 15 Prozent
+- 70 Prozent
+! C und G zusammen 30 Prozent, bleiben 70 für A und T, je 35.
+X Welcher Strang passt zu 5'-GATC-3'?
++ 3'-CTAG-5'
+- 3'-GATC-5'
+- 5'-CTAG-3'
+! G–C, A–T, T–A, C–G, und die Richtung ist umgekehrt.
+X Wodurch unterscheidet sich die DNA zweier Lebewesen vor allem?
++ Durch die Basensequenz
+- Durch den Zucker im Rückgrat
+- Durch die Art der Basenpaarung
+! Rückgrat und Paarungsregel sind bei allen gleich.
+FIG 1.0 intro
+FIG 1.1 0 :: Ein Nukleotid besteht immer aus drei Teilen. Nur die Base wechselt (schematisch). :: ? => Nukleotid
+FIG 1.3 0
+FIG 1.4 1 :: Weil sich die Stränge nicht genau gegenüberliegen, entstehen eine breite und eine schmale Furche. Eine Windung ist etwa 3,4 nm lang (schematisch). :: ? => 3,4 nm; unbekannter Länge => 3,4 nm Länge
+
+== Die Replikation
+FROM 2 1
+HOOK Vor jeder Mitose kopiert deine Zelle über sechs Milliarden Basenpaare in wenigen Stunden.
+GOAL Du beschreibst, wie die DNA verdoppelt wird, und erklärst das Wort semikonservativ.
+T Vor jeder Mitose und vor der Meiose (dort nur einmal) wird die DNA verdoppelt. Das heisst **Replikation**. So bekommt jede Tochterzelle die ganze Information.
+T Die beiden Stränge werden getrennt. Jeder dient als **Vorlage** für einen neuen Partner. Wegen der Basenpaarung entsteht zweimal derselbe Doppelstrang.
+T Jeder neue Doppelstrang besteht aus **einem alten und einem neuen Strang**. Darum heisst die Replikation **semikonservativ** («halb bewahrend»).
+T Die Arbeit machen Enzyme. Die **Helicase** trennt die Stränge, die **DNA-Polymerase** setzt passende Nukleotide an.
+K Ein Doppelstrang wird zu zwei gleichen.
+K Semikonservativ: je ein alter und ein neuer Strang.
+E Reissverschluss :: Die Helicase öffnet die DNA wie einen Reissverschluss. An jede Hälfte kommt eine neue passende Hälfte.
+D Replikation :: Verdopplung der DNA
+D semikonservativ :: Jeder neue Doppelstrang enthält einen alten und einen neuen Strang
+D DNA-Polymerase :: Enzym, das nach der Vorlage neue Nukleotide anhängt
+D Primer :: kurzes RNA-Stück, an dem die DNA-Polymerase starten kann
+S Ein alter und ein neuer Strang
+N Früher gab es auch andere Ideen: Der alte Doppelstrang bleibt ganz (**konservativ**), oder alte und neue Stücke sind in allen Strängen gemischt (**dispersiv**).
+N Meselson und Stahl prüften das 1958 mit Bakterien. Sie markierten die alte DNA mit schwerem Stickstoff. Nach einer Verdopplung im leichten Stickstoff war **alle DNA halbschwer**. Nach der zweiten war die Hälfte halbschwer, die Hälfte leicht. Das passt nur zum semikonservativen Modell.
+Q Woraus besteht ein Doppelstrang nach einer Replikation?
++ Aus einem alten und einem neuen Strang
+- Aus zwei ganz neuen Strängen
+- Aus zwei ganz alten Strängen
+! Jeder alte Strang dient als Vorlage und bleibt im neuen Doppelstrang.
+P# Ein DNA-Doppelstrang wird dreimal verdoppelt. Wie viele Doppelstränge gibt es dann? :: 8 ! $2 \cdot 2 \cdot 2=8$.
+P# Ein Doppelstrang wird dreimal verdoppelt. In wie vielen der 8 Doppelstränge steckt noch ein ursprünglicher Strang? :: 2 ! Die zwei ursprünglichen Stränge liegen in zwei verschiedenen Doppelsträngen.
+S Die Enzyme an der Gabel
+N Wo die Helicase die DNA öffnet, entsteht die **Replikationsgabel**. Die DNA-Polymerase kann nicht bei null beginnen. Zuerst setzt ein anderes Enzym einen kurzen **Primer** aus RNA.
+N Die Polymerase verlängert nur in Richtung **5'→3'**. Ein neuer Strang wächst darum **am Stück** mit der Gabel. Der andere entsteht in kurzen Stücken, den **Okazaki-Fragmenten**.
+N Am Schluss werden die Primer durch DNA ersetzt, und die **Ligase** verbindet die Stücke. Die Polymerase prüft ihre Arbeit und verbessert die meisten Fehler sofort.
+Q Warum wird einer der beiden neuen Stränge in Stücken gebaut?
++ Die Polymerase arbeitet nur 5'→3'
+- Für ihn fehlen passende Nukleotide
+- Die Helicase zerschneidet ihn ständig
+! Weil die Vorlagen antiparallel sind, läuft eine Richtung von der Gabel weg.
+P Welches Enzym verbindet die Okazaki-Fragmente?
++ Ligase
+- Helicase
+- Primase
+! Die Helicase trennt die Stränge, die Primase setzt die Primer.
+P Was würde ohne Primer geschehen?
++ Die DNA-Polymerase könnte nicht beginnen
+- Die beiden Stränge liessen sich nicht trennen
+- Die Basen würden sich mit sich selbst paaren
+! Sie kann nur an ein vorhandenes Ende anhängen.
+W Nach der Replikation sind beide Doppelstränge gleich. :: Abgesehen von sehr seltenen Fehlern.
+W Die Basenpaarung macht genaues Kopieren möglich. :: Zu jeder Base passt nur ein Partner.
+F Bei der Replikation entstehen ein alter und ein ganz neuer Doppelstrang. :: Das wäre konservativ. Richtig ist je ein alter und ein neuer Strang.
+F Die Helicase baut neue Nukleotide ein. :: Das macht die DNA-Polymerase. Die Helicase trennt die Stränge.
+C Die Stelle, an der sich der Doppelstrang öffnet, heisst Replikations___. :: gabel :: Sie sieht aus wie ein Y.
+O Ordne den Ablauf der Replikation :: Helicase trennt die Stränge :: Primer wird gesetzt :: DNA-Polymerase ergänzt Nukleotide :: Ligase verbindet die Stücke
+Z Wann findet die Replikation statt?
++ In der S-Phase
+- In der Metaphase
+- In der Telophase
+! Sie geschieht in der Interphase, vor der Mitose.
+X Was bedeutet semikonservativ?
++ Jeder neue Doppelstrang enthält genau einen alten Strang
+- Nur die Hälfte der DNA wird vor der Teilung kopiert
+- Die alte DNA bleibt als ganzer Doppelstrang erhalten
+! «Halb bewahrend»: Der zweite Strang wird jeweils neu gebaut.
+X Die Vorlage heisst 3'-TACG-5'. Welcher neue Strang entsteht?
++ 5'-ATGC-3'
+- 5'-TACG-3'
+- 3'-ATGC-5'
+! Komplementär und antiparallel.
+X Bakterien mit schwerer DNA verdoppeln ihre DNA einmal mit leichten Bausteinen. Was findet man?
++ Nur halbschwere DNA
+- Zwei Sorten: schwere und leichte DNA
+- Nur leichte DNA
+! Jeder Doppelstrang hat einen schweren alten und einen leichten neuen Strang.
+X Welche Aufgabe hat die DNA-Polymerase?
++ Sie hängt passende Nukleotide an
+- Sie trennt den Doppelstrang auf
+- Sie verbindet DNA mit Proteinen
+! Dabei richtet sie sich nach der Vorlage.
+FIG 2.0 0
+FIG 2.3 0 :: Der Versuch von Meselson und Stahl: Schwere DNA sinkt tiefer als leichte. Nach einer Generation liegt die DNA genau dazwischen.
+FIG 2.1 1
+FIG 2.2 1 :: Beide neuen Stränge wachsen nur 5'→3'. Oben geht das am Stück, unten in Stücken: den Okazaki-Fragmenten. :: in Stücken = ? => Okazaki-Fragmente

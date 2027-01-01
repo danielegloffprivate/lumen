@@ -1,0 +1,181 @@
+# Gentechnik mit Bakterien und Pflanzen | 🧪
+SUM Gene ausschneiden, vermehren, einbauen und auslesen: das Prinzip der Gentechnik mit je einem Beispiel aus Bakterien und Pflanzen.
+SRC Serlo – Gentechnische Veränderung von Bakterienzellen | https://de.serlo.org/biologie/86735/gentechnische-veraenderung-von-bakterienzellen
+SRC Serlo – Bedeutsame Methoden der Gentechnik | https://de.serlo.org/biologie/87020/bedeutsame-methoden-der-gentechnik
+SRC Serlo – Gentechnik - Die drei Formen | https://de.serlo.org/biologie/70839/gentechnik-die-drei-formen
+LIC CC BY-SA 4.0
+
+== Ein Gen in Bakterien einbauen: Insulin
+FROM 1 2 3
+HOOK Seit 1982 stammt Insulin für Menschen mit Diabetes aus Bakterien. Früher kam es von Schweinen und Rindern.
+GOAL Du schilderst die Schritte, mit denen ein Bakterium menschliches Insulin herstellt.
+T **Gentechnik** heisst: Man verändert das Erbgut gezielt oder überträgt Gene, auch zwischen verschiedenen Arten. Das geht, weil fast alle Lebewesen denselben **genetischen Code** benutzen.
+T Das Prinzip hat vier Schritte: das gewünschte Gen **gewinnen**, es in ein Transportmittel (**Vektor**) einbauen, den Vektor in die Zelle **bringen** und die veränderten Zellen **auslesen**.
+T Als Vektor für Bakterien dient oft ein **Plasmid**, ein kleiner DNA-Ring. Vermehrt sich das Bakterium, wird das Plasmid mitkopiert. So entstehen Milliarden Zellen, die das Protein herstellen.
+K Schneiden mit Restriktionsenzymen, verbinden mit Ligase.
+K Der Vektor bringt das Gen in die Zelle, das Resistenzgen zeigt den Erfolg.
+E Insulin :: Das menschliche Insulin-Gen kommt ins Darmbakterium Escherichia coli. Dieses stellt das Hormon in grossen Tanks her.
+D Plasmid :: kleiner, ringförmiger DNA-Abschnitt in Bakterien, der unabhängig kopiert wird
+D Vektor :: Transportmittel, das ein Gen in eine Zelle bringt
+D Restriktionsenzym :: Enzym, das DNA an einer bestimmten Basenfolge schneidet
+D Ligase :: Enzym, das DNA-Stücke fest verbindet
+D transgen :: trägt ein Gen einer anderen Art
+S Gen gewinnen und vermehren
+N Bakterien können keine Introns entfernen. Darum gewinnt man das Gen oft aus reifer **mRNA**: Das Enzym reverse Transkriptase schreibt sie in DNA zurück. Diese DNA ohne Introns heisst **cDNA**.
+N Mit der **PCR** (Polymerase-Kettenreaktion) vermehrt man ein DNA-Stück. Jede Runde hat drei Schritte: Bei 95 °C trennen sich die Stränge. Bei rund 55 °C binden die Primer. Bei 72 °C ergänzt eine hitzefeste Polymerase die Stränge. Mit jeder Runde verdoppelt sich die Menge.
+Q Warum nimmt man für Bakterien cDNA statt des menschlichen Gens aus dem Zellkern?
++ cDNA enthält keine Introns
+- cDNA enthält kein Thymin
+- cDNA braucht keine Ribosomen
+! Bakterien könnten die Introns nicht herausschneiden.
+P# Du startest eine PCR mit einem DNA-Doppelstrang. Wie viele hast du nach 5 Runden? :: 32 ! $2^5=32$.
+P Was geschieht in der PCR bei 95 °C?
++ Die DNA-Stränge trennen sich
+- Die Primer binden an die DNA
+- Die Polymerase ergänzt die Stränge
+! Hitze löst die Wasserstoffbrücken zwischen den Basen.
+S Schneiden und verbinden
+N Ein **Restriktionsenzym** schneidet das Plasmid an seiner Erkennungsstelle auf. Viele schneiden versetzt. So entstehen kurze einzelsträngige Enden, sogenannte **klebrige Enden**.
+N Das Gen wird mit demselben Enzym geschnitten und hat darum passende Enden. Die Basen paaren sich. Dann verknüpft die **Ligase** das Rückgrat fest.
+Q Warum schneidet man Gen und Plasmid mit demselben Restriktionsenzym?
++ Damit die Enden zusammenpassen
+- Damit beide Stücke gleich lang sind
+- Damit sich beide besser vermehren
+! Die überstehenden Basen sind dann komplementär.
+P Ein klebriges Ende heisst 5'-AATT-3'. Welches Ende kann sich anlagern?
++ 3'-TTAA-5'
+- 3'-AATT-5'
+- 3'-GGCC-5'
+! A paart mit T.
+G Das Enzym, das DNA-Stücke fest verbindet, heisst ___. :: Ligase | DNA-Ligase :: Auch bei der Replikation nötig. ! Sie verknüpft das Rückgrat aus Zucker und Phosphat.
+S Einschleusen und auslesen
+N Bakterien nehmen Plasmide nach einem kurzen **Hitzeschock** oder Stromstoss auf. Das heisst **Transformation**. Es gelingt nur bei wenigen Zellen.
+N Darum trägt das Plasmid auch ein Gen für **Antibiotikaresistenz**. Auf einem Nährboden mit diesem Antibiotikum wachsen nur Bakterien mit Plasmid. Diese vermehrt man und gewinnt das Insulin.
+N Wichtig: Resistenz zeigt nur, dass ein **Plasmid** da ist. Ob auch das Gen eingebaut ist, prüft man zusätzlich.
+Q Wozu dient das Antibiotikum im Nährboden?
++ Bakterien ohne Plasmid sterben
+- Bakterien mit Plasmid sterben
+- Bakterien bilden dadurch Insulin
+! Nur das Plasmid macht sie resistent.
+P Warum reicht es, wenige veränderte Bakterien zu finden?
++ Sie geben das Plasmid beim Teilen weiter
+- Sie stecken alle Menschen mit Insulin an
+- Sie leben länger als alle anderen Zellen
+! Aus einer Zelle entsteht rasch eine riesige Kolonie mit demselben Gen.
+W Ein Bakterium kann ein menschliches Protein herstellen. :: Der genetische Code ist fast universell.
+W Bei der PCR verdoppelt sich die DNA-Menge mit jeder Runde. :: Nach 10 Runden sind es $2^{10}=1024$ Kopien.
+F Restriktionsenzyme schneiden DNA an zufälligen Stellen. :: Jedes erkennt eine bestimmte Basenfolge.
+F Die Ligase schneidet Plasmide auf. :: Sie verbindet. Schneiden ist die Aufgabe der Restriktionsenzyme.
+C Ein Transportmittel für Gene heisst ___. :: Vektor :: Beispiel: ein Plasmid.
+O Ordne die Schritte zum Insulin :: Insulin-Gen gewinnen :: Plasmid mit Restriktionsenzym aufschneiden :: Gen mit Ligase einbauen :: Plasmid in Bakterien bringen :: Bakterien mit Plasmid auslesen
+Z Warum funktioniert ein menschliches Gen im Bakterium?
++ Der genetische Code ist derselbe
+- Bakterien haben einen Zellkern
+- Bakterien stammen vom Menschen ab
+! Dieselben Codons bedeuten dieselben Aminosäuren.
+X Was ist ein transgenes Bakterium?
++ Ein Bakterium mit einem Gen einer anderen Art
+- Ein Bakterium mit einer zufälligen Mutation
+- Ein Bakterium ohne eigene Erbinformation
+! «Trans» heisst hinüber: Das Gen wurde übertragen.
+X Wie viele Kopien eines Doppelstrangs hat man nach 10 Runden PCR im besten Fall?
++ 1024
+- 20
+- 100
+! $2^{10}=1024$.
+X In welcher Reihenfolge braucht man die Werkzeuge beim Einbau eines Gens?
++ Restriktionsenzym, dann Ligase
+- Ligase, dann Restriktionsenzym
+- Antibiotikum, dann Restriktionsenzym
+! Zuerst schneiden, dann verbinden, am Schluss auslesen.
+X Auf einem Nährboden mit Antibiotikum wachsen 12 Kolonien. Was weisst du sicher über sie?
++ Sie tragen ein Resistenzgen
+- Sie stellen alle Insulin her
+- Sie haben alle einen Zellkern
+! Ob das Insulin-Gen eingebaut ist, muss man noch prüfen.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+FIG 1.3 2
+
+== Gentechnik bei Pflanzen: Bt-Mais
+FROM 3 2
+HOOK Ein Mais, der sich selbst gegen Raupen wehrt: Das Gen dafür stammt aus einem Bodenbakterium.
+GOAL Du schilderst, wie eine Pflanze ein fremdes Gen erhält, und wägst Nutzen und Risiken am Beispiel Bt-Mais ab.
+T Gentechnik an Pflanzen heisst **grüne Gentechnik**, in der Industrie mit Mikroorganismen **weisse** und in der Medizin **rote**. Ziel bei Pflanzen sind zum Beispiel Schutz vor Schädlingen, mehr Ertrag oder bessere Nährstoffe.
+T Gewöhnliche Züchtung kreuzt ganze Pflanzen und ist auf Zufall angewiesen. Gentechnik bringt **einzelne, bekannte Gene** hinein, auch solche anderer Arten.
+T Beispiel **Bt-Mais**: Das Bakterium Bacillus thuringiensis (Bt) bildet ein Protein, das für bestimmte Insekten giftig ist. Mais mit diesem Gen stellt das Protein selbst her. Frisst eine Raupe des Maiszünslers davon, stirbt sie.
+K Gen aus Bakterium → Maiszelle → ganze Pflanze.
+K Nutzen und Risiken musst du für jeden Fall einzeln abwägen.
+E Weitere Beispiele :: Sojabohnen, die ein Unkrautmittel überstehen, und «Goldener Reis», der eine Vorstufe von Vitamin A bildet.
+D grüne Gentechnik :: Gentechnik bei Pflanzen
+D Bt-Protein :: Protein aus Bacillus thuringiensis, das den Darm bestimmter Insekten zerstört
+D Agrobacterium :: Bodenbakterium, das DNA in Pflanzenzellen einschleust
+D Resistenz :: Fähigkeit, ein Gift oder Medikament zu überstehen
+S Wie das Gen in die Pflanze kommt
+N Das Bodenbakterium **Agrobacterium** schleust von Natur aus ein Stück seiner DNA in Pflanzenzellen. Forschende ersetzen dieses Stück durch das gewünschte Gen. Eine andere Methode ist die **Genkanone**: Sie schiesst winzige Metallkügelchen mit DNA in die Zellen.
+N Aus einer einzelnen veränderten Zelle lässt man im Labor eine **ganze Pflanze** wachsen. Alle ihre Zellen tragen dann das neue Gen, und sie kann es an ihre Samen weitergeben.
+N Mit der **Genschere CRISPR/Cas9** kann man heute auch eigene Gene der Pflanze an einer gewählten Stelle verändern.
+Q Warum eignet sich Agrobacterium als Vektor für Pflanzen?
++ Es schleust von Natur aus DNA in Pflanzenzellen
+- Es frisst von Natur aus die Raupen des Zünslers
+- Es stellt von Natur aus das Bt-Protein her
+! Das Bt-Protein stammt von einem anderen Bakterium, Bacillus thuringiensis.
+P Warum lässt man aus einer einzelnen veränderten Zelle eine Pflanze wachsen?
++ So tragen alle Zellen das neue Gen
+- So braucht die Pflanze kein Licht
+- So verschwindet das neue Gen wieder
+! Alle Zellen entstehen durch Mitose aus dieser einen Zelle.
+S Nutzen und Risiken
+N **Dafür** spricht: weniger Frassschäden und oft weniger versprühte Insektengifte.
+N **Dagegen** spricht: Das Gift kann auch andere Insekten treffen. Pollen kann das Gen auf andere Maisfelder oder verwandte Pflanzen übertragen. Und Schädlinge können **resistent** werden: Wenige Raupen überleben dank einer zufälligen Mutation und vermehren sich.
+N Gegen Resistenz hilft, daneben gewöhnlichen Mais zu pflanzen. Dort überleben nicht resistente Raupen, die sich mit den resistenten paaren.
+Q Wie entstehen resistente Raupen auf Feldern mit Bt-Mais?
++ Zufällig resistente überleben und vermehren sich
+- Jede Raupe gewöhnt sich im Leben an das Gift
+- Raupen bauen das Bt-Gen in ihr Erbgut ein
+! Die Mutation ist zufällig, das Gift liest aus.
+P Welche Aussage nennt ein Risiko der grünen Gentechnik?
++ Das neue Gen kann mit Pollen auskreuzen
+- Der Mais verliert dadurch alle eigenen Gene
+- Der Mais kann dann keinen Zucker mehr bilden
+! Auskreuzen heisst: Das Gen gelangt in andere Felder oder in verwandte Pflanzen.
+P Was unterscheidet Gentechnik von gewöhnlicher Züchtung?
++ Man kann gezielt ein einzelnes Gen übertragen
+- Man verändert dabei die Erbanlagen gar nicht
+- Man kreuzt dabei zwei Sorten derselben Art
+! Auch Züchtung verändert Erbanlagen, aber viele Gene auf einmal.
+W Bt-Mais stellt das giftige Protein in seinen eigenen Zellen her. :: Das Gen dafür ist in sein Erbgut eingebaut.
+W Weisse Gentechnik arbeitet mit Mikroorganismen. :: Bakterien stellen so zum Beispiel Enzyme für Waschmittel her.
+F Das Gen im Bt-Mais stammt aus einer Raupe. :: Es stammt aus dem Bakterium Bacillus thuringiensis.
+F Nur gentechnisch veränderte Pflanzen enthalten Gene. :: Jede Pflanze hat Tausende von Genen.
+C Gentechnik bei Pflanzen heisst ___ Gentechnik. :: grüne :: Denk an die Farbe der Blätter.
+O Ordne die Schritte zum Bt-Mais :: Bt-Gen aus dem Bakterium gewinnen :: Gen in einen Vektor einbauen :: Gen in Maiszellen schleusen :: ganze Pflanzen aus veränderten Zellen ziehen
+Z Gegen wen schützt sich Bt-Mais?
++ Gegen Raupen bestimmter Insekten
+- Gegen alle Arten von Unkraut
+- Gegen Trockenheit und Frost
+! Das Bt-Protein wirkt im Darm bestimmter Insekten.
+X Welches Beispiel gehört zur grünen Gentechnik?
++ Mais mit einem Bt-Gen
+- Insulin aus Escherichia coli
+- Gentherapie bei einem Menschen
+! Grün heisst: an Pflanzen. Gentherapie ist rot, Insulin ist ein Medikament aus Bakterien.
+X Wie lässt sich die Ausbreitung resistenter Raupen verlangsamen?
++ Felder mit gewöhnlichem Mais daneben anlegen
+- Auf allen Feldern nur noch Bt-Mais anpflanzen
+- Das Bt-Gen in die Raupen selbst einbauen
+! Nicht resistente Raupen paaren sich dann mit den resistenten.
+X Was haben die Insulin-Bakterien und der Bt-Mais gemeinsam?
++ Beide tragen ein Gen einer anderen Art
+- Beide stellen ein Hormon des Menschen her
+- Beide sind durch gewöhnliche Züchtung entstanden
+! Beide sind transgen.
+X Warum kann eine Bt-Maispflanze das neue Gen an ihre Samen weitergeben?
++ Es ist in die DNA ihrer Zellen eingebaut
+- Es wird mit dem Regenwasser aufgenommen
+- Es entsteht in jeder Generation neu
+! Die Keimzellen gehen aus Zellen mit dem Gen hervor.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.2 1

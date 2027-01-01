@@ -1,0 +1,91 @@
+# Die Vererbung des Geschlechts | ⚥
+SUM Wie X- und Y-Chromosom weitergegeben werden und wie das Gen SRY die Entwicklung lenkt.
+SRC Serlo – Karyogramm - Chromosomen ordnen | https://de.serlo.org/biologie/70862/karyogramm-chromosomen-ordnen
+SRC Serlo – X-Gonosomal-rezessiver Erbgang | https://de.serlo.org/biologie/77353/x-gonosomal-rezessiver-erbgang
+SRC Serlo – Haploid und diploid | https://de.serlo.org/biologie/77988/haploid-und-diploid
+LIC CC BY-SA 4.0
+
+== X, Y und das Gen SRY
+FROM 1 2 3
+HOOK Ob ein Kind XX oder XY hat, entscheidet sich in dem Moment, in dem ein Spermium die Eizelle erreicht.
+GOAL Du erklärst mit einem Kreuzungsschema, wie das genetische Geschlecht vererbt wird.
+T Von den 46 Chromosomen des Menschen sind zwei die **Gonosomen** (Geschlechtschromosomen). Frauen haben in der Regel **XX**, Männer **XY**.
+T In der Meiose trennen sich die Gonosomen. Jede **Eizelle** bekommt ein X. Von den **Spermien** trägt die Hälfte ein X, die Hälfte ein Y.
+T Darum bestimmt das **Spermium** das genetische Geschlecht. Die Chance ist bei jedem Kind etwa 1 zu 1.
+T Auf dem Y-Chromosom liegt das Gen **SRY**. Es schaltet um die 6. bis 7. Woche die Entwicklung von Hoden ein. Bei Embryonen mit XX fehlt SRY, und es entwickeln sich in der Regel Eierstöcke.
+K Eizelle: immer X. Spermium: X oder Y.
+K Das Y mit dem Gen SRY führt zu Hoden.
+E Kreuzung :: $XX \times XY$ gibt zur Hälfte $XX$ und zur Hälfte $XY$.
+D Gonosomen :: Geschlechtschromosomen X und Y
+D SRY :: Gen auf dem Y-Chromosom, das die Entwicklung von Hoden auslöst
+D Testosteron :: Hormon, vor allem aus den Hoden, das die Bildung männlicher Merkmale steuert
+S Das Kreuzungsschema
+N Trage wie bei jeder Kreuzung die Keimzellen ein: Mutter X und X, Vater X und Y. Zwei von vier Feldern sind $XX$, zwei $XY$.
+N In Wirklichkeit werden etwas **mehr Knaben** geboren, rund 105 auf 100 Mädchen. Das Schema zeigt also eine gute Näherung.
+Q Welche Keimzelle bestimmt, ob ein Kind XX oder XY hat?
++ Das Spermium
+- Die Eizelle
+- Beide gleich stark
+! Die Eizelle bringt immer ein X mit.
+P# Ein Paar hat drei Töchter. Wie gross ist nach dem Kreuzungsschema die Wahrscheinlichkeit, dass das nächste Kind ein Knabe ist? (als Bruch) :: 1/2 ! Die früheren Kinder ändern nichts.
+P# Ein Paar plant zwei Kinder. Mit welcher Wahrscheinlichkeit sind nach dem Schema beide Mädchen? (als Bruch) :: 1/4 ! $\frac{1}{2}\cdot\frac{1}{2}=\frac{1}{4}$.
+S SRY: der Schalter
+N Bis etwa zur 6. Woche sind die Anlagen bei allen Embryonen gleich. Ist **SRY** aktiv, entstehen Hoden. Sie bilden **Testosteron**, und das führt zu männlichen Organen. Bei XX-Embryonen ohne SRY entstehen in der Regel Eierstöcke, Gebärmutter und Scheide.
+N Das Y ist klein und trägt wenige Gene, das X viele. Viele X-Gene braucht jeder Mensch. Darum gibt es keine lebensfähigen Embryonen **ohne X**.
+Q Was geschieht bei einem Embryo mit XY, dessen Gen SRY nicht arbeitet?
++ Es entwickeln sich keine Hoden
+- Es entwickeln sich zwei Paar Hoden
+- Das X übernimmt die Aufgabe von SRY
+! Ohne das Signal von SRY fehlt der Anstoss dazu. Gebärmutter und Scheide können sich dann bilden.
+P Ein Mensch mit dem Karyotyp 47,XXY hat Hoden. Warum?
++ Ein Y mit SRY ist vorhanden
+- Zwei X ergeben zusammen ein Y
+- Die Anzahl der X entscheidet
+! Entscheidend ist SRY, nicht die Zahl der X.
+S Genetik ist nicht alles
+N Chromosomen, Keimdrüsen, Hormone und Körperbau passen meist zusammen, aber nicht immer. Es gibt auch andere Kombinationen. Man nennt sie **Varianten der Geschlechtsentwicklung**.
+N Wie sich jemand als Frau, Mann oder anders **empfindet**, lässt sich aus dem Karyotyp nicht ablesen.
+Q Was zeigt ein Karyogramm über das Geschlecht?
++ Nur die vorhandenen Gonosomen
+- Die Menge der Sexualhormone
+- Das Empfinden der Person
+! Hormone misst man im Blut, das Empfinden kennt nur die Person selbst.
+P Manche Frauen haben den Karyotyp 46,XY, und ihr Gen SRY arbeitet nicht. Was zeigt das?
++ Für Hoden braucht es ein aktives SRY
+- Jeder Mensch mit einem Y hat Hoden
+- Die Anzahl Autosomen bestimmt das Geschlecht
+! Das Y allein genügt nicht. Die Zahl der Chromosomen ist hier die übliche.
+W Ein Sohn hat sein Y-Chromosom immer vom Vater. :: Die Mutter hat kein Y.
+W Eine Tochter hat von jedem Elternteil ein X. :: Vom Vater stammt sein einziges X.
+F Die Eizelle entscheidet, ob es ein Knabe wird. :: Sie trägt immer ein X. Entscheidend ist das Spermium.
+F Nach vier Knaben ist ein Mädchen wahrscheinlicher. :: Jede Befruchtung ist unabhängig von den früheren.
+C Das Schalter-Gen auf dem Y-Chromosom heisst ___. :: SRY :: Drei Buchstaben.
+O Ordne die Entwicklung zum Knaben :: Spermium mit Y befruchtet die Eizelle :: SRY wird aktiv :: Hoden entstehen :: Hoden bilden Testosteron
+Z Welche Gonosomen kann ein Spermium normalerweise tragen?
++ X oder Y
+- Immer X und Y
+- Immer nur Y
+! In der Meiose trennen sich X und Y.
+X Warum entstehen ungefähr gleich viele Mädchen und Knaben?
++ Die Hälfte der Spermien trägt ein Y
+- Die Hälfte der Eizellen trägt ein Y
+- Der Körper gleicht die Anzahl aus
+! In der Meiose gelangt das Y in die Hälfte der Spermien.
+X Von wem hat ein Mann sein X-Chromosom?
++ Von der Mutter
+- Vom Vater
+- Von beiden je zur Hälfte
+! Vom Vater hat er das Y.
+X Was würde geschehen, wenn das Gen SRY auf ein X übertragen wird und ein XX-Embryo es erhält?
++ Es könnten sich Hoden entwickeln
+- Das X würde sich in ein Y verwandeln
+- Der Embryo hätte ein Chromosom mehr
+! SRY allein schaltet die Entwicklung der Hoden ein. Solche Menschen gibt es.
+X Mit welcher Wahrscheinlichkeit sind nach dem Schema bei drei Kindern alle Knaben?
++ $\frac{1}{8}$
+- $\frac{1}{6}$
+- $\frac{1}{3}$
+! $\frac{1}{2}\cdot\frac{1}{2}\cdot\frac{1}{2}=\frac{1}{8}$.
+FIG 1.0 intro :: Viele Spermien, aber nur eines gelangt in die Eizelle. Trägt es ein X, entsteht XX, trägt es ein Y, entsteht XY. :: ? => X oder Y
+FIG 1.1 1
+FIG 1.2 1 :: Bis etwa zur 6. Woche sind die Anlagen gleich. Dann entscheidet, ob das Schalter-Gen SRY arbeitet. :: ? => Eierstöcke; zu einem Fragezeichen => zu Eierstöcken

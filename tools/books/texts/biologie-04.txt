@@ -1,0 +1,179 @@
+# Pflanzen- und Tierzelle und ihre Bestandteile | 🌿
+SUM Pflanzliche und tierische Zellen vergleichen und die Aufgaben der Zellbestandteile nennen.
+SRC Serlo – Pflanzliche Zelle | https://de.serlo.org/biologie/71639/pflanzliche-zelle
+SRC Serlo – Tierische Zelle | https://de.serlo.org/biologie/71631/tierische-zelle
+SRC Serlo – Der Golgi-Apparat | https://de.serlo.org/biologie/133567/der-golgi-apparat
+SRC Serlo – Das Endoplasmatische Retikulum | https://de.serlo.org/biologie/133613/das-endoplasmatische-retikulum
+SRC Serlo – Der Zellkern | https://de.serlo.org/biologie/77992/der-zellkern
+LIC CC BY-SA 4.0
+
+== Pflanzenzelle und Tierzelle vergleichen
+FROM 1 2
+HOOK Ein Blatt steht aufrecht ohne Knochen. Der Grund steckt in jeder einzelnen Zelle.
+GOAL Du nennst Gemeinsamkeiten und Unterschiede von Pflanzen- und Tierzelle.
+T Pflanzen- und Tierzellen sind Eucyten. Beide haben Zellmembran, Zellplasma, Zellkern, Mitochondrien, ER, Golgi-Apparat und Ribosomen.
+T Nur die Pflanzenzelle hat eine **Zellwand** aus Cellulose, **Chloroplasten** und meist eine grosse zentrale **Vakuole**.
+T Tierzellen haben dafür **Zentriolen**. Das sind kleine Röhrchen, die bei der Zellteilung helfen. In den Zellen der meisten höheren Pflanzen fehlen sie.
+K Nur Pflanze: Zellwand, Chloroplasten, grosse Vakuole.
+K Mitochondrien haben beide, auch die Pflanze.
+E Nicht jede Pflanzenzelle ist grün :: Zellen in der Wurzel haben keine Chloroplasten, denn dort gibt es kein Licht.
+D Zellwand :: feste Hülle aus Cellulose ausserhalb der Zellmembran
+D Chloroplast :: Organell der Photosynthese mit dem grünen Farbstoff Chlorophyll
+D Vakuole :: grosser, mit Flüssigkeit gefüllter Raum in der Pflanzenzelle
+D Tüpfel :: Lücke in der Zellwand, durch die Nachbarzellen verbunden sind
+S Was nur die Pflanzenzelle hat
+N Die **Zellwand** gibt Form und Halt. Zwischen zwei Zellen klebt die **Mittellamelle** die Wände zusammen.
+N Der **Chloroplast** stellt mit Licht aus $\mathrm{CO_2}$ und Wasser Zucker her. Das heisst Photosynthese. Sauerstoff wird dabei frei.
+N Die **Vakuole** speichert Wasser, Salze und Farbstoffe. Ist sie voll, drückt sie den Zellinhalt gegen die Wand. Die Zelle wird prall und die Pflanze steht aufrecht.
+Q Warum hängt eine Pflanze ohne Wasser schlaff herunter?
++ Die Vakuolen drücken nicht mehr gegen die Wände
+- Die Zellwände aus Cellulose lösen sich dann auf
+- Die Chloroplasten geben keinen Sauerstoff mehr ab
+! Die Zellwände bleiben, aber der Druck von innen fehlt.
+P Wo findet die Photosynthese statt?
++ Im Chloroplasten
+- Im Mitochondrium
+- In der Vakuole
+! Im Mitochondrium läuft die Zellatmung ab.
+G Der Gerüststoff der pflanzlichen Zellwand heisst ___. :: Cellulose | Zellulose :: Ein Vielfachzucker. ! Cellulose besteht aus langen Ketten von Glucose.
+S Was die Tierzelle anders macht
+N Ohne Wand braucht die Tierzelle eine Stütze im Inneren: das **Cytoskelett**, ein Netz aus Proteinfäden. Auch Pflanzenzellen haben eines, aber ihre Form bestimmt vor allem die Wand.
+N Auch die Verbindungen sind verschieden. Pflanzenzellen sind durch **Plasmodesmen** verbunden, feine Stränge aus Zellplasma in den Tüpfeln. Viele Tierzellen halten mit Haftpunkten zusammen, den **Desmosomen**.
+Q Was stützt eine Tierzelle von innen?
++ Das Cytoskelett
+- Die Zellwand
+- Die Mittellamelle
+! Zellwand und Mittellamelle gehören zur Pflanzenzelle.
+P Eine Zelle hat Mitochondrien, Chloroplasten und eine Zellwand. Was ist es?
++ Eine Pflanzenzelle
+- Eine Tierzelle
+- Eine Bakterienzelle
+! Chloroplasten hat die Tierzelle nicht. Bakterien haben gar keine Organellen mit Membran.
+W Pflanzenzellen haben Mitochondrien. :: Auch sie gewinnen Energie aus Zucker, besonders nachts und in der Wurzel.
+W Tierzellen haben keine Zellwand. :: Sie sind nur von der Zellmembran begrenzt.
+F Pflanzenzellen haben statt der Zellmembran eine Zellwand. :: Sie haben beides: innen die Membran, aussen die Wand.
+F Alle Pflanzenzellen enthalten Chloroplasten. :: Wurzelzellen zum Beispiel haben keine.
+C Pralle Pflanzenzellen verdanken ihren Druck der gefüllten ___. :: Vakuole :: Der grösste Raum in der Zelle.
+Z Welcher Bauteil kommt in Pflanzen- und in Tierzellen vor?
++ Golgi-Apparat
+- Chloroplast
+- Zellwand
+! Chloroplasten und Zellwand fehlen der Tierzelle.
+X Welche Zeile nennt nur Merkmale der Pflanzenzelle?
++ Zellwand, Chloroplast, grosse Vakuole
+- Zellwand, Chloroplast, Mitochondrium
+- Zellkern, Chloroplast, grosse Vakuole
+! Mitochondrium und Zellkern haben beide Zelltypen.
+X Warum haben auch grüne Blattzellen Mitochondrien?
++ Sie gewinnen damit ATP aus Zucker
+- Sie fangen damit das Sonnenlicht ein
+- Sie bauen damit ihre Zellwand auf
+! Der Chloroplast liefert Zucker, das Mitochondrium macht daraus nutzbare Energie (ATP).
+X Was verbindet benachbarte Pflanzenzellen?
++ Plasmodesmen in den Tüpfeln
+- Desmosomen in der Membran
+- Zentriolen im Zellplasma
+! Desmosomen verbinden Tierzellen.
+X Wozu dient die Mittellamelle?
++ Sie hält benachbarte Zellwände zusammen
+- Sie speichert Wasser und gelöste Salze
+- Sie fängt das Licht für die Photosynthese ein
+! Wasser speichert die Vakuole, Licht fängt der Chloroplast ein.
+FIG 1.0 intro :: Gelb ist, was nur die Blattzelle hat: feste Wand, grosse Vakuole (Wasserblase) und Chloroplasten (grüne Körner).
+FIG 1.1 0
+FIG 1.3 1 :: Links laufen Plasmodesmen (gelb) durch die Tüpfel. Rechts sind zwei Tierzellen mit Desmosomen verklammert. :: Pflanze: ? => Pflanze: Plasmodesmen
+
+== Die Aufgaben der Zellbestandteile
+FROM 2 3 4 5
+HOOK In jeder Zelle gibt es Archiv, Werkstatt, Versand, Kraftwerk und Müllabfuhr.
+GOAL Du ordnest jedem Zellbestandteil seine Aufgabe zu und beschreibst den Weg eines Proteins.
+T Der **Zellkern** enthält die DNA und steuert die Zelle. An den **Ribosomen** entstehen Proteine. Im **Mitochondrium** gewinnt die Zelle mit Sauerstoff Energie in Form von **ATP**, dem Energieträger der Zelle.
+T Das **endoplasmatische Retikulum** (ER) ist ein Netz aus Membranräumen. Das **raue ER** trägt Ribosomen und verarbeitet Proteine. Das **glatte ER** stellt Lipide her, entgiftet und speichert Calcium-Ionen.
+T Der **Golgi-Apparat** verändert, sortiert und verschickt Proteine. **Lysosomen** sind Bläschen mit Verdauungsenzymen.
+T Die **Zellmembran** kontrolliert, was hinein- und hinausgeht. Das **Zellplasma** füllt die Zelle und ist Ort vieler Reaktionen.
+K Kern = Bauplan, Ribosom = Herstellung, ER und Golgi = Verarbeitung und Versand.
+K Mitochondrium = Energie, Lysosom = Abbau.
+E Viel Arbeit, viele Organellen :: Muskelzellen haben besonders viele Mitochondrien, Leberzellen viel glattes ER zum Entgiften. Trinkt jemand regelmässig viel Alkohol, wächst es noch.
+D endoplasmatisches Retikulum (ER) :: Netz aus Membranräumen, das mit der Kernhülle verbunden ist
+D Golgi-Apparat :: Stapel flacher Membransäckchen, die Proteine umbauen, sortieren und verschicken
+D Lysosom :: Bläschen mit Enzymen, das Zellteile und Fremdstoffe abbaut
+D Vesikel :: kleines Membranbläschen für den Transport in der Zelle
+S Zellkern und Ribosomen
+N Den Zellkern umgibt eine doppelte Membran mit **Kernporen**. Durch sie gelangen Abschriften der Gene (mRNA) ins Zellplasma. Die DNA selbst bleibt im Kern.
+N Im Kern liegt das **Kernkörperchen** (Nucleolus). Dort entstehen die Teile der Ribosomen.
+Q Was verlässt den Zellkern durch die Poren, damit ein Protein entstehen kann?
++ Eine Abschrift des Gens (mRNA)
+- Das ganze Chromosom mit dem Gen
+- Das fertige Protein aus dem Kern
+! Die DNA bleibt im Kern. Proteine entstehen erst draussen an den Ribosomen.
+P Was entsteht im Kernkörperchen?
++ Teile der Ribosomen
+- ATP für die Zelle
+- Lipide für die Membran
+! ATP entsteht vor allem im Mitochondrium, Lipide im glatten ER.
+S Der Weg eines Proteins
+N Ein Protein für den Export, zum Beispiel ein Verdauungsenzym, entsteht am **rauen ER**. Dort faltet es sich. Ein Vesikel bringt es zum **Golgi-Apparat**.
+N Der Golgi-Apparat baut es fertig und verpackt es in ein neues Vesikel. Dieses verschmilzt mit der **Zellmembran** und entlässt das Protein nach aussen.
+Q Wohin gelangt ein Exportprotein nach dem rauen ER?
++ Zum Golgi-Apparat
+- Zum Zellkern
+- Zum Mitochondrium
+! Der Golgi-Apparat verarbeitet, sortiert und verschickt.
+P Zellen der Bauchspeicheldrüse geben viele Enzyme ab. Wovon haben sie besonders viel?
++ Von rauem ER
+- Von glattem ER
+- Von Lysosomen
+! Enzyme sind Proteine. Proteine für den Export entstehen am rauen ER.
+P Wer stellt in der Zelle Lipide her?
++ Das glatte ER
+- Das Ribosom
+- Das Lysosom
+! Ribosomen stellen Proteine her, Lysosomen bauen ab.
+S Energie und Abbau
+N Das **Mitochondrium** baut Stoffe aus Zucker und Fett mit Sauerstoff ab. Die innere Membran ist gefaltet und bietet viel Platz für die Enzyme.
+N Das **Lysosom** verschmilzt mit Bläschen, die alte Zellteile oder aufgenommene Fremdstoffe enthalten. Seine Enzyme zerlegen den Inhalt, und die Bausteine werden wieder verwendet.
+Q Welche Zelle braucht besonders viele Mitochondrien?
++ Eine Herzmuskelzelle
+- Eine tote Hornzelle der Haut
+- Ein reifes rotes Blutkörperchen
+! Das Herz arbeitet ohne Pause und braucht viel ATP. Reife rote Blutkörperchen haben gar keine Mitochondrien.
+P Was macht ein Lysosom mit einem alten Mitochondrium?
++ Es zerlegt es mit Enzymen
+- Es lädt es mit ATP wieder auf
+- Es schickt es in den Zellkern
+! Die Bausteine nutzt die Zelle neu.
+W Das raue ER heisst so, weil Ribosomen darauf sitzen. :: Im Elektronenmikroskop sehen sie wie Punkte aus.
+W Alkohol in grosser Menge lässt das glatte ER in Leberzellen wachsen. :: Dort werden Gifte umgebaut. Das ist ein Grund für die Gewöhnung.
+F Proteine entstehen im Golgi-Apparat. :: Sie entstehen an Ribosomen. Der Golgi-Apparat verarbeitet sie weiter.
+F Das Mitochondrium macht Photosynthese. :: Es macht Zellatmung. Photosynthese läuft im Chloroplasten ab.
+C Das Organell der Zellatmung heisst ___. :: Mitochondrium :: Das Kraftwerk der Zelle.
+O Ordne den Weg eines Exportproteins :: Ribosom am rauen ER :: Vesikel zum Golgi-Apparat :: Umbau im Golgi-Apparat :: Vesikel zur Zellmembran
+Z Was gehört zusammen?
++ Lysosom – Abbau
+- Ribosom – Energie
+- Zellkern – Entgiftung
+! Ribosom: Proteine. Zellkern: Erbinformation.
+X Ein Gift blockiert alle Ribosomen. Was fehlt der Zelle bald?
++ Neue Proteine
+- Neue Glucose
+- Neuer Sauerstoff
+! Ribosomen sind der Ort der Proteinherstellung.
+X Welche Aufgabe hat das glatte ER in Leberzellen?
++ Gifte umbauen
+- DNA verdoppeln
+- Proteine verdauen
+! DNA wird im Kern verdoppelt, verdaut wird im Lysosom.
+X Welche Organellen arbeiten beim Export von Proteinen zusammen?
++ Raues ER und Golgi-Apparat
+- Glattes ER und Mitochondrium
+- Lysosom und Chloroplast
+! Vesikel bringen die Proteine vom einen zum anderen.
+X Was würde geschehen, wenn alle Lysosomen einer Zelle ausfallen?
++ Alte Zellteile würden sich ansammeln
+- Die Zelle könnte kein ATP mehr bilden
+- Die DNA würde den Zellkern verlassen
+! Lysosomen bauen alte Zellteile ab.
+FIG 2.0 intro :: Jede Aufgabe hat ihren Platz: Archiv = Zellkern, Werkbänke = Ribosomen, Versand = Golgi-Apparat, Kraftwerk = Mitochondrium, Müllabfuhr = Lysosom.
+FIG 2.1 0
+FIG 2.2 2 :: Ein Mitochondrium im Schnitt: Die innere Membran ist stark gefaltet. So passt viel Arbeitsfläche hinein.
+FIG 2.3 2

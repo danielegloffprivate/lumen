@@ -1,0 +1,272 @@
+# Photosynthese, Zellatmung und alkoholische Gärung | ☀️
+SUM Wie Pflanzen mit Licht Zucker aufbauen und wie Zellen daraus mit und ohne Sauerstoff wieder Energie gewinnen.
+SRC Serlo – Lichtreaktion – 1. Schritt der Photosynthese | https://de.serlo.org/biologie/86889/lichtreaktion-1-schritt-der-photosynthese
+SRC Serlo – Dunkelreaktion – 2. Schritt der Photosynthese | https://de.serlo.org/biologie/86894/dunkelreaktion-2-schritt-der-photosynthese
+SRC Serlo – Photosyntheserate und Absorptionsspektrum | https://de.serlo.org/biologie/92234/photosyntheserate-und-absorptionsspektrum
+SRC Serlo – Formen der Ernährung und des Stoffwechsels | https://de.serlo.org/biologie/78007/formen-der-ernaehrung-und-des-stoffwechsels
+SRC Wikibooks – Anorganische Chemie für Schüler, Redoxreaktionen als Elektronenübergänge | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Redoxreaktionen_als_Elektronenübergänge
+SRC Wikibooks – Organische Chemie für Schüler, Alkohole | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Alkohole
+LIC CC BY-SA 4.0
+
+== Photosynthese: Licht wird zu Zucker
+FROM 1 2 3 5
+HOOK Fast alles, was du isst, und fast aller Sauerstoff, den du atmest, stammt aus diesem Vorgang.
+GOAL Du schilderst Lichtreaktion und Calvin-Zyklus und gibst die Gesamtgleichung an.
+T Bei der **Photosynthese** bauen Pflanzen, Algen und manche Bakterien mit der Energie des Lichts aus Kohlendioxid und Wasser **Glucose** auf. Sauerstoff wird frei. Bei Pflanzen und Algen geschieht das im **Chloroplasten**.
+T Der Vorgang hat zwei Teile. In der **Lichtreaktion** fangen Farbstoffe wie Chlorophyll Licht ein. Dabei entstehen zwei Hilfsstoffe: **ATP** liefert Energie, **NADPH** liefert Elektronen und Wasserstoff.
+T Im **Calvin-Zyklus** (lichtunabhängige Reaktion) baut die Pflanze mit ATP und NADPH aus $\mathrm{CO_2}$ Zucker auf.
+T Die Gesamtgleichung lautet $6\ \mathrm{CO_2}+6\ \mathrm{H_2O} \rightarrow \mathrm{C_6H_{12}O_6}+6\ \mathrm{O_2}$.
+K Lichtreaktion: Wasser wird gespalten, $\mathrm{O_2}$, ATP und NADPH entstehen.
+K Calvin-Zyklus: $\mathrm{CO_2}$ wird zu Zucker, ATP und NADPH werden verbraucht.
+E Warum Blätter grün sind :: Chlorophyll nimmt vor allem blaues und rotes Licht auf. Grünes Licht wird grösstenteils zurückgeworfen, darum sehen wir es.
+D Chlorophyll :: grüner Farbstoff, der Licht einfängt
+D Thylakoid :: Membransäckchen im Chloroplasten, Ort der Lichtreaktion
+D Stroma :: flüssiger Innenraum des Chloroplasten, Ort des Calvin-Zyklus
+D NADPH :: Überträger, der Elektronen und Wasserstoff zum Calvin-Zyklus bringt; leer heisst er $\mathrm{NADP^+}$
+M Photosynthese :: 6\,\mathrm{CO_2}+6\,\mathrm{H_2O} \xrightarrow{\text{Licht}} \mathrm{C_6H_{12}O_6}+6\,\mathrm{O_2} :: Aus 6 Kohlendioxid und 6 Wasser entstehen 1 Glucose und 6 Sauerstoff.
+S Die Lichtreaktion
+N Sie läuft in der **Thylakoidmembran** ab. Licht hebt im Photosystem II Elektronen auf eine höhere Energie. Ersatz für sie kommt aus Wasser: Es wird gespalten, dabei entstehen $\mathrm{O_2}$ und $\mathrm{H^+}$ (Protonen).
+N Die Elektronen wandern weiter zum Photosystem I. Dort hebt Licht sie nochmals an. Am Schluss nimmt $\mathrm{NADP^+}$ sie auf und wird zu **NADPH**.
+N Unterwegs pumpt die Kette $\mathrm{H^+}$ in den Innenraum der Thylakoide. Von dort strömen sie durch das Enzym **ATP-Synthase** zurück. Dieser Strom treibt die Bildung von **ATP** an.
+Q Woher stammt der Sauerstoff, den Pflanzen abgeben?
++ Aus dem Wasser
+- Aus dem Kohlendioxid
+- Aus der Glucose
+! In der Lichtreaktion wird Wasser gespalten.
+P Was treibt die ATP-Synthase an?
++ Der Rückstrom von Protonen
+- Der Zerfall von Glucose
+- Der Druck des Sauerstoffs
+! Auf einer Seite der Membran sind viele $\mathrm{H^+}$, auf der anderen wenige.
+G Die Lichtreaktion läuft in den ___ ab. :: Thylakoiden | Thylakoidmembranen | Thylakoide :: Membransäckchen im Chloroplasten. ! Gestapelt heissen sie Grana.
+S Der Calvin-Zyklus
+N Er läuft im **Stroma** ab. Ein Molekül $\mathrm{CO_2}$ wird an einen Zucker mit fünf C-Atomen gebunden. Der Sechserkörper zerfällt sofort in **zwei Dreierkörper**.
+N NADPH und ATP machen daraus energiereiche Dreierzucker. Ein Teil davon wird zu Glucose. Aus dem Rest entsteht mit ATP wieder der Fünferzucker, und der Kreis beginnt neu.
+N Der Calvin-Zyklus braucht kein Licht, aber die Produkte der Lichtreaktion. Im Dunkeln kommt er darum bald zum Stillstand.
+Q Wofür braucht der Calvin-Zyklus NADPH und ATP?
++ Um aus $\mathrm{CO_2}$ Zucker aufzubauen
+- Um Wasser in $\mathrm{O_2}$ und $\mathrm{H^+}$ zu spalten
+- Um Licht im Chlorophyll einzufangen
+! Wasser spalten und Licht einfangen gehören zur Lichtreaktion.
+P# Wie viele Moleküle $\mathrm{CO_2}$ braucht es für ein Molekül Glucose? :: 6 ! Glucose hat 6 C-Atome, jedes $\mathrm{CO_2}$ bringt eines.
+P Was geschieht, wenn eine Pflanze kein $\mathrm{CO_2}$ mehr bekommt, aber Licht hat?
++ Sie bildet keinen neuen Zucker
+- Sie nimmt den Kohlenstoff aus dem Wasser
+- Sie nimmt den Kohlenstoff aus dem Licht
+! Nur $\mathrm{CO_2}$ liefert den Kohlenstoff für die Glucose.
+S Was die Photosynthese schneller macht
+N Mehr Licht, mehr $\mathrm{CO_2}$ und mässige Wärme steigern die Leistung, aber nur bis zu einer Grenze. Es bremst immer der Faktor, der am knappsten ist. Er heisst **begrenzender Faktor**.
+N Das $\mathrm{CO_2}$ gelangt durch **Spaltöffnungen** ins Blatt. Bei Trockenheit schliesst die Pflanze sie, um Wasser zu sparen. Dann wird $\mathrm{CO_2}$ knapp.
+Q Im Gewächshaus ist es sehr hell und warm. Trotzdem wächst der Salat langsam. Was hilft am ehesten?
++ Mehr $\mathrm{CO_2}$ in der Luft
+- Mehr $\mathrm{O_2}$ in der Luft
+- Mehr grünes Licht
+! Licht und Wärme reichen schon. Begrenzend ist vermutlich das $\mathrm{CO_2}$.
+P Welches Licht nutzt Chlorophyll am schlechtesten?
++ Grünes
+- Blaues
+- Rotes
+! Grünes Licht wird grösstenteils zurückgeworfen.
+W Der Calvin-Zyklus braucht die Produkte der Lichtreaktion. :: Ohne ATP und NADPH steht er still.
+W Bei der Photosynthese wird Lichtenergie in chemische Energie umgewandelt. :: Sie steckt danach in der Glucose.
+F Pflanzen nehmen ihren Kohlenstoff mit den Wurzeln aus dem Boden auf. :: Er stammt aus dem $\mathrm{CO_2}$ der Luft.
+F Der Calvin-Zyklus läuft nur nachts. :: Er läuft vor allem am Tag, weil er ATP und NADPH aus der Lichtreaktion braucht.
+C Das Gas, das die Pflanze bei der Photosynthese aufnimmt, heisst ausgeschrieben ___. :: Kohlendioxid :: Du atmest es aus.
+O Ordne die Schritte der Photosynthese :: Licht regt Chlorophyll an :: Wasser wird gespalten :: ATP und NADPH entstehen :: $\mathrm{CO_2}$ wird zu Zucker
+Z Welche Stoffe entstehen in der Lichtreaktion?
++ $\mathrm{O_2}$, ATP und NADPH
+- $\mathrm{CO_2}$, ATP und NADPH
+- $\mathrm{O_2}$, Wasser und Glucose
+! Glucose entsteht erst mit dem Calvin-Zyklus.
+X Welche Gleichung beschreibt die Photosynthese?
++ $6\ \mathrm{CO_2}+6\ \mathrm{H_2O} \rightarrow \mathrm{C_6H_{12}O_6}+6\ \mathrm{O_2}$
+- $\mathrm{C_6H_{12}O_6}+6\ \mathrm{O_2} \rightarrow 6\ \mathrm{CO_2}+6\ \mathrm{H_2O}$
+- $6\ \mathrm{CO_2}+6\ \mathrm{O_2} \rightarrow \mathrm{C_6H_{12}O_6}+6\ \mathrm{H_2O}$
+! Steht Glucose links bei den Ausgangsstoffen, ist es die Umkehrung, die Zellatmung.
+X Wo läuft der Calvin-Zyklus ab?
++ Im Stroma
+- Im Thylakoid
+- Im Zellplasma
+! In der Thylakoidmembran läuft die Lichtreaktion ab.
+X Ein Mittel verhindert die Spaltung von Wasser in der Lichtreaktion. Was fehlt dann zuerst?
++ Sauerstoff als Abgas
+- Kohlendioxid im Blatt
+- Chlorophyll im Blatt
+! Der abgegebene Sauerstoff stammt aus dem Wasser.
+X Warum stoppt die Zuckerbildung im Dunkeln nach kurzer Zeit?
++ ATP und NADPH gehen aus
+- Der Calvin-Zyklus braucht direkt Licht
+- Im Dunkeln gibt es kein $\mathrm{CO_2}$
+! Beide Stoffe liefert nur die Lichtreaktion.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 0 :: Protonen ($\mathrm{H^+}$) strömen von der Seite mit vielen zur Seite mit wenigen, durch die ATP-Synthase hindurch. Diese macht aus ADP und P das ATP. :: ? => ATP
+FIG 1.3 1
+
+== Zellatmung: Zucker wird zu Energie
+FROM 5 4
+HOOK Warum atmest du? Weil in jeder Zelle am Ende einer langen Kette Sauerstoff wartet.
+GOAL Du schilderst die Schritte der Zellatmung und gibst die Gesamtgleichung an.
+T Bei der **Zellatmung** baut die Zelle Glucose mit Sauerstoff vollständig zu $\mathrm{CO_2}$ und Wasser ab. Mit der Energie daraus bildet sie **ATP**. Das machen Tiere, Pflanzen, Pilze und viele Bakterien, Tag und Nacht.
+T Die Gesamtgleichung ist die Umkehrung der Photosynthese: $\mathrm{C_6H_{12}O_6}+6\ \mathrm{O_2} \rightarrow 6\ \mathrm{CO_2}+6\ \mathrm{H_2O}$. Dabei entstehen etwa 30 bis 32 ATP pro Glucose. Der Rest der Energie wird zu Wärme.
+T Die Glucose verbrennt nicht auf einmal. Sie wird in Schritten zerlegt. Dabei nehmen Überträger wie $\mathrm{NAD^+}$ Elektronen auf und werden zu **NADH**. Erst am Schluss gelangen die Elektronen zum Sauerstoff.
+T Ein Vorgang, der Sauerstoff braucht, heisst **aerob**. Ein Vorgang ohne Sauerstoff heisst **anaerob**.
+K Glykolyse im Zellplasma, der Rest im Mitochondrium.
+K Das meiste ATP entsteht erst in der Atmungskette.
+E Zwei Gleichungen, eine Umkehrung :: Was die Photosynthese aufbaut (Glucose und $\mathrm{O_2}$), verbraucht die Zellatmung, und umgekehrt.
+D Glykolyse :: Zerlegung der Glucose in zwei Moleküle Pyruvat im Zellplasma
+D Citratzyklus :: Kreislauf in der Matrix des Mitochondriums, der den Kohlenstoff als $\mathrm{CO_2}$ abgibt
+D Atmungskette :: Reihe von Proteinen in der inneren Mitochondrienmembran, die Elektronen zum Sauerstoff leiten
+D Pyruvat :: Zwischenprodukt mit drei C-Atomen
+M Zellatmung :: \mathrm{C_6H_{12}O_6}+6\,\mathrm{O_2} \rightarrow 6\,\mathrm{CO_2}+6\,\mathrm{H_2O} :: Die frei werdende Energie steckt zum Teil in etwa 30 bis 32 ATP.
+S Glykolyse: der gemeinsame Anfang
+N Im **Zellplasma** wird eine Glucose (6 C-Atome) in zwei **Pyruvat** (je 3 C-Atome) gespalten. Gewinn: 2 ATP und 2 NADH. Sauerstoff braucht dieser Schritt nicht.
+Q Was entsteht in der Glykolyse aus einer Glucose?
++ 2 Pyruvat, 2 ATP und 2 NADH
+- 6 $\mathrm{CO_2}$, 2 ATP und 2 NADH
+- 2 Pyruvat und etwa 30 ATP
+! $\mathrm{CO_2}$ entsteht erst später, und das meiste ATP liefert die Atmungskette.
+P Wo läuft die Glykolyse ab?
++ Im Zellplasma
+- Im Zellkern
+- In der Mitochondrienmembran
+! Erst das Pyruvat gelangt ins Mitochondrium.
+S Der Kohlenstoff verlässt die Zelle
+N Das Pyruvat wandert ins **Mitochondrium**. Dort spaltet sich ein $\mathrm{CO_2}$ ab. Übrig bleibt ein Stück mit zwei C-Atomen, gebunden als **Acetyl-CoA**.
+N Im **Citratzyklus** wird dieses Stück ganz zu $\mathrm{CO_2}$ abgebaut. Viele Elektronen gehen auf $\mathrm{NAD^+}$ und den ähnlichen Überträger FAD über, der dann $\mathrm{FADH_2}$ heisst. Direkt entstehen nur 2 ATP pro Glucose. Der Zyklus läuft im Innenraum (Matrix) ab.
+N Dieses $\mathrm{CO_2}$ gelangt mit dem Blut zur Lunge. Du atmest also den Kohlenstoff deiner Nahrung aus.
+Q Woher stammt das Kohlendioxid, das du ausatmest?
++ Aus dem Kohlenstoff der Nahrung
+- Aus dem eingeatmeten Sauerstoff
+- Aus dem getrunkenen Wasser
+! Es wird beim Abbau von Pyruvat und im Citratzyklus frei.
+P# Wie viele Moleküle $\mathrm{CO_2}$ entstehen beim vollständigen Abbau einer Glucose? :: 6 ! Jedes der 6 C-Atome wird zu einem $\mathrm{CO_2}$.
+P In welcher Form sind die Elektronen der Glucose nach dem Citratzyklus gespeichert?
++ In NADH und $\mathrm{FADH_2}$
+- In $\mathrm{CO_2}$ und Wasser
+- In Pyruvat und Glucose
+! Diese Überträger bringen sie zur Atmungskette.
+S Die Atmungskette
+N In der gefalteten **inneren Membran** geben NADH und $\mathrm{FADH_2}$ ihre Elektronen ab. Die Elektronen wandern von Protein zu Protein. Mit ihrer Energie werden $\mathrm{H^+}$ durch die Membran gepumpt.
+N Am Ende nimmt **Sauerstoff** die Elektronen auf und bildet mit $\mathrm{H^+}$ Wasser. Die gestauten $\mathrm{H^+}$ strömen durch die **ATP-Synthase** zurück. So entsteht das meiste ATP.
+Q Welche Aufgabe hat der Sauerstoff in der Zellatmung?
++ Er nimmt am Ende die Elektronen auf
+- Er spaltet am Anfang die Glucose
+- Er wird mit Kohlenstoff zu $\mathrm{CO_2}$
+! Aus Sauerstoff, Elektronen und $\mathrm{H^+}$ entsteht Wasser.
+P Was geschieht, wenn der Sauerstoff fehlt?
++ Die Atmungskette bleibt stehen
+- Die Atmungskette läuft schneller
+- Die Zelle nimmt dafür Stickstoff
+! Niemand nimmt die Elektronen ab, also stauen sie sich in der ganzen Kette.
+W Pflanzen machen auch Zellatmung. :: Sie haben Mitochondrien und brauchen ATP, auch nachts.
+W Die Glykolyse kommt ohne Sauerstoff aus. :: Sie steht darum auch am Anfang der Gärung.
+F Das meiste ATP entsteht in der Glykolyse. :: Dort entstehen nur 2 ATP. Das meiste liefert die Atmungskette.
+F Aus dem eingeatmeten Sauerstoff entsteht direkt Kohlendioxid. :: Er wird zu Wasser. Das $\mathrm{CO_2}$ kommt aus der Nahrung.
+C Sauerstoff wird am Ende der Atmungskette zu ___. :: Wasser :: Er nimmt Elektronen und Protonen auf.
+O Ordne die Schritte der Zellatmung :: Glykolyse :: Abbau von Pyruvat zu Acetyl-CoA :: Citratzyklus :: Atmungskette
+Z Wo liegt die Atmungskette?
++ In der inneren Mitochondrienmembran
+- In der äusseren Mitochondrienmembran
+- Im Zellplasma neben dem Zellkern
+! Die Falten dieser Membran bieten viel Platz.
+X Welche Gleichung beschreibt die Zellatmung?
++ $\mathrm{C_6H_{12}O_6}+6\ \mathrm{O_2} \rightarrow 6\ \mathrm{CO_2}+6\ \mathrm{H_2O}$
+- $\mathrm{C_6H_{12}O_6}+6\ \mathrm{CO_2} \rightarrow 6\ \mathrm{O_2}+6\ \mathrm{H_2O}$
+- $6\ \mathrm{CO_2}+6\ \mathrm{H_2O} \rightarrow \mathrm{C_6H_{12}O_6}+6\ \mathrm{O_2}$
+! Glucose und Sauerstoff werden verbraucht. Bei der Photosynthese entstehen sie.
+X In welcher Reihenfolge wird Glucose abgebaut?
++ Glykolyse, Citratzyklus, Atmungskette
+- Citratzyklus, Glykolyse, Atmungskette
+- Atmungskette, Glykolyse, Citratzyklus
+! Zuerst wird die Glucose gespalten, am Schluss kommt der Sauerstoff zum Zug.
+X Was wird in der Atmungskette durch die Membran gepumpt?
++ Protonen
+- Glucose
+- Sauerstoff
+! Ihr Rückstrom treibt die ATP-Synthase an.
+X Welche Aussage vergleicht richtig?
++ Zellatmung baut Glucose ab, Photosynthese baut sie auf
+- Zellatmung bildet Sauerstoff, Photosynthese verbraucht ihn
+- Zellatmung gibt es nur bei Tieren, Photosynthese bei Pflanzen
+! Zellatmung verbraucht Sauerstoff, und Pflanzen machen beides.
+FIG 2.1 0
+FIG 2.2 1
+FIG 2.3 2 :: Die Elektronen (gelb gestrichelt) wandern von Komplex zu Komplex bis zum Sauerstoff. Ihre Energie pumpt Protonen nach oben, beim Zurückfliessen entsteht ATP. :: ? => Wasser
+
+== Alkoholische Gärung: Energie ohne Sauerstoff
+FROM 5 6 4
+HOOK Brot geht auf und Traubensaft wird zu Wein: Dahinter steckt dieselbe Hefe in Atemnot.
+GOAL Du schilderst die Schritte der alkoholischen Gärung, gibst die Gleichung an und vergleichst den Energiegewinn.
+T Hefen sind einzellige Pilze. Mit Sauerstoff machen sie Zellatmung. Fehlt er, stellen sie auf **alkoholische Gärung** um. Sie ist anaerob und läuft ganz im Zellplasma ab.
+T Aus einer Glucose entstehen zwei Moleküle **Ethanol** (Trinkalkohol) und zwei Moleküle $\mathrm{CO_2}$: $\mathrm{C_6H_{12}O_6} \rightarrow 2\ \mathrm{C_2H_5OH}+2\ \mathrm{CO_2}$.
+T Die Ausbeute ist klein: nur **2 ATP** pro Glucose statt etwa 30 bis 32. Im Ethanol steckt noch viel Energie, welche die Hefe nicht nutzen kann.
+K Gärung: kein Sauerstoff, 2 ATP, Ethanol und $\mathrm{CO_2}$.
+K Die Gärung macht $\mathrm{NAD^+}$ wieder frei, damit die Glykolyse weiterläuft.
+E Hefe in der Küche :: Im Brotteig treibt das $\mathrm{CO_2}$ den Teig auf. Der Alkohol verdampft beim Backen grösstenteils. Beim Wein bleibt er im Getränk.
+D alkoholische Gärung :: Abbau von Glucose zu Ethanol und $\mathrm{CO_2}$ ohne Sauerstoff
+D anaerob :: ohne Sauerstoff
+D Ethanol :: Trinkalkohol, $\mathrm{C_2H_5OH}$
+M Alkoholische Gärung :: \mathrm{C_6H_{12}O_6} \rightarrow 2\,\mathrm{C_2H_5OH}+2\,\mathrm{CO_2} :: Gewinn für die Hefe: 2 ATP pro Glucose.
+S Die Schritte
+N Zuerst läuft die **Glykolyse**: Glucose wird zu zwei Pyruvat, dabei entstehen 2 ATP und 2 NADH. Dann spaltet jedes Pyruvat ein $\mathrm{CO_2}$ ab und wird zu **Ethanal**.
+N Ethanal nimmt die Elektronen vom NADH auf und wird zu **Ethanol**. Aus NADH wird wieder $\mathrm{NAD^+}$. Ohne diesen leeren Überträger würde die Glykolyse stehen bleiben.
+Q Warum macht die Hefe aus Ethanal noch Ethanol?
++ So wird $\mathrm{NAD^+}$ wieder frei
+- So gewinnt sie zusätzliches ATP
+- So entsteht zusätzlicher Sauerstoff
+! ATP entsteht nur in der Glykolyse. Sie braucht aber immer neues $\mathrm{NAD^+}$.
+P Bei welchem Schritt wird $\mathrm{CO_2}$ frei?
++ Pyruvat wird zu Ethanal
+- Glucose wird zu Pyruvat
+- Ethanal wird zu Ethanol
+! Von 3 C-Atomen bleiben 2 übrig, eines geht als $\mathrm{CO_2}$ weg.
+P# Eine Hefezelle vergärt 5 Moleküle Glucose. Wie viele Moleküle Ethanol entstehen? :: 10 ! Pro Glucose sind es 2, also $5 \cdot 2=10$.
+S Gärung und Zellatmung im Vergleich
+N Für die gleiche Menge ATP muss die Hefe ohne Sauerstoff rund **15-mal mehr Zucker** abbauen. Darum verbraucht sie ihn bei der Gärung sehr schnell.
+N Bei etwa 15 Volumenprozent Alkohol sterben die meisten Hefen an ihrem eigenen Produkt. Stärkere Getränke entstehen durch Destillieren.
+N Auch dein Muskel kennt eine Gärung: Bei grosser Anstrengung macht er aus Pyruvat **Milchsäure** (Lactat), ohne $\mathrm{CO_2}$ und ohne Alkohol.
+Q Ein Muskel arbeitet bei Sauerstoffmangel. Welcher Stoff entsteht?
++ Lactat
+- Ethanol
+- Ethanal
+! Ethanol und Ethanal entstehen in der Hefe.
+P# Eine Hefezelle baut 10 Moleküle Glucose durch Gärung ab. Wie viele ATP gewinnt sie? :: 20 ! $10 \cdot 2=20$.
+P Was geschieht, wenn du Luft in einen gärenden Most pumpst?
++ Die Hefe stellt stärker auf Zellatmung um
+- Die Hefe bildet noch viel mehr Ethanol
+- Die Hefe hört auf, Zucker abzubauen
+! Mit Sauerstoff gewinnt sie aus demselben Zucker viel mehr ATP.
+W Bei der alkoholischen Gärung entsteht $\mathrm{CO_2}$. :: Es lässt den Brotteig aufgehen.
+W Glykolyse kommt in Zellatmung und Gärung vor. :: Erst nach dem Pyruvat trennen sich die Wege.
+F Die Gärung liefert mehr ATP als die Zellatmung. :: Sie liefert 2 ATP, die Zellatmung etwa 30 bis 32 ATP pro Glucose.
+F Die alkoholische Gärung läuft im Mitochondrium ab. :: Sie läuft ganz im Zellplasma ab.
+C Bei der alkoholischen Gärung entsteht neben Kohlendioxid auch ___. :: Ethanol :: Der Alkohol im Wein.
+O Ordne die Schritte der alkoholischen Gärung :: Glucose :: Pyruvat :: Ethanal :: Ethanol
+Z Unter welcher Bedingung macht Hefe alkoholische Gärung?
++ Wenn Sauerstoff fehlt
+- Wenn Zucker fehlt
+- Wenn Licht fehlt
+! Ohne Zucker gibt es nichts zu vergären, und Licht spielt keine Rolle.
+X Welche Gleichung beschreibt die alkoholische Gärung?
++ $\mathrm{C_6H_{12}O_6} \rightarrow 2\ \mathrm{C_2H_5OH}+2\ \mathrm{CO_2}$
+- $\mathrm{C_6H_{12}O_6} \rightarrow 2\ \mathrm{C_2H_5OH}+2\ \mathrm{O_2}$
+- $\mathrm{C_6H_{12}O_6}+6\ \mathrm{O_2} \rightarrow 2\ \mathrm{C_2H_5OH}+6\ \mathrm{CO_2}$
+! Sauerstoff wird weder gebraucht noch gebildet.
+X Warum ist der Energiegewinn bei der Gärung so klein?
++ Glucose wird nur teilweise abgebaut
+- Glucose enthält ohne $\mathrm{O_2}$ weniger Energie
+- Die Hefe verbraucht ATP für das $\mathrm{CO_2}$
+! Ein grosser Teil der Energie bleibt im Ethanol.
+X Was haben Zellatmung und alkoholische Gärung gemeinsam?
++ Sie beginnen mit der Glykolyse
+- Sie brauchen beide Sauerstoff
+- Sie bilden beide Ethanol
+! Bis zum Pyruvat ist der Weg gleich.
+X Warum geht ein Hefeteig auf?
++ Das $\mathrm{CO_2}$ bildet Gasblasen
+- Der Sauerstoff dehnt sich aus
+- Die Hefezellen werden riesig
+! Bei der Gärung entsteht kein Sauerstoff.
+FIG 2.0 1
+FIG 3.0 0 :: NADH ist wie ein volles Taxi, NAD⁺ wie ein leeres. Steigen die Elektronen (gelb) nicht aus, fehlen leere Taxis. Bei der Gärung steigen sie beim Ethanal aus.

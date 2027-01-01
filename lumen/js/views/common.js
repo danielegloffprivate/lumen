@@ -66,7 +66,7 @@ export function download(filename, data) {
 export const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50) || 'topic';
 
 // A page of a book, or one of the free sources (tools/found/build_index.py has the same rule).
-const NAMED_SOURCE = /^(Seiten? \d|(Serlo|Grund-Wissen|Wikibooks) – )/;
+const NAMED_SOURCE = /^(Seiten? \d|(Serlo|Grund-Wissen|Wikibooks|Wikipedia) – )/;
 /** Where a block comes from: "Seite 64, Geografie – Rotation" or "Serlo – Mitternachtsformel, CC BY-SA 4.0", with a link. Null for other blocks. */
 export function sourceLine(lb) {
   const named = (lb?.sources || []).filter((r) => NAMED_SOURCE.test(r.location || ''));

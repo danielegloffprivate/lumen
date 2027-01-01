@@ -1,0 +1,179 @@
+# Genmutationen | ✏️
+SUM Wie einzelne Basen der DNA verändert werden und was das für Protein, Körper und Evolution bedeutet.
+SRC Serlo – Genmutation | https://de.serlo.org/biologie/111179/genmutation
+SRC Serlo – Mutationen | https://de.serlo.org/biologie/64742/mutationen
+SRC Serlo – Translation - 2. Schritt der Proteinbiosynthese | https://de.serlo.org/biologie/83792/translation-2-schritt-der-proteinbiosynthese
+SRC Serlo – Autosomal-rezessiver Erbgang | https://de.serlo.org/biologie/77230/autosomal-rezessiver-erbgang
+LIC CC BY-SA 4.0
+
+== Wie Genmutationen entstehen
+FROM 1 2
+HOOK Ein einziger Tippfehler in drei Milliarden Buchstaben kann reichen.
+GOAL Du nennst Arten und Ursachen von Genmutationen.
+T Eine **Mutation** ist eine bleibende Veränderung der Erbinformation. Bei einer **Genmutation** ändern sich einzelne oder wenige Basen in einem Gen. Ändert sich nur eine Stelle, heisst sie **Punktmutation**.
+T Es gibt drei Grundformen: **Austausch** (Substitution), **Verlust** (Deletion) und **Einschub** (Insertion) von Basen.
+T Mutationen entstehen **zufällig** und **ungerichtet**. Sie geschehen nicht, weil ein Lebewesen sie braucht.
+T Ursachen sind Fehler beim Kopieren der DNA, spontane chemische Veränderungen und **Mutagene**: UV-Strahlung, Röntgenstrahlung, Radioaktivität und manche Chemikalien, etwa im Tabakrauch.
+K Austausch, Verlust, Einschub.
+K Mutagene erhöhen die Häufigkeit, sie bestimmen nicht das Ziel.
+E Drei Formen :: Aus GATC wird GACC (Austausch), GAC (Verlust) oder GAATC (Einschub).
+D Genmutation :: Veränderung der Basenfolge in einem Gen
+D Mutagen :: Einfluss, der Mutationen häufiger macht
+D Substitution :: Austausch einer Base gegen eine andere
+D Deletion :: Verlust von Basen
+D Insertion :: Einschub zusätzlicher Basen
+S Ursachen
+N **Kopierfehler**: Die DNA-Polymerase setzt selten eine falsche Base ein. Die meisten Fehler werden sofort verbessert. Wenige bleiben.
+N **Chemie**: Cytosin verliert ab und zu eine Gruppe von Atomen und wird zu Uracil. Uracil paart sich mit A statt mit G. Wird das nicht repariert, entsteht ein Austausch.
+N **UV-Strahlung** verbindet zwei benachbarte Thymine fest miteinander. Beim Kopieren wird diese Stelle leicht falsch gelesen.
+Q Warum schadet starke Sonne der DNA der Haut?
++ UV verbindet benachbarte Thymine
+- Wärme verdoppelt die Chromosomen
+- Licht wandelt DNA in RNA um
+! Solche Schäden können zu Hautkrebs führen. Darum schützt du dich mit Kleidung und Sonnencreme.
+P Was ist ein Mutagen?
++ Ein Einfluss, der Mutationen häufiger macht
+- Ein Enzym, das Schäden der DNA repariert
+- Ein Gen, das sich besonders oft verändert
+! Beispiele sind UV- und Röntgenstrahlung.
+S Arten des Austauschs
+N Ein Tausch innerhalb derselben Gruppe heisst **Transition**: A gegen G oder C gegen T. Ein Tausch zwischen Purin (A, G) und Pyrimidin (C, T) heisst **Transversion**.
+N Nicht jede Mutation bleibt: Zellen haben **Reparaturenzyme**. Sie erkennen falsche Stellen, schneiden sie heraus und ergänzen sie nach dem anderen Strang.
+Q Aus AAGT wird AGT. Welche Mutation ist das?
++ Deletion
+- Insertion
+- Substitution
+! Eine Base ist verloren gegangen.
+P Ein A wird durch ein T ersetzt. Wie heisst das genau?
++ Transversion
+- Transition
+- Insertion
+! A ist ein Purin, T ein Pyrimidin.
+G Der Austausch einer Base gegen eine andere heisst ___. :: Substitution | Basenaustausch | Austausch :: Gegenstück zu Verlust und Einschub. ! Die Länge des Gens bleibt dabei gleich.
+W Mutationen können ohne äusseren Einfluss entstehen. :: Kopierfehler und spontane chemische Veränderungen kommen immer vor.
+W Zellen können viele DNA-Schäden reparieren. :: Der zweite Strang dient als Vorlage.
+F Bakterien mutieren gezielt, damit sie gegen Antibiotika resistent werden. :: Mutationen sind zufällig. Das Antibiotikum tötet die übrigen, und die zufällig resistenten vermehren sich.
+F Bei einer Insertion gehen Basen verloren. :: Es kommen Basen dazu. Verlust heisst Deletion.
+C Der Verlust von Basen heisst ___. :: Deletion :: Gegenteil von Insertion.
+Z Welche Aussage über Mutationen stimmt?
++ Sie geschehen zufällig
+- Sie geschehen nach Bedarf
+- Sie schaden immer
+! Viele Mutationen haben gar keine Wirkung, einige nützen sogar.
+X Welcher Einfluss ist kein Mutagen?
++ Sichtbares rotes Licht
+- Röntgenstrahlung
+- Stoffe im Tabakrauch
+! Rotes Licht hat zu wenig Energie, um DNA zu schädigen.
+X Aus der Folge CCTG wird CCATG. Was ist passiert?
++ Eine Insertion
+- Eine Deletion
+- Eine Substitution
+! Ein A ist dazugekommen.
+X Was unterscheidet Genmutation und Genommutation?
++ Basenfolge gegenüber Chromosomenzahl
+- Chromosomenzahl gegenüber Basenfolge
+- Körperzelle gegenüber Keimzelle
+! Eine Genmutation ändert Basen, eine Genommutation die Anzahl Chromosomen.
+X Warum bleiben die meisten Kopierfehler nicht bestehen?
++ Enzyme erkennen und verbessern sie
+- Falsche Basen lösen sich immer selbst auf
+- Zellen mit Fehlern gibt es nicht
+! Polymerase und Reparaturenzyme prüfen die Basenpaare.
+FIG 1.0 intro
+FIG 1.2 0
+FIG 1.3 1 :: Ein Tausch in derselben Zeile heisst Transition. Wechselt die Base in die andere Zeile, hier von C zu A, ist es eine Transversion. :: ? => Transversion; mit Fragezeichen => mit Transversion
+
+== Was Genmutationen bewirken
+FROM 3 4 2 1
+HOOK Derselbe Fehler kann krank machen und vor Malaria schützen.
+GOAL Du erklärst, wie eine Genmutation auf Protein, Krankheit und Evolution wirkt.
+T Ändert sich eine Base der DNA, ändert sich ein Codon der mRNA. Ob das Protein anders wird, hängt von der Stelle ab.
+T **Stumm**: Das neue Codon bedeutet dieselbe Aminosäure. **Missense**: Es bedeutet eine andere. **Nonsense**: Es ist ein Stoppcodon, das Protein wird zu kurz.
+T Verlust oder Einschub von einer oder zwei Basen verschiebt das ganze **Leseraster**. Ab dort werden alle Codons falsch eingeteilt. Das Protein ist meist unbrauchbar.
+T In **Körperzellen** betrifft eine Mutation nur die Person selbst, im schlimmsten Fall als Krebs. In **Keimzellen** kann sie an Kinder weitergehen.
+K Stumm, Missense, Nonsense, Leserasterverschiebung.
+K Mutationen sind die Quelle neuer Allele und damit Grundlage der Evolution.
+E Stumme Mutation :: GCU und GCC bedeuten beide Alanin. Der Tausch U gegen C ändert am Protein nichts.
+D stumme Mutation :: Austausch ohne Änderung der Aminosäure
+D Missense-Mutation :: Austausch, der zu einer anderen Aminosäure führt
+D Nonsense-Mutation :: Austausch, der ein Stoppcodon erzeugt
+D Leserasterverschiebung :: Alle folgenden Basen werden neu in Codons eingeteilt, weil die Zahl fehlender oder zusätzlicher Basen nicht durch drei teilbar ist
+B Ein Buchstabe fehlt :: Die mRNA AUG GCU GAA UUC verliert ihre vierte Base. Wie lautet sie in Codons? :: AUG CUG AAU UC: Ab dem zweiten Codon ist alles anders
+B> Vorher in Dreiergruppen. :: \text{AUG GCU GAA UUC}
+B> Die vierte Base (G) streichen und zusammenrücken. :: \text{AUGCUGAAUUC}
+B> Neu in Dreiergruppen teilen. :: \text{AUG CUG AAU UC}
+S Von der Base zum Protein
+N Der genetische Code ist redundant. Darum bleibt ein Austausch der **dritten** Base oft stumm.
+N Fallen genau **drei** Basen weg, fehlt eine Aminosäure, aber das Leseraster bleibt erhalten.
+Q Welche Veränderung stört das Protein vermutlich am stärksten?
++ Verlust einer Base am Anfang des Gens
+- Verlust von drei Basen am Ende des Gens
+- Austausch, der dieselbe Aminosäure ergibt
+! Das Leseraster verschiebt sich fast über das ganze Gen.
+P UAC (Tyrosin) wird zu UAA (Stopp). Was für eine Mutation ist das?
++ Nonsense-Mutation
+- Stumme Mutation
+- Missense-Mutation
+! Die Kette bricht hier ab.
+P Bei welcher Zahl verlorener Basen bleibt das Leseraster erhalten?
++ 6
+- 4
+- 5
+! Nur Vielfache von drei verschieben das Raster nicht.
+S Beispiel Sichelzellanämie
+N Im Gen für eine Kette des **Hämoglobins** ist im codierenden Strang ein A durch ein T ersetzt. In der mRNA wird aus dem Codon GAG das Codon GUG, aus Glutaminsäure wird **Valin**. Bei wenig Sauerstoff verklumpt das Hämoglobin, die Blutzellen werden sichelförmig und verstopfen feine Gefässe.
+N Krank ist, wer zwei veränderte Allele hat. Mit nur **einem** ist man meist gesund und zudem besser vor schwerer **Malaria** geschützt. Darum ist das Allel in Malariagebieten häufig.
+Q Um welche Art von Mutation handelt es sich bei der Sichelzellanämie?
++ Missense-Mutation
+- Nonsense-Mutation
+- Leserasterverschiebung
+! Eine einzige Aminosäure ist ausgetauscht.
+P Warum bleibt das Sichelzell-Allel in Malariagebieten häufig?
++ Mischerbige überleben dort eher
+- Malaria erzeugt dieses Allel gezielt
+- Reinerbige sind dort besonders gesund
+! Die Mutation selbst ist zufällig. Der Vorteil sorgt für ihre Verbreitung.
+S Schaden, Nutzen, Vielfalt
+N Viele Mutationen sind **neutral**. Manche schaden, etwa bei Mukoviszidose oder wenn Kontrollgene des Zellzyklus ausfallen und **Krebs** entsteht.
+N Selten bringt eine Mutation einen Vorteil. Ohne Mutationen gäbe es keine neuen Allele, und Arten könnten sich nicht an neue Bedingungen anpassen.
+Q Eine Mutation entsteht in einer Hautzelle eines Mannes. Was gilt für seine Kinder?
++ Sie erben diese Mutation nicht
+- Sie erben diese Mutation sicher
+- Sie erben sie zu 50 Prozent
+! Nur Mutationen in Keimzellen werden vererbt.
+G Mutationen schaffen neue Varianten eines Gens, also neue ___. :: Allele | Allel :: Der Fachbegriff für Genvarianten. ! Die Auslese entscheidet dann, welche häufiger werden.
+W Nicht jede Genmutation verändert das Protein. :: Stumme Mutationen ändern die Aminosäure nicht.
+W Dieselbe Mutation kann je nach Umwelt schaden oder nützen. :: Das Sichelzell-Allel ist ein Beispiel.
+F Der Verlust von drei Basen verschiebt das ganze Leseraster. :: Drei Basen sind genau ein Codon, das Raster bleibt.
+F Alle Mutationen werden an die Kinder weitergegeben. :: Nur solche in Keimzellen.
+C Fehlt mitten im Gen eine einzige Base, verschiebt sich das ___. :: Leseraster :: Die Einteilung in Dreiergruppen.
+O Ordne die Folgen bei der Sichelzellanämie :: eine Base der DNA ist ausgetauscht :: ein Codon der mRNA ist anders :: eine Aminosäure ist anders :: Hämoglobin verklumpt :: Blutzellen werden sichelförmig
+Z Was passiert bei einer Nonsense-Mutation?
++ Das Protein wird zu kurz
+- Das Protein bleibt gleich
+- Das Protein wird doppelt gebildet
+! Ein Stoppcodon steht zu früh.
+X GAA und GAG stehen beide für Glutaminsäure. In einem Gen wird GAA zu GAG. Welche Folge erwartest du?
++ Keine, die Mutation ist stumm
+- Das Protein wird viel kürzer
+- Das Leseraster verschiebt sich
+! Die Aminosäure bleibt dieselbe.
+X Die mRNA AUG CCU AAA verliert das erste C. Was folgt?
++ AUG CUA AA
+- AUG CCA AA
+- AUG UCC AAA
+! Aus AUGCCUAAA wird AUGCUAAA.
+X Warum sind Mutationen für die Evolution wichtig?
++ Sie erzeugen neue Allele
+- Sie verbessern jede Generation
+- Sie gleichen alle Lebewesen an
+! Die meisten verbessern nichts, aber ohne sie entstünde nichts Neues.
+X Wann wirkt eine Genmutation am ehesten auf Nachkommen?
++ Wenn sie in einer Eizelle entsteht
+- Wenn sie in einer Leberzelle entsteht
+- Wenn sie in einer Nervenzelle entsteht
+! Aus der Eizelle gehen alle Zellen des Kindes hervor.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.2 1 :: Jeder Mensch hat zwei Allele dieses Gens. Mit einem veränderten Allel sind die Blutzellen meist rund, mit zwei werden sie sichelförmig.

@@ -1,0 +1,181 @@
+# Enzyme | 🔑
+SUM Wie Enzyme Reaktionen beschleunigen, warum jedes nur seine Aufgabe erledigt und was ihre Arbeit beeinflusst.
+SRC Serlo – Enzymatische Prozesse | https://de.serlo.org/biologie/77105/enzymatische-prozesse
+SRC Wikibooks – Organische Chemie für Schüler, Aminosäuren, Eiweiss, Enzyme und die Biokatalyse | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Aminosäuren,_Eiwei%C3%9F,_Enzyme_und_die_Biokatalyse
+LIC CC BY-SA 4.0
+
+== Wie ein Enzym arbeitet
+FROM 2 1
+HOOK Ohne Enzyme würden die meisten Reaktionen in deinem Körper fast stillstehen.
+GOAL Du erklärst Aktivierungsenergie, aktives Zentrum und die Spezifität von Enzymen.
+T Jede Reaktion braucht zum Start einen Anstoss, die **Aktivierungsenergie**. Bei Körpertemperatur reicht sie oft nicht. Ein **Katalysator** senkt diesen Energieberg, und die Reaktion läuft viel schneller. Er selbst wird dabei nicht verbraucht.
+T **Enzyme** sind die Katalysatoren der Lebewesen. Die meisten sind Proteine. Der Stoff, den ein Enzym umwandelt, heisst **Substrat**. Daraus entstehen die **Produkte**.
+T Das Substrat bindet im **aktiven Zentrum**, einer Tasche im Enzym. Nur ein Stoff mit passender Form findet dort Platz. Dieses Bild heisst **Schlüssel-Schloss-Prinzip**.
+K Enzyme senken die Aktivierungsenergie und gehen unverändert aus der Reaktion hervor.
+K Substratspezifisch: nur bestimmte Stoffe passen. Wirkungsspezifisch: nur eine bestimmte Reaktion läuft ab.
+E Katalase :: Sie spaltet das Zellgift Wasserstoffperoxid: $2\ \mathrm{H_2O_2} \rightarrow 2\ \mathrm{H_2O}+\mathrm{O_2}$.
+D Aktivierungsenergie :: Energie, die nötig ist, damit eine Reaktion startet
+D Substrat :: Stoff, der vom Enzym umgewandelt wird
+D aktives Zentrum :: Stelle im Enzym, an der das Substrat bindet und umgewandelt wird
+D Cofaktor :: Stoff ohne Aminosäuren, den manche Enzyme zum Arbeiten brauchen, zum Beispiel ein Metall-Ion oder ein Coenzym
+S Den Energieberg senken
+N Saccharose zerfällt in Wasser bei Zimmertemperatur kaum. Mit dem Enzym Saccharase geht es rasch. Das Enzym senkt den Berg. Die Energie von Saccharose und Produkten bleibt dabei **gleich**.
+N Die Endung **-ase** verrät viele Enzyme. Der vordere Teil nennt oft das Substrat: Maltase spaltet Maltose, Lipase spaltet Lipide.
+Q Was ändert ein Enzym an einer Reaktion?
++ Die nötige Aktivierungsenergie
+- Die Energie der Produkte
+- Die Energie der Ausgangsstoffe
+! Start und Ziel bleiben gleich, nur der Berg dazwischen wird kleiner.
+P Was ist mit dem Enzym, wenn die Reaktion vorbei ist?
++ Es ist unverändert und arbeitet weiter
+- Es ist verbraucht und wird ersetzt
+- Es ist ein Teil des Produkts geworden
+! Ein einziges Enzym setzt nacheinander sehr viele Substrate um.
+G Das Enzym, das Maltose spaltet, heisst ___. :: Maltase :: Hänge die typische Endung an. ! Endung -ase statt -ose.
+S Schlüssel und Schloss
+N Der Ablauf: Substrat bindet im aktiven Zentrum, es entsteht der **Enzym-Substrat-Komplex**. Dort wird es umgewandelt. Die Produkte lösen sich, und das Enzym ist wieder frei.
+N Genauer betrachtet ist das Schloss nicht starr. Viele Enzyme schmiegen sich beim Binden an das Substrat an. Das heisst **induzierte Passform**.
+Q Warum spaltet Maltase keine Saccharose?
++ Saccharose passt nicht ins aktive Zentrum
+- Saccharose hat keine Aktivierungsenergie
+- Saccharose löst sich nicht in Wasser
+! Die Form von Substrat und Tasche muss zueinander passen.
+P Ein Stoff A passt in zwei Enzyme. Enzym 1 macht daraus B, Enzym 2 macht daraus C. Was zeigt das?
++ Die Wirkungsspezifität
+- Die Denaturierung
+- Die Substratsättigung
+! Jedes Enzym führt mit dem gleichen Substrat nur seine eigene Reaktion aus.
+S Helfer
+N Manche Enzyme brauchen einen **Cofaktor**, etwa ein Metall-Ion wie $\mathrm{Zn^{2+}}$. Ist er ein kleines organisches Molekül, heisst er **Coenzym**.
+N Aus vielen Vitaminen baut der Körper Coenzyme. Das ist ein Grund, warum wir Vitamine brauchen.
+Q Warum braucht der Körper viele Vitamine?
++ Er baut daraus Coenzyme
+- Er gewinnt daraus viel Energie
+- Er baut daraus Proteinketten
+! Vitamine liefern keine nennenswerte Energie. Proteinketten bestehen aus Aminosäuren.
+P Zu welcher Gruppe gehört ein Zink-Ion, das ein Enzym zum Arbeiten braucht?
++ Cofaktoren
+- Substrate
+- Produkte
+! Es wird nicht umgewandelt, sondern hilft dem Enzym.
+W Ein Enzym kann viele Male nacheinander arbeiten. :: Es wird bei der Reaktion nicht verbraucht.
+W Ein Enzym setzt nur bestimmte Substrate um. :: Das heisst Substratspezifität.
+F Enzyme liefern die Energie für die Reaktion. :: Sie senken nur die nötige Aktivierungsenergie.
+F Nach der Reaktion gehört das Enzym zum Produkt. :: Es löst sich unverändert von den Produkten.
+C Das Substrat bindet im aktiven ___ des Enzyms. :: Zentrum :: So heisst die Tasche.
+O Ordne den Ablauf einer Enzymreaktion :: Substrat trifft auf das Enzym :: Enzym-Substrat-Komplex bildet sich :: Substrat wird umgewandelt :: Produkte lösen sich, das Enzym ist frei
+Z Was ist ein Biokatalysator?
++ Ein Stoff, der Reaktionen in Lebewesen beschleunigt
+- Ein Stoff, der bei der Verdauung verbraucht wird
+- Ein Stoff, der in Zellen als Energiespeicher dient
+! Enzyme sind Biokatalysatoren.
+X Warum laufen Reaktionen mit Enzym schon bei 37 °C rasch ab?
++ Die Aktivierungsenergie ist kleiner
+- Das Enzym erwärmt die Umgebung
+- Das Substrat hat dann mehr Energie
+! Viele Teilchen schaffen den tieferen Energieberg auch ohne Hitze.
+X Was geschieht im Enzym-Substrat-Komplex?
++ Das Substrat wird umgewandelt
+- Das Enzym wird abgebaut
+- Zwei Enzyme verbinden sich
+! Der Komplex besteht aus einem Enzym und seinem Substrat.
+X Was beschreibt das Schlüssel-Schloss-Prinzip?
++ Substrat und aktives Zentrum passen zusammen
+- Zwei Enzyme passen in der Form zusammen
+- Das Enzym schliesst die Zelle auf und zu
+! Es erklärt die Substratspezifität.
+X In ein Glas mit Katalase gibst du neues $\mathrm{H_2O_2}$, nachdem die Reaktion zu Ende war. Was geschieht?
++ Es bilden sich wieder Gasblasen
+- Nichts, denn die Katalase ist verbraucht
+- Nichts, denn das Gas blockiert die Katalase
+! Das Enzym liegt unverändert vor und spaltet weiter.
+FIG 1.1 0 :: Obwohl die Produkte tiefer liegen, muss die Saccharose zuerst über den Berg. Das Enzym macht diesen Berg kleiner (schematisch).
+FIG 1.0 1
+FIG 1.4 2 :: Dem Enzym fehlt ein Teil. Erst mit dem Zink-Ion ist das aktive Zentrum vollständig. Das Enzym ohne Cofaktor heisst Apoenzym. :: komplett: ? => komplett: aktiv
+
+== Was Enzyme beeinflusst
+FROM 1 2
+HOOK Bei 37 °C in Höchstform, bei 60 °C zerstört: Enzyme sind empfindlich.
+GOAL Du erklärst, wie Temperatur, pH-Wert, Substratkonzentration und Hemmstoffe auf Enzyme wirken.
+T **Temperatur**: Wärme macht Reaktionen schneller. Nach der **RGT-Regel** verdoppelt oder verdreifacht sich das Tempo bei 10 °C mehr. Wird es zu heiss, verliert das Enzym seine Form: Es **denaturiert**, meist endgültig.
+T **pH-Wert**: Jedes Enzym hat ein Optimum. Pepsin im sauren Magen arbeitet bei etwa pH 2, Trypsin im Dünndarm bei etwa pH 8.
+T **Substrat**: Mehr Substrat bedeutet mehr Tempo, bis alle Enzyme besetzt sind. Dann ist die **Sättigung** erreicht.
+T **Hemmstoffe** bremsen Enzyme. Die Zelle nutzt das, um ihren Stoffwechsel zu regeln.
+K Kälte macht Enzyme langsam, Hitze zerstört sie.
+K Kompetitiv: Hemmstoff sitzt im aktiven Zentrum. Allosterisch: Er sitzt an einer anderen Stelle.
+E Fieber :: Steigt die Temperatur über etwa 42 °C, denaturieren lebenswichtige Proteine. Darum ist sehr hohes Fieber gefährlich.
+D RGT-Regel :: Faustregel: 10 °C mehr verdoppeln bis verdreifachen die Geschwindigkeit einer Reaktion
+D Substratsättigung :: Zustand, in dem alle aktiven Zentren besetzt sind
+D kompetitive Hemmung :: Ein ähnlich gebauter Stoff besetzt das aktive Zentrum und verdrängt das Substrat
+D allosterische Hemmung :: Ein Hemmstoff bindet ausserhalb des aktiven Zentrums und verändert dessen Form
+S Temperatur und pH-Wert
+N Die Kurve der Enzymleistung steigt mit der Temperatur an, erreicht ein **Optimum** und fällt dann steil ab. Bei menschlichen Enzymen liegt es oft bei rund 37 °C.
+N Auch ein falscher pH-Wert verändert die Form des Enzyms. Im Dünndarm wirkt Pepsin darum kaum mehr.
+Q Warum fällt die Leistung eines Enzyms bei 60 °C steil ab?
++ Seine räumliche Form geht verloren
+- Die Teilchen bewegen sich langsamer
+- Das Substrat ist schon aufgebraucht
+! Bei Hitze bewegen sich Teilchen sogar schneller. Aber das denaturierte Enzym passt nicht mehr.
+P# Eine Reaktion verdoppelt ihr Tempo bei je 10 °C mehr. Wievielmal schneller läuft sie bei 30 °C als bei 10 °C? :: 4 ! Zweimal 10 °C mehr: $2 \cdot 2=4$.
+P Ein Enzym war eine Stunde im Kühlschrank. Was geschieht, wenn du es auf 37 °C erwärmst?
++ Es arbeitet wieder normal
+- Es ist zerstört und bleibt träge
+- Es wird vom Substrat verdrängt
+! Kälte macht Enzyme nur langsam. Hitze zerstört sie.
+S Mehr Substrat, mehr Tempo – bis zur Grenze
+N Trägst du das Tempo gegen die Substratkonzentration auf, entsteht die **Michaelis-Menten-Kurve**. Sie steigt zuerst stark und nähert sich dann dem Höchsttempo $V_{max}$.
+N Die Konzentration, bei der das halbe Höchsttempo erreicht ist, heisst **Michaelis-Konstante** $K_M$. Ein kleiner Wert bedeutet: Das Enzym bindet sein Substrat schon bei kleiner Menge gut.
+Q Alle Enzyme sind besetzt. Was bringt noch mehr Substrat?
++ Fast nichts, das Tempo bleibt gleich
+- Das Tempo verdoppelt sich nochmals
+- Das Tempo sinkt gegen null ab
+! Freie aktive Zentren fehlen. Nur mehr Enzym würde helfen.
+P# Ein Enzym schafft höchstens 80 Umsetzungen pro Sekunde. Wie viele sind es, wenn die Substratkonzentration gleich $K_M$ ist? :: 40 ! Bei $K_M$ ist das Tempo halb so gross wie das Höchsttempo.
+S Hemmung
+N Bei der **kompetitiven Hemmung** streiten Substrat und Hemmstoff um denselben Platz. Viel Substrat verdrängt den Hemmstoff wieder.
+N Bei der **allosterischen Hemmung** hilft mehr Substrat nicht, denn der Hemmstoff sitzt an einer anderen Stelle und verbiegt die Tasche. So wirkt oft das **Endprodukt** einer Kette auf das erste Enzym zurück. Ist genug davon da, stoppt die Herstellung.
+Q Woran erkennst du eine kompetitive Hemmung?
++ Viel Substrat hebt die Hemmung auf
+- Viel Substrat verstärkt die Hemmung
+- Der Hemmstoff zerlegt das Enzym
+! Der Hemmstoff wird aus dem aktiven Zentrum verdrängt.
+P Eine Zelle hat genug Isoleucin. Isoleucin bremst nun das erste Enzym seines eigenen Herstellungswegs. Wie heisst das?
++ Endprodukthemmung
+- Kompetitive Hemmung
+- Hitzedenaturierung
+! So stellt die Zelle nicht mehr her, als sie braucht.
+W Pepsin arbeitet im Magen gut, weil es dort sauer ist. :: Sein Optimum liegt bei etwa pH 2.
+W Ein kompetitiver Hemmstoff gleicht dem Substrat. :: Nur darum passt er ins aktive Zentrum.
+F Je heisser, desto schneller arbeitet ein Enzym, ohne Grenze. :: Über dem Optimum denaturiert es.
+F Ein allosterischer Hemmstoff bindet im aktiven Zentrum. :: Er bindet an einer anderen Stelle und verändert die Form.
+C Verliert ein Enzym durch Hitze seine Form, heisst das ___. :: Denaturierung :: Das geschieht auch beim Eierkochen.
+Z Welche Massnahme hilft gegen eine kompetitive Hemmung?
++ Mehr Substrat zugeben
+- Mehr Hemmstoff zugeben
+- Das Enzym auf 80 °C erhitzen
+! Viel Substrat verdrängt den Hemmstoff.
+X Bei welcher Temperatur arbeiten die meisten Enzyme des Menschen am besten?
++ Rund 37 °C
+- Rund 20 °C
+- Rund 60 °C
+! Das entspricht der Körpertemperatur.
+X Warum läuft eine Enzymkurve bei viel Substrat flach aus?
++ Alle aktiven Zentren sind besetzt
+- Die Enzyme sind denaturiert
+- Die Produkte werden wieder zu Substrat
+! Das ist die Substratsättigung.
+X Was gilt für die allosterische Hemmung?
++ Mehr Substrat hebt sie nicht auf
+- Der Hemmstoff gleicht dem Substrat
+- Sie zerstört das Enzym immer
+! Der Hemmstoff bindet ausserhalb des aktiven Zentrums.
+X Speichel spaltet Stärke bei pH 7. Was geschieht mit diesem Enzym im Magen bei pH 2?
++ Es verliert seine Form und wirkt kaum mehr
+- Es wirkt stärker, weil Säure Energie liefert
+- Es wirkt gleich gut, weil es unverändert bleibt
+! Weit weg vom Optimum wird das Enzym gehemmt oder denaturiert.
+FIG 2.0 0
+FIG 2.1 1 :: Am Anfang hilft mehr Substrat viel, später fast nichts mehr: Fast alle Enzyme sind besetzt. Gelb: das halbe Höchsttempo und die zugehörige Konzentration, also $K_M$.
+FIG 2.2 2 :: Kompetitive Hemmung: Rechts sitzt ein ähnlich geformter Stoff (rot) in der Tasche, das Substrat bleibt draussen.
+FIG 2.3 2 :: Allosterische Hemmung: Der Hemmstoff (rot) setzt sich unten fest. Dadurch verformt sich oben die Tasche.
+FIG 2.4 2

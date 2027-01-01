@@ -1,0 +1,158 @@
+# Die 3. Mendel'sche Regel | 🎲
+SUM Zwei Merkmale gleichzeitig verfolgen: Kreuzungsschema, neue Kombinationen und das Verhältnis 9 : 3 : 3 : 1.
+SRC Serlo – 2. Mendel'sche Regel | https://de.serlo.org/biologie/38664/2-mendelsche-regel
+SRC Serlo – Rekombination | https://de.serlo.org/biologie/115139/rekombination
+LIC CC BY-SA 4.0
+
+== Zwei Merkmale im Kreuzungsschema
+FROM 1 2
+HOOK Aus gelb-glatten und grün-runzligen Erbsen entstehen plötzlich gelb-runzlige. Die gab es vorher nicht.
+GOAL Du gibst die 3. Mendel'sche Regel an und stellst ein dihybrides Kreuzungsschema auf.
+T Ein Erbgang mit zwei Merkmalen heisst **dihybrid**. Bei Mendels Erbsen ist Gelb (G) dominant über Grün (g) und Glatt (R) dominant über Runzlig (r).
+T **3. Mendel'sche Regel (Unabhängigkeitsregel)**: Werden zwei Merkmale gleichzeitig vererbt, verteilen sich ihre Allele unabhängig voneinander. In der F2 treten neue Kombinationen auf.
+T Der Grund liegt in der **Meiose**: Die beiden Gene liegen auf verschiedenen Chromosomenpaaren. Jedes Paar trennt sich für sich, rein zufällig.
+T Die Regel gilt nur, wenn die Gene auf verschiedenen Chromosomen liegen (oder auf demselben sehr weit auseinander).
+K P: $GGRR \times ggrr$. F1: alle $GgRr$. F2: vier Phänotypen.
+K Jede Keimzelle erhält von jedem Gen genau ein Allel.
+E Neu kombiniert :: Die Eltern waren gelb-glatt und grün-runzlig. In der F2 gibt es auch gelb-runzlige und grün-glatte.
+D dihybrid :: mit zwei betrachteten Merkmalen
+D Unabhängigkeitsregel :: 3. Mendel'sche Regel: Allele verschiedener Gene werden unabhängig verteilt
+D Neukombination :: Verbindung von Merkmalen, die bei den Eltern nicht gemeinsam vorkam
+S Die Keimzellen
+N Die Pflanze $GgRr$ gibt von jedem Gen ein Allel weiter. Es gibt vier Sorten Keimzellen: **GR, Gr, gR, gr**, alle gleich häufig ($\frac{1}{4}$).
+N Häufiger Fehler: Eine Keimzelle heisst nie $Gg$ oder $Rr$. Das wären zwei Allele **desselben** Gens.
+Q Welche Keimzelle kann die Pflanze $GgRr$ bilden?
++ $gR$
+- $Gg$
+- $GgRr$
+! Eine Keimzelle hat genau ein Allel für die Farbe und eines für die Form.
+P# Wie viele verschiedene Sorten Keimzellen bildet eine Pflanze $GGRr$? :: 2 ! Nur $GR$ und $Gr$, denn bei der Farbe gibt es nur $G$.
+P Mit welcher Wahrscheinlichkeit ist eine Keimzelle von $GgRr$ gerade $gr$?
++ $\frac{1}{4}$
+- $\frac{1}{2}$
+- $\frac{1}{16}$
+! $\frac{1}{2}$ für $g$ mal $\frac{1}{2}$ für $r$.
+S Von P zu F2
+N $GGRR$ bildet nur $GR$, $ggrr$ nur $gr$. Alle **F1** sind darum $GgRr$, gelb und glatt. Das ist die 1. Regel.
+N Für die **F2** kreuzt du $GgRr \times GgRr$. Das Quadrat hat vier Spalten und vier Zeilen, also **16 Felder**.
+Q Wie sieht die F1 aus $GGRR \times ggrr$ aus?
++ Alle gelb und glatt
+- Alle grün und runzlig
+- Halb gelb-glatt, halb grün-runzlig
+! Alle haben den Genotyp $GgRr$.
+P# Wie viele Felder hat das Kombinationsquadrat für $GgRr \times Ggrr$, wenn du nur verschiedene Keimzellen einträgst? :: 8 ! Vier Sorten ($GR$, $Gr$, $gR$, $gr$) mal zwei Sorten ($Gr$, $gr$).
+P Zwei Gene liegen dicht nebeneinander auf demselben Chromosom. Gilt die 3. Regel?
++ Nein, sie werden meist zusammen vererbt
+- Ja, sie gilt für alle Gene ohne Ausnahme
+- Ja, aber nur für die dominanten Allele
+! Unabhängig verteilt werden Gene auf verschiedenen Chromosomen.
+W In der F2 können Merkmale neu kombiniert sein. :: Zum Beispiel gelb und runzlig.
+W Die 1. Mendel'sche Regel gilt auch bei zwei Merkmalen. :: Die F1 reinerbiger Eltern ist uniform: alle $GgRr$.
+F Gelb und glatt werden immer zusammen vererbt. :: Farbe und Form verteilen sich unabhängig.
+F Die Pflanze $GgRr$ bildet zwei Sorten Keimzellen. :: Es sind vier: $GR$, $Gr$, $gR$, $gr$.
+C Die 3. Mendel'sche Regel heisst auch ___. :: Unabhängigkeitsregel :: Farbe und Form beeinflussen einander nicht.
+O Ordne das Vorgehen :: Genotypen der Eltern aufschreiben :: Keimzellen bestimmen :: Felder des Quadrats füllen :: Phänotypen zählen
+Z Warum verteilen sich die Allele für Farbe und Form unabhängig?
++ Die Gene liegen auf verschiedenen Chromosomen
+- Die Gene liegen am gleichen Ort auf einem Chromosom
+- Die Gene werden vor der Meiose neu hergestellt
+! Jedes Chromosomenpaar trennt sich in der Meiose für sich.
+X Welche Keimzellen bildet die Pflanze $ggRr$?
++ $gR$ und $gr$
+- $gg$ und $Rr$
+- $GR$ und $gr$
+! Für die Farbe gibt es nur $g$.
+X Welche F2-Erbse ist neu kombiniert, wenn die Eltern $GGRR$ und $ggrr$ waren?
++ Eine grün-glatte
+- Eine gelb-glatte
+- Eine grün-runzlige
+! Gelb-glatt und grün-runzlig sahen schon die Eltern aus.
+X Eine gelb-glatte Erbse wird mit $ggrr$ gekreuzt. Es entstehen vier Phänotypen, alle gleich häufig. Welchen Genotyp hat sie?
++ $GgRr$
+- $GGRr$
+- $GGRR$
+! Nur $GgRr$ bildet vier Sorten Keimzellen zu gleichen Teilen.
+X Welcher Vorgang in der Zelle erklärt die 3. Mendel'sche Regel?
++ Zufällige Verteilung der Paare in der Meiose I
+- Trennung der Chromatiden in der Mitose
+- Verdopplung der DNA in der S-Phase
+! Welches Chromosom eines Paars zu welchem Pol geht, ist Zufall.
+FIG 1.0 intro
+FIG 1.1 0 :: Farbe und Form liegen auf verschiedenen Chromosomen. Von jedem Paar kommt eines in die Keimzelle, unabhängig vom anderen. Gezeigt ist GR, möglich sind auch Gr, gR und gr.
+FIG 1.2 1
+
+== Das Verhältnis 9 : 3 : 3 : 1
+FROM 1
+HOOK Statt sechzehn Felder auszufüllen, multiplizierst du zwei Brüche.
+GOAL Du berechnest Anteile und erwartete Anzahlen bei dihybriden Kreuzungen.
+T Aus $GgRr \times GgRr$ entstehen vier Phänotypen im Verhältnis $9:3:3:1$: 9 gelb-glatt, 3 gelb-runzlig, 3 grün-glatt, 1 grün-runzlig. Zusammen sind das 16 Teile.
+T Schneller geht es mit der **Produktregel**. Weil die Gene unabhängig sind, rechnest du jedes Merkmal für sich und **multiplizierst** die Anteile.
+T Gelb hat den Anteil $\frac{3}{4}$, Glatt auch $\frac{3}{4}$. Gelb-glatt hat also $\frac{3}{4}\cdot\frac{3}{4}=\frac{9}{16}$.
+T Das Verhältnis gilt nur für diese Kreuzung. Bei anderen Eltern beginnst du wieder bei den einzelnen Merkmalen.
+K Jedes Merkmal einzeln, dann multiplizieren.
+K Erwartete Anzahl = Anzahl Nachkommen mal Anteil.
+E Genotyp $GgRr$ :: $\frac{1}{2}\cdot\frac{1}{2}=\frac{1}{4}$, also 4 von 16 Feldern.
+D Produktregel :: Wahrscheinlichkeiten unabhängiger Ereignisse werden multipliziert
+D erwartete Anzahl :: Anzahl Nachkommen mal Wahrscheinlichkeit, ein Durchschnittswert
+D Phänotypenverhältnis :: Verhältnis, in dem die verschiedenen Erscheinungsformen auftreten
+M Erwartete Anzahl :: E = N \cdot \frac{k}{16} :: $N$ ist die Zahl der Nachkommen, $k$ die Zahl der passenden Felder von 16.
+B Zwei Merkmale berechnen :: Aus $GgRr \times GgRr$ entstehen 480 Erbsen. Wie viele gelb-runzlige erwartest du? :: 90 Erbsen
+B> Farbe allein: $Gg \times Gg$. :: P(\text{gelb})=\tfrac{3}{4}
+B> Form allein: $Rr \times Rr$. :: P(\text{runzlig})=\tfrac{1}{4}
+B> Multiplizieren. :: \tfrac{3}{4}\cdot\tfrac{1}{4}=\tfrac{3}{16}
+B> Mit der Anzahl multiplizieren. :: 480\cdot\tfrac{3}{16}=90
+S Phänotypen zählen
+N Merke dir die 16 Felder so: 9 zeigen **beide** dominanten Merkmale, je 3 zeigen **eines**, und 1 zeigt **keines**.
+Q Welcher Anteil der Nachkommen von $GgRr \times GgRr$ ist grün und runzlig?
++ $\frac{1}{16}$
+- $\frac{1}{4}$
+- $\frac{3}{16}$
+! $\frac{1}{4}\cdot\frac{1}{4}=\frac{1}{16}$. Nur $ggrr$ zeigt beide rezessiven Merkmale.
+P# Aus $GgRr \times GgRr$ entstehen 320 Erbsen. Wie viele gelb-glatte erwartest du? :: 180 ! $320 \cdot \frac{9}{16}=180$.
+P# Aus $GgRr \times GgRr$ entstehen 160 Erbsen. Wie viele grün-glatte erwartest du? :: 30 ! $160 \cdot \frac{3}{16}=30$.
+S Genotypen und andere Kreuzungen
+N Auch Genotypen gehen mit dem Produkt. Aus $Gg \times Gg$ entsteht $GG$ mit $\frac{1}{4}$, $Gg$ mit $\frac{1}{2}$ und $gg$ mit $\frac{1}{4}$. Für $GGrr$ rechnest du $\frac{1}{4}\cdot\frac{1}{4}=\frac{1}{16}$.
+N Bei $GgRr \times Ggrr$ ist die Farbe $3:1$, die Form aber $1:1$. Gelb-runzlig hat dann $\frac{3}{4}\cdot\frac{1}{2}=\frac{3}{8}$.
+N Ist ein Merkmal **intermediär**, hat Mischerbig ein eigenes Aussehen. Aus $Rr \times Rr$ wird dann $1:2:1$ statt $3:1$.
+Q Welcher Anteil der Nachkommen von $GgRr \times GgRr$ hat den Genotyp $GgRR$?
++ $\frac{1}{8}$
+- $\frac{1}{16}$
+- $\frac{1}{4}$
+! $Gg$: $\frac{1}{2}$, $RR$: $\frac{1}{4}$. Das Produkt ist $\frac{1}{8}$.
+P# Mit welcher Wahrscheinlichkeit entsteht aus $GgRr \times ggrr$ ein grün-runzliger Nachkomme? (als Bruch) :: 1/4 ! $\frac{1}{2}\cdot\frac{1}{2}=\frac{1}{4}$.
+P# Mit welcher Wahrscheinlichkeit entsteht aus $GgRr \times Ggrr$ ein grün-glatter Nachkomme? (als Bruch) :: 1/8 ! Grün $\frac{1}{4}$, glatt $\frac{1}{2}$. Das Produkt ist $\frac{1}{8}$.
+W Der Anteil gelber Erbsen aus $GgRr \times GgRr$ ist insgesamt $\frac{3}{4}$. :: $\frac{9}{16}+\frac{3}{16}=\frac{12}{16}$.
+W $9:3:3:1$ hat zusammen 16 Teile. :: $9+3+3+1=16$.
+F $GgRr \times ggrr$ ergibt $9:3:3:1$. :: Es ergibt $1:1:1:1$.
+F Alle gelb-glatten Nachkommen aus $GgRr \times GgRr$ sind reinerbig. :: Nur 1 von 9 ist $GGRR$.
+C Anteile unabhängiger Merkmale werden ___. :: multipliziert :: Wie beim Würfeln mit zwei Würfeln.
+Z Zu welcher Kreuzung gehört das Verhältnis $9:3:3:1$?
++ $GgRr \times GgRr$
+- $GGRR \times ggrr$
+- $GgRr \times ggrr$
+! Beide Eltern müssen in beiden Merkmalen mischerbig sein.
+X Von 800 Nachkommen aus $GgRr \times GgRr$ sind wie viele grün-runzlig zu erwarten?
++ 50
+- 100
+- 150
+! $800 \cdot \frac{1}{16}=50$.
+X Mit welcher Wahrscheinlichkeit ist ein gelb-glatter Nachkomme aus $GgRr \times GgRr$ ganz reinerbig?
++ $\frac{1}{9}$
+- $\frac{1}{16}$
+- $\frac{9}{16}$
+! Von 9 gelb-glatten Feldern ist eines $GGRR$.
+X Welches Verhältnis erwartest du bei $GgRr \times ggRr$ für gelb-glatt : gelb-runzlig : grün-glatt : grün-runzlig?
++ $3:1:3:1$
+- $9:3:3:1$
+- $1:1:1:1$
+! Farbe $1:1$, Form $3:1$. Gelb-glatt: $\frac{1}{2}\cdot\frac{3}{4}=\frac{3}{8}$.
+X Warum darfst du die Anteile von Farbe und Form multiplizieren?
++ Die Merkmale werden unabhängig vererbt
+- Die Merkmale liegen auf demselben Chromosom
+- Die Merkmale sind beide rezessiv
+! Nur bei Unabhängigkeit gilt die Produktregel.
+FIG 2.0 intro
+FIG 2.2 0
+FIG 2.1 1
+FIG 2.3 1
+TPL 2:t1 2:t2 2:t3 2:t4 2:t5 2:h1 2:h2 2:h3 2:h4

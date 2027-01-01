@@ -1,0 +1,181 @@
+# Stofftransport durch Membranen | 💧
+SUM Semipermeabilität, Diffusion, Osmose und aktiver Transport und warum die Zelle ohne sie nicht leben kann.
+SRC Serlo – Stofftransport durch Biomembranen | https://de.serlo.org/biologie/77078/stofftransport-durch-biomembranen
+SRC Serlo – Biomembranen | https://de.serlo.org/biologie/71649/biomembranen
+SRC Serlo – Diffusion | https://de.serlo.org/biologie/77149/diffusion
+SRC Serlo – Pflanzliche Zelle | https://de.serlo.org/biologie/71639/pflanzliche-zelle
+LIC CC BY-SA 4.0
+
+== Diffusion und Osmose
+FROM 1 2 3
+HOOK Salz auf Gurkenscheiben zieht Wasser heraus. Warum eigentlich?
+GOAL Du erklärst Semipermeabilität, Diffusion und Osmose und sagst voraus, wohin das Wasser strömt.
+T Teilchen in Flüssigkeiten und Gasen bewegen sich ständig von selbst. Darum verteilen sie sich, bis sie überall gleich dicht sind. Dieser Ausgleich heisst **Diffusion**. Er geht vom Ort hoher zum Ort tiefer Konzentration und braucht keine Energie aus ATP.
+T Die Zellmembran ist **semipermeabel** (halbdurchlässig), genauer: selektiv durchlässig. Kleine ungeladene Teilchen wie $\mathrm{O_2}$ und $\mathrm{CO_2}$ gehen leicht hindurch. Ionen und grosse wasserliebende Moleküle wie Glucose kommen allein kaum durch.
+T **Osmose** ist die Diffusion von Wasser durch eine semipermeable Membran. Das Wasser strömt zur Seite mit **mehr gelösten Teilchen**.
+K Diffusion: von viel zu wenig, ohne ATP.
+K Osmose: Wasser strömt dorthin, wo mehr gelöst ist.
+E Gurke und Salz :: Aussen ist viel Salz gelöst. Das Salz dringt kaum in die Zellen ein, aber Wasser strömt heraus.
+D Konzentration :: Menge eines gelösten Stoffs pro Volumen
+D semipermeabel :: für manche Teilchen durchlässig, für andere nicht
+D hypertonisch :: mit höherer Konzentration gelöster Teilchen als die Vergleichslösung
+D hypotonisch :: mit tieferer Konzentration gelöster Teilchen als die Vergleichslösung
+D Turgor :: Druck des Zellinhalts auf die Zellwand
+S Was durch die Membran kommt
+N Die Membran ist eine Doppelschicht aus Phospholipiden. Ihr Inneres meidet Wasser. Kleine **ungeladene** Teilchen schlüpfen hindurch, **geladene** prallen ab.
+N Für Ionen und Glucose gibt es Proteine: **Kanäle** sind Poren, **Carrier** klappen um und lassen den Stoff auf der anderen Seite frei. Geht es dabei vom Ort hoher zum Ort tiefer Konzentration, heisst das **erleichterte Diffusion**. Auch sie braucht kein ATP.
+N Wasser kommt langsam durch die Lipidschicht und viel schneller durch eigene Kanäle, die Aquaporine.
+Q Welches Teilchen gelangt ohne Hilfe am leichtesten durch die Membran?
++ $\mathrm{O_2}$
+- $\mathrm{Na^+}$
+- Glucose
+! $\mathrm{O_2}$ ist klein und ungeladen. $\mathrm{Na^+}$ ist geladen, Glucose gross und wasserliebend.
+P Glucose gelangt durch einen Carrier vom Blut in eine Zelle mit weniger Glucose. Wie heisst das?
++ Erleichterte Diffusion
+- Aktiver Transport
+- Osmose
+! Es geht bergab, von viel zu wenig. Ein Protein hilft, ATP ist nicht nötig.
+P Wann endet der Nettostrom bei der Diffusion?
++ Wenn die Konzentration überall gleich ist
+- Wenn die Teilchen sich nicht mehr bewegen
+- Wenn alle Teilchen auf einer Seite sind
+! Die Teilchen bewegen sich weiter, aber in beide Richtungen gleich viel.
+S Osmose: Wohin strömt das Wasser?
+N Vergleiche immer zwei Seiten. Aussen mehr gelöst als innen: Die Lösung aussen ist **hypertonisch**, Wasser verlässt die Zelle. Aussen weniger gelöst: Sie ist **hypotonisch**, Wasser strömt in die Zelle.
+N Sind beide Seiten gleich konzentriert, heissen sie **isotonisch**. Dann strömt gleich viel Wasser hinein wie hinaus.
+Q Reife Kirschen platzen bei Regen. Warum?
++ Wasser strömt in die zuckerreiche Frucht
+- Zucker strömt aus der Frucht ins Regenwasser
+- Regenwasser löst die Haut der Frucht auf
+! Innen ist viel mehr gelöst als im Regenwasser.
+P Eine Tierzelle liegt in reinem Wasser. Was geschieht?
++ Sie schwillt an und kann platzen
+- Sie verliert Wasser und schrumpft
+- Sie bleibt genau gleich gross
+! Reines Wasser ist hypotonisch, und die Tierzelle hat keine stützende Wand.
+G Eine Lösung mit mehr gelösten Teilchen als die Zelle ist ___. :: hypertonisch | hyperton :: Sie entzieht der Zelle Wasser. ! Die Zelle verliert darin Wasser.
+S Osmose bei Pflanzen
+N Strömt Wasser in die Vakuole, drückt der Zellinhalt gegen die Wand. Dieser Druck heisst **Turgor**. Er hält Blätter und Stängel straff.
+N In einer hypertonischen Lösung verliert die Zelle Wasser. Die Membran löst sich von der Zellwand ab. Das heisst **Plasmolyse**.
+Q Warum welkt Salat in einer salzigen Sauce?
++ Die Zellen verlieren Wasser an die Sauce
+- Die Zellen nehmen zu viel Wasser auf
+- Die Zellwände verdauen sich im Salz
+! Die Sauce ist hypertonisch. Der Turgor sinkt.
+P Was geschieht bei der Plasmolyse?
++ Die Membran löst sich von der Zellwand
+- Die Zellwand löst sich im Wasser auf
+- Die Vakuole füllt sich und drückt stark
+! Die Zelle hat Wasser verloren und schrumpft innerhalb der Wand.
+W Sauerstoff gelangt durch Diffusion in die Zelle. :: In der Zelle wird er verbraucht, also strömt neuer nach.
+W Bei der Osmose bewegt sich Wasser durch eine Membran. :: Die gelösten Teilchen werden dabei zurückgehalten.
+F Diffusion braucht ATP. :: Die Eigenbewegung der Teilchen genügt.
+F Wasser strömt zur Seite mit weniger gelösten Teilchen. :: Umgekehrt: Es strömt zur Seite mit mehr gelösten Teilchen.
+C Der Druck des Zellinhalts auf die Zellwand heisst ___. :: Turgor :: Ohne ihn welkt die Pflanze.
+Z Was bedeutet semipermeabel?
++ Nur bestimmte Teilchen kommen durch
+- Alle Teilchen kommen halb so schnell durch
+- Teilchen kommen nur von innen nach aussen
+! «Semi» heisst halb: halbdurchlässig.
+X Rote Blutkörperchen kommen in eine stark salzige Lösung. Was siehst du?
++ Sie schrumpfen
+- Sie platzen
+- Sie teilen sich
+! Die Lösung ist hypertonisch, Wasser strömt heraus.
+X Was unterscheidet erleichterte Diffusion von einfacher Diffusion?
++ Ein Membranprotein hilft mit
+- Die Zelle verbraucht dabei ATP
+- Der Stoff geht von wenig zu viel
+! Richtung und Antrieb sind gleich: von viel zu wenig, ohne ATP.
+X Warum platzt eine Pflanzenzelle in reinem Wasser nicht?
++ Die Zellwand hält dem Druck stand
+- Die Zellwand lässt kein Wasser durch
+- Die Vakuole gibt das Wasser sofort ab
+! Die Wand ist für Wasser durchlässig, aber fest.
+X Innen in der Zelle ist die Konzentration gelöster Stoffe kleiner als aussen. Wohin strömt Wasser?
++ Aus der Zelle hinaus
+- In die Zelle hinein
+- Es strömt gar nicht
+! Aussen ist mehr gelöst, also strömt das Wasser dorthin.
+FIG 1.1 0 :: Das Innere der Membran meidet Wasser und Ladung. $\mathrm{O_2}$ ist klein und ungeladen und kommt hindurch. :: ? => geht durch; mit Fragezeichen => (geht durch)
+FIG 1.2 0
+FIG 1.3 1 :: Der Zucker bleibt in der Kirsche, nur Wasser kann durch die Haut. Es strömt in beide Richtungen, aber mehr hinein, weil innen mehr gelöst ist. :: Wasser? => Wasser; Doppelpfeil mit Fragezeichen => Doppelpfeil
+FIG 1.4 2
+
+== Aktiver Transport
+FROM 1 2
+HOOK Deine Nervenzellen pumpen rund um die Uhr Natrium hinaus. Das kostet viel Energie, und ohne das denkst du nicht.
+GOAL Du erklärst den aktiven Transport und seine Bedeutung für den Zellstoffwechsel.
+T Diffusion gleicht Unterschiede aus. Eine lebende Zelle braucht aber Unterschiede: viel $\mathrm{K^+}$ innen, viel $\mathrm{Na^+}$ aussen. Sie muss Stoffe also auch **gegen das Konzentrationsgefälle** bewegen, von wenig zu viel.
+T Das heisst **aktiver Transport**. Er braucht Energie, meist aus der Spaltung von **ATP**, und ein Protein in der Membran, das wie eine **Pumpe** arbeitet.
+T Passiver Transport (Diffusion, erleichterte Diffusion, Osmose) läuft dagegen von selbst.
+K Aktiv: von wenig zu viel, mit Energie.
+K Passiv: von viel zu wenig, ohne Energie der Zelle.
+E Wurzel :: Im Boden sind nur wenige Mineralsalze gelöst. Die Wurzelzellen pumpen sie aktiv hinein. Das Wasser folgt dann durch Osmose.
+D aktiver Transport :: Transport durch die Membran gegen das Konzentrationsgefälle, mit Energieverbrauch
+D Konzentrationsgefälle :: Unterschied der Konzentration zwischen zwei Orten
+D Natrium-Kalium-Pumpe :: Membranprotein, das mit einem ATP drei $\mathrm{Na^+}$ hinaus und zwei $\mathrm{K^+}$ hinein befördert
+D Ionengradient :: ungleiche Verteilung eines Ions auf beiden Seiten der Membran
+S Die Natrium-Kalium-Pumpe
+N Innen binden drei $\mathrm{Na^+}$ an die Pumpe. ATP gibt ein Phosphat ab, die Pumpe **klappt um** und lässt $\mathrm{Na^+}$ aussen los.
+N Dann binden aussen zwei $\mathrm{K^+}$. Das Phosphat löst sich, die Pumpe klappt zurück und lässt $\mathrm{K^+}$ innen frei. Pro Runde verbraucht sie **ein ATP**.
+Q Warum braucht die Natrium-Kalium-Pumpe Energie?
++ Sie bewegt Ionen von wenig zu viel
+- Sie bewegt Ionen von viel zu wenig
+- Sie zerlegt Ionen in kleinere Teile
+! Innen ist wenig $\mathrm{Na^+}$, aussen viel. Trotzdem wird es hinausgepumpt.
+P# Die Natrium-Kalium-Pumpe verbraucht 10 ATP. Wie viele $\mathrm{Na^+}$ hat sie hinausgepumpt? :: 30 ! Pro ATP sind es drei.
+P Ein Gift stoppt die Bildung von ATP. Was geschieht mit dem Unterschied bei $\mathrm{Na^+}$ und $\mathrm{K^+}$?
++ Er gleicht sich langsam aus
+- Er wird immer grösser
+- Er bleibt für immer gleich
+! Die Pumpe steht, aber die Diffusion geht weiter.
+S Wozu die Zelle das braucht
+N **Nervensignale** entstehen, wenn $\mathrm{Na^+}$ plötzlich durch Kanäle einströmt. Das geht nur, weil die Pumpe vorher für den Unterschied gesorgt hat.
+N Der Ionengradient kann auch andere Stoffe antreiben. Im Darm strömt $\mathrm{Na^+}$ in die Zelle und nimmt dabei **Glucose** mit, auch gegen deren Gefälle. Das ist ein sekundär aktiver Transport.
+N Passiv kommen $\mathrm{O_2}$ herein und $\mathrm{CO_2}$ hinaus. Beides zusammen hält den **Stoffwechsel** am Laufen: Nährstoffe hinein, Abfall hinaus, und innen bleibt das Milieu stabil.
+Q Woher kommt die Energie, um Glucose im Darm zusammen mit $\mathrm{Na^+}$ aufzunehmen?
++ Aus dem Einstrom von $\mathrm{Na^+}$
+- Aus der Spaltung der Glucose
+- Aus der Wärme der Nahrung
+! Den Unterschied bei $\mathrm{Na^+}$ hat vorher die Pumpe mit ATP aufgebaut.
+P Wie wird eine Zelle $\mathrm{CO_2}$ aus der Zellatmung los?
++ Durch Diffusion
+- Durch Osmose
+- Durch eine Pumpe mit ATP
+! $\mathrm{CO_2}$ ist klein und ungeladen, und aussen ist weniger davon. Osmose betrifft Wasser.
+G Transport mit Energieverbrauch von wenig zu viel heisst ___ Transport. :: aktiver | aktiv :: Dafür braucht es eine Pumpe. ! Meist liefert ATP die Energie.
+W Für den aktiven Transport braucht es Membranproteine. :: Sie binden den Stoff und klappen mit Energie um.
+W Wurzelzellen nehmen Mineralsalze auch aktiv auf. :: Im Boden ist ihre Konzentration oft kleiner als in der Zelle.
+F Osmose ist eine Form des aktiven Transports. :: Wasser strömt ohne Energie der Zelle, also passiv.
+F Die Natrium-Kalium-Pumpe bringt Natrium in die Zelle hinein. :: Sie bringt $\mathrm{Na^+}$ hinaus und $\mathrm{K^+}$ hinein.
+C Die Energie für die Natrium-Kalium-Pumpe stammt aus der Spaltung von ___. :: ATP :: Der Akku der Zelle.
+O Ordne einen Umlauf der Natrium-Kalium-Pumpe :: $\mathrm{Na^+}$ bindet innen :: ATP gibt Phosphat ab, $\mathrm{Na^+}$ geht hinaus :: $\mathrm{K^+}$ bindet aussen :: Phosphat löst sich, $\mathrm{K^+}$ geht hinein
+Z Welcher Vorgang braucht Energie der Zelle?
++ Aufnahme eines Stoffs von wenig zu viel
+- Ausbreitung von $\mathrm{O_2}$ durch die Membran
+- Einstrom von Wasser in die Vakuole
+! $\mathrm{O_2}$ diffundiert, Wasser strömt durch Osmose.
+X Was haben erleichterte Diffusion und aktiver Transport gemeinsam?
++ Membranproteine sind beteiligt
+- Beide verbrauchen direkt ATP
+- Beide führen von wenig zu viel
+! Nur der aktive Transport braucht Energie und geht gegen das Gefälle.
+X In einer Zelle ist 30-mal mehr $\mathrm{K^+}$ als aussen. Wie bleibt das so?
++ Durch ständiges Pumpen mit ATP
+- Durch Osmose ohne jede Energie
+- Durch Diffusion von aussen nach innen
+! Diffusion würde den Unterschied ausgleichen.
+X Zellen mit viel aktivem Transport erkennst du oft an vielen …
++ Mitochondrien
+- Zellwänden
+- Zellkernen
+! Mitochondrien liefern das ATP für die Pumpen.
+X Welche Zuordnung stimmt?
++ Osmose – passiv, Wasser
+- Osmose – aktiv, Ionen
+- Diffusion – aktiv, Gase
+! Diffusion und Osmose laufen beide ohne Energie der Zelle.
+FIG 2.0 intro
+FIG 2.1 0 :: Mit dem Phosphat P vom ATP klappt die Pumpe um. Sie lässt drei $\mathrm{Na^+}$ aussen los. :: ? Na$^+$ => 3 Na$^+$
+FIG 2.2 0 :: Jetzt binden aussen zwei $\mathrm{K^+}$, das Phosphat P löst sich. Die Pumpe klappt zurück und gibt sie innen ab. :: ? K$^+$ => 2 K$^+$

@@ -1,0 +1,171 @@
+# Meiose und sexuelle Fortpflanzung | 🧬
+SUM Warum Keimzellen nur einen halben Chromosomensatz haben, wie die Meiose abläuft und was sie von der Mitose unterscheidet.
+SRC Serlo – Meiose (= Reifeteilung) | https://de.serlo.org/biologie/65164/meiose-reifeteilung
+SRC Serlo – Haploid und diploid | https://de.serlo.org/biologie/77988/haploid-und-diploid
+SRC Serlo – Rekombination | https://de.serlo.org/biologie/115139/rekombination
+LIC CC BY-SA 4.0
+
+== Wozu es die Meiose braucht
+FROM 2 1 3
+HOOK Hätten Eizelle und Spermium je 46 Chromosomen, hätte das Kind 92 und die Enkel 184.
+GOAL Du erklärst haploid und diploid und die zwei Aufgaben der Meiose.
+T Deine Körperzellen haben 46 Chromosomen: 23 von der Mutter und 23 vom Vater. Je zwei passen zusammen, sie sind **homolog**. Zellen mit zwei Sätzen heissen **diploid** ($2n$).
+T **Keimzellen** (Eizelle und Spermium) haben nur einen Satz. Sie sind **haploid** ($n$). Bei der **Befruchtung** verschmelzen zwei Keimzellen, und die **Zygote** ist wieder diploid.
+T Damit das aufgeht, muss der Satz vorher halbiert werden. Das macht die **Meiose** in den Keimdrüsen (Hoden und Eierstöcke).
+T Ihre zweite Aufgabe ist das **Mischen**. Jede Keimzelle erhält eine andere Kombination von Erbanlagen. Darum gleichen sich Geschwister nie ganz, ausser eineiige Zwillinge.
+K Aufgabe 1: diploid wird haploid, $2n \rightarrow n$.
+K Aufgabe 2: Erbanlagen neu kombinieren.
+E Mensch :: $n=23$, $2n=46$. Eizelle $23$ + Spermium $23$ = Zygote $46$.
+D homologe Chromosomen :: zwei gleich gebaute Chromosomen mit denselben Genen, eines von der Mutter, eines vom Vater
+D diploid :: mit zwei Chromosomensätzen, $2n$
+D haploid :: mit einem Chromosomensatz, $n$
+D Zygote :: befruchtete Eizelle
+S Ein Satz oder zwei
+N Homologe Chromosomen tragen **dieselben Gene**, aber nicht immer dieselbe Ausgabe davon. Chromatiden desselben Chromosoms sind dagegen Kopien voneinander.
+N Ohne Halbierung würde sich die Chromosomenzahl in jeder Generation **verdoppeln**.
+Q Woher stammen zwei homologe Chromosomen?
++ Eines von der Mutter, eines vom Vater
+- Beide durch Verdopplung in der S-Phase
+- Beide aus derselben Keimzelle
+! Durch Verdopplung entstehen Chromatiden, nicht homologe Chromosomen.
+P# Die Körperzellen eines Hundes haben 78 Chromosomen. Wie viele hat ein Spermium? :: 39 ! Die Hälfte: $78:2=39$.
+P# Eine Keimzelle der Erbse hat 7 Chromosomen. Wie viele hat eine Körperzelle der Erbse? :: 14 ! $2n=2\cdot 7=14$.
+S Zwei Wege zu neuen Mischungen
+N **Zufällige Verteilung**: Von jedem Paar gelangt zufällig das mütterliche oder das väterliche Chromosom in eine Keimzelle. Bei 23 Paaren gibt das $2^{23}$, also über 8 Millionen Möglichkeiten.
+N **Crossing-over**: Homologe Chromosomen tauschen Stücke aus. So entstehen Chromosomen, die es vorher nicht gab.
+N Dazu kommt der Zufall bei der **Befruchtung**: Irgendein Spermium trifft auf irgendeine Eizelle.
+Q Wie viele Kombinationen gibt es durch die zufällige Verteilung bei 3 Chromosomenpaaren?
++ 8
+- 6
+- 9
+! Pro Paar zwei Möglichkeiten: $2^3=8$.
+P# Ein Lebewesen hat $2n=8$. Wie viele Kombinationen ergibt die zufällige Verteilung in den Keimzellen? :: 16 ! Es sind 4 Paare, also $2^4=16$.
+P Welchen Vorteil hat die Vielfalt für eine Art?
++ Bei neuen Bedingungen überleben eher einige
+- Alle Nachkommen sind gleich gut angepasst
+- Die Nachkommen brauchen keine Nahrung mehr
+! Sind alle verschieden, kommt eher jemand mit einer neuen Krankheit oder Kälte zurecht.
+W Eizellen sind haploid. :: Sie enthalten beim Menschen 23 Chromosomen.
+W Crossing-over erhöht die genetische Vielfalt. :: Es mischt mütterliche und väterliche Stücke auf einem Chromosom.
+F Homologe Chromosomen sind immer völlig gleich. :: Sie tragen dieselben Gene, aber oft verschiedene Varianten davon.
+F Die Meiose findet in allen wachsenden Geweben statt. :: Sie findet nur in den Keimdrüsen statt. Im übrigen Körper läuft die Mitose ab.
+C Zellen mit zwei Chromosomensätzen heissen ___. :: diploid :: «di» heisst zwei.
+Z Welche menschliche Zelle hat 23 Chromosomen?
++ Spermium
+- Zygote
+- Hautzelle
+! Zygote und Hautzelle sind diploid mit 46.
+X Was geschähe ohne Meiose bei der sexuellen Fortpflanzung?
++ Die Chromosomenzahl würde sich jedes Mal verdoppeln
+- Die Chromosomenzahl würde sich jedes Mal halbieren
+- Die Nachkommen hätten nur Chromosomen der Mutter
+! Zwei diploide Zellen würden verschmelzen.
+X Was bedeutet $2n=46$?
++ 46 Chromosomen in zwei Sätzen
+- 46 Chromosomensätze in einer Zelle
+- Zwei Sätze mit je 46 Chromosomen
+! Ein Satz hat $n=23$ Chromosomen.
+X Warum sehen Geschwister verschieden aus?
++ Jede Keimzelle hat eine andere Mischung
+- Jede Keimzelle hat eine andere Chromosomenzahl
+- Jedes Kind bekommt nur Gene eines Elternteils
+! Verteilung, Crossing-over und Befruchtung sind zufällig.
+X Wo läuft beim Menschen die Meiose ab?
++ In Hoden und Eierstöcken
+- In der befruchteten Eizelle
+- In der Haut und im Darm
+! Haut, Darm und die befruchtete Eizelle teilen sich durch Mitose.
+FIG 1.0 intro
+FIG 1.1 0 :: Meiose und Befruchtung im Wechsel: So bleibt die Zahl der Chromosomen über Generationen gleich. :: ? => Befruchtung; links ein Fragezeichen => links die Befruchtung
+FIG 1.2 1
+
+== Ablauf der Meiose und Vergleich mit der Mitose
+FROM 1
+HOOK Einmal kopieren, zweimal teilen: So wird aus einer Zelle ein Quartett.
+GOAL Du beschreibst die beiden Teilungen der Meiose und nennst die Unterschiede zur Mitose.
+T Vor der Meiose wird die DNA **einmal verdoppelt**. Dann folgen **zwei Teilungen**. Aus einer diploiden Zelle entstehen vier haploide Zellen.
+T **Meiose I** trennt die **homologen Chromosomen**. Dabei halbiert sich der Chromosomensatz. **Meiose II** trennt die **Chromatiden**, ähnlich wie die Mitose.
+T Die Mitose dient Wachstum und Erneuerung und liefert gleiche Zellen. Die Meiose dient der Fortpflanzung und liefert verschiedene Zellen mit halbem Satz.
+K Meiose I: Paare trennen, $2n \rightarrow n$. Meiose II: Chromatiden trennen.
+K Mitose: 1 Teilung, 2 gleiche diploide Zellen. Meiose: 2 Teilungen, 4 verschiedene haploide Zellen.
+E Mensch :: Vor Meiose I: 46 Chromosomen mit je 2 Chromatiden. Nach Meiose I: 23 mit je 2. Nach Meiose II: 23 mit je 1.
+D Meiose :: zwei Teilungen, die aus einer diploiden Zelle haploide Keimzellen machen
+D Tetrade :: zwei gepaarte homologe Chromosomen mit zusammen vier Chromatiden
+D Crossing-over :: Austausch von Stücken zwischen Chromatiden homologer Chromosomen
+D Polkörper :: kleine Zelle, die bei der Bildung der Eizelle entsteht und abstirbt
+S Meiose I: Paare trennen
+N **Prophase I**: Homologe Chromosomen legen sich nebeneinander und bilden eine **Tetrade**. Jetzt geschieht das Crossing-over. **Metaphase I**: Die Paare stehen in der Mitte.
+N **Anaphase I**: Ganze Chromosomen wandern zu den Polen. Welches nach links und welches nach rechts geht, ist Zufall. Nach **Telophase I** gibt es zwei haploide Zellen.
+Q Was wird in der Anaphase I getrennt?
++ Die homologen Chromosomen
+- Die beiden Chromatiden
+- Die beiden DNA-Stränge
+! Die Chromatiden trennen sich erst in der Anaphase II.
+P Wann findet das Crossing-over statt?
++ In der Prophase I
+- In der Anaphase I
+- In der Prophase II
+! Nur dort liegen die homologen Chromosomen gepaart nebeneinander.
+P# Eine menschliche Zelle hat Meiose I hinter sich. Wie viele Chromosomen hat jede der beiden Tochterzellen? :: 23 ! Von jedem Paar ist eines dabei, noch mit zwei Chromatiden.
+S Meiose II: Chromatiden trennen
+N Ohne neue Verdopplung teilen sich beide Zellen nochmals. Jetzt trennen sich die **Chromatiden**. Es entstehen vier haploide Zellen.
+N Im **Hoden** werden daraus vier Spermien. Im **Eierstock** ist die Aufteilung ungleich: Eine grosse Eizelle bekommt fast das ganze Zellplasma, die übrigen Zellen sind kleine **Polkörper** und sterben ab.
+Q Was geschieht zwischen Meiose I und Meiose II nicht?
++ Eine Verdopplung der DNA
+- Eine Trennung der Zellen
+- Ein Aufbau neuer Spindeln
+! Darum wird der Satz wirklich kleiner: einmal kopiert, zweimal geteilt.
+P# Zehn Zellen im Hoden durchlaufen die ganze Meiose. Wie viele Spermien entstehen daraus? :: 40 ! Pro Zelle vier: $10 \cdot 4=40$.
+P Warum behält nur eine Zelle fast alles Zellplasma?
++ Sie muss den frühen Embryo versorgen
+- Sie muss schnell schwimmen können
+- Sie muss doppelt so viele Gene tragen
+! Schwimmen muss das Spermium. Die Eizelle ist ebenfalls haploid.
+S Mitose und Meiose im Vergleich
+N Achte bei einem Bild auf die Mitte der Zelle. Stehen dort **Paare** homologer Chromosomen, ist es Meiose I. Stehen **einzelne** Chromosomen in einer Reihe, ist es Mitose oder Meiose II.
+N Um Mitose und Meiose II zu unterscheiden, zählst du: Bei der Meiose II ist von jeder Sorte nur **ein** Chromosom da.
+Q Welcher Unterschied stimmt?
++ Die Mitose hat eine Teilung, die Meiose zwei
+- Die Mitose hat zwei Teilungen, die Meiose eine
+- Die Mitose bildet Keimzellen, die Meiose Hautzellen
+! Keimzellen entstehen beim Menschen durch Meiose.
+P Eine Zelle mit 6 Chromosomen teilt sich in zwei Zellen mit je 6 Chromosomen. Welche Teilung war es?
++ Mitose
+- Meiose I
+- Die ganze Meiose
+! Der Satz ist gleich geblieben. Bei Meiose I wären es je 3.
+W Die Meiose II ähnelt der Mitose. :: In beiden trennen sich die Chromatiden.
+W Nach der Meiose I sind die Zellen haploid. :: Von jedem Paar ist nur noch ein Chromosom da.
+F Vor der Meiose II wird die DNA nochmals verdoppelt. :: Verdoppelt wird nur einmal, vor der Meiose I.
+F Aus einer Mutterzelle im Eierstock entstehen vier Eizellen. :: Es entsteht eine Eizelle, dazu kleine Polkörper.
+C In der Meiose I trennen sich die ___ Chromosomen. :: homologen :: Eines stammt von der Mutter, eines vom Vater.
+O Ordne den Ablauf der Meiose :: DNA wird verdoppelt :: homologe Chromosomen paaren sich :: homologe Chromosomen trennen sich :: Chromatiden trennen sich :: vier haploide Zellen sind da
+Z Was liefert die Meiose, was die Mitose nicht liefert?
++ Genetisch verschiedene Zellen
+- Zellen mit einem Zellkern
+- Zellen mit vollem Chromosomensatz
+! Die Mitose liefert Zellen mit gleicher Erbinformation.
+X Was vergleicht Mitose und Meiose richtig?
++ Mitose: 2 diploide Zellen, Meiose: 4 haploide
+- Mitose: 4 haploide Zellen, Meiose: 2 diploide
+- Mitose: 2 haploide Zellen, Meiose: 4 diploide
+! Ausgangspunkt ist beide Male eine diploide Zelle.
+X In der Mitte der Zelle stehen gepaarte homologe Chromosomen. Welche Phase ist das?
++ Metaphase I
+- Metaphase II
+- Metaphase der Mitose
+! Nur in der Meiose I paaren sich homologe Chromosomen.
+X Ein Tier hat $2n=20$. Wie viele Chromosomen hat eine Zelle nach der Meiose II?
++ 10
+- 5
+- 20
+! Halbiert wird nur einmal, in der Meiose I.
+X Welcher Vorgang mischt mütterliche und väterliche Stücke innerhalb eines Chromosoms?
++ Crossing-over
+- Zufällige Verteilung
+- Cytokinese
+! Die zufällige Verteilung mischt nur ganze Chromosomen.
+FIG 2.0 intro
+FIG 2.2 0
+FIG 2.3 1
+FIG 1.3 1

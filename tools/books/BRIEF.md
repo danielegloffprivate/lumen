@@ -28,7 +28,7 @@ Check: `python3 tools/found/check_pack.py <file>`.
 ## From a free textbook
 
 Used as long as the publishers of the books have not given permission: Serlo (CC BY-SA 4.0), Grund-Wissen
-(CC BY-NC-SA 3.0), German Wikibooks (CC BY-SA 4.0). The rules above stay, with these differences:
+(CC BY-NC-SA 3.0), German Wikibooks and Wikipedia (CC BY-SA 4.0; Wikipedia only where the textbooks have nothing). The rules above stay, with these differences:
 
 1. Write a short text file, not JSON: `python3 tools/found/write.py` explains the format at the top of the file and turns
    it into the lesson. Model: `tools/books/texts/mathematik-02.txt`.

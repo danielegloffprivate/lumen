@@ -1,0 +1,177 @@
+# Prokaryoten- und Eukaryotenzelle im Mikroskop | 🔬
+SUM Zellen ohne und mit Zellkern vergleichen und ihre Teile auf Bildern des Licht- und des Elektronenmikroskops erkennen.
+SRC Serlo – Die prokaryotische Zelle | https://de.serlo.org/biologie/40572/die-prokaryotische-zelle
+SRC Serlo – Der Zellkern | https://de.serlo.org/biologie/77992/der-zellkern
+SRC Serlo – Tierische Zelle | https://de.serlo.org/biologie/71631/tierische-zelle
+SRC Serlo – Der Golgi-Apparat | https://de.serlo.org/biologie/133567/der-golgi-apparat
+SRC Serlo – Das Endoplasmatische Retikulum | https://de.serlo.org/biologie/133613/das-endoplasmatische-retikulum
+LIC CC BY-SA 4.0
+
+== Zellen ohne und mit Zellkern
+FROM 1 2 3
+HOOK Ein Bakterium ist etwa zehnmal kürzer als eine Hautzelle, und ihm fehlt etwas Wichtiges: der Zellkern.
+GOAL Du vergleichst den Bau von Prokaryoten- und Eukaryotenzelle.
+T Alle Lebewesen bestehen aus Zellen. Es gibt zwei Bautypen. **Prokaryoten** sind Bakterien und Archaeen. Ihre Zelle heisst **Procyte** und hat **keinen Zellkern**.
+T **Eukaryoten** sind Tiere, Pflanzen, Pilze und Einzeller mit Zellkern. Ihre Zelle heisst **Eucyte**. Sie ist meist viel grösser und durch Membranen in Räume geteilt.
+T Solche Räume und andere Bauteile mit eigener Aufgabe heissen **Organellen**. So können in der Eucyte verschiedene Arbeiten gleichzeitig ablaufen, ohne sich zu stören.
+T Beide Zelltypen haben eine Zellmembran, Zellplasma (Cytoplasma), DNA und Ribosomen.
+K Procyte: kein Zellkern, keine Organellen mit Membran, DNA liegt frei im Zellplasma.
+K Eucyte: Zellkern und viele Räume mit eigener Membran.
+E Grösse :: Ein Bakterium ist oft etwa 2 µm lang, eine Hautzelle etwa 20 µm. Ein Mikrometer (µm) ist ein Tausendstel Millimeter.
+D Procyte :: Zelle der Prokaryoten, ohne Zellkern
+D Eucyte :: Zelle der Eukaryoten, mit Zellkern und Membranräumen
+D Ribosom :: kleines Teilchen, an dem Proteine hergestellt werden
+D Plasmid :: kleiner DNA-Ring, den viele Bakterien zusätzlich haben
+S Die Procyte
+N Die DNA ist meist ein einziger grosser **Ring**. Sie liegt ohne Hülle im Zellplasma. Viele Bakterien haben dazu kleine Ringe, die **Plasmide**.
+N Bei fast allen liegt aussen um die Membran eine feste **Zellwand**. Sie stützt die Zelle und schützt sie vor dem Platzen. Manche Bakterien haben eine **Geissel** (Flagellum) zum Schwimmen und feine Härchen (**Pili**) zum Anheften.
+Q Wo liegt die DNA eines Bakteriums?
++ Frei im Zellplasma
+- In einem Zellkern
+- In der Zellwand
+! Darum heissen sie Prokaryoten: Sie haben keinen Zellkern.
+P Womit bewegt sich ein Bakterium im Wasser fort?
++ Mit der Geissel
+- Mit der Zellwand
+- Mit den Ribosomen
+! Die Geissel heisst auch Flagellum.
+G Kleine zusätzliche DNA-Ringe in Bakterien heissen ___. :: Plasmide | Plasmid :: Sie sind wichtig für die Gentechnik. ! Sie tragen zum Beispiel Gene für die Resistenz gegen Antibiotika.
+S Die Eucyte
+N Im **Zellkern** liegt die DNA, umgeben von einer doppelten Membran. Sie ist auf mehrere Chromosomen verteilt.
+N Weitere Räume sind zum Beispiel das endoplasmatische Retikulum (ER), der Golgi-Apparat und die Mitochondrien. Die Ribosomen im Zellplasma sind etwas **grösser** als bei Prokaryoten.
+N Mitochondrien und Chloroplasten haben eigene DNA und kleine Ribosomen wie Bakterien. Vermutlich stammen sie von Bakterien ab, die vor sehr langer Zeit in grösseren Zellen weiterlebten (**Endosymbiontentheorie**).
+Q Welcher Bauteil kommt in beiden Zelltypen vor?
++ Ribosom
+- Mitochondrium
+- Golgi-Apparat
+! Auch Bakterien müssen Proteine herstellen. Organellen mit Membran fehlen ihnen.
+P Warum ist es für die Eucyte nützlich, in Räume geteilt zu sein?
++ Verschiedene Reaktionen stören sich nicht
+- Die Zelle braucht dadurch keine Energie
+- Die Zelle braucht dadurch keine Ribosomen
+! Jeder Raum kann eigene Bedingungen haben, zum Beispiel einen anderen pH-Wert.
+P# Ein Bakterium ist 2 µm lang, eine Hautzelle 20 µm. Wievielmal länger ist die Hautzelle? :: 10 ! $20:2=10$.
+W Auch Bakterien haben eine Zellmembran. :: Die Zellmembran begrenzt jede Zelle.
+W Pilze sind Eukaryoten. :: Ihre Zellen haben einen Zellkern.
+F Prokaryoten haben keine Erbinformation. :: Sie haben DNA, aber ohne Zellkern.
+F Bakterien stellen ihre Proteine in Mitochondrien her. :: Proteine entstehen an Ribosomen, und Mitochondrien haben Bakterien nicht.
+C Die Zelle eines Bakteriums hat keinen ___. :: Zellkern :: Dort liegt bei dir die DNA.
+Z Welche Lebewesen sind Prokaryoten?
++ Bakterien und Archaeen
+- Bakterien und Pilze
+- Pilze und Pflanzen
+! Pilze und Pflanzen haben einen Zellkern.
+X Was unterscheidet die Eucyte von der Procyte?
++ Sie hat Organellen mit Membran
+- Sie besitzt eine Zellmembran
+- Sie enthält DNA und Ribosomen
+! Zellmembran, DNA und Ribosomen haben beide.
+X Welche Aussage über Ribosomen stimmt?
++ Sie sind bei Prokaryoten kleiner
+- Sie fehlen bei Prokaryoten ganz
+- Sie liegen nur im Zellkern
+! Beide Zelltypen stellen an Ribosomen Proteine her.
+X Wozu dient die Zellwand eines Bakteriums?
++ Sie gibt Halt und schützt vor dem Platzen
+- Sie enthält die DNA und steuert die Zelle
+- Sie stellt die Energie für die Zelle bereit
+! Strömt Wasser ein, hält die Wand dem Druck stand.
+X Eine Zelle hat eine Zellwand, Ribosomen und einen DNA-Ring ohne Hülle. Was ist es?
++ Eine Bakterienzelle
+- Eine Pflanzenzelle
+- Eine Tierzelle
+! Pflanzen- und Tierzellen haben einen Zellkern.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.3 1
+
+== Was Licht- und Elektronenmikroskop zeigen
+FROM 2 4 5 3
+HOOK Mit Licht siehst du, dass eine Zelle einen Kern hat. Mit Elektronen siehst du die Löcher in seiner Hülle.
+GOAL Du erklärst den Unterschied der beiden Mikroskope und erkennst Zellteile auf Bildern.
+T Das **Lichtmikroskop** arbeitet mit sichtbarem Licht und Linsen aus Glas. Es kann Punkte trennen, die rund 0,2 µm auseinanderliegen. Diese Grenze heisst **Auflösung**. Auch lebende Zellen und Farben sind sichtbar.
+T Das **Elektronenmikroskop** arbeitet mit einem Strahl aus Elektronen im Vakuum. Seine Auflösung ist mehr als hundertmal besser. Die Zellen sind dabei immer tot, die Bilder zuerst schwarz-weiss.
+T Auf einem Bild fragst du: Gibt es einen Zellkern? Siehst du nur Umrisse oder auch Membranen und feine Schichten? So erkennst du Zelltyp und Mikroskop.
+K Lichtmikroskop: Zellen, Zellkern, Chloroplasten, auch lebend.
+K Elektronenmikroskop: Membranen, Ribosomen, Feinbau der Organellen, nie lebend.
+E Zellkern :: Im Lichtmikroskop ein runder Fleck, oft mit dunklerem Kernkörperchen. Im Elektronenmikroskop siehst du die doppelte Hülle mit Poren.
+D Auflösung :: kleinster Abstand, bei dem zwei Punkte noch getrennt erscheinen
+D Transmissionselektronenmikroskop (TEM) :: Elektronen durchstrahlen einen sehr dünnen Schnitt und zeigen das Innere
+D Rasterelektronenmikroskop (REM) :: Ein Elektronenstrahl tastet die Oberfläche ab und zeigt sie räumlich
+D Mikrometer und Nanometer :: $1\ \mathrm{mm}=1000\ \mathrm{\mu m}$ und $1\ \mathrm{\mu m}=1000\ \mathrm{nm}$
+S Wie weit kommst du?
+N Eine Hautzelle (20 µm) und ein Bakterium (2 µm) siehst du im Lichtmikroskop. Ein Ribosom ist nur etwa 25 nm gross, das sind 0,025 µm. Dafür brauchst du ein **Elektronenmikroskop**.
+N Stärker vergrössern hilft beim Lichtmikroskop nicht weiter. Das Bild wird grösser, aber nicht schärfer, weil die **Auflösung** fehlt.
+Q Welches Mikroskop brauchst du, um Ribosomen zu sehen?
++ Das Elektronenmikroskop
+- Ein stärkeres Lichtmikroskop
+- Jedes gute Schulmikroskop
+! Ribosomen sind kleiner als die Grenze von 0,2 µm.
+P# Wie viele Nanometer sind 0,2 µm? :: 200 ! $0{,}2 \cdot 1000=200$.
+P Du willst sehen, wie sich ein lebender Einzeller bewegt. Was nimmst du?
++ Ein Lichtmikroskop
+- Ein Transmissionselektronenmikroskop
+- Ein Rasterelektronenmikroskop
+! Im Vakuum des Elektronenmikroskops überlebt die Zelle nicht.
+S Zwei Arten von Elektronenmikroskopen
+N Beim **TEM** gehen die Elektronen durch einen hauchdünnen Schnitt. Wo Membranen oder Metallsalze im Weg sind, bleibt das Bild dunkel. So siehst du das Innere der Zelle.
+N Beim **REM** tastet der Strahl die Oberfläche ab, die mit einer dünnen Metallschicht überzogen ist. So entsteht ein räumliches Bild von aussen.
+Q Ein Bild zeigt ein Mitochondrium im Schnitt mit allen Falten. Womit entstand es?
++ Mit dem TEM
+- Mit dem REM
+- Mit der Lupe
+! Nur beim TEM gehen die Elektronen durch den Schnitt und zeigen das Innere.
+P Was zeigt das REM besonders gut?
++ Die Form der Oberfläche
+- Das Innere eines Organells
+- Die echten Farben der Zelle
+! Farben in solchen Bildern werden nachträglich am Computer eingesetzt.
+S Organellen auf dem Bild erkennen
+N **Zellkern**: gross, rundlich, doppelte Hülle mit Poren. **Mitochondrium**: oval, glatte äussere und gefaltete innere Membran.
+N **Golgi-Apparat**: Stapel flacher Membransäckchen mit Bläschen am Rand. **Raues ER**: Membranen mit Punkten, das sind Ribosomen. **Glattes ER**: Membranen ohne Punkte.
+Q Du siehst einen Stapel flacher Säckchen mit Bläschen am Rand. Was ist es?
++ Der Golgi-Apparat
+- Ein Mitochondrium
+- Das raue ER
+! Ein Mitochondrium hat gefaltete Innenmembranen in einer Hülle, das raue ER trägt Punkte.
+P Woran erkennst du das raue ER?
++ An den Ribosomen auf der Membran
+- An den Poren in der doppelten Hülle
+- An der gefalteten inneren Membran
+! Poren hat der Zellkern, die gefaltete Innenmembran das Mitochondrium.
+G Das ovale Organell mit gefalteter Innenmembran heisst ___. :: Mitochondrium | Mitochondrion :: Dort läuft die Zellatmung ab. ! Die Falten heissen Cristae.
+W Im Lichtmikroskop kannst du lebende Zellen beobachten. :: Licht und Luft schaden der Zelle nicht.
+W Das Elektronenmikroskop löst feiner auf als das Lichtmikroskop. :: Es zeigt Abstände im Bereich von Nanometern.
+F Der Zellkern ist nur im Elektronenmikroskop sichtbar. :: Er ist mehrere Mikrometer gross und schon im Lichtmikroskop zu sehen.
+F Ein REM-Bild zeigt das Innere der Zelle im Schnitt. :: Das macht das TEM. Das REM zeigt die Oberfläche.
+C Der kleinste Abstand, bei dem du zwei Punkte noch getrennt siehst, heisst ___. :: Auflösung :: Nicht dasselbe wie die Vergrösserung.
+Z Was begrenzt ein Lichtmikroskop?
++ Die Auflösung von etwa 0,2 µm
+- Die Grösse der Zelle von 20 µm
+- Die Farbe der untersuchten Zelle
+! Kleinere Abstände verschwimmen zu einem Punkt.
+X Ein Schwarz-Weiss-Bild zeigt doppelte Membranen und Kernporen. Womit wurde es gemacht?
++ Mit einem Elektronenmikroskop
+- Mit einem Lichtmikroskop
+- Mit einer starken Lupe
+! Kernporen sind für das Lichtmikroskop viel zu klein.
+X Auf einem Bild siehst du ein Stäbchen mit Wand, ohne Kern und ohne Membranräume. Was ist es?
++ Eine Procyte
+- Eine Eucyte
+- Ein Zellkern
+! Zellkern und Membranräume fehlen nur der Procyte.
+X Warum wird ein Präparat für das TEM so dünn geschnitten?
++ Damit Elektronen hindurchgehen
+- Damit die Zelle weiterleben kann
+- Damit die Farben sichtbar werden
+! Ein dicker Schnitt würde alle Elektronen aufhalten.
+X Was siehst du im Lichtmikroskop sicher nicht?
++ Die Membranen des rauen ER
+- Die Zellwand einer Pflanzenzelle
+- Den Zellkern einer Hautzelle
+! Eine Membran ist nur etwa 7 bis 10 nm dick.
+FIG 2.0 0
+FIG 2.1 1
+FIG 2.4 1
+FIG 2.2 2 :: Ein Mitochondrium im Schnitt: aussen glatt, innen stark gefaltet (gelb).
+FIG 2.3 2 :: Der Golgi-Apparat: Bläschen bringen Proteine (gelb) an die eine Seite des Stapels, auf der anderen Seite gehen Bläschen weg.

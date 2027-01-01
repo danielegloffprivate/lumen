@@ -1,0 +1,174 @@
+# Die 1. und 2. Mendel'sche Regel | 🌱
+SUM Kreuzungen mit einem Merkmal aufstellen, Nachkommen vorhersagen und vom Ergebnis auf die Eltern schliessen.
+SRC Serlo – 1. Mendel'sche Regel | https://de.serlo.org/biologie/38658/1-mendelsche-regel
+SRC Serlo – 2. Mendel'sche Regel | https://de.serlo.org/biologie/38664/2-mendelsche-regel
+LIC CC BY-SA 4.0
+
+== 1. Regel: die Uniformitätsregel
+FROM 1
+HOOK Gelbe Erbse mal grüne Erbse gibt lauter gelbe Erbsen. Wo ist das Grün geblieben?
+GOAL Du gibst die 1. Mendel'sche Regel an und wendest sie an.
+T Der Mönch Gregor Mendel kreuzte im 19. Jahrhundert Erbsen und zählte die Nachkommen. Heute wissen wir: Für ein Merkmal hat jede Pflanze zwei Erbanlagen, die **Allele**, je eine von jedem Elternteil.
+T Sind beide Allele gleich, ist die Pflanze **reinerbig** (homozygot): $AA$ oder $aa$. Sind sie verschieden, ist sie **mischerbig** (heterozygot): $Aa$.
+T Bei Mischerbigen setzt sich oft ein Allel durch. Es heisst **dominant** und bekommt einen Grossbuchstaben. Das andere heisst **rezessiv** und bekommt den kleinen Buchstaben.
+T **1. Mendel'sche Regel (Uniformitätsregel)**: Kreuzt man zwei reinerbige Eltern, die sich in einem Merkmal unterscheiden, sind alle Nachkommen der ersten Generation untereinander gleich.
+K P = Eltern, F1 = Kinder, F2 = Enkel.
+K $AA \times aa$ gibt nur $Aa$.
+K Monohybrid heisst: Man betrachtet nur ein Merkmal.
+E Erbse :: A = gelb (dominant), a = grün (rezessiv). $AA \times aa$ ergibt F1: alle $Aa$, alle gelb.
+D Allel :: Variante eines Gens
+D reinerbig (homozygot) :: beide Allele sind gleich
+D mischerbig (heterozygot) :: die beiden Allele sind verschieden
+D dominant :: Allel, das sich bei Mischerbigen im Aussehen durchsetzt
+D rezessiv :: Allel, das sich nur zeigt, wenn es doppelt vorhanden ist
+S Von den Eltern zur F1
+N Eine Keimzelle trägt nur **ein** Allel. Die Pflanze $AA$ gibt immer $A$ weiter, die Pflanze $aa$ immer $a$. Darum gibt es nur eine Kombination: $Aa$.
+N Alle F1-Pflanzen sehen gleich aus und haben dieselben Allele. Das meint **uniform**.
+Q Reinerbig gelbe Erbsen ($AA$) werden mit grünen ($aa$) gekreuzt. Wie sieht die F1 aus?
++ Alle gelb, alle $Aa$
+- Alle gelb, alle $AA$
+- Halb gelb, halb grün
+! Jede F1-Pflanze erhält $A$ von einem und $a$ vom anderen Elternteil.
+P Welche Keimzellen bildet eine Pflanze $aa$?
++ Nur solche mit $a$
+- Nur solche mit $aa$
+- Solche mit $A$ und mit $a$
+! In eine Keimzelle gelangt nur eines der beiden Allele.
+G Eine Pflanze mit den Allelen $Aa$ ist ___. :: mischerbig | heterozygot :: Die beiden Allele sind verschieden. ! Mit $AA$ oder $aa$ wäre sie reinerbig.
+S Reziprok und intermediär
+N Es spielt keine Rolle, welche Sorte den Pollen liefert. Die umgekehrte Kreuzung heisst **reziproke Kreuzung** und gibt dasselbe Ergebnis.
+N Nicht immer setzt sich ein Allel durch. Bei der Wunderblume ergibt Rot mal Weiss **Rosa**. Dieser Erbgang heisst **intermediär**. Auch hier ist die F1 uniform: Alle sind rosa.
+Q Rote Wunderblumen ($RR$) werden mit weissen ($WW$) gekreuzt. Wie sieht die F1 aus?
++ Alle rosa
+- Alle rot
+- Halb rot, halb weiss
+! Im intermediären Erbgang liegt die F1 zwischen den Eltern.
+P Im ersten Versuch liefert die gelbe Erbsensorte den Pollen, im zweiten die grüne. Was erwartest du?
++ Beide Male die gleiche F1
+- Im zweiten Versuch nur grüne F1
+- Im zweiten Versuch halb grüne F1
+! Das zeigt die reziproke Kreuzung.
+W Die F1 zweier reinerbiger Sorten ist uniform. :: Das sagt die 1. Mendel'sche Regel.
+W Ein rezessives Merkmal zeigt sich nur bei $aa$. :: Ein einziges dominantes Allel überdeckt es.
+F In der F1 ist das Allel für Grün verloren gegangen. :: Es ist noch da, nur überdeckt: Alle sind $Aa$.
+F Bei intermediärem Erbgang gilt die 1. Regel nicht. :: Sie gilt auch dort: Alle F1 sehen gleich aus, nämlich dazwischen.
+C Ein Allel, das sich im Aussehen durchsetzt, heisst ___. :: dominant :: Gegenteil von rezessiv.
+Z Für welche Eltern gilt die 1. Mendel'sche Regel?
++ Reinerbige Eltern, verschieden im Merkmal
+- Mischerbige Eltern, gleich im Merkmal
+- Beliebige Eltern der gleichen Art
+! Nur reinerbige Eltern bilden je eine einzige Sorte Keimzellen.
+X Zwei Sorten werden gekreuzt, und die F1 ist halb rot und halb weiss (Rot ist dominant). Was folgt daraus?
++ Die rote Elternpflanze war mischerbig
+- Die rote Elternpflanze war reinerbig
+- Die weisse Elternpflanze war mischerbig
+! $Rr \times rr$ gibt halb $Rr$, halb $rr$. Mit $RR$ wären alle rot.
+X Glatte Samen sind dominant über runzlige. Welche Kreuzung gibt sicher nur glatte Nachkommen?
++ $RR \times rr$
+- $Rr \times rr$
+- $Rr \times Rr$
+! Jeder Nachkomme erhält ein $R$.
+X Was ist die F1?
++ Die erste Tochtergeneration
+- Die Generation der Eltern
+- Die Generation der Enkel
+! Eltern heissen P, Enkel F2.
+X Wie erkennst du einen intermediären Erbgang an der F1 reinerbiger Eltern?
++ Die F1 liegt zwischen den Eltern
+- Die F1 gleicht genau einem Elternteil
+- Die F1 gleicht je zur Hälfte einem der Eltern
+! Gleicht sie einem Elternteil, ist der Erbgang dominant-rezessiv.
+FIG 1.1 0
+FIG 1.2 0 :: Jede Keimzelle trägt nur ein Allel. Bei der Befruchtung kommen eines von links und eines von rechts zusammen: immer Aa. :: ? ? => A a; mit Fragezeichen => mit A a
+FIG 2.4 1 :: Intermediärer Erbgang bei der Wunderblume: RR ist rot, RW rosa, WW weiss.
+
+== 2. Regel: die Spaltungsregel
+FROM 2
+HOOK In der zweiten Generation ist das Grün plötzlich wieder da, und zwar bei rund jeder vierten Erbse.
+GOAL Du wendest die 2. Mendel'sche Regel mit dem Kombinationsquadrat an.
+T **2. Mendel'sche Regel (Spaltungsregel)**: Kreuzt man die mischerbigen Nachkommen der F1 untereinander, spaltet sich die F2 in einem festen Zahlenverhältnis auf.
+T Im **dominant-rezessiven** Erbgang ist das Verhältnis im Aussehen $3:1$. Im **intermediären** Erbgang ist es $1:2:1$.
+T Der Grund: Jede Pflanze $Aa$ bildet zur Hälfte Keimzellen mit $A$ und zur Hälfte mit $a$. Welche sich treffen, ist Zufall. Das **Kombinationsquadrat** zeigt alle Möglichkeiten.
+T Die Verhältnisse sind **Erwartungen**. Bei wenigen Nachkommen kann das Ergebnis deutlich abweichen, bei vielen liegt es nahe daran.
+K $Aa \times Aa$: $\frac{1}{4}\,AA$, $\frac{1}{2}\,Aa$, $\frac{1}{4}\,aa$.
+K Dominant-rezessiv: $3:1$. Intermediär: $1:2:1$.
+E Zählen :: Bei 400 Erbsen aus $Aa \times Aa$ erwartest du rund 300 gelbe und 100 grüne.
+D Kombinationsquadrat :: Tabelle, in der du die Keimzellen beider Eltern kombinierst
+D F2 :: zweite Tochtergeneration, entsteht aus der Kreuzung von F1 mit F1
+D Testkreuzung :: Kreuzung mit einer reinerbig rezessiven Pflanze, um die Allele der anderen herauszufinden
+B Eine Kreuzung lösen :: Zwei gelbe Erbsenpflanzen $Aa$ werden gekreuzt. Welcher Anteil der Nachkommen ist grün? :: $\frac{1}{4}$, also 25 Prozent
+B> Keimzellen bestimmen: jede Pflanze gibt zur Hälfte $A$ und zur Hälfte $a$. :: Aa \rightarrow \tfrac{1}{2}\,A,\ \tfrac{1}{2}\,a
+B> Quadrat füllen: vier gleich wahrscheinliche Felder. :: AA,\ Aa,\ Aa,\ aa
+B> Aussehen zuordnen: grün ist nur $aa$. :: \text{gelb}:\text{grün}=3:1
+B> Anteil ablesen. :: P(\text{grün})=\tfrac{1}{4}
+S Das Kombinationsquadrat
+N Schreibe die Keimzellen der einen Pflanze über die Spalten, die der anderen vor die Zeilen. In jedes Feld kommen **beide Buchstaben**. Jedes Feld ist gleich wahrscheinlich.
+N Aus $Aa \times Aa$ werden die Felder $AA$, $Aa$, $Aa$, $aa$. Drei davon sind gelb, eines ist grün.
+Q Welcher Anteil der Nachkommen von $Aa \times Aa$ ist mischerbig?
++ $\frac{1}{2}$
+- $\frac{1}{4}$
+- $\frac{3}{4}$
+! Zwei von vier Feldern zeigen $Aa$.
+P# Aus $Aa \times Aa$ entstehen 200 Erbsen. Gelb (A) ist dominant. Wie viele grüne erwartest du? :: 50 ! $200 \cdot \frac{1}{4}=50$.
+P# Aus $Aa \times Aa$ entstehen 120 Erbsen. Wie viele mit den Allelen $AA$ erwartest du? :: 30 ! $120 \cdot \frac{1}{4}=30$.
+S Andere Kreuzungen
+N **Intermediär**: Rosa mal rosa ($RW \times RW$) gibt $\frac{1}{4}$ rote, $\frac{1}{2}$ rosa und $\frac{1}{4}$ weisse Wunderblumen. Hier siehst du jeder Pflanze ihre Allele an.
+N **Mischerbig mal rezessiv**: $Aa \times aa$ gibt halb $Aa$ und halb $aa$, also $1:1$.
+Q Rosa Wunderblumen ($RW$) werden mit weissen ($WW$) gekreuzt. Was erwartest du?
++ Halb rosa, halb weiss
+- Alle rosa
+- Halb rot, halb weiss
+! Die Hälfte erhält $R$ von der rosa Pflanze und ist $RW$, die andere Hälfte ist $WW$.
+P# Zwei rosa Wunderblumen ($RW \times RW$) haben 80 Nachkommen. Wie viele rosa erwartest du? :: 40 ! Die Hälfte ist $RW$.
+P Welche Kreuzung ergibt im Aussehen $1:1$?
++ $Aa \times aa$
+- $Aa \times Aa$
+- $AA \times aa$
+! $Aa \times Aa$ gibt $3:1$, $AA \times aa$ gibt nur dominante.
+S Die Testkreuzung
+N Eine gelbe Erbse kann $AA$ oder $Aa$ sein. Das siehst du nicht. Kreuze sie mit einer grünen ($aa$). Sind **alle** Nachkommen gelb, war sie vermutlich $AA$. Taucht **Grün** auf, war sie sicher $Aa$.
+Q Eine gelbe Erbse wird mit $aa$ gekreuzt. Von 40 Nachkommen sind 19 grün. Welche Allele hat sie?
++ $Aa$
+- $AA$
+- $aa$
+! Grüne Nachkommen ($aa$) brauchen von beiden Eltern ein $a$.
+P Warum nimmt man für die Testkreuzung eine Pflanze $aa$?
++ Sie steuert nur $a$ bei und verdeckt nichts
+- Sie steuert nur $A$ bei und hebt Gelb hervor
+- Sie hat besonders viele Nachkommen mit Gelb
+! So zeigt das Aussehen direkt, was die andere Pflanze weitergibt.
+W Aus zwei gelben Erbsen können grüne entstehen. :: Wenn beide $Aa$ sind, ist ein Viertel $aa$.
+W Im intermediären Erbgang verrät das Aussehen die Allele. :: Mischerbige haben ein eigenes Aussehen.
+F $3:1$ bedeutet, dass von vier Nachkommen immer genau einer grün ist. :: Es ist eine Erwartung. Bei vier Nachkommen können auch null oder zwei grün sein.
+F $Aa \times aa$ ergibt $3:1$. :: Es ergibt $1:1$.
+C Die 2. Mendel'sche Regel heisst auch ___. :: Spaltungsregel :: Sie beschreibt, was aus $Aa \times Aa$ entsteht.
+O Ordne das Vorgehen bei einer Kreuzung :: Allele der Eltern aufschreiben :: Keimzellen bestimmen :: Quadrat ausfüllen :: Aussehen zuordnen und Anteile zählen
+Z Welches Verhältnis im Aussehen hat die F2 im intermediären Erbgang?
++ $1:2:1$
+- $3:1$
+- $1:1$
+! Reinerbig, mischerbig, reinerbig: drei verschiedene Aussehen.
+X Schwarzes Fell (B) ist dominant über braunes (b). Zwei schwarze Meerschweinchen haben ein braunes Junges. Welche Allele haben die Eltern?
++ Beide $Bb$
+- Beide $BB$
+- Eines $BB$, eines $Bb$
+! Das braune Junge ist $bb$ und hat von jedem Elternteil ein $b$.
+X Die F2 einer Kreuzung zählt 302 rote und 98 weisse Blüten. Was passt am besten?
++ Dominant-rezessiv, $3:1$
+- Intermediär, $1:2:1$
+- Testkreuzung, $1:1$
+! $302:98$ liegt nahe bei $300:100$.
+X Mit welcher Wahrscheinlichkeit ist ein gelber Nachkomme aus $Aa \times Aa$ reinerbig?
++ $\frac{1}{3}$
+- $\frac{1}{4}$
+- $\frac{1}{2}$
+! Von den drei gelben Feldern ist eines $AA$.
+X Warum spaltet sich die F2 auf?
++ Jede Keimzelle erhält nur eines der beiden Allele
+- Jede Keimzelle erhält immer beide Allele zusammen
+- Jede Keimzelle verändert die Allele durch Mutation
+! In der Meiose trennen sich die Allele $A$ und $a$.
+FIG 2.0 intro
+FIG 2.1 0 :: Jede Keimzelle bekommt nur eines der zwei Allele, mit gleicher Chance A oder a. Je eine von links und von rechts treffen sich.
+FIG 2.2 0
+FIG 2.3 2 :: Testkreuzung: Wäre die gelbe Pflanze AA, gäbe es nur gelbe Nachkommen. In der Ernte sind aber auch grüne. Die Pflanze ist also Aa. :: deine Ernte => die Ernte; ?? => Aa

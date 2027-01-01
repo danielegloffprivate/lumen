@@ -1,4 +1,5 @@
 // The light list of games says the same as the games themselves.
+import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { app, readJson } from './app.mjs';
@@ -35,7 +36,10 @@ test('each block gets the same games as the code would say', async () => {
 });
 
 test('least played exercises come first', () => {
-  const lb = { id: 'rm-biologie-biologie-01-1', terms: [], quiz: [], facts: [], cloze: [], sequences: [], keyPoints: [] };
+  // (any block with several exercises: lessons come and go)
+  const block = (id) => ({ id: `rm-${id}`, terms: [], quiz: [], facts: [], cloze: [], sequences: [], keyPoints: [] });
+  const lb = ['musik', 'biologie', 'chemie', 'geschichte'].flatMap((o) => Object.keys(JSON.parse(fs.readFileSync(new URL(`../lumen/js/data/exercises/${o}.json`, import.meta.url))))).map(block)
+    .find((b) => handsOnFor(b, { plays: {} }).length > 2);
   const [first, ...rest] = handsOnFor(lb, { plays: {} });
   assert.ok(rest.length >= 2);
   assert.equal(handsOnFor(lb, { plays: { [first.id]: 1 } }).at(-1).id, first.id);

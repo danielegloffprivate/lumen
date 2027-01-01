@@ -2,7 +2,7 @@
 {"v": 2, "packs": {option: {lernziel id: content hash}}, "off": {…}}. When a pack's hash changes, the app imports it
 again (same ids, so the learner's progress carries over).
 On are the packs written from a book or a free textbook: every block names a page ("location": "Seite …") or a page of
-Serlo, Grund-Wissen or Wikibooks with its licence. The older ones are listed under "off": the app doesn't show them, the
+Serlo, Grund-Wissen, Wikibooks or Wikipedia with its licence. The older ones are listed under "off": the app doesn't show them, the
 tests still use them. A Lernziel switches itself on as soon as its file is replaced by such a lesson.
 Pages of the learner's own books are added without touching a lesson: tools/books/refs/<option>.json,
 {"mathematik-02": {"1": [["Seite 64, Title – Section", "https://…"]]}} (Lernziel, number of the block). They end up
@@ -14,7 +14,7 @@ base = root / 'lumen/js/data/found'
 ns = {}
 exec((root / 'tools/found/check_pack.py').read_text(encoding='utf-8').split('bad = 0')[0], ns)  # check() without a process per file
 idx, off, bad, courses = {}, {}, [], {}
-named = re.compile(r'Seiten? \d|(Serlo|Grund-Wissen|Wikibooks) – .+, CC BY')
+named = re.compile(r'Seiten? \d|(Serlo|Grund-Wissen|Wikibooks|Wikipedia) – .+, CC BY')
 is_on = lambda pack: all(any(named.match(str(s.get('location') or '')) for s in b.get('sources') or []) for g in pack['groups'] for b in g['blocks'])
 books = {}
 for f in sorted((root / 'tools/books/refs').glob('*.json')): books |= json.loads(f.read_text(encoding='utf-8'))

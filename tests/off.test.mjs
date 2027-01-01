@@ -15,7 +15,7 @@ test('every lesson that is on names a page of a book or a free textbook in each 
       const pack = await readJson(`js/data/found/${option}/${lz}.json`);
       for (const b of pack.groups.flatMap((g) => g.blocks)) {
         n++;
-        assert.ok(b.sources.some((s) => /^(Seite \d|(Serlo|Grund-Wissen|Wikibooks) – .+, CC BY)/.test(s.location) && pack.topic.sources[s.source - 1]), `${lz}: ${b.title}`);
+        assert.ok(b.sources.some((s) => /^(Seite \d|(Serlo|Grund-Wissen|Wikibooks|Wikipedia) – .+, CC BY)/.test(s.location) && pack.topic.sources[s.source - 1]), `${lz}: ${b.title}`);
       }
       assert.ok(!(lz in (index.off[option] || {})), lz);
     }

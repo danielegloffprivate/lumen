@@ -61,7 +61,7 @@ Passing checks do not prove that a lesson is right. That is the accuracy agents'
 ## Accuracy sources
 
 - Exam goals: `lumen/js/data/lernziele/`.
-- Rules for lessons and their sources: `tools/found/AGENT_BRIEF.md`. Lessons are built only from real, named sources, in our own words. Only lessons from the learner's books or from free textbooks (Serlo, Grund-Wissen, Wikibooks) are on (rules: `tools/books/BRIEF.md`): every block names its page and licence. Klett, hep/Orell Füssli, Edubase and Compendio books are not read or used for new lessons without the publisher's written permission; once it is there, `tools/books/refs/<option>.json` adds their pages to the lessons. The older ones from web sources stand under `off` in `found-index.json` and are not shown; the tests still use them. What the books lack is in `tools/books/gaps.json`.
+- Rules for lessons and their sources: `tools/found/AGENT_BRIEF.md`. Lessons are built only from real, named sources, in our own words. Only lessons from the learner's books or from free textbooks (Serlo, Grund-Wissen, Wikibooks, Wikipedia) are on (rules: `tools/books/BRIEF.md`): every block names its page and licence. Klett, hep/Orell Füssli, Edubase and Compendio books are not read or used for new lessons without the publisher's written permission; once it is there, `tools/books/refs/<option>.json` adds their pages to the lessons. The older ones from web sources stand under `off` in `found-index.json` and are not shown; the tests still use them. What the books lack is in `tools/books/gaps.json`.
 - Exercise formats: `tools/exercises/FORMAT.md`. Drawings: `tools/figures/FORMAT.md`.
 
 ## Look and language

@@ -1,0 +1,170 @@
+# Gen, Allel, Genotyp und Phänotyp | 🔤
+SUM Die vier Grundbegriffe der Genetik sauber unterscheiden und an Beispielen richtig brauchen.
+SRC Serlo – Was sind Gene? | https://de.serlo.org/biologie/266935/was-sind-gene
+SRC Serlo – Was sind Chromosomen? | https://de.serlo.org/biologie/70854/was-sind-chromosomen
+SRC Serlo – 1. Mendel'sche Regel | https://de.serlo.org/biologie/38658/1-mendelsche-regel
+LIC CC BY-SA 4.0
+
+== Gen und Allel
+FROM 1 2
+HOOK Alle Menschen haben dasselbe Gen für die Blutgruppe. Trotzdem gibt es verschiedene Blutgruppen.
+GOAL Du definierst Gen, Genort und Allel und ordnest sie auf dem Chromosom ein.
+T Ein **Gen** ist ein Abschnitt der DNA mit einer bestimmten Information. Meist ist es der Bauplan für ein **Protein**. Proteine bewirken dann Merkmale.
+T Jedes Gen hat seinen festen Platz auf einem Chromosom, den **Genort**. Auf homologen Chromosomen liegt dasselbe Gen am gleichen Ort.
+T Von vielen Genen gibt es Varianten mit leicht anderer Basenfolge. Sie heissen **Allele**. Das Gen ist das «Thema», das Allel die «Ausgabe» davon.
+T Von jedem Gen auf den Autosomen hast du **zwei Allele**, eines von der Mutter und eines vom Vater. Sie können gleich oder verschieden sein.
+K Gen = Abschnitt der DNA. Allel = Variante dieses Gens.
+K Zwei Allele pro Gen: gleich = reinerbig, verschieden = mischerbig.
+E Blütenfarbe :: Das Gen bestimmt die Blütenfarbe. Seine Allele heissen zum Beispiel R (rot) und W (weiss).
+D Gen :: DNA-Abschnitt mit einer bestimmten Information, meist dem Bauplan eines Proteins
+D Allel :: Variante eines Gens
+D Genort :: fester Platz eines Gens auf dem Chromosom (Genlocus)
+D Genom :: gesamte Erbinformation eines Lebewesens
+S Vom Gen zum Merkmal
+N Beispiel Blüte: Das Gen enthält den Bauplan für ein Enzym. Das Enzym stellt einen roten Farbstoff her, und der Farbstoff macht die Blüte rot. Ein verändertes Allel liefert vielleicht ein Enzym, das nicht arbeitet. Die Blüte bleibt weiss.
+N Der Mensch hat rund 20 000 Gene für Proteine. An den meisten Merkmalen sind **mehrere Gene** beteiligt, etwa an der Haarfarbe oder der Körpergrösse.
+Q Wie führt ein Gen meist zu einem Merkmal?
++ Es enthält den Bauplan für ein Protein
+- Es wandert selbst an die richtige Körperstelle
+- Es verwandelt sich selbst in einen Farbstoff
+! Die Proteine erledigen die Arbeit, das Gen bleibt im Zellkern.
+P Was ist ein Gen?
++ Ein Abschnitt der DNA
+- Ein ganzes Chromosom
+- Ein Teil eines Proteins
+! Ein Chromosom trägt Hunderte bis Tausende von Genen.
+S Gen oder Allel?
+N Falsch: «Er hat das Gen für Blutgruppe A.» Richtig: «Er hat das **Allel** A des Blutgruppen-Gens.» Das Gen haben alle, nur die Allele unterscheiden sich.
+N Von einem Gen kann es in der Bevölkerung **viele Allele** geben. Beim AB0-Blutgruppen-Gen sind es drei wichtige: A, B und 0. Ein einzelner Mensch trägt davon aber nur zwei.
+Q Welcher Satz braucht die Begriffe richtig?
++ Vom Blutgruppen-Gen gibt es die Allele A, B und 0
+- Vom Blutgruppen-Allel gibt es die Gene A, B und 0
+- Die Blutgruppe A hat ein Gen, die Blutgruppe 0 keines
+! Allele sind Varianten eines Gens.
+P# Von einem Gen auf einem Autosom gibt es in der Bevölkerung 5 Allele. Wie viele verschiedene davon kann ein einzelner Mensch höchstens haben? :: 2 ! Er hat zwei homologe Chromosomen, also zwei Genorte.
+G Die Varianten eines Gens heissen ___. :: Allele | Allel :: Zum Beispiel A, B und 0. ! Sie unterscheiden sich in der Basenfolge.
+W Zwei homologe Chromosomen tragen dieselben Gene am gleichen Ort. :: Die Allele können aber verschieden sein.
+W Ein Merkmal kann von mehreren Genen abhängen. :: Das gilt zum Beispiel für die Haarfarbe.
+F Gen und Allel bedeuten dasselbe. :: Ein Allel ist eine Variante eines Gens.
+F Ein Mensch kann beim AB0-Gen die Allele A, B und 0 gleichzeitig haben. :: Er hat nur zwei Chromosomen 9, also höchstens zwei Allele.
+C Der feste Platz eines Gens auf dem Chromosom heisst ___. :: Genort :: Auch Genlocus genannt.
+O Ordne von gross nach klein :: Zellkern :: Chromosom :: Gen :: einzelne Base
+Z Was unterscheidet zwei Allele desselben Gens?
++ Ihre Basenfolge
+- Ihr Chromosomentyp
+- Ihr Genort
+! Sie liegen am gleichen Ort auf homologen Chromosomen.
+X Zwei Schwestern haben verschiedene Blutgruppen. Was stimmt?
++ Sie haben dasselbe Gen, aber andere Allele
+- Sie haben dieselben Allele, aber andere Gene
+- Sie haben verschiedene Gene und andere Genorte
+! Das Blutgruppen-Gen haben alle Menschen.
+X Was bezeichnet das Genom?
++ Die gesamte Erbinformation
+- Ein Paar gleicher Allele
+- Den Ort eines Gens
+! Dazu gehört die ganze DNA, auch zwischen den Genen.
+X Eine Körperzelle hat an einem Genort die Allele G und g. Woher stammen sie?
++ Von jedem Elternteil eines
+- Beide von der Mutter
+- Beide vom Vater
+! Auf dem mütterlichen und dem väterlichen Chromosom liegt je eines.
+X Warum kann ein verändertes Allel eine weisse statt einer roten Blüte ergeben?
++ Das Enzym für den Farbstoff fehlt oder wirkt nicht
+- Das Gen für die Farbe wandert auf ein anderes Chromosom
+- Die Pflanze hat dadurch ein Chromosom zu wenig
+! Ohne arbeitendes Enzym entsteht kein roter Farbstoff.
+FIG 3.0 intro
+FIG 1.1 0 :: Der DNA-Abschnitt ist das Gen: der Bauplan, der zum Farbstoff und damit zur roten Blüte führt (vereinfacht). :: ? => Gen
+FIG 1.2 1 :: Auf beiden Chromosomen des Paars liegt das Gen für die Blütenfarbe gleich hoch, hier mit zwei verschiedenen Allelen. :: ? => Genort
+FIG 3.3 1
+
+== Genotyp und Phänotyp
+FROM 1 3
+HOOK Zwei Erbsen sehen genau gleich aus und haben trotzdem andere Nachkommen.
+GOAL Du unterscheidest Genotyp und Phänotyp und schliesst vom einen auf das andere.
+T Der **Genotyp** ist die Kombination der Allele eines Lebewesens. Oft meint man nur das betrachtete Gen, zum Beispiel $Gg$.
+T Der **Phänotyp** ist das, was davon sichtbar oder messbar wird: Farbe, Form, Blutgruppe, auch eine Krankheit.
+T Bei einem dominant-rezessiven Merkmal haben $GG$ und $Gg$ **denselben Phänotyp**. Vom Aussehen kannst du dann nicht sicher auf den Genotyp schliessen.
+T Der Phänotyp hängt auch von der **Umwelt** ab. Nahrung, Licht und Training verändern ihn, nicht aber den Genotyp.
+K Genotyp: die Allele. Phänotyp: das Erscheinungsbild.
+K Rezessiver Phänotyp: Genotyp ist sicher reinerbig.
+E Erbse :: Genotypen $GG$, $Gg$ und $gg$. Phänotypen: gelb, gelb und grün.
+D Genotyp :: Kombination der Allele eines Lebewesens
+D Phänotyp :: alle erkennbaren Merkmale eines Lebewesens
+D homozygot :: reinerbig, zwei gleiche Allele
+D heterozygot :: mischerbig, zwei verschiedene Allele
+D kodominant :: beide Allele zeigen sich nebeneinander im Phänotyp
+S Gleich aussen, verschieden innen
+N Schreibe den Genotyp immer mit **zwei** Buchstaben, den Phänotyp in Worten. «$Gg$» ist ein Genotyp, «gelb» ein Phänotyp.
+N Ist eine Erbse grün (rezessiv), muss sie $gg$ sein. Ist sie gelb, bleibt offen: $GG$ oder $Gg$.
+Q Gelb (G) ist dominant über Grün (g). Was weisst du sicher über eine gelbe Erbse?
++ Sie hat mindestens ein Allel G
+- Sie hat den Genotyp $GG$
+- Sie hat den Genotyp $Gg$
+! Beide Genotypen ergeben Gelb.
+P Welche Angabe ist ein Phänotyp?
++ Runzliger Samen
+- $Rr$
+- Heterozygot
+! $Rr$ und heterozygot beschreiben den Genotyp.
+P# Wie viele verschiedene Genotypen sind mit den zwei Allelen G und g möglich? :: 3 ! $GG$, $Gg$ und $gg$.
+S Blutgruppen: dominant und kodominant
+N Die Allele A und B sind dominant über 0. Genotyp $AA$ oder $A0$ ergibt Blutgruppe A, $00$ ergibt Blutgruppe 0.
+N A und B zusammen sind **kodominant**: Beim Genotyp $AB$ tragen die roten Blutkörperchen beide Merkmale. Bei **intermediären** Merkmalen entsteht dagegen eine Mischform, etwa Rosa aus Rot und Weiss.
+Q Welche Genotypen sind bei Blutgruppe B möglich?
++ $BB$ und $B0$
+- $BB$ und $AB$
+- $B0$ und $00$
+! $AB$ ergibt Blutgruppe AB, $00$ Blutgruppe 0.
+P Ein Kind hat Blutgruppe 0, seine Mutter Blutgruppe A. Welchen Genotyp hat die Mutter?
++ $A0$
+- $AA$
+- $AB$
+! Das Kind ist $00$ und hat von der Mutter ein Allel 0 erhalten.
+S Einfluss der Umwelt
+N Himalaya-Kaninchen sind am Körper weiss und nur an Ohren, Nase und Pfoten dunkel. Ihr Enzym für den Farbstoff arbeitet nur an **kühlen** Körperstellen. Der Genotyp ist überall gleich, der Phänotyp nicht.
+Q Eineiige Zwillinge haben den gleichen Genotyp, aber einer ist muskulöser. Was zeigt das?
++ Die Umwelt prägt den Phänotyp mit
+- Die Umwelt hat die Allele getauscht
+- Der Genotyp ist doch verschieden
+! Training verändert den Körper, nicht die Allele.
+P Eine Pflanze wird im Dunkeln blass. Im Licht wird sie wieder grün. Was hat sich geändert?
++ Nur der Phänotyp
+- Nur der Genotyp
+- Genotyp und Phänotyp
+! Die Erbanlagen sind gleich geblieben.
+W Zwei Lebewesen mit gleichem Phänotyp können verschiedene Genotypen haben. :: $GG$ und $Gg$ sind beide gelb.
+W Wer Blutgruppe 0 hat, ist für dieses Gen reinerbig. :: Der Genotyp ist $00$, denn 0 ist rezessiv.
+F Die Blutgruppe AB ist ein Beispiel für einen intermediären Erbgang. :: Beide Merkmale treten nebeneinander auf. Das ist kodominant.
+F Der Genotyp ändert sich, wenn du viel trainierst. :: Training ändert nur den Phänotyp.
+C Die Kombination der Allele eines Lebewesens heisst ___. :: Genotyp :: Gegenstück zum Phänotyp.
+Z Was ist «Blutgruppe A»?
++ Ein Phänotyp
+- Ein Genotyp
+- Ein Gen
+! Die Genotypen dazu sind $AA$ und $A0$.
+X Langes Haar ist bei Katzen rezessiv (l). Welchen Genotyp hat eine langhaarige Katze?
++ $ll$
+- $Ll$
+- $LL$
+! Rezessive Merkmale zeigen sich nur reinerbig.
+X Ein Vater hat Blutgruppe AB, die Mutter 0. Welche Blutgruppen können ihre Kinder haben?
++ A oder B
+- AB oder 0
+- A, B, AB oder 0
+! Die Kinder sind $A0$ oder $B0$.
+X Welche Aussage braucht die Begriffe richtig?
++ Der Genotyp $Rr$ führt zum Phänotyp «glatt»
+- Der Phänotyp $Rr$ führt zum Genotyp «glatt»
+- Das Allel $Rr$ führt zum Gen «glatt»
+! Allele stehen im Genotyp, das Aussehen ist der Phänotyp.
+X Warum kannst du bei einem intermediären Merkmal den Genotyp am Aussehen ablesen?
++ Jeder Genotyp hat seinen eigenen Phänotyp
+- Alle Genotypen haben denselben Phänotyp
+- Nur reinerbige Lebewesen kommen vor
+! Mischerbige sehen anders aus als beide Reinerbigen.
+FIG 2.0 0
+FIG 1.3 0 :: Links und in der Mitte sind beide Allele gleich: reinerbig. Rechts sind sie verschieden: mischerbig. :: ? => mischerbig; mit Fragezeichen beschriftet => mischerbig
+FIG 2.2 1
+FIG 2.1 1 :: Links setzt sich Rot durch (dominant). Beim Löwenmäulchen rechts liegt der Nachkomme zwischen den Eltern (intermediär).

@@ -1,0 +1,100 @@
+# ATP, der Energieträger der Zelle | 🔋
+SUM Wie ATP gebaut ist, wofür die Zelle es braucht und wie sie es ständig neu bildet.
+SRC Serlo – Energieträger | https://de.serlo.org/biologie/86766/energietraeger
+SRC Serlo – Stofftransport durch Biomembranen | https://de.serlo.org/biologie/77078/stofftransport-durch-biomembranen
+LIC CC BY-SA 4.0
+
+== ATP: Bau, Aufgaben und Kreislauf
+FROM 1 2
+HOOK Dein Körper enthält nur wenig ATP. Trotzdem setzt er jeden Tag viele Kilogramm davon um.
+GOAL Du beschreibst den Bau von ATP und erklärst, wie es Energie überträgt und wieder gebildet wird.
+T **ATP** heisst Adenosintriphosphat. Es besteht aus der Base **Adenin**, dem Zucker **Ribose** und **drei Phosphatgruppen** in einer Kette.
+T Spaltet die Zelle mit Wasser das letzte Phosphat ab, entstehen **ADP** (Adenosindiphosphat) und ein einzelnes Phosphat. Dabei wird Energie frei, denn die Produkte liegen energetisch tiefer als ATP und Wasser.
+T Diese Energie treibt Arbeit in der Zelle an: Muskeln bewegen, Stoffe durch Membranen pumpen, grosse Moleküle aufbauen. Alle Lebewesen nutzen ATP. Es ist der **universelle Energieträger**.
+T ATP ist kein Vorrat für lange Zeit. Die Zelle bildet es laufend neu, mit der Energie aus dem Abbau der Nahrung oder in Pflanzen auch mit Licht.
+K ATP → ADP + P: Energie wird frei.
+K ADP + P → ATP: Energie muss hinein.
+K ATP überträgt Energie, Fett und Glykogen speichern sie.
+E Akku :: ATP ist wie ein geladener Akku, ADP wie ein leerer. Zellatmung und Lichtreaktion laden ihn wieder auf.
+D ATP :: Adenosintriphosphat, Energieträger mit drei Phosphatgruppen
+D ADP :: Adenosindiphosphat, hat nur noch zwei Phosphatgruppen
+D ATP-Synthase :: Enzym, das mit einem Strom von Protonen aus ADP und Phosphat ATP bildet
+D Phosphorylierung :: Anhängen einer Phosphatgruppe an ein Molekül
+M Energie wird frei :: \mathrm{ATP}+\mathrm{H_2O} \rightarrow \mathrm{ADP}+\mathrm{P} :: P steht für ein Phosphat. Unter Standardbedingungen werden rund 30 kJ pro Mol frei.
+M Energie wird gebunden :: \mathrm{ADP}+\mathrm{P} \rightarrow \mathrm{ATP}+\mathrm{H_2O} :: Diese Richtung braucht Energie aus Nahrung oder Licht.
+S Bau und Spaltung
+N Zähle die Phosphate: **Tri**phosphat hat drei, **Di**phosphat zwei. Adenin und Ribose bleiben beim Wechsel unverändert.
+N Oft liest man, die Energie stecke «in der Bindung». Genau gesagt kostet das Trennen einer Bindung Energie. Frei wird sie, weil beim Ganzen neue, **stabilere Bindungen** entstehen.
+Q Was entsteht, wenn ATP mit Wasser reagiert und sein letztes Phosphat verliert?
++ ADP und ein Phosphat
+- Adenin und drei Phosphate
+- Ribose und zwei Phosphate
+! Adenin und Ribose bleiben mit zwei Phosphaten verbunden.
+P# Wie viele Phosphatgruppen hat ein Molekül ADP? :: 2 ! «Di» bedeutet zwei.
+P Welcher Zucker steckt im ATP?
++ Ribose
+- Glucose
+- Saccharose
+! Ribose hat fünf C-Atome.
+S Wofür die Zelle ATP braucht
+N **Bewegung**: Im Muskel gleiten Fäden aus Aktin und Myosin ineinander. **Transport**: Pumpen bringen Stoffe durch die Membran. **Aufbau**: Aus Aminosäuren entstehen Proteine.
+N Oft hängt ein Enzym das Phosphat vom ATP an ein anderes Molekül. Diese **Phosphorylierung** verändert dessen Form oder macht es reaktionsbereit. So kann ATP Vorgänge antreiben, die von selbst nicht ablaufen.
+Q Welcher Vorgang verbraucht mehr ATP, als er liefert?
++ Aufbau eines Proteins aus Aminosäuren
+- Abbau von Glucose zu $\mathrm{CO_2}$ und Wasser
+- Ausbreitung eines Dufts im Zimmer
+! Der Abbau von Glucose liefert ATP. Ein Duft breitet sich von allein aus.
+P Was bewirkt ATP im Muskel?
++ Fäden gleiten ineinander
+- Fäden werden kürzer
+- Fäden werden abgebaut
+! Jeder Faden behält seine Länge. Nur die Muskelfaser wird kürzer.
+S Ständig neu geladen
+N Ein ATP-Molekül lebt nur kurz. Dasselbe Molekül wird jeden Tag **sehr oft** gespalten und neu gebildet.
+N Das meiste ATP bilden Zellen mit Sauerstoff in der **Atmungskette** der Mitochondrien. In Chloroplasten entsteht es in der Lichtreaktion, und ohne Sauerstoff liefert die Glykolyse 2 ATP pro Glucose.
+Q Woher kommt die Energie, um ATP im Muskel neu zu bilden?
++ Aus dem Abbau von Nährstoffen
+- Aus der Spaltung von ADP
+- Aus dem Licht der Sonne
+! Direkt mit Licht können nur Lebewesen mit Photosynthese ATP bilden.
+P Worin legt der Körper seinen grossen Energievorrat an?
++ In Fett und Glykogen
+- In ATP und ADP
+- In Adenin und Ribose
+! ATP reicht nur für kurze Zeit und wird laufend neu gebildet.
+G Aus ADP und Phosphat bildet die Zelle wieder ___. :: ATP | Adenosintriphosphat :: Der geladene Akku. ! Dafür braucht es Energie.
+W Alle Lebewesen nutzen ATP. :: Darum heisst es universeller Energieträger.
+W Bei der Spaltung von ATP zu ADP wird Energie frei. :: ADP und Phosphat liegen energetisch tiefer.
+F ATP ist der Langzeitspeicher für Energie im Körper. :: Langzeitspeicher ist vor allem Fett. ATP wird innert kurzer Zeit verbraucht.
+F ADP enthält mehr Phosphatgruppen als ATP. :: ADP hat zwei, ATP drei.
+C ATP besteht aus Adenin, Ribose und drei ___gruppen. :: Phosphat :: Sie bilden eine Kette.
+O Ordne den Kreislauf, beginnend beim ATP :: ATP wird gespalten :: Energie treibt eine Arbeit an :: ADP und Phosphat bleiben übrig :: Abbau von Nahrung lädt ADP wieder auf
+Z Welcher Vergleich passt am besten zu ATP?
++ Ein Akku, der laufend geladen wird
+- Ein Öltank, der ein Jahr lang reicht
+- Ein Motor, der selbst Energie erzeugt
+! ATP erzeugt keine Energie, es überträgt sie.
+X Woraus besteht ATP?
++ Adenin, Ribose und drei Phosphate
+- Adenin, Glucose und drei Phosphate
+- Adenin, Ribose und zwei Phosphate
+! Mit zwei Phosphaten wäre es ADP.
+X Ein Gift stoppt die ATP-Bildung in den Mitochondrien. Welche Zellen trifft es zuerst hart?
++ Nerven- und Herzmuskelzellen
+- Hornzellen in den Haaren
+- Fettzellen unter der Haut
+! Sie verbrauchen ständig viel ATP und haben kaum Vorrat.
+X Welche Reaktion braucht Energie von aussen?
++ ADP + P wird zu ATP
+- ATP wird zu ADP + P
+- Glucose wird zu Pyruvat
+! Die Spaltung von ATP und die Glykolyse geben Energie ab.
+X Wie treibt ATP oft andere Vorgänge an?
++ Ein Phosphat wird übertragen
+- Das Adenin wird verbrannt
+- Die Ribose wird abgespalten
+! Das heisst Phosphorylierung.
+FIG 1.0 0
+FIG 1.3 1
+FIG 2.0 2
+FIG 2.3 2 :: Die Atmungskette pumpt $\mathrm{H^+}$ auf die obere Seite. Dort stauen sie sich und strömen durch die ATP-Synthase zurück. Das treibt die Bildung von ATP an. :: ? => ATP-Synthase; mit Fragezeichen => (ATP-Synthase)

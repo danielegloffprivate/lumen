@@ -1,0 +1,170 @@
+# Genommutationen im Karyogramm | 🧩
+SUM Chromosomen im Karyogramm ordnen und zählen, Trisomien und Monosomien erkennen und ihre Entstehung und Folgen erklären.
+SRC Serlo – Karyogramm - Chromosomen ordnen | https://de.serlo.org/biologie/70862/karyogramm-chromosomen-ordnen
+SRC Serlo – Genommutation | https://de.serlo.org/biologie/111185/genommutation
+SRC Serlo – Abweichende Chromosomenzahlen | https://de.serlo.org/biologie/70869/abweichende-chromosomenzahlen
+LIC CC BY-SA 4.0
+
+== Das Karyogramm lesen
+FROM 1 2
+HOOK Aus einem Haufen Chromosomen wird ein geordnetes Bild, und plötzlich fällt auf, dass eines zu viel ist.
+GOAL Du liest ein Karyogramm und gibst den Karyotyp an.
+T Ein **Karyogramm** ist ein geordnetes Bild aller Chromosomen einer Zelle. Man fotografiert sie in der Metaphase, denn dann sind sie kurz und dick. Dann ordnet man sie nach Grösse, Lage des Zentromers und Bandenmuster zu Paaren.
+T Der Mensch hat 46 Chromosomen. 44 davon sind **Autosomen**, die Paare 1 bis 22. Die übrigen zwei sind die Geschlechtschromosomen oder **Gonosomen**: meist XX bei Frauen und XY bei Männern.
+T Der **Karyotyp** ist die Kurzform des Ergebnisses: Anzahl, Komma, Gonosomen. Beispiele: 46,XX und 46,XY. Ein zusätzliches Chromosom schreibst du mit Plus: 47,XX,+21.
+T Ist die Zahl der Chromosomen verändert, heisst das **Genommutation**.
+K Zähle an jedem Platz: Zwei ist normal, drei ist eine Trisomie, eins eine Monosomie.
+K Beim Mann sind X und Y normal ungleich gross.
+E Karyotyp lesen :: 47,XY,+18 bedeutet: 47 Chromosomen, X und Y vorhanden, Chromosom 18 dreifach.
+D Karyogramm :: nach Grösse und Form geordnetes Bild aller Chromosomen einer Zelle
+D Autosom :: Chromosom, das kein Geschlechtschromosom ist (Paare 1 bis 22)
+D Gonosom :: Geschlechtschromosom, X oder Y
+D Genommutation :: Veränderung der Anzahl Chromosomen
+S Ordnen und zählen
+N Gehe Platz für Platz vor. An jedem der 22 Plätze für Autosomen müssen **zwei** Chromosomen liegen. Zum Schluss schaust du auf X und Y.
+N Das Karyogramm zeigt nur Anzahl und grobe Form. Kleine Fehler in einem einzelnen Gen siehst du darin **nicht**.
+Q Ein Karyogramm zeigt 46 Chromosomen, darunter X und Y. Wie heisst der Karyotyp?
++ 46,XY
+- 44,XY
+- 46,X+Y
+! Die erste Zahl nennt alle Chromosomen, mit den Gonosomen.
+P# Wie viele Autosomen hat eine normale menschliche Körperzelle? :: 44 ! 22 Paare, also $22 \cdot 2=44$.
+P Was kannst du in einem Karyogramm nicht erkennen?
++ Eine einzelne veränderte Base
+- Ein fehlendes Chromosom
+- Ein zusätzliches Chromosom
+! Eine Base ist viel zu klein. Dafür muss man die DNA lesen.
+S Abweichungen benennen
+N **Trisomie**: Ein Chromosom ist dreimal da, insgesamt 47. **Monosomie**: Eines ist nur einmal da, insgesamt 45.
+N Sind alle Chromosomen mehrfach vorhanden, heisst das **Polyploidie**. Triploid bedeutet drei ganze Sätze, tetraploid vier. Bei Pflanzen ist das häufig: Brotweizen hat sechs Sätze mit je 7 Chromosomen, also 42.
+Q Im Karyogramm liegt an Platz 21 ein Chromosom zu viel, sonst ist alles normal. Was ist es?
++ Eine Trisomie
+- Eine Monosomie
+- Eine Polyploidie
+! Nur ein Platz ist betroffen, nicht der ganze Satz.
+P# Wie viele Chromosomen hat eine menschliche Zelle mit Monosomie? :: 45 ! $46-1=45$.
+P Eine Pflanze hat statt 14 nun 28 Chromosomen, jedes vierfach. Was liegt vor?
++ Polyploidie
+- Trisomie
+- Monosomie
+! Alle Sorten sind gleich stark vermehrt.
+G Der Karyotyp 47,XX,+18 zeigt eine ___ 18. :: Trisomie :: Dreimal vorhanden. ! Man spricht auch vom Edwards-Syndrom.
+W In einem Karyogramm liegen homologe Chromosomen nebeneinander. :: Sie gleichen sich in Grösse, Zentromer und Banden.
+W 46,XX und 46,XY sind häufige Karyotypen ohne Genommutation. :: Die Anzahl stimmt in beiden Fällen.
+F Bei einer Trisomie sind alle Chromosomen dreifach. :: Nur eine Sorte ist dreifach. Drei ganze Sätze heissen Triploidie.
+F X und Y gehören zu den Autosomen. :: Es sind Gonosomen.
+C Die Kurzform 46,XY heisst ___. :: Karyotyp :: Ähnlich wie Karyogramm.
+O So liest du ein Karyogramm :: Chromosomen nach Grösse ordnen :: an jedem Platz zählen :: Gonosomen bestimmen :: Karyotyp aufschreiben
+Z Welcher Karyotyp zeigt eine Genommutation?
++ 45,X
+- 46,XX
+- 46,XY
+! Ein Chromosom fehlt.
+X Was bedeutet 47,XY,+21?
++ Chromosom 21 ist dreifach
+- Chromosom 21 fehlt ganz
+- 21 Chromosomen sind zu viel
+! Das Plus nennt das zusätzliche Chromosom.
+X Warum nimmt man Zellen in der Metaphase?
++ Die Chromosomen sind dann dick und einzeln sichtbar
+- Die Chromosomen werden dann verdoppelt und gezählt
+- Die Chromosomen sind dann schon auf zwei Zellen verteilt
+! In der Interphase liegt die DNA als lockeres Chromatin vor.
+X Nach welchem Merkmal ordnet man Chromosomen nicht?
++ Nach der Anzahl Zellkerne
+- Nach der Lage des Zentromers
+- Nach der Grösse und den Banden
+! Jede Zelle hat hier nur einen Kern.
+X Welche Zahl passt zu einer menschlichen Zelle mit drei ganzen Chromosomensätzen?
++ 69
+- 47
+- 49
+! $3 \cdot 23=69$.
+FIG 1.0 intro
+FIG 1.1 0 :: Grösse und Lage des Zentromers bestimmen den Platz. Blau: die Gruppen A bis G. Das kleine Y gehört zur Gruppe G. (Längen im Massstab) :: (?) => (G); mit Fragezeichen => in Gruppe G
+FIG 1.2 1 :: Ausschnitt aus einem Karyogramm: Chromosom 21 liegt dreifach vor. Dazu X und Y, also 47,XY,+21. (Längen im Massstab)
+FIG 1.3 1
+
+== Trisomien und Monosomien: Ursache und Folgen
+FROM 3 2
+HOOK Ein einziges Chromosom zu viel verändert ein ganzes Leben, obwohl jedes Gen darauf gesund ist.
+GOAL Du erklärst, wie Trisomien und Monosomien entstehen und was sie bedeuten.
+T Die Ursache ist meist ein Fehler in der **Meiose**: Zwei Chromosomen oder Chromatiden trennen sich nicht. Das heisst **Nondisjunction**. Eine Keimzelle hat dann ein Chromosom zu viel, eine andere eines zu wenig.
+T Verschmilzt eine solche Keimzelle mit einer normalen, hat die Zygote drei oder nur eines davon. Durch Mitosen gelangt der Fehler in alle Körperzellen.
+T Die Gene selbst sind dabei in Ordnung. Es stimmt aber die **Menge** nicht: Von drei Chromosomen werden mehr Proteine gebildet als von zweien. Das stört die Entwicklung.
+T Die meisten Genommutationen sind so schwer, dass der Embryo früh stirbt. Lebensfähig sind nur wenige.
+K Nondisjunction in der Meiose führt zu Keimzellen mit $n+1$ oder $n-1$.
+K Trisomie 21 ist bei lebend geborenen Kindern die häufigste Trisomie eines Autosoms.
+E Trisomie 21 (Down-Syndrom) :: Karyotyp 47,XX,+21 oder 47,XY,+21. Häufig sind eine langsamere geistige und körperliche Entwicklung und Herzfehler. Die Ausprägung ist sehr verschieden.
+D Nondisjunction :: fehlende Trennung von Chromosomen oder Chromatiden in der Zellteilung
+D Trisomie :: Ein Chromosom ist dreimal statt zweimal vorhanden
+D Monosomie :: Ein Chromosom ist nur einmal statt zweimal vorhanden
+D Syndrom :: mehrere Merkmale, die zusammen auftreten
+S Der Fehler in der Meiose
+N Trennt sich das Paar 21 in der **Meiose I** nicht, bekommen zwei Keimzellen je zwei Chromosomen 21 und zwei gar keines. Geschieht der Fehler in der **Meiose II**, sind nur zwei der vier Keimzellen betroffen.
+N Mit dem **Alter der Mutter** steigt die Wahrscheinlichkeit dafür. Die Eizellen beginnen ihre Meiose nämlich schon vor der Geburt und warten dann Jahrzehnte.
+Q Eine Eizelle mit zwei Chromosomen 21 wird von einem normalen Spermium befruchtet. Was entsteht?
++ Eine Zygote mit Trisomie 21
+- Eine Zygote mit Monosomie 21
+- Eine Zygote mit vier Chromosomen 21
+! $2+1=3$.
+P# Eine menschliche Keimzelle hat durch Nondisjunction ein Chromosom zu viel. Wie viele Chromosomen hat sie? :: 24 ! $23+1=24$.
+P Ein Spermium ohne Geschlechtschromosom befruchtet eine normale Eizelle. Welcher Karyotyp entsteht?
++ 45,X
+- 46,XX
+- 47,XXY
+! Nur das X der Eizelle ist da.
+S Beispiele beim Menschen
+N **Autosomen**: Trisomie 21 (Down-Syndrom), Trisomie 18 (Edwards-Syndrom) und Trisomie 13 (Pätau-Syndrom). Kinder mit Trisomie 18 oder 13 sind schwer krank und sterben meist früh.
+N **Gonosomen**: Beim **Turner-Syndrom** (45,X) fehlt ein Gonosom. Die Frauen sind klein und meist unfruchtbar. Beim **Klinefelter-Syndrom** (47,XXY) haben Männer ein X zu viel. Sie bilden oft wenig Testosteron und sind meist unfruchtbar.
+N Das Turner-Syndrom ist die einzige Monosomie, mit der ein Mensch geboren werden und leben kann. Fehlt ein ganzes Autosom, stirbt der Embryo.
+Q Welche Monosomie ist beim Menschen mit dem Leben vereinbar?
++ Monosomie X
+- Monosomie 21
+- Monosomie 1
+! Alle Monosomien ganzer Autosomen sind tödlich.
+P Welcher Karyotyp gehört zum Klinefelter-Syndrom?
++ 47,XXY
+- 45,X
+- 47,XY,+18
+! 45,X ist das Turner-Syndrom, +18 das Edwards-Syndrom.
+P Warum ist ein zusätzliches Chromosom ein Problem, obwohl alle Gene darauf heil sind?
++ Es entstehen zu viele Proteine davon
+- Es verdrängt die DNA aus dem Zellkern
+- Es macht die übrigen Gene unlesbar
+! Die Menge der Genprodukte gerät aus dem Gleichgewicht.
+W Trisomie 21 entsteht meist zufällig in der Meiose. :: Sie wird selten von einem Elternteil geerbt.
+W Beim Turner-Syndrom sind 45 Chromosomen da. :: Ein Gonosom fehlt.
+F Trisomie 21 ist ansteckend. :: Sie ist eine Genommutation und besteht ab der Befruchtung.
+F Trisomie 21 lässt sich durch Medikamente aus den Zellen entfernen. :: Das Chromosom ist in den Zellen vorhanden. Man kann aber gut fördern und Herzfehler behandeln.
+C Trennen sich Chromosomen in der Meiose nicht, heisst das ___. :: Nondisjunction :: Englisch für «Nicht-Trennung».
+O Ordne die Entstehung der Trisomie 21 :: Paar 21 trennt sich in der Meiose nicht :: Keimzelle mit zwei Chromosomen 21 :: Befruchtung mit normaler Keimzelle :: Zygote mit drei Chromosomen 21
+Z Welches Syndrom beruht auf einem fehlenden Gonosom?
++ Turner-Syndrom
+- Klinefelter-Syndrom
+- Down-Syndrom
+! Klinefelter hat ein X zu viel, Down ein Chromosom 21 zu viel.
+X Ein Karyogramm zeigt zwei X und ein Y, alle Autosomen doppelt. Was liegt vor?
++ Klinefelter-Syndrom
+- Turner-Syndrom
+- Down-Syndrom
+! Karyotyp 47,XXY.
+X In der Meiose I trennt sich ein Paar nicht, danach läuft alles normal. Wie viele der vier Keimzellen sind normal?
++ 0
+- 2
+- 4
+! Zwei haben ein Chromosom zu viel, zwei eines zu wenig.
+X In der Meiose I läuft alles normal, in der Meiose II trennen sich in einer der beiden Zellen zwei Chromatiden nicht. Wie viele der vier Keimzellen sind normal?
++ 2
+- 0
+- 3
+! Nur die beiden Keimzellen aus der fehlerhaften Teilung sind betroffen.
+X Warum sieht man bei Erwachsenen kaum Trisomien grosser Chromosomen wie Nummer 1?
++ Die Embryonen sterben sehr früh
+- Grosse Chromosomen trennen sich immer richtig
+- Der Körper baut das dritte Chromosom ab
+! Auf grossen Chromosomen liegen viele Gene, das Ungleichgewicht ist zu gross.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.2 0
+FIG 2.3 1 :: Platz der Gonosomen: links zwei X, rechts das Turner-Syndrom mit nur einem X.

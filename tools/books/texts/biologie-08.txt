@@ -1,0 +1,102 @@
+# Oberflächenvergrösserung | 🫁
+SUM Warum Lunge, Darm und Zellen so stark gefaltet und verzweigt sind.
+SRC Serlo – Biomembranen | https://de.serlo.org/biologie/71649/biomembranen
+SRC Serlo – Die Lunge | https://de.serlo.org/biologie/77721/die-lunge
+SRC Serlo – Verdauung des Menschen | https://de.serlo.org/biologie/64745/verdauung-des-menschen
+LIC CC BY-SA 4.0
+
+== Mehr Oberfläche, mehr Austausch
+FROM 1 2 3
+HOOK In deiner Brust steckt eine Austauschfläche, die so gross ist wie eine Wohnung.
+GOAL Du erklärst das Prinzip der Oberflächenvergrösserung und zeigst es an Lunge, Darm und Zelle.
+T Stoffe gelangen immer durch eine **Oberfläche** in einen Körper hinein oder hinaus. Je grösser diese Fläche ist, desto mehr Teilchen kommen pro Sekunde hindurch.
+T Wird ein Körper grösser, wächst sein Volumen schneller als seine Oberfläche. Das Innere braucht dann mehr Stoffe, als durch die Oberfläche hineinkommen. Darum sind Zellen klein.
+T Grosse Lebewesen lösen das Problem durch **Falten, Ausstülpungen und Verzweigungen**. So passt viel Fläche in wenig Raum. Das heisst **Prinzip der Oberflächenvergrösserung**.
+K Mehr Oberfläche bedeutet mehr Stoffaustausch.
+K Mittel dazu: falten, ausstülpen, verzweigen, in kleine Teile zerlegen.
+K Die Trennwand ist dabei dünn, der Weg also kurz.
+E Zucker im Tee :: Puderzucker löst sich viel schneller als ein Würfel. Viele kleine Körner haben zusammen mehr Oberfläche.
+D Oberflächenvergrösserung :: viel Austauschfläche auf kleinem Raum durch Falten, Ausstülpungen oder Verzweigungen
+D Alveole :: Lungenbläschen, Ort des Gasaustauschs
+D Darmzotte :: fingerförmige Ausstülpung der Dünndarmschleimhaut
+D Mikrovilli :: winzige Ausstülpungen der Zellmembran, zum Beispiel auf Darmzellen
+B Ein Würfel wird zerlegt :: Ein Würfel hat 2 cm Kantenlänge. Du schneidest ihn in 8 Würfel von 1 cm. Wievielmal grösser wird die Oberfläche? :: 2-mal so gross, bei gleichem Volumen
+B> Oberfläche des grossen Würfels: 6 Seiten. :: 6 \cdot 2^2=24\ \mathrm{cm^2}
+B> Oberfläche der 8 kleinen Würfel. :: 8 \cdot 6 \cdot 1^2=48\ \mathrm{cm^2}
+B> Vergleichen. :: 48 : 24=2
+S Oberfläche und Volumen
+N Ein Würfel mit 1 cm Kante hat $6\ \mathrm{cm^2}$ Oberfläche für $1\ \mathrm{cm^3}$ Volumen. Bei 10 cm Kante sind es $600\ \mathrm{cm^2}$ für $1000\ \mathrm{cm^3}$, also nur noch $0{,}6\ \mathrm{cm^2}$ pro $\mathrm{cm^3}$.
+N Ein grosser, glatter Körper wird innen also schlecht versorgt. Ein Bakterium braucht keine Lunge, du schon.
+Q Ein Würfel wird bei gleicher Form grösser. Was geschieht mit Oberfläche pro Volumen?
++ Sie nimmt ab
+- Sie nimmt zu
+- Sie bleibt gleich
+! Das Volumen wächst schneller als die Oberfläche.
+P# Ein Würfel hat 3 cm Kantenlänge. Wie gross ist seine Oberfläche in cm²? :: 54 ! $6 \cdot 3^2=54$.
+P# Ein Würfel hat 2 cm Kantenlänge. Wie viele cm² Oberfläche kommen auf 1 cm³ Volumen? :: 3 ! $24\ \mathrm{cm^2} : 8\ \mathrm{cm^3}=3$.
+S Lunge und Kiemen
+N Die Luftröhre teilt sich in Bronchien, diese in immer feinere Bronchiolen. Am Ende sitzen hunderte Millionen **Lungenbläschen** (Alveolen). Zusammen haben sie rund 100 m² Oberfläche.
+N Ihre Wand ist sehr dünn und von feinen Blutgefässen umgeben. Sauerstoff **diffundiert** ins Blut, Kohlendioxid in die Luft.
+N Fische machen es ähnlich: Ihre **Kiemen** bestehen aus vielen Blättchen mit noch feineren Plättchen.
+Q Warum besteht die Lunge aus Millionen kleiner Bläschen statt aus einem grossen Sack?
++ So ist die Austauschfläche viel grösser
+- So passt viel mehr Luft in die Brust
+- So braucht die Lunge keine Blutgefässe
+! Der Raum bleibt gleich gross, aber die Fläche wächst stark.
+P Bei einer Krankheit verschmelzen viele Lungenbläschen zu wenigen grossen. Was ist die Folge?
++ Weniger Sauerstoff gelangt ins Blut
+- Mehr Sauerstoff gelangt ins Blut
+- Die Austauschfläche wird grösser
+! Weniger Fläche bedeutet weniger Austausch. Bei einem Lungenemphysem geschieht genau das.
+S Dünndarm und Zelle
+N Im Dünndarm gelangen Nährstoffe ins Blut. Seine Schleimhaut legt sich in **Falten**. Darauf sitzen **Zotten**, und jede Darmzelle trägt **Mikrovilli**. Drei Stufen vergrössern die Fläche nacheinander.
+N Auch in der Zelle gibt es das Prinzip: Die innere Membran der **Mitochondrien** ist gefaltet, in den Chloroplasten liegen **Thylakoide** in Stapeln. So haben viele Enzyme Platz.
+N Bei Pflanzen nehmen feine **Wurzelhaare** Wasser und Salze auf.
+Q Was vergrössert die Oberfläche der inneren Mitochondrienmembran?
++ Falten
+- Zotten
+- Bläschen
+! Zotten hat der Dünndarm, Bläschen hat die Lunge.
+P Was ist die Reihenfolge von gross nach klein?
++ Darmfalte, Zotte, Mikrovilli
+- Zotte, Darmfalte, Mikrovilli
+- Mikrovilli, Zotte, Darmfalte
+! Mikrovilli sitzen auf einzelnen Zellen, Zotten bestehen aus vielen Zellen.
+G Feine Ausstülpungen der Wurzelzellen heissen ___. :: Wurzelhaare | Wurzelhaar :: Sie nehmen Wasser und Salze auf. ! Sie vergrössern die Oberfläche der Wurzel.
+W Mikrovilli sind Ausstülpungen der Zellmembran. :: Sie sitzen auf der Seite zum Darminneren.
+W Grosse Zellen werden schlechter versorgt als kleine gleicher Form. :: Sie haben weniger Oberfläche pro Volumen.
+F Der Dünndarm ist innen glatt, damit die Nahrung gut rutscht. :: Innen ist er voller Falten und Zotten, damit viel Fläche entsteht.
+F Wird ein Körper grösser, wachsen Oberfläche und Volumen gleich stark. :: Das Volumen wächst stärker.
+C Die Lungenbläschen heissen mit dem Fachwort ___. :: Alveolen :: Ort des Gasaustauschs.
+Z Welches Beispiel zeigt keine Oberflächenvergrösserung?
++ Die glatte Kugelform einer Fettzelle
+- Die gefalteten Membranen im Mitochondrium
+- Die verzweigten Kiemenblättchen eines Fischs
+! Eine Kugel hat für ihr Volumen die kleinste Oberfläche.
+X Was nützt eine grosse Oberfläche dem Dünndarm?
++ Nährstoffe gelangen schneller ins Blut
+- Nahrung bleibt länger im Magen liegen
+- Enzyme werden vor Säure geschützt
+! Mehr Fläche bedeutet mehr Aufnahme pro Zeit.
+X Bei einer Darmkrankheit verschwinden die Zotten. Welche Folge erwartest du?
++ Der Körper nimmt zu wenig Nährstoffe auf
+- Der Körper nimmt zu viele Nährstoffe auf
+- Der Magen bildet zu wenig Magensäure
+! Ohne Zotten fehlt viel Austauschfläche.
+X Was macht einen guten Ort für Stoffaustausch aus?
++ Grosse Fläche und dünne Wand
+- Kleine Fläche und dicke Wand
+- Grosse Fläche und dicke Wand
+! Eine dünne Wand bedeutet einen kurzen Weg für die Diffusion.
+X Warum kann ein Bakterium ohne Lunge genug Sauerstoff aufnehmen?
++ Es hat viel Oberfläche für sein Volumen
+- Es hat ein grosses Volumen für seine Fläche
+- Es pumpt den Sauerstoff mit Geisseln hinein
+! Bei winzigen Körpern genügt die Zellmembran als Austauschfläche.
+FIG 1.0 intro
+FIG 1.1 0 :: Schnitt durch einen glatten Block: Nur der Rand berührt das Gas. Ins Innere ist es ein langer Weg.
+FIG 1.2 1
+FIG 1.3 1
+FIG 2.2 2
+FIG 2.3 2
+FIG 2.4 2

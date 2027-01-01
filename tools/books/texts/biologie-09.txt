@@ -1,0 +1,169 @@
+# Zellzyklus und Mitose | 🧫
+SUM Wie eine Zelle wächst, ihre DNA verdoppelt und sich in zwei gleiche Zellen teilt.
+SRC Serlo – Mitose | https://de.serlo.org/biologie/65162/mitose
+SRC Serlo – Was sind Chromosomen? | https://de.serlo.org/biologie/70854/was-sind-chromosomen
+LIC CC BY-SA 4.0
+
+== Der Zellzyklus
+FROM 1 2
+HOOK Während du diesen Satz liest, teilen sich in deinem Körper Millionen von Zellen.
+GOAL Du beschreibst die Abschnitte des Zellzyklus und was in ihnen geschieht.
+T Wachstum, Wundheilung und Ersatz alter Zellen brauchen neue Zellen. Sie entstehen durch Teilung. Der Weg von einer Teilung zur nächsten heisst **Zellzyklus**.
+T Er hat zwei Teile. In der langen **Interphase** arbeitet und wächst die Zelle und verdoppelt ihre DNA. In der kurzen **M-Phase** teilen sich zuerst der Kern (**Mitose**) und dann die Zelle (**Cytokinese**).
+T In der Interphase liegt die DNA als lockerer Faden vor, als **Chromatin**. So kann sie gelesen und kopiert werden. Für die Teilung wird sie zu kurzen, dicken **Chromosomen** aufgewickelt.
+K Interphase: $G_1$ (wachsen), S (DNA verdoppeln), $G_2$ (vorbereiten).
+K M-Phase: Mitose und Cytokinese.
+E Verschieden lange Leben :: Zellen der Geschmacksknospen werden etwa alle 8 bis 10 Tage ersetzt. Die meisten Nervenzellen teilen sich nach der Ausreifung gar nicht mehr.
+D Interphase :: Zeit zwischen zwei Zellteilungen mit den Phasen $G_1$, S und $G_2$
+D Chromatin :: lockere Form der DNA mit ihren Proteinen
+D Chromatide :: eine der beiden gleichen Hälften eines verdoppelten Chromosoms
+D Zentromer :: Stelle, an der die beiden Chromatiden zusammenhängen
+S Die Interphase
+N $G_1$-**Phase**: Die Zelle wächst und stellt Proteine her. **S-Phase**: Die DNA wird verdoppelt (S von Synthese). $G_2$-**Phase**: Die Zelle bereitet die Teilung vor.
+N Nach der S-Phase besteht jedes Chromosom aus **zwei gleichen Chromatiden**, verbunden am Zentromer. Die Zahl der Chromosomen bleibt gleich: beim Menschen 46.
+Q Was geschieht in der S-Phase?
++ Die DNA wird verdoppelt
+- Die Chromatiden werden getrennt
+- Die Zelle wird durchgeschnürt
+! Chromatiden trennen gehört zur Mitose, Durchschnüren zur Cytokinese.
+P# Eine menschliche Körperzelle hat 46 Chromosomen. Wie viele Chromatiden hat sie nach der S-Phase? :: 92 ! Jedes Chromosom hat jetzt zwei: $46 \cdot 2=92$.
+P Welche Reihenfolge stimmt?
++ $G_1$, S, $G_2$, Mitose
+- S, $G_1$, $G_2$, Mitose
+- $G_1$, $G_2$, S, Mitose
+! Zuerst wachsen, dann kopieren, dann kontrollieren, dann teilen.
+S Kontrolle und Pause
+N Viele Zellen teilen sich nicht mehr oder machen eine lange Pause. Diese Ruhe nach der $G_1$-Phase heisst $G_0$-**Phase**.
+N An **Kontrollpunkten** prüft die Zelle: Bin ich gross genug? Ist die DNA unversehrt und ganz verdoppelt? Erst dann geht es weiter. Versagt diese Kontrolle, können sich Zellen ungebremst teilen. So kann **Krebs** entstehen.
+Q Was ist die Aufgabe der Kontrollpunkte im Zellzyklus?
++ Fehler finden, bevor es weitergeht
+- Die DNA ein zweites Mal verdoppeln
+- Die Zelle mit Sauerstoff versorgen
+! Ist die DNA beschädigt, wird sie zuerst repariert, oder die Zelle stirbt.
+P In welcher Phase sind reife Nervenzellen meist?
++ In der $G_0$-Phase
+- In der S-Phase
+- In der Mitose
+! Sie teilen sich in der Regel nicht mehr.
+G Die lockere Form der DNA zwischen zwei Teilungen heisst ___. :: Chromatin :: Das Wort klingt ähnlich wie Chromosom. ! Nur so kann die DNA gelesen werden.
+W Die Interphase dauert meist viel länger als die Mitose. :: Wachsen und Kopieren brauchen Stunden, die Mitose oft nur etwa eine.
+W Die zwei Chromatiden eines Chromosoms tragen dieselbe Information. :: Sie entstehen durch Verdopplung derselben DNA.
+F In der Interphase ruht die Zelle. :: Sie arbeitet, wächst und verdoppelt ihre DNA.
+F Nach der S-Phase hat eine menschliche Zelle 92 Chromosomen. :: Es sind 46 Chromosomen mit je zwei Chromatiden.
+C Die Zeit zwischen zwei Zellteilungen heisst ___. :: Interphase :: «inter» heisst zwischen.
+O Ordne die Abschnitte nach einer Zellteilung :: $G_1$-Phase :: S-Phase :: $G_2$-Phase :: Mitose :: Cytokinese
+Z Wofür steht das S in S-Phase?
++ Synthese der DNA
+- Spindel der Zelle
+- Spaltung des Kerns
+! In dieser Phase wird neue DNA hergestellt.
+X Warum muss die DNA vor der Teilung verdoppelt werden?
++ Damit jede Tochterzelle alles erhält
+- Damit jede Tochterzelle mehr Gene hat
+- Damit die Zelle schneller wachsen kann
+! Ohne Kopie bekäme jede Zelle nur die Hälfte.
+X Ein Medikament verhindert die Verdopplung der DNA. In welcher Phase bleibt die Zelle stehen?
++ In der S-Phase
+- In der Anaphase
+- In der Cytokinese
+! Die DNA wird in der S-Phase verdoppelt.
+X Warum sind Chromosomen in der Interphase im Lichtmikroskop nicht einzeln sichtbar?
++ Die DNA ist locker entwunden
+- Die DNA liegt im Zellplasma
+- Die DNA ist noch nicht gebildet
+! Erst beim Aufwickeln vor der Teilung werden sie dick genug.
+X Was verbindet das Zentromer?
++ Zwei Chromatiden
+- Zwei Zellen
+- Zwei Zellkerne
+! In der Anaphase trennen sie sich dort.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 0 :: Der Zellzyklus als Ring, Beispiel: menschliche Tumorzellen in Kultur. Je länger der Bogen, desto länger dauert die Phase. Die M-Phase ist sehr kurz. :: ?  1 h => M 1 h; mit Fragezeichen => (M-Phase)
+
+== Die Mitose Schritt für Schritt
+FROM 1 2
+HOOK 46 Fäden müssen fehlerfrei auf zwei Zellen verteilt werden. Die Lösung ist erstaunlich ordentlich.
+GOAL Du beschreibst die vier Phasen der Mitose und die Teilung der Zelle.
+T Die **Mitose** ist die Teilung des Zellkerns. Aus einem Kern entstehen zwei mit **gleicher Erbinformation** und gleicher Chromosomenzahl.
+T Sie hat vier Phasen: **Prophase, Metaphase, Anaphase, Telophase**. Danach teilt sich die ganze Zelle. Das heisst **Cytokinese**.
+T Das Werkzeug dafür ist der **Spindelapparat**: Fasern aus Protein, die von zwei Polen ausgehen und die Chromatiden auseinanderziehen.
+K Prophase: aufwickeln. Metaphase: in der Mitte aufreihen. Anaphase: trennen. Telophase: zwei neue Kerne.
+K Ergebnis: zwei Zellen mit gleicher Erbinformation.
+E Merkhilfe :: **Meta** wie Mitte, **Ana** wie auseinander.
+D Mitose :: Teilung des Zellkerns in zwei Kerne mit gleicher Erbinformation
+D Spindelapparat :: Fasern, die an die Chromosomen binden und die Chromatiden zu den Polen ziehen
+D Äquatorialebene :: Ebene in der Mitte der Zelle, in der sich die Chromosomen aufreihen
+D Cytokinese :: Teilung des Zellplasmas in zwei Zellen
+S Prophase und Metaphase
+N **Prophase**: Das Chromatin wickelt sich auf, die Chromosomen werden sichtbar. Der Spindelapparat entsteht, und am Ende löst sich die Kernhülle auf.
+N **Metaphase**: Die Fasern binden an die Zentromere. Alle Chromosomen stehen in der **Äquatorialebene**. Die beiden Chromatiden eines Chromosoms sind mit entgegengesetzten Polen verbunden.
+Q Woran erkennst du die Metaphase?
++ Die Chromosomen stehen in der Mitte aufgereiht
+- Die Chromatiden wandern schon zu den beiden Polen
+- Um die Chromosomen entsteht eine neue Hülle
+! Wandern: Anaphase. Neue Hülle: Telophase.
+P Warum wird die DNA vor der Trennung eng aufgewickelt?
++ So lässt sie sich ohne Verheddern verteilen
+- So kann sie während der Teilung gelesen werden
+- So wird sie während der Teilung verdoppelt
+! Aufgewickelt wird sie gerade nicht gelesen. Verdoppelt wurde sie schon vorher.
+S Anaphase und Telophase
+N **Anaphase**: Die beiden Chromatiden jedes Chromosoms trennen sich. Die Fasern werden kürzer und ziehen sie zu den Polen. Jeder Pol bekommt von jedem Chromosom **eine Chromatide**.
+N **Telophase**: Um beide Gruppen bildet sich eine Kernhülle. Die Chromosomen lockern sich wieder auf.
+Q Was wird in der Anaphase der Mitose getrennt?
++ Die beiden Chromatiden
+- Die beiden Zellkerne
+- Die beiden DNA-Stränge
+! Die Stränge der DNA trennen sich bei der Verdopplung, nicht hier.
+P# Eine Zelle mit 46 Chromosomen macht eine Mitose. Wie viele Chromosomen hat jede Tochterzelle? :: 46 ! Jede Tochterzelle erhält von jedem Chromosom eine Chromatide.
+P In welcher Phase entstehen neue Kernhüllen?
++ Telophase
+- Prophase
+- Metaphase
+! In der Prophase löst sich die alte Hülle auf.
+S Die Zelle teilt sich
+N Bei der **Tierzelle** schnürt ein Ring aus Proteinfäden die Zelle in der Mitte ein. Bei der **Pflanzenzelle** geht das wegen der festen Wand nicht. Dort wächst in der Mitte eine **Zellplatte**, aus der die neue Zellwand entsteht.
+N Organellen wie Mitochondrien verteilen sich auf beide Zellen. Danach beginnt die Interphase, und jedes Chromosom besteht aus einer Chromatide.
+Q Warum bildet die Pflanzenzelle eine Zellplatte?
++ Die feste Wand lässt sich nicht einschnüren
+- Sie hat keinen Spindelapparat zum Teilen
+- Sie teilt sich ohne vorherige Mitose
+! Auch Pflanzenzellen haben einen Spindelapparat und machen Mitose.
+G Die Teilung des Zellplasmas nach der Mitose heisst ___. :: Cytokinese | Zytokinese :: «Cyto» heisst Zelle. ! Die Mitose selbst teilt nur den Kern.
+W Die Tochterzellen einer Mitose haben die gleiche Erbinformation. :: Jede erhält eine Kopie von jedem Chromosom.
+W Pflanzenzellen machen Mitose. :: Ihre Kernteilung läuft in denselben Phasen ab.
+F In der Mitose halbiert sich die Zahl der Chromosomen. :: Sie bleibt gleich. Die Halbierung geschieht in der Meiose.
+F Die DNA wird in der Prophase verdoppelt. :: Das geschieht vorher in der S-Phase.
+C In der ___ trennen sich die Chromatiden. :: Anaphase :: Denk an «auseinander».
+O Ordne den Ablauf :: Chromosomen wickeln sich auf :: Chromosomen reihen sich in der Mitte auf :: Chromatiden wandern zu den Polen :: zwei Kernhüllen entstehen :: die Zelle teilt sich
+Z Welches Ergebnis hat die Mitose mit Cytokinese?
++ Zwei Zellen mit gleicher Erbinformation
+- Vier Zellen mit halber Erbinformation
+- Zwei Zellen mit halber Erbinformation
+! Die Halbierung wäre das Ergebnis der Meiose.
+X Welche Reihenfolge der Mitose stimmt?
++ Prophase, Metaphase, Anaphase, Telophase
+- Prophase, Anaphase, Metaphase, Telophase
+- Metaphase, Prophase, Telophase, Anaphase
+! Zuerst aufreihen, dann trennen.
+X Ein Gift der Herbstzeitlose verhindert den Aufbau der Spindelfasern. Was geschieht?
++ Die Chromatiden werden nicht verteilt
+- Die DNA wird nicht verdoppelt
+- Die Chromosomen wickeln sich nicht auf
+! Ohne Fasern zieht nichts die Chromatiden zu den Polen. Die Verdopplung ist schon vorbei.
+X Eine Zelle mit 8 Chromosomen ist in der Anaphase. Wie viele Chromatiden wandern zu jedem Pol?
++ 8
+- 4
+- 16
+! Jedes der 8 Chromosomen gibt jedem Pol eine Chromatide.
+X Wozu dient die Mitose im erwachsenen Körper nicht?
++ Keimzellen mit halbem Satz bilden
+- Verletzte Haut schliessen
+- Alte Darmzellen ersetzen
+! Dafür braucht es die Meiose.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.2 0
+FIG 2.3 1
+FIG 2.4 2

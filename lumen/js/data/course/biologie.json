@@ -4,7 +4,7 @@
   "biologie-01": {
    "level": 1,
    "after": [],
-   "minutes": 105,
+   "minutes": 31,
    "prep": [
     4
    ]
@@ -14,19 +14,19 @@
    "after": [
     "biologie-01"
    ],
-   "minutes": 65
+   "minutes": 25
   },
   "biologie-03": {
    "level": 1,
    "after": [],
-   "minutes": 54
+   "minutes": 20
   },
   "biologie-04": {
    "level": 2,
    "after": [
     "biologie-03"
    ],
-   "minutes": 64
+   "minutes": 23
   },
   "biologie-05": {
    "level": 4,
@@ -35,7 +35,7 @@
     "biologie-04",
     "biologie-06"
    ],
-   "minutes": 130,
+   "minutes": 55,
    "prep": [
     3
    ]
@@ -45,21 +45,21 @@
    "after": [
     "biologie-01"
    ],
-   "minutes": 58
+   "minutes": 13
   },
   "biologie-07": {
    "level": 3,
    "after": [
     "biologie-04"
    ],
-   "minutes": 73
+   "minutes": 29
   },
   "biologie-08": {
    "level": 2,
    "after": [
     "biologie-07"
    ],
-   "minutes": 49
+   "minutes": 13
   },
   "biologie-09": {
    "level": 2,
@@ -67,7 +67,7 @@
     "biologie-04",
     "biologie-13"
    ],
-   "minutes": 64
+   "minutes": 24
   },
   "biologie-10": {
    "level": 3,
@@ -75,26 +75,26 @@
     "biologie-09",
     "biologie-13"
    ],
-   "minutes": 63
+   "minutes": 28
   },
   "biologie-11": {
    "level": 3,
    "after": [
     "biologie-10"
    ],
-   "minutes": 78
+   "minutes": 27
   },
   "biologie-12": {
    "level": 2,
    "after": [
     "biologie-13"
    ],
-   "minutes": 57
+   "minutes": 23
   },
   "biologie-13": {
    "level": 1,
    "after": [],
-   "minutes": 67,
+   "minutes": 19,
    "prep": [
     3
    ]
@@ -105,7 +105,7 @@
     "biologie-12",
     "biologie-15"
    ],
-   "minutes": 149
+   "minutes": 51
   },
   "biologie-15": {
    "level": 2,
@@ -113,7 +113,7 @@
     "biologie-10",
     "biologie-13"
    ],
-   "minutes": 34
+   "minutes": 13
   },
   "biologie-16": {
    "level": 4,
@@ -121,7 +121,7 @@
     "biologie-12",
     "biologie-10"
    ],
-   "minutes": 125
+   "minutes": 62
   },
   "biologie-17": {
    "level": 3,
@@ -129,28 +129,28 @@
     "biologie-01",
     "biologie-09"
    ],
-   "minutes": 75
+   "minutes": 27
   },
   "biologie-18": {
    "level": 4,
    "after": [
     "biologie-17"
    ],
-   "minutes": 97
+   "minutes": 36
   },
   "biologie-19": {
    "level": 4,
    "after": [
     "biologie-18"
    ],
-   "minutes": 93
+   "minutes": 34
   },
   "biologie-20": {
    "level": 4,
    "after": [
     "biologie-18"
    ],
-   "minutes": 89
+   "minutes": 37
   },
   "biologie-21": {
    "level": 2,

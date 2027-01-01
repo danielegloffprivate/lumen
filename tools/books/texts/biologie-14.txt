@@ -1,0 +1,258 @@
+# Erbkrankheiten und Stammbaumanalyse | 🌳
+SUM Die vier Erbgänge bei Krankheiten, die auf einem einzigen Gen beruhen, mit Beispielen, Wahrscheinlichkeiten und Stammbäumen.
+SRC Serlo – Autosomal-dominanter Erbgang | https://de.serlo.org/biologie/77192/autosomal-dominanter-erbgang
+SRC Serlo – Autosomal-rezessiver Erbgang | https://de.serlo.org/biologie/77230/autosomal-rezessiver-erbgang
+SRC Serlo – X-Gonosomal-rezessiver Erbgang | https://de.serlo.org/biologie/77353/x-gonosomal-rezessiver-erbgang
+SRC Serlo – X-Gonosomal-dominanter Erbgang | https://de.serlo.org/biologie/77333/x-gonosomal-dominanter-erbgang
+LIC CC BY-SA 4.0
+
+== Autosomale Erbgänge und ihre Krankheiten
+FROM 1 2
+HOOK Zwei gesunde Eltern, ein krankes Kind: Wie geht das?
+GOAL Du erklärst autosomal-rezessive und autosomal-dominante Krankheiten und berechnest das Risiko für ein Kind.
+T **Monogen** heisst: Die Krankheit beruht auf einem einzigen veränderten Gen. Liegt es auf einem der Chromosomen 1 bis 22, ist der Erbgang **autosomal**. Frauen und Männer sind dann gleich oft betroffen.
+T **Autosomal-rezessiv**: Krank ist nur, wer zwei veränderte Allele hat ($aa$). Personen mit $Aa$ sind gesund, können das Allel aber weitergeben. Sie heissen **Überträger** (Konduktoren).
+T **Autosomal-dominant**: Ein verändertes Allel genügt. Krank sind $Aa$ und $AA$. Nur $aa$ ist gesund.
+T Jedes Kind wird neu ausgelost. Hat ein Paar schon ein krankes Kind, ist das Risiko beim nächsten gleich gross wie vorher.
+K Rezessiv: krank nur mit $aa$. Gesunde können Überträger sein.
+K Dominant: krank mit $Aa$ oder $AA$. Meist hat ein Elternteil die Krankheit auch.
+E Rezessiv: Mukoviszidose :: Ein Kanal für Chlorid arbeitet nicht. In der Lunge bildet sich zäher Schleim.
+E Dominant: Chorea Huntington :: Nervenzellen im Gehirn sterben ab. Die Bewegungsstörungen beginnen meist erst zwischen 30 und 50 Jahren.
+D monogen :: durch ein einziges Gen verursacht
+D Überträger (Konduktor) :: gesunde Person mit einem veränderten rezessiven Allel
+D autosomal :: Das Gen liegt auf einem der Chromosomen 1 bis 22
+B Risiko für ein Kind :: Mutter und Vater sind Überträger von Mukoviszidose ($Aa$). Wie gross ist das Risiko, dass ein Kind krank wird? :: $\frac{1}{4}$, also 25 Prozent
+B> Keimzellen: beide geben zur Hälfte $A$, zur Hälfte $a$ weiter. :: Aa \times Aa
+B> Vier gleich wahrscheinliche Möglichkeiten. :: AA,\ Aa,\ Aa,\ aa
+B> Krank ist nur $aa$. :: P(\text{krank})=\tfrac{1}{2}\cdot\tfrac{1}{2}=\tfrac{1}{4}
+S Autosomal-rezessiv
+N **Mukoviszidose**: zäher Schleim in Lunge und Bauchspeicheldrüse. **Phenylketonurie** (PKU): Ein Enzym fehlt, und die Aminosäure Phenylalanin staut sich. Das schadet dem Gehirn. In der Schweiz werden Neugeborene darauf getestet, denn eine Diät von Geburt an verhindert die schweren Schäden.
+N **Sichelzellanämie**: Das Hämoglobin ist verändert, die roten Blutkörperchen werden sichelförmig und verstopfen feine Gefässe. **Albinismus**: Der Farbstoff Melanin fehlt in Haut, Haar und Augen.
+Q Beide Eltern sind gesund, ihr Kind hat Mukoviszidose. Welche Genotypen haben die Eltern?
++ Beide $Aa$
+- Beide $AA$
+- Eines $AA$, eines $aa$
+! Das Kind ist $aa$ und hat von jedem Elternteil ein $a$.
+P# Beide Eltern sind Überträger einer rezessiven Krankheit. Mit welcher Wahrscheinlichkeit ist ein Kind gesund, aber Überträger? (als Bruch) :: 1/2 ! Zwei von vier Feldern sind $Aa$.
+P Ein Paar, beide Überträger, hat schon ein krankes Kind. Wie gross ist das Risiko für das nächste?
++ 25 Prozent
+- 0 Prozent
+- 50 Prozent
+! Jede Befruchtung ist ein neuer Zufall.
+S Autosomal-dominant
+N **Chorea Huntington**: Der Name meint unwillkürliche Bewegungen. Die Krankheit ist nicht heilbar. Weil sie spät beginnt, haben viele schon Kinder.
+N **Marfan-Syndrom**: Das Bindegewebe ist zu schwach. Gefährlich sind Risse in der Hauptschlagader. **Polydaktylie**: zusätzliche Finger oder Zehen.
+Q Ein Elternteil hat Chorea Huntington ($Aa$), der andere nicht ($aa$). Wie gross ist das Risiko für ein Kind?
++ 50 Prozent
+- 25 Prozent
+- 100 Prozent
+! $Aa \times aa$ gibt zur Hälfte $Aa$.
+P Ein Kind hat eine autosomal-dominante Krankheit, beide Eltern sind gesund. Was ist die wahrscheinlichste Erklärung?
++ Eine neue Mutation in einer Keimzelle
+- Beide Eltern sind gesunde Überträger
+- Das Kind hat zwei Allele der Mutter
+! Mit einem veränderten Allel wären die Eltern selbst krank. Gesunde Überträger gibt es normalerweise nur bei rezessiven Krankheiten.
+G Gesunde Personen mit einem veränderten rezessiven Allel heissen ___. :: Überträger | Konduktoren | Konduktor | Überträgerinnen :: Sie geben das Allel weiter. ! Ihr Genotyp ist $Aa$.
+W Bei autosomalen Erbgängen sind beide Geschlechter gleich oft betroffen. :: Autosomen haben Frauen und Männer gleich viele.
+W PKU lässt sich mit einer Diät behandeln. :: Sie enthält nur wenig Phenylalanin.
+F Haben zwei Überträger ein krankes Kind, sind ihre drei nächsten Kinder sicher gesund. :: Das Risiko ist bei jedem Kind neu 25 Prozent.
+F Überträger einer rezessiven Krankheit sind immer krank. :: Ihr gesundes Allel genügt.
+C Beruht eine Krankheit auf einem einzigen Gen, heisst sie ___. :: monogen :: «mono» heisst eins.
+Z Welche Krankheit wird autosomal-dominant vererbt?
++ Chorea Huntington
+- Mukoviszidose
+- Phenylketonurie
+! Mukoviszidose und PKU sind autosomal-rezessiv.
+X Eine Person mit PKU ($aa$) und eine Überträgerin ($Aa$) bekommen ein Kind. Wie gross ist das Risiko für PKU?
++ 50 Prozent
+- 25 Prozent
+- 100 Prozent
+! $aa \times Aa$ gibt zur Hälfte $aa$.
+X Was ist bei Mukoviszidose gestört?
++ Ein Kanal für Chlorid in der Zellmembran
+- Ein Enzym für den Abbau von Phenylalanin
+- Ein Protein für die Gerinnung des Blutes
+! Darum wird der Schleim zäh. Phenylalanin staut sich bei PKU, die Gerinnung fehlt bei Hämophilie.
+X Warum treten rezessive Krankheiten häufiger auf, wenn Verwandte Kinder haben?
++ Beide tragen eher dasselbe veränderte Allel
+- Ihre Kinder haben mehr Chromosomen als andere
+- Ihre Allele verändern sich durch die Verwandtschaft
+! Sie können es vom gleichen Vorfahren geerbt haben.
+X Zwei Personen mit derselben dominanten Krankheit sind beide $Aa$. Welcher Anteil ihrer Kinder ist gesund?
++ Ein Viertel
+- Die Hälfte
+- Drei Viertel
+! Gesund ist nur $aa$.
+FIG 1.1 0 :: Autosomal-rezessiv: Ein heiles Allel genügt, um gesund zu bleiben. Erst wenn beide defekt sind, wird jemand krank.
+FIG 3.1 0
+FIG 3.2 0
+
+== X-chromosomale Erbgänge
+FROM 3 4
+HOOK Von 100 Männern haben etwa 8 eine Rot-Grün-Sehschwäche, von 100 Frauen höchstens eine.
+GOAL Du erklärst, warum X-chromosomale Krankheiten Frauen und Männer verschieden treffen.
+T Liegt das Gen auf dem X-Chromosom, ist der Erbgang **X-chromosomal** (gonosomal). Frauen haben zwei X, Männer nur eines. Das Y trägt dieses Gen meist nicht.
+T **X-chromosomal-rezessiv**: Ein Mann mit dem veränderten Allel ist krank, denn ihm fehlt ein zweites X zum Ausgleich. Eine Frau ist erst mit zwei veränderten Allelen krank. Mit einem ist sie **Überträgerin** (Konduktorin).
+T **X-chromosomal-dominant**: Ein verändertes Allel genügt auch bei der Frau. Solche Krankheiten sind selten.
+T Entscheidend ist der Weg des X: Ein Vater gibt sein X **allen Töchtern**, seinen Söhnen gibt er das Y. Söhne haben ihr X immer von der **Mutter**.
+K Kein X vom Vater zum Sohn.
+K Rezessiv: viel mehr Männer als Frauen betroffen.
+E Bluterkrankheit (Hämophilie) :: Ein Protein für die Gerinnung fehlt. Das Blut gerinnt kaum, schon kleine Verletzungen bluten lange.
+D X-chromosomal :: Das Gen liegt auf dem X-Chromosom
+D Konduktorin :: gesunde Frau mit einem veränderten rezessiven Allel auf einem X
+D hemizygot :: nur ein Allel vorhanden, wie beim Mann für Gene auf dem X
+S X-chromosomal-rezessiv
+N Schreibweise: $X$ steht für das gesunde, $x$ für das veränderte Allel. Frau $Xx$ ist Konduktorin, Mann $xY$ ist krank, Mann $XY$ ist gesund.
+N Konduktorin mal gesunder Mann, $Xx \times XY$: Von den **Söhnen** ist die Hälfte krank. Von den **Töchtern** ist keine krank, aber die Hälfte ist Konduktorin.
+N Beispiele: Rot-Grün-Sehschwäche, Hämophilie und die Muskeldystrophie Duchenne, bei der die Muskeln abgebaut werden.
+Q Eine Konduktorin und ein gesunder Mann bekommen einen Sohn. Wie gross ist sein Risiko?
++ 50 Prozent
+- 25 Prozent
+- 0 Prozent
+! Er erhält von der Mutter $X$ oder $x$, vom Vater das Y.
+P# Eine Konduktorin ($Xx$) und ein gesunder Mann ($XY$) erwarten ein Kind, das Geschlecht ist noch unbekannt. Mit welcher Wahrscheinlichkeit ist es krank? (als Bruch) :: 1/4 ! Von vier Möglichkeiten $XX$, $Xx$, $XY$, $xY$ ist nur $xY$ krank.
+P Ein Bluter ($xY$) und eine Frau ohne das Allel ($XX$) haben Kinder. Was gilt?
++ Alle Töchter sind Konduktorinnen
+- Alle Söhne sind Bluter
+- Die Hälfte der Töchter ist krank
+! Jede Tochter erhält sein $x$. Die Söhne erhalten sein Y und sind gesund.
+S X-chromosomal-dominant
+N Hier schreibst du das veränderte Allel gross: Krank sind $XX$, $Xx$ und $XY$. Ein Beispiel ist die vitamin-D-resistente **Rachitis**, bei der die Knochen weich bleiben.
+N Typisch: Ein kranker Vater hat **nur kranke Töchter und nur gesunde Söhne**, wenn die Mutter gesund ist.
+Q Ein Vater mit einer X-chromosomal-dominanten Krankheit und eine gesunde Mutter haben einen Sohn. Was gilt für ihn?
++ Er ist gesund
+- Er ist krank
+- Er ist Konduktor
+! Vom Vater hat er das Y, von der gesunden Mutter ein gesundes X.
+P Woher hat ein Mann mit einer X-chromosomalen Krankheit das veränderte Allel?
++ Von der Mutter
+- Vom Vater
+- Von beiden Eltern
+! Vom Vater kommt das Y. Selten entsteht das Allel auch durch eine neue Mutation.
+W Eine Tochter kann eine Rot-Grün-Sehschwäche haben. :: Dafür braucht sie das Allel von beiden Eltern.
+W Trägt ein Mann auf seinem X das Allel für Hämophilie, ist er krank. :: Er hat nur ein X. Gesunde Überträger gibt es hier nur unter Frauen.
+F Ein Vater vererbt die Bluterkrankheit an seine Söhne. :: Söhne erhalten sein Y-Chromosom, nicht das X.
+F X-chromosomal heisst, dass nur Frauen betroffen sind. :: Bei rezessiven Krankheiten sind es sogar vor allem Männer.
+C Männer haben für Gene auf dem X nur ein Allel. Sie sind ___. :: hemizygot :: «hemi» heisst halb.
+Z Welche Krankheit ist X-chromosomal-rezessiv?
++ Hämophilie
+- Chorea Huntington
+- Mukoviszidose
+! Huntington ist autosomal-dominant, Mukoviszidose autosomal-rezessiv.
+X Warum sind von der Rot-Grün-Sehschwäche mehr Männer betroffen?
++ Ihnen fehlt ein zweites X als Ausgleich
+- Ihr Y-Chromosom trägt das Allel dafür
+- Sie haben zwei veränderte X-Chromosomen
+! Ein einziges verändertes Allel genügt beim Mann.
+X Eine Frau mit Rot-Grün-Sehschwäche ($xx$) und ein Mann ohne ($XY$) haben Kinder. Was gilt?
++ Alle Söhne sind betroffen
+- Alle Töchter sind betroffen
+- Kein Kind ist betroffen
+! Söhne erhalten sicher ein $x$. Töchter bekommen vom Vater ein $X$.
+X Der Bruder einer gesunden Frau ist Bluter, ihre Eltern sind gesund. Mit welcher Wahrscheinlichkeit ist sie Konduktorin (ohne neue Mutation)?
++ $\frac{1}{2}$
+- $\frac{1}{4}$
+- $1$
+! Die Mutter ist $Xx$. Sie gibt der Tochter $X$ oder $x$ weiter.
+X Eine kranke Tochter hat einen gesunden Vater. Welcher Erbgang ist ausgeschlossen?
++ X-chromosomal-rezessiv
+- Autosomal-rezessiv
+- Autosomal-dominant
+! Ihr Vater hätte $xY$ sein müssen und wäre dann selbst krank.
+FIG 1.0 intro
+FIG 1.2 1 :: Zwei Fragen ordnen jede Krankheit ein: Liegt das Gen auf einem Autosom oder auf dem X? Und wie viele defekte Allele braucht es?
+
+== Stammbäume analysieren
+FROM 1 2 3 4
+HOOK Drei Generationen, ein paar Kreise und Quadrate: Mehr brauchst du nicht, um einen Erbgang zu finden.
+GOAL Du bestimmst aus einem Stammbaum den Erbgang und die Genotypen.
+T In einem **Stammbaum** steht ein Kreis für eine Frau und ein Quadrat für einen Mann. Gefüllt heisst betroffen. Eine waagrechte Linie verbindet die Eltern, darunter hängen die Kinder. Römische Zahlen nennen die Generationen.
+T **Frage 1: dominant oder rezessiv?** Sind beide Eltern gesund und ein Kind krank, ist die Krankheit rezessiv. Sind beide Eltern krank und ein Kind gesund, ist sie dominant.
+T **Frage 2: autosomal oder X-chromosomal?** Prüfe, ob sich die X-Variante mit dem Stammbaum widerlegen lässt. Zuletzt trägst du die Genotypen ein.
+K Gesunde Eltern, krankes Kind: rezessiv.
+K Kranke Eltern, gesundes Kind: dominant.
+K Rezessiv und kranke Tochter mit gesundem Vater: autosomal.
+E Sicherer Beweis und Hinweis :: «Nur Männer sind betroffen» ist ein Hinweis auf X-chromosomal-rezessiv, aber kein Beweis. Ein Widerspruch schliesst einen Erbgang dagegen sicher aus.
+D Stammbaum :: Zeichnung, die Verwandtschaft und Merkmale über Generationen zeigt
+D Merkmalsträger :: Person, bei der das Merkmal sichtbar ist
+D Generation :: alle Personen auf derselben Stufe des Stammbaums
+B Einen Stammbaum lösen :: Ein gesundes Paar hat einen gesunden Sohn und eine kranke Tochter. Welcher Erbgang liegt vor, wenn keine neue Mutation im Spiel ist? :: autosomal-rezessiv, beide Eltern sind $Aa$
+B> Gesunde Eltern, krankes Kind. :: \text{rezessiv}
+B> X-chromosomal-rezessiv prüfen: Die kranke Tochter wäre $xx$, also hätte sie ein $x$ vom Vater. :: \text{Vater}=xY
+B> Dieser Vater wäre krank. Er ist aber gesund: Widerspruch. :: \text{autosomal-rezessiv}
+B> Genotypen eintragen. :: \text{Tochter } aa,\ \text{Eltern } Aa \times Aa
+S Dominant oder rezessiv
+N Suche ein Elternpaar, das **anders** ist als eines seiner Kinder. Gesund, gesund, Kind krank: Das Allel war versteckt, also ist es **rezessiv**.
+N Krank, krank, Kind gesund: Das gesunde Allel war versteckt, also ist die Krankheit **dominant**. Überspringt eine Krankheit eine Generation, spricht das ebenfalls für rezessiv.
+Q Zwei kranke Eltern haben ein gesundes Kind. Was folgt daraus?
++ Die Krankheit ist dominant
+- Die Krankheit ist rezessiv
+- Die Krankheit ist nicht erblich
+! Bei rezessivem Erbgang wären beide $aa$ und alle Kinder krank.
+P Was bedeutet ein gefülltes Quadrat im Stammbaum?
++ Ein betroffener Mann
+- Eine betroffene Frau
+- Ein gesunder Mann
+! Quadrat = Mann, gefüllt = betroffen.
+S Autosomal oder X-chromosomal
+N **Rezessiv**: Ist eine Tochter krank, müsste bei X-Vererbung auch ihr Vater krank sein. Ist eine Mutter krank, müssten alle Söhne krank sein. Stimmt das nicht, ist der Erbgang **autosomal**.
+N **Dominant**: Hat ein kranker Vater eine gesunde Tochter oder (bei gesunder Mutter) einen kranken Sohn, ist der Erbgang **autosomal**. Sind dagegen alle Töchter krank und alle Söhne gesund, spricht das für X-chromosomal-dominant.
+Q Eine rezessive Krankheit: Die Mutter ist krank, ihr Sohn ist gesund. Was folgt daraus?
++ Der Erbgang ist autosomal
+- Der Erbgang ist X-chromosomal
+- Der Sohn ist sicher nicht Überträger
+! Bei X-Vererbung hätte der Sohn ein $x$ von der Mutter und wäre krank. Autosomal ist er $Aa$.
+P Kranker Vater, gesunde Mutter, drei kranke Töchter, zwei gesunde Söhne. Worauf deutet das am ehesten hin?
++ X-chromosomal-dominant
+- X-chromosomal-rezessiv
+- Nur auf eine Vererbung über das Y
+! Alle Töchter erhalten sein X, kein Sohn. Ein Beweis ist es bei so wenigen Kindern nicht.
+P Eine Krankheit ist dominant. Ein kranker Vater und eine gesunde Mutter haben einen kranken Sohn. Welcher Erbgang liegt vor?
++ Autosomal-dominant
+- X-chromosomal-dominant
+- Autosomal-rezessiv
+! Der Sohn hat vom Vater das Y, nicht das X. Das Gen muss auf einem Autosom liegen.
+S Genotypen und Risiko
+N Beginne bei Personen mit **sicherem** Genotyp. Bei rezessiven Krankheiten sind das die Kranken ($aa$). Ihre Eltern und Kinder haben mindestens ein $a$.
+N Ist ein gesundes Kind von $Aa \times Aa$ gegeben, fällt $aa$ weg. Es bleiben $AA$, $Aa$, $Aa$. Mit Wahrscheinlichkeit $\frac{2}{3}$ ist es also **Überträger**.
+Q Autosomal-rezessiv: Ein gesunder Mann hat eine kranke Mutter. Welchen Genotyp hat er?
++ Sicher $Aa$
+- Sicher $AA$
+- $AA$ oder $Aa$
+! Die Mutter ist $aa$ und gibt ihm sicher ein $a$. Krank ist er nicht, also hat er auch ein $A$.
+P# Zwei gesunde Eltern haben ein Kind mit einer autosomal-rezessiven Krankheit. Mit welcher Wahrscheinlichkeit ist die gesunde Schwester Überträgerin? (als Bruch) :: 2/3 ! Gesund sind $AA$, $Aa$, $Aa$, zwei davon tragen $a$.
+W Gesunde Eltern mit einem kranken Kind sprechen für einen rezessiven Erbgang. :: Das Allel war bei ihnen verdeckt. Selten steckt eine neue Mutation dahinter.
+W Ein kranker Vater mit gesunder Tochter schliesst X-chromosomal-dominant aus. :: Jede Tochter erhält sein einziges X.
+F Sind in einem Stammbaum nur Männer krank, ist der Erbgang sicher X-chromosomal. :: Bei wenigen Personen kann das auch Zufall sein.
+F Eine Krankheit, die in jeder Generation vorkommt, ist sicher dominant. :: Das ist ein Hinweis, kein Beweis.
+C Eine Frau wird im Stammbaum als ___ gezeichnet. :: Kreis :: Der Mann ist ein Quadrat.
+O Ordne das Vorgehen :: dominant oder rezessiv bestimmen :: autosomal oder X-chromosomal prüfen :: sichere Genotypen eintragen :: übrige Genotypen ableiten
+Z Welche Beobachtung beweist einen rezessiven Erbgang, wenn neue Mutationen ausgeschlossen sind?
++ Gesunde Eltern haben ein krankes Kind
+- Kranke Eltern haben ein krankes Kind
+- Ein kranker Elternteil hat ein krankes Kind
+! Nur dort war das Allel sicher verdeckt.
+X Gesunde Eltern haben einen kranken Sohn und gesunde Töchter. Was ist sicher, wenn keine neue Mutation vorliegt?
++ Der Erbgang ist rezessiv
+- Der Erbgang ist autosomal
+- Der Erbgang ist X-chromosomal
+! Ob autosomal oder X-chromosomal, bleibt mit diesen Angaben offen.
+X Autosomal-dominant: Eine kranke Frau hat einen gesunden Vater. Welchen Genotyp hat sie?
++ $Aa$
+- $AA$
+- $aa$
+! Vom gesunden Vater ($aa$) hat sie sicher ein $a$.
+X X-chromosomal-rezessiv: Ein gesundes Paar hat einen kranken Sohn. Welche Genotypen haben die Eltern?
++ Mutter $Xx$, Vater $XY$
+- Mutter $XX$, Vater $xY$
+- Mutter $xx$, Vater $XY$
+! Die Mutter ist gesund, trägt aber ein $x$. Der Vater ist gesund, also $XY$.
+X Beide Eltern haben eine dominante Krankheit, eine Tochter ist gesund. Warum ist der Erbgang autosomal?
++ Bei X-Vererbung hätte sie das veränderte X des Vaters
+- Bei X-Vererbung hätte sie das veränderte Y des Vaters
+- Bei X-Vererbung hätte sie ein X zu viel vom Vater
+! Mit dem dominanten Allel auf diesem X wäre sie krank.
+FIG 2.1 0
+FIG 2.2 0 :: In Generation II ist niemand krank, in III taucht die Krankheit wieder auf: ein Hinweis auf einen rezessiven Erbgang.
+FIG 2.3 1 :: Geprüft wird X-chromosomal-rezessiv: Eine kranke Tochter xx hätte von beiden Eltern ein x. Der Vater wäre dann krank. Im Stammbaum ist er gesund, also scheidet dieser Erbgang aus.
+FIG 2.4 1

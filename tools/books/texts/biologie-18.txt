@@ -1,0 +1,177 @@
+# Transkription, genetischer Code und Translation | 📜
+SUM Wie aus der Information eines Gens ein Protein entsteht: abschreiben, übersetzen, falten.
+SRC Serlo – Transkription - 1. Schritt der Proteinbiosynthese | https://de.serlo.org/biologie/83786/transkription-1-schritt-der-proteinbiosynthese
+SRC Serlo – Translation - 2. Schritt der Proteinbiosynthese | https://de.serlo.org/biologie/83792/translation-2-schritt-der-proteinbiosynthese
+SRC Serlo – Proteinbiosynthese: Proteine herstellen | https://de.serlo.org/biologie/70800/proteinbiosynthese-proteine-herstellen
+LIC CC BY-SA 4.0
+
+== Transkription: Das Gen wird abgeschrieben
+FROM 1 3 2
+HOOK Das Original verlässt den Zellkern nie. Hinaus geht nur eine Kopie.
+GOAL Du erklärst, wie aus DNA eine mRNA entsteht.
+T Proteine entstehen an den Ribosomen, die DNA liegt aber im Zellkern. Darum macht die Zelle zuerst eine Abschrift des Gens: die **mRNA** (Boten-RNA). Dieser Schritt heisst **Transkription**.
+T Der Weg der Information ist: **DNA → mRNA → Protein**. Der zweite Schritt, das Übersetzen in ein Protein, heisst **Translation**. Beide zusammen sind die **Proteinbiosynthese**.
+T **RNA** ist der DNA ähnlich. Drei Dinge sind anders: Sie ist meist einsträngig, der Zucker heisst Ribose, und statt Thymin hat sie **Uracil (U)**.
+K Transkription: DNA → mRNA, im Zellkern.
+K Paarung beim Abschreiben: A–U, T–A, G–C, C–G.
+E Abschreiben :: Vorlage 3'-TACGGA-5' ergibt mRNA 5'-AUGCCU-3'.
+D Transkription :: Umschreiben eines DNA-Abschnitts in RNA
+D mRNA :: Boten-RNA, trägt die Information eines Gens zum Ribosom
+D RNA-Polymerase :: Enzym, das die RNA herstellt
+D Promotor :: DNA-Abschnitt am Anfang des Gens, an dem die RNA-Polymerase startet
+S So läuft es ab
+N **Start**: Die RNA-Polymerase bindet am **Promotor** und öffnet die DNA ein kurzes Stück. **Verlängern**: Sie liest einen der beiden Stränge, den **Matrizenstrang**, von 3' nach 5'. Dabei setzt sie passende RNA-Nukleotide an. Die mRNA wächst von 5' nach 3'. Der andere DNA-Strang heisst **codierender Strang**. Er hat dieselbe Folge wie die mRNA, nur mit T statt U.
+N **Ende**: An einer Stoppstelle im Gen, dem **Terminator**, löst sich die RNA ab. Die DNA schliesst sich wieder und bleibt unverändert.
+Q Die Vorlage in der DNA lautet 3'-AAACCG-5'. Wie heisst die mRNA?
++ 5'-UUUGGC-3'
+- 5'-TTTGGC-3'
+- 5'-AAACCG-3'
+! Gegenüber von A steht in der RNA ein U, nicht ein T.
+G Zur DNA-Vorlage 3'-TAC-5' gehört die mRNA 5'-___-3'. :: AUG :: Statt T schreibst du U. ! T–A, A–U, C–G.
+P Welches Enzym stellt die mRNA her?
++ RNA-Polymerase
+- DNA-Polymerase
+- Ligase
+! DNA-Polymerase und Ligase arbeiten bei der Replikation.
+S Vom Rohling zur reifen mRNA
+N Bei Eukaryoten hat ein Gen Abschnitte, die nicht ins Protein übersetzt werden: die **Introns**. Die übrigen heissen **Exons**. Zuerst wird alles abgeschrieben, das gibt die prä-mRNA.
+N Beim **Spleissen** werden die Introns herausgeschnitten und die Exons verbunden. Vorne kommt eine **Kappe** dazu, hinten ein **Schwanz aus vielen A**. Beides schützt die mRNA. Dann verlässt sie den Kern durch eine Kernpore.
+N Bei Bakterien fehlen diese Schritte meist. Sie haben keinen Zellkern, und die Übersetzung beginnt schon während des Abschreibens.
+Q Was geschieht beim Spleissen?
++ Introns werden entfernt, Exons verbunden
+- Exons werden entfernt, Introns verbunden
+- Der Matrizenstrang der DNA wird entfernt
+! Merkhilfe: Introns bleiben **in**nen im Kern, Exons werden **ex**portiert.
+P# Eine prä-mRNA hat 1000 Nukleotide, davon 400 in Introns. Wie viele bleiben nach dem Spleissen, ohne Kappe und Schwanz? :: 600 ! $1000-400=600$.
+P Warum braucht die Zelle überhaupt eine mRNA?
++ Die DNA bleibt geschützt im Zellkern
+- Die DNA enthält die Information nur halb
+- Die DNA ist zu kurz für das Ribosom
+! So kann das Original nicht beschädigt werden, und von einem Gen gibt es viele Abschriften zugleich.
+W In RNA kommt Uracil statt Thymin vor. :: Uracil paart sich wie Thymin mit Adenin.
+W Von einem Gen können viele mRNA hergestellt werden. :: So entsteht schnell viel vom gleichen Protein.
+F Bei der Transkription wird die ganze DNA der Zelle abgeschrieben. :: Nur einzelne Gene werden abgeschrieben, je nach Bedarf.
+F Die mRNA ist ein Doppelstrang. :: Sie ist einsträngig.
+C Der Ort der Transkription bei Eukaryoten ist der ___. :: Zellkern :: Dort liegt die DNA.
+O Ordne den Weg zur reifen mRNA :: RNA-Polymerase bindet am Promotor :: prä-mRNA entsteht :: Introns werden entfernt :: mRNA verlässt den Kern
+Z Welcher Unterschied zwischen DNA und RNA stimmt?
++ RNA enthält den Zucker Ribose
+- RNA enthält die Base Thymin
+- RNA enthält kein Phosphat
+! Thymin kommt in DNA vor, Phosphat haben beide.
+X Was ist das Produkt der Transkription?
++ RNA
+- DNA
+- Protein
+! Ein Protein entsteht erst bei der Translation.
+X Ein Gift blockiert die RNA-Polymerase. Was fehlt der Zelle zuerst?
++ Neue mRNA
+- Neue DNA
+- Neue Aminosäuren
+! Später fehlen dann auch neue Proteine.
+X Wo bindet die RNA-Polymerase zu Beginn?
++ Am Promotor
+- Am Startcodon
+- Am Ribosom
+! Das Startcodon liegt auf der mRNA und ist für die Translation wichtig.
+X In einer Muskel- und einer Leberzelle liegt dieselbe DNA. Warum sind die Zellen verschieden?
++ Sie schreiben verschiedene Gene ab
+- Sie verwenden verschiedene Basen
+- Sie haben verschiedene Chromosomen
+! Welche Gene aktiv sind, bestimmt die Proteine und damit die Aufgabe der Zelle.
+FIG 1.0 intro
+FIG 1.2 0
+FIG 1.4 1
+
+== Genetischer Code und Translation
+FROM 2 3
+HOOK Drei Buchstaben, ein Baustein: Diese Übersetzungstabelle gilt für Bakterien, Bäume und Menschen.
+GOAL Du liest den genetischen Code und erklärst, wie am Ribosom ein Protein entsteht.
+T Bei der **Translation** wird die Reihenfolge der Basen in eine Reihenfolge von Aminosäuren übersetzt. Das geschieht am **Ribosom** im Zellplasma.
+T Immer **drei Basen** der mRNA bilden ein Wort, das **Codon**. Ein Codon steht für eine Aminosäure. Die Zuordnung heisst **genetischer Code**.
+T Die **tRNA** ist der Übersetzer. An einem Ende trägt sie eine bestimmte Aminosäure. Am anderen hat sie drei Basen, das **Anticodon**. Es passt zum Codon der mRNA.
+T AUG ist das **Startcodon** (Methionin). UAA, UAG und UGA sind **Stoppcodons**. Dort endet die Kette.
+K Ein Codon = 3 Basen = 1 Aminosäure (oder Stopp).
+K 64 Codons, 20 Aminosäuren: Viele Aminosäuren haben mehrere Codons.
+E Lesen :: AUG GCU GAA UAA bedeutet: Methionin (Start), Alanin, Glutaminsäure, Stopp.
+D Codon :: drei aufeinanderfolgende Basen der mRNA
+D Anticodon :: drei Basen der tRNA, die zum Codon passen
+D tRNA :: Transfer-RNA, bringt die passende Aminosäure zum Ribosom
+D genetischer Code :: Zuordnung der Codons zu den Aminosäuren
+D Translation :: Übersetzung der mRNA in eine Kette aus Aminosäuren
+S Der genetische Code
+N Warum drei Basen? Mit einer Base gäbe es 4 Wörter, mit zwei $4^2=16$. Das reicht nicht für 20 Aminosäuren. Mit drei sind es $4^3=64$.
+N Der Code ist **redundant** (auch degeneriert): Für viele Aminosäuren gibt es mehrere Codons. Er ist aber **eindeutig**: Ein Codon steht für höchstens eine Aminosäure, sehr seltene Ausnahmen gibt es. Und er ist fast **universell**, also bei fast allen Lebewesen gleich.
+N Die **Codesonne** liest du von innen nach aussen: erste, zweite, dritte Base, dann die Aminosäure.
+Q Was bedeutet: Der genetische Code ist redundant?
++ Mehrere Codons stehen für dieselbe Aminosäure
+- Ein Codon steht für mehrere Aminosäuren
+- Jedes Lebewesen hat einen eigenen Code
+! Zum Beispiel bedeuten GCU, GCC, GCA und GCG alle Alanin.
+P# Wie viele verschiedene Codons aus drei Basen gibt es? :: 64 ! $4 \cdot 4 \cdot 4=64$.
+P# Ein Protein hat 120 Aminosäuren. Wie viele Basen der mRNA braucht es dafür, ohne Stoppcodon? :: 360 ! Drei Basen pro Aminosäure: $120 \cdot 3=360$.
+S Am Ribosom
+N Das Ribosom lagert sich an die mRNA an und sucht das Startcodon **AUG**. Dort bindet die erste tRNA mit Methionin.
+N Dann wiederholt sich: Eine passende tRNA bringt die nächste Aminosäure. Das Ribosom verbindet sie mit einer **Peptidbindung** mit der Kette und rückt **ein Codon** weiter. Die leere tRNA löst sich.
+Q Woran erkennt die tRNA die richtige Stelle?
++ Ihr Anticodon passt zum Codon
+- Ihre Aminosäure passt zum Codon
+- Ihr Zucker passt zum Ribosom
+! Die Aminosäure selbst berührt das Codon nicht.
+P Welches Anticodon passt zum Codon GCU, wenn du es Base für Base gegenüber schreibst?
++ CGA
+- GCU
+- CGT
+! G–C, C–G, U–A. Thymin gibt es in der tRNA an dieser Stelle nicht.
+P Wie viele Basen rückt das Ribosom pro Schritt weiter?
++ Drei
+- Eine
+- Zwanzig
+! Ein Schritt ist ein Codon.
+S Das Ende
+N Für ein Stoppcodon gibt es normalerweise keine tRNA. Ein Protein, der **Freisetzungsfaktor**, bindet dort. Die Kette löst sich ab und faltet sich zu ihrer Form.
+N Eine mRNA wird oft von mehreren Ribosomen gleichzeitig gelesen. Später baut die Zelle sie wieder ab.
+Q Eine mRNA lautet AUG UUC UGA GCU. Wie viele Aminosäuren hat die Kette?
++ 2
+- 3
+- 4
+! AUG und UUC werden übersetzt. UGA ist ein Stopp, GCU wird nicht mehr gelesen.
+P Was geschieht mit der Kette nach dem Stoppcodon?
++ Sie löst sich ab und faltet sich
+- Sie wird zu einer neuen mRNA
+- Sie wandert zurück ins Startcodon
+! Erst gefaltet kann ein Protein seine Aufgabe erfüllen.
+W Das Startcodon AUG steht für Methionin. :: Darum beginnt jede neue Kette damit. Oft wird es später entfernt.
+W Ein menschliches Gen kann in einem Bakterium gelesen werden. :: Der Code ist fast universell. Das nutzt die Gentechnik.
+F Jede Aminosäure hat genau ein Codon. :: Die meisten haben mehrere.
+F Die Translation findet im Zellkern statt. :: Sie findet an den Ribosomen im Zellplasma statt.
+C Drei Basen der mRNA bilden ein ___. :: Codon :: Auch Triplett genannt.
+O Ordne die Translation :: Ribosom bindet an die mRNA :: erste tRNA bindet am Startcodon :: Aminosäuren werden verknüpft :: Stoppcodon wird erreicht :: Kette löst sich
+Z Welches Molekül bringt die Aminosäuren zum Ribosom?
++ tRNA
+- mRNA
+- DNA
+! Die mRNA trägt die Information.
+X Eine mRNA beginnt mit AUG GAA. Die Codontabelle sagt: GAA = Glutaminsäure. Wie beginnt die Kette?
++ Methionin – Glutaminsäure
+- Glutaminsäure – Methionin
+- Glutaminsäure – Stopp
+! Gelesen wird von 5' nach 3', AUG steht für Methionin.
+X Die DNA-Vorlage lautet 3'-TAC CGA-5'. Welche Codons hat die mRNA?
++ AUG GCU
+- ATG GCT
+- UAC CGA
+! Jede Base wird ergänzt, mit U statt T.
+X Warum genügen zwei Basen pro Aminosäure nicht?
++ Es gäbe nur 16 Wörter
+- Es gäbe nur 8 Wörter
+- Es gäbe nur 20 Wörter
+! $4^2=16$, aber es gibt 20 Aminosäuren.
+X Welche Reihenfolge beschreibt den Weg der Information?
++ DNA, mRNA, Protein
+- mRNA, DNA, Protein
+- DNA, Protein, mRNA
+! Zuerst Transkription, dann Translation.
+FIG 2.0 intro
+FIG 2.1 1
+FIG 2.2 2 :: Die fertige Kette hängt noch an der letzten tRNA. Über dem Stoppcodon steht keine tRNA. Beim Fragezeichen bindet der Freisetzungsfaktor.

@@ -1,0 +1,269 @@
+# Kohlenhydrate, Lipide und Proteine | 🍞
+SUM Bau und Aufgaben der drei grossen Stoffgruppen: Woraus sie bestehen, wie ihre Bausteine verbunden sind und was der Stoffwechsel mit ihnen macht.
+SRC Wikibooks – Organische Chemie für Schüler, Kohlenhydrate | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Kohlenhydrate
+SRC Wikibooks – Organische Chemie für Schüler, Fette | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Fette
+SRC Wikibooks – Organische Chemie für Schüler, Aminosäuren, Eiweiss, Enzyme und die Biokatalyse | https://de.wikibooks.org/wiki/Organische_Chemie_für_Schüler/_Aminosäuren,_Eiwei%C3%9F,_Enzyme_und_die_Biokatalyse
+SRC Serlo – Proteine - Aufbau und Funktion | https://de.serlo.org/biologie/70696/proteine-aufbau-und-funktion
+SRC Serlo – Biomembranen | https://de.serlo.org/biologie/71649/biomembranen
+SRC Serlo – Energieträger | https://de.serlo.org/biologie/86766/energietraeger
+LIC CC BY-SA 4.0
+
+== Kohlenhydrate: Energie und Gerüst
+FROM 1 6
+HOOK Kartoffel und Holz bestehen zu grossen Teilen aus demselben Baustein. Essen kannst du nur das eine.
+GOAL Du beschreibst den Bau von Einfach-, Zweifach- und Vielfachzuckern und nennst ihre Aufgaben im Stoffwechsel.
+T Alle Umwandlungen von Stoffen in einem Lebewesen heissen zusammen **Stoffwechsel** oder **Metabolismus**. Kohlenhydrate, Lipide und Proteine liefern dafür Energie und Baumaterial.
+T **Kohlenhydrate** bestehen aus Kohlenstoff, Wasserstoff und Sauerstoff. Ihr Baustein ist der **Einfachzucker** (Monosaccharid), zum Beispiel Glucose oder Fructose. Beide haben die Formel $\mathrm{C_6H_{12}O_6}$.
+T Zwei verbundene Einfachzucker ergeben einen **Zweifachzucker** (Disaccharid). Lange Ketten heissen **Vielfachzucker** (Polysaccharide). Stärke, Glykogen und Cellulose bestehen alle nur aus Glucose, sind aber verschieden gebaut.
+T Glucose ist ein schneller Energielieferant. Pflanzen speichern sie als Stärke, Tiere und Menschen als Glykogen. Cellulose ist kein Speicher, sondern der Gerüststoff der pflanzlichen Zellwand.
+K Einfachzucker sind die Bausteine, Vielfachzucker sind lange Ketten daraus.
+K Stärke und Glykogen speichern Energie, Cellulose gibt Halt.
+E Zweifachzucker :: Saccharose (Haushaltszucker) besteht aus Glucose und Fructose, Maltose (Malzzucker) aus zwei Glucosen, Lactose (Milchzucker) aus Glucose und Galactose.
+D Stoffwechsel (Metabolismus) :: alle chemischen Umwandlungen von Stoffen in einem Lebewesen
+D Monosaccharid :: Einfachzucker, der kleinste Baustein der Kohlenhydrate
+D Polysaccharid :: Vielfachzucker aus hundert bis vielen tausend Einfachzuckern
+D Glykogen :: stark verzweigter Vielfachzucker, Glucosespeicher in Leber und Muskeln
+S Vom Baustein zur Kette
+N Verbinden sich zwei Zucker, wird ein Wassermolekül frei. Die Bindung heisst **glykosidische Bindung**. Bei der Verdauung wird sie mit Wasser wieder gespalten.
+N Die Namen der Zucker enden meist auf **-ose**: Glucose, Saccharose, Cellulose.
+Q Woraus besteht ein Molekül Saccharose?
++ Aus Glucose und Fructose
+- Aus Glucose und Galactose
+- Aus zwei Glucosen
+! Glucose und Galactose ergeben Lactose, zwei Glucosen ergeben Maltose.
+P Welcher dieser Stoffe ist ein Einfachzucker?
++ Fructose
+- Lactose
+- Stärke
+! Lactose ist ein Zweifachzucker, Stärke ein Vielfachzucker.
+G Lange Ketten aus Einfachzuckern heissen mit dem Fachwort ___. :: Polysaccharide | Polysaccharid :: «poly» heisst viel. ! Auf Deutsch: Vielfachzucker.
+S Gleicher Baustein, andere Aufgabe
+N **Stärke** besteht aus zwei Sorten Ketten: unverzweigten (Amylose) und wenig verzweigten (Amylopektin). **Glykogen** ist viel dichter verzweigt. Darum kann der Körper an vielen Enden gleichzeitig Glucose abspalten.
+N **Cellulose** bildet lange gerade Ketten. Sie liegen nebeneinander und ergeben feste Fasern. Die Glucosen sind anders verknüpft als in Stärke (β statt α). Uns fehlt das Enzym, das diese Bindung spaltet. Cellulose ist für uns ein Ballaststoff.
+Q Warum kann der Mensch Cellulose nicht verdauen?
++ Ihm fehlt das passende Enzym
+- Sie enthält keine Glucose
+- Sie ist für Menschen giftig
+! Cellulose besteht aus Glucose, aber unsere Enzyme spalten nur die Bindung in der Stärke.
+P Welchen Vorteil hat die starke Verzweigung von Glykogen?
++ Glucose wird an vielen Enden zugleich frei
+- Das Molekül löst sich dadurch leicht in Fett
+- Die Ketten bilden dadurch feste, zähe Fasern
+! Feste Fasern bilden die geraden Ketten der Cellulose.
+S Der Weg durch den Stoffwechsel
+N Nur Einfachzucker gelangen ins Blut. Vielfachzucker werden zuerst Schritt für Schritt zerlegt. Darum steigt der Blutzucker nach stärkehaltigem Vollkornbrot langsamer als nach Traubenzucker.
+N Ist viel Glucose im Blut, sorgt das Hormon **Insulin** dafür, dass Leber und Muskeln sie aufnehmen und als Glykogen speichern. Ist wenig da, lässt **Glucagon** die Leber Glykogen abbauen. Ein Gramm Kohlenhydrate liefert rund 17 kJ.
+Q Was macht die Leber, wenn zu viel Glucose im Blut ist?
++ Sie baut daraus Glykogen auf
+- Sie baut daraus Cellulose auf
+- Sie baut ihr Glykogen ab
+! Glykogen abbauen hilft beim Gegenteil, wenn zu wenig Glucose im Blut ist.
+P Welches Hormon erhöht den Blutzucker, indem es die Leber Glykogen abbauen lässt?
++ Glucagon
+- Insulin
+- Glykogen
+! Insulin senkt den Blutzucker. Glykogen ist der Speicherstoff, kein Hormon.
+W Glucose und Fructose haben die gleiche Summenformel. :: Beide sind $\mathrm{C_6H_{12}O_6}$, nur der Aufbau ist verschieden.
+W Pflanzen speichern Glucose als Stärke. :: Stärke ist in Wasser kaum löslich und eignet sich darum als Speicher.
+F Cellulose ist der Energiespeicher der Pflanzen. :: Cellulose ist Gerüststoff. Der Speicher heisst Stärke.
+F Glykogen ist ein Zweifachzucker. :: Es besteht aus Tausenden von Glucosen und ist ein Vielfachzucker.
+C Der Gerüststoff der pflanzlichen Zellwand heisst ___. :: Cellulose :: Er steckt in Holz und Baumwolle.
+O Vom Stärkekorn zur Zelle: Ordne den Weg :: Stärke wird mit dem Brot gegessen :: Enzyme spalten sie zu Maltose :: Maltose wird zu Glucose gespalten :: Glucose gelangt ins Blut
+Z Welche Reihe ordnet vom kleinsten zum grössten Molekül?
++ Glucose, Maltose, Stärke
+- Maltose, Glucose, Stärke
+- Stärke, Maltose, Glucose
+! Einfachzucker, Zweifachzucker, Vielfachzucker.
+X Was haben Stärke, Glykogen und Cellulose gemeinsam?
++ Sie sind aus Glucose aufgebaut
+- Sie dienen als Energiespeicher
+- Sie kommen nur in Pflanzen vor
+! Cellulose ist kein Speicher, und Glykogen kommt in Tieren vor.
+X In welcher Form speichert der Mensch Kohlenhydrate?
++ Als Glykogen in Leber und Muskeln
+- Als Stärke in Leber und Muskeln
+- Als Cellulose in den Zellwänden
+! Stärke und Cellulose bilden nur Pflanzen.
+X Welche Aussage über Zweifachzucker stimmt?
++ Sie müssen vor der Aufnahme ins Blut gespalten werden
+- Sie gelangen ohne Spaltung direkt vom Darm ins Blut
+- Sie entstehen, wenn Glucose und Fettsäuren reagieren
+! Nur Einfachzucker werden ins Blut aufgenommen.
+X Wodurch unterscheiden sich Stärke und Cellulose?
++ Durch die Verknüpfung der Glucosen
+- Durch die Art der Einfachzucker
+- Durch den Gehalt an Stickstoff
+! Stärke ist α-verknüpft, Cellulose β-verknüpft. Stickstoff enthält keine von beiden.
+FIG 1.0 0 :: Ein Baustein, viele Stoffe: Es kommt darauf an, wie viele Zucker verknüpft sind und wie die Ketten liegen.
+FIG 1.3 1 :: Jede Kugel ist eine Glucose. Glykogen in der Leber ist viel dichter verzweigt als Stärke (schematisch). :: Leber: ? => Leber: Glykogen
+
+== Lipide: Speicher und Membranen
+FROM 2 5 6
+HOOK Ein Gramm Fett enthält mehr als doppelt so viel Energie wie ein Gramm Zucker.
+GOAL Du beschreibst den Bau von Fetten und Phospholipiden und erklärst, wofür der Körper sie braucht.
+T **Lipide** sind Fette und fettähnliche Stoffe. Gemeinsam ist ihnen: Sie lösen sich schlecht in Wasser, sie sind **hydrophob** (wassermeidend).
+T Ein **Fett** (Triglycerid) besteht aus einem Molekül **Glycerin** und drei **Fettsäuren**. Fettsäuren sind lange Ketten aus Kohlenstoff und Wasserstoff mit einer Säuregruppe am Ende. Die Verbindung heisst **Esterbindung**, dabei wird Wasser frei.
+T In einem **Phospholipid** hängen am Glycerin nur zwei Fettsäuren. An der dritten Stelle sitzt eine Gruppe mit Phosphat, die Wasser mag. Phospholipide bilden die Membranen der Zellen.
+T Fette sind der grösste Energiespeicher des Körpers. Sie polstern Organe und schützen vor Kälte. Zu den Lipiden gehört auch Cholesterin, das tierische Membranen stabilisiert.
+K Fett = Glycerin + 3 Fettsäuren.
+K Fett liefert rund 39 kJ pro Gramm, Kohlenhydrate rund 17 kJ.
+K Phospholipide haben einen wasserliebenden Kopf und zwei wassermeidende Schwänze.
+E Gesättigt und ungesättigt :: Butter enthält viele gesättigte Fettsäuren und ist fest. Öl enthält viele ungesättigte und ist flüssig.
+D Triglycerid :: Fett aus einem Glycerin und drei Fettsäuren
+D ungesättigte Fettsäure :: Fettsäure mit mindestens einer Doppelbindung zwischen C-Atomen
+D hydrophob :: wassermeidend, löst sich schlecht in Wasser
+D Phospholipid :: Lipid mit wasserliebendem Kopf und zwei wassermeidenden Schwänzen, Hauptbestandteil der Membranen
+S Glycerin und drei Ketten
+N **Gesättigte** Fettsäuren haben nur Einfachbindungen und sind gerade. Sie liegen dicht beisammen, das Fett ist fest.
+N **Ungesättigte** Fettsäuren haben eine oder mehrere Doppelbindungen. In der Natur macht die Kette dort meist einen Knick. Geknickte Ketten liegen locker, das Fett ist flüssig.
+Q Warum ist Öl bei Zimmertemperatur flüssig?
++ Geknickte Fettsäuren liegen weniger dicht
+- Seine Moleküle enthalten viel Wasser
+- Seine Fettsäuren sind alle gesättigt
+! Zwischen lockeren Ketten wirken nur schwache Kräfte. Gesättigte Fettsäuren machen ein Fett fest.
+P# Wie viele Fettsäuren hängen in einem Fettmolekül am Glycerin? :: 3 ! Darum heisst es Triglycerid.
+P Woran erkennst du eine ungesättigte Fettsäure?
++ An einer Doppelbindung in der Kette
+- An einer fehlenden Säuregruppe
+- An einer Kette ohne Wasserstoff
+! Die Säuregruppe haben alle Fettsäuren.
+S Kopf und Schwanz
+N Im Wasser ordnen sich Phospholipide von selbst zu einer **Doppelschicht**. Die Köpfe zeigen zum Wasser, die Schwänze verstecken sich innen.
+N So entsteht eine dünne Haut, die zwei wässrige Räume trennt: die Grundlage jeder **Biomembran**.
+Q Wohin zeigen in der Doppelschicht die wassermeidenden Schwänze?
++ Nach innen, zueinander
+- Nach aussen, zum Wasser
+- Nur zum Zellinneren
+! Auf beiden Seiten der Membran ist Wasser. Dorthin zeigen die Köpfe.
+P Was hat ein Phospholipid an der Stelle der dritten Fettsäure?
++ Eine Gruppe mit Phosphat
+- Ein zweites Glycerin
+- Eine Aminosäure
+! Diese Gruppe mag Wasser und bildet den Kopf.
+S Fett im Stoffwechsel
+N Das Enzym **Lipase** spaltet Fett in Glycerin und Fettsäuren. Die Zelle trennt von den Fettsäuren immer wieder Stücke mit zwei C-Atomen ab. Diese werden mit Sauerstoff zu $\mathrm{CO_2}$ und Wasser abgebaut, und Energie wird frei.
+N Umgekehrt baut der Körper überschüssige Nahrungsenergie in Fett um, auch Energie aus Kohlenhydraten.
+Q Was entsteht, wenn Lipase ein Fettmolekül vollständig spaltet?
++ Glycerin und Fettsäuren
+- Glucose und Fettsäuren
+- Glycerin und Aminosäuren
+! Lipase trennt die Esterbindungen zwischen Glycerin und Fettsäuren.
+P# Ein Gramm Fett liefert 39 kJ. Wie viele kJ liefern 10 g Fett? :: 390 ! $10 \cdot 39=390$. 10 g Kohlenhydrate liefern nur etwa $170$ kJ.
+W Fette lösen sich schlecht in Wasser. :: Sie sind hydrophob.
+W Auch aus zu viel Zucker kann der Körper Fett bilden. :: Überschüssige Energie aus Kohlenhydraten wird als Fett gespeichert.
+F Ein Gramm Fett liefert gleich viel Energie wie ein Gramm Kohlenhydrate. :: Fett liefert rund 39 kJ, Kohlenhydrate rund 17 kJ.
+F Gesättigte Fettsäuren haben einen Knick. :: Der Knick kommt von der Doppelbindung ungesättigter Fettsäuren.
+C Ein Fett besteht aus drei Fettsäuren und einem ___. :: Glycerin :: Ein Alkohol mit drei OH-Gruppen.
+Z Welche Aufgabe haben Fette im Körper nicht?
++ Chemische Reaktionen beschleunigen
+- Energie für lange Zeit speichern
+- Organe polstern und Wärme halten
+! Reaktionen beschleunigen die Enzyme.
+X Welcher Stoff ist Hauptbestandteil der Zellmembran?
++ Phospholipid
+- Triglycerid
+- Glykogen
+! Triglyceride sind Speicherfette, Glykogen ist ein Kohlenhydrat.
+X Warum bilden Phospholipide in Wasser eine Doppelschicht?
++ Die Köpfe mögen Wasser, die Schwänze meiden es
+- Die Köpfe meiden Wasser, die Schwänze mögen es
+- Köpfe und Schwänze verbinden sich fest mit Wasser
+! So berühren nur die Köpfe das Wasser.
+X Ein Fett ist bei 20 °C fest. Was vermutest du?
++ Es enthält viele gesättigte Fettsäuren
+- Es enthält viele ungesättigte Fettsäuren
+- Es enthält besonders wenig Glycerin
+! Gerade, gesättigte Ketten liegen dicht beisammen.
+X Warum eignet sich Fett gut als Langzeitspeicher?
++ Es enthält pro Gramm sehr viel Energie
+- Es löst sich gut im Blut und im Zellwasser
+- Es wird im Körper schneller frei als Glucose
+! Glucose ist der schnelle Lieferant, Fett der dichte Speicher.
+FIG 2.0 0
+FIG 2.1 0 :: Ausschnitt aus einem Fettmolekül: Die gelbe Esterbindung verknüpft Glycerin mit einer Fettsäure. Jede Ecke der Kette ist ein C-Atom.
+FIG 2.2 1
+FIG 2.3 2
+
+== Proteine: Ketten mit Form und Funktion
+FROM 3 4
+HOOK Aus nur zwanzig Bausteinen entstehen Muskeln, Haare, Antikörper und Enzyme.
+GOAL Du beschreibst den Bau der Proteine von der Kette bis zur Quartärstruktur und nennst ihre Aufgaben.
+T **Proteine** (Eiweisse) sind Ketten aus **Aminosäuren**. Jede Aminosäure hat eine Aminogruppe ($\mathrm{NH_2}$), eine Carboxygruppe ($\mathrm{COOH}$) und einen Rest R. In Proteinen kommen 20 verschiedene vor. Sie unterscheiden sich nur im Rest.
+T Die Aminosäuren sind durch **Peptidbindungen** verbunden. Bei jeder Bindung wird ein Wassermolekül frei.
+T Die Reihenfolge der Aminosäuren bestimmt, wie sich die Kette faltet. Die Form bestimmt, was das Protein kann. Geht die Form verloren, geht auch die Funktion verloren.
+K Reihenfolge → Form → Funktion.
+K Proteine sind Werkzeuge und Baumaterial der Zelle, Energie liefern sie meist nur nebenbei.
+E Aufgaben :: Enzyme beschleunigen Reaktionen, Hämoglobin transportiert Sauerstoff, Keratin gibt Haaren Halt, Antikörper wehren Erreger ab, Aktin und Myosin bewegen den Muskel.
+D Aminosäure :: Baustein der Proteine mit Aminogruppe, Carboxygruppe und einem Rest
+D Peptidbindung :: Bindung zwischen zwei Aminosäuren
+D Denaturierung :: Verlust der räumlichen Form eines Proteins, zum Beispiel durch Hitze oder Säure
+D essenzielle Aminosäure :: Aminosäure, die der Körper nicht selbst herstellen kann und mit der Nahrung braucht
+S Vier Stufen der Struktur
+N **Primärstruktur**: die Reihenfolge der Aminosäuren. **Sekundärstruktur**: regelmässige Abschnitte, nämlich Spirale (α-Helix) und Falten (β-Faltblatt). Wasserstoffbrücken halten sie zusammen.
+N **Tertiärstruktur**: die ganze räumliche Form einer Kette. **Quartärstruktur**: mehrere Ketten lagern sich zusammen. Hämoglobin besteht aus vier Ketten. Nicht jedes Protein hat eine Quartärstruktur.
+Q Was beschreibt die Primärstruktur?
++ Die Reihenfolge der Aminosäuren
+- Die räumliche Form der ganzen Kette
+- Die Anzahl der beteiligten Ketten
+! Räumliche Form: Tertiärstruktur. Mehrere Ketten: Quartärstruktur.
+P Welche Stufe zeigen α-Helix und β-Faltblatt?
++ Sekundärstruktur
+- Primärstruktur
+- Quartärstruktur
+! Es sind regelmässige Abschnitte innerhalb einer Kette.
+P# Aus wie vielen Ketten besteht ein Hämoglobin-Molekül? :: 4 ! Zwei α-Ketten und zwei β-Ketten.
+S Form verloren, Funktion verloren
+N Beim Kochen wird das Eiweiss im Ei fest und weiss. Die Hitze löst die schwachen Bindungen, die Proteine entfalten sich und verklumpen. Das heisst **Denaturierung**. Die Peptidbindungen bleiben dabei bestehen.
+Q Was bleibt beim Kochen eines Eis erhalten?
++ Die Reihenfolge der Aminosäuren
+- Die Faltung der Proteine
+- Die Funktion der Proteine
+! Nur die räumliche Form geht verloren, die Kette reisst nicht.
+P Was kann Proteine ausser Hitze noch denaturieren?
++ Starke Säure
+- Sauerstoff aus der Luft
+- Kühles Wasser
+! Darum wird roher Fisch in Zitronensaft weiss und fest.
+S Proteine im Stoffwechsel
+N Der Darm zerlegt Nahrungsproteine in Aminosäuren. Sie gelangen ins Blut, und die Zellen bauen daraus **eigene Proteine**. Einige Aminosäuren sind **essenziell**: Du musst sie essen, etwa mit Milch, Eiern, Fleisch, Fisch oder Hülsenfrüchten.
+N Fehlen Kohlenhydrate und Fette, baut der Körper auch Proteine zur Energiegewinnung ab.
+Q Was geschieht mit dem Protein, das du isst?
++ Es wird in Aminosäuren zerlegt und neu aufgebaut
+- Es gelangt als ganze Kette ins Blut und in die Muskeln
+- Es wird im Darm in Glycerin und Fettsäuren gespalten
+! Glycerin und Fettsäuren entstehen aus Fett.
+G Aminosäuren, die der Körper nicht selbst herstellen kann, heissen ___. :: essenziell | essentiell | essenzielle | essentielle :: Das Wort bedeutet unentbehrlich. ! Sie müssen mit der Nahrung kommen.
+W Aminosäuren haben eine Aminogruppe und eine Carboxygruppe. :: Unterschiedlich ist nur der Rest R.
+W Zwei Proteine mit gleich vielen Aminosäuren können verschieden sein. :: Entscheidend ist die Reihenfolge.
+F Jedes Protein besteht aus mehreren Ketten. :: Viele Proteine haben nur eine Kette und darum keine Quartärstruktur.
+F Beim Denaturieren zerfällt ein Protein in einzelne Aminosäuren. :: Nur die Form geht verloren. Zum Zerlegen braucht es Enzyme oder längeres Kochen in starker Säure.
+C Zwei Aminosäuren sind durch eine ___ verbunden. :: Peptidbindung :: Beim Knüpfen wird ein Wassermolekül frei.
+O Vom Einfachen zum Komplizierten: Ordne die Strukturen :: Reihenfolge der Aminosäuren :: Helix und Faltblatt :: Form einer ganzen Kette :: mehrere Ketten zusammen
+Z Welches Protein transportiert Sauerstoff im Blut?
++ Hämoglobin
+- Myosin
+- Keratin
+! Myosin bewegt den Muskel, Keratin gibt Haaren Halt.
+X Wodurch unterscheiden sich die 20 Aminosäuren der Proteine?
++ Durch den Rest R
+- Durch die Aminogruppe
+- Durch die Carboxygruppe
+! Amino- und Carboxygruppe kommen in allen vor.
+X Welche Kräfte halten eine α-Helix in Form?
++ Wasserstoffbrücken
+- Peptidbindungen
+- Esterbindungen
+! Peptidbindungen verbinden die Kette selbst, Esterbindungen kommen in Fetten vor.
+X Ein Protein wird auf 90 °C erhitzt und wirkt nicht mehr. Warum?
++ Seine räumliche Form ist zerstört
+- Seine Peptidbindungen sind gelöst
+- Seine Aminosäuren sind verdampft
+! Ohne die richtige Form kann es seine Aufgabe nicht erfüllen.
+X Welche Zuordnung von Baustein und Stoff stimmt?
++ Aminosäuren – Protein
+- Fettsäuren – Stärke
+- Glucose – Fett
+! Stärke besteht aus Glucose, Fett aus Glycerin und Fettsäuren.
+FIG 3.2 0
+FIG 3.3 0 :: Quartärstruktur eines Antikörpers: Zwei schwere (blau) und zwei leichte Ketten (weiss) bilden zusammen ein Y.
+FIG 3.0 1
