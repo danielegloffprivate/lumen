@@ -1,7 +1,9 @@
-"""Put finished Lernziele of a book into the app: python3 tools/books/merge.py <option> <figures.json> <NN> [NN ...]
-Replaces the drawings of these Lernziele, removes the exercises of their former blocks and writes index and minutes."""
+"""Put finished Lernziele of a book into the app: python3 tools/books/merge.py <option> <figures.json> <NN> [NN ...] [--keep-exercises]
+Replaces the drawings of these Lernziele, removes the exercises of their former blocks and writes index and minutes.
+--keep-exercises: for a correction that leaves the blocks as they are."""
 import json, os, re, subprocess, sys
-option, figs, *nums = sys.argv[1:]
+keep = '--keep-exercises' in sys.argv
+option, figs, *nums = [a for a in sys.argv[1:] if a != '--keep-exercises']
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../..')
 data = os.path.join(root, 'lumen/js/data')
 mine = re.compile(rf'^(rm-)?{option}-{option}-({"|".join(nums)})-\d+$')
@@ -23,7 +25,7 @@ all_figs = {k: v for k, v in load(p).items() if not mine.match(k)} | new
 open(p, 'w', encoding='utf-8').write('{\n' + ',\n'.join(f'{json.dumps(k)}: {line(v)}' for k, v in sorted(all_figs.items())) + '\n}\n')
 
 p = f'{data}/exercises/{option}.json'
-if os.path.exists(p):
+if os.path.exists(p) and not keep:
     kept = {k: v for k, v in load(p).items() if not mine.match(k)}
     open(p, 'w', encoding='utf-8').write(line(kept))
     subprocess.run([sys.executable, f'{root}/tools/exercises/merge.py'], check=True)

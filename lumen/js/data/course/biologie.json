@@ -274,49 +274,49 @@
   "biologie-36": {
    "level": 1,
    "after": [],
-   "minutes": 51
+   "minutes": 18
   },
   "biologie-37": {
    "level": 2,
    "after": [
     "biologie-36"
    ],
-   "minutes": 68
+   "minutes": 24
   },
   "biologie-38": {
    "level": 3,
    "after": [
     "biologie-37"
    ],
-   "minutes": 77
+   "minutes": 26
   },
   "biologie-39": {
    "level": 4,
    "after": [
     "biologie-41"
    ],
-   "minutes": 84
+   "minutes": 35
   },
   "biologie-40": {
    "level": 3,
    "after": [
     "biologie-38"
    ],
-   "minutes": 74
+   "minutes": 25
   },
   "biologie-41": {
    "level": 2,
    "after": [
     "biologie-38"
    ],
-   "minutes": 63
+   "minutes": 25
   },
   "biologie-42": {
    "level": 3,
    "after": [
     "biologie-41"
    ],
-   "minutes": 75
+   "minutes": 16
   },
   "biologie-43": {
    "level": 4,
@@ -324,7 +324,7 @@
     "biologie-41",
     "biologie-05"
    ],
-   "minutes": 137
+   "minutes": 50
   },
   "biologie-44": {
    "level": 4,
@@ -333,21 +333,21 @@
     "biologie-42",
     "biologie-20"
    ],
-   "minutes": 209
+   "minutes": 55
   },
   "biologie-45": {
    "level": 2,
    "after": [
     "biologie-03"
    ],
-   "minutes": 27
+   "minutes": 12
   },
   "biologie-46": {
    "level": 3,
    "after": [
     "biologie-45"
    ],
-   "minutes": 32
+   "minutes": 15
   },
   "biologie-47": {
    "level": 2,
@@ -355,14 +355,14 @@
     "biologie-45",
     "biologie-41"
    ],
-   "minutes": 62
+   "minutes": 23
   },
   "biologie-48": {
    "level": 2,
    "after": [
     "biologie-45"
    ],
-   "minutes": 58
+   "minutes": 24
   },
   "biologie-49": {
    "level": 3,
@@ -370,14 +370,14 @@
     "biologie-48",
     "biologie-47"
    ],
-   "minutes": 102
+   "minutes": 28
   },
   "biologie-50": {
    "level": 3,
    "after": [
     "biologie-45"
    ],
-   "minutes": 102,
+   "minutes": 27,
    "prep": [
     3
    ]
@@ -387,7 +387,7 @@
    "after": [
     "biologie-50"
    ],
-   "minutes": 77
+   "minutes": 30
   },
   "biologie-52": {
    "level": 2,
@@ -438,7 +438,7 @@
     "biologie-46",
     "biologie-05"
    ],
-   "minutes": 44
+   "minutes": 32
   },
   "biologie-59": {
    "level": 3,
@@ -446,14 +446,14 @@
     "biologie-50",
     "biologie-53"
    ],
-   "minutes": 72
+   "minutes": 30
   },
   "biologie-60": {
    "level": 3,
    "after": [
     "biologie-57"
    ],
-   "minutes": 83
+   "minutes": 29
   }
  }
 }

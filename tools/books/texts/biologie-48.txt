@@ -1,0 +1,172 @@
+# Zwei Einzeller im Porträt | 🔬
+SUM Das Pantoffeltierchen frisst, die Alge Chlamydomonas lebt vom Licht. Beide sind Protisten und bestehen aus einer Zelle.
+SRC Wikipedia – Pantoffeltierchen | https://de.wikipedia.org/wiki/Pantoffeltierchen
+SRC Wikipedia – Chlamydomonas | https://de.wikipedia.org/wiki/Chlamydomonas
+SRC Wikipedia – Protisten | https://de.wikipedia.org/wiki/Protisten
+LIC CC BY-SA 4.0
+
+== Das Pantoffeltierchen: heterotroph
+FROM 1 3
+HOOK Ein Pantoffeltierchen hat Mund, Pumpen und Ruder, aber keine einzige Zelle zu viel: Es besteht aus nur einer.
+GOAL Du beschreibst Bau und Lebensweise des Pantoffeltierchens.
+T Das **Pantoffeltierchen** (Paramecium) lebt in Tümpeln und Teichen. Es ist rund 0,1 bis 0,3 Millimeter lang, man erkennt es gerade noch als Punkt.
+T Es ist **heterotroph**: Es frisst vor allem Bakterien. Alle Aufgaben, für die du Organe hast, erledigen hier Teile einer einzigen Zelle.
+T Die Oberfläche trägt rund 10 000 feine **Wimpern**. Sie schlagen im Takt, treiben die Zelle voran und strudeln Nahrung zum Zellmund.
+K Wimpern: bewegen. Zellmund und Nahrungsvakuole: fressen und verdauen. Pulsierende Vakuole: Wasser hinauspumpen.
+K Eine einzige Zelle erfüllt alle Aufgaben des Lebens.
+E Vergleich mit dir :: Zellmund = Mund, Nahrungsvakuole = Magen und Darm, Zellafter = After. Nur sind es hier keine Organe, sondern Teile der Zelle.
+D Wimpern :: kurze, bewegliche Härchen auf der Zelloberfläche
+D Nahrungsvakuole :: Bläschen, in dem Nahrung verdaut wird
+D pulsierende Vakuole :: Bläschen, das überschüssiges Wasser aus der Zelle pumpt
+D Grosskern :: Zellkern, der den Stoffwechsel steuert
+D Kleinkern :: Zellkern, der bei der Fortpflanzung Erbgut weitergibt
+S Schwimmen und ausweichen
+N Die Wimpern schlagen schräg. Darum dreht sich die Zelle und schwimmt auf einer **Schraubenbahn**. Sie schafft 1 bis 2 Millimeter pro Sekunde, also ein Vielfaches ihrer Körperlänge.
+N Stösst sie an ein Hindernis, schlägt sie kurz **rückwärts** und versucht es in einer anderen Richtung.
+Q Womit bewegt sich das Pantoffeltierchen?
++ Mit vielen kurzen Wimpern
+- Mit einer langen Geissel
+- Mit kleinen Beinen
+! Die Wimpern schlagen in Wellen über die ganze Zelle.
+P# Ein Pantoffeltierchen ist 0,2 mm lang und schwimmt 2 mm pro Sekunde. Wie viele Körperlängen schafft es pro Sekunde? :: 10 ! $2/0{,}2=10$.
+S Fressen und verdauen
+N Wimpern strudeln Bakterien zum **Zellmund**. Dort schliesst die Zelle sie in eine Nahrungsvakuole ein. Diese wandert durch die Zelle, Enzyme verdauen den Inhalt.
+N Die Nährstoffe gelangen ins Zellplasma. Unverdauliche Reste verlassen die Zelle am **Zellafter**.
+Q Was geschieht in der Nahrungsvakuole?
++ Bakterien werden verdaut
+- Licht wird eingefangen
+- Wasser wird hinausgepumpt
+! Das Hinauspumpen übernimmt die pulsierende Vakuole.
+P Wo verlassen unverdauliche Reste die Zelle?
++ Am Zellafter
+- Am Zellmund
+- Am Kleinkern
+! Der Zellafter ist eine feste Stelle am Rand der Zelle.
+S Wasser pumpen und vermehren
+N Im Süsswasser dringt durch **Osmose** ständig Wasser in die Zelle ein, denn innen sind mehr Stoffe gelöst als aussen. Zwei pulsierende Vakuolen pumpen es hinaus. Sonst würde die Zelle platzen.
+N Meist vermehrt sich das Pantoffeltierchen durch **Querteilung**: Aus einer Zelle werden zwei. Manchmal legen sich zwei Zellen aneinander und tauschen Erbgut aus. Das heisst Konjugation. Dabei entstehen keine neuen Zellen, aber neue Kombinationen der Gene.
+Q Warum braucht das Pantoffeltierchen pulsierende Vakuolen?
++ Durch Osmose dringt ständig Wasser ein
+- Durch die Wimpern verliert es viel Wasser
+- Durch den Zellafter gelangt Luft hinein
+! Die Zelle enthält mehr gelöste Stoffe als das Süsswasser.
+P Was geschieht bei der Konjugation?
++ Zwei Zellen tauschen Erbgut aus
+- Eine Zelle teilt sich in zwei
+- Eine Zelle frisst die andere
+! Die Zahl der Zellen bleibt dabei gleich.
+G Die kurzen, beweglichen Härchen des Pantoffeltierchens heissen ___. :: Wimpern | Cilien | Zilien :: Auch an deinen Augen gibt es welche. ! Sie dienen dem Schwimmen und dem Herbeistrudeln von Nahrung.
+W Das Pantoffeltierchen ist heterotroph. :: Es lebt von Bakterien und anderen kleinen Lebewesen.
+W Es besitzt einen Gross- und einen Kleinkern. :: Der eine steuert den Stoffwechsel, der andere dient der Fortpflanzung.
+F Die pulsierende Vakuole verdaut die Nahrung. :: Sie pumpt Wasser hinaus.
+F Das Pantoffeltierchen besteht aus vielen Zellen. :: Es ist ein Einzeller.
+C Nahrung gelangt am Zell___ ins Innere. :: mund :: Gleich wie beim Menschen.
+O Ordne den Weg der Nahrung :: Wimpern strudeln Bakterien herbei :: Der Zellmund nimmt sie auf :: Eine Nahrungsvakuole verdaut sie :: Reste verlassen die Zelle am Zellafter
+Z Zu welchem Reich gehört das Pantoffeltierchen?
++ Protisten
+- Tiere
+- Prokaryoten
+! Es ist einzellig und hat Zellkerne.
+X Man setzt ein Pantoffeltierchen in reines Wasser ohne gelöste Stoffe. Was tun seine pulsierenden Vakuolen?
++ Sie pumpen schneller
+- Sie pumpen langsamer
+- Sie hören ganz auf
+! Je weniger aussen gelöst ist, desto mehr Wasser dringt ein.
+X Welche Zuordnung stimmt?
++ Zellafter: gibt Unverdauliches ab
+- Wimpern: speichern das Erbgut
+- Kleinkern: pumpt Wasser hinaus
+! Wimpern bewegen, der Kleinkern enthält Erbgut für die Fortpflanzung.
+X Wie vermehrt sich das Pantoffeltierchen meistens?
++ Ungeschlechtlich durch Querteilung
+- Geschlechtlich durch Eier und Spermien
+- Ungeschlechtlich durch Sporen im Wind
+! Aus einer Zelle entstehen zwei.
+X Was zeigt, dass das Pantoffeltierchen heterotroph ist?
++ Es nimmt Bakterien als Nahrung auf
+- Es schwimmt auf einer Schraubenbahn
+- Es lebt im Süsswasser von Teichen
+! Heterotrophe leben von anderen Lebewesen.
+FIG 1.0 intro :: Bau des Pantoffeltierchens.
+FIG 1.1 0 :: Die Schraubenbahn: 2 Millimeter in einer Sekunde.
+FIG 1.2 1 :: Der Weg der Nahrungsbläschen durch die Zelle.
+FIG 1.3 2 :: Die Vakuolen pumpen eindringendes Wasser hinaus.
+
+== Chlamydomonas: autotroph
+FROM 2 3
+HOOK Im Hochgebirge färbt eine verwandte Alge den Schnee rot. Man nennt ihn Blutschnee.
+GOAL Du beschreibst Bau und Lebensweise einer einzelligen Alge und vergleichst sie mit dem Pantoffeltierchen.
+T **Chlamydomonas** ist eine Gattung einzelliger Grünalgen. Sie lebt vor allem im Süsswasser und in feuchter Erde.
+T Sie ist **autotroph**: Ein einziger, grosser Chloroplast fängt Licht ein und stellt Zucker her. Bei gut untersuchten Arten sieht er aus wie ein Becher.
+T Vorne schlagen zwei gleich lange **Geisseln**. Ein roter Augenfleck hilft ihr, das Licht zu finden.
+K Chloroplast: Zucker herstellen. Geisseln: schwimmen. Augenfleck: Licht finden.
+K Schlechte Zeiten übersteht sie als dickwandige Zygote.
+E Vergleich :: Pantoffeltierchen: Wimpern, Zellmund, frisst. Chlamydomonas: zwei Geisseln, Chloroplast, betreibt Photosynthese. Beide haben einen Zellkern und pulsierende Vakuolen.
+D Chlamydomonas :: Gattung einzelliger Grünalgen mit zwei Geisseln
+D Geissel :: langer, beweglicher Faden, mit dem eine Zelle schwimmt
+D Augenfleck :: roter Fleck am Chloroplasten, der beim Erkennen der Lichtrichtung hilft
+D Gamet :: Geschlechtszelle
+D Zygote :: Zelle, die aus der Verschmelzung zweier Gameten entsteht
+S Leben vom Licht
+N Chlamydomonas schwimmt auf das Licht zu. Ihre Zelle dreht sich dabei. Der **Augenfleck** wird abwechselnd beleuchtet und beschattet, und so merkt sie, woher das Licht kommt.
+N Der Chloroplast baut Zucker und speichert ihn als **Stärke**. Auch diese Alge lebt meist im Süsswasser und hat zwei pulsierende Vakuolen. Nach aussen schützt sie eine Zellwand.
+Q Wozu schwimmt Chlamydomonas zum Licht?
++ Sie braucht es für die Photosynthese
+- Sie findet dort mehr Bakterien
+- Sie will sich dort aufwärmen
+! Ohne Licht stellt sie keinen Zucker her.
+P Was haben Chlamydomonas und das Pantoffeltierchen gemeinsam?
++ Pulsierende Vakuolen
+- Einen Chloroplasten
+- Einen Zellmund
+! Beide leben im Süsswasser und müssen Wasser hinauspumpen.
+S Zwei Arten der Fortpflanzung
+N Geht es ihr gut, vermehrt sie sich **ungeschlechtlich**: Die Zelle teilt sich innerhalb ihrer Wand mehrmals. Dann löst sich die Wand auf, und zum Beispiel vier Tochterzellen schwimmen davon.
+N Wird der Stickstoff knapp, pflanzt sie sich **geschlechtlich** fort. Zwei Gameten verschmelzen zur diploiden Zygote mit dicker Wand. Bei besseren Bedingungen folgt die Meiose, und es schlüpfen wieder haploide Zellen.
+N Bei dieser Alge ist also nur die Zygote **diploid** (2n). Alle anderen Zellen sind haploid (n).
+Q Wann pflanzt sich Chlamydomonas geschlechtlich fort?
++ Bei schlechten Bedingungen
+- Bei besonders guten Bedingungen
+- Jeden Tag zur selben Zeit
+! Die dickwandige Zygote übersteht die schlechte Zeit.
+P# Eine Zelle teilt sich in ihrer Wand zweimal hintereinander. Wie viele Tochterzellen entstehen? :: 4 ! Aus 1 werden 2, aus 2 werden 4.
+P Welche Zelle von Chlamydomonas ist diploid?
++ Die Zygote
+- Der Gamet
+- Die Tochterzelle
+! Sie entsteht aus zwei haploiden Gameten.
+G Der rote Fleck, der beim Finden des Lichts hilft, heisst ___. :: Augenfleck | der Augenfleck :: Das Wort enthält ein Sinnesorgan. ! Sehen wie ein Auge kann er nicht.
+W Chlamydomonas ist eine autotrophe Alge. :: Ihr Chloroplast stellt Zucker her.
+W Sie schwimmt mit zwei Geisseln. :: Beide sitzen am Vorderende.
+F Chlamydomonas ist ein Bakterium. :: Sie hat einen Zellkern und gehört zu den Protisten.
+F Alle Zellen von Chlamydomonas sind diploid. :: Nur die Zygote ist diploid.
+C Ihre energiereichen Stoffe stellt die Alge selber her, sie ist ___. :: autotroph :: Das Gegenteil von heterotroph.
+O Ordne die geschlechtliche Fortpflanzung :: Gameten bilden sich :: Zwei Gameten verschmelzen :: Die dickwandige Zygote ruht :: Meiose :: Haploide Zellen schlüpfen
+Z Womit schwimmt Chlamydomonas?
++ Mit zwei Geisseln
+- Mit 10 000 Wimpern
+- Mit ihrem Augenfleck
+! Wimpern hat das Pantoffeltierchen.
+X Welche Aussage vergleicht die beiden Einzeller richtig?
++ Nur Chlamydomonas betreibt Photosynthese
+- Nur das Pantoffeltierchen hat einen Zellkern
+- Beide fressen Bakterien mit dem Zellmund
+! Einen Kern haben beide, einen Zellmund nur das Pantoffeltierchen.
+X Man stellt ein Glas mit Chlamydomonas neben ein Fenster. Was beobachtet man nach einer Stunde?
++ Die Algen sammeln sich an der Fensterseite
+- Die Algen sammeln sich an der dunklen Seite
+- Die Algen verteilen sich überall gleich
+! Sie schwimmen auf das Licht zu.
+X Was ist ein Vorteil der dickwandigen Zygote?
++ Sie übersteht schlechte Zeiten
+- Sie teilt sich besonders schnell
+- Sie schwimmt besonders weit
+! Ihre Wand schützt sie, bis die Bedingungen besser werden.
+X Was entsteht bei der Meiose der Zygote?
++ Haploide Zellen
+- Diploide Zellen
+- Neue Zygoten
+! Die Meiose halbiert den Chromosomensatz.
+FIG 2.0 intro :: Chlamydomonas mit becherförmigem Chloroplasten, zwei Geisseln und Augenfleck.
+FIG 2.1 0 :: Beim Drehen liegt der Augenfleck einmal im Licht, einmal im Schatten.
+FIG 2.3 1 :: Zwei Gameten (n) werden zur Zygote (2n).

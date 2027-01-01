@@ -1,0 +1,164 @@
+# Räuber, Beute und Populationsdichte | 📈
+SUM Warum Populationen wachsen, an Grenzen stossen und warum Räuber und Beute in Wellen schwanken.
+SRC Serlo – Populationsdynamik | https://de.serlo.org/biologie/77223/populationsdynamik
+SRC Serlo – Merkmale eines Ökosystems | https://de.serlo.org/biologie/71867/merkmale-eines-oekosystems
+SRC Wikipedia – Lotka-Volterra-Regeln | https://de.wikipedia.org/wiki/Lotka-Volterra-Regeln
+LIC CC BY-SA 4.0
+
+== Was eine Population begrenzt
+FROM 1
+HOOK Ein Bakterium, das sich alle 20 Minuten ungebremst teilt, hätte nach zwei Tagen Nachkommen, die schwerer wären als die Erde. Warum passiert das nie?
+GOAL Du beschreibst das Wachstum einer Population und unterscheidest dichteabhängige von dichteunabhängigen Faktoren.
+T Die **Populationsdichte** ist die Zahl der Lebewesen einer Art pro Fläche oder Volumen. Sie steigt durch Geburten und Zuwanderung, sie sinkt durch Todesfälle und Abwanderung.
+T Am Anfang gibt es genug von allem, und die Population wächst immer schneller (**exponentiell**). Dann werden Nahrung und Platz knapp. Die Zahl pendelt sich bei der **Kapazitätsgrenze** ein.
+T Manche Einflüsse wirken stärker, je dichter die Population ist. Andere treffen jede Population gleich, ob dicht oder dünn.
+K Dichteabhängig: Nahrung, Räuber, Seuchen. Dichteunabhängig: Wetter, Feuer, Hochwasser.
+K An der Kapazitätsgrenze halten sich Geburten und Todesfälle die Waage.
+E Seuche :: Leben Tiere eng beieinander, steckt eines schnell viele andere an. Die Seuche wirkt also dichteabhängig.
+D Populationsdichte :: Zahl der Lebewesen einer Art pro Fläche oder Volumen
+D Kapazitätsgrenze :: grösste Zahl, die ein Lebensraum auf Dauer ernähren kann
+D dichteabhängig :: wirkt umso stärker, je dichter die Population ist
+D dichteunabhängig :: wirkt gleich, egal wie dicht die Population ist
+S Dichte berechnen und Wachstum lesen
+N Die Dichte rechnest du als **Anzahl geteilt durch Fläche**. 60 Hasen auf 4 km² sind 15 Hasen pro km².
+N Die Wachstumskurve hat die Form eines **S**: langsamer Anfang, steiler Anstieg, flaches Ende an der Kapazitätsgrenze.
+N Fehlt auf einmal alle Nahrung, sterben mehr, als geboren werden, und die Kurve **sinkt**.
+Q Woran erkennst du in der Kurve die Kapazitätsgrenze?
++ Die Kurve wird oben flach
+- Die Kurve steigt am steilsten
+- Die Kurve beginnt bei null
+! Dort wächst die Population nicht weiter.
+P# Auf 5 km² leben 90 Rehe. Wie viele Rehe sind das pro km²? :: 18 ! $90/5=18$.
+Q# In einem Wald leben 200 Mäuse. In einem Jahr kommen 150 dazu (Geburten und Zuwanderung), 120 gehen weg (Tod und Abwanderung). Wie viele sind es danach? :: 230 ! $200+150-120=230$.
+S Dichteabhängig oder nicht?
+N Teilen sich 3 Mäuse einen Haufen Körner, werden alle satt. Bei 12 Mäusen reicht er nicht. **Nahrungsmangel** wirkt also dichteabhängig.
+N Ein **Hochwasser** zerstört alle Nester am Ufer, ob es zwei sind oder zehn. Es wirkt dichteunabhängig.
+Q Welcher Faktor ist dichteabhängig?
++ Eine ansteckende Krankheit
+- Ein später Frost
+- Ein Waldbrand
+! Je enger die Tiere leben, desto leichter stecken sie sich an.
+P Ein strenger Winter tötet in zwei Tälern je die Hälfte der Vögel. Im einen Tal lebten 40, im anderen 400. Wie wirkt die Kälte hier?
++ Dichteunabhängig
+- Dichteabhängig
+- Gar nicht
+! In beiden Tälern starb derselbe Anteil.
+G Die grösste Zahl, die ein Lebensraum auf Dauer trägt, heisst ___. :: Kapazitätsgrenze | Umweltkapazität | Kapazität :: Auch ein Lift hat eine solche Grenze. ! Begrenzt wird sie vor allem durch Nahrung und Platz.
+W Zuwanderung erhöht die Populationsdichte. :: Es kommen Lebewesen dazu.
+W Räuber wirken oft dichteabhängig. :: Häufige Beute wird leichter gefunden.
+F Eine Population wächst immer exponentiell weiter. :: Irgendwann fehlen Nahrung und Platz.
+F Ein Hochwasser wirkt dichteabhängig. :: Es trifft alle Nester, egal wie viele es sind.
+C Ein Waldbrand trifft dichte und dünne Populationen gleich. Er wirkt ___. :: dichteunabhängig :: Das Gegenteil von «dichteabhängig».
+O Ordne das Wachstum einer Bakterienkultur :: langsamer Anfang :: rasches Wachstum :: gleichbleibende Zahl :: Rückgang, wenn die Nahrung fehlt
+Z Was geschieht an der Kapazitätsgrenze?
++ Geburten und Todesfälle gleichen sich aus
+- Es gibt gar keine Geburten mehr
+- Es gibt gar keine Todesfälle mehr
+! Die Zahl bleibt im Mittel gleich, obwohl weiter geboren und gestorben wird.
+X Auf 8 Hektaren leben 400 Feldmäuse. Wie gross ist die Dichte?
++ 50 pro Hektare
+- 3200 pro Hektare
+- 408 pro Hektare
+! $400/8=50$.
+X Was senkt die Populationsdichte?
++ Abwanderung
+- Zuwanderung
+- Mehr Geburten
+! Wer weggeht, fehlt am Ort.
+X Warum wird das Wachstum einer Population mit der Zeit langsamer?
++ Nahrung und Platz werden knapp
+- Die Tiere werden von selbst kleiner
+- Die Fläche des Gebiets wächst mit
+! Die Kapazitätsgrenze rückt näher.
+X Welches Paar nennt zuerst einen dichteabhängigen und dann einen dichteunabhängigen Faktor?
++ Nahrungsmangel, Sturm
+- Sturm, Nahrungsmangel
+- Frost, Hochwasser
+! Nahrungsmangel trifft grosse Populationen härter, der Sturm trifft alle.
+FIG 2.1 0 :: Gleich viel Futter für 3 und für 12 Mäuse.
+FIG 2.2 1 :: Das Hochwasser zerstört alle Nester, ob wenige oder viele.
+
+== Die Lotka-Volterra-Regeln
+FROM 3 2
+HOOK Eine Handelsfirma in Kanada zählte fast 90 Jahre lang Felle. Die Zahlen von Luchs und Hase stiegen und fielen etwa alle 10 Jahre.
+GOAL Du erklärst die drei Regeln und sagst voraus, was nach einem Eingriff mit Räuber und Beute geschieht.
+T Der Chemiker Alfred **Lotka** und der Mathematiker Vito **Volterra** beschrieben in den 1920er-Jahren, wie ein Räuber und seine Beute voneinander abhängen. Daraus folgen drei Regeln.
+T **1. Regel**: Beide Zahlen schwanken regelmässig, und der Räuber folgt der Beute verzögert. **2. Regel**: Die Mittelwerte bleiben über lange Zeit gleich.
+T **3. Regel**: Sterben durch einen Eingriff gleich grosse Anteile von beiden, erholt sich die Beute zuerst. Danach gibt es eine Zeit lang mehr Beute und weniger Räuber als vorher.
+K Zuerst steigt die Beute, dann der Räuber. Zuerst sinkt die Beute, dann der Räuber.
+K Die Regeln sind ein Modell: nur zwei Arten, sonst bleibt alles gleich.
+E Gift gegen Blattläuse :: Das Mittel tötet Blattläuse und auch Marienkäfer. Die Läuse vermehren sich rasch wieder. Weil Käfer fehlen, gibt es bald mehr Läuse als vor dem Spritzen.
+D Räuber :: Tier, das andere Tiere jagt und frisst
+D phasenverschoben :: zeitlich versetzt, der Gipfel der einen Kurve kommt später
+D Mittelwert :: Durchschnitt über längere Zeit
+D Modell :: vereinfachte Darstellung, die das Wichtigste zeigt
+S Erste Regel: versetzte Wellen
+N Viele Hasen bedeuten viel Futter, also überleben mehr Luchse. Viele Luchse fressen viele Hasen, also sinkt die Hasenzahl. Dann hungern die Luchse, und ihre Zahl sinkt auch. Nun erholen sich die **Hasen**, und alles beginnt neu.
+N Darum liegt der Gipfel des Räubers immer **nach** dem Gipfel der Beute.
+Q Die Hasen haben gerade ihren Höchststand. Was folgt als Nächstes?
++ Die Zahl der Luchse steigt noch
+- Die Zahl der Luchse ist schon am Tiefpunkt
+- Die Zahl der Hasen steigt weiter an
+! Der Räuber folgt der Beute verzögert.
+P Ein Diagramm zeigt Räuber und Beute, ein Umlauf dauert 10 Jahre. Kurve A erreicht im Jahr 3 den Gipfel, Kurve B im Jahr 5. Wer ist der Räuber?
++ B
+- A
+- Beide
+! Der Gipfel des Räubers folgt kurz nach dem Gipfel der Beute.
+S Zweite Regel: stabile Mittelwerte
+N Über viele Wellen hinweg bleibt der **Durchschnitt** gleich, solange sich die Umwelt nicht ändert. Wie viele Tiere es am Anfang gab, spielt dafür keine Rolle.
+N Meist gibt es viel mehr Beute als Räuber. Ausserdem vermehrt sich die Beute **schneller**: Eine Maus hat schon nach wenigen Wochen Junge, ein Adler erst nach Jahren.
+Q Was sagt die zweite Regel?
++ Die Mittelwerte bleiben gleich
+- Die Zahlen bleiben jeden Tag gleich
+- Räuber und Beute sind gleich viele
+! Gleich bleibt nur der Durchschnitt über längere Zeit.
+P Warum gibt es meist viel mehr Beutetiere als Räuber?
++ Jeder Räuber braucht viele Beutetiere
+- Jeder Räuber hat sehr viele Junge
+- Jedes Beutetier lebt länger als ein Räuber
+! Ein Adler frisst im Jahr sehr viele Mäuse.
+S Dritte Regel: nach dem Eingriff
+N Man tötet je die Hälfte: 100 Mäuse werden zu 50, 20 Adler zu 10. Die Mäuse haben nun **weniger Feinde** und vermehren sich rasch. Die Adler haben weniger Futter und brauchen viel länger.
+N Das ist ein Problem bei der Schädlingsbekämpfung: Ein Gift, das auch die **Nützlinge** tötet, hilft am Ende den Schädlingen.
+Q Warum gibt es nach dem Spritzen oft mehr Schädlinge als vorher?
++ Ihre Feinde erholen sich langsamer
+- Ihre Feinde erholen sich schneller
+- Das Gift dient ihnen als Nahrung
+! Ohne Feinde vermehren sich die Schädlinge ungebremst.
+P# Von 800 Blattläusen und 60 Marienkäfern sterben je 75 %. Wie viele Marienkäfer bleiben? :: 15 ! Es bleiben 25 %: $60\cdot 0{,}25=15$.
+G Wer sich nach einem Eingriff zuerst erholt, ist die ___. :: Beute :: Denk daran, wer mehr Junge hat. ! Sie vermehrt sich rascher und hat weniger Feinde.
+W Der Räuber erreicht seinen Höchststand nach der Beute. :: Er braucht erst viel Futter, um sich zu vermehren.
+W Die Regeln gelten nur, wenn sonst alles gleich bleibt. :: In der Natur wirken fast immer weitere Arten und das Wetter mit.
+F Räuber rotten ihre Beute nach den Lotka-Volterra-Regeln immer aus. :: Wird die Beute selten, nehmen auch die Räuber ab.
+F Nach einem Gift erholt sich zuerst der Räuber. :: Zuerst erholt sich die Beute.
+C Der Gipfel des Räubers folgt auf den Gipfel der ___. :: Beute :: Gemeint sind die gejagten Tiere.
+O Ordne einen Umlauf ab vielen Hasen :: viele Hasen :: mehr Luchse :: weniger Hasen :: weniger Luchse
+Z Luchse gibt es gerade sehr viele, Hasen werden weniger. Was passiert danach?
++ Auch die Luchse werden weniger
+- Die Luchse nehmen weiter zu
+- Die Hasen sterben sicher aus
+! Den Luchsen fehlt dann das Futter.
+X Was besagt die erste Lotka-Volterra-Regel?
++ Räuber und Beute schwanken zeitlich versetzt
+- Räuber und Beute sind immer gleich häufig
+- Räuber und Beute schwanken genau gleichzeitig
+! Die Kurve des Räubers hinkt nach.
+X Ein Mittel tötet je 80 % der Spinnmilben und der Raubmilben, die sie fressen. Was ist danach zu erwarten?
++ Zuerst nehmen die Spinnmilben stark zu
+- Zuerst nehmen die Raubmilben stark zu
+- Beide bleiben für immer so selten
+! Nach der dritten Regel erholt sich die Beute zuerst.
+X Warum gelten die Regeln in der Natur oft nur ungefähr?
++ Meist wirken mehr als zwei Arten mit
+- Meist gibt es keine Räuber in der Natur
+- Meist frisst die Beute ihren Räuber
+! Das Modell rechnet nur mit einem Räuber und einer Beute.
+X In einem Gebiet verdoppelt man einmalig die Zahl der Hasen. Was sagt die zweite Regel über die Mittelwerte auf lange Sicht?
++ Sie ändern sich nicht
+- Sie verdoppeln sich auch
+- Sie sinken auf null
+! Die Mittelwerte hängen nicht von den Anfangszahlen ab.
+FIG 2.4 0 :: Hase und Luchs: Der Gipfel des Luchses kommt später.
+FIG 1.3 2 :: Vor und nach dem Gift: 100 Mäuse werden 50, 20 Adler werden 10.
+FIG 2.0 intro :: Blattläuse vor dem Spritzen, kurz danach und ein Jahr später.

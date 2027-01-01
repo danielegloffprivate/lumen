@@ -1,0 +1,262 @@
+# Der Mensch verändert Ökosysteme | 🏗️
+SUM Zerschnittene Lebensräume, Schadstoffe, Klimawandel und neue Arten: was sie bewirken und wie man sie beurteilt.
+SRC Wikipedia – Eutrophierung | https://de.wikipedia.org/wiki/Eutrophierung
+SRC Wikipedia – Folgen der globalen Erwärmung | https://de.wikipedia.org/wiki/Folgen_der_globalen_Erwärmung
+SRC Wikipedia – Kohlenstoffkreislauf | https://de.wikipedia.org/wiki/Kohlenstoffkreislauf
+SRC Wikipedia – Neobiota | https://de.wikipedia.org/wiki/Neobiota
+SRC Wikipedia – Gentechnisch veränderter Organismus | https://de.wikipedia.org/wiki/Gentechnisch_veränderter_Organismus
+SRC Wikipedia – Saurer Regen | https://de.wikipedia.org/wiki/Saurer_Regen
+SRC Wikipedia – Habitattrennung | https://de.wikipedia.org/wiki/Habitattrennung
+LIC CC BY-SA 4.0
+
+== Landschaft und Schadstoffe
+FROM 1 4 6 7
+HOOK Ein See kann ersticken, weil zu viel in ihm wächst.
+GOAL Du erklärst, wie Landnutzung und Schadstoffe Ökosysteme belasten, und beurteilst Gegenmassnahmen.
+T Menschen verändern die **Landschaft**: Sie roden Wald, entwässern Moore, bauen Strassen und Siedlungen. Der Verlust von Lebensraum ist die wichtigste Ursache für das Aussterben von Arten.
+T Auch wo Wald übrig bleibt, kann er **zerschnitten** sein. In kleinen, getrennten Flecken leben kleine Populationen. Sie sterben leichter aus, und ihre genetische Vielfalt nimmt ab.
+T Dazu kommen **Schadstoffe**: Dünger, Pestizide, Abgase. Sie wirken oft weit weg vom Ort, an dem sie entstehen.
+K Grosse, verbundene Lebensräume schützen besser als viele kleine Inseln.
+K Zu viele Nährstoffe im See führen zu Sauerstoffmangel in der Tiefe.
+E Überdüngter See :: Phosphat vom Acker lässt Algen wachsen. Sterben sie ab, sinken sie auf den Grund. Beim Abbau wird der Sauerstoff verbraucht, und die Fische in der Tiefe ersticken.
+D Habitatverlust :: Verschwinden oder Zerstückeln des Lebensraums einer Art
+D Eutrophierung :: Überangebot an Nährstoffen in einem Gewässer oder Boden
+D Algenblüte :: plötzliche Massenvermehrung von Algen
+D Pestizid :: Gift gegen Schädlinge, Unkraut oder Pilze
+D saurer Regen :: Regen, der durch Abgase stark säurehaltig ist
+S Zerschnittene Landschaft
+N Eine Strasse nimmt wenig Fläche weg. Für einen Igel oder einen Frosch ist sie trotzdem eine **Grenze**. Aus einer grossen Population werden mehrere kleine.
+N Abhilfe schaffen Wildtierbrücken, Hecken und Bäche mit natürlichem Ufer. Sie **verbinden** die Flecken wieder.
+Q Warum sind kleine, getrennte Populationen gefährdet?
++ Ein Zufall kann sie ganz auslöschen
+- Sie vermehren sich viel zu schnell
+- Sie finden zu viele neue Partner
+! Ausserdem paaren sich dort eher Verwandte, und die Vielfalt der Gene sinkt.
+P Eine Autobahn trennt einen Wald. Welche Massnahme verbindet die Tiere am besten?
++ Eine breite, bewachsene Brücke
+- Ein hoher Zaun auf beiden Seiten
+- Ein Futterplatz auf einer Seite
+! Der Zaun verhindert Unfälle, trennt aber noch stärker.
+S Überdüngte Gewässer
+N Pflanzen und Algen im See wachsen nur so weit, wie der knappste Nährstoff reicht. Das ist in Seen meist **Phosphat**. Kommt viel davon aus Dünger oder Abwasser, folgt eine Algenblüte.
+N Abgestorbene Algen sinken ab. Destruenten bauen sie ab und verbrauchen dabei **Sauerstoff**. In der Tiefe wird er knapp, weil kein Licht hinkommt und keine Photosynthese stattfindet.
+N Helfen können **Kläranlagen**, die Phosphat entfernen, phosphatfreie Waschmittel und weniger Dünger auf den Feldern.
+Q Wodurch verschwindet der Sauerstoff am Grund eines überdüngten Sees?
++ Destruenten bauen tote Algen ab
+- Phosphat reagiert mit dem Wasser
+- Fische fressen alle lebenden Algen
+! Der Abbau braucht Sauerstoff.
+P Welcher Nährstoff begrenzt das Algenwachstum in Seen meist?
++ Phosphat
+- Kochsalz
+- Kalk
+! Darum entfernt man es in der Kläranlage.
+S Schadstoffe aus der Luft
+N Beim Verbrennen von Kohle und Öl entstehen Schwefeldioxid und Stickoxide. Mit Wasser bilden sie Säuren. Der **saure Regen** macht Seen und Böden sauer. Im Boden löst sich giftiges Aluminium und schädigt die feinen Wurzeln der Bäume.
+N Seit man in Europa Abgase filtert und Katalysatoren einsetzt, ist der Regen viel **weniger sauer**. Umweltschutz kann also wirken.
+Q Woraus entsteht saurer Regen?
++ Aus Abgasen und Wasser
+- Aus Dünger und Meersalz
+- Aus Ozon und Staub
+! Schwefeldioxid und Stickoxide bilden im Wasser Säuren.
+G Das Überangebot an Nährstoffen in einem Gewässer heisst ___. :: Eutrophierung | Überdüngung :: Das Fachwort beginnt mit «Eu». ! Folge ist oft eine Algenblüte.
+W Hecken können Lebensräume verbinden. :: Viele kleine Tiere bewegen sich darin geschützt.
+W In der Tiefe eines überdüngten Sees kann Sauerstoff fehlen. :: Er wird beim Abbau der Algen verbraucht.
+F Mehr Dünger im See bringt den Fischen immer mehr Sauerstoff. :: Oben entsteht zwar Sauerstoff, in der Tiefe wird er verbraucht.
+F Schadstoffe wirken nur dort, wo sie entstehen. :: Wind und Wasser tragen sie weit.
+C Eine Massenvermehrung von Algen heisst ___. :: Algenblüte :: Mit echten Blumen hat sie nichts zu tun.
+O Ordne, was im überdüngten See geschieht :: Phosphat gelangt in den See :: Algen vermehren sich stark :: Algen sterben und sinken ab :: Destruenten verbrauchen Sauerstoff :: Fische in der Tiefe ersticken
+Z Was ist die wichtigste Ursache für das Aussterben von Arten?
++ Der Verlust ihres Lebensraums
+- Die Zunahme natürlicher Räuber
+- Die Abnahme des Sonnenlichts
+! Ohne Lebensraum kann keine Art bestehen.
+X Warum ist ein Wald von 10 km² oft besser für Arten als zehn getrennte Stücke von je 1 km²?
++ Die Populationen sind grösser und verbunden
+- Die gesamte Waldfläche ist viel grösser
+- Die Bäume wachsen in grossen Wäldern schneller
+! Die Fläche ist gleich gross, aber nicht zerschnitten.
+X Nach einem heissen Sommer sterben im Tiefenwasser eines Sees die Fische. Ringsum wird viel gedüngt. Was ist die wahrscheinlichste Ursache?
++ Sauerstoffmangel
+- Lichtmangel
+- Nährstoffmangel
+! Der Abbau vieler toter Algen hat den Sauerstoff verbraucht.
+X Welche Massnahme bekämpft die Ursache der Eutrophierung?
++ Weniger Phosphat in den See leiten
+- Mehr Fische in den See setzen
+- Die toten Fische rasch einsammeln
+! Die anderen beiden ändern am Nährstoffzufluss nichts.
+X Was hat den sauren Regen in Europa stark vermindert?
++ Filter und Katalysatoren für Abgase
+- Mehr Dünger auf den Waldböden
+- Der Bau von breiteren Strassen
+! Es gelangt weniger Schwefeldioxid und Stickoxid in die Luft.
+FIG 1.0 0 :: Strassen zerschneiden den Wald und trennen die Tiere.
+FIG 3.1 1 :: Ein klarer See und ein See voller Algen.
+FIG 3.3 2 :: Säure löst Aluminium im Boden. Es schädigt die feinen Wurzeln.
+FIG 3.0 intro :: Schadstoffe gelangen über Feld, Luft und Regen in die Natur.
+
+== Klimawandel
+FROM 2 3
+HOOK Ohne Treibhauseffekt wäre es auf der Erde im Mittel rund −18 °C kalt. Zu viel davon ist aber auch ein Problem.
+GOAL Du erklärst den Treibhauseffekt und nennst Folgen der Erwärmung für Ökosysteme.
+T Die Sonne erwärmt den Boden. Dieser gibt die Energie als **Wärmestrahlung** wieder ab. Treibhausgase wie Kohlenstoffdioxid und Methan halten einen Teil davon zurück. Das ist der natürliche **Treibhauseffekt**.
+T Der Mensch verstärkt ihn: durch das Verbrennen von Kohle, Öl und Gas, durch Rodung und Landwirtschaft. Der CO₂-Gehalt der Luft stieg seit 1750 um rund die **Hälfte**.
+T Die Folgen: Gletscher schmelzen, der Meeresspiegel steigt (warmes Wasser braucht mehr Platz, und Eis vom Land fliesst ins Meer), Hitze und Trockenheit nehmen zu. Lebensräume verschieben sich, und Arten, die nicht folgen können, sterben aus.
+K Treibhausgase lassen Sonnenlicht durch und halten Wärmestrahlung zurück.
+K Arten können ausweichen, sich anpassen oder verschwinden.
+E Alpenschneehuhn :: Es braucht kühle Gebiete. Wird es wärmer, rückt sein Lebensraum bergauf. Am Gipfel ist Schluss.
+D Treibhausgas :: Gas, das Wärmestrahlung aufnimmt, zum Beispiel Kohlenstoffdioxid oder Methan
+D Treibhauseffekt :: Erwärmung der Erde, weil Gase in der Luft Wärmestrahlung zurückhalten
+D Permafrost :: Boden, der das ganze Jahr gefroren bleibt
+D Rückkopplung :: eine Folge wirkt auf ihre Ursache zurück und verstärkt oder bremst sie
+S Warum es wärmer wird
+N Sichtbares Licht kommt fast ungehindert durch die Luft. Die Wärmestrahlung des Bodens dagegen wird von den **Treibhausgasen** aufgenommen und teilweise zurückgeschickt.
+N Je mehr Treibhausgase, desto mehr Wärme bleibt. 1960 enthielt die Luft 317 ppm CO₂, 2024 waren es rund **425 ppm**.
+Q Was halten Treibhausgase zurück?
++ Die Wärmestrahlung der Erde
+- Das Sonnenlicht von oben
+- Den Sauerstoff der Luft
+! Sonnenlicht kommt herein, Wärme entweicht schlechter.
+P# 1960 lag der CO₂-Gehalt bei 317 ppm, 2024 bei 425 ppm. Um wie viele ppm ist er gestiegen? :: 108 ! $425-317=108$.
+S Folgen für Lebewesen
+N Viele Arten wandern **polwärts** oder in höhere Lagen. Bäume können das nur langsam, über ihre Samen.
+N Korallen bleichen aus, wenn das Meer zu warm wird: Sie stossen ihre **Algen** ab, mit denen sie in Symbiose leben, und hungern dann.
+N Auch der Zeitplan gerät durcheinander: Schlüpfen die Raupen früher als sonst, finden Vögel für ihre Jungen zu **wenig Futter**.
+Q Warum sind Arten auf Berggipfeln besonders gefährdet?
++ Sie können nicht weiter nach oben ausweichen
+- Sie bekommen dort viel zu wenig Sonnenlicht
+- Sie vertragen Wärme besser als andere Arten
+! Ihr kühler Lebensraum schrumpft und verschwindet.
+P Was geschieht bei der Korallenbleiche?
++ Korallen verlieren ihre Algen
+- Korallen bilden neue Algen
+- Algen fressen die Korallen
+! Ohne die Algen fehlt ihnen Zucker.
+S Verstärkung und Gegenmittel
+N Taut **Permafrost** auf, zersetzen Bakterien alte Pflanzenreste. Dabei entweichen Methan und Kohlenstoffdioxid, und es wird noch wärmer. Das ist eine Rückkopplung.
+N Gegen die Ursache hilft nur, **weniger Treibhausgase** auszustossen, Wälder und Moore zu schützen. Dämme gegen Hochwasser sind nützlich, bekämpfen aber nur die Folgen.
+Q Welche Massnahme bekämpft die Ursache des Klimawandels?
++ Weniger Erdöl und Kohle verbrennen
+- Höhere Dämme an der Küste bauen
+- Schneekanonen in Skigebieten aufstellen
+! Dämme und Schneekanonen mildern nur Folgen.
+G Ein Boden, der das ganze Jahr gefroren bleibt, heisst ___. :: Permafrost | Permafrostboden :: Der erste Teil des Worts bedeutet «dauernd», wie in «permanent». ! Taut er, entweicht Methan.
+W Ohne Treibhauseffekt wäre die Erde viel kälter. :: Er macht das Leben, wie wir es kennen, erst möglich.
+W Wärmeres Meerwasser dehnt sich aus. :: Das lässt den Meeresspiegel steigen, zusammen mit schmelzendem Eis an Land.
+F Der Treibhauseffekt entsteht nur durch den Menschen. :: Es gibt ihn von Natur aus. Der Mensch verstärkt ihn.
+F Alle Arten können sich rasch genug an den Klimawandel anpassen. :: Viele können weder schnell wandern noch sich anpassen.
+C Kohlenstoffdioxid und Methan sind ___gase. :: Treibhaus :: Denk an das Glashaus eines Gärtners.
+O Ordne die Rückkopplung beim Permafrost :: Es wird wärmer :: Der Permafrost taut auf :: Bakterien zersetzen alte Pflanzenreste :: Methan entweicht :: Es wird noch wärmer
+Z Welches Gas entweicht aus tauendem Permafrost und verstärkt die Erwärmung?
++ Methan
+- Sauerstoff
+- Helium
+! Methan ist ein starkes Treibhausgas.
+X Was ist der Unterschied zwischen natürlichem und verstärktem Treibhauseffekt?
++ Der Mensch fügt Treibhausgase hinzu
+- Der natürliche kühlt die Erde ab
+- Der verstärkte wirkt nur im Sommer
+! Der natürliche Effekt hält die Erde bewohnbar warm.
+X Warum steigt der Meeresspiegel?
++ Wasser dehnt sich aus, und Landeis schmilzt
+- Wasser zieht sich zusammen, und Landeis wächst
+- Wasser wird durch CO₂ neu gebildet
+! Beide Vorgänge hängen an der höheren Temperatur.
+X Ein Vogel zieht seine Jungen mit Raupen auf. Die Raupen schlüpfen wegen der Wärme zwei Wochen früher, der Vogel brütet wie immer. Was droht?
++ Die Jungen finden zu wenig Futter
+- Die Raupen fressen die Vogeleier
+- Der Vogel hat zu viel Auswahl
+! Der Zeitplan der beiden Arten passt nicht mehr zusammen.
+X Welche Reihe nennt nur Folgen der Erwärmung?
++ Gletscherschwund, Korallenbleiche
+- Gletscherschwund, Kohleverbrennung
+- Rodung, Korallenbleiche
+! Kohleverbrennung und Rodung sind Ursachen.
+FIG 4.1 0 :: Kurze Wellen kommen herein, lange Wellen gehen hinaus.
+FIG 4.3 intro :: Der CO₂-Gehalt von 1960 bis 2024, gestrichelt der Wert vor der Industrialisierung.
+FIG 4.4 2 :: Tauender Permafrost setzt Methan frei.
+
+== Neue und transgene Arten
+FROM 4 5
+HOOK Die Agakröte wurde nach Australien geholt, um Käfer in Zuckerrohrfeldern zu fressen. Heute ist sie dort selber eine Plage.
+GOAL Du beurteilst, wann eingeführte und gentechnisch veränderte Arten ein Ökosystem gefährden.
+T Arten, die der Mensch absichtlich oder aus Versehen in ein neues Gebiet bringt, heissen **Neobiota**. Pflanzen nennt man Neophyten, Tiere Neozoen.
+T Die meisten verschwinden wieder oder schaden nicht. Einige breiten sich stark aus und verdrängen einheimische Arten. Diese nennt man **invasiv**.
+T **Transgene** Pflanzen tragen ein Gen einer anderen Art. Auch sie sind neu im Ökosystem. Ihre Wirkung muss man Fall für Fall prüfen.
+K Nicht jede neue Art ist schädlich. Schädlich sind die invasiven.
+K Vorbeugen ist billiger als bekämpfen.
+E Tomate und Kartoffel :: Beide kamen aus Amerika nach Europa. Sie sind Neophyten, aber niemand nennt sie invasiv.
+D Neobiota :: Arten, die durch Menschen in ein neues Gebiet gelangt sind
+D Neophyt :: eingeführte Pflanzenart
+D Neozoon :: eingeführte Tierart
+D invasiv :: breitet sich stark aus und schadet einheimischen Arten
+D transgen :: trägt ein Gen einer anderen Art
+S Warum sich manche so stark ausbreiten
+N Im neuen Gebiet fehlen oft die **Feinde**, Parasiten und Krankheiten aus der Heimat. Die Zahl der Tiere oder Pflanzen wird kaum gebremst.
+N Besonders verletzlich sind **Inseln**. Dort gab es oft nie Räuber wie Ratten oder Katzen. Den einheimischen Arten fehlt darum jeder Schutz vor ihnen.
+N Viele Arten reisen mit dem **Welthandel**: in Containern, mit Zierpflanzen oder im Ballastwasser der Schiffe.
+Q Warum vermehrt sich eine eingeführte Art manchmal so stark?
++ Ihre natürlichen Feinde fehlen
+- Ihre Gene wurden im Labor verändert
+- Ihre Nahrung fehlt im neuen Gebiet
+! Nichts bremst das Wachstum der Population.
+P Aus einem Garten breitet sich eine fremde Staude aus und überwuchert ein Bachufer. Wie nennt man sie?
++ Invasiver Neophyt
+- Invasives Neozoon
+- Transgene Pflanze
+! Sie ist eine eingeführte Pflanze, die einheimische verdrängt.
+S Transgene Pflanzen abwägen
+N Die häufigsten transgenen Pflanzen sind Soja und Mais. Manche bilden selbst ein Gift gegen **Insekten**, andere überstehen ein Unkrautmittel.
+N Mögliche Vorteile sind weniger gespritztes Insektengift und sicherer Ertrag. Mögliche Nachteile: Das Gen kann auf verwandte **Wildpflanzen** übergehen, und Schädlinge oder Unkräuter werden resistent.
+Q Was ist ein ökologisches Risiko transgener Nutzpflanzen?
++ Das neue Gen kann auf Wildpflanzen übergehen
+- Das neue Gen macht den Ackerboden radioaktiv
+- Das neue Gen springt beim Essen auf Menschen über
+! Das geschieht durch Pollen, wenn verwandte Arten in der Nähe wachsen.
+P Ein Feld wird jedes Jahr mit demselben Unkrautmittel gespritzt. Welche Unkräuter bleiben mit der Zeit übrig?
++ Resistente
+- Besonders kleine
+- Transgene
+! Nur die Resistenten überleben und vermehren sich: Selektion.
+S Beurteilen
+N Stelle dir bei jedem Eingriff drei Fragen: Was ist der **Nutzen**? Was ist der mögliche Schaden? Und lässt sich der Schaden **rückgängig** machen?
+N Eine Art, die sich einmal verbreitet hat, lässt sich kaum mehr entfernen. Darum sind Kontrollen an der Grenze und rasches Handeln bei den ersten Funden am **günstigsten**.
+Q Wann ist die Bekämpfung einer invasiven Art am billigsten?
++ Gleich nach den ersten Funden
+- Wenn sie überall verbreitet ist
+- Erst nach einigen Jahrzehnten
+! Kleine Bestände lassen sich noch ganz entfernen.
+G Arten, die sich stark ausbreiten und einheimische verdrängen, heissen ___. :: invasiv | invasive Arten | invasive :: Das Wort ist verwandt mit «Invasion». ! Nur ein kleiner Teil der eingeführten Arten gehört dazu.
+W Tomaten sind in Europa Neophyten. :: Sie stammen aus Amerika.
+W Auf Inseln richten eingeführte Räuber oft grossen Schaden an. :: Die einheimischen Tiere sind nicht an sie angepasst.
+F Alle eingeführten Arten verdrängen die einheimischen. :: Nur ein kleiner Teil ist invasiv.
+F Transgene Pflanzen entstehen von selbst durch Welthandel. :: Sie entstehen gezielt durch Gentechnik.
+C Eine eingeführte Tierart heisst ___. :: Neozoon :: Das Gegenstück zum Neophyten, denk an «Zoo».
+Z Welche Gruppe wirkt auf ein Ökosystem am ehesten schädlich?
++ Invasive Arten
+- Alle Neophyten
+- Alle Nutzpflanzen
+! Invasiv heisst: starke Ausbreitung mit Schaden.
+X Ein Händler will eine neue Zierpflanze einführen. Welche Frage ist ökologisch am wichtigsten?
++ Kann sie sich unkontrolliert ausbreiten?
+- Hat sie schönere Blüten als andere?
+- Ist sie billiger als einheimische Pflanzen?
+! Danach richtet sich das Risiko für andere Arten.
+X Eine invasive Art breitet sich aus. In einem anderen Gebiet sterben alle Räuber einer Beuteart. Was haben die beiden Fälle gemeinsam?
++ Eine Population wächst ohne natürliche Bremse
+- Eine Population wird von Menschen gezüchtet
+- Eine Population verliert ihre Nahrung
+! Ohne Feinde fehlt ein wichtiger dichteabhängiger Faktor.
+X Was spricht für insektengiftige transgene Pflanzen?
++ Man muss weniger Insektengift spritzen
+- Die Schädlinge können nie resistent werden
+- Die Gene bleiben sicher auf dem eigenen Feld
+! Resistenz und Auskreuzung sind dagegen mögliche Nachteile.
+X Ein Schiff entlässt Wasser aus einem fernen Hafen. Warum ist das ein Risiko?
++ Es kann fremde Arten enthalten
+- Es enthält zu viel Sauerstoff
+- Es verdünnt das Salz im Meer
+! Larven und kleine Lebewesen reisen im Ballastwasser mit.
+FIG 2.2 0 :: Im Ballastwasser reisen Lebewesen von Hafen zu Hafen.
+FIG 2.4 1 :: Mais mit einem Gen aus einem Bakterium bildet sein Insektengift selbst. :: Bt-Mais => Mais

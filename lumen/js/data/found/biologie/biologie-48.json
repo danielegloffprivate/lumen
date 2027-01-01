@@ -1,1 +1,549 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Protisten: Pantoffeltierchen und Chlamydomonas","emoji":"🦠","summary":"Zwei Einzeller im Vergleich: das heterotrophe Pantoffeltierchen (Paramecium) und die autotrophe Grünalge Chlamydomonas – Bau, Ernährung, Bewegung, Fortpflanzung.","sources":[{"kind":"url","name":"Pantoffeltierchen – Wikipedia","url":"https://de.wikipedia.org/wiki/Pantoffeltierchen"},{"kind":"url","name":"Chlamydomonas – Wikipedia","url":"https://de.wikipedia.org/wiki/Chlamydomonas"},{"kind":"url","name":"Chlamydomonas reinhardtii – Wikipedia","url":"https://de.wikipedia.org/wiki/Chlamydomonas_reinhardtii"}]},"groups":[{"title":"Heterotropher und autotropher Protist","blocks":[{"title":"Das Pantoffeltierchen – ein heterotropher Einzeller","emoji":"🥿","lernziele":["biologie-48"],"sources":[{"source":1,"location":"Merkmale, Ernährung, Fortbewegung, Fortpflanzung"}],"overview":["Das **Pantoffeltierchen** (Gattung *Paramecium*) ist ein Wimpertierchen. Es ist eine einzige Zelle, aber gebaut wie eine kleine Fabrik mit vielen Spezialabteilungen.","Es ist **heterotroph**: Es frisst vor allem Bakterien. Es lebt meist im Süsswasser, zum Beispiel in Teichen, Seen, Flüssen und Pfützen.","Wichtige Bauteile: Pellicula als Hülle, rund 10 000 Wimpern, Mundfeld mit Zellmund, Nahrungsvakuolen, Zellafter, zwei pulsierende Vakuolen, Trichocysten sowie ein Makronukleus und Mikronuklei."],"intro":{"hook":"Eine Zelle, die schwimmt, frisst, verdaut, Wasser abpumpt und sich verteidigt – ganz ohne Organe.","why":"Am Pantoffeltierchen siehst du, wie eine einzige Zelle alle Lebensaufgaben eines Tieres erfüllt. Das ist ein Klassiker der Matura.","goals":["Du kannst den Bau des Pantoffeltierchens beschreiben und die Organellen ihren Aufgaben zuordnen.","Du kannst den Weg der Nahrung vom Zellmund bis zum Zellafter erklären.","Du kannst Fortbewegung, Osmoregulation und Fortpflanzung beschreiben."]},"keyPoints":["Grösse: **50 bis 300 µm**; die grössten Arten sieht man im Wassertropfen als weisse Pünktchen.","Die **Pellicula** ist eine steife, aber elastische Hülle; aus ihren sechseckigen Feldern entspringt meist je eine Wimper.","Etwa **10 000 Wimpern** in Reihen treiben die Zelle mit etwa 1–2 mm/s an, meist in einer Linksschraube um die Längsachse.","Wimpern strudeln Bakterien ins **Mundfeld**; am Zellmund entstehen durch Endocytose **Nahrungsvakuolen**.","Säure (pH bis 1,2) und Enzyme verdauen den Inhalt; die Vakuole wandert durch die Zelle (**Cyclose**); Unverdauliches geht am **Zellafter** (Cytopyge) hinaus.","Zwei **pulsierende Vakuolen** pumpen eindringendes Wasser abwechselnd hinaus (Osmoregulation).","Der **Makronukleus** steuert Stoffwechsel und Wachstum; die **Mikronuklei** tragen das Erbgut für die Keimbahn.","Ungeschlechtlich: **Querteilung**, bis zu siebenmal pro Tag. Geschlechtlich: **Konjugation** mit Austausch haploider Mikronuklei."],"examples":[{"concept":"Pellicula","example":"Wie ein enger Neoprenanzug: formstabil, aber biegsam – darum behält die Zelle ihre Pantoffelform."},{"concept":"Nahrungsvakuole","example":"Ein Bakterium wird am Zellmund in ein Membranbläschen gepackt – wie Essen in eine Tupperdose, die dann durch die Zelle fährt."},{"concept":"Pulsierende Vakuole","example":"Im Süsswasser strömt ständig Wasser in die Zelle. Sternförmige Kanäle sammeln es, die Vakuole drückt es durch eine Pore hinaus – wie eine Lenzpumpe im Boot."},{"concept":"Trichocysten","example":"Bei Berührung schiessen sie lange, klebrige Eiweissfäden aus – eine Art Harpune zur Abwehr."},{"concept":"Hindernis-Reaktion","example":"Stösst die Zelle an, kehrt sie den Wimpernschlag um, schwimmt zurück, dreht sich etwas und versucht es erneut."}],"story":{"title":"Ein Tag im Teichtropfen","setting":"Du bist ein Pantoffeltierchen in einem Gartenteich.","ending":"Du hast gefressen, verdaut, Wasser abgepumpt und dich geteilt – alles mit einer einzigen Zelle.","scenes":[{"heading":"Losschwimmen","narration":["Du bestehst aus einer einzigen Zelle, 50 bis 300 Mikrometer lang. Ein Mikrometer (µm) ist ein tausendstel Millimeter. Deine Verwandten leben meist im Süsswasser: in Teichen, Seen, Flüssen und Pfützen. Eine steife, aber elastische Hülle gibt dir die Pantoffelform, die **Pellicula**.","Tausende Wimpern schlagen koordiniert. Du drehst dich wie eine Schraube nach links und gleitest mit rund 2 mm pro Sekunde vorwärts.","Stösst du an einen Stein, schlagen die Wimpern kurz umgekehrt. Du schwimmst ein Stück zurück, drehst etwas ab und versuchst es in neuer Richtung."],"challenge":{"prompt":"Was treibt dich an?","options":["Eine lange Geissel","Rund 10 000 Wimpern","Scheinfüsschen"],"answer":1,"explain":"Das Pantoffeltierchen bewegt sich mit vielen Wimpern (Cilien), die in Reihen stehen."},"practice":[{"type":"number","prompt":"Ein Pantoffeltierchen ist 200 µm lang und schwimmt 2 mm pro Sekunde. Wie viele Körperlängen schafft es pro Sekunde?","kind":"number","exprs":["2/0.2"],"vars":[],"explain":"200 µm = 0,2 mm. 2 : 0,2 = 10 Körperlängen pro Sekunde."},{"type":"choice","prompt":"Ein Pantoffeltierchen stösst an ein Sandkorn. Was tun seine Wimpern als Erstes?","options":["Sie schlagen kurz in umgekehrter Richtung","Sie schlagen schneller in derselben Richtung","Sie halten still, bis das Hindernis weg ist","Sie ziehen sich ganz ins Zellinnere zurück"],"answer":0,"explain":"So schwimmt es ein Stück rückwärts, dreht etwas ab und versucht es neu."}]},{"heading":"Bakterienbuffet","narration":["Deine Wimpern strudeln Bakterien ins Mundfeld. Am Zellmund schnürt sich ein Bläschen mit der Beute ab.","Das Pantoffeltierchen kann keine Photosynthese betreiben. Es ist **heterotroph**: Es lebt von anderen Organismen, vor allem von Bakterien. Es frisst fast ununterbrochen. Darum kann sich seine Körpermasse in wenigen Stunden verdoppeln."],"challenge":{"prompt":"Wie heisst dieses Bläschen?","options":["Pulsierende Vakuole","Trichocyste","Nahrungsvakuole"],"answer":2,"explain":"Am Zellmund entstehen durch Endocytose Nahrungsvakuolen."},"practice":[{"type":"gap","prompt":"Die Wimpern strudeln Bakterien ins Mundfeld. Aufgenommen werden sie dann am ___.","answers":["Zellmund","Cytostom"],"hint":"Das Gegenstück ist der Zellafter.","explain":"Dort schnürt sich eine Nahrungsvakuole mit der Beute ab."},{"type":"choice","prompt":"Ein Gift lähmt alle Wimpern eines Pantoffeltierchens. Welche Folgen hat das?","options":["Es schwimmt nicht mehr und lebt nun von Photosynthese","Es schwimmt nicht mehr, frisst aber wie vorher","Es schwimmt nicht mehr und bekommt kaum Nahrung","Es schwimmt wie vorher, bekommt aber kaum Nahrung"],"answer":2,"explain":"Die Wimpern haben zwei Aufgaben: Antrieb und Heranstrudeln der Bakterien."}]},{"heading":"Verdauung unterwegs","narration":["Das Bläschen wird stark sauer, Enzyme zerlegen die Bakterien. Es kreist durch deine Zelle, Nährstoffe gehen ins Plasma. Der Rest landet an einer festen Stelle der Hülle.","Im Einzelnen: Zuerst senken kleine Bläschen den pH-Wert stark, dann liefern **Lysosomen** die Verdauungsenzyme. Das Kreisen der Nahrungsvakuole durch die Zelle heisst **Cyclose**. Die Ausgangsstelle für die Reste ist der **Zellafter**, nicht der Zellmund."],"challenge":{"prompt":"Wo verlässt der unverdauliche Rest die Zelle?","options":["Am Zellafter (Cytopyge)","Durch die pulsierende Vakuole","Am Zellmund"],"answer":0,"explain":"Die Vakuole verschmilzt am Zellafter mit der Membran (Exocytose)."},"practice":[{"type":"gap","prompt":"Die Enzyme zur Verdauung gelangen aus den ___ in die Nahrungsvakuole.","answers":["Lysosomen","Lysosom"],"hint":"«Lyse» bedeutet Auflösung.","explain":"Zuerst wird die Vakuole sauer, dann kommen die Enzyme dazu."},{"type":"choice","prompt":"Welchen Weg nimmt ein gefressenes Bakterium?","options":["Zellmund → saure Vakuole → Enzyme → Zellafter","Zellmund → Enzyme → pulsierende Vakuole → Zellmund","Zellafter → saure Vakuole → Enzyme → Zellmund","Zellmund → Zellkern → saure Vakuole → Zellafter"],"answer":0,"explain":"Die Vakuole kreist durch die Zelle und gibt Nährstoffe ab. Der Rest verlässt die Zelle am Zellafter."}]},{"heading":"Zu viel Wasser","narration":["Im Süsswasser dringt laufend Wasser in dich ein. Zwei Vakuolen ziehen sich abwechselnd zusammen und pumpen es hinaus.","Diese Pumpen heissen **pulsierende Vakuolen**. Das Wasser strömt ein, weil dein Plasma mehr gelöste Stoffe enthält als der Teich. Die Pumpen regeln nur den Wasserhaushalt. Verdauen oder antreiben können sie dich nicht.","Sternförmige Kanäle sammeln das Wasser in der Zelle und füllen die Vakuole. Ist sie voll, zieht sie sich zusammen und drückt das Wasser durch eine Pore hinaus."],"challenge":{"prompt":"Was würde ohne diese Pumpen passieren?","options":["Die Zelle würde allmählich austrocknen","Die Zelle würde immer mehr Wasser aufnehmen","Die Zelle könnte keine Nahrung mehr verdauen"],"answer":1,"explain":"Die pulsierenden Vakuolen regulieren den Wasserhaushalt, indem sie überschüssiges Wasser aktiv ausstossen."},"practice":[{"type":"gap","prompt":"In der Zelle sammeln sternförmige ___ das überschüssige Wasser und füllen damit die pulsierende Vakuole.","answers":["Kanäle","Kanal","Zufuhrkanäle","Sammelkanäle","Radiärkanäle"],"hint":"So heissen auch schmale künstliche Wasserwege.","explain":"Ist die Vakuole voll, zieht sie sich zusammen und drückt das Wasser durch eine Pore hinaus."},{"type":"choice","prompt":"Du setzt ein Pantoffeltierchen in leicht salziges Wasser. Darin ist fast gleich viel gelöst wie in seinem Plasma. Was machen die pulsierenden Vakuolen?","options":["Sie pumpen Wasser hinein, statt es hinauszupumpen","Sie pumpen gleich oft, weil sie das Salz verdauen","Sie pumpen seltener, weil weniger Wasser eindringt","Sie pumpen häufiger, weil mehr Wasser eindringt"],"answer":2,"explain":"Wasser strömt nur stark ein, wenn das Plasma viel mehr gelöste Stoffe enthält als die Umgebung."}]},{"heading":"Angriff!","narration":["Etwas berührt dich. Unter deiner Hülle schiessen stabförmige Organellen klebrige Eiweissfäden ab. In ihrem Namen steckt das griechische Wort für Haar, «thrix» oder «trichos»."],"challenge":{"prompt":"Welche Organellen sind das?","options":["Mikronuklei","Trichocysten","Acidosomen"],"answer":1,"explain":"Trichocysten liegen unter der Pellicula und schleudern bei Berührung Eiweissfäden aus."},"practice":[{"type":"gap","prompt":"Bei einer Berührung schleudern die Trichocysten klebrige ___ aus.","answers":["Eiweissfäden","Fäden","Proteinfäden","Eiweissfaden","Eiweiss-Fäden"],"hint":"Sie bestehen aus Eiweiss und sind lang und dünn.","explain":"Die stabförmigen Trichocysten liegen direkt unter der Pellicula."},{"type":"choice","prompt":"Ein Räuber packt ein Pantoffeltierchen. Welche Reaktion passt?","options":["Trichocysten schiessen klebrige Fäden ab","Lysosomen schleudern Enzyme nach aussen","Pulsierende Vakuolen spritzen Säure ab","Mikronuklei senden klebrige Fäden aus"],"answer":0,"explain":"Trichocysten reagieren auf Berührung. Die Vakuolen regeln nur den Wasserhaushalt."}]},{"heading":"Zwei Kerne, zwei Jobs","narration":["Gutes Futter, gute Bedingungen: Du teilst dich quer. Dein grosser Kern hat den Alltag gesteuert, die kleinen Kerne hüten das Erbgut für später.","Bei der **Querteilung** entstehen aus einer Zelle zwei. Das ist die ungeschlechtliche Vermehrung. Unter guten Bedingungen geht das bis zu siebenmal am Tag. Der grosse Kern heisst **Makronukleus**. Er ist **polyploid**, enthält also viele Kopien des Erbguts. Die kleinen heissen **Mikronuklei**, davon hat eine Zelle einen oder mehrere."],"challenge":{"prompt":"Was steuert Stoffwechsel und Wachstum?","options":["Der Mikronukleus","Die Pellicula","Der Makronukleus"],"answer":2,"explain":"Der grosse, polyploide Makronukleus steuert die Körperfunktionen; die Mikronuklei tragen das Keimbahn-Erbgut."},"practice":[{"type":"number","prompt":"Ein Pantoffeltierchen teilt sich an einem Tag siebenmal quer, ebenso alle Nachkommen. Wie viele Zellen sind es am Ende?","kind":"number","exprs":["2^7"],"vars":[],"explain":"Bei jeder Teilung verdoppelt sich die Zahl: $2^7 = 128$. Nicht 7 · 2 rechnen."},{"type":"choice","prompt":"Ein Forscher entfernt aus einem Pantoffeltierchen nur den Makronukleus. Was fällt sofort aus?","options":["Das Hinauspumpen von überschüssigem Wasser","Das Aufbewahren des Erbguts für später","Nichts, denn die Mikronuklei steuern den Alltag","Die Steuerung von Stoffwechsel und Wachstum"],"answer":3,"explain":"Der grosse Kern steuert den Alltag. Die Mikronuklei bewahren das Erbgut für später."}]},{"heading":"Ein Treffen","narration":["Das Futter wird knapp, da triffst du ein anderes Pantoffeltierchen. Ihr legt euch aneinander, verschmelzt aber nicht zu einer Zelle. Eure Mikronuklei durchlaufen die Meiose und werden **haploid**, enthalten also nur noch einen einfachen Chromosomensatz.","Über eine Plasmabrücke tauscht ihr je einen haploiden Mikronukleus aus. Dann trennt ihr euch wieder. Dieser geschlechtliche Vorgang heisst **Konjugation**. Es entstehen keine zusätzlichen Zellen, aber beide haben nun neu gemischtes Erbgut.","Zum Schluss verschmilzt in jeder der beiden Zellen der eigene Kern mit dem fremden. Beide tragen nun neu gemischtes Erbgut."],"challenge":{"prompt":"Vorher waren es zwei Zellen. Wie viele sind es direkt nach der Konjugation?","options":["Eine","Zwei","Vier"],"answer":1,"explain":"Die Partner tauschen nur Kerne aus und trennen sich wieder. Vermehrt wird erst später durch Querteilung.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Bei der Konjugation durchlaufen die Mikronuklei die Meiose. Danach haben sie nur einen Chromosomensatz, sie sind ___.","answers":["haploid"],"hint":"Gegenteil von diploid.","explain":"Je ein solcher Kern wird mit dem Partner getauscht und verschmilzt dort."},{"type":"choice","prompt":"Was hat ein Pantoffeltierchen von der Konjugation, das die Querteilung nicht bietet?","options":["Neu gemischtes Erbgut","Eine grössere Zelle mit vier Kernen","Zwei genau gleiche Nachkommen","Mehr Zellen in kürzerer Zeit"],"answer":0,"explain":"Querteilung liefert mehr, aber gleiche Zellen. Konjugation mischt das Erbgut, ohne die Zellzahl zu erhöhen."}]}]},"terms":[{"term":"Heterotroph","definition":"Ernährt sich von organischer Nahrung aus der Umgebung – beim Pantoffeltierchen vor allem von Bakterien."},{"term":"Pellicula","definition":"Steife, aber elastische Aussenhülle des Pantoffeltierchens."},{"term":"Wimpern (Cilien)","definition":"Rund 10 000 kurze Zellfortsätze in Reihen; dienen der Fortbewegung und dem Herbeistrudeln von Nahrung."},{"term":"Zellmund","definition":"Stelle am Ende des Mundtrichters, an der Nahrungsvakuolen gebildet werden."},{"term":"Nahrungsvakuole","definition":"Membranbläschen mit Nahrung, in dem die Verdauung stattfindet."},{"term":"Zellafter (Cytopyge)","definition":"Stelle, an der Unverdauliches per Exocytose ausgeschieden wird."},{"term":"Pulsierende Vakuole","definition":"Organell, das überschüssiges Wasser sammelt und aktiv aus der Zelle pumpt."},{"term":"Trichocysten","definition":"Stabförmige Organellen unter der Pellicula, die bei Berührung klebrige Eiweissfäden ausschleudern."},{"term":"Makronukleus","definition":"Grosser, polyploider Zellkern; steuert Körperfunktionen und Wachstum."},{"term":"Konjugation","definition":"Geschlechtlicher Vorgang: Zwei Zellen legen sich aneinander und tauschen haploide Mikronuklei aus."}],"facts":[{"statement":"Das Pantoffeltierchen lebt überwiegend im Süsswasser.","isTrue":true,"explain":"Teiche, Seen, Flüsse und Pfützen; nur wenige Arten im Brackwasser."},{"statement":"Das Pantoffeltierchen betreibt Photosynthese.","isTrue":false,"explain":"Es ist heterotroph und frisst vor allem Bakterien."},{"statement":"Es besitzt normalerweise zwei pulsierende Vakuolen.","isTrue":true,"explain":"Sie pulsieren abwechselnd."},{"statement":"Unverdauliche Reste werden über den Zellmund ausgespien.","isTrue":false,"explain":"Sie verlassen die Zelle am Zellafter (Cytopyge)."},{"statement":"Die Mikronuklei tragen das Erbgut für die Keimbahn.","isTrue":true,"explain":"Der Makronukleus steuert dagegen die Körperfunktionen."},{"statement":"Das Pantoffeltierchen bewegt sich mit einer einzigen langen Geissel.","isTrue":false,"explain":"Es hat rund 10 000 Wimpern."},{"statement":"Bei guten Bedingungen kann sich eine Zelle bis zu siebenmal pro Tag teilen.","isTrue":true,"explain":"Ungeschlechtliche Vermehrung durch Querteilung."},{"statement":"Bei der Konjugation verschmelzen zwei Zellen dauerhaft zu einer.","isTrue":false,"explain":"Sie legen sich nur aneinander und tauschen haploide Mikronuklei aus."},{"statement":"Das Pantoffeltierchen ist 3 bis 10 µm gross.","isTrue":false,"explain":"Es misst 50 bis 300 µm."},{"statement":"Trichocysten liegen direkt unter der Pellicula.","isTrue":true,"explain":"Sie schleudern bei Berührung Eiweissfäden aus."}],"quiz":[{"question":"Wovon ernährt sich das Pantoffeltierchen hauptsächlich?","options":["Von Licht","Von Bakterien","Von gelösten Mineralsalzen","Von Pflanzenzellwänden"],"answer":1,"explain":"Es ist heterotroph; Wimpern strudeln Bakterien ins Mundfeld."},{"question":"Welche Aufgabe haben die pulsierenden Vakuolen?","options":["Verdauung der Nahrung","Antrieb beim Schwimmen per Rückstoss","Wasser aus der Zelle pumpen","Abwehr von Feinden"],"answer":2,"explain":"Sie regulieren den Wasserhaushalt."},{"question":"Wo entstehen die Nahrungsvakuolen?","options":["Am Zellafter","Am Zellmund","Im Makronukleus","In der Pellicula"],"answer":1,"explain":"Durch Endocytose am Zellmund."},{"question":"Was beschreibt die Pellicula richtig?","options":["Steife, aber elastische Hülle","Harte Kalkschale","Zellwand aus Cellulose","Flüssiger Schleimmantel"],"answer":0,"explain":"Sie ist formstabil und doch biegsam."},{"question":"Wie vermehrt sich das Pantoffeltierchen ungeschlechtlich?","options":["Knospung","Sporenbildung","Querteilung","Längsteilung in der Zellwand"],"answer":2,"explain":"Es teilt sich quer."},{"question":"Was passiert bei einem Hindernis?","options":["Sie stoppt und wartet, bis das Hindernis weg ist","Sie schwimmt kurz zurück und dreht dann ab","Sie bildet eine Cyste und wartet ab","Sie schiesst Trichocysten und schwimmt geradeaus weiter"],"answer":1,"explain":"Danach versucht sie es in leicht geänderter Richtung erneut."},{"question":"Welcher Kern ist polyploid und steuert das Wachstum?","options":["Mikronukleus","Synkaryon","Makronukleus","Pyrenoid"],"answer":2,"explain":"Der grosse Makronukleus."}],"cloze":[{"sentence":"Das Pantoffeltierchen ist ___, denn es frisst vor allem Bakterien.","answer":"heterotroph","hint":"Gegenteil von autotroph"},{"sentence":"Die äussere Hülle des Pantoffeltierchens heisst ___.","answer":"Pellicula","hint":"P…"},{"sentence":"Unverdauliche Reste verlassen die Zelle am ___.","answer":"Zellafter","hint":"Auch Cytopyge genannt"},{"sentence":"Überschüssiges Wasser wird von den pulsierenden ___ hinausgepumpt.","answer":"Vakuolen","hint":"Bläschen"},{"sentence":"Der ___ steuert Stoffwechsel und Wachstum.","answer":"Makronukleus","hint":"Der grosse Kern"},{"sentence":"Beim geschlechtlichen Vorgang der ___ tauschen zwei Zellen Mikronuklei aus.","answer":"Konjugation","hint":"K…"}],"sequences":[{"prompt":"Ordne den Weg der Nahrung.","items":["Wimpern strudeln Bakterien ins Mundfeld","Am Zellmund entsteht eine Nahrungsvakuole","Säure und Enzyme verdauen, die Vakuole kreist durch die Zelle","Unverdauliches wird am Zellafter ausgeschieden"]}],"exam":[{"question":"Warum braucht ein Süsswasser-Einzeller wie das Pantoffeltierchen pulsierende Vakuolen?","options":["Weil ständig Wasser einströmt, das hinausgepumpt werden muss","Weil sie Salze aus dem Umgebungswasser aktiv in die Zelle aufnehmen","Weil darin die aufgenommene Nahrung verdaut wird","Weil das ausgestossene Wasser den Antrieb liefert"],"answer":0,"explain":"Die Vakuolen stossen überschüssiges Wasser aktiv aus und regulieren so den Wasserhaushalt."},{"question":"Welche Zuordnung Organell – Funktion ist FALSCH?","options":["Trichocyste – Abwehr","Zellafter – Ausscheidung","Makronukleus – Fortbewegung","Wimpern – Herbeistrudeln von Nahrung"],"answer":2,"explain":"Der Makronukleus steuert Körperfunktionen und Wachstum, nicht die Fortbewegung."},{"question":"Was geschieht bei der Konjugation?","options":["Zwei Zellen verschmelzen vollständig zu einer einzigen diploiden Zelle","Zwei Zellen legen sich aneinander, tauschen haploide Mikronuklei aus","Eine Zelle teilt sich quer in zwei gleiche Tochterzellen","Zwei Zellen legen sich aneinander und tauschen ihre Makronuklei aus"],"answer":1,"explain":"Nach der Meiose tauschen die Partner haploide Mikronuklei aus."},{"question":"Wie wird der Inhalt der Nahrungsvakuole verdaut?","options":["Durch Enzyme der pulsierenden Vakuole bei neutralem pH","Durch Ansäuern und anschliessend Enzyme aus Lysosomen","Durch Enzyme, die der Makronukleus direkt ausschüttet","Durch Basischmachen und Enzyme aus den Trichocysten"],"answer":1,"explain":"Acidosomen senken den pH, danach verdauen lysosomale Enzyme."},{"question":"Welche Aussage zur Fortbewegung stimmt?","options":["Gerade Bahn ohne Drehung um die Längsachse","Schraubenbahn, meist nach links um die Längsachse","Kriechen mit Scheinfüsschen über den Untergrund","Ruckartiges Springen durch Ausstossen der Trichocysten"],"answer":1,"explain":"Der koordinierte Wimpernschlag erzeugt eine Linksschraube."},{"question":"Was bedeutet Cyclose?","options":["Kreisen der Nahrungsvakuole durch die Zelle","Querteilung der Zelle in zwei Tochterzellen","Rhythmisches Pumpen der pulsierenden Vakuole","Drehung der ganzen Zelle beim Schwimmen"],"answer":0,"explain":"Während die Vakuole kreist, werden Nährstoffe aufgenommen."},{"question":"Warum kann sich die Körpermasse in wenigen Stunden verdoppeln?","options":["Weil es fast ununterbrochen Nahrung aufnimmt","Weil es zusätzlich Photosynthese betreibt","Weil es grosse Mengen Wasser speichert","Weil es bei der Konjugation viel Masse aufnimmt"],"answer":0,"explain":"Die Nahrungsaufnahme läuft fast pausenlos."},{"question":"Was trifft auf die Kerne des Pantoffeltierchens zu?","options":["Ein einziger Kern steuert alle Zellfunktionen","Ein Makronukleus und ein oder mehrere Mikronuklei","Nur mehrere gleichartige Mikronuklei","Zwei gleich grosse Makronuklei mit gleichen Aufgaben"],"answer":1,"explain":"Makronukleus: Körperfunktionen; Mikronuklei: Keimbahn-Erbgut."}],"math":{"formulas":[],"workedExamples":[],"templates":[]}},{"title":"Chlamydomonas – ein autotropher Einzeller","emoji":"🟢","lernziele":["biologie-48"],"sources":[{"source":2,"location":"Merkmale, Vorkommen, Fortpflanzung"},{"source":3,"location":"Merkmale, Lebensweise"}],"overview":["**Chlamydomonas** ist eine einzellige Grünalge mit zwei Geisseln. Die Gattung umfasst fast 600 Arten.","Sie hat einen **Chloroplasten** und nutzt Licht für die Photosynthese. Ein **Augenfleck** zeigt ihr, woher das Licht kommt.","Sie lebt vor allem im Süsswasser, etwa in nährstoffreichen Kleingewässern, aber auch im Meer und in feuchter Erde. Alle Zellen ausser der Zygote sind **haploid**."],"intro":{"hook":"Ein grünes Kügelchen mit zwei Rudern und einem roten Auge, das sich selbst ernährt.","why":"Chlamydomonas ist das Gegenstück zum Pantoffeltierchen: Statt zu fressen, baut sie ihre Nahrung mit Licht selbst auf.","goals":["Du kannst den Bau von Chlamydomonas beschreiben.","Du kannst erklären, wie Augenfleck und Geisseln die Alge zum Licht führen.","Du kannst ungeschlechtliche und geschlechtliche Fortpflanzung unterscheiden."]},"keyPoints":["*C. reinhardtii* ist **3 bis 10 µm** gross und eiförmig; viele Arten sind kugelig.","Vorne sitzen **zwei gleich lange Geisseln** (isokont) und zwei pulsierende Vakuolen.","Ein einziger, oft **becherförmiger Chloroplast** mit einem grossen **Pyrenoid**.","Der **Augenfleck** (Stigma) liegt im vorderen Teil des Chloroplasten; er ist orange durch Carotinoide und enthält Lichtrezeptoren (Channelrhodopsine).","Die **Zellwand** hat sieben Schichten, vor allem aus Glykoproteinen – **keine Cellulose**.","Ernährung: **phototroph** mit Photosynthese; *C. reinhardtii* kann auf Nährmedium auch heterotroph leben.","**Phototaxis**: bei schwachem Licht zur Lichtquelle hin, bei starkem Licht davon weg.","Ungeschlechtlich: mehrere **Längsteilungen innerhalb der Zellwand** → begeisselte Zoosporen. Geschlechtlich (z. B. bei Stickstoffmangel): Gameten verschmelzen zur diploiden **Zygote**, die bei der Keimung sofort die Meiose durchläuft (**Haplont**)."],"examples":[{"concept":"Augenfleck","example":"Wie ein Lichtsensor am Auto: Er misst Richtung und Stärke des Lichts, die Geisseln lenken entsprechend."},{"concept":"Phototaxis","example":"Bei trübem Wetter schwimmt die Alge zum Licht; bei greller Sonne weicht sie aus – wie du, der im Winter in die Sonne, im Hochsommer in den Schatten geht."},{"concept":"Zoosporen","example":"Die Mutterzelle teilt sich mehrmals in ihrer eigenen Wand. Enzyme lösen die Wand auf, die Tochterzellen schwimmen davon – wie Küken, die aus einer Schale schlüpfen."},{"concept":"Zygote als Dauerstadium","example":"Wird der Stickstoff knapp, bilden sich Gameten. Die Zygote mit dicker Wand übersteht schlechte Zeiten wie ein Samenkorn."},{"concept":"Blutschnee","example":"*Chlamydomonas nivalis* lebt im Schnee von Hochgebirge und Polargebieten. Ihre Carotinoide schützen vor UV und färben den Schnee rot."}],"story":{"title":"Grün im Tümpel","setting":"Du bist eine Chlamydomonas-Zelle in einem kleinen, nährstoffreichen Tümpel.","ending":"Du hast Licht gesucht, dich vermehrt und schlechte Zeiten als Zygote überdauert.","scenes":[{"heading":"Zwei Ruder","narration":["Du bist eine einzellige Grünalge, eiförmig und winzig: nur 3 bis 10 Mikrometer (tausendstel Millimeter). Deine Gattung lebt vor allem im Süsswasser, aber auch im Meer und in feuchter Erde.","An deinem Vorderende schlagen zwei gleich lange Geisseln gleichzeitig, wie Arme beim Brustschwimmen. Du drehst dich dabei etwa einmal pro Sekunde um deine Längsachse.","Am Vorderende sitzen auch zwei **pulsierende Vakuolen**. Sie pumpen eindringendes Wasser hinaus, genau wie beim Pantoffeltierchen. Dieses schwimmt aber mit Tausenden Wimpern und frisst über einen Zellmund. Beides hast du nicht."],"challenge":{"prompt":"Womit bewegst du dich fort?","options":["Mit rund 10 000 Wimpern","Mit zwei Geisseln","Mit Scheinfüsschen"],"answer":1,"explain":"Chlamydomonas hat zwei isokonte Geisseln."},"practice":[{"type":"number","prompt":"Ein Pantoffeltierchen ist 200 µm lang, eine Chlamydomonas-Zelle 8 µm. Wievielmal so lang ist das Pantoffeltierchen?","kind":"number","exprs":["200/8"],"vars":[],"explain":"200 : 8 = 25. Beide sind Einzeller, aber sehr verschieden gross."},{"type":"choice","prompt":"Pantoffeltierchen und Chlamydomonas sehen ganz anders aus. Warum haben beide pulsierende Vakuolen?","options":["Beide leben im Süsswasser, und Wasser dringt ein","Beide fressen Bakterien und müssen sie verdauen","Beide betreiben Photosynthese und brauchen Wasser","Beide schwimmen und brauchen einen Antrieb"],"answer":0,"explain":"Im Süsswasser strömt ständig Wasser in die Zelle. Es muss wieder hinausgepumpt werden."}]},{"heading":"Wo ist das Licht?","narration":["Ein oranger Fleck in deinem Chloroplasten misst Richtung und Stärke des Lichts. Es ist bewölkt – das Licht ist schwach.","Der Fleck heisst **Augenfleck**. Er liegt im vorderen Teil des Chloroplasten. Farbstoffe, die **Carotinoide**, machen ihn orange. Dazu gehören Lichtrezeptoren, die Channelrhodopsine.","Die Bewegung nach dem Licht heisst **Phototaxis**. Sie bringt dich dorthin, wo die Photosynthese am besten läuft: weder zu dunkel noch zu grell. Sehr starkes Licht würde dir schaden, darum schwimmst du dann weg."],"challenge":{"prompt":"Wohin schwimmst du?","options":["Zum Licht hin","Vom Licht weg","In die Tiefe zum Schlamm"],"answer":0,"explain":"Bei schwacher Lichtintensität schwimmt die Alge zur Lichtquelle; bei starker weg."},"practice":[{"type":"gap","prompt":"Der Augenfleck ist orange, weil er Farbstoffe aus der Gruppe der ___ enthält.","answers":["Carotinoide","Karotinoide","Carotinoiden","Carotine"],"hint":"Der Name ist mit der Karotte verwandt.","explain":"Dazu kommen Lichtrezeptoren, die Channelrhodopsine."},{"type":"choice","prompt":"Ein Gefäss ist links dunkel, in der Mitte mässig hell und rechts extrem grell. Wo sammeln sich bewegliche Chlamydomonas-Zellen?","options":["In der Mitte","Überall gleich viele","Rechts im grellen Licht","Links im Dunkeln"],"answer":0,"explain":"Phototaxis führt zum Licht hin, bei sehr starkem Licht aber weg. So finden sie das beste Mass."}]},{"heading":"Essen aus Licht","narration":["Im becherförmigen Chloroplasten läuft die Photosynthese. Du musst nichts fressen.","Du hast nur einen einzigen Chloroplasten, dafür einen grossen. In ihm liegt das **Pyrenoid**, ein Eiweisskörper. Dort wird CO₂ gebunden und rundherum Stärke angelegt.","Im Dunkeln stirbst du nicht sofort. Du kannst gelöste organische Stoffe wie Acetat aufnehmen und lebst dann **heterotroph**. Bakterien frisst du aber nie."],"challenge":{"prompt":"Wie nennt man diese Ernährungsweise?","options":["Heterotroph","Phototroph/autotroph","Parasitisch"],"answer":1,"explain":"Chlamydomonas nutzt Licht über den Chloroplasten zur Photosynthese."},"practice":[{"type":"gap","prompt":"Rund um das Pyrenoid legt Chlamydomonas ihren Vorratsstoff ___ an.","answers":["Stärke"],"hint":"Auch Kartoffeln speichern diesen Stoff.","explain":"Am Pyrenoid wird CO₂ gebunden. Der entstandene Zucker wird als Stärke gespeichert."},{"type":"choice","prompt":"Chlamydomonas-Zellen stehen im Dunkeln. Im Wasser gibt es viele lebende Bakterien, aber keine gelösten organischen Stoffe. Was geschieht auf Dauer?","options":["Sie verhungern, denn sie fressen keine Bakterien","Sie sterben sofort in der ersten dunklen Minute","Sie leben weiter, denn sie fressen nun Bakterien","Sie leben weiter, denn sie brauchen nie Nahrung"],"answer":0,"explain":"Im Dunkeln helfen nur gelöste Stoffe wie Acetat. Einen Zellmund für Bakterien haben sie nicht."}]},{"heading":"Eine stabile Hülle","narration":["Deine Zellwand ist aus sieben Schichten aufgebaut. Ein Botaniker erwartet Cellulose – und irrt sich. Die Wand besteht vor allem aus Eiweissen, an denen Zuckerketten hängen.","Das Enzym **Cellulase**, das Cellulose abbaut, richtet hier darum nichts aus.","Eine Verwandte von dir färbt im Gebirge den Schnee rot, die **Schneealge**. Rote Carotinoide überdecken ihr Grün und schützen sie vor dem starken UV-Licht."],"challenge":{"prompt":"Woraus besteht die Zellwand hauptsächlich?","options":["Cellulose","Chitin","Glykoproteine"],"answer":2,"explain":"Die Wand besteht vor allem aus Glykoproteinen, ohne Cellulose."},"practice":[{"type":"gap","prompt":"Rote Carotinoide schützen die Schneealge im Gebirge vor der starken ___.","answers":["UV-Strahlung","UV Strahlung","Sonnenstrahlung","Strahlung","UV","UV-Licht","Ultraviolettstrahlung","Sonne"],"hint":"Dagegen trägst du beim Skifahren Sonnencreme.","explain":"Sie überdecken das Grün der Alge, darum sieht der Schnee rot aus."},{"type":"choice","prompt":"Du gibst das Enzym Cellulase zu einer Chlamydomonas-Zelle und zu einer typischen Pflanzenzelle. Was passiert mit den Zellwänden?","options":["Nur die Wand der Pflanzenzelle wird abgebaut","Keine der beiden Wände wird abgebaut","Nur die Wand von Chlamydomonas wird abgebaut","Beide Wände werden gleich schnell abgebaut"],"answer":0,"explain":"Cellulase baut Cellulose ab. Chlamydomonas hat eine Wand aus Glykoproteinen."}]},{"heading":"Vermehrung","narration":["Es geht dir gut. Du teilst dich mehrmals längs – aber innerhalb deiner alten Zellwand. Enzyme lösen die Wand auf und begeisselte Tochterzellen schwärmen aus. Weil sie wie Tierchen schwimmen, steckt in ihrem Namen das griechische «zoon», Tier.","So vermehrst du dich normalerweise, ganz ohne Partner. Geteilt wird längs, nicht quer."],"challenge":{"prompt":"Wie heissen diese Tochterzellen?","options":["Zoosporen","Gameten","Zygoten"],"answer":0,"explain":"Bei der ungeschlechtlichen Vermehrung entstehen begeisselte Zoosporen."},"practice":[{"type":"number","prompt":"Eine Chlamydomonas-Zelle teilt sich innerhalb ihrer Zellwand dreimal nacheinander, jede Tochterzelle teilt sich mit. Wie viele Zoosporen schwärmen aus?","kind":"number","exprs":["2^3"],"vars":[],"explain":"$2^3 = 8$. Danach lösen Enzyme die alte Wand auf."},{"type":"choice","prompt":"Wie unterscheidet sich die ungeschlechtliche Vermehrung von Chlamydomonas und Pantoffeltierchen?","options":["Chlamydomonas bildet eine Zygote, das Pantoffeltierchen Zoosporen","Chlamydomonas braucht einen Partner, das Pantoffeltierchen nicht","Chlamydomonas teilt sich quer, das Pantoffeltierchen längs","Chlamydomonas teilt sich längs, das Pantoffeltierchen quer"],"answer":3,"explain":"Chlamydomonas teilt sich zudem in der alten Zellwand. Einen Partner braucht dafür keiner von beiden."}]},{"heading":"Stickstoff wird knapp","narration":["Die Nährstoffe gehen zur Neige. Du bildest Gameten. Zwei Gameten verschmelzen: erst das Plasma, dann die Kerne. Eine dickwandige Zygote entsteht.","Auslöser war der Mangel an Stickstoff. Das Verschmelzen des Plasmas heisst **Plasmogamie**, das der Kerne **Karyogamie**. Die **Zygote** ist die Zelle, die daraus entsteht. Mit ihrer dicken Wand ist sie ein Dauerstadium: Sie überdauert Trockenheit und Kälte."],"challenge":{"prompt":"Unter dem Mikroskop siehst du eine Zelle mit zwei getrennten Kernen. Was ist gerade geschehen?","options":["Die Karyogamie, aber noch keine Plasmogamie","Die Plasmogamie, aber noch keine Karyogamie","Beides, die Zygote ist schon fertig"],"answer":1,"explain":"Zuerst verschmilzt das Plasma, danach verschmelzen die Kerne. Zwei Kerne in einer Zelle heissen: Die Karyogamie steht noch aus."},"practice":[]},{"heading":"Plus trifft minus","narration":["Verschmelzen können nur Gameten verschiedener **Paarungstypen**, plus und minus. Im Labor mischt man darum beide Typen und lässt den Stickstoff weg."],"challenge":{"prompt":"Plus- und Minus-Zellen schwimmen zusammen in einer Lösung mit viel Stickstoff. Warum entstehen keine Zygoten?","options":["Ohne Stickstoffmangel bilden sie keine Gameten","Plus und minus stossen einander ab","Zygoten entstehen nur aus gleichen Typen"],"answer":0,"explain":"Zwei Dinge sind nötig: verschiedene Paarungstypen und Stickstoffmangel. Hier fehlt der Mangel als Auslöser."},"practice":[{"type":"choice","prompt":"Im Labor lässt du bei Chlamydomonas-Zellen vom Typ «plus» den Stickstoff weg. Es entstehen keine Zygoten. Was fehlt?","options":["Zusätzlicher Stickstoff im Wasser","Sehr helles Licht von oben","Zellen vom Paarungstyp «minus»","Zellen mit zwei Chromosomensätzen"],"answer":2,"explain":"Der Auslöser Stickstoffmangel ist da. Verschmelzen können aber nur Gameten verschiedener Paarungstypen."}]},{"heading":"Nur die Zygote ist diploid","narration":["Die Zygote hat zwei Chromosomensätze, sie ist **diploid**. Alle anderen Zellen haben nur einen, sie sind **haploid**. Ein Lebewesen, bei dem allein die Zygote diploid ist, heisst **Haplont**. Beim Menschen ist es umgekehrt: Dort sind nur die Keimzellen haploid."],"challenge":{"prompt":"Was passiert, wenn die Zygote keimt?","options":["Mitose, es entstehen diploide Zellen","Sofort Meiose, es entstehen haploide Zellen","Sie bildet Trichocysten"],"answer":1,"explain":"Chlamydomonas ist ein Haplont: Nur die Zygote ist diploid."},"practice":[{"type":"number","prompt":"Eine haploide Chlamydomonas-Zelle hat 17 Chromosomen. Wie viele hat die Zygote?","kind":"number","exprs":["2*17"],"vars":[],"explain":"Zwei haploide Gameten verschmelzen: 17 + 17 = 34. Die Zygote ist als einzige Zelle diploid."}]}]},"terms":[{"term":"Autotroph (phototroph)","definition":"Gewinnt seine Nahrung mit Hilfe von Licht durch Photosynthese, statt Nahrung zu fressen."},{"term":"Isokonte Geisseln","definition":"Zwei gleich lange Geisseln, wie bei Chlamydomonas am Vorderende."},{"term":"Chloroplast","definition":"Organell der Photosynthese; bei Chlamydomonas einer pro Zelle, bei C. reinhardtii becherförmig."},{"term":"Pyrenoid","definition":"Struktur im Chloroplasten von Chlamydomonas; bei C. reinhardtii gross."},{"term":"Augenfleck (Stigma)","definition":"Oranger, carotinoidhaltiger Fleck im vorderen Chloroplasten; nimmt mit Lichtrezeptoren Richtung und Stärke des Lichts wahr."},{"term":"Phototaxis","definition":"Durch Licht gesteuerte Bewegung: hin bei schwachem, weg bei starkem Licht."},{"term":"Zoospore","definition":"Begeisselte Tochterzelle aus der ungeschlechtlichen Vermehrung."},{"term":"Zygote","definition":"Einziges diploides Stadium; dickwandiges Dauerstadium, keimt mit Meiose."},{"term":"Haplont","definition":"Organismus, bei dem alle Zellen ausser der Zygote haploid sind."}],"facts":[{"statement":"Chlamydomonas hat zwei gleich lange Geisseln.","isTrue":true,"explain":"Sie sind isokont und sitzen am Vorderende."},{"statement":"Die Zellwand von Chlamydomonas besteht aus Cellulose.","isTrue":false,"explain":"Sie besteht vor allem aus Glykoproteinen, ohne Cellulose."},{"statement":"Der Augenfleck liegt im vorderen Teil des Chloroplasten.","isTrue":true,"explain":"Er ist orange gefärbt durch Carotinoide."},{"statement":"Bei sehr starkem Licht schwimmt Chlamydomonas immer weiter zum Licht.","isTrue":false,"explain":"Bei hoher Intensität schwimmt sie vom Licht weg."},{"statement":"Bei Chlamydomonas ist nur die Zygote diploid.","isTrue":true,"explain":"Sie ist ein Haplont."},{"statement":"Eine Chlamydomonas-Zelle hat viele kleine Chloroplasten.","isTrue":false,"explain":"Sie hat einen einzigen Chloroplasten."},{"statement":"Stickstoffmangel kann die geschlechtliche Fortpflanzung auslösen.","isTrue":true,"explain":"Ungünstige Bedingungen, besonders Stickstoffmangel."},{"statement":"Bei der ungeschlechtlichen Vermehrung teilt sich die Zelle einfach quer in zwei.","isTrue":false,"explain":"Sie teilt sich mehrmals längs innerhalb der Zellwand; es entstehen Zoosporen."},{"statement":"Chlamydomonas besitzt pulsierende Vakuolen.","isTrue":true,"explain":"Zwei pulsierende Vakuolen liegen am Vorderende."},{"statement":"Chlamydomonas reinhardtii ist etwa 50 bis 300 µm gross.","isTrue":false,"explain":"Sie misst 3 bis 10 µm."}],"quiz":[{"question":"Wie ernährt sich Chlamydomonas normalerweise?","options":["Sie frisst Bakterien","Durch Photosynthese im Chloroplasten","Als Parasit","Durch Aufnahme von Zellresten"],"answer":1,"explain":"Sie lebt phototroph."},{"question":"Welche Struktur nimmt die Lichtrichtung wahr?","options":["Pyrenoid","Pulsierende Vakuole","Augenfleck","Zellkern"],"answer":2,"explain":"Der Augenfleck mit Channelrhodopsinen."},{"question":"Welche Form hat der Chloroplast von C. reinhardtii?","options":["Spiralband","Becherförmig","Sternförmig","Viele Scheibchen"],"answer":1,"explain":"Ein becherförmiger Chloroplast mit grossem Pyrenoid."},{"question":"Was löst die Zellwand bei der Freisetzung der Zoosporen auf?","options":["Licht","Enzyme","Die pulsierenden Vakuolen","Die Geisseln"],"answer":1,"explain":"Enzyme lösen die Mutterzellwand auf."},{"question":"Welcher Fortpflanzungstyp ist der Normalfall?","options":["Geschlechtlich mit Gameten und Zygote","Ungeschlechtlich mit Zoosporen","Konjugation zweier Zellen","Knospung an der Zellwand"],"answer":1,"explain":"Die ungeschlechtliche Vermehrung ist der Normalfall."},{"question":"In welcher Reihenfolge verschmelzen zwei Gameten?","options":["Erst Kerne (Karyogamie), dann Plasma (Plasmogamie)","Erst Plasma (Plasmogamie), dann Kerne (Karyogamie)","Nur die Kerne verschmelzen, das Plasma bleibt getrennt","Plasma und Kerne verschmelzen genau gleichzeitig"],"answer":1,"explain":"Plasmogamie, danach Karyogamie → diploide Zygote."},{"question":"Wo lebt Chlamydomonas vor allem?","options":["Im Darm von Tieren","Im Süsswasser","Nur im Meer","Nur in heissen Quellen"],"answer":1,"explain":"Vor allem Süsswasser, aber auch Meer und feuchte Erde."}],"cloze":[{"sentence":"Chlamydomonas besitzt zwei gleich lange ___ am Vorderende.","answer":"Geisseln","hint":"Fortbewegungsorganellen"},{"sentence":"Der orange ___ nimmt Richtung und Stärke des Lichts wahr.","answer":"Augenfleck","hint":"Auch Stigma genannt"},{"sentence":"Im becherförmigen Chloroplasten liegt ein grosses ___.","answer":"Pyrenoid","hint":"P…"},{"sentence":"Die lichtgesteuerte Bewegung heisst ___.","answer":"Phototaxis","hint":"Photo…"},{"sentence":"Bei der ungeschlechtlichen Vermehrung entstehen begeisselte ___.","answer":"Zoosporen","hint":"Z…"},{"sentence":"Weil nur die Zygote diploid ist, ist Chlamydomonas ein ___.","answer":"Haplont","hint":"Von haploid"}],"sequences":[{"prompt":"Ordne die geschlechtliche Fortpflanzung von Chlamydomonas.","items":["Stickstoffmangel löst Gametenbildung aus","Plasmogamie: Das Zellplasma zweier Gameten verschmilzt","Karyogamie: Diploide, dickwandige Zygote entsteht","Bei der Keimung Meiose: haploide Nachkommen"]}],"exam":[{"question":"Welches Merkmalspaar unterscheidet Chlamydomonas vom Pantoffeltierchen?","options":["Chloroplast und zwei Geisseln statt Zellmund und vielen Wimpern","Viele Wimpern und Zellmund statt zwei Geisseln und Chloroplast","Zwei gleiche Zellkerne statt eines Makro- und eines Mikronukleus","Konjugation und Pellicula statt Zoosporen und Zellwand"],"answer":0,"explain":"Chlamydomonas ernährt sich über den Chloroplasten und schwimmt mit zwei Geisseln; das Pantoffeltierchen frisst über den Zellmund und hat viele Wimpern."},{"question":"Welchen Vorteil bringt die Phototaxis?","options":["Optimale Lichtbedingungen für die Photosynthese","Flucht vor Fressfeinden ins dunkle Tiefenwasser","Schnellere Zellteilung durch Aufsuchen der Dunkelheit","Auffinden von Geschlechtspartnern über Lichtsignale"],"answer":0,"explain":"Die lichtgesteuerte Bewegung optimiert die Photosynthese und damit die Ernährung."},{"question":"Was gilt NICHT für Chlamydomonas?","options":["Zellwand aus Glykoproteinen","Einziger Chloroplast","Zellwand aus Cellulose","Zwei pulsierende Vakuolen"],"answer":2,"explain":"Die Zellwand enthält keine Cellulose."},{"question":"Warum ist Chlamydomonas ein Haplont?","options":["Weil alle Zellen ausser den Gameten diploid sind","Weil nur die Zygote diploid ist und sofort die Meiose durchläuft","Weil sie sich ausschliesslich ungeschlechtlich vermehrt","Weil die Meiose wie beim Menschen erst bei der Gametenbildung stattfindet"],"answer":1,"explain":"Die Zygote ist das einzige diploide Stadium."},{"question":"Welche Funktion hat die dickwandige Zygote?","options":["Schnelle Fortbewegung zu neuen Standorten","Überdauern ungünstiger Bedingungen","Verstärkte Photosynthese im Winter","Ungeschlechtliche Vermehrung durch Knospung"],"answer":1,"explain":"Sie ist ein Ruhe- bzw. Dauerstadium."},{"question":"Wie entstehen Zoosporen?","options":["Durch mehrfache Querteilung ausserhalb der alten Zellwand","Durch mehrfache Längsteilung innerhalb der Zellwand","Durch Verschmelzung zweier Gameten zur Zygote","Durch Knospung an der Oberfläche der Zellwand"],"answer":1,"explain":"Danach lösen Enzyme die Wand auf."},{"question":"Was ist richtig zum Augenfleck?","options":["Er liegt im Zellkern und steuert die Geisseln","Er ist orange durch Carotinoide und enthält Lichtrezeptoren","Er ist grün durch Chlorophyll und betreibt die Photosynthese","Er ist eine Vakuole, die überschüssiges Wasser hinauspumpt"],"answer":1,"explain":"Er liegt im vorderen Chloroplasten und enthält Channelrhodopsine."},{"question":"Welcher Auslöser führt zur geschlechtlichen Fortpflanzung?","options":["Viel Licht","Stickstoffmangel","Hohe Temperatur allein","Kontakt mit Bakterien"],"answer":1,"explain":"Nährstoffmangel, vor allem Stickstoffmangel."},{"question":"Wie bewegt sich C. reinhardtii beim Schwimmen?","options":["Sie rotiert etwa einmal pro Sekunde um die Längsachse","Sie kriecht mit Scheinfüsschen über den Boden","Sie gleitet in gerader Bahn ohne jede Drehung","Sie bewegt sich ruckartig mit Trichocysten nach vorne fort"],"answer":0,"explain":"Die zwei Geisseln schlagen gleichzeitig wie beim Brustschwimmen; die Zelle rotiert mit etwa 1 Hertz."}],"math":{"formulas":[],"workedExamples":[],"templates":[]}}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Zwei Einzeller im Porträt",
+  "emoji": "🔬",
+  "summary": "Das Pantoffeltierchen frisst, die Alge Chlamydomonas lebt vom Licht. Beide sind Protisten und bestehen aus einer Zelle.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Pantoffeltierchen",
+    "url": "https://de.wikipedia.org/wiki/Pantoffeltierchen"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Chlamydomonas",
+    "url": "https://de.wikipedia.org/wiki/Chlamydomonas"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Protisten",
+    "url": "https://de.wikipedia.org/wiki/Protisten"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Zwei Einzeller im Porträt",
+   "blocks": [
+    {
+     "title": "Das Pantoffeltierchen: heterotroph",
+     "lernziele": [
+      "biologie-48"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Pantoffeltierchen, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Protisten, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Das **Pantoffeltierchen** (Paramecium) lebt in Tümpeln und Teichen. Es ist rund 0,1 bis 0,3 Millimeter lang, man erkennt es gerade noch als Punkt.",
+      "Es ist **heterotroph**: Es frisst vor allem Bakterien. Alle Aufgaben, für die du Organe hast, erledigen hier Teile einer einzigen Zelle.",
+      "Die Oberfläche trägt rund 10 000 feine **Wimpern**. Sie schlagen im Takt, treiben die Zelle voran und strudeln Nahrung zum Zellmund."
+     ],
+     "intro": {
+      "hook": "Ein Pantoffeltierchen hat Mund, Pumpen und Ruder, aber keine einzige Zelle zu viel: Es besteht aus nur einer.",
+      "why": "",
+      "goals": [
+       "Du beschreibst Bau und Lebensweise des Pantoffeltierchens."
+      ]
+     },
+     "keyPoints": [
+      "Wimpern: bewegen. Zellmund und Nahrungsvakuole: fressen und verdauen. Pulsierende Vakuole: Wasser hinauspumpen.",
+      "Eine einzige Zelle erfüllt alle Aufgaben des Lebens."
+     ],
+     "examples": [
+      {
+       "concept": "Vergleich mit dir",
+       "example": "Zellmund = Mund, Nahrungsvakuole = Magen und Darm, Zellafter = After. Nur sind es hier keine Organe, sondern Teile der Zelle."
+      }
+     ],
+     "story": {
+      "title": "Das Pantoffeltierchen: heterotroph",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Schwimmen und ausweichen",
+        "narration": [
+         "Die Wimpern schlagen schräg. Darum dreht sich die Zelle und schwimmt auf einer **Schraubenbahn**. Sie schafft 1 bis 2 Millimeter pro Sekunde, also ein Vielfaches ihrer Körperlänge.",
+         "Stösst sie an ein Hindernis, schlägt sie kurz **rückwärts** und versucht es in einer anderen Richtung."
+        ],
+        "challenge": {
+         "prompt": "Womit bewegt sich das Pantoffeltierchen?",
+         "options": [
+          "Mit vielen kurzen Wimpern",
+          "Mit einer langen Geissel",
+          "Mit kleinen Beinen"
+         ],
+         "answer": 0,
+         "explain": "Die Wimpern schlagen in Wellen über die ganze Zelle."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Ein Pantoffeltierchen ist 0,2 mm lang und schwimmt 2 mm pro Sekunde. Wie viele Körperlängen schafft es pro Sekunde?",
+          "kind": "number",
+          "exprs": [
+           "10"
+          ],
+          "vars": [],
+          "explain": "$2/0{,}2=10$."
+         }
+        ]
+       },
+       {
+        "heading": "Fressen und verdauen",
+        "narration": [
+         "Wimpern strudeln Bakterien zum **Zellmund**. Dort schliesst die Zelle sie in eine Nahrungsvakuole ein. Diese wandert durch die Zelle, Enzyme verdauen den Inhalt.",
+         "Die Nährstoffe gelangen ins Zellplasma. Unverdauliche Reste verlassen die Zelle am **Zellafter**."
+        ],
+        "challenge": {
+         "prompt": "Was geschieht in der Nahrungsvakuole?",
+         "options": [
+          "Licht wird eingefangen",
+          "Bakterien werden verdaut",
+          "Wasser wird hinausgepumpt"
+         ],
+         "answer": 1,
+         "explain": "Das Hinauspumpen übernimmt die pulsierende Vakuole."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Wo verlassen unverdauliche Reste die Zelle?",
+          "options": [
+           "Am Zellmund",
+           "Am Zellafter",
+           "Am Kleinkern"
+          ],
+          "answer": 1,
+          "explain": "Der Zellafter ist eine feste Stelle am Rand der Zelle."
+         }
+        ]
+       },
+       {
+        "heading": "Wasser pumpen und vermehren",
+        "narration": [
+         "Im Süsswasser dringt durch **Osmose** ständig Wasser in die Zelle ein, denn innen sind mehr Stoffe gelöst als aussen. Zwei pulsierende Vakuolen pumpen es hinaus. Sonst würde die Zelle platzen.",
+         "Meist vermehrt sich das Pantoffeltierchen durch **Querteilung**: Aus einer Zelle werden zwei. Manchmal legen sich zwei Zellen aneinander und tauschen Erbgut aus. Das heisst Konjugation. Dabei entstehen keine neuen Zellen, aber neue Kombinationen der Gene."
+        ],
+        "challenge": {
+         "prompt": "Warum braucht das Pantoffeltierchen pulsierende Vakuolen?",
+         "options": [
+          "Durch Osmose dringt ständig Wasser ein",
+          "Durch die Wimpern verliert es viel Wasser",
+          "Durch den Zellafter gelangt Luft hinein"
+         ],
+         "answer": 0,
+         "explain": "Die Zelle enthält mehr gelöste Stoffe als das Süsswasser."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was geschieht bei der Konjugation?",
+          "options": [
+           "Eine Zelle teilt sich in zwei",
+           "Zwei Zellen tauschen Erbgut aus",
+           "Eine Zelle frisst die andere"
+          ],
+          "answer": 1,
+          "explain": "Die Zahl der Zellen bleibt dabei gleich."
+         },
+         {
+          "type": "gap",
+          "prompt": "Die kurzen, beweglichen Härchen des Pantoffeltierchens heissen ___.",
+          "answers": [
+           "Wimpern",
+           "Cilien",
+           "Zilien"
+          ],
+          "hint": "Auch an deinen Augen gibt es welche.",
+          "explain": "Sie dienen dem Schwimmen und dem Herbeistrudeln von Nahrung."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Wimpern",
+       "definition": "kurze, bewegliche Härchen auf der Zelloberfläche"
+      },
+      {
+       "term": "Nahrungsvakuole",
+       "definition": "Bläschen, in dem Nahrung verdaut wird"
+      },
+      {
+       "term": "pulsierende Vakuole",
+       "definition": "Bläschen, das überschüssiges Wasser aus der Zelle pumpt"
+      },
+      {
+       "term": "Grosskern",
+       "definition": "Zellkern, der den Stoffwechsel steuert"
+      },
+      {
+       "term": "Kleinkern",
+       "definition": "Zellkern, der bei der Fortpflanzung Erbgut weitergibt"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Das Pantoffeltierchen ist heterotroph.",
+       "isTrue": true,
+       "explain": "Es lebt von Bakterien und anderen kleinen Lebewesen."
+      },
+      {
+       "statement": "Es besitzt einen Gross- und einen Kleinkern.",
+       "isTrue": true,
+       "explain": "Der eine steuert den Stoffwechsel, der andere dient der Fortpflanzung."
+      },
+      {
+       "statement": "Die pulsierende Vakuole verdaut die Nahrung.",
+       "isTrue": false,
+       "explain": "Sie pumpt Wasser hinaus."
+      },
+      {
+       "statement": "Das Pantoffeltierchen besteht aus vielen Zellen.",
+       "isTrue": false,
+       "explain": "Es ist ein Einzeller."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Zu welchem Reich gehört das Pantoffeltierchen?",
+       "options": [
+        "Tiere",
+        "Protisten",
+        "Prokaryoten"
+       ],
+       "answer": 1,
+       "explain": "Es ist einzellig und hat Zellkerne."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Nahrung gelangt am Zell___ ins Innere.",
+       "answer": "mund",
+       "hint": "Gleich wie beim Menschen."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne den Weg der Nahrung",
+       "items": [
+        "Wimpern strudeln Bakterien herbei",
+        "Der Zellmund nimmt sie auf",
+        "Eine Nahrungsvakuole verdaut sie",
+        "Reste verlassen die Zelle am Zellafter"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Man setzt ein Pantoffeltierchen in reines Wasser ohne gelöste Stoffe. Was tun seine pulsierenden Vakuolen?",
+       "options": [
+        "Sie pumpen schneller",
+        "Sie pumpen langsamer",
+        "Sie hören ganz auf"
+       ],
+       "answer": 0,
+       "explain": "Je weniger aussen gelöst ist, desto mehr Wasser dringt ein."
+      },
+      {
+       "question": "Welche Zuordnung stimmt?",
+       "options": [
+        "Wimpern: speichern das Erbgut",
+        "Kleinkern: pumpt Wasser hinaus",
+        "Zellafter: gibt Unverdauliches ab"
+       ],
+       "answer": 2,
+       "explain": "Wimpern bewegen, der Kleinkern enthält Erbgut für die Fortpflanzung."
+      },
+      {
+       "question": "Wie vermehrt sich das Pantoffeltierchen meistens?",
+       "options": [
+        "Geschlechtlich durch Eier und Spermien",
+        "Ungeschlechtlich durch Sporen im Wind",
+        "Ungeschlechtlich durch Querteilung"
+       ],
+       "answer": 2,
+       "explain": "Aus einer Zelle entstehen zwei."
+      },
+      {
+       "question": "Was zeigt, dass das Pantoffeltierchen heterotroph ist?",
+       "options": [
+        "Es schwimmt auf einer Schraubenbahn",
+        "Es nimmt Bakterien als Nahrung auf",
+        "Es lebt im Süsswasser von Teichen"
+       ],
+       "answer": 1,
+       "explain": "Heterotrophe leben von anderen Lebewesen."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Chlamydomonas: autotroph",
+     "lernziele": [
+      "biologie-48"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Wikipedia – Chlamydomonas, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Protisten, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Chlamydomonas** ist eine Gattung einzelliger Grünalgen. Sie lebt vor allem im Süsswasser und in feuchter Erde.",
+      "Sie ist **autotroph**: Ein einziger, grosser Chloroplast fängt Licht ein und stellt Zucker her. Bei gut untersuchten Arten sieht er aus wie ein Becher.",
+      "Vorne schlagen zwei gleich lange **Geisseln**. Ein roter Augenfleck hilft ihr, das Licht zu finden."
+     ],
+     "intro": {
+      "hook": "Im Hochgebirge färbt eine verwandte Alge den Schnee rot. Man nennt ihn Blutschnee.",
+      "why": "",
+      "goals": [
+       "Du beschreibst Bau und Lebensweise einer einzelligen Alge und vergleichst sie mit dem Pantoffeltierchen."
+      ]
+     },
+     "keyPoints": [
+      "Chloroplast: Zucker herstellen. Geisseln: schwimmen. Augenfleck: Licht finden.",
+      "Schlechte Zeiten übersteht sie als dickwandige Zygote."
+     ],
+     "examples": [
+      {
+       "concept": "Vergleich",
+       "example": "Pantoffeltierchen: Wimpern, Zellmund, frisst. Chlamydomonas: zwei Geisseln, Chloroplast, betreibt Photosynthese. Beide haben einen Zellkern und pulsierende Vakuolen."
+      }
+     ],
+     "story": {
+      "title": "Chlamydomonas: autotroph",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Leben vom Licht",
+        "narration": [
+         "Chlamydomonas schwimmt auf das Licht zu. Ihre Zelle dreht sich dabei. Der **Augenfleck** wird abwechselnd beleuchtet und beschattet, und so merkt sie, woher das Licht kommt.",
+         "Der Chloroplast baut Zucker und speichert ihn als **Stärke**. Auch diese Alge lebt meist im Süsswasser und hat zwei pulsierende Vakuolen. Nach aussen schützt sie eine Zellwand."
+        ],
+        "challenge": {
+         "prompt": "Wozu schwimmt Chlamydomonas zum Licht?",
+         "options": [
+          "Sie braucht es für die Photosynthese",
+          "Sie findet dort mehr Bakterien",
+          "Sie will sich dort aufwärmen"
+         ],
+         "answer": 0,
+         "explain": "Ohne Licht stellt sie keinen Zucker her."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was haben Chlamydomonas und das Pantoffeltierchen gemeinsam?",
+          "options": [
+           "Einen Chloroplasten",
+           "Einen Zellmund",
+           "Pulsierende Vakuolen"
+          ],
+          "answer": 2,
+          "explain": "Beide leben im Süsswasser und müssen Wasser hinauspumpen."
+         }
+        ]
+       },
+       {
+        "heading": "Zwei Arten der Fortpflanzung",
+        "narration": [
+         "Geht es ihr gut, vermehrt sie sich **ungeschlechtlich**: Die Zelle teilt sich innerhalb ihrer Wand mehrmals. Dann löst sich die Wand auf, und zum Beispiel vier Tochterzellen schwimmen davon.",
+         "Wird der Stickstoff knapp, pflanzt sie sich **geschlechtlich** fort. Zwei Gameten verschmelzen zur diploiden Zygote mit dicker Wand. Bei besseren Bedingungen folgt die Meiose, und es schlüpfen wieder haploide Zellen.",
+         "Bei dieser Alge ist also nur die Zygote **diploid** (2n). Alle anderen Zellen sind haploid (n)."
+        ],
+        "challenge": {
+         "prompt": "Wann pflanzt sich Chlamydomonas geschlechtlich fort?",
+         "options": [
+          "Bei besonders guten Bedingungen",
+          "Bei schlechten Bedingungen",
+          "Jeden Tag zur selben Zeit"
+         ],
+         "answer": 1,
+         "explain": "Die dickwandige Zygote übersteht die schlechte Zeit."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Eine Zelle teilt sich in ihrer Wand zweimal hintereinander. Wie viele Tochterzellen entstehen?",
+          "kind": "number",
+          "exprs": [
+           "4"
+          ],
+          "vars": [],
+          "explain": "Aus 1 werden 2, aus 2 werden 4."
+         },
+         {
+          "type": "choice",
+          "prompt": "Welche Zelle von Chlamydomonas ist diploid?",
+          "options": [
+           "Der Gamet",
+           "Die Tochterzelle",
+           "Die Zygote"
+          ],
+          "answer": 2,
+          "explain": "Sie entsteht aus zwei haploiden Gameten."
+         },
+         {
+          "type": "gap",
+          "prompt": "Der rote Fleck, der beim Finden des Lichts hilft, heisst ___.",
+          "answers": [
+           "Augenfleck",
+           "der Augenfleck"
+          ],
+          "hint": "Das Wort enthält ein Sinnesorgan.",
+          "explain": "Sehen wie ein Auge kann er nicht."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Chlamydomonas",
+       "definition": "Gattung einzelliger Grünalgen mit zwei Geisseln"
+      },
+      {
+       "term": "Geissel",
+       "definition": "langer, beweglicher Faden, mit dem eine Zelle schwimmt"
+      },
+      {
+       "term": "Augenfleck",
+       "definition": "roter Fleck am Chloroplasten, der beim Erkennen der Lichtrichtung hilft"
+      },
+      {
+       "term": "Gamet",
+       "definition": "Geschlechtszelle"
+      },
+      {
+       "term": "Zygote",
+       "definition": "Zelle, die aus der Verschmelzung zweier Gameten entsteht"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Chlamydomonas ist eine autotrophe Alge.",
+       "isTrue": true,
+       "explain": "Ihr Chloroplast stellt Zucker her."
+      },
+      {
+       "statement": "Sie schwimmt mit zwei Geisseln.",
+       "isTrue": true,
+       "explain": "Beide sitzen am Vorderende."
+      },
+      {
+       "statement": "Chlamydomonas ist ein Bakterium.",
+       "isTrue": false,
+       "explain": "Sie hat einen Zellkern und gehört zu den Protisten."
+      },
+      {
+       "statement": "Alle Zellen von Chlamydomonas sind diploid.",
+       "isTrue": false,
+       "explain": "Nur die Zygote ist diploid."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Womit schwimmt Chlamydomonas?",
+       "options": [
+        "Mit 10 000 Wimpern",
+        "Mit zwei Geisseln",
+        "Mit ihrem Augenfleck"
+       ],
+       "answer": 1,
+       "explain": "Wimpern hat das Pantoffeltierchen."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Ihre energiereichen Stoffe stellt die Alge selber her, sie ist ___.",
+       "answer": "autotroph",
+       "hint": "Das Gegenteil von heterotroph."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die geschlechtliche Fortpflanzung",
+       "items": [
+        "Gameten bilden sich",
+        "Zwei Gameten verschmelzen",
+        "Die dickwandige Zygote ruht",
+        "Meiose",
+        "Haploide Zellen schlüpfen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Welche Aussage vergleicht die beiden Einzeller richtig?",
+       "options": [
+        "Nur das Pantoffeltierchen hat einen Zellkern",
+        "Beide fressen Bakterien mit dem Zellmund",
+        "Nur Chlamydomonas betreibt Photosynthese"
+       ],
+       "answer": 2,
+       "explain": "Einen Kern haben beide, einen Zellmund nur das Pantoffeltierchen."
+      },
+      {
+       "question": "Man stellt ein Glas mit Chlamydomonas neben ein Fenster. Was beobachtet man nach einer Stunde?",
+       "options": [
+        "Die Algen sammeln sich an der Fensterseite",
+        "Die Algen sammeln sich an der dunklen Seite",
+        "Die Algen verteilen sich überall gleich"
+       ],
+       "answer": 0,
+       "explain": "Sie schwimmen auf das Licht zu."
+      },
+      {
+       "question": "Was ist ein Vorteil der dickwandigen Zygote?",
+       "options": [
+        "Sie teilt sich besonders schnell",
+        "Sie übersteht schlechte Zeiten",
+        "Sie schwimmt besonders weit"
+       ],
+       "answer": 1,
+       "explain": "Ihre Wand schützt sie, bis die Bedingungen besser werden."
+      },
+      {
+       "question": "Was entsteht bei der Meiose der Zygote?",
+       "options": [
+        "Haploide Zellen",
+        "Diploide Zellen",
+        "Neue Zygoten"
+       ],
+       "answer": 0,
+       "explain": "Die Meiose halbiert den Chromosomensatz."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

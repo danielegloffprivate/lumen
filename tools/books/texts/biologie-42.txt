@@ -1,0 +1,99 @@
+# Gifte reichern sich an | 🐟
+SUM Warum ein Gift, das im Wasser kaum messbar ist, am Ende der Nahrungskette gefährlich werden kann.
+SRC Wikipedia – Bioakkumulation | https://de.wikipedia.org/wiki/Bioakkumulation
+SRC Wikipedia – Dichlordiphenyltrichlorethan | https://de.wikipedia.org/wiki/Dichlordiphenyltrichlorethan
+SRC Wikipedia – Minamata-Krankheit | https://de.wikipedia.org/wiki/Minamata-Krankheit
+LIC CC BY-SA 4.0
+
+== Anreicherung in der Nahrungskette
+FROM 1 2 3
+HOOK In den 1960er-Jahren zerbrachen in vielen Nestern von Wanderfalken die Eier. Schuld war ein Insektengift, das nie auf die Falken gesprüht worden war.
+GOAL Du erklärst, warum sich manche Stoffe anreichern, und rechnest mit Anreicherungsfaktoren.
+T Ein Lebewesen nimmt ständig Stoffe auf und scheidet sie wieder aus. Nimmt es mehr von einem Stoff auf, als es abbaut und ausscheidet, sammelt er sich im Körper. Das heisst **Bioakkumulation**.
+T Das trifft vor allem Stoffe, die **schwer abbaubar** und **fettlöslich** sind. Sie lagern sich im Fettgewebe ab und verlassen den Körper kaum mehr.
+T Entlang der Nahrungskette verstärkt sich das: Jeder Räuber frisst viele Beutetiere und übernimmt deren Gift. Die **Spitzenprädatoren** tragen die höchste Konzentration.
+K Viel Nahrung wird verbrannt, das Gift bleibt. Darum steigt seine Konzentration von Stufe zu Stufe.
+K Gefährlich sind Stoffe, die schwer abbaubar sind und kaum ausgeschieden werden.
+E DDT :: Das Insektengift ist fettlöslich und wird nur sehr langsam abgebaut. Bei Greifvögeln führte ein Abbauprodukt davon zu dünnen Eierschalen, die beim Brüten zerbrachen.
+D Bioakkumulation :: Anreicherung eines Stoffs in einem Lebewesen
+D persistent :: schwer abbaubar, bleibt lange in der Umwelt
+D fettlöslich :: löst sich in Fett und lagert sich darum im Fettgewebe ab
+D ppm :: «parts per million», Teile pro Million Teile, zum Beispiel mg pro kg
+D Halbwertszeit :: Zeit, in der die Hälfte eines Stoffs verschwindet
+S Warum etwas im Körper bleibt
+N Wasserlösliche Stoffe spült die Niere mit dem **Urin** hinaus. Fettlösliche bleiben im Fettgewebe liegen. Der Körper muss sie erst umbauen, und das dauert bei manchen Stoffen Jahre.
+N Stell dir eine Badewanne mit fast verstopftem Abfluss vor: Auch ein **dünner Strahl** füllt sie mit der Zeit.
+N Die **Halbwertszeit** sagt, wie lange es dauert, bis noch die Hälfte da ist. Nach zwei Halbwertszeiten ist es ein Viertel.
+Q Welcher Stoff reichert sich am ehesten im Körper an?
++ Fettlöslich und schwer abbaubar
+- Wasserlöslich und schwer abbaubar
+- Fettlöslich und rasch abgebaut
+! Beide Eigenschaften zusammen halten den Stoff im Körper.
+P# Ein Tier hat 80 mg eines Gifts im Körper und nimmt keines mehr auf. Wie viele mg sind es nach drei Halbwertszeiten? :: 10 ! 80, dann 40, dann 20, dann 10.
+S Von Stufe zu Stufe
+N Winzige Krebschen nehmen Gift aus dem Wasser auf. Ein kleiner Fisch frisst viele Krebschen, ein grosser viele kleine Fische, ein **Fischadler** viele grosse. Jeder verbrennt den grössten Teil der Nahrung für Energie. Das Gift bleibt zurück.
+N In einer bekannten Untersuchung enthielten die Krebschen 0,04 ppm **DDT** und die Fischadler 25 ppm. Das ist 625-mal mehr.
+N Fische nehmen solche Stoffe zusätzlich über die **Kiemen** direkt aus dem Wasser auf und geben auch einen Teil dorthin ab. Ein Vogel kann das nicht.
+Q Warum hat der Fischadler mehr Gift im Körper als das Krebschen?
++ Er übernimmt das Gift vieler Beutetiere
+- Er stellt das Gift im eigenen Fett her
+- Er trinkt viel mehr Wasser als sie
+! Das Gift sammelt sich über alle Stufen der Kette.
+P Ein Reiher frisst 4 Fische, in jedem stecken 3 mg eines schwer abbaubaren Gifts. Wie viel Gift nimmt er auf?
++ 12 mg
+- 7 mg
+- 3 mg
+! $4\cdot 3=12$.
+Q# Im Plankton misst man 0,05 ppm eines Gifts, im Greifvogel 20 ppm. Um welchen Faktor ist es angereichert? :: 400 ! $20/0{,}05=400$.
+S Was es für den Menschen heisst
+N In der japanischen Stadt **Minamata** leitete eine Chemiefabrik giftige Quecksilberverbindungen ins Meer. Sie reicherten sich in Algen und Fischen an. Ab den 1950er-Jahren erkrankten viele Menschen, die den Fisch assen, schwer an den Nerven.
+N Auch der Mensch steht oft **oben** in der Nahrungskette. Heute ist DDT in der Landwirtschaft fast überall verboten, in der Schweiz seit 1972.
+Q Warum erkrankten in Minamata vor allem Menschen, die viel Fisch assen?
++ Im Fisch war das Quecksilber angereichert
+- Im Fisch fehlten wichtige Vitamine
+- Der Fisch war schon lange verdorben
+! Das Gift gelangte über die Nahrungskette in den Körper.
+G Anreicherung eines Stoffs in einem Lebewesen heisst ___. :: Bioakkumulation | Akkumulation :: Denk an den «Akku», der Energie ansammelt. ! Sie trifft vor allem schwer abbaubare, fettlösliche Stoffe.
+B Anreicherungsfaktor :: Im Zooplankton stecken 0,04 ppm DDT, im Fischadler 25 ppm. Um welchen Faktor ist das Gift angereichert? :: 625
+B> Konzentration oben durch Konzentration unten :: \frac{25}{0{,}04}
+B> Ausrechnen :: \frac{25}{0{,}04}=625
+W Spitzenprädatoren sind durch Umweltgifte besonders gefährdet. :: In ihnen ist die Konzentration am höchsten.
+W DDT lagert sich im Fettgewebe ab. :: Es ist fettlöslich.
+F Ein Gift, das sich im Wasser stark verdünnt, ist immer harmlos. :: Es kann sich in der Nahrungskette wieder anreichern.
+F Pflanzliches Plankton enthält mehr DDT pro Kilogramm als ein Fischadler. :: Die Konzentration steigt entlang der Kette.
+C Ein Stoff, der nur sehr langsam abgebaut wird, heisst ___. :: persistent :: Das Wort heisst auch «hartnäckig».
+O Ordne nach steigender Konzentration des Gifts :: Wasser :: Krebschen :: kleiner Fisch :: grosser Fisch :: Fischadler
+Z Welche Folge hatte DDT für Greifvögel?
++ Dünne Eierschalen
+- Kürzere Flügel
+- Grössere Gelege
+! Die Eier zerbrachen beim Brüten.
+Z Was geschieht mit wasserlöslichen Stoffen meist?
++ Die Niere scheidet sie aus
+- Sie bleiben im Fettgewebe
+- Sie lagern sich im Knochen ab
+! Sie lösen sich im Urin.
+X Ein Stoff soll sich in der Nahrungskette nicht anreichern. Welche Eigenschaft ist gut?
++ Er wird rasch abgebaut
+- Er löst sich gut in Fett
+- Er bleibt jahrelang stabil
+! Was schnell zerfällt, kann sich nicht sammeln.
+X In welchem Tier erwartest du die höchste Konzentration eines persistenten Gifts?
++ Im Seeadler, der Fische frisst
+- In der Muschel, die Algen filtert
+- Im Karpfen, der Muscheln frisst
+! Er steht am Ende der Nahrungskette.
+X Plankton enthält 0,02 ppm eines Gifts, ein Hecht 5 ppm. Wie gross ist der Anreicherungsfaktor?
++ 250
+- 100
+- 25
+! $5/0{,}02=250$.
+X Warum steigt die Konzentration von Stufe zu Stufe?
++ Die Nahrung wird verbrannt, das Gift bleibt
+- Das Gift vermehrt sich im Körper von selbst
+- Grosse Tiere atmen mehr Gift aus der Luft ein
+! Aus viel Beute wird wenig Körpermasse, aber das Gift ist noch fast ganz da.
+FIG 1.0 intro :: Viel Zufluss, kaum Abfluss: So sammelt sich ein Stoff.
+FIG 1.3 0 :: Halbwertszeit: 100, 50, 25, 12,5 Prozent.
+FIG 2.0 1 :: Vom Krebschen zum Fischadler steigt die Konzentration.
+FIG 2.2 2 :: Minamata liegt an der Küste im Süden Japans.

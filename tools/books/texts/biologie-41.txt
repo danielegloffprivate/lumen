@@ -1,0 +1,177 @@
+# Nahrungsketten und Nahrungsnetze | 🕸️
+SUM Wer frisst wen? Von der Nahrungskette über das Nahrungsnetz bis zu Parasiten, Symbiosen und Destruenten.
+SRC Serlo – Merkmale eines Ökosystems | https://de.serlo.org/biologie/71867/merkmale-eines-oekosystems
+SRC Serlo – Beziehungen zwischen Lebewesen | https://de.serlo.org/biologie/80476/beziehungen-zwischen-lebewesen
+SRC Wikipedia – Nahrungskette | https://de.wikipedia.org/wiki/Nahrungskette
+SRC Wikipedia – Parasitismus | https://de.wikipedia.org/wiki/Parasitismus
+SRC Wikipedia – Symbiose | https://de.wikipedia.org/wiki/Symbiose
+LIC CC BY-SA 4.0
+
+== Von der Kette zum Netz
+FROM 3 1
+HOOK Um 1 kg Sperber aufzubauen, braucht es grob gerechnet eine Tonne Blätter. Dazwischen liegen nur zwei Tiere.
+GOAL Du stellst Nahrungsketten auf, ordnest die Stufen zu und erklärst, warum es oben so wenige Tiere gibt.
+T Eine **Nahrungskette** zeigt, wer wen frisst. Der Pfeil bedeutet «wird gefressen von»: Eichenblatt → Maikäfer → Star → Sperber.
+T Am Anfang steht ein **Produzent**. Dann kommen Konsumenten 1. Ordnung (Pflanzenfresser), 2. Ordnung, 3. Ordnung. Den Schluss bildet ein **Spitzenprädator**, den kein anderes Tier jagt.
+T Fast jedes Tier frisst Verschiedenes und wird von mehreren gefressen. Die Ketten verknüpfen sich darum zu einem **Nahrungsnetz**.
+K Der Pfeil zeigt zum Fresser.
+K Von Stufe zu Stufe bleiben nur rund 10 % der Masse oder Energie übrig.
+E Im See :: Alge → Wasserfloh → Rotauge → Hecht. Die Alge ist Produzent, der Hecht Konsument 3. Ordnung.
+D Nahrungskette :: Reihe von Lebewesen, in der jedes das vorhergehende frisst
+D Nahrungsnetz :: viele miteinander verknüpfte Nahrungsketten
+D Konsument 1. Ordnung :: Tier, das Pflanzen frisst
+D Spitzenprädator :: Räuber am Ende der Kette ohne natürliche Feinde
+D Biomassepyramide :: Darstellung der Masse pro Stufe, unten breit, oben schmal
+S Stufen zählen
+N Zähle die Konsumenten von unten: Wer den Produzenten frisst, ist Konsument **1. Ordnung**. Wer diesen frisst, ist 2. Ordnung.
+N Ein Tier kann auf mehreren Stufen stehen. Das Eichhörnchen ist bei Nüssen Konsument 1. Ordnung, bei einem **Vogelei** Konsument höherer Ordnung.
+Q Gras → Heuschrecke → Frosch → Storch: Was ist der Frosch?
++ Konsument 2. Ordnung
+- Konsument 1. Ordnung
+- Konsument 3. Ordnung
+! Die Heuschrecke ist 1., der Frosch 2., der Storch 3. Ordnung.
+P Was bedeutet der Pfeil in «Hase → Fuchs»?
++ Der Hase wird vom Fuchs gefressen
+- Der Hase läuft vor dem Fuchs davon
+- Der Hase frisst den kleinen Fuchs
+! Der Pfeil zeigt den Weg der Nahrung.
+S Warum oben wenig bleibt
+N Ein Sperber baut nur einen kleinen Teil seiner Nahrung in den eigenen Körper ein. Das meiste geht als **Wärme** verloren oder verlässt ihn mit dem Kot.
+N Als Faustregel bleiben je Stufe **10 %**: Aus 10 Tonnen Pflanzen wird 1 Tonne Pflanzenfresser, daraus 100 kg Fleischfresser. Darum haben Ketten meist höchstens vier bis fünf Glieder.
+Q Warum gibt es viel weniger Sperber als Maikäfer?
++ Auf jeder Stufe geht viel Energie verloren
+- Sperber werden von Maikäfern gefressen
+- Sperber brauchen gar keine Nahrung
+! Für die oberste Stufe bleibt wenig übrig.
+P# Aus 5000 kg Gras werden nach der 10-Prozent-Regel wie viele kg Pflanzenfresser? :: 500 ! $5000\cdot 0{,}1=500$.
+Q# Auf 20 000 kg Algen folgen Wasserflöhe, dann kleine Fische. Wie viele kg kleine Fische sind es nach der 10-Prozent-Regel? :: 200 ! Zweimal mal $0{,}1$: 20 000, dann 2000, dann 200.
+S Im Netz
+N Stirbt in einer Kette eine Art aus, verhungern die folgenden. In einem **Netz** weichen viele Arten auf andere Nahrung aus. Artenreiche Netze sind darum oft stabiler.
+Q Warum zeigt ein Nahrungsnetz die Natur besser als eine Kette?
++ Die meisten Tiere haben mehrere Nahrungsquellen
+- Die meisten Tiere leben im Wasser
+- Die meisten Tiere fressen nur eine Art
+! Eine Kette zeigt nur einen einzigen Weg.
+G Verknüpfte Nahrungsketten bilden ein ___. :: Nahrungsnetz | Nahrungsnetzwerk :: Denk an Maschen und Knoten. ! Fast jede Art gehört zu mehreren Ketten.
+B Biomasse pro Stufe :: Auf einer Wiese wachsen 3000 kg Gras. Wie viele kg Pflanzenfresser und wie viele kg Fleischfresser ergibt das nach der 10-Prozent-Regel? :: 300 kg und 30 kg
+B> Erste Stufe: davon 10 % :: 3000\cdot 0{,}1=300
+B> Zweite Stufe: wieder 10 % :: 300\cdot 0{,}1=30
+W Am Anfang der Nahrungskette steht ein Produzent. :: Er stellt energiereiche Stoffe selber her.
+W Ein Tier kann auf mehreren Stufen stehen. :: Allesfresser fressen Pflanzen und Tiere.
+F Der Spitzenprädator hat die grösste Biomasse. :: Oben in der Pyramide ist die Masse am kleinsten.
+F Von jeder Stufe gelangen etwa 90 % zur nächsten. :: Es sind nur rund 10 %.
+C Ein Tier, das nur Pflanzen frisst, ist ein Konsument 1. ___. :: Ordnung :: Das Wort nennt die Stufe, es hat auch mit Aufräumen zu tun.
+O Ordne die Nahrungskette im See :: Alge :: Wasserfloh :: Rotauge :: Hecht
+Z Wo geht die meiste Energie der Nahrung hin?
++ Sie wird zu Wärme oder geht mit dem Kot weg
+- Sie wird vollständig im Körper gespeichert
+- Sie fliesst zu den Pflanzen zurück
+! Nur rund ein Zehntel wird Körpermasse.
+X Eichenblatt → Raupe → Meise → Sperber: Was ist die Raupe?
++ Konsument 1. Ordnung
+- Produzent
+- Konsument 2. Ordnung
+! Sie frisst den Produzenten.
+X Warum haben Nahrungsketten selten mehr als fünf Glieder?
++ Es bleibt zu wenig Energie übrig
+- Es gibt zu wenige Pflanzenarten
+- Es gibt keine grossen Tiere mehr
+! Nach vier Stufen mit je 10 % ist fast nichts mehr da.
+X Wie viel bleibt von 1000 kg Pflanzen nach zwei Stufen, wenn je 10 % weitergehen?
++ 10 kg
+- 100 kg
+- 1 kg
+! $1000\cdot 0{,}1\cdot 0{,}1=10$.
+X In welcher Kette stimmt die Richtung der Pfeile?
++ Klee → Hase → Fuchs
+- Fuchs → Hase → Klee
+- Hase → Klee → Fuchs
+! Der Klee wird vom Hasen gefressen, der Hase vom Fuchs.
+FIG 1.1 0 :: Eichenblatt, Maikäfer, Star, Sperber: eine Nahrungskette.
+FIG 1.2 2 :: Das Eichhörnchen im Nahrungsnetz.
+FIG 1.5 1 :: Nur ein kleiner Teil der Nahrung wird Körpermasse.
+FIG 1.4 intro :: Die Biomassepyramide: 10 Tonnen, 1 Tonne, und oben?
+
+== Parasiten, Symbiosen, Destruenten
+FROM 4 5 2 3
+HOOK Eine Flechte am Baumstamm sieht aus wie eine Pflanze. Sie besteht aber aus zwei Lebewesen: einem Pilz und einer Alge.
+GOAL Du unterscheidest Parasitismus und Symbiose und erklärst, wie Destruenten die Nahrungskette schliessen.
+T Nicht jede Beziehung ist ein Jagen. Ein **Parasit** lebt auf Kosten eines anderen Lebewesens, des Wirts. Er schadet ihm, tötet ihn aber meist nicht.
+T In einer **Symbiose** leben zwei Arten zusammen, und beide haben einen Vorteil.
+T **Destruenten** sind Pilze und Bakterien. Sie bauen die toten Reste aller Stufen ab. So stehen die Mineralstoffe den Produzenten wieder zur Verfügung.
+K Räuber: tötet rasch. Parasit: lebt vom Wirt und schadet ihm. Symbiose: beide gewinnen.
+K Destruenten verbinden das Ende jeder Kette mit dem Anfang.
+E Flechte :: Die Alge liefert dem Pilz Zucker aus der Photosynthese. Der Pilz hält Wasser und Nährsalze fest und schützt die Alge.
+D Parasit :: Lebewesen, das auf Kosten eines Wirts lebt und ihm schadet
+D Wirt :: Lebewesen, auf oder in dem ein Parasit lebt
+D Ektoparasit :: Parasit, der aussen am Wirt lebt, zum Beispiel Zecke oder Laus
+D Endoparasit :: Parasit, der im Wirt lebt, zum Beispiel Bandwurm
+D Symbiose :: Zusammenleben zweier Arten, das beiden nützt
+S Parasitismus
+N Die **Zecke** saugt aussen am Hund Blut. Der **Bandwurm** lebt in seinem Darm. Er hat Haken und Saugnäpfe, aber keinen eigenen Darm: Er nimmt den verdauten Brei durch die Haut auf.
+N Parasiten haben oft sehr viele Eier, weil die meisten nie einen Wirt finden. Auch Pflanzen können Parasiten sein: Die Mistel zapft das **Wasser** ihres Baums an.
+Q Warum ist es für einen Parasiten meist ungünstig, wenn sein Wirt schnell stirbt?
++ Er verliert seine Nahrung und Wohnung
+- Er muss dann selber Photosynthese treiben
+- Er wird vom toten Wirt gefressen
+! Ein lebender Wirt ernährt ihn lange.
+P Was ist eine Laus auf der Kopfhaut?
++ Ein Ektoparasit
+- Ein Endoparasit
+- Ein Symbiont
+! Sie lebt aussen und schadet dem Wirt.
+S Symbiose
+N **Bienen** holen Nektar und tragen dabei Pollen von Blüte zu Blüte. Ameisen beschützen Blattläuse und bekommen dafür deren süssen Saft. In Kühen helfen Bakterien, Gras zu verdauen.
+Q Woran erkennst du eine Symbiose?
++ Beide Arten haben einen Nutzen
+- Eine Art wird langsam geschädigt
+- Beide Arten fressen dasselbe
+! Nützt es nur einer Art und schadet der anderen, ist es Parasitismus.
+P Was gibt die Alge in der Flechte dem Pilz?
++ Zucker
+- Wasser
+- Nährsalze
+! Nur die Alge betreibt Photosynthese. Wasser und Nährsalze liefert der Pilz.
+S Destruenten
+N **Regenwürmer** und Asseln zerkleinern totes Laub. Pilze und Bakterien bauen es dann vollständig ab. Dieser letzte Schritt heisst Mineralisierung.
+N Im Wald wird nur ein kleiner Teil der Blätter lebend gefressen. Das meiste fällt als **Laub** und totes Holz zu den Destruenten.
+Q Was entsteht, wenn Pilze und Bakterien ein Blatt vollständig abbauen?
++ Mineralstoffe, Wasser, Kohlenstoffdioxid
+- Traubenzucker, Stärke, Sauerstoff
+- Neue Blätter und Samen
+! Diese einfachen Stoffe nehmen die Pflanzen wieder auf.
+G Das Lebewesen, von dem ein Parasit lebt, heisst ___. :: Wirt | der Wirt :: So heisst auch jemand, der ein Restaurant führt. ! Der Hund ist zum Beispiel der Wirt der Zecke.
+W Ein Bandwurm ist ein Endoparasit. :: Er lebt im Darm des Wirts.
+W Bienen und Blütenpflanzen leben in Symbiose. :: Nahrung gegen Bestäubung: Beide gewinnen.
+F Ein Parasit tötet seinen Wirt immer sofort. :: Meist schadet er ihm nur, denn er lebt von ihm.
+F Destruenten stellen Zucker aus Licht her. :: Das tun Produzenten. Destruenten bauen ab.
+C Nützt das Zusammenleben beiden Arten, heisst es ___. :: Symbiose :: Die Flechte ist ein Beispiel.
+Z Welche Beziehung haben Zecke und Hund?
++ Parasitismus
+- Symbiose
+- Konkurrenz
+! Die Zecke gewinnt Blut, der Hund hat den Schaden.
+X Die Mistel wächst auf einer Birke und entzieht ihr Wasser. Was ist die Mistel?
++ Ein Parasit
+- Ein Destruent
+- Ein Räuber
+! Sie lebt auf Kosten des lebenden Baums.
+X Welches Paar lebt in Symbiose?
++ Ameise und Blattlaus
+- Bandwurm und Hund
+- Fuchs und Hase
+! Schutz gegen süssen Saft: Beide haben einen Vorteil.
+X Worin unterscheiden sich Parasit und Räuber?
++ Der Parasit tötet sein Opfer meist nicht
+- Der Parasit nützt seinem Opfer immer
+- Der Parasit frisst nur tote Tiere
+! Er lebt längere Zeit vom lebenden Wirt.
+X An welcher Stelle im Nahrungsnetz stehen die Destruenten?
++ Sie verwerten die toten Reste aller Stufen
+- Sie jagen die Tiere an der Spitze
+- Sie stehen als Produzenten ganz unten
+! Jedes Lebewesen hinterlässt Abfälle oder stirbt einmal.
+FIG 2.0 intro :: Zwei Arten des Zusammenlebens: Zecke am Fuchs, Pilz und Alge in der Flechte.
+FIG 2.1 0 :: Parasiten am und im Hund: Zecke und Bandwurm.
+FIG 2.3 1 :: Schnitt durch eine Flechte.
+FIG 1.3 2 :: Erst zerkleinern, dann abbauen: Aus dem Blatt werden Mineralstoffe.

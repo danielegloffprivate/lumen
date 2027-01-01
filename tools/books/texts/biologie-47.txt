@@ -1,0 +1,169 @@
+# Bakterien: Helfer und Feinde | 🦠
+SUM Bakterien bauen Totes ab, leben mit Pflanzen und Tieren in Symbiose und lösen manche Krankheiten aus.
+SRC Serlo – Vermehrung von Bakterien | https://de.serlo.org/biologie/80435/vermehrung-von-bakterien
+SRC Serlo – Bakterieninfektionen | https://de.serlo.org/biologie/64513/bakterieninfektionen
+SRC Wikipedia – Bakterien | https://de.wikipedia.org/wiki/Bakterien
+SRC Wikipedia – Knöllchenbakterien | https://de.wikipedia.org/wiki/Knöllchenbakterien
+LIC CC BY-SA 4.0
+
+== Bakterien als Destruenten
+FROM 3 1
+HOOK Im Abwasser einer Stadt arbeiten Milliarden Bakterien. Sie fressen den Schmutz, bevor das Wasser in den Fluss fliesst.
+GOAL Du erklärst, was Bakterien beim Abbau leisten und wie der Mensch das nutzt.
+T Viele Bakterien leben von **toten Stoffen**: von Laub, Kot und toten Tieren. Sie gewinnen daraus Energie. Zusammen mit Pilzen sind sie die wichtigsten **Destruenten**.
+T Übrig bleiben Kohlenstoffdioxid, Wasser und Mineralstoffe. Ohne diesen Abbau wären die Nährstoffe in toten Resten gefangen, und Pflanzen könnten nicht mehr wachsen.
+T Bakterien sind so wirksam, weil sie sich durch **Zweiteilung** sehr rasch vermehren. Manche teilen sich unter guten Bedingungen alle 20 Minuten.
+K Destruenten machen aus toten Resten wieder Mineralstoffe.
+K Aus einer Zelle werden 2, 4, 8, 16: Die Zahl verdoppelt sich bei jeder Teilung.
+E Kompost :: Oben liegen frische Küchenabfälle. Tiefer unten haben Bakterien und Pilze sie schon zu dunkler Erde abgebaut.
+D Zweiteilung :: Vermehrung, bei der aus einer Bakterienzelle zwei gleiche entstehen
+D Mineralisierung :: vollständiger Abbau toter Stoffe zu Mineralstoffen, Wasser und CO₂
+D Belebtschlamm :: Schlamm voller Bakterien, der in der Kläranlage das Abwasser reinigt
+S Abbau bringt Energie
+N Ein Blatt enthält energiereiche Stoffe wie Zellulose. Beim Abbau wird diese Energie frei, und die Bakterien nutzen sie zum Leben. Ein Teil wird zu **Wärme**: Darum dampft ein Misthaufen.
+N Die Stoffe selbst gehen nicht verloren. Die **Mineralstoffe** nimmt die nächste Pflanze auf.
+Q Warum bauen Bakterien totes Laub ab?
++ Sie gewinnen daraus Energie
+- Sie wollen den Boden düngen
+- Sie brauchen den Platz für ihre Nester
+! Dass der Boden dabei gedüngt wird, ist für sie nur eine Nebenwirkung.
+P Was bleibt am Ende des vollständigen Abbaus übrig?
++ Mineralstoffe, Wasser, Kohlenstoffdioxid
+- Zellulose, Zucker, Sauerstoff
+- Proteine, Fette, Stickstoffgas
+! Zellulose, Zucker, Proteine und Fette werden gerade abgebaut.
+S Bakterien bei der Arbeit
+N In der **Kläranlage** bläst man Luft ins Becken. So bekommen die Bakterien Sauerstoff und bauen den gelösten Schmutz schnell ab. Danach setzt sich der Schlamm ab, und das Wasser ist viel sauberer.
+N Abbau ist nicht immer erwünscht: Auch verdorbene **Lebensmittel** sind das Werk von Bakterien und Pilzen. Kälte bremst sie, darum hilft der Kühlschrank.
+Q Wozu bläst man Luft ins Becken der Kläranlage?
++ Die Bakterien brauchen Sauerstoff
+- Die Luft tötet die Bakterien ab
+- Die Luft drückt Steine nach oben
+! Mit Sauerstoff bauen sie den Schmutz viel rascher ab.
+P# Ein Bakterium teilt sich alle 20 Minuten. Wie viele sind es nach 2 Stunden? :: 64 ! In 2 Stunden gibt es 6 Teilungen: $2^6=64$.
+G Bakterien vermehren sich durch ___. :: Zweiteilung | Teilung | Zellteilung | Querteilung :: Aus einer Zelle werden zwei. ! Beide Zellen haben dasselbe Erbgut.
+B Bakterien zählen :: Auf einem Stück Fleisch sitzen 10 Bakterien. Sie teilen sich alle 30 Minuten. Wie viele sind es nach 3 Stunden? :: 640
+B> Anzahl der Teilungen: 180 Minuten durch 30 Minuten :: \frac{180}{30}=6
+B> Sechsmal verdoppeln :: 10\cdot 2^{6}=640
+W Ohne Destruenten würden sich tote Reste anhäufen. :: Niemand würde sie vollständig abbauen.
+W Kälte bremst die Vermehrung von Bakterien. :: Darum halten Lebensmittel im Kühlschrank länger.
+F Alle Bakterien machen krank. :: Die allermeisten sind harmlos oder nützlich.
+F Beim Abbau verschwinden die Mineralstoffe für immer. :: Sie bleiben im Boden und dienen Pflanzen als Nahrung.
+C Der vollständige Abbau toter Stoffe heisst ___. :: Mineralisierung :: Am Ende entstehen Mineralstoffe.
+O Ordne die Schritte in der Kläranlage :: Ein Rechen hält groben Abfall zurück :: Bakterien bauen gelösten Schmutz ab :: Der Schlamm setzt sich ab :: Das gereinigte Wasser fliesst weg
+Z Warum wird ein Komposthaufen innen warm?
++ Beim Abbau wird Energie als Wärme frei
+- Die Erde darunter heizt ihn von unten
+- Die Bakterien reiben sich aneinander
+! Bakterien und Pilze setzen die Energie der Abfälle frei.
+X Welche Aufgabe haben Destruenten im Stoffkreislauf?
++ Sie bauen tote Stoffe zu Mineralstoffen ab
+- Sie bauen aus Mineralstoffen Zucker auf
+- Sie fressen nur lebende Pflanzen und Tiere
+! Zucker bauen die Produzenten auf.
+X Ein Bakterium teilt sich alle 30 Minuten. Wie viele sind es nach 2 Stunden?
++ 16
+- 8
+- 4
+! Vier Teilungen: 2, 4, 8, 16.
+X In einer Kläranlage fällt die Belüftung aus. Was ist die Folge?
++ Der Schmutz wird langsamer abgebaut
+- Der Schmutz wird schneller abgebaut
+- Die Bakterien fressen mehr Schlamm
+! Den Bakterien fehlt Sauerstoff.
+X Warum hilft Kompost im Garten den Pflanzen?
++ Er enthält freigesetzte Mineralstoffe
+- Er enthält fertigen Traubenzucker
+- Er enthält besonders viel Licht
+! Zucker stellen die Pflanzen selber her.
+FIG 1.3 intro :: Schichten im Kompost: oben frisch, unten dunkle Erde.
+FIG 1.2 0 :: Bohne, Schnecke, Bakterien, Mineralsalze: Die Stoffe kreisen.
+FIG 1.4 1 :: Kläranlage: Rechen, belüftetes Becken, Absetzbecken.
+
+== Symbionten und Parasiten
+FROM 4 2 3
+HOOK In deinem Dickdarm leben viele Billionen Bakterien. Die meisten davon nützen dir.
+GOAL Du nennst Bakterien als Partner und als Krankheitserreger und erklärst den Unterschied.
+T **Symbionten** helfen ihrem Partner und haben selbst etwas davon. Knöllchenbakterien versorgen Hülsenfrüchtler mit Stickstoff. Darmbakterien helfen beim Verdauen.
+T **Parasitische** Bakterien schaden ihrem Wirt. Sie zerstören Gewebe oder geben Gifte ab. So entstehen Krankheiten wie Tuberkulose, Cholera, Tetanus oder Borreliose.
+T Manche Bakterien sind beides: Auf der Haut oder im Darm harmlos, in einer **Wunde** oder im Blut gefährlich.
+K Symbiont: beide gewinnen. Parasit: nur das Bakterium gewinnt.
+K Gegen Bakterien wirken Antibiotika, gegen Viren nicht.
+E Borreliose :: Eine Zecke überträgt das Bakterium Borrelia burgdorferi. Oft breitet sich um den Stich ein roter Ring aus. Ärzte behandeln mit Antibiotika.
+D Symbiont :: Partner in einer Symbiose
+D Knöllchenbakterien :: Bakterien in den Wurzeln von Hülsenfrüchtlern, die Stickstoff binden
+D Darmflora :: Gesamtheit der Mikroorganismen im Darm
+D Antibiotikum :: Medikament, das Bakterien abtötet oder am Wachstum hindert
+S Partner der Pflanzen
+N Klee, Bohnen und Erbsen haben kleine **Knöllchen** an den Wurzeln. Darin wandeln Bakterien den Stickstoff der Luft in Ammonium um. Die Pflanze braucht ihn für Proteine.
+N Diese Arbeit kostet viel Energie. Die Pflanze bezahlt mit **Zucker** aus der Photosynthese.
+Q Was erhalten die Knöllchenbakterien von der Pflanze?
++ Zucker
+- Stickstoffgas
+- Ammonium
+! Ammonium liefern die Bakterien. Stickstoffgas ist in der Luft.
+P Warum sind Bohnen und Linsen so reich an Protein?
++ Ihre Bakterien liefern genug Stickstoff
+- Ihre Blätter fangen viele Insekten
+- Ihre Wurzeln speichern viel Wasser
+! Für Proteine braucht es Stickstoff.
+S Partner der Tiere und Menschen
+N Die meisten Darmbakterien leben im **Dickdarm**. Sie bauen Ballaststoffe ab, die wir nicht verdauen können, und bilden Vitamin K. Ausserdem nehmen sie Krankheitserregern den Platz weg.
+N Auch auf der **Haut** leben schützende Bakterien. Ein Antibiotikum tötet oft auch nützliche Bakterien. Darum bekommt man davon manchmal Durchfall.
+Q Wie schützen uns harmlose Bakterien auf der Haut?
++ Sie nehmen Erregern Platz und Nahrung weg
+- Sie machen die Haut ganz wasserdicht
+- Sie bilden neue rote Blutkörperchen
+! Das ist Konkurrenz zwischen Bakterien.
+P In welchem Teil des Körpers leben die meisten Bakterien?
++ Im Dickdarm
+- Im Magen
+- In der Lunge
+! Im Magen tötet die Säure die meisten ab.
+S Wenn Bakterien krank machen
+N Krankheitserreger gelangen durch Nahrung, Atemluft, Wunden oder **Zeckenstiche** in den Körper. Dort vermehren sie sich.
+N Ein **Antibiotikum** wirkt nur gegen Bakterien. Nimmt man es unnötig oder falsch ein, überleben resistente Bakterien und breiten sich aus.
+Q Wogegen hilft ein Antibiotikum?
++ Gegen eine bakterielle Lungenentzündung
+- Gegen eine Grippe durch Viren
+- Gegen einen Sonnenbrand
+! Antibiotika greifen Bestandteile von Bakterien an. Viren haben diese nicht.
+P Wie wird Borreliose übertragen?
++ Durch Zeckenstiche
+- Durch rohes Gemüse
+- Durch Händeschütteln
+! Das Bakterium gelangt mit dem Stich in die Haut.
+G Ein Partner in einer Symbiose heisst ___. :: Symbiont :: Das Wort beginnt wie «Symbiose». ! Zum Beispiel ein Knöllchenbakterium.
+W Darmbakterien bilden Vitamin K. :: Der Mensch braucht es für die Blutgerinnung.
+W Dasselbe Bakterium kann harmlos oder gefährlich sein. :: Im Darm harmlos, im Blut gefährlich.
+F Antibiotika heilen Viruserkrankungen. :: Sie wirken nur gegen Bakterien.
+F Knöllchenbakterien schaden der Erbse. :: Beide Partner gewinnen.
+C Tuberkulose und Cholera werden durch ___ ausgelöst. :: Bakterien :: Sie sind Einzeller ohne Zellkern.
+Z Welches Bakterium lebt als Parasit?
++ Der Erreger der Cholera
+- Ein Knöllchenbakterium im Klee
+- Ein Joghurtbakterium in der Milch
+! Er schadet seinem Wirt, dem Menschen.
+X In welcher Zeile lebt das Bakterium als Symbiont?
++ Im Knöllchen einer Bohne
+- In einer entzündeten Wunde
+- Auf einem toten Ast
+! In der Wunde ist es ein Parasit, am toten Ast ein Destruent.
+X Ein Patient hat nach einer Antibiotikakur Durchfall. Was ist ein häufiger Grund?
++ Auch nützliche Darmbakterien sind gestorben
+- Das Antibiotikum hat Viren erzeugt
+- Der Darm hat zu viel Vitamin K gebildet
+! Antibiotika unterscheiden nicht zwischen nützlich und schädlich.
+X Warum soll man Antibiotika nicht unnötig nehmen?
++ Resistente Bakterien breiten sich aus
+- Der Körper gewöhnt sich an die Viren
+- Die Bakterien werden zu Viren
+! Nur die resistenten Bakterien überleben.
+X Was unterscheidet den Symbionten vom Parasiten?
++ Der Symbiont nützt seinem Partner
+- Der Symbiont lebt nur in Pflanzen
+- Der Symbiont ist grösser als der Parasit
+! Beim Parasiten hat der Wirt den Schaden.
+FIG 2.0 0 :: Erbse mit Wurzelknöllchen.
+FIG 2.3 1 :: Die meisten Darmbakterien leben im Dickdarm.
+FIG 2.4 2 :: Bakterien können viele Stellen im Körper krank machen.

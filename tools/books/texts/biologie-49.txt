@@ -1,0 +1,173 @@
+# Ständerpilze und die Rolle der Pilze | 🍄
+SUM Wie ein Hutpilz gebaut ist, wie er sich fortpflanzt und warum der Wald ohne Pilze nicht leben könnte.
+SRC Wikipedia – Ständerpilze | https://de.wikipedia.org/wiki/Ständerpilze
+SRC Wikipedia – Pilze | https://de.wikipedia.org/wiki/Pilze
+SRC Wikipedia – Mykorrhiza | https://de.wikipedia.org/wiki/Mykorrhiza
+LIC CC BY-SA 4.0
+
+== Bau und Lebenszyklus
+FROM 1 2
+HOOK Was du im Wald pflückst, ist nur die «Frucht». Der eigentliche Pilz lebt unsichtbar im Boden, manchmal über viele Hektaren.
+GOAL Du beschreibst den Bau eines Ständerpilzes und ordnest die Schritte seines Lebenszyklus.
+T Ein Pilz besteht aus feinen Fäden, den **Hyphen**. Ihr Geflecht heisst **Myzel**. Es durchzieht Boden oder Holz und nimmt dort gelöste Nährstoffe auf.
+T Der **Fruchtkörper** mit Hut und Stiel dient nur der Fortpflanzung. Auch er besteht aus dicht verwobenen Hyphen.
+T **Ständerpilze** heissen so, weil ihre Sporen auf winzigen Ständern reifen, den **Basidien**. Zu ihnen gehören Steinpilz, Champignon und Fliegenpilz.
+K Myzel: leben und fressen. Fruchtkörper: Sporen bilden.
+K Fäden verschmelzen früh, Kerne spät. Dazwischen hat jede Zelle zwei Kerne.
+E Lamellen und Röhren :: Unter dem Hut sitzen die Basidien. Beim Champignon stehen sie an Lamellen, beim Steinpilz in feinen Röhren. So passen sehr viele auf wenig Platz.
+D Hyphe :: einzelner Pilzfaden
+D Myzel :: Geflecht aller Hyphen eines Pilzes
+D Fruchtkörper :: sichtbarer Teil, in dem Sporen entstehen
+D Basidie :: keulenförmige Zelle, auf der aussen meist vier Sporen reifen
+D Spore :: einzelne Zelle zur Verbreitung, aus der ein neues Myzel wächst
+S Zwei Pilze finden sich
+N Aus einer Spore wächst ein Myzel. Seine Zellen haben je einen Kern mit einfachem Chromosomensatz, sie sind **haploid** (n).
+N Treffen sich zwei passende Myzelien, verschmelzen ihre Hyphen. Die Kerne verschmelzen noch **nicht**. Jede neue Zelle enthält nun zwei Kerne, einen von jedem Partner. Man schreibt n + n.
+N Dieses zweikernige Myzel lebt oft viele Jahre. Im feuchten Herbst bildet es **Fruchtkörper**.
+Q Wie viele Kerne hat eine Zelle im Fruchtkörper meistens?
++ Zwei
+- Einen
+- Keinen
+! Der Fruchtkörper besteht aus zweikernigen Hyphen.
+P Was geschieht, wenn zwei passende Hyphen verschmelzen?
++ Ihre Kerne bleiben noch getrennt
+- Ihre Kerne verschmelzen sofort
+- Ihre Kerne lösen sich beide auf
+! Die Kerne verschmelzen erst viel später in der Basidie.
+S Vier Sporen auf jedem Ständer
+N Erst in der jungen **Basidie** verschmelzen die zwei Kerne zu einem diploiden Kern (2n). Gleich darauf folgt die **Meiose**: Es entstehen vier haploide Kerne.
+N Jeder wandert in eine Spore, die aussen an der Basidie sitzt. Reife Sporen werden weggeschleudert, und der **Wind** trägt sie fort. Auf gutem Boden keimen sie.
+Q Wo verschmelzen beim Ständerpilz die beiden Zellkerne?
++ In der Basidie
+- In der Spore
+- Im Stiel
+! Direkt danach folgt die Meiose.
+P# Auf einer Lamelle sitzen 500 reife Basidien mit je vier Sporen. Wie viele Sporen sind das? :: 2000 ! $500\cdot 4=2000$.
+P Warum bildet ein Pilz Millionen von Sporen?
++ Die meisten landen an einem ungünstigen Ort
+- Die meisten wachsen zu Fruchtkörpern heran
+- Die meisten braucht er selber als Nahrung
+! Der Wind verteilt sie zufällig.
+G Das Geflecht der Pilzfäden heisst ___. :: Myzel | Mycel | Myzelium :: Es beginnt mit «My». ! Es ist der eigentliche Körper des Pilzes.
+W Die Sporen der Ständerpilze sind haploid. :: Sie entstehen nach der Meiose.
+W Fruchtkörper bestehen aus Hyphen. :: Sie sind dort besonders dicht verwoben.
+F Der Hut mit Stiel ist der ganze Pilz. :: Der grösste Teil lebt als Myzel im Boden oder Holz.
+F Bei Ständerpilzen ist der grösste Teil des Lebens diploid. :: Diploid ist nur der Kern in der jungen Basidie.
+C Auf einer Basidie reifen meist ___ Sporen. :: vier :: Die Meiose macht aus einer Zelle so viele Kerne.
+O Ordne den Lebenszyklus :: Spore keimt zum Myzel :: Hyphen zweier Pilze verschmelzen :: Zweikerniges Myzel bildet Fruchtkörper :: Kerne verschmelzen in der Basidie :: Meiose :: Sporen werden verbreitet
+Z Wo sitzen die Basidien beim Champignon?
++ An den Lamellen unter dem Hut
+- In der Haut oben auf dem Hut
+- Am Myzel unten im Boden
+! Von dort fallen die Sporen frei nach unten.
+X Was ist ein Myzel?
++ Das Geflecht aller Hyphen
+- Der Hut mit den Lamellen
+- Die Hülle einer Spore
+! Es nimmt Nährstoffe auf.
+X Welcher Kern eines Ständerpilzes ist diploid?
++ Der Kern der jungen Basidie nach der Verschmelzung
+- Jeder der beiden Kerne in den Zellen des Stiels
+- Der Kern einer reifen Spore kurz vor dem Keimen
+! Die Meiose macht ihn gleich wieder haploid.
+X Jemand pflückt einen Steinpilz sorgfältig. Warum kann an derselben Stelle wieder einer wachsen?
++ Das Myzel lebt im Boden weiter
+- Der Stiel schlägt neue Wurzeln
+- Der Hut bildet sich aus Regenwasser
+! Nur der Fruchtkörper wurde geerntet.
+X Aus Sporen sind zwei Myzelien gewachsen, die sich treffen. In welcher Reihenfolge geht es weiter?
++ Hyphen verschmelzen, Kerne verschmelzen, Meiose
+- Kerne verschmelzen, Hyphen verschmelzen, Meiose
+- Meiose, Hyphen verschmelzen, Kerne verschmelzen
+! Zwischen den ersten beiden Schritten kann lange Zeit liegen.
+FIG 1.0 intro :: Oben der Fruchtkörper, unten im Boden das Myzel.
+FIG 1.1 0 :: Zwei Hyphen verschmelzen, die Kerne bleiben getrennt.
+FIG 3.2 1 :: Vier Sporen reifen auf einer Basidie.
+
+== Wozu der Wald Pilze braucht
+FROM 2 3 1
+HOOK Rund 9 von 10 Landpflanzen leben mit einem Pilz zusammen. Ohne ihn wäre der Wald kleiner und ärmer.
+GOAL Du erklärst die drei Lebensweisen der Pilze und nennst je ein Beispiel.
+T Alle Pilze sind heterotroph. Sie kommen auf drei Arten zu Nahrung: von **Totem**, von **Lebendem** oder im **Tausch**.
+T Als **Destruenten** bauen sie Laub und Holz ab. Als **Parasiten** schaden sie Pflanzen, Tieren und Menschen. Als Partner der Pflanzenwurzeln leben sie in Symbiose. Diese heisst **Mykorrhiza**.
+T Pilze wachsen mit ihren Hyphen tief ins Holz hinein. Fast nur sie können den harten Holzstoff **Lignin** abbauen.
+K Destruent: am toten Stamm. Parasit: gegen den lebenden Baum. Mykorrhiza: mit dem Baum.
+K Mykorrhiza: Wasser und Mineralstoffe gegen Zucker.
+E Nützliche Pilze für Menschen :: Hefe lässt Teig aufgehen, Schimmelpilze lieferten das Antibiotikum Penicillin, und Champignons stehen auf dem Teller.
+D Mykorrhiza :: Symbiose zwischen Pilz und Pflanzenwurzel
+D Lignin :: Holzstoff, der Zellwände hart und druckfest macht
+D Ektomykorrhiza :: der Pilz umhüllt die Wurzel und wächst zwischen ihre Zellen
+D Endomykorrhiza :: der Pilz wächst in die Wurzelzellen hinein
+S Destruenten im Holz
+N Holz besteht vor allem aus Zellulose und Lignin. Bakterien kommen damit kaum zurecht. Pilzfäden dringen ein und geben **Enzyme** ab, die das Holz auflösen.
+N Baut ein Pilz nur die Zellulose ab, bleibt braunes, bröckeliges Lignin übrig: **Braunfäule**. Baut er auch das Lignin ab, wird das Holz hell und faserig: Weissfäule.
+Q Warum sind Pilze beim Abbau von Totholz so wichtig?
++ Sie können Lignin abbauen
+- Sie können Licht nutzen
+- Sie können Holz verbrennen
+! Kaum ein anderes Lebewesen hat die nötigen Enzyme.
+P Ein Balken zerfällt in braune Würfel. Was hat der Pilz abgebaut?
++ Die Zellulose
+- Das Lignin
+- Den Zellkern
+! Übrig bleibt das braune Lignin ohne Fasern.
+S Mykorrhiza: Tausch an der Wurzel
+N Das Myzel ist viel feiner verzweigt als die Wurzel und erreicht mehr Boden. Es liefert dem Baum **Wasser**, Phosphat und Stickstoff. Der Baum gibt dafür Zucker, oft einen beträchtlichen Teil seiner Ernte.
+N Bei Buche, Eiche und Fichte hüllt der Pilz die Wurzelspitzen wie ein **Mantel** ein (Ektomykorrhiza). Bei vielen Kräutern und bei Orchideen wächst er in die Zellen hinein (Endomykorrhiza).
+Q Was liefert der Baum dem Mykorrhizapilz?
++ Zucker
+- Phosphat
+- Wasser
+! Wasser und Phosphat kommen vom Pilz.
+P Wo wächst der Pilz bei der Ektomykorrhiza?
++ Um die Wurzel und zwischen ihren Zellen
+- Mitten in den Zellen der Wurzel
+- Auf der Oberseite der Blätter
+! «Ekto» heisst aussen. In die Zellen wächst er bei der Endomykorrhiza.
+P Man pflanzt junge Kiefern in Boden ohne Pilze. Sie wachsen schlecht. Was hilft ihnen am natürlichsten?
++ Etwas Waldboden mit Myzel beigeben
+- Alle Bodenbakterien abtöten
+- Den Boden mit Folie vor Licht schützen
+! Dann kann sich eine Mykorrhiza bilden.
+S Parasiten
+N **Rostpilze** und Brandpilze befallen Getreide und vernichten Ernten. Ihre Hyphen zapfen die lebenden Pflanzenzellen an. Der Hallimasch kann ganze Bäume töten.
+N Auch Menschen sind betroffen: **Fusspilz** lebt von Hornstoff der Haut. Er verbreitet sich über Sporen, zum Beispiel in feuchten Duschen.
+Q Wie ernährt sich ein Rostpilz?
++ Er entzieht lebenden Pflanzen Nährstoffe
+- Er tauscht mit Pflanzen Wasser gegen Zucker
+- Er baut nur totes Laub im Boden ab
+! Die Pflanze hat davon nur Schaden.
+G Die Symbiose von Pilz und Wurzel heisst ___. :: Mykorrhiza | Mykorrhizza | Mykorhiza :: «Mykes» heisst Pilz, «rhiza» heisst Wurzel. ! Die meisten Landpflanzen haben eine.
+W Die meisten Landpflanzen leben mit Mykorrhizapilzen. :: Es sind rund neun von zehn.
+W Manche Pilze sind Parasiten des Menschen. :: Zum Beispiel der Fusspilz.
+F Bei der Mykorrhiza schadet der Pilz dem Baum. :: Beide haben einen Nutzen.
+F Pilze ernähren Bäume mit Zucker. :: Der Zucker kommt vom Baum.
+C Der harte Holzstoff, den fast nur Pilze abbauen, heisst ___. :: Lignin :: Das Wort kommt vom lateinischen «lignum», Holz.
+Z Ein Pilz wächst auf einem umgestürzten, toten Stamm. Welche Rolle hat er?
++ Destruent
+- Parasit
+- Symbiont
+! Er baut totes Holz ab.
+X Ein Pilz dringt in lebende Weizenzellen ein und lässt die Ernte schrumpfen. Was ist er?
++ Ein Parasit
+- Ein Destruent
+- Ein Mykorrhizapilz
+! Er schadet einer lebenden Pflanze.
+X Was wäre ohne Pilze im Wald die Folge?
++ Totes Holz würde sich anhäufen
+- Die Bäume hätten viel mehr Phosphat
+- Das Holz würde schneller zerfallen
+! Pilze sind die wichtigsten Holzzersetzer.
+X Warum hilft das Myzel einem Baum bei Trockenheit?
++ Es erschliesst Wasser in feinen Poren des Bodens
+- Es speichert das Regenwasser im Hut des Pilzes
+- Es verschliesst alle Spaltöffnungen der Blätter
+! Die Hyphen sind viel dünner als Wurzeln.
+X Welche Zuordnung ist richtig?
++ Endomykorrhiza: Pilz wächst in die Zellen
+- Ektomykorrhiza: Pilz wächst in die Zellen
+- Endomykorrhiza: Pilz bildet nur einen Mantel
+! «Endo» heisst innen.
+FIG 2.0 intro :: Drei Lebensweisen: am toten Stamm, gegen den Baum, mit dem Baum.
+FIG 2.1 0 :: Braunfäule: Ohne Zellulosefasern zerbricht das Holz in Würfel.
+FIG 2.3 1 :: Ektomykorrhiza: aussen ein Mantel, innen nur zwischen den Zellen.

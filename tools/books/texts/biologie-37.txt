@@ -1,0 +1,168 @@
+# Biotische und abiotische Faktoren | 🌡️
+SUM Unbelebte und belebte Einflüsse bestimmen gemeinsam, welche Arten an einem Ort leben.
+SRC Serlo – Lebewesen und ihre Umwelt | https://de.serlo.org/biologie/71861/lebewesen-und-ihre-umwelt
+SRC Serlo – Beziehungen zwischen Lebewesen | https://de.serlo.org/biologie/80476/beziehungen-zwischen-lebewesen
+SRC Wikipedia – Umweltfaktor | https://de.wikipedia.org/wiki/Umweltfaktor
+SRC Wikipedia – Ökologische Nische | https://de.wikipedia.org/wiki/Ökologische_Nische
+LIC CC BY-SA 4.0
+
+== Abiotische Faktoren und Toleranz
+FROM 1 3
+HOOK Forellen leben in kühlen Bächen. In einem warmen Fluss fehlt ihnen der Sauerstoff, auch wenn es dort genug Futter gibt.
+GOAL Du liest eine Toleranzkurve und erklärst, wie unbelebte Faktoren eine Art begrenzen.
+T **Abiotische Faktoren** sind Einflüsse der unbelebten Umwelt: Temperatur, Licht, Wasser, Wind, Salz, Säuregrad und Nährstoffe im Boden.
+T Jede Art erträgt von einem Faktor nur einen bestimmten Bereich, den **Toleranzbereich**. Am einen Ende liegt das Minimum, am anderen das Maximum. Dazwischen liegt das **Optimum**, wo die Art am besten gedeiht.
+T Arten mit breitem Toleranzbereich heissen **Generalisten**. Arten mit engem Bereich heissen **Spezialisten**.
+K Unter dem Minimum und über dem Maximum kann die Art nicht leben.
+K Der Faktor, der am weitesten vom Optimum entfernt ist, begrenzt die Art am stärksten.
+E Waldkiefer und Bachforelle :: Die Waldkiefer erträgt trockene und nasse, arme und reiche Böden. Die Bachforelle braucht kühles, sauerstoffreiches Wasser.
+D abiotischer Faktor :: Einfluss der unbelebten Umwelt, zum Beispiel Temperatur oder Licht
+D Toleranzbereich :: Bereich eines Faktors, in dem eine Art überleben kann
+D Optimum :: Wert eines Faktors, bei dem eine Art am besten gedeiht
+D Generalist :: Art mit breitem Toleranzbereich
+D Spezialist :: Art mit engem Toleranzbereich
+S Gleicher Berg, andere Arten
+N Auf der Nordhalbkugel bekommt ein **Südhang** mehr Sonne als ein Nordhang. Er ist wärmer und trockener. Darum wachsen auf den beiden Seiten eines Tals verschiedene Pflanzen.
+N Faktoren hängen zusammen: Mehr Licht bringt mehr Wärme, und Wärme trocknet den Boden aus. In warmem **Wasser** löst sich weniger Sauerstoff als in kaltem.
+Q Welcher Faktor ist abiotisch?
++ Der Salzgehalt des Bodens
+- Der Frass durch Raupen
+- Die Konkurrenz um Licht
+! Salz ist unbelebt. Bei Frass und Konkurrenz wirken andere Lebewesen.
+P Ein Bach wird wärmer. Was geschieht mit dem Sauerstoff im Wasser?
++ Es ist weniger davon gelöst
+- Es ist mehr davon gelöst
+- Seine Menge bleibt gleich
+! Kaltes Wasser kann mehr Gas lösen als warmes.
+S Die Toleranzkurve lesen
+N Man trägt auf der waagrechten Achse den Faktor auf, etwa die Temperatur, und senkrecht, wie gut die Art gedeiht. Es entsteht eine **Glockenkurve**.
+N Die Spitze zeigt das Optimum. Wo die Kurve auf null fällt, liegen **Minimum** und **Maximum**. Nahe diesen Grenzen überlebt das Tier noch, pflanzt sich aber kaum fort.
+N Oft bestimmt ein einziger Faktor die Grenze. Ist es hell, warm, aber staubtrocken, so ist das Wasser der **limitierende Faktor**.
+Q Eine Fischart lebt zwischen 4 °C und 20 °C, am besten bei 13 °C. Was ist das Maximum?
++ 20 °C
+- 13 °C
+- 4 °C
+! Das Maximum ist die obere Grenze. 13 °C ist das Optimum.
+P# Eine Art erträgt Temperaturen von 6 °C bis 31 °C. Wie viele Grad umfasst ihr Toleranzbereich? :: 25 ! $31-6=25$.
+P In einem Gewächshaus sind Licht, Wärme und Wasser ideal, doch der Boden enthält fast keinen Stickstoff. Was hilft den Pflanzen?
++ Stickstoff düngen
+- Mehr giessen
+- Mehr beleuchten
+! Der Faktor, der am weitesten vom Optimum weg ist, begrenzt das Wachstum.
+W Temperatur und Licht sind abiotische Faktoren. :: Beide gehören zur unbelebten Umwelt.
+W Eine Art mit engem Toleranzbereich heisst Spezialist. :: Sie ist auf bestimmte Bedingungen angewiesen.
+F Beim Maximum gedeiht eine Art am besten. :: Dort stirbt sie fast. Am besten gedeiht sie beim Optimum.
+F Alle Arten haben dasselbe Temperaturoptimum. :: Jede Art hat ihre eigene Kurve.
+C Der Wert, bei dem eine Art am besten gedeiht, heisst ___. :: Optimum :: Das Gegenteil von «pessimal».
+O Ordne entlang der Temperaturachse von kalt nach warm :: Minimum :: Optimum :: Maximum
+Z Welche Art verträgt Veränderungen der Umwelt eher?
++ Ein Generalist
+- Ein Spezialist
+- Beide gleich gut
+! Sein Toleranzbereich ist breit.
+X Was gehört nur zu den abiotischen Faktoren?
++ Wind, Licht, Säuregrad
+- Wind, Parasiten, Licht
+- Räuber, Wasser, Salz
+! Parasiten und Räuber sind Lebewesen.
+X Art A lebt bei 2–35 °C, Art B bei 10–16 °C. Welche Aussage stimmt?
++ B ist ein Spezialist
+- A ist ein Spezialist
+- Beide sind Spezialisten
+! B erträgt nur 6 Grad Unterschied, A dagegen 33.
+X Ein See wird im Sommer sehr warm, und die Forellen sterben. Was ist ein wichtiger Grund?
++ Warmes Wasser enthält weniger Sauerstoff
+- Warmes Wasser enthält mehr Sauerstoff
+- Warmes Wasser enthält mehr Salz
+! Forellen brauchen viel Sauerstoff.
+X Was bedeutet «limitierender Faktor»?
++ Er begrenzt das Gedeihen am stärksten
+- Er ist immer die Temperatur am Ort
+- Er liegt genau im Optimum der Art
+! Gemeint ist der Faktor, der am weitesten vom Optimum entfernt ist.
+FIG 1.0 intro :: Ein enger und ein breiter Toleranzbereich: Forelle und Waldkiefer.
+FIG 1.1 0 :: Südhang und Nordhang bekommen unterschiedlich viel Licht.
+FIG 1.3 1 :: Toleranzkurve mit Minimum, Optimum und Maximum.
+
+== Biotische Faktoren und die Biozönose
+FROM 2 1 3 4
+HOOK Viele Pflanzen wachsen in der Natur nicht dort, wo es ihnen am besten ginge. Andere Arten verdrängen sie.
+GOAL Du nennst biotische Faktoren und erklärst, wie beide Arten von Faktoren die Biozönose formen.
+T **Biotische Faktoren** sind Einflüsse, die von anderen Lebewesen ausgehen: Konkurrenz, Räuber, Parasiten, Krankheitserreger, Partner.
+T Sie wirken innerhalb einer Art und zwischen verschiedenen Arten. Zwei Hirsche streiten um ein Weibchen: **innerartlich**. Löwe und Hyäne streiten um Beute: **zwischenartlich**.
+T Erst alle Faktoren zusammen bestimmen, welche Arten an einem Ort leben. Die Gesamtheit der Ansprüche einer Art heisst **ökologische Nische**.
+K Biotisch = von Lebewesen. Abiotisch = von der unbelebten Umwelt.
+K Die Nische ist kein Ort, sondern der «Beruf» einer Art.
+E Waldkiefer :: Allein wüchse sie am besten auf mittelfeuchtem, gutem Boden. Dort verdrängt sie die Buche. So findet man die Kiefer oft an trockenen oder nassen Orten.
+D biotischer Faktor :: Einfluss, der von anderen Lebewesen ausgeht
+D Konkurrenz :: Wettbewerb um begrenzte Dinge wie Nahrung, Licht, Raum oder Partner
+D ökologische Nische :: Gesamtheit aller Umweltfaktoren, die eine Art zum Leben braucht
+D Konkurrenzausschluss :: zwei Arten mit genau gleicher Nische können nicht dauerhaft am selben Ort leben
+S Konkurrenz, Räuber, Partner
+N **Konkurrenz** schadet beiden, weil jeder weniger bekommt. Bei **Räuber und Beute** gewinnt der eine, der andere verliert.
+N Es gibt auch Nutzen: Der Madenhacker, ein Vogel, pickt Parasiten von der Haut grosser Tiere wie Büffel und Giraffe. Er wird satt, sie werden die Plagegeister los.
+Q Eine Buche nimmt einer jungen Eiche das Licht weg. Welcher Faktor ist das?
++ Zwischenartliche Konkurrenz
+- Innerartliche Konkurrenz
+- Parasitismus der Buche
+! Buche und Eiche sind zwei verschiedene Arten.
+P Welcher Faktor ist biotisch?
++ Ein Pilz befällt die Wurzel
+- Ein Sturm knickt den Stamm
+- Ein Frost zerstört die Blüten
+! Der Pilz ist ein Lebewesen. Sturm und Frost sind unbelebt.
+S Aus dem Optimum verdrängt
+N Im Versuch sät man eine Pflanze allein und misst, wo sie am besten wächst. Dann sät man sie mit anderen Arten. Oft wächst sie nun an einem **anderen Ort** am häufigsten.
+N Die Konkurrenz hat sie verdrängt. Was eine Art allein könnte, ist also mehr, als sie in der Gemeinschaft **verwirklicht**.
+Q Warum wächst die Waldkiefer oft auf sehr trockenem Boden?
++ Auf besserem Boden verdrängt sie die Buche
+- Auf besserem Boden stirbt sie ohne Trockenheit
+- Auf trockenem Boden wächst sie am schnellsten
+! Ihr Optimum läge anderswo, aber dort ist die Buche stärker.
+P Zwei Vogelarten fressen dieselben Insekten, die eine aussen an den Zweigen, die andere am Stamm. Was folgt daraus?
++ Ihre Nischen sind verschieden
+- Ihre Nischen sind genau gleich
+- Sie gehören zu einer Art
+! Sie teilen die Nahrung nach dem Ort auf und weichen so der Konkurrenz aus.
+S Die Folgen für die Gemeinschaft
+N Ändert sich ein Faktor, ändert sich die ganze Biozönose. Wird eine Wiese **gedüngt**, wachsen wenige starke Gräser schnell und nehmen den Blumen das Licht. Die Zahl der Arten sinkt.
+N Hier beginnt ein abiotischer Faktor (Nährstoffe) und verstärkt einen biotischen (Konkurrenz). Je **einseitiger** die Bedingungen, desto weniger Arten kommen damit zurecht.
+Q Was verdrängt die Blumen auf der gedüngten Wiese direkt?
++ Der Schatten der hohen Gräser
+- Der Mangel an Nährstoffen
+- Das Gift der Insekten
+! Dünger lässt die Gräser wachsen. Diese nehmen das Licht.
+G Der «Beruf» einer Art in ihrer Umwelt heisst ökologische ___. :: Nische :: Auch eine Vertiefung in einer Wand heisst so. ! Gemeint sind alle Ansprüche der Art, nicht ein Ort.
+W Krankheitserreger sind ein biotischer Faktor. :: Sie gehen auf andere Lebewesen zurück.
+W Konkurrenz gibt es auch innerhalb einer Art. :: Zum Beispiel um Reviere oder Partner.
+F Die ökologische Nische ist die Höhle, in der ein Tier wohnt. :: Die Nische umfasst alle Ansprüche einer Art, sie ist kein Ort.
+F Eine Art lebt in der Natur immer genau in ihrem Optimum. :: Oft verdrängt die Konkurrenz sie daraus.
+C Streit um Nahrung zwischen Löwe und Hyäne ist zwischenartliche ___. :: Konkurrenz :: Das Wort kennt man auch aus der Wirtschaft.
+Z Was bewirkt Konkurrenz um knappe Nahrung?
++ Beide bekommen weniger als allein
+- Beide bekommen mehr als allein
+- Keiner spürt einen Unterschied
+! Konkurrenz kostet beide Seiten etwas.
+X Welche Reihe enthält nur biotische Faktoren?
++ Räuber, Parasit, Konkurrent
+- Räuber, Regen, Konkurrent
+- Licht, Parasit, Partner
+! Regen und Licht sind unbelebt.
+X Zwei Arten haben genau dieselbe Nische am selben Ort. Was ist auf Dauer zu erwarten?
++ Eine verdrängt die andere
+- Beide vermehren sich stärker
+- Sie werden zu einer Art
+! Das ist der Konkurrenzausschluss.
+X Eine Pflanze wächst im Labor am besten bei mittlerer Feuchte, in der Natur aber nur am Seeufer. Was ist die beste Erklärung?
++ Konkurrenten verdrängen sie
+- Sie erträgt nur nassen Boden
+- Im Labor fehlt ihr das Licht
+! Allein gedeiht sie bei mittlerer Feuchte, sie erträgt das also gut.
+X Ein Bauer düngt eine bunte Magerwiese stark. Was geschieht in den nächsten Jahren?
++ Die Zahl der Pflanzenarten sinkt
+- Die Zahl der Pflanzenarten steigt
+- Die Biozönose bleibt unverändert
+! Wenige schnell wachsende Gräser verdrängen die anderen.
+FIG 2.0 0 :: Löwen und Hyänen streiten um dieselbe Beute.
+FIG 1.4 1 :: Dieselbe Pflanze allein und mit Konkurrenz. :: ohne Nachbarn: physiologische Potenz => ohne Nachbarn
+FIG 2.1 intro :: Grosses Tier und Vogel: Der eine wird die Plagegeister los, der andere satt. :: Madenhacker => Vogel

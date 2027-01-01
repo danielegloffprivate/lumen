@@ -1,0 +1,96 @@
+# Die fünf Reiche der Lebewesen | 🗂️
+SUM Prokaryoten, Protisten, Pilze, Pflanzen und Tiere: woran man sie erkennt und wie man sie unterscheidet.
+SRC Wikipedia – Reich (Biologie) | https://de.wikipedia.org/wiki/Reich_(Biologie)
+SRC Serlo – Was sind Lebewesen? | https://de.serlo.org/biologie/86779/was-sind-lebewesen
+SRC Wikipedia – Protisten | https://de.wikipedia.org/wiki/Protisten
+SRC Wikipedia – Pilze | https://de.wikipedia.org/wiki/Pilze
+LIC CC BY-SA 4.0
+
+== Fünf Reiche und ihre Merkmale
+FROM 1 2 3 4
+HOOK Ein Steinpilz ist mit dir näher verwandt als mit der Buche, neben der er wächst.
+GOAL Du beschreibst die fünf Reiche und ordnest ein Lebewesen mit drei Fragen richtig zu.
+T Man teilt die Lebewesen in fünf **Reiche**: Prokaryoten, Protisten, Pilze, Pflanzen und Tiere. Diese Einteilung stammt von 1969 und wird in der Schule bis heute benutzt.
+T Drei Fragen genügen meist: Hat die Zelle einen **Kern**? Besteht das Lebewesen aus einer oder aus vielen Zellen? Und wie **ernährt** es sich?
+T Die heutige Forschung teilt nach Verwandtschaft anders ein, nämlich in drei grosse Gruppen: Bakterien, Archaeen und Eukaryoten. Als Übersicht bleiben die fünf Reiche nützlich.
+K Kein Zellkern: Prokaryoten. Zellkern: die anderen vier Reiche.
+K Pflanzen stellen Nahrung her, Tiere fressen sie, Pilze nehmen sie gelöst auf.
+E Hefe :: Sie ist einzellig, gehört aber zu den Pilzen: Ihre Zellwand enthält Chitin, und sie nimmt gelöste Nährstoffe auf.
+D Prokaryoten :: einzellige Lebewesen ohne Zellkern, vor allem Bakterien
+D Eukaryoten :: Lebewesen, deren Zellen einen Zellkern haben
+D Protisten :: einfache Eukaryoten, meist einzellig, die weder Pflanze noch Tier noch Pilz sind
+D autotroph :: stellt seine energiereichen Stoffe selber her, meist mit Photosynthese
+D heterotroph :: lebt von energiereichen Stoffen anderer Lebewesen
+S Ohne Kern und mit Kern
+N **Prokaryoten** sind winzig und fast immer einzellig. Ihre DNA liegt frei im Zellplasma, Mitochondrien und Chloroplasten fehlen. Es gibt unter ihnen autotrophe und heterotrophe Arten.
+N **Protisten** haben einen Zellkern. Die meisten bestehen aus einer einzigen Zelle, zum Beispiel Amöbe und Pantoffeltierchen. Auch viele Algen zählt man dazu.
+N Die Protisten sind ein **Sammelbecken**: Hier landet, was in keines der anderen drei Reiche mit Zellkern passt.
+Q Woran erkennst du unter dem Mikroskop ein Bakterium?
++ Die Zelle hat keinen Zellkern
+- Die Zelle hat keine Membran
+- Die Zelle hat keine DNA
+! Auch Bakterien haben eine Zellmembran und DNA.
+P Ein Lebewesen besteht aus einer Zelle mit Zellkern und frisst Bakterien. Zu welchem Reich gehört es?
++ Protisten
+- Prokaryoten
+- Tiere
+! Tiere sind vielzellig, Prokaryoten haben keinen Kern.
+S Pilze, Pflanzen, Tiere
+N **Pflanzen** sind vielzellig und autotroph. Ihre Zellen haben Chloroplasten und eine Zellwand aus Zellulose.
+N **Tiere** sind vielzellig und heterotroph. Ihre Zellen haben keine Zellwand. Sie fressen andere Lebewesen und verdauen sie im Körper. Die meisten können sich fortbewegen.
+N **Pilze** sind heterotroph wie Tiere und sesshaft wie Pflanzen. Ihre Zellwand enthält **Chitin**. Sie geben Verdauungsstoffe nach aussen ab und saugen die gelösten Nährstoffe auf.
+Q Warum sind Pilze keine Pflanzen?
++ Sie betreiben keine Photosynthese
+- Sie wachsen nur in feuchten Wäldern
+- Ihre Zellen haben keinen Zellkern
+! Pilze sind heterotroph.
+P In einer Zelle siehst du Zellkern, Chloroplasten und eine Zellwand aus Zellulose. Das Lebewesen ist vielzellig. Was ist es?
++ Eine Pflanze
+- Ein Tier
+- Ein Pilz
+! Chloroplasten haben weder Tiere noch Pilze.
+P Worin stimmen Pilze und Tiere überein?
++ Beide sind heterotroph
+- Beide haben Chloroplasten
+- Beide fressen mit dem Mund
+! Beide brauchen energiereiche Stoffe anderer Lebewesen.
+G Die Zellwand der Pilze enthält ___. :: Chitin :: Auch der Panzer der Insekten besteht daraus. ! Bei Pflanzen ist es dagegen Zellulose.
+B Ein Lebewesen zuordnen :: Gefunden: viele Zellen mit Kern, Zellwand mit Chitin, keine Chloroplasten, wächst auf totem Holz. In welches Reich gehört es? :: Pilze
+B> Zellkern vorhanden, also nicht :: \text{Prokaryoten}
+B> Vielzellig, also kaum :: \text{Protisten}
+B> Keine Chloroplasten, also nicht :: \text{Pflanzen}
+B> Zellwand mit Chitin, also nicht :: \text{Tiere}
+W Alle Prokaryoten sind ohne Zellkern. :: Das ist ihr wichtigstes Merkmal.
+W Viele Protisten sind einzellig. :: Zum Beispiel Amöbe und Pantoffeltierchen.
+F Tierische Zellen haben eine Zellwand aus Zellulose. :: Tierzellen haben gar keine Zellwand.
+F Pilze stellen ihren Zucker mit Licht her. :: Sie nehmen energiereiche Stoffe aus ihrer Umgebung auf.
+C Wer energiereiche Stoffe selber herstellt, ist ___. :: autotroph :: «Auto» heisst selbst.
+C Lebewesen mit Zellkern heissen ___. :: Eukaryoten :: Das Gegenteil der Prokaryoten.
+Z Welches Reich besteht aus vielzelligen, autotrophen Lebewesen?
++ Pflanzen
+- Pilze
+- Tiere
+! Pilze und Tiere sind heterotroph.
+X Welches Merkmal trennt die Prokaryoten von allen anderen Reichen?
++ Der fehlende Zellkern
+- Die fehlende Erbinformation
+- Die Photosynthese
+! DNA haben alle Lebewesen. Photosynthese können einige Prokaryoten, einige Protisten und die Pflanzen.
+X Ein vielzelliges Lebewesen hat keine Zellwände und frisst Blätter. Welches Reich ist das?
++ Tiere
+- Pilze
+- Pflanzen
+! Pilz- und Pflanzenzellen haben Zellwände.
+X Welche Zuordnung stimmt?
++ Steinpilz: heterotroph, Zellwand mit Chitin
+- Buche: heterotroph, Zellwand mit Chitin
+- Kohlmeise: autotroph, ohne Zellwand
+! Die Buche ist autotroph mit Zellulose, die Kohlmeise heterotroph.
+X Warum gelten die Protisten als Sammelbecken?
++ Ihre Mitglieder sind nicht alle nah verwandt
+- Ihre Mitglieder leben alle im selben Gewässer
+- Ihre Mitglieder haben alle keinen Zellkern
+! Man fasst darin zusammen, was nicht zu Pflanzen, Tieren oder Pilzen gehört.
+FIG 1.0 intro :: Fünf Lebewesen aus fünf Reichen: Steinpilz, Buche, Kohlmeise, Amöbe und Bakterium.
+FIG 1.2 0 :: Eine Zelle ohne und eine Zelle mit Zellkern.
+FIG 1.3 1 :: Der Hut ist nur ein Teil des Pilzes. Seine Fäden durchziehen das Holz.

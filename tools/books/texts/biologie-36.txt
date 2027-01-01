@@ -1,0 +1,169 @@
+# Biotop, Biozönose, Ökosystem | 🌍
+SUM Der Lebensraum und seine Gemeinschaft bilden zusammen ein Ökosystem. Wo es endet, legt man selber fest.
+SRC Serlo – Merkmale eines Ökosystems | https://de.serlo.org/biologie/71867/merkmale-eines-oekosystems
+SRC Wikipedia – Biotop | https://de.wikipedia.org/wiki/Biotop
+SRC Wikipedia – Biozönose | https://de.wikipedia.org/wiki/Biozönose
+SRC Wikipedia – Ökosystem | https://de.wikipedia.org/wiki/Ökosystem
+LIC CC BY-SA 4.0
+
+== Ort und Gemeinschaft
+FROM 1 2 3
+HOOK Viele sagen «Biotop» und meinen einen Gartenteich. In der Biologie ist auch eine Felswand oder ein Parkplatz ein Biotop.
+GOAL Du unterscheidest Biotop und Biozönose und ordnest Beispiele zu.
+T Die **Ökologie** untersucht, wie Lebewesen miteinander und mit ihrer Umwelt zusammenhängen. Dafür trennt sie zuerst zwei Dinge: den Ort und die Lebewesen.
+T Das **Biotop** ist der Lebensraum einer Gemeinschaft. Dazu gehört alles Unbelebte: Boden, Wasser, Licht, Temperatur. Das Wort wertet nicht: Ein Biotop muss weder schön noch geschützt sein.
+T Die **Biozönose** ist die Gemeinschaft aller Lebewesen, die dort leben: Pflanzen, Tiere, Pilze und Mikroorganismen.
+K Biotop = der Ort. Biozönose = die Lebewesen.
+K Zur Biozönose gehören viele Arten, nicht nur eine.
+E Teich :: Wasser, Schlamm und Licht gehören zum Biotop. Algen, Seerosen, Frösche, Fische und Bakterien bilden die Biozönose.
+D Biotop :: Lebensraum einer Gemeinschaft mit seinen unbelebten Bedingungen
+D Biozönose :: Gemeinschaft aller Lebewesen verschiedener Arten in einem Biotop
+D Population :: alle Lebewesen einer Art, die in einem Gebiet leben und sich untereinander fortpflanzen
+D Habitat :: Wohnort einer einzelnen Art
+S Den Ort beschreiben
+N Ein Biotop beschreibt man mit **messbaren Bedingungen**. Beim Teich sind das Wassertemperatur, Tiefe, Licht und die Art des Grundes.
+N Biotope entstehen natürlich, wie ein Bergsee, oder durch Menschen, wie ein **Stausee** oder eine Wiese, die gemäht wird.
+Q Welche Angabe beschreibt das Biotop eines Teichs?
++ Das Wasser ist 14 °C warm
+- Im Schilf brüten zwei Enten
+- Am Grund leben viele Muscheln
+! Temperatur ist eine unbelebte Bedingung. Enten und Muscheln sind Lebewesen.
+P Was ist auch ein Biotop?
++ Eine alte Steinmauer
+- Ein Rudel Wölfe im Wald
+- Ein Schwarm Forellen im Bach
+! Eine Mauer bietet Lebensraum für Moose, Spinnen und Eidechsen. Rudel und Schwarm sind Tiere, kein Ort.
+S Die Gemeinschaft ordnen
+N Man teilt die Biozönose oft in drei Gruppen: die Pflanzen, die Tiere und die **Mikroorganismen** wie Bakterien und winzige Pilze.
+N Den Begriff prägte der Zoologe Karl August **Möbius** im Jahr 1877. Er hatte Austernbänke untersucht und gesehen: Dort leben viele Arten zusammen, die voneinander abhängen.
+Q Was ist eine Biozönose?
++ Alle Lebewesen einer Wiese
+- Alle Feldhasen einer Wiese
+- Der Boden einer Wiese
+! Die Hasen allein sind eine Population. Der Boden gehört zum Biotop.
+P Alle Erdkröten eines Teichs, die sich untereinander fortpflanzen: Wie heisst diese Gruppe?
++ Population
+- Biozönose
+- Biotop
+! Eine Population besteht aus Lebewesen einer einzigen Art.
+G Die Gemeinschaft aller Arten an einem Ort heisst ___. :: Biozönose | die Biozönose | Biocönose :: Das Wort beginnt mit «Bio», wie Biologie. ! Der Ort selber heisst Biotop.
+W Auch ein Acker ist ein Biotop. :: Biotope können vom Menschen geschaffen sein.
+W Bakterien gehören zur Biozönose. :: Alle Lebewesen zählen dazu, auch die unsichtbaren.
+F Ein Biotop ist immer ein geschützter Ort. :: Das Wort heisst nur «Lebensraum» und wertet nicht.
+F Alle Rehe eines Waldes bilden eine Biozönose. :: Eine einzige Art an einem Ort ist eine Population.
+C Licht, Wasser und Boden gehören zum ___. :: Biotop :: Gemeint ist der Ort, nicht die Lebewesen.
+Z Wozu gehört der Schlamm am Grund eines Teichs?
++ Zum Biotop
+- Zur Biozönose
+- Zur Population
+! Schlamm ist unbelebter Untergrund. Die Bakterien darin gehören aber zur Biozönose.
+Z Welche Gruppe umfasst mehrere Arten?
++ Die Biozönose
+- Die Population
+- Keine von beiden
+! Eine Population besteht aus nur einer Art.
+X Was unterscheidet Biotop und Biozönose?
++ Das Biotop ist der Ort, die Biozönose sind die Lebewesen
+- Das Biotop sind die Lebewesen, die Biozönose ist der Ort
+- Das Biotop ist natürlich, die Biozönose vom Menschen gemacht
+! Biotop heisst wörtlich «Lebensort».
+X Welche Liste nennt nur Teile einer Biozönose?
++ Buche, Specht, Steinpilz
+- Buche, Regen, Steinpilz
+- Lehmboden, Specht, Wind
+! Regen, Lehmboden und Wind sind unbelebt.
+X Auf einem Kiesplatz wachsen Gräser und jagen Spinnen. Ist der Platz ein Biotop?
++ Ja, denn er ist ein Lebensraum
+- Nein, denn Menschen haben ihn gebaut
+- Nein, denn es fehlt ein Gewässer
+! Ein Biotop kann künstlich und trocken sein.
+X In einem See leben 300 Hechte. Was bilden diese Hechte zusammen?
++ Eine Population
+- Eine Biozönose
+- Ein Ökosystem
+! Es ist nur eine Art. Zur Biozönose gehören auch alle anderen Lebewesen des Sees.
+FIG 1.0 intro :: Der Teich in zwei Farben: der Ort und das Leben darin.
+FIG 1.1 0 :: Ein Biotop kann man messen: Temperatur, Tiefe, Licht.
+
+== Zusammen ein Ökosystem
+FROM 1 4
+HOOK Ein toter Baumstumpf kann ein Ökosystem sein, und die ganze Erde auch.
+GOAL Du erklärst, was ein Ökosystem ist, und begründest, warum seine Grenzen nicht fest sind.
+T Ein **Ökosystem** besteht aus einem Biotop und seiner Biozönose, die aufeinander einwirken. Erst diese **Wechselwirkungen** machen aus Ort und Lebewesen ein System.
+T Man teilt Ökosysteme grob ein: **terrestrisch** heisst auf dem Land, **aquatisch** im Wasser. Im Wasser unterscheidet man noch Meer (marin) und Süsswasser (limnisch).
+T Ein Ökosystem kann beliebig gross sein. Und es ist **offen**: Stoffe, Energie und Lebewesen gehen hinein und hinaus.
+K Ökosystem = Biotop + Biozönose + ihre Wechselwirkungen.
+K Ökosysteme sind offen. Ihre Grenzen zieht, wer sie untersucht.
+E Offenes System :: Ein Reiher frisst im Bach und brütet im Wald. Laub aus dem Wald fällt in den Bach. Die beiden Ökosysteme hängen zusammen.
+D Ökosystem :: Einheit aus Biotop und Biozönose, die aufeinander einwirken
+D terrestrisch :: auf dem Land
+D aquatisch :: im Wasser
+D offenes System :: System, das Stoffe und Energie mit seiner Umgebung austauscht
+D Biosphäre :: der gesamte belebte Raum der Erde
+S Ort plus Leben
+N Ein Teich ohne Lebewesen ist nur ein wassergefülltes Loch. Erst mit Lebewesen, die aufeinander und auf das Wasser wirken, wird daraus ein **Ökosystem**.
+N Trocknet der Teich aus, verschwinden auch seine Fische. Ändert sich das **Biotop**, ändert sich die Biozönose.
+Q Was macht aus Biotop und Biozönose ein Ökosystem?
++ Ihre Wechselwirkungen
+- Ihre Grösse
+- Ihr Schutz durch Gesetze
+! Ein System besteht aus Teilen, die aufeinander wirken.
+P Welches Ökosystem ist terrestrisch?
++ Der Regenwald
+- Das Korallenriff
+- Der Bergsee
+! Terrestrisch heisst auf dem Land.
+P Ein Korallenriff liegt im Meer. Welche Bezeichnung passt?
++ Aquatisch und marin
+- Aquatisch und limnisch
+- Terrestrisch und marin
+! Marin heisst zum Meer gehörend, limnisch zum Süsswasser.
+S Wo hört es auf?
+N Zwischen Wald und Wiese liegt ein Streifen mit Pflanzen von beiden Seiten. Eine scharfe Linie gibt es nicht. Forschende legen die **Grenze** so fest, wie es zu ihrer Frage passt.
+N Darum kann ein Ökosystem im anderen stecken: der **Baumstumpf** im Wald, der Wald in der Biosphäre.
+N Sonnenlicht kommt herein, Wärme geht hinaus. Tiere wandern, Wasser fliesst. Kein natürliches Ökosystem ist völlig **abgeschlossen**.
+Q Warum heisst ein Wald ein offenes System?
++ Er tauscht Stoffe und Energie mit der Umgebung aus
+- Er hat zwischen den Bäumen viele freie Flächen
+- Er darf von allen Menschen betreten werden
+! «Offen» meint hier den Austausch, nicht den Zutritt.
+P Wer legt fest, wo ein untersuchtes Ökosystem endet?
++ Die Person, die es untersucht
+- Die grösste Tierart darin
+- Eine feste Mindestfläche
+! In der Natur gehen Ökosysteme ineinander über.
+G Die ganze belebte Erde heisst ___. :: Biosphäre | die Biosphäre :: Das Wort endet wie «Atmosphäre». ! Sie ist das grösste Ökosystem der Erde.
+W Ein Baumstumpf kann als Ökosystem untersucht werden. :: Die Grösse ist nicht vorgeschrieben.
+W Ein See tauscht Stoffe mit dem Land ringsum aus. :: Zum Beispiel Laub und Regenwasser.
+F Ein Ökosystem besteht nur aus Lebewesen. :: Auch das Biotop gehört dazu.
+F Zwischen zwei Ökosystemen liegt in der Natur immer eine scharfe Linie. :: Meist gehen sie fliessend ineinander über.
+C Biotop und Biozönose bilden zusammen ein ___. :: Ökosystem :: Auch ein ganzer Wald oder ein Baumstumpf kann eines sein.
+O Ordne vom kleinsten zum grössten Ökosystem :: Baumstumpf :: Wald :: Biosphäre
+Z Was gelangt von aussen in fast jedes Ökosystem?
++ Energie von der Sonne
+- Nur neue Tierarten
+- Gar nichts
+! Ökosysteme sind offen. Die Sonne liefert ihnen Energie.
+X Welche Aussage beschreibt ein Ökosystem am besten?
++ Biotop und Biozönose, die aufeinander wirken
+- Alle Tiere und Pflanzen eines Gebiets zusammen
+- Ein Lebensraum, der unter Naturschutz steht
+! Ohne den Ort und ohne Wechselwirkungen fehlt etwas.
+X Ein Fluss bringt Sand und Nährstoffe in einen See. Was zeigt das?
++ Der See ist ein offenes System
+- Der See ist kein Ökosystem
+- Der See hat keine Biozönose
+! Stoffe gelangen von aussen hinein.
+X Zu welchem Bereich gehört ein Gebirgsbach?
++ Aquatisch, limnisch
+- Aquatisch, marin
+- Terrestrisch, limnisch
+! Ein Bach ist ein Süssgewässer.
+X Auf einer Wiese fehlt plötzlich das Wasser, und viele Arten verschwinden. Was ist passiert?
++ Das Biotop veränderte die Biozönose
+- Die Biozönose veränderte das Biotop
+- Zwei Populationen wurden vertauscht
+! Wasser ist eine unbelebte Bedingung. Sie wirkte auf die Lebewesen.
+FIG 2.0 0 :: Teich mit Leben, ohne Leben und ausgetrocknet: Nur der erste ist ein Ökosystem Teich.
+FIG 2.1 1 :: Zwischen Wald und Wiese: Wo genau liegt die Grenze?
+FIG 2.2 intro :: Der Reiher und das Laub verbinden Wald, Bach und Wiese.

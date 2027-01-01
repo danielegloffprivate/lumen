@@ -1,0 +1,159 @@
+# Sukzession: vom kahlen Boden zum Wald | 🌱
+SUM Pionierpflanzen besiedeln kahlen Boden. Schritt um Schritt folgen andere Arten, bis ein stabiler Endzustand erreicht ist.
+SRC Serlo – Merkmale eines Ökosystems | https://de.serlo.org/biologie/71867/merkmale-eines-oekosystems
+SRC Wikipedia – Sukzession (Biologie) | https://de.wikipedia.org/wiki/Sukzession_(Biologie)
+SRC Wikipedia – Pionierpflanze | https://de.wikipedia.org/wiki/Pionierpflanze
+SRC Wikipedia – Klimaxvegetation | https://de.wikipedia.org/wiki/Klimaxvegetation
+LIC CC BY-SA 4.0
+
+== Pioniere auf kahlem Boden
+FROM 1 2 3
+HOOK 1883 zerstörte ein Vulkan auf den Inseln von Krakatau das Leben. Rund 50 Jahre später stand dort wieder junger Wald.
+GOAL Du beschreibst Pionierpflanzen und unterscheidest primäre und sekundäre Sukzession.
+T Lässt man eine kahle Fläche in Ruhe, folgen Pflanzen- und Tiergemeinschaften in einer bestimmten Reihenfolge aufeinander. Dieser Ablauf heisst **Sukzession**.
+T Den Anfang machen **Pionierpflanzen**. Sie ertragen Hitze, Kälte, Trockenheit und nährstoffarmen Boden. Ihre vielen leichten Samen oder Sporen trägt der Wind herbei.
+T Pioniere bereiten den Boden vor: Aus ihren toten Resten entsteht **Humus**, der Wasser und Nährstoffe hält. Dann können anspruchsvollere Arten wachsen und die Pioniere verdrängen.
+K Pioniere sind hart im Nehmen, aber schwach in der Konkurrenz.
+K Primär: Es gibt noch keinen Boden. Sekundär: Boden und Samen sind schon da.
+E Gletschervorfeld :: Zieht sich ein Gletscher zurück, bleibt nackter Schutt. Zuerst kommen Flechten, Moose und kleine Kräuter, später Weiden und Birken.
+D Sukzession :: zeitliche Abfolge von Lebensgemeinschaften am selben Ort
+D Pionierpflanze :: Pflanze, die kahlen Boden als Erste besiedelt
+D Humus :: dunkler Bodenanteil aus abgestorbenen, teilweise zersetzten Resten
+D primäre Sukzession :: Besiedlung einer Fläche ohne Boden, zum Beispiel auf Lava
+D sekundäre Sukzession :: Wiederbesiedlung einer Fläche, auf der Boden und Samen noch da sind
+S Was Pioniere können
+N Pioniere setzen auf **Menge**: Sie wachsen schnell, werden früh fortpflanzungsfähig und bilden sehr viele Samen. Solche Arten nennt man auch r-Strategen.
+N Später kommen Arten, die langsam wachsen, lange leben und wenige, gut versorgte Nachkommen haben. Sie heissen K-Strategen. Im Schatten sind sie den Pionieren **überlegen**.
+Q Welche Eigenschaft passt zu einer Pionierpflanze?
++ Viele leichte Samen
+- Wenige schwere Samen
+- Keimung nur im Schatten
+! Leichte Samen trägt der Wind auf kahle Flächen.
+P Warum verschwinden Pioniere nach einiger Zeit meist wieder?
++ Höhere Pflanzen nehmen ihnen das Licht
+- Der Boden wird für sie zu nährstoffarm
+- Der Wind trägt ihre Samen nicht mehr
+! Der Boden wird sogar besser, aber die Konkurrenz ist stärker.
+S Primär oder sekundär?
+N Auf erkalteter Lava oder Gletscherschutt fehlt der Boden. Die **primäre Sukzession** dauert darum sehr lange, oft Jahrhunderte.
+N Nach einem Waldbrand, einem Sturm oder auf einem verlassenen Acker ist der Boden noch da. Er enthält Samen und Wurzeln. Die **sekundäre Sukzession** geht viel schneller.
+Q Ein Bauer bewirtschaftet einen Acker nicht mehr. Welche Sukzession beginnt?
++ Eine sekundäre
+- Eine primäre
+- Gar keine
+! Der Boden mit seinen Samen ist vorhanden.
+P Wo verläuft die Besiedlung am langsamsten?
++ Auf frischer Lava
+- Auf einer Brandfläche im Wald
+- Auf einer verlassenen Wiese
+! Auf Lava muss zuerst Boden entstehen.
+G Die erste Besiedlung von nacktem Fels heisst ___ Sukzession. :: primäre | primaere :: Lateinisch «primus» heisst «der Erste». ! Es gibt noch keinen Boden.
+W Pionierpflanzen verbessern den Boden. :: Aus ihren Resten entsteht Humus.
+W Nach einem Waldbrand folgt eine sekundäre Sukzession. :: Boden und viele Samen überstehen das Feuer.
+F Pionierpflanzen brauchen besonders nährstoffreichen Boden. :: Sie kommen mit sehr armem Boden aus.
+F Die primäre Sukzession verläuft schneller als die sekundäre. :: Ohne Boden dauert es viel länger.
+C Die Abfolge von Lebensgemeinschaften an einem Ort heisst ___. :: Sukzession :: Es gibt davon eine primäre und eine sekundäre Form.
+Z Was fehlt auf frischem Gletscherschutt vor allem?
++ Humus
+- Licht
+- Luft
+! Humus entsteht erst aus toten Pflanzenresten.
+X Welche Beschreibung passt auf eine Pionierpflanze?
++ Erträgt Extreme, verliert aber gegen Konkurrenten
+- Meidet Extreme und besiegt alle Konkurrenten
+- Wächst nur im Schatten alter Buchen
+! Auf kahlem Boden fehlen Konkurrenten, darum gelingt ihr der Start.
+X Welches Ereignis führt zu einer primären Sukzession?
++ Eine neue Insel entsteht durch einen Vulkan
+- Ein Sturm wirft einen Teil des Waldes um
+- Eine Weide wird nicht mehr genutzt
+! Auf der neuen Insel gibt es noch keinen Boden.
+X Warum können nach den Pionieren anspruchsvollere Arten wachsen?
++ Es ist Humus entstanden
+- Es gibt mehr Wind und Sonne
+- Es sind alle Nährstoffe verbraucht
+! Humus speichert Wasser und Nährstoffe.
+X Was ist ein Vorteil leichter, windverbreiteter Samen?
++ Sie erreichen neue, kahle Flächen
+- Sie enthalten viel Vorrat für den Keimling
+- Sie fallen direkt unter die Mutterpflanze
+! Schwere Samen haben mehr Vorrat, kommen aber weniger weit.
+FIG 1.0 intro :: Aus Lava wird Wald. Was geschieht dazwischen?
+FIG 1.1 1 :: Wo der Gletscher schmilzt, bleibt nackter Schutt.
+FIG 1.2 0 :: Ein Moos hält als Pionier Wasser und Staub fest.
+
+== Der Weg zum Klimaxwald
+FROM 2 4 1
+HOOK Ohne Menschen wäre das Schweizer Mittelland zum grössten Teil Buchenwald.
+GOAL Du ordnest die Stufen der Sukzession und erklärst, was eine Klimax ist.
+T Auf Kräuter und Gräser folgen **Sträucher**, dann lichthungrige Bäume wie Birke und Weide. In ihrem Schatten wachsen Buchen heran. Sie werden höher und verdrängen die Pionierbäume.
+T Am Ende steht die **Klimax**: eine Gemeinschaft, die sich ohne Störung kaum noch verändert. Die Buchen keimen im eigenen Schatten und ersetzen sich selber.
+T Welche Klimax entsteht, hängt von Klima und Boden ab. In Mitteleuropa ist es meist **Buchenwald**, im Hochgebirge, im Moor oder auf Fels etwas anderes.
+K Kräuter → Sträucher → Pionierbäume → Klimaxwald.
+K Klimax heisst stabil, nicht tot und nicht starr.
+E Waldlücke :: Stürzt eine alte Buche um, fällt Licht auf den Boden. Dort beginnt eine kleine Sukzession. Ein alter Wald ist darum ein Mosaik aus jungen und alten Flecken.
+D Klimax :: stabiler Endzustand einer Sukzession
+D Pionierbaum :: schnell wachsender Baum, der viel Licht braucht, zum Beispiel Birke
+D Biomasse :: Masse aller Lebewesen oder ihrer Stoffe auf einer Fläche
+D Verlandung :: ein See füllt sich mit Ablagerungen und wird zu Land
+S Warum Buchen gewinnen
+N Birken wachsen rasch und brauchen viel Licht. Im Schatten ihrer Eltern gehen junge **Birken** ein.
+N Junge **Buchen** ertragen Schatten. Sie warten jahrelang unter den Birken und wachsen durch sie hindurch. Unter dem dichten Dach der Buchen kommt kaum Licht an.
+Q Warum wachsen unter alten Birken keine jungen Birken nach?
++ Es ist ihnen zu dunkel
+- Es ist ihnen zu feucht
+- Es ist ihnen zu windig
+! Birken sind Lichtbäume.
+P Welche Fähigkeit macht die Buche zum Klimaxbaum?
++ Ihre Jungpflanzen ertragen Schatten
+- Ihre Samen fliegen sehr weit
+- Ihre Stämme wachsen am schnellsten
+! Darum kann sie sich im eigenen Wald verjüngen.
+S Biomasse und Zeit
+N Zu Beginn nimmt die **Biomasse** rasch zu, denn Bäume speichern viel Holz. In der Klimax bleibt sie etwa gleich: Es stirbt ungefähr so viel ab, wie nachwächst.
+N Von einer kahlen Fläche bis zum fertigen Wald vergehen in Mitteleuropa mehrere **Jahrhunderte**. Auch ein flacher See kann zu Land werden: Schlamm und Pflanzenreste füllen ihn, Schilf rückt vor, am Ende wächst Wald.
+Q Was gilt für die Biomasse im Klimaxwald?
++ Sie bleibt etwa gleich
+- Sie steigt immer schneller
+- Sie sinkt langsam auf null
+! Zuwachs und Abbau gleichen sich aus.
+P Ein flacher See verlandet. Was geschieht dabei?
++ Ablagerungen füllen ihn langsam auf
+- Das Meer überschwemmt ihn langsam
+- Ein Fluss spült ihn immer tiefer aus
+! Schlamm und tote Pflanzen machen den See flacher, bis Land entsteht.
+G Der stabile Endzustand einer Sukzession heisst ___. :: Klimax | Klimaxstadium | Klimaxgesellschaft :: Das Wort bedeutet auch «Höhepunkt». ! Zum Beispiel ein Buchenwald.
+W In Mitteleuropa ist die Klimax meist ein Buchenwald. :: Klima und Böden passen dort gut für die Buche.
+W Auch in einem alten Wald gibt es junge Flecken. :: Umgestürzte Bäume schaffen Lücken mit Licht.
+F Die Klimax ist auf der ganzen Erde gleich. :: Sie hängt von Klima und Boden ab.
+F Im Klimaxwald sterben keine Bäume mehr. :: Sie sterben, aber gleich viel wächst nach.
+C Birken und Weiden wachsen schnell und brauchen viel Licht. Sie heissen Pionier___. :: bäume :: Gemeint ist die Wuchsform: Es sind keine Kräuter und keine Sträucher.
+O Ordne die Stufen der Sukzession auf einer verlassenen Wiese :: Gräser und Kräuter :: Sträucher :: Birken und Weiden :: Buchenwald
+Z Welcher Baum folgt in der Sukzession später?
++ Die Buche
+- Die Birke
+- Die Weide
+! Birke und Weide sind Pionierbäume.
+X Was ist die Klimax?
++ Der stabile Endzustand einer Sukzession
+- Der Zeitpunkt mit den meisten Pionieren
+- Der höchste Baum in einem alten Wald
+! Ohne Störung ändert sich die Gemeinschaft dann kaum noch.
+X Im Wald steht eine dichte Schicht junger Buchen unter alten Birken. Wie sieht der Wald in 150 Jahren ohne Störung wohl aus?
++ Vor allem Buchen
+- Vor allem Birken
+- Nur noch Gräser
+! Junge Birken kommen im Schatten nicht hoch, Buchen schon.
+X Warum wächst auf einem Felsgipfel in den Hochalpen kein Buchenwald?
++ Klima und Boden lassen ihn nicht zu
+- Die Sukzession hat dort zu früh aufgehört
+- Dort gibt es zu viele Pionierbäume
+! Die Klimax hängt vom Standort ab.
+X Ein Sturm schlägt eine Lücke in einen Buchenwald. Was wächst dort zuerst stark?
++ Kräuter und Birken, die Licht lieben
+- Moose, die nur im Dunkeln leben
+- Nichts, die Lücke bleibt für immer kahl
+! In der Lücke beginnt eine kleine Sukzession.
+FIG 2.0 intro :: Die Stufen vom Boden über Gräser und Sträucher zum Wald.
+FIG 2.2 1 :: Die Biomasse nimmt zu und bleibt dann etwa gleich.
+FIG 2.4 0 :: Eine Sturmlücke im Buchenwald: Hier beginnt es wieder von vorn.
