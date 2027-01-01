@@ -1,0 +1,177 @@
+# Peripheres und vegetatives Nervensystem | 🔌
+SUM Wie Nerven Meldungen und Befehle leiten und wie Sympathikus und Parasympathikus die inneren Organe steuern.
+SRC Serlo – Reflexe | https://de.serlo.org/biologie/39822/reflexe
+SRC Serlo – Unbedingte Reflexe | https://de.serlo.org/biologie/86974/unbedingte-reflexe
+SRC Serlo – Erkrankungen des menschlichen Nervensystems | https://de.serlo.org/biologie/39991/erkrankungen-des-menschlichen-nervensystems
+SRC Wikipedia – Vegetatives Nervensystem | https://de.wikipedia.org/wiki/Vegetatives_Nervensystem
+SRC Wikipedia – Sympathikus | https://de.wikipedia.org/wiki/Sympathikus
+SRC Wikipedia – Parasympathikus | https://de.wikipedia.org/wiki/Parasympathikus
+LIC CC BY-SA 4.0
+
+== Hin zum ZNS und zurück
+FROM 1 2 3
+HOOK In deinen Nerven herrscht Verkehr in beide Richtungen, aber jede Faser ist eine Einbahnstrasse.
+GOAL Du unterscheidest sensorische und motorische Nervenfasern und beschreibst ihren Weg.
+T Das **periphere Nervensystem** verbindet das ZNS mit dem Körper. Es besteht aus **Nerven**. Ein Nerv ist ein Bündel aus vielen Nervenfasern mit einer Hülle.
+T **Sensorische** Fasern leiten Meldungen von Sinneszellen zum ZNS. Man nennt sie auch **afferent**, das heisst hinführend.
+T **Motorische** Fasern leiten Befehle vom ZNS zu den Muskeln. Sie sind **efferent**, das heisst wegführend.
+T Am Rückenmark gehen die **Spinalnerven** paarweise ab, einer links und einer rechts. Am Gehirn entspringen die **Hirnnerven**. Sie versorgen vor allem Kopf und Hals.
+K Sensorisch: zum ZNS hin. Motorisch: vom ZNS weg.
+K Die meisten Nerven enthalten beide Arten von Fasern.
+E Ein Ball fliegt auf dich zu :: Sensorische Fasern melden das Bild vom Auge ans Gehirn. Motorische Fasern bringen den Befehl zu den Armmuskeln.
+D Nerv :: Bündel aus vielen Nervenfasern mit gemeinsamer Hülle
+D sensorisch (afferent) :: von den Sinneszellen zum ZNS leitend
+D motorisch (efferent) :: vom ZNS zu den Muskeln leitend
+D Spinalnerv :: Nerv, der am Rückenmark abgeht; es gibt 31 Paare
+D Effektor :: Organ, das den Befehl ausführt, zum Beispiel ein Muskel
+S Zwei Richtungen
+N Eine **Sinneszelle** oder ein Rezeptor nimmt den Reiz auf. Die sensorische Faser leitet ihn als elektrische Signale weiter. Im ZNS wird er verarbeitet.
+N Die Antwort läuft über die motorische Faser zum **Effektor**. Ein Spinalnerv enthält beide Arten, denn kurz nach dem Rückenmark vereinigen sich die hintere sensorische und die vordere motorische Wurzel.
+Q Welche Faser leitet die Meldung «heiss» vom Finger weg?
++ eine sensorische
+- eine motorische
+- eine efferente
+! Sie führt von der Haut zum ZNS. Efferent ist ein anderes Wort für wegführend vom ZNS.
+P Ein Mittel betäubt im Kiefer nur sensorische Fasern. Was fällt aus?
++ das Gefühl im Kiefer
+- die Bewegung des Kiefers
+- die Durchblutung des Kiefers
+! Motorische Fasern wären für die Bewegung zuständig.
+P Bei einer Person sind nur motorische Fasern zum Bein geschädigt. Was stellst du fest?
++ Sie spürt es, kann es aber nicht bewegen
+- Sie bewegt es, kann es aber nicht spüren
+- Sie kann es weder spüren noch bewegen
+! Die sensorischen Fasern arbeiten noch.
+S Spinalnerven und Hirnnerven
+N Jeder Spinalnerv versorgt einen bestimmten Bereich des Körpers. Drückt eine Bandscheibe auf einen Nerv am Rücken, kann es darum im **Bein** kribbeln oder schmerzen.
+N Es gibt zwölf Paare **Hirnnerven**. Dazu gehört der Sehnerv. Ein Hirnnerv reicht weit nach unten: Der **Nervus vagus** zieht bis zu Herz, Lunge und Darm.
+Q Warum kann ein Problem an der Lendenwirbelsäule im Fuss schmerzen?
++ Der Nerv zum Fuss beginnt dort
+- Der Fuss hat keine eigenen Nerven
+- Das Rückenmark reicht bis in den Fuss
+! Das Gehirn ordnet das Signal dem Gebiet zu, aus dem der Nerv normalerweise meldet.
+P Welcher Nerv ist ein Hirnnerv?
++ der Sehnerv
+- der Nerv zum Knie
+- der Nerv zur Hand
+! Nerven zu Armen und Beinen kommen vom Rückenmark.
+G Fasern, die vom ZNS zum Muskel leiten, heissen ___. :: motorisch | motorische | efferent | efferente | motorische Fasern :: Denk an «Motor». ! Sie bringen den Befehl zum Effektor.
+W Ein Nerv enthält viele Nervenfasern. :: Er ist aufgebaut wie ein Kabel aus vielen Drähten.
+W Spinalnerven gehen paarweise ab. :: Je einer versorgt die linke und die rechte Seite.
+F Sensorische Fasern bringen Befehle zu den Muskeln. :: Das tun die motorischen Fasern.
+F Eine einzelne Faser leitet im Körper abwechselnd hin und zurück. :: Jede Faser leitet natürlicherweise nur in eine Richtung.
+C Ein anderes Wort für sensorisch, also zum ZNS hinführend, ist ___. :: afferent :: Das Gegenteil von efferent.
+O Bringe den Weg vom Reiz zur Bewegung in Ordnung :: Sinneszelle nimmt Reiz auf :: sensorische Faser leitet :: ZNS verarbeitet :: motorische Faser leitet :: Muskel zieht sich zusammen
+Z Was ist ein Effektor?
++ ein Muskel, der einen Befehl ausführt
+- eine Sinneszelle, die einen Reiz aufnimmt
+- ein Nerv, der eine Meldung leitet
+! Auch Drüsen können Effektoren sein.
+X Welche Zuordnung stimmt?
++ efferent: vom ZNS zum Muskel
+- afferent: vom ZNS zum Muskel
+- efferent: von der Haut zum ZNS
+! Afferent heisst hinführend, efferent wegführend.
+X Ein Nerv im Arm ist ganz durchtrennt. Was fällt im versorgten Gebiet aus?
++ Gefühl und Bewegung
+- nur das Gefühl
+- nur die Bewegung
+! Die meisten Nerven enthalten sensorische und motorische Fasern.
+X Zu welchem Teil des Nervensystems gehören die Spinalnerven?
++ zum peripheren
+- zum zentralen
+- zum Gehirn
+! Sie liegen ausserhalb von Gehirn und Rückenmark.
+X Welche Fasern sind beim Vorlesen eines Textes beteiligt?
++ sensorische und motorische
+- nur sensorische
+- nur motorische
+! Das Auge meldet das Bild, die Sprechmuskeln erhalten Befehle.
+FIG 1.1 0 :: Ein Nerv ist ein Bündel aus Axonen. Blau leitet zum ZNS hin, gelb vom ZNS weg.
+FIG 1.2 1 :: Spinalnerven gehen paarweise vom Rückenmark ab. Der gelbe leitet einen Befehl zum Beinmuskel.
+FIG 1.3 1 :: Der Nervus vagus ist ein Hirnnerv und zieht bis zu Lunge und Herz. :: ein Hirnnerv: ? => Nervus vagus
+
+== Das vegetative Nervensystem
+FROM 4 5 6
+HOOK Zwei Gegenspieler regeln dein Herz, ohne dich zu fragen.
+GOAL Du skizzierst das vegetative Nervensystem und vergleichst Sympathikus und Parasympathikus.
+T Das **vegetative Nervensystem** steuert innere Organe: Herz, Gefässe, Drüsen, Darm und Blase. Es arbeitet selbstständig. Du kannst es nicht direkt mit dem Willen lenken.
+T Der **Sympathikus** macht den Körper bereit für Leistung: Herz schneller, Blutdruck höher, Bronchien und Pupillen weit, Verdauung gebremst.
+T Der **Parasympathikus** sorgt für Ruhe und Aufbau: Herz langsamer, Bronchien und Pupillen eng, Verdauung und Speichel gefördert. Sein wichtigster Nerv ist der **Vagus**.
+T Beide wirken oft am gleichen Organ als **Gegenspieler**. Das Nervennetz des Darms arbeitet weitgehend selbst. Man zählt es als dritten Teil.
+K Sympathikus: Leistung und Stress. Parasympathikus: Ruhe und Verdauung.
+K Immer sind beide aktiv, nur verschieden stark.
+E Nach dem Essen im Liegestuhl :: Der Parasympathikus überwiegt: ruhiger Puls, viel Speichel, aktiver Darm.
+D vegetatives Nervensystem :: Teil des Nervensystems, der innere Organe unbewusst steuert
+D Sympathikus :: Teil des vegetativen Nervensystems, der die Leistung steigert
+D Parasympathikus :: Teil des vegetativen Nervensystems, der Erholung und Verdauung fördert
+D Ganglion :: Ansammlung von Zellkörpern ausserhalb des ZNS, hier eine Umschaltstelle
+D somatisches Nervensystem :: Teil des Nervensystems für bewusste Wahrnehmung und gewollte Bewegung
+S Gas und Bremse
+N Erschreckst du, arbeitet der Sympathikus stärker. Gleichzeitig gibt das Nebennierenmark **Adrenalin** ins Blut ab. Muskeln erhalten mehr Blut, Haut und Darm weniger.
+N Kein Teil ist «gut» oder «schlecht». Erst das **Gleichgewicht** beider passt den Körper an die Lage an.
+Q Was bewirkt der Sympathikus am Herzen?
++ Es schlägt schneller
+- Es schlägt langsamer
+- Es schlägt unverändert
+! Bei Leistung muss mehr Blut fliessen.
+P Warum hat man bei grosser Aufregung oft einen trockenen Mund?
++ Der Parasympathikus regt die Speicheldrüsen weniger an
+- Der Parasympathikus regt die Speicheldrüsen stärker an
+- Das Grosshirn verschliesst den Mund
+! Verdauung ist in diesem Moment nicht dringend.
+P Welche Wirkung gehört zum Parasympathikus?
++ Der Darm arbeitet stärker
+- Die Pupillen werden weit
+- Die Bronchien werden weit
+! Er fördert alles, was der Erholung und dem Aufbau dient.
+S Der Aufbau als Skizze
+N Vom ZNS zum Organ liegen zwei Nervenzellen hintereinander. Die Umschaltung geschieht in einem **Ganglion**. Dort ist der Botenstoff immer Acetylcholin. Am Organ wirkt beim Sympathikus meist **Noradrenalin**, beim Parasympathikus **Acetylcholin**.
+N Der Sympathikus entspringt im **Brust- und Lendenteil** des Rückenmarks. Seine Ganglien bilden neben der Wirbelsäule eine Kette, den Grenzstrang. Der Parasympathikus entspringt im **Hirnstamm** und im untersten Teil des Rückenmarks.
+Q Wo entspringt der Sympathikus?
++ im Brust- und Lendenteil des Rückenmarks
+- im Hirnstamm und im Kreuzteil des Rückenmarks
+- in der Rinde des Grosshirns
+! Aus Hirnstamm und Kreuzteil kommt der Parasympathikus.
+P# Wie viele Nervenzellen liegen vom ZNS bis zum Herzmuskel hintereinander? :: 2 ! Eine bis zum Ganglion, eine vom Ganglion zum Organ.
+P Ein Medikament blockiert die Wirkung von Acetylcholin am Herzen. Was geschieht mit dem Puls?
++ Er steigt
+- Er sinkt
+- Er hört auf
+! Die Bremse durch den Parasympathikus fällt weg.
+G Der wichtigste Nerv des Parasympathikus heisst Nervus ___. :: vagus | Vagus :: Er ist ein Hirnnerv. ! Er versorgt Herz, Lunge und einen grossen Teil des Darms.
+W Sympathikus und Parasympathikus wirken oft am gleichen Organ. :: So lässt sich die Tätigkeit fein einstellen.
+W Langsames Atmen kann den Puls indirekt beeinflussen. :: Den Atem kann man steuern, und er wirkt auf das vegetative System zurück.
+F Den Darm bewegst du willentlich. :: Er wird vegetativ gesteuert und hat ein eigenes Nervennetz.
+F Im Schlaf ist das vegetative Nervensystem abgeschaltet. :: Es regelt Herz und Verdauung ständig weiter.
+C Der Teil, der auf Leistung schaltet, heisst ___. :: Sympathikus :: Ohne «Para».
+O Bringe den Weg eines Befehls in Ordnung :: ZNS :: Nervenzelle 1 :: Ganglion :: Nervenzelle 2 :: Organ
+Z Was steuert das vegetative Nervensystem?
++ die Verengung von Blutgefässen
+- das Schreiben mit der Hand
+- das Sprechen eines Satzes
+! Schreiben und Sprechen sind gewollte Bewegungen.
+X Du rennst zum Bus. Welche Veränderung passt dazu?
++ Die Bronchien werden weiter
+- Die Pupillen werden sehr eng
+- Die Verdauung läuft stärker
+! Der Sympathikus verbessert die Versorgung mit Sauerstoff.
+X Welche Aussage über die beiden Gegenspieler stimmt?
++ Beide sind ständig etwas aktiv
+- Es ist immer nur einer aktiv
+- Beide verstärken sich am Herzen
+! Je nach Lage überwiegt der eine oder der andere.
+X Was unterscheidet das somatische vom vegetativen Nervensystem?
++ Es dient gewollten Bewegungen
+- Es steuert Drüsen und Darm
+- Es arbeitet ganz ohne ZNS
+! Das vegetative System steuert innere Organe ohne Willen.
+X Wozu dient ein Ganglion im vegetativen System?
++ zum Umschalten auf die nächste Zelle
+- zum Filtern der Lymphe
+- zum Speichern von Glucose
+! Dort endet die eine Nervenzelle, und die nächste beginnt.
+FIG 2.0 intro :: Zwei Gegenspieler am Herzen: Der Sympathikus gibt Gas, der Parasympathikus bremst. :: vor der Prüfung => bei Stress; auf dem Sofa => in Ruhe
+FIG 2.2 0 :: Der Sympathikus spannt die strahlenförmigen Muskeln der Iris an. Die Pupille wird weit.
+FIG 2.3 0 :: Das Nervennetz (gelb) liegt mitten in der Darmwand und steuert ihre Muskeln weitgehend selbst.
+FIG 2.1 1 :: Zwei Nervenzellen hintereinander, hier beim Sympathikus: im Ganglion Acetylcholin, am Organ Noradrenalin (NA). :: ? => NA; steht ein Fragezeichen => steht NA für Noradrenalin

@@ -1,0 +1,253 @@
+# Herz, Blut und Kreislauf | ❤️
+SUM Wie das Herz das Blut durch zwei Kreisläufe pumpt, was im Blut schwimmt und wie Blutdruck und Lymphe entstehen.
+SRC Serlo – Das menschliche Herz | https://de.serlo.org/biologie/76985/das-menschliche-herz
+SRC Serlo – Das Blut | https://de.serlo.org/biologie/64572/das-blut
+SRC Serlo – Der Herzinfarkt | https://de.serlo.org/biologie/139475/der-herzinfarkt
+SRC Wikipedia – Blutdruck | https://de.wikipedia.org/wiki/Blutdruck
+SRC Wikipedia – Lymphatisches System | https://de.wikipedia.org/wiki/Lymphatisches_System
+LIC CC BY-SA 4.0
+
+== Ein Herz, zwei Kreisläufe
+FROM 1
+HOOK Dein Herz besteht aus zwei Pumpen, die im gleichen Takt schlagen.
+GOAL Du beschreibst den Bau des Herzens und den Weg des Blutes durch beide Kreisläufe.
+T Das Herz ist ein faustgrosser Hohlmuskel. Die **Herzscheidewand** teilt es in zwei Hälften. Jede Hälfte hat oben einen **Vorhof** und unten eine **Kammer**.
+T Die rechte Hälfte pumpt sauerstoffarmes Blut in die Lunge, das ist der **Lungenkreislauf**. Die linke Hälfte pumpt sauerstoffreiches Blut in den ganzen Körper, das ist der **Körperkreislauf**.
+T **Arterien** führen vom Herzen weg, **Venen** zum Herzen hin. Dazwischen liegen die **Kapillaren**, hauchdünne Gefässe, in denen Stoffe ausgetauscht werden. Der Name sagt nichts über den Sauerstoff.
+T **Klappen** wirken wie Ventile und lassen das Blut nur in eine Richtung fliessen. Die **Segelklappen** liegen zwischen Vorhof und Kammer, die **Taschenklappen** am Ausgang der Kammern.
+K Arterie: vom Herzen weg. Vene: zum Herzen hin.
+K Rechte Herzhälfte für die Lunge, linke für den Körper.
+K Auf Bildern ist rechts und links vertauscht, weil man die Person von vorne sieht.
+E Lungenarterie :: Sie führt vom Herzen weg, enthält aber sauerstoffarmes Blut.
+D Vorhof :: oberer Hohlraum einer Herzhälfte, der das Blut aus den Venen aufnimmt
+D Kammer :: unterer, kräftiger Hohlraum einer Herzhälfte, der das Blut in die Arterien pumpt
+D Kapillare :: feinstes Blutgefäss, durch dessen dünne Wand der Stoffaustausch läuft
+D Aorta :: Hauptschlagader, die aus der linken Kammer in den Körper führt
+S Der Weg des Blutes
+N Aus dem Körper kommt das Blut durch die Hohlvenen in den rechten Vorhof, dann in die rechte Kammer. Die **Lungenarterie** bringt es zur Lunge. Dort nimmt es Sauerstoff auf.
+N Die **Lungenvene** führt es in den linken Vorhof. Aus der linken Kammer gelangt es durch die **Aorta** in den Körper.
+Q Welches Blut fliesst in der Lungenvene?
++ sauerstoffreiches zum Herzen
+- sauerstoffarmes zum Herzen
+- sauerstoffreiches zur Lunge
+! Venen führen zum Herzen, und das Blut kommt frisch aus der Lunge.
+P Wohin gelangt das Blut aus der rechten Kammer?
++ in die Lunge
+- in den Körper
+- in den linken Vorhof
+! In den linken Vorhof kommt es erst nach der Lunge.
+P Die Wand der linken Kammer ist dicker als die der rechten. Warum?
++ Sie pumpt durch den ganzen Körper
+- Sie pumpt deutlich mehr Blut pro Schlag
+- Sie muss Sauerstoff speichern können
+! Beide Kammern werfen gleich viel Blut aus. Die linke braucht aber mehr Druck.
+S Die Gefässe
+N **Arterien** haben dicke, elastische Wände mit viel Muskulatur, denn in ihnen ist der Druck hoch. **Venen** sind weiter und dünnwandiger. Viele haben Klappen, damit das Blut nicht zurückfliesst.
+N Die Wand der **Kapillaren** besteht aus einer einzigen Zellschicht. Sauerstoff und Nährstoffe gehen hinaus, Kohlendioxid und Abfallstoffe hinein.
+Q Woran erkennst du eine Vene im Querschnitt?
++ dünne Wand, weiter Innenraum
+- dicke Wand, enger Innenraum
+- Wand aus nur einer Zellschicht
+! Die dicke Wand gehört zur Arterie, die einzelne Zellschicht zur Kapillare.
+P Warum läuft der Stoffaustausch nur in den Kapillaren?
++ Nur ihre Wand ist dünn genug
+- Nur dort ist Blut vorhanden
+- Nur dort ist der Druck maximal
+! Der Weg durch eine Zellschicht ist sehr kurz.
+S Der Herzschlag
+N In der **Systole** ziehen sich die Kammern zusammen. Die Segelklappen schliessen, die Taschenklappen öffnen sich, und das Blut wird in die Arterien gepresst.
+N In der **Diastole** erschlaffen die Kammern. Die Segelklappen öffnen sich, und die Kammern füllen sich wieder aus den Vorhöfen.
+N In Ruhe pumpt jede Herzhälfte etwa 5 Liter pro Minute, bei Anstrengung ein Mehrfaches.
+Q Was geschieht in der Systole?
++ Die Kammern pressen Blut hinaus
+- Die Kammern füllen sich mit Blut
+- Die Vorhöfe werden abgebaut
+! Systole heisst Anspannung, Diastole Entspannung.
+P Was verhindern die Segelklappen in der Systole?
++ den Rückfluss in die Vorhöfe
+- den Abfluss in die Arterien
+- den Zufluss aus den Arterien
+! Sie liegen zwischen Vorhof und Kammer und sind jetzt geschlossen.
+G Die Entspannungsphase der Kammern heisst ___. :: Diastole :: Das Gegenstück zur Systole. ! In dieser Phase füllen sich die Kammern.
+W Aus der linken Kammer entspringt die Aorta. :: Sie verteilt das sauerstoffreiche Blut im Körper.
+W Kapillaren verbinden Arterien und Venen. :: In ihnen findet der Stoffaustausch statt.
+F Arterien führen immer sauerstoffreiches Blut. :: Die Lungenarterie führt sauerstoffarmes Blut.
+F Im Herzen nimmt das Blut Sauerstoff auf. :: Das geschieht in den Kapillaren der Lunge.
+C Gefässe, die zum Herzen hinführen, heissen ___. :: Venen :: Das Gegenstück zu den Arterien.
+O Bringe den Weg des Blutes in Ordnung, beginnend im rechten Vorhof :: rechter Vorhof :: rechte Kammer :: Lungenarterie :: Lunge :: Lungenvene :: linker Vorhof :: linke Kammer :: Aorta
+Z Was trennt die linke von der rechten Herzhälfte?
++ die Herzscheidewand
+- die Segelklappe
+- das Zwerchfell
+! So mischt sich sauerstoffarmes nicht mit sauerstoffreichem Blut.
+X Welches Gefäss führt sauerstoffarmes Blut vom Herzen weg?
++ die Lungenarterie
+- die Lungenvene
+- die Aorta
+! Sie bringt es aus der rechten Kammer zur Lunge.
+X Ein Kind kommt mit einem Loch in der Herzscheidewand zur Welt. Was ist die Folge?
++ Blut beider Hälften mischt sich
+- Das Blut verliert seine Zellen
+- Die Lunge erhält gar kein Blut
+! Die Scheidewand trennt normalerweise die beiden Blutströme.
+X Welche Reihenfolge stimmt im Körperkreislauf?
++ Aorta, Kapillaren, Hohlvene
+- Hohlvene, Kapillaren, Aorta
+- Aorta, Lungenvene, Kapillaren
+! Arterie, Kapillaren, Vene: So läuft jeder Kreislauf.
+X Wann sind die Taschenklappen offen?
++ in der Systole
+- in der Diastole
+- während des ganzen Herzschlags
+! Dann strömt das Blut aus den Kammern in Aorta und Lungenarterie.
+FIG 1.0 intro :: Pumpe 1 ist die rechte Herzhälfte und versorgt die Lunge. Pumpe 2 ist die linke und versorgt den Körper.
+FIG 1.1 0 :: Die rechte Herzhälfte liegt im Bild links. Das Blut fliesst vom Vorhof in die Kammer und weiter in den Lungenstamm, der sich in die Lungenarterien teilt.
+FIG 1.2 1 :: Arterie mit dicker Wand, Vene mit dünner Wand und weitem Innenraum, winzige Kapillare (nicht massstäblich).
+FIG 1.3 1 :: Rote Blutkörperchen gehen einzeln durch die Kapillare. Der Sauerstoff durchquert nur eine Zellschicht.
+
+== Das Blut und seine Zellen
+FROM 2
+HOOK Ein Tropfen Blut ist ein flüssiges Gewebe voller Spezialisten.
+GOAL Du nennst die Bestandteile des Blutes und ihre Aufgaben.
+T Ein erwachsener Mensch hat rund fünf bis sechs Liter Blut. Es besteht aus der Flüssigkeit **Blutplasma** und aus **Blutzellen**. Plasma ist vor allem Wasser mit gelösten Salzen, Nährstoffen, Hormonen und Proteinen.
+T **Rote Blutzellen** (Erythrozyten) transportieren Sauerstoff. **Weisse Blutzellen** (Leukozyten) wehren Krankheitserreger ab. **Blutplättchen** (Thrombozyten) helfen, Wunden zu schliessen.
+T Alle Blutzellen entstehen im Knochenmark. Blut transportiert ausserdem Kohlendioxid, Abfallstoffe und Wärme.
+K Erythrozyten: Sauerstoff. Leukozyten: Abwehr. Thrombozyten: Gerinnung.
+K Sauerstoff wird an das Eisen im Hämoglobin gebunden.
+E Blutprobe schleudern :: Die Zellen setzen sich unten ab, oben steht das gelbliche Plasma.
+D Erythrozyt :: rote Blutzelle ohne Zellkern, beim Menschen scheibenförmig und in der Mitte eingedellt
+D Leukozyt :: weisse Blutzelle mit Zellkern, gehört zur Immunabwehr
+D Thrombozyt :: Blutplättchen, ein Zellbruchstück, das bei der Blutgerinnung mitwirkt
+D Hämatokrit :: Anteil der Blutzellen am Blutvolumen
+S Transport mit Hämoglobin
+N Der rote Farbstoff **Hämoglobin** ist ein Protein aus vier Teilen. Jeder Teil trägt ein Eisen-Ion und kann ein Molekül $\mathrm{O_2}$ binden.
+N Die eingedellte Form ergibt viel Oberfläche für den Gasaustausch. Die reife rote Blutzelle hat keinen Kern. So bleibt mehr Platz für Hämoglobin. Sie lebt etwa vier Monate und kann sich nicht teilen.
+Q Warum macht Eisenmangel müde?
++ Es entsteht zu wenig Hämoglobin
+- Es entstehen zu viele Blutplättchen
+- Das Blutplasma wird dadurch fest
+! Ohne genug Hämoglobin gelangt weniger Sauerstoff zu den Zellen.
+P# Wie viele Moleküle $\mathrm{O_2}$ kann ein Hämoglobin höchstens tragen? :: 4 ! Jedes der vier Teile trägt ein Eisen-Ion mit einem Sauerstoffmolekül.
+S Abwehr und Wundverschluss
+N Weisse Blutzellen können aus den Gefässen ins Gewebe kriechen. Es gibt mehrere Arten: **Granulozyten** und **Monozyten** fressen Keime, **Lymphozyten** erkennen bestimmte Erreger.
+N Bei einer Verletzung heften sich **Blutplättchen** an die Wunde und verklumpen. Danach wird aus dem Plasmaprotein Fibrinogen ein Netz aus **Fibrin**. Es hält den Pfropf fest.
+Q Was passiert bei der Blutgerinnung zuerst?
++ Blutplättchen heften sich an die Wunde
+- Rote Blutzellen bilden Antikörper
+- Ein Fibrinnetz löst die Wunde auf
+! Erst der Pfropf, dann verstärkt ihn das Fibrinnetz.
+P Im Blutbild sind sehr viele Leukozyten zu sehen. Worauf weist das am ehesten hin?
++ auf eine Infektion
+- auf Sauerstoffmangel
+- auf starken Durst
+! Leukozyten vermehren sich, wenn der Körper Erreger abwehrt.
+G Die Flüssigkeit des Blutes heisst Blut___. :: plasma :: Der Teil ohne Zellen. ! Sie ist gelblich und besteht vor allem aus Wasser.
+W Reife Erythrozyten des Menschen haben keinen Zellkern. :: Deshalb können sie sich auch nicht teilen.
+W Im Blut gibt es viel mehr rote als weisse Blutzellen. :: In einem winzigen Tropfen sind Millionen rote, aber nur einige Tausend weisse.
+F Blutplättchen transportieren Sauerstoff. :: Das tun die roten Blutzellen mit ihrem Hämoglobin.
+F Blut besteht nur aus Zellen. :: Mehr als die Hälfte ist Plasma.
+C Das Protein, das in roten Blutzellen Sauerstoff bindet, heisst ___. :: Hämoglobin :: Es gibt dem Blut die rote Farbe.
+Z Welche Blutzellen haben einen Zellkern?
++ Leukozyten
+- Erythrozyten
+- Thrombozyten
+! Thrombozyten sind nur Zellbruchstücke, reife Erythrozyten haben den Kern verloren.
+X Was gehört zum Blutplasma?
++ gelöste Glucose
+- das Hämoglobin
+- die Blutplättchen
+! Hämoglobin steckt in den roten Blutzellen.
+X Jemand hat zu wenige Thrombozyten. Was ist zu erwarten?
++ Wunden bluten länger
+- Infekte dauern länger
+- Die Atmung setzt aus
+! Der Pfropf an der Wunde bildet sich schlechter.
+X Welchen Vorteil hat die eingedellte Form der roten Blutzellen?
++ viel Oberfläche für den Gasaustausch
+- viel Platz für einen grossen Zellkern
+- viel Kraft zum Fressen von Bakterien
+! Ausserdem sind sie verformbar und passen durch enge Kapillaren.
+X Nach dem Schleudern liegen 42 % des Blutvolumens unten als Zellen. Wie heisst dieser Wert?
++ Hämatokrit
+- Hämoglobin
+- Blutdruck
+! Der Hämatokrit ist der Anteil der Zellen am Blutvolumen.
+FIG 2.0 intro :: Ein Blutstropfen, stark vergrössert: fast nur rote Blutkörperchen, dazu eine weisse Blutzelle und Blutplättchen.
+FIG 2.1 0 :: Nach dem Schleudern liegen die Zellen unten. Ihr Anteil am Volumen heisst Hämatokrit. :: Name des Anteils: ? => Hämatokrit
+FIG 2.2 0 :: Hämoglobin besteht aus vier Untereinheiten, jede mit einer Hämgruppe und einem Eisen.
+FIG 2.3 1 :: Weisse Blutzellen unterscheiden sich in der Form des Zellkerns: gelappt, nierenförmig, gross und rund.
+
+== Blutdruck und Lymphe
+FROM 1 3 4 5
+HOOK 120 zu 80: Was die beiden Zahlen bedeuten.
+GOAL Du erklärst die Blutdruckwerte und den Weg der Lymphe.
+T Zieht sich die linke Kammer zusammen, steigt der Druck in den Arterien. Das ist der **systolische** Wert, die erste Zahl. Erschlafft sie, sinkt er auf den **diastolischen** Wert, die zweite Zahl. Gemessen wird in mmHg (Millimeter Quecksilber).
+T Auf dem Weg durch die feinen Gefässe sinkt der Druck stark. In den Venen ist er klein. Dort helfen Klappen und die Muskeln der Beine, das Blut zum Herzen zurückzubringen.
+T Aus den Kapillaren tritt Flüssigkeit ins Gewebe aus. Der grösste Teil geht zurück ins Blut. Den Rest nehmen die **Lymphgefässe** auf. Diese Flüssigkeit heisst **Lymphe**. Sie fliesst durch **Lymphknoten** und mündet vor dem Herzen wieder in Venen.
+K Erste Zahl: Systole. Zweite Zahl: Diastole.
+K Lymphe ist Gewebeflüssigkeit auf dem Rückweg ins Blut. Lymphknoten filtern sie.
+E Ein Messwert :: 120 zu 80 mmHg bedeutet: höchstens 120 mmHg beim Auswurf, mindestens 80 mmHg in der Pause.
+D Blutdruck :: Druck des Blutes auf die Wand der Arterien
+D Lymphe :: Gewebeflüssigkeit, die in Lymphgefässen zurück ins Blut fliesst
+D Lymphknoten :: Filterstation im Lymphsystem mit vielen Abwehrzellen
+D Arteriosklerose :: Verengung und Verhärtung von Arterien durch Ablagerungen in der Wand
+S Zwei Zahlen
+N Die Wand der Aorta ist elastisch. Beim Auswurf dehnt sie sich, in der Pause zieht sie sich zusammen und schiebt das Blut weiter. Darum fällt der Druck nie auf null, und das Blut fliesst **gleichmässiger**.
+N Ab 140 zu 90 mmHg bei wiederholter Messung spricht man von **Bluthochdruck**. Dauerhaft erhöhter Druck schädigt die Gefässe. Er gehört wie das Rauchen zu den Risikofaktoren für **Arteriosklerose**. Die **Herzkranzgefässe** versorgen den Herzmuskel mit Blut. Verschliesst sich eines, stirbt ein Teil des Herzmuskels ab: Das ist ein Herzinfarkt.
+Q Ein Gerät zeigt 118 zu 76 mmHg. Was bedeutet 76?
++ der Druck, wenn die Kammern entspannt sind
+- der Druck, wenn die Kammern pumpen
+- die Anzahl der Herzschläge pro Minute
+! Der zweite, kleinere Wert ist der diastolische.
+P Warum sinkt der Druck in der Aorta zwischen zwei Schlägen nicht auf null?
++ Ihre gedehnte Wand drückt weiter
+- Die Venen pumpen in die Aorta zurück
+- Das Herz pumpt ohne jede Pause
+! Die elastische Wand wirkt wie ein Speicher.
+S Der Rückweg
+N In den Beinvenen ist der Druck zu klein, um das Blut allein hochzutreiben. Bewegen sich die Beinmuskeln, drücken sie die Venen zusammen. Die **Venenklappen** lassen das Blut nur nach oben.
+N Lymphgefässe beginnen blind im Gewebe. Die Lymphe nimmt auch Fett aus dem Darm mit. In den Lymphknoten prüfen Abwehrzellen sie auf Erreger. Darum schwellen die Knoten bei Infekten an.
+Q Was geschieht, wenn Lymphgefässe im Arm verstopft sind?
++ Der Arm schwillt an
+- Der Arm wird blutleer
+- Der Arm wird kürzer
+! Die überschüssige Gewebeflüssigkeit fliesst nicht mehr ab.
+P Warum hilft Gehen gegen schwere Beine?
++ Muskeln pressen das Blut nach oben
+- Muskeln öffnen die Venenwand
+- Muskeln stoppen die Lymphe
+! Das nennt man Muskelpumpe. Die Klappen verhindern den Rückfluss.
+G Lymphe wird in den Lymph___ gefiltert. :: knoten :: Am Hals kann man sie bei einem Infekt manchmal tasten. ! Dort sitzen viele Abwehrzellen.
+W Der systolische Wert ist der höhere der beiden. :: In der Systole pressen die Kammern das Blut hinaus.
+W Die Lymphe gelangt am Ende wieder ins Blut. :: Sie mündet nahe beim Herzen in grosse Venen.
+F In den Venen ist der Druck am höchsten. :: Am höchsten ist er in der Aorta.
+F Das Lymphsystem hat ein eigenes Herz als Pumpe. :: Die Lymphe wird durch Muskelbewegungen und Klappen vorangetrieben.
+C Der tiefere Blutdruckwert heisst ___ Wert. :: diastolischer | diastolische | diastolisch :: Er gehört zur Entspannung der Kammern.
+Z Wo ist der Blutdruck am grössten?
++ in der Aorta
+- in den Kapillaren
+- in den Hohlvenen
+! Auf dem Weg durch die feinen Gefässe sinkt er stark.
+X Woher stammt die Lymphe?
++ aus Flüssigkeit, die Kapillaren verlässt
+- aus Flüssigkeit, die der Magen bildet
+- aus Blut, das die Lunge nicht aufnimmt
+! Was nicht ins Blut zurückkehrt, sammeln die Lymphgefässe.
+X Was passiert bei einem Herzinfarkt?
++ Ein Herzkranzgefäss verschliesst sich
+- Eine Herzklappe öffnet sich zu weit
+- Die Herzscheidewand löst sich auf
+! Der Muskel dahinter erhält keinen Sauerstoff und stirbt ab.
+X Warum schwellen bei einem Infekt Lymphknoten an?
++ Abwehrzellen vermehren sich darin
+- Blutplättchen verstopfen sie
+- Fett sammelt sich darin an
+! Lymphknoten sind Filterstationen der Abwehr.
+X Wofür sind die Klappen in den Beinvenen da?
++ Sie verhindern den Rückfluss
+- Sie erzeugen den Blutdruck
+- Sie filtern die Erreger
+! So fliesst das Blut nur Richtung Herz.
+FIG 3.1 0 :: Druckverlauf über drei Herzschläge, hier mit 118 mmHg als höchstem und 76 mmHg als tiefstem Wert.
+FIG 3.3 0 :: Links wirft das Herz aus, die Aorta wird weit. Rechts füllt sich das Herz, die Aorta wird enger und schiebt das Blut weiter.
+FIG 3.4 1 :: Aus der Kapillare tritt Flüssigkeit aus. Den Rest, der nicht zurückkehrt, nimmt das Lymphgefäss auf.

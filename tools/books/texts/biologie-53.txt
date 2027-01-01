@@ -1,0 +1,180 @@
+# Die fünf Wirbeltierklassen | 🐸
+SUM Haut, Atmung, Fortpflanzung und Körpertemperatur bei Fischen, Amphibien, Reptilien, Vögeln und Säugetieren.
+SRC Serlo – Was Fische ausmacht | https://de.serlo.org/biologie/32173/was-fische-ausmacht
+SRC Serlo – Was Amphibien ausmacht | https://de.serlo.org/biologie/27365/was-amphibien-ausmacht
+SRC Serlo – Was Reptilien ausmacht | https://de.serlo.org/biologie/27471/was-reptilien-ausmacht
+SRC Serlo – Was Vögel ausmacht | https://de.serlo.org/biologie/27475/was-voegel-ausmacht
+SRC Serlo – Was Säugetiere ausmacht | https://de.serlo.org/biologie/28380/was-saeugetiere-ausmacht
+SRC Serlo – Warum können Vögel fliegen? | https://de.serlo.org/biologie/27566/warum-koennen-voegel-fliegen
+LIC CC BY-SA 4.0
+
+== Fische und Amphibien
+FROM 1 2
+HOOK Ein Frosch beginnt sein Leben fast wie ein Fisch.
+GOAL Du beschreibst die Merkmale von Fischen und Amphibien.
+T Alle Wirbeltiere haben eine **Wirbelsäule**, einen Schädel und ein Skelett im Inneren. Man teilt sie in fünf Klassen: **Fische, Amphibien, Reptilien, Vögel, Säugetiere**.
+T **Fische** leben im Wasser. Sie haben **Flossen**, meist **Schuppen** in einer schleimigen Haut und atmen mit **Kiemen**. Lungenfische können zusätzlich Luft atmen. Die meisten legen Eier, die im Wasser befruchtet werden.
+T **Amphibien** sind zum Beispiel Frösche, Kröten, Molche und Salamander. Ihre Haut ist **nackt, dünn und feucht**. Die Eier haben keine Schale und liegen meist im Wasser. Die Larven atmen mit Kiemen, die Erwachsenen meist mit einfachen Lungen und durch die **Haut**.
+T Beide Klassen sind **wechselwarm**: Ihre Körpertemperatur folgt der Umgebung. Nur wenige Fische wie der Thunfisch halten Teile des Körpers wärmer als das Wasser.
+K Fische: Flossen, Schuppen, Kiemen.
+K Amphibien: feuchte nackte Haut, Larve im Wasser, Metamorphose.
+E Kaulquappe :: Sie hat einen Ruderschwanz und Kiemen. Der Frosch hat Beine und Lungen und keinen Schwanz mehr.
+D Kiemen :: dünne, gut durchblutete Organe für die Atmung im Wasser
+D Schwimmblase :: gasgefülltes Organ, mit dem viele Fische im Wasser schweben
+D Metamorphose :: starker Umbau des Körpers von der Larve zum erwachsenen Tier
+D wechselwarm :: Die Körpertemperatur ändert sich mit der Umgebung.
+S Leben im Wasser
+N Das Wasser strömt durch das Maul hinein, an den Kiemen vorbei und hinter dem **Kiemendeckel** hinaus. Dabei geht Sauerstoff aus dem Wasser ins Blut über.
+N Die **Schwimmblase** verändert das Volumen und damit den Auftrieb. Haie haben keine. Sie sinken ab, wenn sie nicht schwimmen.
+Q Wie nimmt ein Fisch Sauerstoff auf?
++ mit den Kiemen aus dem Wasser
+- mit der Lunge aus der Luft
+- mit der Schwimmblase aus der Luft
+! An den Kiemen strömt ständig Wasser mit gelöstem Sauerstoff vorbei.
+P Ein Fisch lässt Gas in seine Schwimmblase strömen. Was geschieht?
++ Er steigt leichter auf
+- Er sinkt schneller ab
+- Er atmet schneller aus
+! Sein Volumen und damit der Auftrieb werden grösser.
+S Zwischen Wasser und Land
+N Durch die dünne Haut der Amphibien gelangt Sauerstoff direkt ins Blut. Das geht nur, wenn sie **feucht** bleibt. Darum meiden die meisten Arten trockene Orte.
+N **Froschlurche** sind gedrungen und haben lange Sprungbeine. **Schwanzlurche** wie Molche sind langgestreckt und behalten den Schwanz. Viele Arten sind bedroht, weil Lebensräume verschwinden und Pilzkrankheiten sich ausbreiten.
+Q Warum müssen die meisten Amphibien feucht bleiben?
++ Sie atmen auch durch die Haut
+- Sie trinken nur mit den Füssen
+- Sie haben dicke Schuppen aus Horn
+! Gase gehen nur durch eine feuchte, dünne Schicht.
+P Woran erkennst du, dass ein Molch kein Reptil ist?
++ an der nackten, feuchten Haut
+- an den vier gleich langen Beinen
+- an der Wirbelsäule im Rücken
+! Eidechsen sehen ähnlich aus, haben aber trockene Hornschuppen.
+P Welches Organ für die Atmung hat eine junge Kaulquappe?
++ Kiemen
+- Lungen
+- Tracheen
+! Die Lungen entstehen erst während der Metamorphose.
+G Die Verwandlung der Kaulquappe zum Frosch heisst ___. :: Metamorphose :: Griechisch für Umgestaltung. ! Dabei ändern sich Atmung, Beine und Ernährung.
+W Die meisten Fische und die Amphibien sind wechselwarm. :: Ihre Körpertemperatur folgt der Umgebung.
+W Der Hai ist ein Fisch. :: Er hat Flossen und Kiemen. Sein Skelett besteht aus Knorpel.
+F Amphibien legen Eier mit fester Schale. :: Die Eier sind nur von Gallerte umgeben und trocknen leicht aus.
+F Alle Fische haben eine Schwimmblase. :: Haien fehlt sie zum Beispiel.
+C Die Atmungsorgane der Fische heissen ___. :: Kiemen :: Sie liegen oft unter einem Deckel.
+O Bringe die Entwicklung des Frosches in Ordnung :: Laich im Wasser :: Kaulquappe mit Kiemen :: Hinterbeine wachsen :: Schwanz wird zurückgebildet :: Frosch mit Lungen
+Z Welche Klasse hat nackte, feuchte Haut?
++ Amphibien
+- Reptilien
+- Fische
+! Reptilien haben Hornschuppen, Fische meist Schuppen in der Haut.
+X Warum sind viele Amphibien zur Fortpflanzung auf Wasser angewiesen?
++ Ihre Eier haben keine schützende Schale
+- Ihre Jungen trinken dort Milch
+- Ihre Eier haben eine harte Kalkschale
+! An der Luft würden sie austrocknen.
+X Welches Merkmal haben Fische und Amphibien gemeinsam?
++ die Wirbelsäule
+- die Federn
+- die Hornschuppen
+! Sie ist das Merkmal aller Wirbeltiere.
+X Warum bewegt sich ein Frosch an einem kalten Morgen nur langsam?
++ Sein Körper ist so kalt wie die Umgebung
+- Seine Lunge arbeitet nur im Sommer
+- Sein Blut ist am Morgen zu dünn
+! Bei tiefer Temperatur läuft der Stoffwechsel langsamer.
+X Ein Tier hat vier gleich lange Beine, einen Schwanz und feuchte Haut. Was ist es?
++ ein Schwanzlurch
+- ein Froschlurch
+- eine Echse
+! Molche und Salamander gehören dazu.
+FIG 1.0 intro :: Aussen verschieden, innen gleich: Die Wirbelsäule (gelb) stützt Hai und Frosch.
+FIG 1.1 0 :: Das Wasser strömt durch das Maul ein und an den Kiemen vorbei seitlich hinaus.
+FIG 1.2 1 :: Vom Laich zum Frosch: Aus Kiemen werden Lungen (gelb).
+
+== Reptilien, Vögel und Säugetiere
+FROM 3 4 5 6
+HOOK Ein kleiner Teich im Ei machte die Wirbeltiere unabhängig vom Wasser.
+GOAL Du vergleichst Reptilien, Vögel und Säugetiere nach Haut, Atmung, Fortpflanzung und Temperatur.
+T **Reptilien** sind Echsen, Schlangen, Krokodile und Schildkröten. Ihre Haut ist **trocken** und hat **Hornschuppen**, die vor dem Austrocknen schützen. Sie atmen mit Lungen und sind wechselwarm. Die meisten legen Eier mit Schale an Land. Einige, zum Beispiel die Kreuzotter, bringen lebende Junge zur Welt.
+T **Vögel** haben **Federn**, Flügel und einen Schnabel aus Horn. Sie atmen mit Lungen und legen Eier mit harter **Kalkschale**. Sie sind gleichwarm. Ihre nächsten lebenden Verwandten sind die Krokodile.
+T **Säugetiere** haben **Haare** und **Milchdrüsen**. Fast alle bringen lebende Junge zur Welt und säugen sie. Auch sie sind gleichwarm.
+K Die Körperbedeckung verrät die Klasse: Hornschuppen, Federn oder Haare.
+K Gleichwarm sind als ganze Klassen nur Vögel und Säugetiere.
+E Delfin :: Er atmet mit Lungen, säugt seine Jungen und ist gleichwarm. Darum ist er ein Säugetier und kein Fisch.
+D gleichwarm :: Die Körpertemperatur bleibt trotz wechselnder Umgebung fast gleich.
+D Amnion :: Hülle um den Embryo, gefüllt mit Flüssigkeit
+D Keratin :: Protein, aus dem Hornschuppen, Federn und Haare bestehen
+D Kloake :: gemeinsamer Ausgang für Kot, Harn und Geschlechtszellen
+S Unabhängig vom Wasser
+N Bei Reptilien, Vögeln und Säugetieren schwimmt der Embryo in der Flüssigkeit des **Amnions**. Die Befruchtung geschieht im Körper. Larven im Wasser gibt es nicht mehr.
+N Reptilien **häuten** sich regelmässig. Um warm zu werden, legen sie sich in die Sonne. Dafür kommen sie mit wenig Nahrung aus.
+Q Was schützt Reptilien vor dem Austrocknen?
++ Hornschuppen
+- Federn
+- Schleim
+! Die Haut lässt kaum Wasser durch.
+P Warum müssen Reptilien zur Eiablage nicht ins Wasser?
++ Schale und Amnion halten das Ei feucht
+- Die Jungen atmen schon im Ei mit Kiemen
+- Die Eier werden mit Milch ernährt
+! Meeresschildkröten kommen zur Eiablage sogar an Land.
+S Leicht gebaut: der Vogel
+N Viele Knochen der Vögel sind hohl und enthalten Luft. Der Schnabel ist leichter als ein Kiefer mit Zähnen. Die Verdauung ist schnell. Der Körper hat **Stromlinienform**.
+N Federn bilden die Tragfläche und halten eine **Luftschicht** fest, die den Körper warm hält.
+Q Welche Anpassung macht Vögel leichter?
++ hohle Knochen
+- ein schweres Gebiss
+- eine lange Verdauung
+! Sie sind trotzdem stabil.
+P Nicht alle Vögel können fliegen. Woran erkennst du auch einen Strauss als Vogel?
++ an den Federn
+- an den zwei Beinen
+- an der Körpergrösse
+! Heute haben nur Vögel Federn.
+S Haare und Milch
+N Säugetiere haben meist verschieden geformte Zähne und wechseln sie **einmal**. Viele haben äussere Ohrmuscheln.
+N Es gibt Ausnahmen: Das **Schnabeltier** legt Eier, säugt seine Jungen aber. Bei Beuteltieren wie dem Känguru kommen die Jungen sehr unreif zur Welt.
+Q Warum zählt das Schnabeltier zu den Säugetieren?
++ Es hat Haare und gibt Milch
+- Es hat einen breiten Schnabel
+- Es legt Eier mit einer Schale
+! Fell und Milchdrüsen entscheiden, nicht die Art der Geburt.
+P Welcher Nachteil gehört zu einem gleichwarmen Körper?
++ Er braucht viel Nahrung
+- Er ist nachts unbeweglich
+- Er friert im Winter stets ein
+! Die Wärme stammt aus der Zellatmung. Dafür kann das Tier auch bei Kälte aktiv sein.
+G Hornschuppen, Federn und Haare bestehen aus ___. :: Keratin | Horn :: Auch Fingernägel bestehen daraus. ! Keratin ist ein Protein.
+W Krokodile sind mit Vögeln näher verwandt als mit Eidechsen. :: Vögel und Krokodile haben einen jüngeren gemeinsamen Vorfahren.
+W Wale atmen mit Lungen. :: Sie sind Säugetiere und müssen zum Atmen auftauchen.
+F Fledermäuse sind Vögel, weil sie fliegen. :: Sie haben Fell und säugen ihre Jungen.
+F Reptilien haben kaltes Blut. :: Ihre Temperatur folgt der Umgebung. In der Sonne können sie sehr warm werden.
+C Tiere mit fast konstanter Körpertemperatur nennt man ___. :: gleichwarm :: Das Gegenteil von wechselwarm.
+Z Welche Klassen sind gleichwarm?
++ Vögel und Säugetiere
+- Vögel und Reptilien
+- Säugetiere und Amphibien
+! Alle anderen Klassen sind in der Regel wechselwarm.
+X Ein Tier hat trockene Hornschuppen, Lungen und legt Eier an Land. Was ist es?
++ ein Reptil
+- ein Amphibium
+- ein Fisch
+! Amphibien haben nackte, feuchte Haut, Fische atmen mit Kiemen.
+X Welches Merkmal haben Reptilien, Vögel und Säugetiere gemeinsam?
++ Lungen
+- Federn
+- Milchdrüsen
+! Alle drei sind Landwirbeltiere oder stammen von solchen ab.
+X In einer kühlen Nacht sinkt die Temperatur von 25 °C auf 10 °C. Wessen Körpertemperatur bleibt fast gleich?
++ die der Maus
+- die der Eidechse
+- die des Frosches
+! Die Maus ist als Säugetier gleichwarm.
+X Wozu dient das Amnion?
++ Es umgibt den Embryo mit Flüssigkeit
+- Es versorgt den Embryo mit Milch
+- Es ersetzt dem Embryo die Lunge
+! So kann er sich auch an Land entwickeln.
+FIG 2.0 intro :: Der Delfin holt Luft an der Oberfläche, der Fisch nimmt Sauerstoff aus dem Wasser auf.
+FIG 2.1 0 :: Im Ei der Schildkröte schwimmt der Embryo in der Flüssigkeit des Amnions.
+FIG 2.2 1 :: Das Federkleid hält eine Luftschicht fest. Sie leitet Wärme schlecht.
+FIG 2.3 2 :: Die schräge Linie zeigt ein wechselwarmes, die waagrechte ein gleichwarmes Tier (schematisch).

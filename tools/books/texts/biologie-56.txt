@@ -1,0 +1,199 @@
+# Variabilität, Selektion, Gendrift, Isolation | 🦋
+SUM Wie Unterschiede entstehen, wie Umwelt und Zufall den Genpool verändern und wie neue Arten entstehen.
+SRC Serlo – Selektion | https://de.serlo.org/biologie/115146/selektion
+SRC Serlo – Gendrift | https://de.serlo.org/biologie/115141/gendrift
+SRC Serlo – Isolation | https://de.serlo.org/biologie/115148/isolation
+SRC Serlo – Allopatrische Artbildung | https://de.serlo.org/biologie/111578/allopatrische-artbildung
+SRC Serlo – Sympatrische Artbildung | https://de.serlo.org/biologie/111603/sympatrische-artbildung
+SRC Serlo – Rekombination | https://de.serlo.org/biologie/115139/rekombination
+LIC CC BY-SA 4.0
+
+== Variabilität und Selektion
+FROM 1 6
+HOOK Der gleiche Falter ist auf einem Baum unsichtbar und auf dem nächsten ein leichtes Ziel.
+GOAL Du erklärst die Ursachen der Variabilität und die Formen der Selektion.
+T **Variabilität** heisst: Die Individuen einer Population sind verschieden. Erbliche Unterschiede entstehen durch **Mutation** und **Rekombination**. Nicht erbliche entstehen durch die Umwelt, zum Beispiel durch mehr Futter. Nur erbliche zählen für die Evolution.
+T **Selektion** heisst: Individuen mit bestimmten erblichen Merkmalen haben mehr Nachkommen. Auslöser sind **Selektionsfaktoren**. Abiotische sind Kälte, Licht oder Trockenheit. Biotische sind Fressfeinde, Parasiten oder Konkurrenz.
+T Man unterscheidet drei Wirkungen. **Gerichtet**: Ein Extrem ist im Vorteil, der Durchschnitt verschiebt sich. **Stabilisierend**: Der Durchschnitt ist im Vorteil. **Disruptiv**: Beide Extreme sind im Vorteil.
+T Bei der **sexuellen Selektion** entscheidet der Erfolg bei der Partnersuche, bei der **künstlichen** der Mensch durch Zucht.
+K Ohne Variabilität keine Selektion.
+K Selektion setzt am Phänotyp an und verändert dadurch den Genpool.
+E Birkenspanner :: Auf hellen Stämmen waren helle Falter getarnt. Als Russ die Stämme schwärzte, wurden dunkle häufiger.
+D Variabilität :: Verschiedenheit der Individuen einer Population
+D Modifikation :: nicht erblicher Unterschied, den die Umwelt verursacht
+D Selektionsfaktor :: Einfluss der Umwelt, der bestimmt, wer mehr Nachkommen hat
+D gerichtete Selektion :: Auslese, die den Durchschnitt eines Merkmals verschiebt
+D stabilisierende Selektion :: Auslese, die Extreme benachteiligt und den Durchschnitt erhält
+S Woher die Unterschiede kommen
+N Bei der Meiose werden mütterliche und väterliche Chromosomen zufällig verteilt. Bei $n$ Paaren gibt es $2^n$ mögliche Keimzellen. Beim Menschen mit 23 Paaren sind das über acht Millionen. Dazu kommen **Crossing-over** und die zufällige Befruchtung.
+N Stecklinge einer Pflanze sind erblich gleich. Auf gutem Boden werden sie trotzdem grösser als auf magerem. Das ist eine **Modifikation**. Ihre Samen erben die Grösse nicht.
+Q Welche Unterschiede sind für die Evolution wichtig?
++ die erblichen
+- die antrainierten
+- die durch Futter
+! Nur sie gelangen in die nächste Generation.
+P# Eine Zelle hat 3 Chromosomenpaare. Wie viele verschiedene Keimzellen sind ohne Crossing-over möglich? :: 8 ! $2^3=8$.
+S Der Birkenspanner
+N Vor der Industrialisierung waren dunkle Falter in England selten. Mit dem **Russ** der Fabriken wurden sie in manchen Gebieten zur grossen Mehrheit. Als die Luft sauberer wurde, kehrten die hellen zurück.
+N Der dunkle Typ entstand durch eine **Mutation**, nicht durch den Russ. Vögel frassen auf dunklen Stämmen vor allem helle Falter.
+Q Was war beim Birkenspanner der Selektionsfaktor?
++ Vögel, die auffällige Falter fressen
+- Falter, die ihre Flügel umfärben
+- Mutationen, die der Russ auslöst
+! Die Farbe des Untergrunds entscheidet, wer auffällt.
+P Die Luft wird sauberer, die Stämme werden wieder hell. Was ist zu erwarten?
++ Helle Falter werden häufiger
+- Dunkle Falter werden häufiger
+- Die Anteile bleiben genau gleich
+! Jetzt fallen die dunklen auf.
+S Formen der Selektion
+N Sehr leichte und sehr schwere Neugeborene hatten früher schlechtere Chancen. Das mittlere Gewicht war im Vorteil: **stabilisierende** Selektion.
+N Der lange Schwanz des Pfauhahns behindert ihn beim Fliehen. Weibchen bevorzugen aber prächtige Männchen. Das ist **sexuelle** Selektion.
+Q In einer Dürre gibt es nur grosse, harte Samen. Vögel mit dickem Schnabel überleben häufiger. Welche Selektion ist das?
++ gerichtete
+- stabilisierende
+- disruptive
+! Der Durchschnitt verschiebt sich in eine Richtung, hier zu dickeren Schnäbeln.
+P Kleine und grosse Schnäbel sind im Vorteil, mittlere im Nachteil. Welche Selektion ist das?
++ disruptive
+- gerichtete
+- stabilisierende
+! Eine Population kann sich so in zwei Gruppen aufspalten.
+P Welches Beispiel gehört zur künstlichen Selektion?
++ die Zucht von Hunderassen
+- die Tarnung des Birkenspanners
+- der Schwanz des Pfauhahns
+! Hier wählt der Mensch aus, wer sich fortpflanzt.
+G Ein nicht erblicher Unterschied durch die Umwelt heisst ___. :: Modifikation :: Denk an «modifizieren». ! Er wird nicht an Nachkommen weitergegeben.
+W Trockenheit ist ein abiotischer Selektionsfaktor. :: Sie geht nicht von Lebewesen aus.
+W Ein Merkmal kann je nach Umwelt Vorteil oder Nachteil sein. :: Helle Flügel nützen nur auf hellem Grund.
+F Selektion erzeugt neue Merkmale. :: Sie liest nur unter vorhandenen aus. Neues entsteht durch Mutation.
+F Bei stabilisierender Selektion findet gar keine Auslese statt. :: Extreme Varianten werden ständig ausgelesen.
+C Lebewesen als Selektionsfaktoren, etwa Feinde und Parasiten, nennt man ___. :: biotisch | biotische :: «Bio» heisst Leben.
+O Bringe die Anpassung des Birkenspanners in Ordnung :: Dunkle Falter entstehen durch Mutation :: Russ schwärzt die Stämme :: Vögel fressen mehr helle Falter :: Dunkle Falter haben mehr Nachkommen :: Das dunkle Allel wird häufiger
+Z Welches ist eine Folge von Variabilität?
++ Selektion wird möglich
+- Alle Nachkommen sind gleich
+- Mutationen hören ganz auf
+! Gibt es keine Unterschiede, kann nichts ausgelesen werden.
+X Zwei Löwenzahnpflanzen sind erblich gleich. Eine wächst im Gebirge klein, eine im Tal gross. Was ist das?
++ eine Modifikation
+- eine Mutation
+- eine Gendrift
+! Nur die Umwelt ist verschieden.
+X Welcher Faktor ist biotisch?
++ ein Parasit
+- der Frost
+- das Licht
+! Er ist selbst ein Lebewesen.
+X Die Umwelt bleibt lange gleich, und mittlere Körpergrössen sind im Vorteil. Welche Selektion ist das?
++ stabilisierende
+- gerichtete
+- disruptive
+! Die Extreme werden benachteiligt, der Durchschnitt bleibt.
+X Warum kann ein auffälliges Merkmal trotz Gefahr häufig werden?
++ Es bringt mehr Paarungen
+- Es schützt vor Mutationen
+- Es entsteht durch Übung
+! Das ist sexuelle Selektion, etwa beim Pfau.
+FIG 1.0 intro :: Der Untergrund entscheidet: Auf hellem und auf dunklem Stamm fällt je ein anderer Falter auf.
+FIG 1.1 0 :: Zwei Chromosomenpaare ergeben vier verschiedene Keimzellen.
+FIG 1.2 1 :: Auf dunkler Rinde nimmt der Anteil dunkler Falter zu (schematisch).
+
+== Gendrift, Isolation und neue Arten
+FROM 2 3 4 5
+HOOK Manchmal überlebt nicht, wer am besten passt, sondern wer gerade Glück hat.
+GOAL Du erklärst Gendrift und Isolation und wie daraus neue Arten entstehen.
+T **Gendrift** ist eine zufällige Veränderung der Allelhäufigkeit. In kleinen Populationen wirkt sie stark, in grossen kaum.
+T Beim **Flaschenhalseffekt** überlebt nach einer Katastrophe nur ein zufälliger Rest. Beim **Gründereffekt** besiedeln wenige Tiere ein neues Gebiet und bringen nur einen Teil der Allele mit. Beide Male sinkt die genetische Vielfalt.
+T **Isolation** unterbricht den Genfluss zwischen Gruppen. Räumlich geschieht das durch Gebirge, Meer oder Fluss. **Fortpflanzungsisolation** heisst: Gruppen paaren sich nicht erfolgreich, zum Beispiel wegen verschiedener Brutzeiten oder Balz.
+T Getrennte Gruppen verändern sich verschieden. Können sie sich am Ende nicht mehr fruchtbar fortpflanzen, sind zwei **Arten** entstanden.
+K Selektion: Vorteil entscheidet. Gendrift: Zufall entscheidet.
+K Ohne Isolation mischen sich die Allele immer wieder.
+E Gepard :: Alle heutigen Geparde sind einander genetisch sehr ähnlich. Man erklärt das mit Flaschenhälsen in der Vergangenheit.
+D Gendrift :: zufällige Änderung der Allelhäufigkeit in einer Population
+D Flaschenhalseffekt :: Verlust von Allelen, weil nur wenige zufällig überleben
+D Gründereffekt :: Verlust von Allelen, weil wenige Individuen eine neue Population gründen
+D Genfluss :: Austausch von Allelen zwischen Populationen durch Wanderung und Paarung
+D allopatrische Artbildung :: Entstehung einer neuen Art nach räumlicher Trennung
+D sympatrische Artbildung :: Entstehung einer neuen Art im gleichen Gebiet
+S Der Zufall
+N Ein Vulkan zerstört die Nester auf einer Seite der Insel. Wer überlebt, hängt vom **Ort** ab, nicht vom Merkmal. Ein Allel kann so ganz verschwinden, auch ein nützliches.
+N Wenig Vielfalt ist ein Risiko: Kommt eine neue Krankheit, fehlen vielleicht gerade die **widerstandsfähigen** Varianten.
+Q Worin unterscheidet sich Gendrift von Selektion?
++ Bei Gendrift entscheidet der Zufall
+- Bei Gendrift entscheidet die Anpassung
+- Bei Gendrift entscheidet der Mensch
+! Das Merkmal selbst spielt keine Rolle.
+P Drei Vögel werden auf eine leere Insel verweht und vermehren sich dort. Welcher Effekt ist das?
++ Gründereffekt
+- Flaschenhalseffekt
+- Modifikation
+! Die neue Population hat nur die Allele dieser drei Vögel.
+P In welcher Population wirkt Gendrift am stärksten?
++ in einer mit 20 Tieren
+- in einer mit 2000 Tieren
+- in einer mit 200 000 Tieren
+! In kleinen Gruppen verändert schon ein einzelner Zufall die Anteile stark.
+S Barrieren
+N Vor der Befruchtung wirken: verschiedene **Zeiten**, verschiedene **Lebensräume**, verschiedenes **Balzverhalten**, nicht passende Organe. Nach der Befruchtung wirken: Der Keim stirbt, oder die Nachkommen sind unfruchtbar.
+N Pferd und Esel können Nachkommen haben, das **Maultier**. Es ist aber fast immer unfruchtbar. Darum sind Pferd und Esel zwei Arten.
+Q Zwei Froscharten leben im gleichen Teich, laichen aber in verschiedenen Monaten. Welche Isolation ist das?
++ zeitliche
+- räumliche
+- mechanische
+! Sie begegnen sich nicht zur gleichen Fortpflanzungszeit.
+P Warum gelten Pferd und Esel als verschiedene Arten?
++ Ihre Nachkommen sind fast immer unfruchtbar
+- Sie können sich gar nicht paaren
+- Sie sehen nicht genau gleich aus
+! Zu einer Art gehört, wer miteinander fruchtbare Nachkommen hat.
+S Aus einer Art werden zwei
+N **Allopatrisch**: Ein Gebirge oder ein Meeresarm trennt eine Population. Auf beiden Seiten wirken andere Mutationen, andere Selektion und Gendrift.
+N **Sympatrisch**: Die Trennung entsteht ohne räumliche Barriere. Bei Pflanzen verdoppelt sich manchmal der ganze **Chromosomensatz**. Solche Pflanzen können sich mit der Ausgangsart nicht mehr fruchtbar kreuzen.
+Q Was ist der erste Schritt der allopatrischen Artbildung?
++ eine räumliche Trennung
+- eine gemeinsame Balz
+- eine Verdopplung der Chromosomen
+! Erst danach entwickeln sich die Gruppen verschieden.
+P Zwei Gruppen waren lange getrennt und treffen sich wieder. Woran erkennst du, dass zwei Arten entstanden sind?
++ Sie haben keine fruchtbaren Nachkommen
+- Sie fressen nicht ganz dasselbe Futter
+- Sie sind nicht mehr genau gleich gross
+! Die Fortpflanzungsisolation ist entscheidend.
+G Überlebt nach einer Katastrophe nur ein zufälliger Rest, heisst das ___effekt. :: Flaschenhals | Flaschenhalseffekt :: Durch den engen Teil einer Flasche passt nur wenig. ! Auf Englisch heisst er Bottleneck.
+W Gendrift kann ein nützliches Allel auslöschen. :: Der Zufall nimmt auf Nutzen keine Rücksicht.
+W Isolation allein macht noch keine neue Art. :: Es braucht danach Mutation, Selektion oder Gendrift.
+F Gendrift macht eine Population immer besser angepasst. :: Sie wirkt zufällig, Anpassung entsteht durch Selektion.
+F Neue Arten entstehen nur auf Inseln. :: Jede Barriere kann trennen, und auch im gleichen Gebiet entstehen Arten.
+C Die Artbildung nach räumlicher Trennung heisst ___. :: allopatrisch | allopatrische :: Griechisch «allos» heisst anders.
+O Bringe die allopatrische Artbildung in Ordnung :: eine gemeinsame Population :: Barriere trennt die Population :: Gruppen verändern sich verschieden :: keine fruchtbare Fortpflanzung mehr :: zwei Arten
+Z Was haben Flaschenhals- und Gründereffekt gemeinsam?
++ Die genetische Vielfalt nimmt ab
+- Die Population wird sofort grösser
+- Die am besten Angepassten überleben
+! Nur ein zufälliger Teil der Allele bleibt übrig.
+X Von einer Robbenart überlebten wegen der Jagd nur sehr wenige Tiere. Heute gibt es wieder viele, aber ihre Gene sind fast gleich. Warum?
++ Sie stammen alle von wenigen ab
+- Sie leben alle im gleichen Meer
+- Sie fressen alle den gleichen Fisch
+! Das ist ein Flaschenhalseffekt.
+X Vögel zweier Gruppen singen so verschieden, dass sich die Weibchen nur für die eigenen Männchen interessieren. Was liegt vor?
++ Isolation durch Verhalten
+- Isolation durch ein Gebirge
+- Isolation durch Unfruchtbarkeit
+! Es kommt gar nicht zur Paarung.
+X Was verhindert meist, dass aus zwei Nachbargruppen zwei Arten werden?
++ der Genfluss zwischen ihnen
+- die Mutationen in beiden
+- die Selektion in beiden
+! Die Allele werden ständig ausgetauscht.
+X Bei einer Pflanze hat sich der Chromosomensatz verdoppelt, und sie ist mit der Ausgangsart nicht mehr kreuzbar. Welche Artbildung ist das?
++ sympatrische
+- allopatrische
+- künstliche
+! Es gab keine räumliche Trennung.
+FIG 2.0 intro :: Die Asche trifft zufällig die Nester der gelben Vögel. Mit ihrer Farbe hat das nichts zu tun.
+FIG 2.1 0 :: Flaschenhalseffekt: Von vier Allelen (Farben) bleiben nach der Katastrophe nur zwei.
+FIG 2.2 0 :: Gründereffekt: Drei Vögel bringen nur einen Teil der Allele auf die neue Insel.
+FIG 2.3 1 :: Zeitliche Isolation: Die Brutzeiten von Gruppe A und B überschneiden sich nicht (schematisch).

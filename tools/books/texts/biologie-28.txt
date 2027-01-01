@@ -1,0 +1,180 @@
+# Hormone | 📨
+SUM Wie Hormone als Botenstoffe wirken, wie zwei Gegenspieler den Blutzucker regeln und wie Hormone den weiblichen Zyklus steuern.
+SRC Serlo – Was sind Hormone? | https://de.serlo.org/biologie/40346/was-sind-hormone
+SRC Serlo – Menstruationszyklus | https://de.serlo.org/biologie/265314/menstruationszyklus
+SRC Serlo – Die Leber | https://de.serlo.org/biologie/77705/die-leber
+LIC CC BY-SA 4.0
+
+== Botenstoffe im Blut: das Beispiel Blutzucker
+FROM 1 3
+HOOK Zwei Hormone halten deinen Blutzucker in einem schmalen Bereich, Tag und Nacht.
+GOAL Du erklärst das Prinzip der Hormone und die Regelung des Blutzuckers.
+T **Hormone** sind Botenstoffe. Drüsenzellen geben sie ins Blut ab, und sie gelangen überallhin. Es reagieren aber nur **Zielzellen** mit dem passenden **Rezeptor**. Es ist wie bei Schlüssel und Schloss. Schon winzige Mengen wirken.
+T Der **Blutzucker** ist die Konzentration von Glucose im Blut. Steigt er nach dem Essen, geben die Beta-Zellen der **Bauchspeicheldrüse** **Insulin** ab. Insulin lässt Muskel- und Fettzellen Glucose aufnehmen. Die Leber speichert sie als **Glykogen**. Der Blutzucker sinkt.
+T Sinkt er zu tief, geben die Alpha-Zellen **Glukagon** ab. Die Leber baut dann Glykogen ab und gibt Glucose ins Blut. Der Blutzucker steigt.
+T Das Ergebnis wirkt auf die Ursache zurück und bremst sie. Das heisst **negative Rückkopplung**.
+K Insulin senkt, Glukagon erhöht den Blutzucker.
+K Nur Zellen mit passendem Rezeptor reagieren auf ein Hormon.
+E Nach dem Kuchen :: Blutzucker steigt, Insulin steigt, Zellen nehmen Glucose auf, Blutzucker sinkt, Insulin sinkt.
+D Hormon :: Botenstoff aus Drüsenzellen, der mit dem Blut zu den Zielzellen gelangt
+D Zielzelle :: Zelle mit dem passenden Rezeptor für ein Hormon
+D Glykogen :: Speicherform der Glucose in Leber und Muskeln
+D Gegenspieler :: zwei Hormone mit entgegengesetzter Wirkung
+D negative Rückkopplung :: Regelung, bei der das Ergebnis den auslösenden Vorgang bremst
+S Wie Hormone wirken
+N Nach dem Bau gibt es zwei grosse Gruppen. **Peptidhormone** wie Insulin sind wasserlöslich. Sie binden aussen an die Zelle. **Steroidhormone** wie Östrogen und Testosteron sind fettlöslich. Sie gehen durch die Membran und wirken im Inneren.
+N Andere Hormone gehören zu keiner der beiden Gruppen: **Thyroxin** aus der Schilddrüse steigert den Stoffwechsel, **Adrenalin** aus den Nebennieren bereitet auf Anstrengung vor.
+Q Warum reagieren nicht alle Zellen auf ein Hormon?
++ Vielen fehlt der passende Rezeptor
+- Viele haben gar keinen Kontakt zum Blut
+- Viele zerstören das Hormon sofort
+! Das Hormon kommt überall hin, wirkt aber nur an passenden Rezeptoren.
+P Warum kann Östrogen direkt durch die Zellmembran gelangen?
++ Es ist fettlöslich
+- Es ist sehr stark geladen
+- Es ist ein grosses Protein
+! Die Membran besteht im Inneren aus fettähnlichen Lipidteilen.
+S Den Blutzucker regeln
+N Nüchtern liegt der Wert bei etwa 60 bis 99 mg/dl, das sind rund 3,3 bis 5,5 mmol/l. Beide Hormone arbeiten als **Gegenspieler**.
+N Adrenalin erhöht den Blutzucker ebenfalls. So haben die Muskeln bei Gefahr rasch Brennstoff.
+Q Was bewirkt Insulin?
++ Zellen nehmen Glucose auf
+- Die Leber gibt Glucose ab
+- Der Darm spaltet mehr Stärke
+! So verschwindet Glucose aus dem Blut, und der Wert sinkt.
+P Du hast seit zwölf Stunden nichts gegessen. Welches Hormon wirkt jetzt verstärkt?
++ Glukagon
+- Insulin
+- Progesteron
+! Die Leber baut Glykogen ab und hält den Blutzucker stabil.
+P Was geschieht mit Glykogen, wenn viel Glukagon im Blut ist?
++ Die Leber baut es ab
+- Die Leber baut es auf
+- Der Darm scheidet es aus
+! Dabei wird Glucose frei und gelangt ins Blut.
+S Wenn die Regelung versagt
+N Bei **Diabetes Typ 1** zerstört das Immunsystem die Beta-Zellen. Es fehlt Insulin. Glucose bleibt im Blut, und die Zellen haben trotz vollem Blut zu wenig Brennstoff.
+N Bei **Diabetes Typ 2** ist Insulin da, aber die Zielzellen sprechen schlecht darauf an. Mehr dazu folgt beim Thema Gesundheit.
+Q Was fehlt bei Diabetes Typ 1?
++ das Insulin
+- das Glukagon
+- der Blutzucker
+! Die Beta-Zellen sind zerstört, die Alpha-Zellen arbeiten noch.
+P Warum spritzt man Insulin und schluckt es nicht?
++ Im Magen und Darm würde es verdaut
+- Im Magen würde es zu Glukagon
+- Im Mund würde es sofort zu Zucker
+! Insulin ist ein Peptid und würde wie Nahrungsprotein zerlegt.
+G Insulin und Glukagon stammen aus der ___. :: Bauchspeicheldrüse :: Sie liefert auch Verdauungsenzyme. ! Die Hormonzellen liegen dort in kleinen Inseln.
+W Hormone wirken schon in sehr kleiner Menge. :: Ein Molekül am Rezeptor löst in der Zelle eine ganze Kette von Vorgängen aus.
+W Insulin ist ein Peptidhormon. :: Es besteht aus Aminosäuren.
+F Glukagon senkt den Blutzucker. :: Es erhöht ihn, indem die Leber Glucose abgibt.
+F Hormone gelangen nur zu ihren Zielzellen. :: Sie gelangen mit dem Blut überallhin, wirken aber nur an Zellen mit Rezeptor.
+C Glucose wird in der Leber als ___ gespeichert. :: Glykogen :: Es klingt ähnlich wie Glukagon.
+O Bringe die Regelung nach einer Mahlzeit in Ordnung :: Blutzucker steigt :: Beta-Zellen geben Insulin ab :: Zellen nehmen Glucose auf :: Blutzucker sinkt :: Insulinabgabe sinkt
+Z Welches Hormon senkt den Blutzucker?
++ Insulin
+- Glukagon
+- Adrenalin
+! Die beiden anderen erhöhen ihn.
+X Was bedeutet negative Rückkopplung beim Blutzucker?
++ Der sinkende Wert bremst die Insulinabgabe
+- Der sinkende Wert steigert die Insulinabgabe
+- Der Blutzucker wird unter null gedrückt
+! So schiesst die Regelung nicht über das Ziel hinaus.
+X Worauf beruht die gezielte Wirkung eines Hormons?
++ auf passenden Rezeptoren
+- auf getrennten Blutgefässen
+- auf der Nähe zur Drüse
+! Das Blut verteilt das Hormon überallhin.
+X Jemand spritzt zu viel Insulin. Was ist die Gefahr?
++ Unterzuckerung
+- Überzuckerung
+- Eisenmangel
+! Die Zellen nehmen zu viel Glucose auf, und dem Gehirn fehlt Brennstoff.
+X Welches Organ gibt unter Glukagon Glucose ins Blut ab?
++ die Leber
+- der Magen
+- die Schilddrüse
+! Dort liegt der Vorrat an Glykogen.
+FIG 1.0 intro :: Nach dem Essen steigt der Blutzucker, bei Anstrengung sinkt er. Beide Male kehrt er in den normalen Bereich zurück (schematisch).
+FIG 1.3 1 :: Insulin bewirkt, dass Glucose aus dem Blut in Muskelzellen, Fettzellen und Leber gelangt. :: Speicher ? => Glykogen; Glukose => Glucose
+FIG 1.2 1 :: In den Inseln der Bauchspeicheldrüse geben Beta-Zellen bei hohem Blutzucker Insulin ab. :: Hormon ? => Insulin; Glukose => Glucose
+FIG 1.4 2 :: Bei Diabetes Typ 1 fehlen die Beta-Zellen. Die Alpha-Zellen sind noch da. :: Insel bei Lea => Diabetes Typ 1
+
+== Der weibliche Zyklus
+FROM 2 1
+HOOK Vier Hormone geben einander die Stichworte, und das jeden Monat neu.
+GOAL Du erklärst das Zusammenspiel von FSH, LH, Östrogen und Progesteron.
+T Der Zyklus dauert meist 21 bis 35 Tage. Er beginnt mit dem ersten Tag der **Menstruation**. Gesteuert wird er vom Gehirn aus: Der **Hypothalamus** regt die **Hypophyse** (Hirnanhangdrüse) an, und diese gibt **FSH** und **LH** ab.
+T **Follikelphase:** FSH lässt Follikel im Eierstock reifen. Der grösste bildet **Östrogen**. Es baut die Schleimhaut der Gebärmutter auf. Ist sehr viel Östrogen da, schüttet die Hypophyse plötzlich viel LH aus. Das löst den **Eisprung** aus.
+T **Gelbkörperphase:** Aus dem Rest des Follikels wird der **Gelbkörper**. Er bildet **Progesteron**. Es hält die Schleimhaut bereit und bremst FSH und LH. Kommt kein Keim, stirbt der Gelbkörper nach etwa zwei Wochen ab. Die Hormone sinken, und die Schleimhaut wird abgestossen.
+K FSH: Follikel reift. LH: Eisprung. Östrogen: Schleimhaut wächst. Progesteron: Schleimhaut bleibt bereit.
+K Die erste Hälfte schwankt stark, die zweite dauert ziemlich konstant rund 14 Tage.
+E Langer Zyklus :: Bei einem Zyklus von 34 Tagen liegt der Eisprung nicht in der Mitte, sondern etwa am Tag 20.
+D FSH :: follikelstimulierendes Hormon der Hypophyse, lässt Follikel reifen
+D LH :: luteinisierendes Hormon der Hypophyse, löst den Eisprung aus
+D Gelbkörper :: Rest des Follikels nach dem Eisprung, bildet Progesteron
+D Hypophyse :: Hirnanhangdrüse, gibt Hormone ab, die andere Drüsen steuern
+S Bis zum Eisprung
+N Meist reift nur ein Follikel ganz aus, die anderen gehen zugrunde. Kleine Mengen Östrogen bremsen die Hypophyse. Sehr viel Östrogen wirkt umgekehrt und regt sie an. Das heisst **positive Rückkopplung**.
+Q Was löst den Eisprung direkt aus?
++ ein starker Anstieg von LH
+- ein starker Abfall von Östrogen
+- ein starker Anstieg von Progesteron
+! Auslöser für den LH-Anstieg ist das viele Östrogen.
+P Welche Aufgabe hat das Östrogen in der ersten Hälfte?
++ Es baut die Schleimhaut auf
+- Es stösst die Schleimhaut ab
+- Es hält den Gelbkörper am Leben
+! So ist die Gebärmutter auf eine Einnistung vorbereitet.
+S Nach dem Eisprung
+N Nistet sich ein Keim ein, bildet er **hCG**. Der Gelbkörper bleibt dann bestehen, Progesteron bleibt hoch, und die Blutung fällt aus.
+N Die **Pille** nutzt dieses Prinzip: Ihre Hormone bremsen die Hypophyse. Ohne den LH-Anstieg gibt es keinen Eisprung.
+Q Warum setzt am Ende des Zyklus die Blutung ein?
++ Progesteron und Östrogen sinken
+- Progesteron und Östrogen steigen
+- LH steigt auf seinen Höchstwert
+! Der Gelbkörper ist abgestorben, und der Schleimhaut fehlt das Signal.
+P# Ein Zyklus dauert 30 Tage, die zweite Hälfte davon 14 Tage. Nach wie vielen Tagen seit Beginn ist der Eisprung ungefähr? :: 16 ! $30-14=16$. Man rechnet vom Ende her.
+P Was geschieht mit dem Follikel nach dem Eisprung?
++ Er wird zum Gelbkörper
+- Er wandert in den Eileiter
+- Er nistet sich in der Schleimhaut ein
+! In den Eileiter gelangt nur die Eizelle.
+G Der Gelbkörper bildet das Hormon ___. :: Progesteron :: Es gehört zu den Gestagenen. ! Es hält die Schleimhaut bereit.
+W Der Zyklus beginnt mit dem ersten Tag der Blutung. :: So ist er festgelegt, weil man diesen Tag leicht erkennt.
+W FSH und LH stammen aus der Hypophyse. :: Mit dem Blut gelangen sie zum Eierstock.
+F Der Eisprung ist immer am Tag 14. :: Die erste Zyklushälfte ist verschieden lang, darum schwankt der Tag.
+F Progesteron löst die Reifung neuer Follikel aus. :: Es bremst FSH und LH.
+C Das Hormon, das Follikel reifen lässt, heisst mit der Abkürzung ___. :: FSH :: Der erste Buchstabe steht für Follikel.
+O Bringe den Ablauf im Zyklus in Ordnung :: FSH lässt Follikel reifen :: Östrogen steigt stark an :: LH steigt steil an :: Eisprung :: Gelbkörper bildet Progesteron :: Gelbkörper stirbt ab
+Z In welcher Phase ist Progesteron hoch?
++ nach dem Eisprung
+- während der Blutung
+- kurz vor dem Eisprung
+! Es stammt aus dem Gelbkörper, und dieser entsteht erst nach dem Eisprung.
+X Was geschieht, wenn der LH-Anstieg ausbleibt?
++ Der Eisprung bleibt aus
+- Die Follikel werden zahlreicher
+- Der Gelbkörper lebt länger
+! Ohne Eisprung entsteht auch kein Gelbkörper.
+X Welche Wirkung hat Progesteron auf die Hypophyse?
++ Es hemmt FSH und LH
+- Es steigert FSH und LH
+- Es hat keine Wirkung auf sie
+! So reift in der zweiten Hälfte kein weiterer Follikel heran.
+X Woran erkennt der Körper, dass eine Schwangerschaft begonnen hat?
++ am Hormon hCG des Keims
+- am Abfall des Progesterons
+- an der Temperatur der Eizelle
+! hCG hält den Gelbkörper am Leben.
+X Welche Zuordnung stimmt?
++ Östrogen aus dem Follikel
+- FSH aus dem Eierstock
+- LH aus der Gebärmutter
+! FSH und LH kommen aus der Hypophyse.
+FIG 2.0 intro :: Ein Zyklus von 28 Tagen als Ring: Blutung zu Beginn, Eizelle um Tag 14 bereit. Viele Zyklen sind kürzer oder länger.
+FIG 2.1 0 :: Der Hypothalamus steuert mit dem Hormon GnRH die Hypophyse, diese steuert mit FSH und LH den Eierstock. :: ? => FSH, LH; Fragezeichen => FSH und LH
+FIG 2.2 0 :: Erst wenn das Östrogen die Schwelle erreicht, steigt LH steil an (schematisch).
+FIG 2.3 1 :: Der Follikel platzt, der Eileiter fängt die Eizelle auf. Der Rest des Follikels wird zum Gelbkörper. :: Rest: ? => Gelbkörper

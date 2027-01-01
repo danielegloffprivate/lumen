@@ -1,0 +1,250 @@
+# Ernährung und Verdauung | 🍞
+SUM Die Bestandteile der Nahrung, der Weg durch den Verdauungskanal und die Aufnahme der Bausteine im Dünndarm.
+SRC Serlo – Nahrungsbestandteile | https://de.serlo.org/biologie/86790/nahrungsbestandteile
+SRC Serlo – Verdauung des Menschen | https://de.serlo.org/biologie/64745/verdauung-des-menschen
+SRC Serlo – Der Mund | https://de.serlo.org/biologie/80464/der-mund
+SRC Serlo – Die Leber | https://de.serlo.org/biologie/77705/die-leber
+LIC CC BY-SA 4.0
+
+== Was in der Nahrung steckt
+FROM 1
+HOOK Ein Schinkenbrot liefert Brennstoff, Baumaterial und ein paar Helfer.
+GOAL Du nennst die Bestandteile der Nahrung und sagst, wozu der Körper sie braucht.
+T Drei **Nährstoffe** liefern Energie und Baumaterial: **Kohlenhydrate**, **Fette** und **Proteine** (Eiweisse). Kohlenhydrate sind vor allem Energielieferanten. Fette speichern viel Energie und liefern Fettsäuren, aus denen der Körper auch Membranen aufbaut. Proteine liefern Aminosäuren für körpereigene Proteine.
+T Dazu kommen Stoffe, die keine Energie liefern, aber unentbehrlich sind: **Wasser**, **Vitamine** und **Mineralstoffe**. Wasser ist Lösungs- und Transportmittel. Rund 60 % des Körpers bestehen daraus.
+T **Ballaststoffe** sind meist Kohlenhydrate, für die uns das passende Enzym fehlt. Sie kommen fast unverdaut im Dickdarm an. Dort binden sie Wasser, füllen den Darm und ernähren nützliche Bakterien.
+K Energie liefern Kohlenhydrate, Fette und Proteine.
+K Ohne Energie, aber lebenswichtig: Wasser, Vitamine, Mineralstoffe.
+K Essenziell heisst: Der Körper braucht den Stoff und kann ihn nicht selbst herstellen.
+E Richtwert für Erwachsene :: Etwa 55 % der Energie aus Kohlenhydraten, 30 % aus Fett und 15 % aus Eiweiss.
+D essenzieller Stoff :: Stoff, den der Körper braucht, aber nicht selbst herstellen kann
+D Vitamin :: organischer Stoff, den der Körper in kleinen Mengen braucht, oft als Helfer von Enzymen
+D Mineralstoff :: anorganischer Nahrungsbestandteil, zum Beispiel Calcium oder Eisen
+D Spurenelement :: Mineralstoff, von dem sehr kleine Mengen genügen, zum Beispiel Eisen, Iod oder Zink
+S Drei Nährstoffe
+N Stärke ist eine lange Kette aus Glucose. Ein Protein ist eine Kette aus verschiedenen **Aminosäuren**. Ein Fett besteht aus Glycerin und drei Fettsäuren.
+N Lange Kohlenhydratketten lassen den Blutzucker meist langsamer ansteigen als kurze, denn sie müssen zuerst zerlegt werden.
+Q Warum muss die Nahrung Proteine enthalten?
++ Sie liefern essenzielle Aminosäuren
+- Sie liefern als Einzige Energie
+- Sie liefern dem Körper Glucose
+! Einige Aminosäuren kann der Körper nicht selbst herstellen.
+P Welcher Stoff lässt den Blutzucker am schnellsten steigen?
++ Traubenzucker
+- Stärke
+- Ballaststoffe
+! Traubenzucker ist Glucose. Er muss nicht mehr zerlegt werden.
+S Kleine Mengen, grosse Wirkung
+N Vitamine sind entweder **wasserlöslich** (B-Vitamine, C) oder **fettlöslich** (A, D, E, K). Fettlösliche kann der Darm nur zusammen mit Fett gut aufnehmen. Lange Lagerung und Hitze zerstören viele Vitamine.
+N Mengenelemente wie Calcium oder Natrium braucht der Körper in grösserer Menge, Spurenelemente wie Eisen oder Iod nur in Spuren. Auch zu viel kann schaden.
+Q Rüebli enthalten eine Vorstufe von Vitamin A. Warum gehört etwas Öl in den Rüeblisalat?
++ Vitamin A ist fettlöslich
+- Vitamin A ist selbst eine Fettsäure
+- Öl liefert das Vitamin C dazu
+! Ohne Fett wird ein fettlösliches Vitamin nur schlecht aufgenommen.
+P Welche Aussage über Ballaststoffe stimmt?
++ Sie füllen den Darm und binden Wasser
+- Sie sind im Dünndarm rasch verdaut
+- Sie gehören chemisch zu den Proteinen
+! Das beschleunigt den Weg durch den Darm.
+G Die Vitamine A, D, E und K sind ___. :: fettlöslich :: Darum isst man sie am besten mit Butter oder Öl. ! Die B-Vitamine und Vitamin C sind wasserlöslich.
+W Mineralstoffe sind anorganisch. :: Der Körper kann sie nicht herstellen und muss sie mit der Nahrung aufnehmen.
+W Fettsäuren aus der Nahrung dienen auch dem Aufbau von Zellmembranen. :: Sie stecken in den Lipiden der Doppelschicht. Ausserdem liefern sie Energie.
+F Vitamine liefern dem Körper viel Energie. :: Sie helfen Enzymen bei der Arbeit, sind aber kein Brennstoff.
+F Ballaststoffe sind für den Körper nutzlos. :: Sie füllen den Darm und dienen den Darmbakterien als Nahrung.
+C Aminosäuren, die der Körper nicht selbst herstellen kann, heissen ___. :: essenziell :: Gesucht ist das Fachwort für «unentbehrlich».
+Z Welche Gruppe liefert keine Energie?
++ Mineralstoffe
+- Kohlenhydrate
+- Proteine
+- Fette
+! Mineralstoffe sind anorganisch und dienen nicht als Brennstoff.
+X Welche drei Stoffgruppen liefern Energie?
++ Kohlenhydrate, Fette, Proteine
+- Vitamine, Fette, Mineralstoffe
+- Wasser, Proteine, Vitamine
+! Wasser, Vitamine und Mineralstoffe liefern keine Energie.
+X Woraus ist ein Fett aufgebaut?
++ Glycerin und Fettsäuren
+- Glucose und Aminosäuren
+- Glycerin und Aminosäuren
+! Ein Fett hat drei Fettsäuren an einem Glycerin.
+X Warum gelangen Ballaststoffe in den Dickdarm?
++ Uns fehlt das passende Enzym
+- Sie lösen sich im Magensaft auf
+- Sie sind bereits Einzelzucker
+! Ohne passendes Enzym bleibt die Kette ganz.
+X Was ist ein Spurenelement?
++ Eisen
+- Calcium
+- Glucose
+! Calcium ist ein Mengenelement, Glucose ein Kohlenhydrat.
+FIG 1.0 intro :: Brot liefert vor allem Stärke, Butter Fett und Schinken Protein.
+FIG 1.1 0 :: Stärke: viele gleiche Bausteine. Protein: viele verschiedene. Fett: Glycerin mit drei Fettsäuren.
+FIG 1.2 1 :: Stärke wird in Glucose zerlegt. Für Ballaststoffe fehlt uns das passende Enzym, sie bleiben ganz.
+
+== Der Weg durch den Verdauungskanal
+FROM 2 3
+HOOK Vom Mund bis zum After ist es ein einziger langer Schlauch.
+GOAL Du schilderst, was in jedem Abschnitt des Verdauungskanals geschieht.
+T **Verdauung** heisst: Die Nahrung wird zerkleinert, und Enzyme zerlegen grosse Moleküle in kleine Bausteine. Nur diese kleinen Bausteine können ins Blut gelangen.
+T Im **Mund** zerkleinern die Zähne die Nahrung. Speichel macht sie gleitfähig, und sein Enzym **Amylase** beginnt, Stärke zu spalten. Muskeln schieben den Bissen durch die **Speiseröhre** in den **Magen**.
+T Im Magen mischen Muskeln den Brei mit Magensaft. Die **Salzsäure** tötet viele Keime ab und entfaltet die Proteine. Das Enzym **Pepsin** beginnt, sie zu spalten.
+T Im **Dünndarm** läuft der Hauptteil der Verdauung ab. Der **Dickdarm** gewinnt Wasser zurück. Der Rest verlässt den Körper als Kot durch den After.
+K Mund, Speiseröhre, Magen, Dünndarm, Dickdarm, After.
+K Stärke: ab dem Mund. Proteine: ab dem Magen. Fette: vor allem im Dünndarm.
+E Brot lange kauen :: Es schmeckt nach einer Weile süss, weil Amylase aus Stärke Zucker macht.
+D Amylase :: Enzym im Speichel und im Bauchspeichel, das Stärke spaltet; im Speichel auch Ptyalin genannt
+D Pepsin :: Enzym im Magen, das Proteine spaltet und im sauren Milieu arbeitet
+D Peristaltik :: wellenförmige Bewegung der Muskeln, die den Speisebrei weiterschiebt
+D Zahnformel :: Schreibweise, die für eine Kieferhälfte die Anzahl jeder Zahnart angibt
+S Mund und Speiseröhre
+N Das Gebiss eines Erwachsenen hat 32 Zähne. In jeder Kieferhälfte oben und unten sind es zwei **Schneidezähne**, ein **Eckzahn**, zwei vordere und drei hintere **Backenzähne**. Das Milchgebiss hat 20 Zähne.
+N In der Speiseröhre fällt der Bissen nicht einfach hinunter. Ringmuskeln ziehen sich hinter ihm zusammen und schieben ihn weiter. Das heisst Peristaltik.
+Q Was geschieht im Mund chemisch mit dem Essen?
++ Amylase beginnt, Stärke zu spalten
+- Pepsin beginnt, Proteine zu spalten
+- Salzsäure beginnt, Fett zu spalten
+! Pepsin und Salzsäure gehören zum Magen.
+P Warum kannst du auch im Liegen schlucken?
++ Muskeln schieben den Bissen weiter
+- Der Speichel zieht den Bissen an
+- Die Speiseröhre ist immer weit offen
+! Die Peristaltik arbeitet unabhängig von der Schwerkraft.
+S Magen
+N Der Magen ist innen sehr sauer. Seine Wand schützt sich mit einer Schicht aus **Schleim**. Sonst würde sie selbst verdaut.
+N Der Magen speichert den Brei und gibt ihn in kleinen Portionen an den Dünndarm weiter.
+Q Wofür ist die Salzsäure im Magen nützlich?
++ Sie tötet viele Keime ab
+- Sie spaltet die Stärke
+- Sie nimmt das Wasser auf
+! Ausserdem schafft sie das saure Milieu, in dem Pepsin arbeitet.
+P Was schützt die Magenwand vor dem eigenen Saft?
++ eine Schicht aus Schleim
+- eine Schicht aus Fett
+- eine Schicht aus Horn
+! Ist die Schleimschicht gestört, kann die Wand sich entzünden.
+S Dünndarm und Dickdarm
+N Täglich gelangen mehrere Liter Verdauungssäfte in den Darm. Den grössten Teil des Wassers nimmt schon der Dünndarm wieder auf, den Rest der **Dickdarm**.
+N Am Anfang des Dickdarms liegt der **Blinddarm** mit dem Wurmfortsatz. Dieser enthält Gewebe der Immunabwehr. Im Dickdarm leben sehr viele Bakterien.
+Q Was ist die wichtigste Aufgabe des Dickdarms?
++ Er entzieht dem Rest Wasser
+- Er spaltet die meisten Fette
+- Er bildet die Gallenflüssigkeit
+! So wird aus dünnflüssigem Brei fester Kot.
+P Wo läuft der Hauptteil der Verdauung ab?
++ im Dünndarm
+- im Magen
+- im Dickdarm
+! Dort wirken Enzyme für alle drei Nährstoffe.
+G Der Speisebrei gelangt aus dem Magen in den ___. :: Dünndarm | Zwölffingerdarm :: Sein erster Abschnitt heisst Zwölffingerdarm. ! Danach folgt der Dickdarm.
+W Die Verdauung der Stärke beginnt im Mund. :: Der Speichel enthält Amylase.
+W Pepsin arbeitet im sauren Magensaft. :: Dort hat es die passende Umgebung.
+F Im Magen werden die Nährstoffe zum grössten Teil ins Blut aufgenommen. :: Das geschieht im Dünndarm.
+F Der Bissen gelangt nur durch die Schwerkraft in den Magen. :: Muskeln der Speiseröhre schieben ihn aktiv weiter.
+C Die wellenförmige Muskelbewegung der Speiseröhre heisst ___. :: Peristaltik :: Das Wort beginnt mit P.
+O Bringe den Weg der Nahrung in Ordnung :: Mund :: Speiseröhre :: Magen :: Dünndarm :: Dickdarm :: After
+Z Wo beginnt die Spaltung der Proteine?
++ im Magen
+- im Mund
+- im Dickdarm
+! Dort arbeitet das Enzym Pepsin.
+X Was unterscheidet Kauen von der Arbeit der Amylase?
++ Kauen verändert keine Moleküle
+- Kauen spaltet nur die Proteine
+- Kauen findet erst im Magen statt
+! Kauen zerkleinert mechanisch. Amylase spaltet Moleküle chemisch.
+X Bei Durchfall arbeitet der Dickdarm nicht richtig. Was fehlt dem Körper danach besonders?
++ Wasser und Salze
+- Galle und Pepsin
+- Stärke und Fett
+! Der Dickdarm nimmt sonst Wasser und Salze zurück.
+X Welches Paar passt zusammen?
++ Magen und Pepsin
+- Mund und Pepsin
+- Dickdarm und Amylase
+! Pepsin ist das proteinspaltende Enzym des Magens.
+X Wie viele Zähne hat ein vollständiges Gebiss eines Erwachsenen mit Weisheitszähnen?
++ $32$
+- $28$
+- $20$
+! Je Kieferhälfte $2+1+2+3=8$, und $4\cdot 8=32$.
+FIG 2.0 intro :: Mund, Speiseröhre, Magen, Dünndarm, Dickdarm und After bilden einen durchgehenden Schlauch.
+
+== Dünndarm: zerlegen und aufnehmen
+FROM 2 4
+HOOK Hier wird das Brot wirklich zu einem Teil von dir.
+GOAL Du erklärst die Arbeit von Bauchspeicheldrüse, Leber und Darmzotten.
+T In den **Zwölffingerdarm**, den Anfang des Dünndarms, münden zwei Helfer. Die **Bauchspeicheldrüse** liefert Enzyme für alle drei Nährstoffe. Die **Leber** bildet **Galle**. Sie wird in der Gallenblase gespeichert.
+T Galle ist kein Enzym. Sie verteilt Fett in winzige Tröpfchen, sie **emulgiert** es. So entsteht mehr Oberfläche für das Enzym **Lipase**.
+T Am Ende liegen kleine Bausteine vor: Einfachzucker wie Glucose, Aminosäuren, Fettsäuren und Glycerin. Sie treten durch die Darmwand über. Diese **Resorption** gelingt schnell, weil Falten, **Zotten** und feinste Ausstülpungen der Zellen die Oberfläche stark vergrössern.
+K Galle emulgiert, Lipase spaltet.
+K Zucker und Aminosäuren gehen ins Blut, die Bausteine der meisten Fette zuerst in die Lymphe.
+E Spülmittel :: Es verteilt Fett im Wasser in Tröpfchen, ähnlich wie Galle im Darm.
+D Resorption :: Aufnahme der verdauten Bausteine durch die Darmwand
+D Darmzotte :: fingerförmige Ausstülpung der Darmwand, die die Oberfläche vergrössert
+D Galle :: Flüssigkeit aus der Leber, die Fett in kleine Tröpfchen verteilt
+D Lipase :: Enzym, das Fette in Fettsäuren und Glycerin-Bausteine spaltet
+S Zwei Helfer am Zwölffingerdarm
+N Der Brei kommt sauer aus dem Magen. Der **Bauchspeichel** neutralisiert ihn, denn die Enzyme im Dünndarm arbeiten bei leicht basischem Milieu.
+N Die Leber wiegt etwa 1,5 kg und liegt rechts unter dem Zwerchfell. Neben der Galle stellt sie Bluteiweisse her, hilft den Blutzucker zu regeln und baut Gifte wie Alkohol ab.
+Q Was bewirkt die Galle bei der Verdauung?
++ Sie verteilt Fett in Tröpfchen
+- Sie spaltet Fett in Fettsäuren
+- Sie spaltet Stärke in Zucker
+! Gespalten wird das Fett erst durch die Lipase.
+P Welches Organ liefert die meisten Verdauungsenzyme für den Dünndarm?
++ die Bauchspeicheldrüse
+- die Leber
+- die Gallenblase
+! Die Gallenblase speichert nur die Galle aus der Leber.
+P Jemandem wurde die Gallenblase entfernt. Was fällt am ehesten schwer?
++ fettes Essen verdauen
+- Zucker ins Blut aufnehmen
+- Fleisch im Magen ansäuern
+! Die Leber bildet weiter Galle, aber es fehlt der Vorrat für eine grosse Fettmenge.
+S Die Zotten
+N Die Wand einer Zotte ist nur **eine Zellschicht** dick. Dahinter liegen Blutkapillaren und ein Lymphgefäss. Der Weg ist also kurz.
+N Glucose und Aminosäuren gelangen in die Kapillaren und mit dem Blut zuerst zur **Leber**. Die meisten Fettbausteine werden in den Darmzellen wieder zu Fett verbunden und gehen in die Lymphe.
+Q Warum hat der Dünndarm Falten und Zotten?
++ Sie vergrössern die Oberfläche
+- Sie zerkleinern die Nahrung
+- Sie bilden die Galle
+! Je grösser die Fläche, desto mehr Bausteine treten pro Zeit über.
+P Wohin gelangt Glucose aus dem Darm zuerst?
++ mit dem Blut in die Leber
+- mit der Lymphe in die Lunge
+- direkt in die Muskeln
+! Die Leber kann einen Teil davon speichern.
+W Bauchspeichel neutralisiert den sauren Brei aus dem Magen. :: Er enthält Hydrogencarbonat, die Enzyme arbeiten dann besser.
+W Eine Zotte hat eine dünne Wand und viele Kapillaren. :: Kurzer Weg und gute Durchblutung machen die Aufnahme schnell.
+F Die Gallenblase stellt die Galle her. :: Sie speichert sie nur. Hergestellt wird sie in der Leber.
+F Stärke gelangt als ganze Kette ins Blut. :: Erst Einfachzucker wie Glucose treten durch die Darmwand.
+C Das Enzym, das Fett spaltet, heisst ___. :: Lipase :: Denk an das Fachwort Lipid und die Endung für Enzyme.
+Z Was entsteht aus Proteinen bei der Verdauung?
++ Aminosäuren
+- Fettsäuren
+- Glucose
+! Proteine sind Ketten aus Aminosäuren.
+X Warum wirkt Lipase besser, wenn Galle da ist?
++ Das Fett hat mehr Oberfläche
+- Die Lipase wird zu Galle
+- Das Fett wird zu Zucker
+! Viele kleine Tröpfchen bieten mehr Angriffsfläche als ein grosser Tropfen.
+X Bei einer Krankheit flachen die Darmzotten ab. Was ist die Folge?
++ Weniger Bausteine werden aufgenommen
+- Mehr Galle wird in der Leber gebildet
+- Der Magen bildet kein Pepsin mehr
+! Die Fläche für die Resorption ist kleiner.
+X Welche Aufgabe hat die Leber nicht?
++ Stärke im Mund spalten
+- Galle herstellen
+- Alkohol abbauen
+! Das macht die Amylase aus dem Speichel.
+X Welcher Nährstoff gelangt hauptsächlich in die Lymphe?
++ Fett
+- Glucose
+- Aminosäuren
+! Glucose und Aminosäuren gehen in die Blutkapillaren.
+FIG 2.1 0 :: Der Gallengang und der Gang der Bauchspeicheldrüse münden gemeinsam in den Zwölffingerdarm.
+FIG 2.2 1 :: Zotte im Schnitt: eine Zellschicht als Wand, dahinter Blutkapillaren und in der Mitte ein Lymphgefäss.

@@ -1,0 +1,174 @@
+# Synapsen | 🌉
+SUM Wie ein Signal mit Botenstoffen über den synaptischen Spalt gelangt, wie es verrechnet und beendet wird und wie Gifte stören.
+SRC Serlo – Aufbau und Funktion der chemischen Synapse | https://de.serlo.org/biologie/33921/aufbau-und-funktion-der-chemischen-synapse
+SRC Serlo – Nervengifte – wo und wie sie wirken | https://de.serlo.org/biologie/39810/nervengifte-wo-und-wie-sie-wirken
+LIC CC BY-SA 4.0
+
+== Über den Spalt
+FROM 1
+HOOK Am Ende des Axons ist eine Lücke. Der elektrische Impuls kommt dort nicht weiter.
+GOAL Du beschreibst Schritt für Schritt, wie eine chemische Synapse arbeitet.
+T Eine **Synapse** ist die Verbindung zwischen einer Nervenzelle und der nächsten Zelle. Sie besteht aus dem **Endknöpfchen**, dem **synaptischen Spalt** und der Membran der Zielzelle mit **Rezeptoren**.
+T Im Endknöpfchen liegen Bläschen, die **Vesikel**. Sie enthalten einen Botenstoff, den **Neurotransmitter**. Kommt ein Aktionspotential an, öffnen sich **Calciumkanäle**. $\mathrm{Ca^{2+}}$ strömt ein. Vesikel verschmelzen mit der Membran und geben den Transmitter in den Spalt ab.
+T Der Transmitter diffundiert zur Zielzelle und bindet an passende Rezeptoren. Dadurch öffnen sich Ionenkanäle. An der Synapse zum Muskel strömt $\mathrm{Na^+}$ ein, und es entsteht ein neues Signal.
+T So wird aus einem elektrischen Signal ein chemisches und wieder ein elektrisches.
+K Aktionspotential, $\mathrm{Ca^{2+}}$-Einstrom, Transmitter, Rezeptor, Ionenstrom.
+K Die chemische Synapse leitet nur in eine Richtung.
+E Motorische Endplatte :: Synapse zwischen Motoneuron und Muskelfaser. Der Transmitter ist Acetylcholin.
+D Synapse :: Verbindungsstelle zwischen einer Nervenzelle und einer weiteren Zelle
+D Neurotransmitter :: Botenstoff, der das Signal über den synaptischen Spalt trägt
+D Vesikel :: Membranbläschen, hier gefüllt mit Transmitter
+D Rezeptor :: Protein, an das ein bestimmter Stoff passt und bindet
+D präsynaptisch :: vor dem Spalt gelegen; hinter dem Spalt heisst es postsynaptisch
+S Freisetzen
+N Der Spalt ist nur etwa 20 bis 30 Nanometer breit. Trotzdem kann das Aktionspotential ihn nicht überspringen.
+N $\mathrm{Ca^{2+}}$ ist das **Startsignal** für die Vesikel. Ihr Inhalt gelangt durch **Exocytose** nach aussen: Die Bläschenhülle wird ein Teil der Membran. Danach pumpt die Zelle das $\mathrm{Ca^{2+}}$ wieder hinaus.
+Q Was löst im Endknöpfchen die Freisetzung der Transmitter aus?
++ der Einstrom von $\mathrm{Ca^{2+}}$
+- der Ausstrom von $\mathrm{Ca^{2+}}$
+- der Einstrom von Acetylcholin
+! Die Calciumkanäle öffnen sich, wenn das Aktionspotential ankommt.
+P Im Versuch fehlt ausserhalb der Zelle jedes $\mathrm{Ca^{2+}}$. Was geschieht beim Aktionspotential?
++ Es wird kein Transmitter frei
+- Es wird doppelt so viel frei
+- Die Rezeptoren lösen sich auf
+! Ohne einströmendes $\mathrm{Ca^{2+}}$ verschmelzen die Vesikel nicht mit der Membran.
+S Empfangen
+N Transmitter und Rezeptor passen zusammen wie Schlüssel und Schloss. Die Bindung ist **reversibel**: Der Transmitter löst sich wieder, und der Kanal schliesst sich.
+N Vesikel gibt es nur vor dem Spalt, passende Rezeptoren liegen dahinter. Darum ist die Synapse eine **Einbahnstrasse**.
+Q Warum läuft das Signal an der chemischen Synapse nur in eine Richtung?
++ Nur eine Seite hat Vesikel
+- Nur eine Seite hat eine Membran
+- Nur eine Seite hat Ionen
+! Die Zielzelle kann an dieser Stelle keinen Transmitter freisetzen.
+P Was geschieht, wenn Acetylcholin am Rezeptor der Muskelfaser bindet?
++ Ein Kanal öffnet sich für Ionen
+- Ein Vesikel nimmt den Rezeptor auf
+- Ein Enzym baut die Membran ab
+! $\mathrm{Na^+}$ strömt ein, und die Membran wird depolarisiert.
+G Der Botenstoff im Spalt heisst Neuro___. :: transmitter :: «Überträger» auf Lateinisch. ! Beispiele sind Acetylcholin und Dopamin.
+W Der Transmitter gelangt durch Diffusion über den Spalt. :: Der Weg ist so kurz, dass das sehr schnell geht.
+W An der chemischen Synapse wird ein elektrisches Signal in ein chemisches übersetzt. :: Danach entsteht in der Zielzelle wieder ein elektrisches.
+F Der Transmitter dringt in die Muskelfaser ein und spannt sie an. :: Er bindet nur aussen am Rezeptor.
+F Das Aktionspotential springt als Funke über den Spalt. :: Es endet am Endknöpfchen, der Transmitter übernimmt.
+C Die Bläschen mit dem Transmitter heissen ___. :: Vesikel :: Das Wort beginnt mit V.
+O Bringe die Übertragung in Ordnung :: Aktionspotential erreicht das Endknöpfchen :: $\mathrm{Ca^{2+}}$ strömt ein :: Vesikel verschmelzen mit der Membran :: Transmitter diffundiert durch den Spalt :: Transmitter bindet am Rezeptor :: Ionenkanäle der Zielzelle öffnen sich
+Z Welcher Transmitter wirkt an der motorischen Endplatte?
++ Acetylcholin
+- Dopamin
+- Insulin
+! Er löst die Kontraktion des Skelettmuskels aus.
+X Wo sitzen die Rezeptoren für den Transmitter?
++ in der postsynaptischen Membran
+- im Inneren der Vesikel
+- in der Myelinscheide
+! Dort liegen die Kanäle, die sich öffnen.
+X Was ist Exocytose?
++ Abgabe von Stoffen aus Vesikeln
+- Aufnahme von Stoffen in Vesikel
+- Spaltung von Stoffen im Spalt
+! Das Bläschen verschmilzt mit der Zellmembran.
+X Welche Aussage über $\mathrm{Ca^{2+}}$ an der Synapse stimmt?
++ Es strömt ins Endknöpfchen ein
+- Es bindet am Muskelrezeptor
+- Es ersetzt dort den Transmitter
+! Danach verschmelzen die Vesikel mit der Membran.
+X Ein Medikament besetzt die Rezeptoren, ohne den Kanal zu öffnen. Was ist die Folge?
++ Das Signal kommt nicht an
+- Das Signal wird verstärkt
+- Das Aktionspotential kehrt um
+! Der echte Transmitter findet keinen freien Platz.
+FIG 1.0 intro :: Zwischen den Zellen liegt ein Spalt. Botenstoffe überbrücken ihn.
+FIG 1.1 0 :: Das Aktionspotential kommt an und öffnet die Calciumkanäle (gelb) im Endknöpfchen. :: ? => Ca²⁺; ein Fragezeichen => die Aufschrift Ca²⁺
+FIG 1.2 0 :: Exocytose in drei Schritten: Der Vesikel nähert sich, verschmilzt mit der Membran und gibt den Transmitter ab.
+FIG 1.3 1 :: Mit Transmitter ist der Kanal offen, ohne ihn geschlossen. Die Bindung ist reversibel.
+
+== Verrechnen, beenden, stören
+FROM 1 2
+HOOK Ein Neuron bekommt ständig «Ja» und «Nein» zu hören. Die Summe entscheidet.
+GOAL Du erklärst erregende und hemmende Synapsen, das Ende des Signals und die Wirkung von Nervengiften.
+T **Erregende** Synapsen machen die Zielzelle weniger negativ, meist durch Einstrom von $\mathrm{Na^+}$. Das Signal heisst **EPSP**. **Hemmende** Synapsen machen sie meist noch negativer, durch Einstrom von $\mathrm{Cl^-}$ oder Ausstrom von $\mathrm{K^+}$. Das Signal heisst **IPSP**.
+T Am Axonhügel werden alle Signale zusammengezählt. Erreicht die Summe die Schwelle, entsteht ein Aktionspotential.
+T Der Transmitter muss rasch wieder verschwinden. Im Muskel spaltet das Enzym **Acetylcholinesterase** das Acetylcholin in Acetat und Cholin. Cholin kehrt ins Endknöpfchen zurück. Andere Transmitter werden direkt wieder aufgenommen.
+T **Nervengifte** stören einen dieser Schritte.
+K EPSP erregt, IPSP hemmt.
+K Kein Signal: schlaffe Lähmung. Dauersignal: Krampf, auch starre oder spastische Lähmung genannt.
+E Gift der Schwarzen Witwe :: Es bewirkt, dass sehr viel Transmitter auf einmal frei wird. Die Muskeln verkrampfen.
+D EPSP :: erregendes postsynaptisches Potential, kleine Depolarisation der Zielzelle
+D IPSP :: hemmendes postsynaptisches Potential, meist eine kleine Hyperpolarisation
+D Summation :: Zusammenzählen vieler Signale am Neuron
+D Acetylcholinesterase :: Enzym, das Acetylcholin im Spalt spaltet
+D Neurotoxin :: Nervengift, das die Erregungsleitung oder die Übertragung stört
+S Die Summe entscheidet
+N Ein einzelnes EPSP ist zu klein. **Räumliche** Summation: Viele Synapsen melden gleichzeitig. **Zeitliche** Summation: Eine Synapse meldet mehrmals rasch hintereinander.
+N Ob ein Transmitter erregt oder hemmt, hängt vom **Rezeptor** ab. Acetylcholin erregt den Skelettmuskel, verlangsamt aber den Herzschlag.
+Q Ein Neuron erhält gleichzeitig viele EPSP und fast gleich starke IPSP. Was geschieht wahrscheinlich?
++ Es entsteht kein Aktionspotential
+- Es entsteht ein doppelt hohes
+- Es entstehen sehr viele zugleich
+! Hemmung und Erregung heben sich fast auf, und die Schwelle wird nicht erreicht.
+P Welcher Ionenstrom hemmt die Zielzelle?
++ $\mathrm{Cl^-}$ strömt ein
+- $\mathrm{Na^+}$ strömt ein
+- $\mathrm{Ca^{2+}}$ strömt ein
+! Negative Ladung macht das Innere noch negativer.
+S Aufräumen
+N Bliebe der Transmitter im Spalt, würde er die Rezeptoren immer wieder besetzen. Nach dem Abbau ist die Synapse **bereit** für das nächste Signal.
+Q Was macht die Acetylcholinesterase?
++ Sie spaltet Acetylcholin im Spalt
+- Sie stellt Acetylcholin im Muskel her
+- Sie öffnet die Kanäle für Calcium
+! Die Endung -ase verrät das Enzym.
+P Ein Insektizid hemmt die Acetylcholinesterase. Was geschieht im Muskel?
++ Er wird dauernd erregt
+- Er bleibt schlaff
+- Er merkt davon nichts
+! Acetylcholin bleibt im Spalt und bindet immer wieder.
+S Gifte an der Synapse
+N **Botulinumtoxin** verhindert, dass Vesikel verschmelzen. Es wird kein Transmitter frei: schlaffe Lähmung. **Curare**, ein Pflanzengift für Pfeile, blockiert die Rezeptoren im Skelettmuskel: ebenfalls schlaffe Lähmung.
+N Hemmstoffe der **Acetylcholinesterase** wie das Insektizid E 605 bewirken eine Dauererregung und damit Krämpfe.
+Q Warum lähmt Botulinumtoxin die Muskeln schlaff?
++ Es wird kein Acetylcholin frei
+- Es wird zu viel Acetylcholin frei
+- Acetylcholin wird nicht abgebaut
+! Ohne Transmitter erhält der Muskel keinen Befehl.
+P Curare besetzt die Rezeptoren der Muskelfaser. Warum ist das lebensgefährlich?
++ Auch die Atemmuskeln fallen aus
+- Auch das Blut verklumpt sofort
+- Auch die Knochen werden weich
+! Das Zwerchfell ist ein Skelettmuskel und erhält kein Signal mehr.
+G Ein Nervengift, das den Muskel dauernd erregt, führt zu einer ___ Lähmung. :: starren | spastischen | starre | spastische :: Beschreibe einen Muskel, der nicht mehr loslässt. ! Der Muskel ist ständig angespannt.
+W Ein Neuron kann erregende und hemmende Signale zugleich erhalten. :: Es verrechnet sie am Axonhügel.
+W Derselbe Transmitter kann verschieden wirken. :: Entscheidend ist der Rezeptor der Zielzelle.
+F Jedes EPSP löst ein Aktionspotential aus. :: Meist braucht es viele zusammen.
+F Botulinumtoxin führt zu Krämpfen. :: Es verhindert die Freisetzung und lähmt schlaff.
+C Das Signal einer hemmenden Synapse heisst mit der Abkürzung ___. :: IPSP :: Das I steht für «inhibitorisch».
+Z Was ist räumliche Summation?
++ Viele Synapsen melden gleichzeitig
+- Eine Synapse meldet mehrmals rasch
+- Ein Signal läuft zweimal im Kreis
+! Meldet eine Synapse mehrmals rasch, ist es zeitliche Summation.
+X Was macht ein IPSP meist?
++ Die Membran wird negativer
+- Die Membran wird positiver
+- Die Vesikel werden leerer
+! Die Schwelle ist dann schwerer zu erreichen.
+X Warum muss der Transmitter rasch aus dem Spalt verschwinden?
++ Sonst dauert das Signal an
+- Sonst wird der Spalt zu breit
+- Sonst fehlt dem Muskel ATP
+! Nur so kann jeder Befehl einzeln ankommen.
+X Jemand wird mit Curare vergiftet. Welcher Schritt fällt aus?
++ die Bindung von Acetylcholin
+- die Bildung des Aktionspotentials
+- die Freisetzung von Acetylcholin
+! Die Rezeptoren sind schon besetzt, öffnen sich aber nicht.
+X Ein Mittel hemmt die Acetylcholinesterase nur schwach. Bei welcher Störung könnte es nützen?
++ bei zu schwachem Signal am Muskel
+- bei dauernden starken Krämpfen
+- bei zu viel Acetylcholin im Spalt
+! Acetylcholin bleibt länger im Spalt und wirkt stärker.
+FIG 2.0 intro :: Acetylcholin wirkt am Muskel und am Herzen verschieden, weil die Rezeptoren verschieden sind.
+FIG 2.2 0 :: Ein EPSP geht kurz nach oben, ein IPSP kurz nach unten (schematisch).
+FIG 2.3 0 :: Erregende (+) und hemmende (−) Synapsen melden gleichzeitig. Am Axonhügel wird zusammengezählt.
+FIG 2.4 1 :: Das Enzym spaltet Acetylcholin in Acetat und Cholin. Cholin kehrt zurück und wird wieder verwendet.

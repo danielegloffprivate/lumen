@@ -1,1 +1,891 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Belege für die Evolution","emoji":"🦴","summary":"Wie Fossilien, Gesteinsschichten, Körperbau, Embryonen, DNA und die Verbreitung der Lebewesen als Argumente für die Evolution gelesen werden.","sources":[{"kind":"url","name":"Evolution – Wikipedia","url":"https://de.wikipedia.org/wiki/Evolution"},{"kind":"url","name":"Evidence of common descent – Wikipedia (en)","url":"https://en.wikipedia.org/wiki/Evidence_of_common_descent"},{"kind":"url","name":"Genetischer Code – Wikipedia","url":"https://de.wikipedia.org/wiki/Genetischer_Code"}]},"groups":[{"title":"Evolution: Argumente aus sechs Bereichen","blocks":[{"title":"Indizien für die Evolution interpretieren","emoji":"🔍","lernziele":["biologie-57"],"sources":[{"source":1,"location":"Fossile Überlieferung; Homologie; Analogie; Vergleichende Embryonalentwicklung; Vergleichende Biogeographie"}],"overview":["Evolution sieht man selten direkt. Man schliesst auf sie aus **Indizien**. Sie kommen aus sechs Bereichen: Fossilien, Gesteinsschichten, Körperbau, Embryonen, Moleküle und Verbreitung.","**Fossilien** zeigen Übergangsformen. Archaeopteryx steht zwischen Dinosauriern und Vögeln. Tiktaalik steht zwischen Fischen und Landwirbeltieren. Die Gesteinsschichten ordnen Fossilien zeitlich: tiefer heisst älter. Radiometrische Methoden liefern das absolute Alter.","Im Körperbau zählen **homologe** Merkmale. Sie haben denselben Grundbauplan, weil sie vom gleichen Vorfahren stammen. **Analoge** Merkmale sehen nur ähnlich aus, weil sie dieselbe Aufgabe erfüllen. Sie zeigen Anpassung, keine Verwandtschaft. Rudimente wie Beckenreste beim Wal verraten Vorfahren mit Beinen.","Frühe **Embryonen** verwandter Arten ähneln sich stärker als die Erwachsenen. Alle Wirbeltierembryonen bilden Kiemenspalten. In der **DNA** zeigen ähnliche Sequenzen und funktionslose Pseudogene Verwandtschaft an.","Die **Verbreitung** der Arten erzählt Geschichte. Darwinfinken entstanden auf den Galápagos-Inseln aus einer Ausgangsart. Lemuren überlebten nur auf Madagaskar, obwohl sie früher auch anderswo lebten."],"intro":{"hook":"Ein Wal hat winzige Beckenknochen tief im Körper. Wozu braucht ein Tier ohne Beine Beinknochen? Gar nicht. Aber seine Vorfahren brauchten sie.","why":"An der Matura musst du Befunde lesen und sagen, wofür sie sprechen. Das gelingt nur, wenn du jedes Indiz einem Bereich zuordnen und richtig deuten kannst.","goals":["Du kannst die sechs Bereiche der Evolutionsbelege nennen und je ein Beispiel geben.","Du kannst Homologie von Analogie unterscheiden.","Du kannst einen neuen Befund als Argument für gemeinsame Abstammung deuten."]},"keyPoints":["Übergangsformen wie Archaeopteryx und Tiktaalik verbinden grosse Tiergruppen.","Tiefere Gesteinsschichten sind älter; radiometrische Methoden geben das absolute Alter.","Homologe Organe = gleicher Grundbauplan, gemeinsamer Vorfahr. Analoge Organe = gleiche Funktion, kein Verwandtschaftsbeleg.","Rudimente und Pseudogene sind funktionslose Reste aus der Vorfahrenzeit.","Frühe Embryonen verwandter Arten ähneln sich stärker als die erwachsenen Tiere.","Inselarten wie die Darwinfinken zeigen Artbildung aus einer Ausgangsart."],"examples":[{"concept":"Übergangsform","example":"Tiktaalik zeigt Merkmale von Fischen und von Landwirbeltieren. Er steht in der Reihe mit Panderichthys und Ichthyostega."},{"concept":"Analogie","example":"Die Grabhand des Maulwurfs besteht aus Knochen, die Grabschaufel der Maulwurfsgrille aus Chitin. Gleiche Aufgabe, verschiedener Bauplan."},{"concept":"Embryologie","example":"Bartenwal-Embryonen bilden Zahnanlagen. Die erwachsenen Tiere haben keine Zähne. Das spricht für bezahnte Vorfahren."},{"concept":"Biogeographie","example":"Auf den Galápagos-Inseln entstanden durch adaptive Radiation 14 Darwinfinken-Arten. Sie unterscheiden sich vor allem im Schnabel."}],"story":{"title":"Die Indizien-Detektivin","setting":"Du hilfst im Naturkundemuseum. Die Kuratorin legt dir Befund um Befund hin. Bei jedem fragt sie: Wofür spricht das?","ending":"Alle Befunde liegen sortiert vor dir. Jeder Bereich erzählt dieselbe Geschichte: gemeinsame Abstammung. Die Kuratorin nickt zufrieden.","scenes":[{"heading":"Der Vogel mit Zähnen","narration":["Ein Abguss liegt auf dem Tisch. Das Tier hat Federn und Flügel. Es hat aber auch Zähne und einen langen Knochenschwanz. Das ist Archaeopteryx.","Schau genau auf die Flügel: An den Fingern sitzen noch Krallen. Zähne, Knochenschwanz und Krallen erinnern an Dinosaurier. Heutigen erwachsenen Vögeln fehlen sie fast immer."],"challenge":{"prompt":"Wie deutest du diesen Fund?","options":["Als Analogie zwischen Vogel und Reptil","Als Übergangsform von Dinosaurier zu Vogel","Als Rudiment eines modernen Vogels"],"answer":1,"explain":"Archaeopteryx vereint Merkmale beider Gruppen. Solche Mosaikformen sind Übergangsformen."},"practice":[{"type":"gap","prompt":"Das Fossil mit Federn, Zähnen und langem Knochenschwanz heisst ___.","answers":["Archaeopteryx","Archäopteryx","Urvogel"],"hint":"Der Name beginnt wie Archäologie.","explain":"Archaeopteryx verbindet Merkmale von Dinosauriern und Vögeln."},{"type":"choice","prompt":"Welche Merkmale von Archaeopteryx findest du bei einer heutigen erwachsenen Amsel NICHT?","options":["Zähne und Knochenschwanz","Federn und Flügel","Wirbelsäule und Federn"],"answer":0,"explain":"Zähne, langer Knochenschwanz und Krallen an den Flügeln erinnern an Dinosaurier. Federn und Flügel hat die Amsel auch."}]},{"heading":"Schicht für Schicht","narration":["Die Kuratorin zeigt dir eine Felswand im Modell. In ungestörten Gesteinsschichten liegen die älteren Schichten tiefer. Diese Regel heisst **Stratigraphie**. Sie liefert nur eine Reihenfolge, also das relative Alter.","Für das **absolute Alter** in Jahren braucht man **radiometrische Methoden**. Sie nutzen den gleichmässigen Zerfall radioaktiver Stoffe im Gestein.","In einer Vitrine liegt **Tiktaalik**, ein Fisch mit gelenkigen Flossen. Er ist eine Übergangsform zwischen Fischen und Landwirbeltieren.","Sechs Bereiche liefern Indizien: Fossilien, Gesteinsschichten, Körperbau, Embryonen, Moleküle und die Verbreitung der Arten."],"challenge":{"prompt":"Du willst wissen, vor wie vielen Millionen Jahren ein Tier lebte. Was hilft dir?","options":["Der Zerfall radioaktiver Stoffe","Die Reihenfolge der Schichten","Die Farbe des Gesteins"],"answer":0,"explain":"Schichten sagen nur, was älter ist. Eine Zahl in Jahren liefert die radiometrische Messung.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Aus der Reihenfolge der Gesteinsschichten erfährst du nur, was älter ist, also das ___ Alter.","answers":["relative","relatives","relativ"],"hint":"Das Gegenteil ist das absolute Alter in Jahren.","explain":"Die Stratigraphie liefert eine Reihenfolge. Für Jahreszahlen braucht es radiometrische Methoden."},{"type":"choice","prompt":"In einer ungestörten Felswand liegt Fossil A zwischen zwei Schichten. Die untere ist radiometrisch 150, die obere 140 Millionen Jahre alt. Wie alt ist A?","options":["Älter als 150 Millionen Jahre","Jünger als 140 Millionen Jahre","Zwischen 140 und 150 Millionen Jahre"],"answer":2,"explain":"Tiefer heisst älter. A liegt dazwischen, also liegt auch sein Alter dazwischen."}]},{"heading":"Zwei Grabwerkzeuge","narration":["Neben einem Maulwurf liegt eine Maulwurfsgrille. Beide haben breite Grabschaufeln. Beim Maulwurf sind es Knochen. Bei der Grille ist es Chitin.","Auch Pflanzen können täuschen: Kakteen in Amerika und Wolfsmilchgewächse in Afrika sind beide dick und stachlig. Sie sind nur gleich an die Trockenheit angepasst, also **analog**, und nicht eng verwandt.","Vogelflügel und Insektenflügel dienen beide dem Flug, sind aber ganz verschieden gebaut, also analog."],"challenge":{"prompt":"Was zeigt diese Ähnlichkeit?","options":["Anpassung an eine ähnliche Lebensweise","Eine enge Verwandtschaft der beiden","Einen gemeinsamen Grundbauplan"],"answer":0,"explain":"Verschiedene Baupläne mit gleicher Funktion sind analog. Sie belegen Anpassung, nicht Verwandtschaft."},"practice":[{"type":"gap","prompt":"Vogelflügel und Insektenflügel dienen beide dem Flug, sind aber ganz verschieden gebaut. Sie sind ___.","answers":["analog","analoge Organe","analoge Merkmale"],"hint":"Das Gegenstück heisst homolog.","explain":"Gleiche Funktion bei verschiedenem Bauplan ist analog. Das zeigt Anpassung, nicht Verwandtschaft."}]},{"heading":"Ein Bauplan, viele Aufgaben","narration":["Das Gegenstück zu analogen sind **homologe** Merkmale. Sie haben denselben Grundbauplan, weil sie vom gleichen Vorfahren stammen. Beispiele sind Wirbelsäule und Lungen bei Säugetieren und anderen Landwirbeltieren. Die Funktion darf dabei verschieden sein.","Vergleiche die Knochen: Menschenarm, Maulwurfshand, Pferdebein, Fledermausflügel und Walflosse haben denselben Bauplan, also Oberarm, Unterarm, Hand. Sie sind homolog."],"challenge":{"prompt":"Welches Paar ist homolog?","options":["Fledermausflügel und Schmetterlingsflügel","Kaktus und Wolfsmilchgewächs","Fledermausflügel und Pferdebein"],"answer":2,"explain":"Fledermausflügel und Pferdebein haben denselben Knochenbauplan, obwohl sie Verschiedenes leisten. Die anderen Paare ähneln sich nur durch Anpassung."},"practice":[{"type":"choice","prompt":"Der Arm des Menschen greift, die Flosse des Wals steuert beim Schwimmen. Was gilt für die Knochen darin?","options":["Analog, denn die Funktion ist verschieden","Homolog, denn der Bauplan ist gleich","Analog, denn der Wal lebt im Wasser"],"answer":1,"explain":"Bei homologen Organen zählt der gemeinsame Bauplan: Oberarm, Unterarm, Hand. Die Funktion darf verschieden sein."}]},{"heading":"Knochen im Wal","narration":["Ein Bartenwal-Skelett hängt an der Decke. Mitten im Rumpf liegen kleine Knochenreste. Es sind Reste von Hinterbeinen.","Auch Riesenschlangen tragen winzige Reste von Hinterbeinen. Im Erbgut gibt es Ähnliches: **Pseudogene** sind funktionslose Reste früherer Gene. Auch sie sprechen für gemeinsame Abstammung."],"challenge":{"prompt":"Wie nennst du solche Strukturen und was belegen sie?","options":["Analogien, sie belegen gleiche Lebensweise","Atavismen, sie belegen Zufall","Rudimente, sie belegen Vorfahren mit Beinen"],"answer":2,"explain":"Rudimente sind rückgebildete, funktionslose Reste. Sie zeigen, dass die Vorfahren das Organ noch nutzten."},"practice":[{"type":"gap","prompt":"Rückgebildete Organe ohne ihre frühere Funktion, etwa Beinreste beim Wal, heissen ___.","answers":["Rudimente","Rudiment","rudimentäre Organe"],"hint":"Das Wort beginnt mit R.","explain":"Rudimente zeigen, dass die Vorfahren das Organ noch brauchten."},{"type":"choice","prompt":"Ein Gen für die Herstellung von Vitamin C ist beim Menschen kaputt und ohne Funktion. Ratten haben es noch ganz. Was schliesst du?","options":["Der Mensch entwickelt dieses Gen gerade neu","Der Mensch stammt von der heutigen Ratte ab","Unsere Vorfahren konnten Vitamin C wohl selbst herstellen"],"answer":2,"explain":"Das Gen ist ein Pseudogen, ein Rest aus früherer Zeit. Es spricht für gemeinsame Abstammung."}]},{"heading":"Embryonen im Glas","narration":["Drei Gläser mit frühen Embryonen: Fisch, Huhn, Mensch. Alle drei zeigen Kiemenspalten am Hals.","Alle Wirbeltierembryonen bilden sie. Karl Ernst **von Baer** erkannte: Frühe Embryonen verwandter Arten ähneln sich stärker als die erwachsenen Tiere. Dieser Bereich heisst **Embryologie**.","Bartenwale haben als erwachsene Tiere keine Zähne. Ihre Embryonen bilden aber Zahnanlagen. Das deutet auf Vorfahren mit Zähnen.","Gemeinsame Vorfahren heisst nicht: Der Mensch stammt vom heutigen Schimpansen ab. Beide stammen von einer älteren Art ab, die es nicht mehr gibt. Ihre DNA ist darum sehr ähnlich."],"challenge":{"prompt":"Welche Deutung passt?","options":["Menschen atmen als Embryo durch Kiemen","Ähnliche Embryonen sprechen für gemeinsame Vorfahren","Embryonen wiederholen die Vorfahren exakt"],"answer":1,"explain":"Nach von Baer ähneln sich frühe Stadien verwandter Arten. Haeckels strenge Wiederholung der Erwachsenenformen gilt als zu stark vereinfacht."},"practice":[{"type":"gap","prompt":"Der Bereich, der die Entwicklung vor der Geburt vergleicht, heisst ___.","answers":["Embryologie","Entwicklungsbiologie","vergleichende Embryologie"],"hint":"Der Name enthält das Wort für das ungeborene Lebewesen.","explain":"Frühe Embryonen verwandter Arten ähneln sich stärker als die erwachsenen Tiere."},{"type":"choice","prompt":"Jemand sagt: «Wenn wir vom Affen abstammen, warum gibt es dann noch Schimpansen?» Was antwortest du?","options":["Beide stammen von einer älteren Art ab, die es nicht mehr gibt","Die heutigen Schimpansen werden später zu Menschen","Der Schimpanse stammt vom Menschen ab"],"answer":0,"explain":"Mensch und Schimpanse sind eher wie Cousins. Ihr gemeinsamer Vorfahre war keiner von beiden."}]},{"heading":"Inselvögel","narration":["Zum Schluss eine Karte der Galápagos-Inseln. Dort leben 14 Finkenarten. Ihre Schnäbel sind sehr verschieden. Auf dem Festland gibt es sie nicht.","Ein **Endemit** ist eine Art, die nur in einem Gebiet vorkommt. **Adaptive Radiation** heisst: Eine eingewanderte Art spaltet sich in viele auf, jede mit eigener Lebensweise.","Anders die **Lemuren** auf Madagaskar. Sie lebten im Tertiär auch in Nordamerika und Eurasien. Dort verdrängten sie konkurrenzstärkere Affen. Auf Madagaskar fehlten diese, darum überlebten die Lemuren. Solche Restbestände heissen **Reliktendemiten**."],"challenge":{"prompt":"Was ist die beste Erklärung?","options":["Jede Art flog einzeln vom Festland ein","Die Arten sind unabhängig analog entstanden","Adaptive Radiation einer Ausgangsart"],"answer":2,"explain":"Die Darwinfinken sind Entstehungsendemiten. Sie gingen aus einer Vorgängerart hervor und besetzten verschiedene Nischen."},"practice":[{"type":"gap","prompt":"Eine Art, die nur in einem einzigen Gebiet vorkommt, nennt man einen ___.","answers":["Endemit","Endemiten","endemisch","endemische Art"],"hint":"Das Wort beginnt mit E. Die Darwinfinken sind Beispiele.","explain":"Darwinfinken und Lemuren sind Endemiten, aber aus verschiedenen Gründen."},{"type":"choice","prompt":"Ein Baum wuchs früher auf drei Kontinenten. Heute steht er nur noch in einem Tal in China. Was ist er?","options":["Ein Entstehungsendemit, dort neu entstanden","Ein Beispiel für adaptive Radiation","Ein Reliktendemit, also ein Restbestand"],"answer":2,"explain":"Relikt heisst Überrest. Wie die Lemuren war er früher weit verbreitet."}]}]},"terms":[{"term":"Übergangsform","definition":"Fossil mit Merkmalen von zwei Tiergruppen, z. B. Archaeopteryx oder Tiktaalik."},{"term":"Homologie","definition":"Ähnlichkeit durch gleichen Grundbauplan, zurückzuführen auf einen gemeinsamen Vorfahren."},{"term":"Analogie","definition":"Ähnlichkeit durch gleiche Funktion bei verschiedenem Bauplan; Zeichen von Anpassung, nicht Verwandtschaft."},{"term":"Rudiment","definition":"Rückgebildetes, funktionsloses Organ, das bei Vorfahren noch eine Funktion hatte."},{"term":"Pseudogen","definition":"Funktionsloser Rest eines früheren Gens im Genom."},{"term":"Endemit","definition":"Art, die nur in einem bestimmten Gebiet vorkommt, z. B. Darwinfinken auf Galápagos."},{"term":"Adaptive Radiation","definition":"Aufspaltung einer Ausgangsart in viele Arten, die verschiedene Nischen besetzen."}],"facts":[{"statement":"Tiktaalik gilt als Übergangsform zwischen Fischen und Landwirbeltieren.","isTrue":true,"explain":"Er steht in der Reihe Panderichthys, Tiktaalik, Ichthyostega."},{"statement":"Analoge Organe sind ein starker Beleg für enge Verwandtschaft.","isTrue":false,"explain":"Analoge Organe zeigen nur Anpassung an ähnliche Aufgaben."},{"statement":"Bartenwal-Embryonen bilden Zahnanlagen.","isTrue":true,"explain":"Die Erwachsenen haben keine Zähne; das deutet auf bezahnte Vorfahren."},{"statement":"Haeckels biogenetische Grundregel gilt heute unverändert.","isTrue":false,"explain":"Sie gilt als zu stark vereinfacht. Ähnlich sind frühe Embryonalstadien, nicht die Erwachsenenformen der Vorfahren."},{"statement":"In ungestörten Gesteinsschichten liegen ältere Schichten tiefer.","isTrue":true,"explain":"Das ist das Prinzip der Stratigraphie."},{"statement":"Lemuren lebten schon immer nur auf Madagaskar.","isTrue":false,"explain":"Im Tertiär lebten sie auch in Nordamerika und Eurasien. Madagaskar ist ein Rückzugsgebiet."},{"statement":"Kakteen in Amerika und Wolfsmilchgewächse in Afrika sind eng verwandt, weil sie ähnlich aussehen.","isTrue":false,"explain":"Sie sind nur ähnlich angepasst, nicht verwandt."},{"statement":"Pseudogene sind ein molekularer Hinweis auf gemeinsame Abstammung.","isTrue":true,"explain":"Sie sind funktionslose Reste früherer Gene, ähnlich wie Rudimente."}],"quiz":[{"question":"Welches Fossil gilt als Übergangsform zwischen Dinosauriern und Vögeln?","options":["Tiktaalik","Ichthyostega","Archaeopteryx","Cloudina"],"answer":2,"explain":"Archaeopteryx hat Federn und Reptilienmerkmale."},{"question":"Was kennzeichnet homologe Organe?","options":["Gleicher Grundbauplan durch gemeinsamen Vorfahren","Gleiche Funktion bei verschiedenem Bau","Fehlende Funktion","Gleiche Farbe"],"answer":0,"explain":"Homologie beruht auf gemeinsamer Abstammung."},{"question":"Wozu dienen radiometrische Methoden?","options":["Zur relativen Reihenfolge der Schichten","Zur Bestimmung des absoluten Alters","Zum Vergleich von Embryonen","Zum Zählen von Arten"],"answer":1,"explain":"Sie liefern absolute Datierungen von Gestein und Fossilien."},{"question":"Welches Beispiel ist ein Rudiment?","options":["Grabschaufel der Maulwurfsgrille","Schnabel des Darwinfinken","Flügel von Archaeopteryx","Hinterbeinreste bei Riesenschlangen"],"answer":3,"explain":"Die Reste haben keine Funktion mehr und zeigen vierbeinige Vorfahren."},{"question":"Wer erkannte, dass frühe Embryonen verwandter Arten sich stärker ähneln als die Erwachsenen?","options":["Karl Ernst von Baer","Charles Darwin","Ernst Haeckel","Francis Crick"],"answer":0,"explain":"Diese Beobachtung stammt von Karl Ernst von Baer."},{"question":"Warum überlebten Lemuren auf Madagaskar?","options":["Sie entstanden ausschliesslich dort","Dort fehlten konkurrenzstärkere Affen","Sie wanderten erst vor Kurzem ein","Sie sind dort analog zu Affen entstanden"],"answer":1,"explain":"Madagaskar schützte sie vor den Trockennasenaffen; sie sind Reliktendemiten."}],"cloze":[{"sentence":"Organe mit gleichem Grundbauplan, aber eventuell verschiedener Funktion, nennt man ___.","answer":"homolog","hint":"Gegenteil von analog"},{"sentence":"Archaeopteryx ist eine ___ zwischen Dinosauriern und Vögeln.","answer":"Übergangsform","hint":"Mosaik aus zwei Gruppen"},{"sentence":"Funktionslose Reste früherer Gene im Genom heissen ___.","answer":"Pseudogene","hint":"\"falsche\" Gene"},{"sentence":"Alle Wirbeltierembryonen bilden ___ aus.","answer":"Kiemenspalten","hint":"Erbe der Fischvorfahren"},{"sentence":"Die Darwinfinken entstanden durch adaptive ___.","answer":"Radiation","hint":"Auffächerung in viele Nischen"}],"sequences":[{"prompt":"Ordne die Fossilien vom Fisch zum Landwirbeltier.","items":["Panderichthys","Tiktaalik","Ichthyostega","heutige Landwirbeltiere"]}],"exam":[{"question":"Ein Forscher findet bei einer Schlangenart kleine Beckenknochen ohne Funktion. Welche Aussage ist am besten begründet?","options":["Die Knochen sind analog zu Vogelbeinen","Die Schlange stammt von Vorfahren mit Beinen ab","Die Knochen entstehen neu für spätere Beine","Der Befund sagt nichts über Abstammung"],"answer":1,"explain":"Funktionslose Reste sind Rudimente und verweisen auf Vorfahren, bei denen das Organ funktionierte."},{"question":"Wirbelsäule und Lungen der Säugetiere ähneln denen anderer Wirbeltiere. Die Grabhand des Maulwurfs ähnelt der Grabschaufel der Maulwurfsgrille. Welche Deutung stimmt?","options":["Wirbelsäule und Lungen sind homolog; Grabhand und Grabschaufel sind homolog","Wirbelsäule und Lungen sind analog; Grabhand und Grabschaufel sind analog","Wirbelsäule und Lungen sind homolog; Grabhand und Grabschaufel sind analog","Wirbelsäule und Lungen sind analog; Grabhand und Grabschaufel sind homolog"],"answer":2,"explain":"Gleiche Grundstruktur durch gemeinsame Vorfahren = Homologie. Gleiche Funktion bei verschiedenem Bauplan (Knochen vs. Chitin) = Analogie."},{"question":"Ein Fossil liegt in einer tieferen Schicht als ein anderes, ungestört. Was folgt daraus?","options":["Es ist wahrscheinlich älter","Es ist wahrscheinlich jünger","Beide sind gleich alt","Man braucht keine weiteren Methoden"],"answer":0,"explain":"Nach der Stratigraphie liegen ältere Schichten unten. Für das absolute Alter braucht man radiometrische Methoden."},{"question":"Bartenwale haben als Erwachsene keine Zähne, ihre Embryonen aber Zahnanlagen. Welcher Bereich liefert hier das Argument?","options":["Biogeographie","Paläontologie","Geologie","Embryologie"],"answer":3,"explain":"Der Befund stammt aus der Embryonalentwicklung und spricht für bezahnte Vorfahren."},{"question":"Warum sind Kakteen und afrikanische Wolfsmilchgewächse kein Beleg für gemeinsame Abstammung?","options":["Weil sie auf verschiedenen Kontinenten wachsen","Weil die Ähnlichkeit durch gleiche Anpassung entstand","Weil ihre Ähnlichkeit auf Homologie beruht","Weil Pflanzen keine gemeinsamen Vorfahren haben"],"answer":1,"explain":"Ihre Ähnlichkeit ist analog: gleiche Lebensbedingungen, kein gemeinsamer Bauplan."},{"question":"Eine Insel ist rund 5 Millionen Jahre alt. Dort leben viele nah verwandte Vogelarten, die es sonst nirgends gibt. Welche Interpretation ist am stärksten?","options":["Sie stammen von einer eingewanderten Art ab","Jede Art wanderte einzeln vom Festland ein","Es sind Reliktendemiten aus dem Tertiär","Die Ähnlichkeit ist rein analog entstanden"],"answer":0,"explain":"Wie bei den Darwinfinken spricht das für Entstehungsendemiten durch adaptive Radiation."}]},{"title":"Molekulare Belege: Sequenzvergleich und universeller Code","emoji":"🧬","lernziele":["biologie-57"],"sources":[{"source":2,"location":"Genetics; Universal biochemical organisation; Sequence comparison; Cytochrome c; Endogenous retroviruses; Chromosome 2"},{"source":3,"location":"Universalität des Codes; Abweichungen vom Standard-Code; Evolution"}],"overview":["Moleküle sind ein Archiv der Abstammung. Man vergleicht **DNA- und Proteinsequenzen** verschiedener Arten. Je näher verwandt zwei Arten sind, desto mehr Sequenz haben sie gemeinsam.","Ein Beispiel ist **Cytochrom c**. Das Protein hat etwa 100 Aminosäuren, bei vielen höheren Organismen 104. Mensch und Schimpanse haben ein identisches Molekül. Der Rhesusaffe unterscheidet sich in einer Aminosäure.","Aus vielen solchen Vergleichen entstehen **molekulare Stammbäume**. Langsam veränderliche Proteine ergeben dieselben Verwandtschaften wie Anatomie und Biochemie. Zählt man die Unterschiede, kann man mit der **molekularen Uhr** abschätzen, wann sich Linien trennten.","Fast alle Lebewesen nutzen denselben **genetischen Code**. Ein Codon bedeutet überall dieselbe Aminosäure. Der Code entstand sehr früh und wurde an alle Linien weitergegeben. Das spricht für einen gemeinsamen Ursprung allen Lebens.","Weitere molekulare Spuren: Mensch und Schimpanse tragen Virus-Reste an denselben Stellen im Genom. Und das menschliche **Chromosom 2** entstand aus der Verschmelzung zweier Affen-Chromosomen."],"intro":{"hook":"Ein Bakterium stellt menschliches Insulin her. Es liest ein menschliches Gen, als wäre es sein eigenes. Wie geht das? Beide sprechen dieselbe Sprache: den genetischen Code.","why":"An der Matura bekommst du oft Tabellen mit Sequenzunterschieden. Du musst daraus Verwandtschaft ablesen und begründen, warum der universelle Code für gemeinsame Abstammung spricht.","goals":["Du kannst aus Sequenzunterschieden ablesen, welche Arten näher verwandt sind.","Du kannst das Beispiel Cytochrom c erklären und die Idee der molekularen Uhr beschreiben.","Du kannst begründen, warum der universelle genetische Code für einen gemeinsamen Ursprung spricht.","Du kannst gemeinsame Virus-Reste und Chromosom 2 als molekulare Argumente deuten."]},"keyPoints":["Nah verwandte Arten teilen mehr identische Sequenzen als entfernt verwandte.","Neutrale DNA: Mensch–Schimpanse 1,2 % verschieden, Mensch–Gorilla 1,6 %, Mensch–Pavian 6,6 %.","Cytochrom c: Mensch und Schimpanse identisch, Rhesusaffe 1 Aminosäure anders (Position 66).","Molekulare Stammbäume aus langsam veränderlichen Proteinen stimmen mit Stammbäumen aus Anatomie und Biochemie überein.","Molekulare Uhr: Zahl der Unterschiede × Zeit pro Mutation ≈ Zeit seit der Trennung; geeicht mit Fossilien.","Wichtige Sequenzen (rRNA) ändern sich langsam, weniger wichtige (Fibrinopeptide) schnell.","Der genetische Code ist fast universell: 64 Codons, 61 für 20 Aminosäuren, 3 Stopp-Codons.","Alle heutigen Lebewesen nutzen DNA/RNA, Ribosomen und ATP – ein gemeinsames Erbe."],"examples":[{"concept":"Cytochrom c","example":"Huhn und Truthahn haben identisches Cytochrom c. Auch Schwein, Rind und Schaf haben ein identisches Molekül."},{"concept":"DNA-Vergleich","example":"Neutrale DNA des Menschen weicht 1,2 % vom Schimpansen ab, aber 6,6 % vom Pavian. Der Schimpanse ist also näher verwandt."},{"concept":"Molekularer Stammbaum","example":"Carl Woese verglich 16S-rRNA. So fand er drei Domänen: Bakterien, Archaeen und Eukaryoten. Die Bakterien zweigten zuerst ab."},{"concept":"Universeller Code","example":"Menschliche Insulin-Gene werden in Bakterien eingebaut. Die Bakterien bilden dann das Hormon."},{"concept":"Ausnahme im Code","example":"In Mitochondrien steht UGA für Tryptophan statt für Stopp. Es gibt über 30 Code-Varianten, aber das Grundprinzip bleibt gleich."},{"concept":"Chromosom 2","example":"Schimpanse, Gorilla und Orang-Utan haben 24 Chromosomenpaare, der Mensch 23. Am menschlichen Chromosom 2 findet man Reste von Telomeren und einem Centromer mitten im Chromosom."}],"story":{"title":"Im Sequenzlabor","setting":"Du machst ein Praktikum in einem Genetiklabor. Die Laborleiterin zeigt dir Daten, Tabellen und Genome. Bei jedem Befund fragt sie: Was sagt dir das über die Abstammung?","ending":"Am Abend hast du einen eigenen Stammbaum gezeichnet. Er sieht genauso aus wie der aus der Anatomie. Moleküle und Knochen erzählen dieselbe Geschichte.","scenes":[{"heading":"Die Cytochrom-c-Tabelle","narration":["Auf dem Bildschirm steht eine Tabelle zu Cytochrom c. Mensch und Schimpanse: 0 Unterschiede. Mensch und Rhesusaffe: 1 Unterschied, an Position 66. Der Mensch hat dort Isoleucin, der Rhesusaffe Threonin.","**Cytochrom c** ist ein Protein für die Zellatmung mit etwa 100 Aminosäuren. Es erfüllt bei allen dieselbe Aufgabe. Wäre die Ähnlichkeit blosse Anpassung, müsste sie nicht zur Verwandtschaft passen.","Tatsächlich ergeben die Unterschiede denselben Stammbaum wie der Vergleich der Körper. Bei weit entfernten Lebewesen wie Hefe weicht die Kette an sehr vielen Stellen ab."],"challenge":{"prompt":"Welche Deutung passt zur Tabelle?","options":["Der Rhesusaffe ist näher mit dem Menschen verwandt als der Schimpanse","Der Schimpanse ist näher mit dem Menschen verwandt als der Rhesusaffe","Cytochrom c sagt nichts über Verwandtschaft aus"],"answer":1,"explain":"Weniger Unterschiede bedeuten nähere Verwandtschaft. Mensch und Schimpanse haben ein identisches Cytochrom c."},"practice":[{"type":"gap","prompt":"Cytochrom c ist ein Protein und hilft allen Lebewesen, die es haben, bei der ___.","answers":["Zellatmung","Atmung","Atmungskette"],"hint":"Dabei gewinnt die Zelle mit Sauerstoff Energie.","explain":"Es hat überall dieselbe Aufgabe. Die Unterschiede in der Kette zeigen darum Verwandtschaft."},{"type":"choice","prompt":"Ein Protein hat bei Art X und Y 3 Unterschiede, bei X und Z 20 und bei Y und Z 19. Welcher Stammbaum passt?","options":["X zweigte zuerst ab, Y und Z trennten sich später","Z zweigte zuerst ab, X und Y trennten sich später","Y zweigte zuerst ab, X und Z trennten sich später"],"answer":1,"explain":"X und Y haben nur 3 Unterschiede, sie trennten sich zuletzt. Z ist von beiden etwa gleich weit weg."}]},{"heading":"Prozente aus der DNA","narration":["Jetzt vergleichst du neutrale DNA. Mensch–Schimpanse: 1,2 % verschieden. Mensch–Gorilla: 1,6 %. Mensch–Pavian: 6,6 %.","**Neutrale DNA** bringt weder Vorteil noch Nachteil. Die Selektion greift hier kaum ein, darum bleiben Mutationen stehen und sammeln sich mit der Zeit an. Viele Unterschiede heissen also: Die Linien trennten sich früh."],"challenge":{"prompt":"Wie ordnest du die drei Affen nach Verwandtschaft mit dem Menschen, von nah zu fern?","options":["Pavian, Gorilla, Schimpanse","Gorilla, Schimpanse, Pavian","Schimpanse, Gorilla, Pavian"],"answer":2,"explain":"Je kleiner die Abweichung, desto näher die Verwandtschaft: 1,2 % < 1,6 % < 6,6 %."},"practice":[{"type":"gap","prompt":"In neutraler DNA bleiben Mutationen stehen, weil hier kaum wirkt die ___.","answers":["Selektion","natürliche Selektion","Auslese"],"hint":"Der Evolutionsfaktor, der Vorteile bevorzugt.","explain":"Neutrale DNA bringt weder Vorteil noch Nachteil. So sammeln sich Mutationen mit der Zeit an."},{"type":"number","prompt":"Zwei Affenarten unterscheiden sich in einem neutralen DNA-Stück von 5000 Basen an 80 Stellen. Wie viel Prozent sind das (auf eine Dezimale)?","kind":"number","exprs":["80/5000*100"],"vars":[],"explain":"$80 : 5000 = 0{,}016 = 1{,}6$ %."}]},{"heading":"Die Uhr im Molekül","narration":["Die Laborleiterin erklärt: Jeder Aminosäure-Unterschied gilt als eine Mutation. Man multipliziert die Zahl der Unterschiede mit der Zeit pro Mutation. So schätzt man, wann sich zwei Linien getrennt haben. **Geeicht** wird diese Uhr mit **Fossilien**.","Ein Beispiel: Fossilien zeigen, dass sich zwei Linien vor 60 Millionen Jahren trennten. Sie haben 6 Unterschiede, also einen pro 10 Millionen Jahre. Zwei andere Arten mit 3 Unterschieden trennten sich dann vor etwa $3 \\cdot 10 = 30$ Millionen Jahren."],"challenge":{"prompt":"Womit wird die molekulare Uhr geeicht?","options":["Mit dem Fossilbericht","Mit dem Körpergewicht der Arten","Mit der Zahl der Chromosomen"],"answer":0,"explain":"Die molekulare Uhr wird an Fossilien mit bekanntem Alter kalibriert."},"practice":[{"type":"number","prompt":"Fossilien zeigen: Zwei Linien trennten sich vor 80 Millionen Jahren. Ihr Protein hat 4 Unterschiede. Zwei andere Arten haben 7 Unterschiede. Vor wie vielen Millionen Jahren trennten sie sich etwa?","kind":"number","exprs":["80/4*7"],"vars":[],"explain":"Ein Unterschied entspricht $80 : 4 = 20$ Millionen Jahren. $7 \\cdot 20 = 140$ Millionen Jahre."},{"type":"choice","prompt":"Ein Forscher schätzt mit der molekularen Uhr eine Trennung. Später zeigt sich: Das Fossil, mit dem er geeicht hat, ist viel älter als gedacht. Was folgt?","options":["Die Trennung liegt wohl auch weiter zurück","Die Trennung geschah wohl später als geschätzt","An seiner Schätzung ändert sich nichts"],"answer":0,"explain":"Mit dem älteren Fossil ergibt sich mehr Zeit pro Mutation. Dadurch werden alle geschätzten Zeiten länger."}]},{"heading":"Schnelle und langsame Gene","narration":["Zwei Kurven auf dem Bildschirm. rRNA hat sich über riesige Zeiträume kaum verändert. Fibrinopeptide dagegen verändern sich schnell. rRNA ist für die Zelle lebenswichtig, Fibrinopeptide sind weniger kritisch.","Eine Sequenz, die sich kaum verändert, heisst **konserviert**. Schnelle Sequenzen sind nach sehr langer Zeit so verschieden, dass man nichts mehr ablesen kann. Sie taugen nur für nahe Verwandte.","Auch Cytochrom c ändert sich nur langsam. Darum kann man damit sogar Mensch, Fisch und Hefe vergleichen."],"challenge":{"prompt":"Welche Sequenz eignet sich eher, um sehr alte Verzweigungen wie die drei Domänen zu finden?","options":["Fibrinopeptide, weil sie sich schnell ändern","rRNA, weil sie stark konserviert ist","Beide gleich gut, die Rate spielt keine Rolle"],"answer":1,"explain":"Für sehr alte Trennungen braucht man langsam veränderliche Sequenzen. Woese nutzte 16S-rRNA und fand so die drei Domänen."},"practice":[{"type":"gap","prompt":"Eine Sequenz, die sich über lange Zeit kaum verändert, nennt man ___.","answers":["konserviert","hochkonserviert","konservativ"],"hint":"Wie Gemüse in der Dose bleibt sie erhalten.","explain":"rRNA ist stark konserviert, denn fast jede Änderung würde der Zelle schaden."},{"type":"choice","prompt":"Du willst drei nah verwandte Mäusearten vergleichen. Bei rRNA findest du gar keinen Unterschied. Was hilft weiter?","options":["Eine noch stärker konservierte Sequenz","Nichts, die drei Arten sind identisch","Fibrinopeptide, denn sie verändern sich schnell"],"answer":2,"explain":"Bei nahen Verwandten braucht es schnelle Sequenzen. Langsame zeigen noch keine Unterschiede."}]},{"heading":"Insulin aus Bakterien","narration":["Im Nebenraum wachsen Bakterien. Sie tragen ein menschliches Insulin-Gen und bilden Insulin. Das klappt, weil ein Codon fast überall dieselbe Aminosäure bedeutet. Der Code besteht aus Tripletts: 64 Codons, 61 davon für 20 Aminosäuren, 3 sind Stopp-Signale.","Ein **Triplett** sind drei Basen. Bei vier möglichen Basen gibt es $4^3 = 64$ Tripletts. Weil der Code fast überall gilt, nennt man ihn **universell**.","Auch anderes ist allen Lebewesen gemeinsam: DNA und RNA, Ribosomen und **ATP** als Energieträger."],"challenge":{"prompt":"Warum spricht der fast universelle Code für Evolution?","options":["Er wurde bei jeder Art neu und unabhängig erfunden","Er entstand früh und wurde an alle Linien weitergegeben","Er gilt nur für Bakterien und Menschen"],"answer":1,"explain":"Der Code bildete sich sehr früh und wurde bei der Aufspaltung an alle Linien vererbt. Das weist auf einen gemeinsamen Ursprung."},"practice":[{"type":"number","prompt":"Stell dir einen Code vor, bei dem nur zwei Basen eine Aminosäure bestimmen. Es gibt vier verschiedene Basen. Wie viele Kombinationen wären möglich?","kind":"number","exprs":["4^2"],"vars":[],"explain":"$4^2 = 16$. Das wäre zu wenig für 20 Aminosäuren. Mit drei Basen sind es genug."},{"type":"number","prompt":"Von den Codons des genetischen Codes sind 3 Stopp-Signale, die übrigen stehen für 20 Aminosäuren. Wie viele Codons kommen im Schnitt auf eine Aminosäure (auf zwei Dezimalen)?","kind":"number","exprs":["(64-3)/20"],"vars":[],"explain":"$64 - 3 = 61$ Codons für 20 Aminosäuren: $61 : 20 = 3{,}05$. Viele Aminosäuren haben also mehrere Codons."}]},{"heading":"Vom DNA-Strang zur mRNA","narration":["Die Laborleiterin gibt dir Papier und Stift. In der DNA stehen sich feste Paare gegenüber: A mit T, G mit C. Zum Strang GCACTC gehört also der Partnerstrang CGTGAG.","Wird der Strang abgelesen, entsteht **mRNA**. Die Paare bleiben gleich, nur steht in der RNA immer U statt T. Zu A kommt also U. Aus GCACTC wird die mRNA CGUGAG."],"challenge":{"prompt":"Ein DNA-Strang lautet TAG. Welche mRNA entsteht daran?","options":["AUC","ATC","UAG"],"answer":0,"explain":"Zu T kommt A, zu A kommt U und zu G kommt C. In der mRNA gibt es kein T.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Ein DNA-Strang lautet TACGCA. Schreib die mRNA, die daran entsteht: ___.","answers":["AUGCGU","AUG CGU"],"hint":"Es stehen sich A und U sowie G und C gegenüber. T gibt es in der RNA nicht.","explain":"T zu A, A zu U, C zu G, G zu C: AUGCGU. AUG ist zugleich das Startzeichen."}]},{"heading":"Dreiergruppen lesen","narration":["Zum Übersetzen teilst du die mRNA in **Dreiergruppen**: CGU, GAG. In der Code-Tabelle suchst du die erste, die zweite und die dritte Base. CGU steht für Arginin (Arg), GAG für Glutaminsäure (Glu).","Das Bakterium käme auf dasselbe Ergebnis. Es benutzt ja dieselbe Tabelle. AUG bedeutet dabei Methionin und ist zugleich das **Startzeichen**."],"challenge":{"prompt":"Eine mRNA lautet AUGGAGCGU. Welche Aminosäuren entstehen der Reihe nach?","options":["Methionin, Arginin, Glutaminsäure","Methionin, Glutaminsäure, Arginin","Arginin, Glutaminsäure, Methionin"],"answer":1,"explain":"Die Dreiergruppen sind AUG, GAG und CGU. Sie stehen für Methionin, Glutaminsäure und Arginin."},"practice":[{"type":"number","prompt":"Eine mRNA besteht aus 27 Basen, alle gehören zu Aminosäuren. Wie viele Aminosäuren entstehen daraus?","kind":"number","exprs":["27/3"],"vars":[],"explain":"Drei Basen bilden ein Codon: $27 : 3 = 9$ Aminosäuren."}]},{"heading":"Die Ausnahme","narration":["Ein Kollege wirft ein: In Mitochondrien bedeutet UGA nicht Stopp, sondern Tryptophan. Es gibt über 30 Code-Varianten. Ist der Code also doch nicht universell?"],"challenge":{"prompt":"Was antwortest du?","options":["Die Varianten sind kleine Abweichungen vom gleichen Grundcode","Die Varianten beweisen getrennte Ursprünge des Lebens","Mitochondrien haben keinen genetischen Code"],"answer":0,"explain":"Die Varianten betreffen nur einzelne Codons. Das Grundprinzip des Codes ist bei allen Lebewesen gleich."},"practice":[{"type":"gap","prompt":"Das Codon UGA bedeutet in Mitochondrien Tryptophan, sonst aber fast überall ___.","answers":["Stopp","Stop","Stoppsignal","Stopp-Signal","Stoppcodon"],"hint":"An dieser Stelle endet die Aminosäurekette.","explain":"Einzelne Codons weichen ab, der Grundcode bleibt gleich."},{"type":"choice","prompt":"Man setzt ein Gen aus Mitochondrien in ein Bakterium ein. In der Mitte des Gens steht UGA für Tryptophan. Was geschieht im Bakterium wohl?","options":["Das Protein wird normal fertig","Das Protein bricht in der Mitte ab","Das Bakterium baut eine andere Aminosäure ein"],"answer":1,"explain":"Im üblichen Code heisst UGA Stopp. Die Kette endet darum zu früh."}]},{"heading":"Spuren im Genom","narration":["Zum Schluss zwei Genom-Karten. Mensch und Schimpanse tragen Reste von Viren an genau denselben Stellen. Und das menschliche Chromosom 2 hat Telomer-Reste in der Mitte. Menschenaffen haben dort zwei getrennte Chromosomen.","Ein Virus baut sich fast zufällig irgendwo ein. Zweimal genau dieselbe Stelle ist sehr unwahrscheinlich. Einfacher ist: Der Einbau geschah einmal beim gemeinsamen Vorfahren, und beide erbten den Rest. Solche Reste heissen **endogene Retroviren**.","Darum hat der Mensch 23 Chromosomenpaare, Schimpanse und Gorilla haben 24."],"challenge":{"prompt":"Was zeigt das Chromosom 2 des Menschen?","options":["Es ist ein neu entstandenes Chromosom ohne Vorläufer","Es ist eine Analogie zu Affen-Chromosomen","Es entstand durch Verschmelzung zweier Ahnen-Chromosomen"],"answer":2,"explain":"Telomere gehören normalerweise ans Ende. Telomer-Reste in der Mitte verraten eine Verschmelzung zweier Chromosomen."},"practice":[{"type":"gap","prompt":"Reste von Viren, die über Generationen im Genom vererbt werden, heissen endogene ___.","answers":["Retroviren","Retrovirus"],"hint":"Auch HIV gehört zu dieser Virengruppe.","explain":"Liegen sie bei zwei Arten an derselben Stelle, stammen sie sehr wahrscheinlich vom gemeinsamen Vorfahren."},{"type":"number","prompt":"Schimpansen haben 24 Chromosomenpaare. Beim Menschen sind zwei dieser Chromosomen zu einem verschmolzen, und zwar in jedem der beiden Chromosomensätze. Wie viele Chromosomen hat eine Körperzelle des Menschen?","kind":"number","exprs":["2*24-2"],"vars":[],"explain":"$24 \\cdot 2 = 48$. In jedem Satz fällt eines weg: $48 - 2 = 46$, also 23 Paare."}]}]},"terms":[{"term":"Sequenzvergleich","definition":"Vergleich der Basenfolge (DNA) oder Aminosäurefolge (Protein) verschiedener Arten, um Verwandtschaft zu bestimmen."},{"term":"Cytochrom c","definition":"Protein mit etwa 100 Aminosäuren (bei vielen höheren Organismen 104), das oft für Verwandtschaftsvergleiche genutzt wird."},{"term":"Molekularer Stammbaum","definition":"Stammbaum, der aus Unterschieden in DNA-, RNA- oder Proteinsequenzen berechnet wird."},{"term":"Molekulare Uhr","definition":"Methode, die aus der Zahl der Sequenzunterschiede die Zeit seit der Trennung zweier Linien schätzt; mit Fossilien geeicht."},{"term":"Konservierte Sequenz","definition":"Sequenz, die sich über lange Zeit kaum verändert, weil sie lebenswichtig ist, z. B. rRNA."},{"term":"Genetischer Code","definition":"Zuordnung von Basentripletts (Codons) zu Aminosäuren: 64 Codons, 61 für 20 Aminosäuren, 3 Stopp-Codons."},{"term":"Universalität des Codes","definition":"Ein Codon bedeutet bei (fast) allen Lebewesen dieselbe Aminosäure."},{"term":"Endogenes Retrovirus","definition":"Rest eines Virus, der fest ins Genom eingebaut ist und vererbt wird."}],"facts":[{"statement":"Mensch und Schimpanse haben ein identisches Cytochrom c.","isTrue":true,"explain":"Erst der Rhesusaffe unterscheidet sich in einer Aminosäure."},{"statement":"Je entfernter zwei Arten verwandt sind, desto ähnlicher sind ihre Sequenzen.","isTrue":false,"explain":"Umgekehrt: Nah verwandte Arten teilen mehr identische Sequenz."},{"statement":"Neutrale DNA des Menschen weicht vom Pavian stärker ab als vom Gorilla.","isTrue":true,"explain":"6,6 % beim Pavian gegenüber 1,6 % beim Gorilla."},{"statement":"rRNA verändert sich sehr schnell und eignet sich nur für nahe Verwandte.","isTrue":false,"explain":"rRNA ist stark konserviert. Woese nutzte sie, um die drei Domänen zu finden."},{"statement":"Die molekulare Uhr wird mit dem Fossilbericht geeicht.","isTrue":true,"explain":"Fossilien mit bekanntem Alter dienen als Eichpunkte."},{"statement":"Der genetische Code ist bei allen Lebewesen ohne jede Ausnahme gleich.","isTrue":false,"explain":"Es gibt über 30 Varianten, z. B. UGA = Tryptophan in Mitochondrien. Das Grundprinzip ist aber gleich."},{"statement":"Von den 64 Codons stehen 61 für Aminosäuren und 3 für Stopp.","isTrue":true,"explain":"Die 61 Codons codieren die 20 Standard-Aminosäuren."},{"statement":"Der Mensch hat wie Schimpanse und Gorilla 24 Chromosomenpaare.","isTrue":false,"explain":"Der Mensch hat 23 Paare. Sein Chromosom 2 entstand durch Verschmelzung zweier Chromosomen."},{"statement":"Alle heutigen Lebewesen nutzen ATP als Energieträger.","isTrue":true,"explain":"Das ist eines der gemeinsamen biochemischen Merkmale allen Lebens."},{"statement":"Stammbäume aus Proteinsequenzen widersprechen meist den Stammbäumen aus der Anatomie.","isTrue":false,"explain":"Sie bestätigen die Verwandtschaften aus Morphologie und Biochemie."}],"quiz":[{"question":"Cytochrom c von Mensch und Rhesusaffe unterscheidet sich in einer Aminosäure. Was folgt daraus?","options":["Die beiden sind nah verwandt","Die beiden sind gar nicht verwandt","Die beiden haben identische DNA","Das Protein ist analog entstanden"],"answer":0,"explain":"Nur ein Unterschied bedeutet nahe Verwandtschaft."},{"question":"Welche Abweichung in neutraler DNA zeigt der Mensch gegenüber dem Schimpansen?","options":["etwa 6,6 %","etwa 1,6 %","etwa 12 %","etwa 1,2 %"],"answer":3,"explain":"Mensch–Schimpanse: 1,2 %."},{"question":"Wie viele Codons hat der genetische Code?","options":["20","61","64","16"],"answer":2,"explain":"Drei Basen aus vier Möglichkeiten: 4³ = 64 Codons."},{"question":"Was bedeutet das Codon UGA in Mitochondrien?","options":["Stopp, wie überall","Tryptophan statt Stopp","Serin statt Leucin","Glutamin statt Stopp"],"answer":1,"explain":"In Mitochondrien steht UGA für Tryptophan."},{"question":"Welche Sequenz nutzte Carl Woese für die drei Domänen?","options":["16S-rRNA","Cytochrom c","Fibrinopeptide","Insulin"],"answer":0,"explain":"Er verglich die stark konservierte 16S-rRNA."},{"question":"Warum können Bakterien menschliches Insulin herstellen?","options":["Bakterien besitzen eigene Insulin-Gene","Insulin entsteht ohne Gen","Sie lesen das Gen mit demselben Code","Sie bauen den Code zuerst um"],"answer":2,"explain":"Der genetische Code ist im Prinzip universell."},{"question":"Was spricht bei endogenen Retroviren für gemeinsame Abstammung?","options":["Sie fehlen im Erbgut aller Menschenaffen","Gleiche Einbaustellen bei Mensch und Schimpanse","Sie werden bei jeder Geburt neu eingebaut","Ihre Sequenz ist bei allen Tieren identisch"],"answer":1,"explain":"Gleiche Einbaustellen erklärt man am einfachsten durch einen gemeinsamen Vorfahren."}],"cloze":[{"sentence":"Je näher zwei Arten verwandt sind, desto ___ Unterschiede zeigen ihre Sequenzen.","answer":"weniger","hint":"Gegenteil von mehr"},{"sentence":"Mit der molekularen ___ schätzt man, wann sich zwei Linien getrennt haben.","answer":"Uhr","hint":"Misst Zeit"},{"sentence":"Ein Codon besteht aus drei Basen, einem sogenannten ___.","answer":"Triplett","hint":"Drei auf Latein"},{"sentence":"Weil ein Codon fast überall dieselbe Aminosäure bedeutet, nennt man den genetischen Code ___.","answer":"universell","hint":"gilt für alle"},{"sentence":"Das stark konservierte Protein ___ hat bei Mensch und Schimpanse dieselbe Sequenz.","answer":"Cytochrom c","hint":"Etwa 100 Aminosäuren"},{"sentence":"Das menschliche Chromosom ___ entstand durch Verschmelzung zweier Affen-Chromosomen.","answer":"2","hint":"Eine Zahl"}],"sequences":[{"prompt":"Ordne nach Abweichung der neutralen DNA vom Menschen, von klein nach gross.","items":["Schimpanse","Gorilla","Pavian"]}],"exam":[{"question":"Eine Tabelle zeigt Cytochrom-c-Unterschiede zum Menschen: Art A 0, Art B 1, Art C 12. Welche Aussage ist am besten begründet?","options":["Art C ist am nächsten mit dem Menschen verwandt","Art A ist am nächsten, Art C am entferntesten verwandt","Art B ist am nächsten, Art A am entferntesten verwandt","Die Werte zeigen nur Anpassung an die Umwelt"],"answer":1,"explain":"Weniger Aminosäure-Unterschiede bedeuten nähere Verwandtschaft."},{"question":"Warum gilt die Ähnlichkeit von Cytochrom c als Beleg für Abstammung und nicht als Anpassung?","options":["Weil Cytochrom c bei jeder Art verschiedene Aufgaben hat","Weil die Zahl der Unterschiede zur Verwandtschaft aus Anatomie passt","Weil das Protein nur beim Menschen vorkommt","Weil die Sequenz bei allen Lebewesen exakt gleich ist"],"answer":1,"explain":"Die Unterschiede verteilen sich so, wie es die anatomisch begründete Verwandtschaft erwarten lässt."},{"question":"Ein Forscher will die Trennung von Bakterien und Archaeen untersuchen. Welche Sequenz wählt er am besten?","options":["Eine schnell veränderliche Sequenz wie Fibrinopeptide","Eine stark konservierte Sequenz wie rRNA","Eine beliebige Sequenz, die Rate ist egal","Nur Sequenzen aus Mitochondrien von Säugern"],"answer":1,"explain":"Für sehr alte Trennungen braucht man langsam veränderliche, konservierte Sequenzen."},{"question":"Wie schätzt die molekulare Uhr den Zeitpunkt einer Artaufspaltung?","options":["Unterschiede mal Zeit pro Mutation, an Fossilien geeicht","Zahl der Chromosomen mal Generationsdauer der Art","Körpergrösse mal Lebensdauer, an Fossilien geeicht","Zahl der Codons mal Zahl der Aminosäuren im Protein"],"answer":0,"explain":"Jeder Unterschied zählt als Mutation; die Rate wird an Fossilien geeicht."},{"question":"Welche Beobachtung stützt am direktesten einen gemeinsamen Ursprung aller Lebewesen?","options":["Alle Lebewesen haben gleich viele Chromosomen","Alle Lebewesen haben dieselbe Körpergrösse","Fast alle Lebewesen nutzen denselben genetischen Code","Alle Lebewesen haben identisches Cytochrom c"],"answer":2,"explain":"Der Code entstand früh und wurde an alle Linien weitergegeben."},{"question":"In Mitochondrien bedeutet UGA Tryptophan statt Stopp. Wie passt das zur Universalität des Codes?","options":["Es widerlegt einen gemeinsamen Ursprung","Es ist eine kleine Variante des gleichen Grundcodes","Es zeigt, dass Mitochondrien keine DNA haben","Es zeigt, dass der Code jedes Jahr wechselt"],"answer":1,"explain":"Es gibt über 30 Varianten, aber alle beruhen auf demselben Grundprinzip."},{"question":"Neutrale DNA des Menschen weicht vom Schimpansen 1,2 %, vom Gorilla 1,6 % und vom Pavian 6,6 % ab. Welcher Schluss ist korrekt?","options":["Gorilla und Pavian sind gleich nah mit uns verwandt","Der Pavian ist unser nächster Verwandter","Die Werte erlauben keine Aussage zur Verwandtschaft","Der Schimpanse ist unser nächster Verwandter unter den dreien"],"answer":3,"explain":"Die kleinste Abweichung zeigt die engste Verwandtschaft."},{"question":"Mensch und Schimpanse tragen Virus-Reste an identischen Stellen im Genom. Welche Deutung ist am stärksten?","options":["Die Viren bauten sich zufällig zweimal an derselben Stelle ein","Der Einbau geschah beim gemeinsamen Vorfahren","Die Reste sind analoge Anpassungen","Virus-Reste werden nicht vererbt"],"answer":1,"explain":"Gleiche Einbaustellen werden am einfachsten durch Vererbung vom gemeinsamen Vorfahren erklärt."},{"question":"Am menschlichen Chromosom 2 findet man Telomer-Reste in der Mitte. Menschenaffen haben dieselbe DNA auf zwei Chromosomen. Was folgt daraus?","options":["Chromosom 2 entstand durch eine Fusion","Menschenaffen haben ein Chromosom verloren","Telomere liegen normal in der Mitte","Der Befund spricht gegen eine Verwandtschaft"],"answer":0,"explain":"Telomere sitzen normal an den Enden. Reste in der Mitte zeigen eine Verschmelzung."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Belege für die Evolution",
+  "emoji": "🦴",
+  "summary": "Was Fossilien, Gesteinsschichten, Körperbau, Verbreitung, Moleküle und Embryonen über die Abstammung verraten.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Serlo – Belege für die Evolution",
+    "url": "https://de.serlo.org/biologie/80524/belege-fuer-die-evolution"
+   },
+   {
+    "kind": "url",
+    "name": "Serlo – Belege der Paläontologie",
+    "url": "https://de.serlo.org/biologie/115817/belege-der-palaeontologie"
+   },
+   {
+    "kind": "url",
+    "name": "Serlo – Der Archaeopteryx – Saurier oder Vogel?",
+    "url": "https://de.serlo.org/biologie/27589/der-archaeopteryx-saurier-oder-vogel"
+   },
+   {
+    "kind": "url",
+    "name": "Serlo – Belege der Biogeographie",
+    "url": "https://de.serlo.org/biologie/116006/belege-der-biogeographie"
+   },
+   {
+    "kind": "url",
+    "name": "Serlo – Rudimentäre Organe und Atavismen",
+    "url": "https://de.serlo.org/biologie/116004/rudimentaere-organe-und-atavismen"
+   },
+   {
+    "kind": "url",
+    "name": "Serlo – Divergenz und Konvergenz",
+    "url": "https://de.serlo.org/biologie/115932/divergenz-und-konvergenz"
+   },
+   {
+    "kind": "url",
+    "name": "Serlo – Endosymbiontentheorie",
+    "url": "https://de.serlo.org/biologie/77673/endosymbiontentheorie"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Embryologie",
+    "url": "https://de.wikipedia.org/wiki/Embryologie"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Biogenetische Grundregel",
+    "url": "https://de.wikipedia.org/wiki/Biogenetische_Grundregel"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Homologie (Biologie)",
+    "url": "https://de.wikipedia.org/wiki/Homologie_(Biologie)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Cytochrom c",
+    "url": "https://de.wikipedia.org/wiki/Cytochrom_c"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Molekulare Uhr",
+    "url": "https://de.wikipedia.org/wiki/Molekulare_Uhr"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Belege für die Evolution",
+   "blocks": [
+    {
+     "title": "Fossilien, Schichten und Kontinente",
+     "lernziele": [
+      "biologie-57"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Serlo – Belege der Paläontologie, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Serlo – Der Archaeopteryx – Saurier oder Vogel?, CC BY-SA 4.0"
+      },
+      {
+       "source": 4,
+       "location": "Serlo – Belege der Biogeographie, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Paläontologie**: **Fossilien** sind Reste oder Spuren früherer Lebewesen. Sie zeigen, dass andere Arten lebten als heute. Ihre Reihenfolge passt zu einer gemeinsamen Abstammung: Fische erscheinen vor Amphibien, Reptilien vor Vögeln.",
+      "**Geologie**: In ungestörten Ablagerungen liegen die jüngeren **Schichten** über den älteren. So kann man Fossilien zeitlich ordnen. Mit radioaktiven Stoffen bestimmt man das Alter in Jahren.",
+      "**Übergangsformen** tragen Merkmale von zwei Gruppen. **Archaeopteryx** hatte Federn wie Vögel, aber Zähne und einen langen Knochenschwanz wie Reptilien.",
+      "**Biogeographie**: Die Verbreitung der Arten passt zur Geschichte der **Kontinente**. Getrennte Gebiete haben eigene Arten, die mit denen der nächsten Landmasse verwandt sind."
+     ],
+     "intro": {
+      "hook": "Der Boden ist ein Archiv: Je tiefer du gräbst, desto älter sind meist die Seiten.",
+      "why": "",
+      "goals": [
+       "Du deutest Fossilien, Gesteinsschichten und die Verbreitung von Arten als Argumente für die Evolution."
+      ]
+     },
+     "keyPoints": [
+      "Nicht ein einzelner Fund überzeugt, sondern dass viele unabhängige Belege zum gleichen Bild passen.",
+      "Tiefer heisst in ungestörten Schichten älter."
+     ],
+     "examples": [
+      {
+       "concept": "Beuteltiere in Australien",
+       "example": "Der Kontinent war lange isoliert. Dort entwickelten sich viele Arten von Beuteltieren, während andernorts Plazentatiere vorherrschten."
+      }
+     ],
+     "story": {
+      "title": "Fossilien, Schichten und Kontinente",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Wie Fossilien entstehen und wie alt sie sind",
+        "narration": [
+         "Meist verwest ein toter Körper. Wird er rasch von Schlamm oder Sand **ohne Sauerstoff** zugedeckt, können Knochen, Zähne und Schalen versteinern. Weiches bleibt selten erhalten. Darum gibt es Lücken.",
+         "Mit **Kohlenstoff-14** (Halbwertszeit 5730 Jahre) datiert man Reste bis etwa 50 000 Jahre. Für ältere Gesteine braucht es Stoffe, die viel langsamer zerfallen."
+        ],
+        "challenge": {
+         "prompt": "In ungestörten Schichten liegt Fossil A tiefer als Fossil B. Was folgt daraus?",
+         "options": [
+          "A ist älter als B",
+          "B ist älter als A",
+          "A ist ein Nachkomme von B"
+         ],
+         "answer": 0,
+         "explain": "Die unteren Schichten wurden früher abgelagert."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "In einem Knochen ist noch ein Viertel des ursprünglichen Kohlenstoff-14 vorhanden. Wie viele Halbwertszeiten sind vergangen?",
+          "kind": "number",
+          "exprs": [
+           "2"
+          ],
+          "vars": [],
+          "explain": "Nach einer bleibt $\\frac{1}{2}$, nach zwei $\\frac{1}{4}$."
+         },
+         {
+          "type": "choice",
+          "prompt": "Warum eignet sich Kohlenstoff-14 nicht für Saurierknochen?",
+          "options": [
+           "Er ist nach so langer Zeit zerfallen",
+           "Er kommt in Knochen niemals vor",
+           "Er zerfällt dafür viel zu langsam"
+          ],
+          "answer": 0,
+          "explain": "Die grossen Saurier starben vor 66 Millionen Jahren aus."
+         }
+        ]
+       },
+       {
+        "heading": "Archaeopteryx",
+        "narration": [
+         "Er lebte vor rund 150 Millionen Jahren. **Wie Reptilien**: Zähne, lange Schwanzwirbelsäule, Krallen an den Fingern. **Wie Vögel**: Federn, Flügel, Gabelbein.",
+         "Eine Übergangsform muss nicht der direkte **Vorfahre** heutiger Vögel sein. Sie zeigt aber, dass solche Zwischenstufen existierten."
+        ],
+        "challenge": {
+         "prompt": "Welches Merkmal des Archaeopteryx passt zu den Reptilien?",
+         "options": [
+          "Federn am Flügel",
+          "das Gabelbein",
+          "Zähne im Kiefer"
+         ],
+         "answer": 2,
+         "explain": "Heutige Vögel haben einen Schnabel ohne Zähne."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was belegt Archaeopteryx?",
+          "options": [
+           "Vögel sind mit Reptilien verwandt",
+           "Reptilien stammen von Vögeln ab",
+           "Vögel gab es vor allen Fischen"
+          ],
+          "answer": 0,
+          "explain": "Er verbindet Merkmale beider Gruppen."
+         }
+        ]
+       },
+       {
+        "heading": "Inseln und Kontinente",
+        "narration": [
+         "Vor etwa 250 Millionen Jahren hingen die Kontinente zusammen: **Pangäa**. Gleiche Fossilien auf heute getrennten Kontinenten passen dazu.",
+         "Die **Galápagos-Inseln** liegen rund 1000 km vor Südamerika. Ihre Finken ähneln südamerikanischen Arten, obwohl das Klima dort anders ist. Die einfachste Erklärung: Wenige Vorfahren kamen vom Festland, und daraus entstanden neue Arten."
+        ],
+        "challenge": {
+         "prompt": "Warum sind Inselarten oft mit Arten des nächsten Festlands verwandt?",
+         "options": [
+          "Auf beiden ist das Klima gleich",
+          "Ihre Vorfahren kamen von dort",
+          "Auf beiden fressen sie dasselbe"
+         ],
+         "answer": 1,
+         "explain": "Nach der Trennung haben sie sich verändert."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Fossilien derselben Landtierart liegen in Südamerika und in Afrika. Was erklärt das am besten?",
+          "options": [
+           "Die Tiere schwammen über den Atlantik",
+           "Die Kontinente hingen einst zusammen",
+           "Die Art entstand zweimal genau gleich"
+          ],
+          "answer": 1,
+          "explain": "Später trennte die Plattentektonik die beiden Gebiete."
+         },
+         {
+          "type": "gap",
+          "prompt": "Der Urkontinent vor 250 Millionen Jahren heisst ___.",
+          "answers": [
+           "Pangäa",
+           "Pangaea",
+           "Pangea"
+          ],
+          "hint": "Griechisch für «ganze Erde».",
+          "explain": "Er zerbrach später in die heutigen Kontinente."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Fossil",
+       "definition": "erhaltener Rest oder Abdruck eines Lebewesens aus früherer Zeit"
+      },
+      {
+       "term": "Übergangsform",
+       "definition": "Lebewesen mit Merkmalen einer älteren und einer jüngeren Gruppe"
+      },
+      {
+       "term": "Biogeographie",
+       "definition": "Lehre von der räumlichen Verbreitung der Lebewesen und ihren Ursachen"
+      },
+      {
+       "term": "Halbwertszeit",
+       "definition": "Zeit, in der die Hälfte eines radioaktiven Stoffes zerfällt"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Fossilien zeigen, dass Arten ausgestorben sind.",
+       "isTrue": true,
+       "explain": "Viele gefundene Formen leben heute nicht mehr."
+      },
+      {
+       "statement": "Knochen und Zähne versteinern leichter als Muskeln.",
+       "isTrue": true,
+       "explain": "Weiches wird meist rasch zersetzt."
+      },
+      {
+       "statement": "Lücken bei den Fossilien widerlegen die Evolution.",
+       "isTrue": false,
+       "explain": "Versteinerung ist selten, darum sind Lücken zu erwarten."
+      },
+      {
+       "statement": "Archaeopteryx hatte alle Merkmale heutiger Vögel.",
+       "isTrue": false,
+       "explain": "Er hatte zum Beispiel Zähne und einen langen Knochenschwanz."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist eine Übergangsform?",
+       "options": [
+        "ein Jungtier kurz vor dem Erwachsensein",
+        "ein Tier, das im Herbst wandert",
+        "ein Lebewesen mit Merkmalen zweier Gruppen"
+       ],
+       "answer": 2,
+       "explain": "Ein Beispiel ist Archaeopteryx."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Wissenschaft von den Lebewesen früherer Zeiten heisst ___.",
+       "answer": "Paläontologie",
+       "hint": "«Palaios» heisst alt."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Bringe die Entstehung eines Fossils in Ordnung",
+       "items": [
+        "Tier stirbt",
+        "Schlamm deckt es rasch zu",
+        "weiche Teile werden abgebaut",
+        "Mineralstoffe ersetzen die Knochen",
+        "Abtragung legt das Fossil frei"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Ein Kaninchen-Fossil in Schichten, die älter sind als alle Fische, würde die Theorie stark erschüttern. Warum?",
+       "options": [
+        "Kaninchen versteinern niemals",
+        "Fische leben nur im Süsswasser",
+        "Säugetiere müssten jünger sein"
+       ],
+       "answer": 2,
+       "explain": "Die Reihenfolge der Gruppen ist eine überprüfbare Vorhersage. Ein solcher Fund fehlt bis heute."
+      },
+      {
+       "question": "Ein Rest enthält noch die Hälfte des Kohlenstoff-14. Wie alt ist er ungefähr?",
+       "options": [
+        "11 460 Jahre",
+        "2865 Jahre",
+        "5730 Jahre"
+       ],
+       "answer": 2,
+       "explain": "Es ist genau eine Halbwertszeit vergangen."
+      },
+      {
+       "question": "Welcher Ort ist für die Bildung von Fossilien günstig?",
+       "options": [
+        "warmer, feuchter Waldboden",
+        "windige, kahle Felskuppe",
+        "schlammiger Meeresgrund"
+       ],
+       "answer": 2,
+       "explain": "Rasche Bedeckung ohne Sauerstoff verhindert die Zersetzung."
+      },
+      {
+       "question": "Warum sprechen die Arten auf Inseln für die Evolution?",
+       "options": [
+        "Sie sind auf allen Inseln gleich",
+        "Sie wandelten sich nach der Besiedlung",
+        "Sie haben keine Verwandten"
+       ],
+       "answer": 1,
+       "explain": "Darum gleichen sie Festlandarten und sind doch eigen."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Körperbau und Moleküle",
+     "lernziele": [
+      "biologie-57"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Serlo – Belege für die Evolution, CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Serlo – Rudimentäre Organe und Atavismen, CC BY-SA 4.0"
+      },
+      {
+       "source": 6,
+       "location": "Serlo – Divergenz und Konvergenz, CC BY-SA 4.0"
+      },
+      {
+       "source": 7,
+       "location": "Serlo – Endosymbiontentheorie, CC BY-SA 4.0"
+      },
+      {
+       "source": 10,
+       "location": "Wikipedia – Homologie (Biologie), CC BY-SA 4.0"
+      },
+      {
+       "source": 11,
+       "location": "Wikipedia – Cytochrom c, CC BY-SA 4.0"
+      },
+      {
+       "source": 12,
+       "location": "Wikipedia – Molekulare Uhr, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Homologe** Organe haben den gleichen Grundbauplan, weil sie von einem gemeinsamen Vorfahren stammen. Die Aufgabe kann verschieden sein: Arm des Menschen, Flosse des Wals, Flügel der Fledermaus.",
+      "**Analoge** Organe haben die gleiche Aufgabe, aber einen anderen Grundbauplan. Sie entstanden unabhängig unter ähnlichen Bedingungen. Das heisst **Konvergenz**. Analogie ist kein Beleg für nahe Verwandtschaft.",
+      "**Rudimente** sind zurückgebildete Organe ohne ihre frühere Aufgabe, zum Beispiel Beckenknochen beim Wal oder das Steissbein beim Menschen.",
+      "**Molekularbiologie**: Alle Lebewesen nutzen DNA und fast denselben **genetischen Code**. Je näher zwei Arten verwandt sind, desto ähnlicher sind in der Regel ihre DNA und ihre Proteine."
+     ],
+     "intro": {
+      "hook": "Warum hat ein Wal Beckenknochen, obwohl er keine Beine hat?",
+      "why": "",
+      "goals": [
+       "Du deutest Homologie, Analogie, Rudimente und molekulare Ähnlichkeiten."
+      ]
+     },
+     "keyPoints": [
+      "Homolog: gleiche Herkunft. Analog: gleiche Funktion.",
+      "Wenige Unterschiede in der DNA: meist jüngerer gemeinsamer Vorfahre."
+     ],
+     "examples": [
+      {
+       "concept": "Flügel von Vogel und Fliege",
+       "example": "Beide dienen dem Fliegen. Der Vogelflügel ist ein umgebauter Arm mit Knochen, der Fliegenflügel eine Chitinhaut. Sie sind analog."
+      }
+     ],
+     "story": {
+      "title": "Körperbau und Moleküle",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Gleicher Bauplan oder gleiche Aufgabe?",
+        "narration": [
+         "Drei Kriterien sprechen für Homologie: gleiche **Lage** im Bauplan, gleicher **Feinbau** mit vielen Einzelheiten, **Zwischenformen**, die verschiedene Formen verbinden.",
+         "Die Grabhand des Maulwurfs ist ein umgebauter Arm mit Knochen. Das Grabbein der Maulwurfsgrille besteht aus **Chitin**. Beide sehen ähnlich aus, weil beide im Boden graben."
+        ],
+        "challenge": {
+         "prompt": "Was sind der Arm des Menschen und die Brustflosse des Wals?",
+         "options": [
+          "analoge Organe",
+          "homologe Organe",
+          "rudimentäre Organe"
+         ],
+         "answer": 1,
+         "explain": "Beide haben Oberarmknochen, Unterarmknochen und Handknochen in gleicher Reihenfolge."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Kakteen in Amerika und manche Wolfsmilchgewächse in Afrika speichern Wasser im dicken Stamm. Sie sind nicht nah verwandt. Was ist das?",
+          "options": [
+           "Homologie",
+           "Gendrift",
+           "Konvergenz"
+          ],
+          "answer": 2,
+          "explain": "Trockenheit hat in beiden Gebieten ähnliche Lösungen begünstigt."
+         },
+         {
+          "type": "choice",
+          "prompt": "Warum ist Analogie kein Beleg für nahe Verwandtschaft?",
+          "options": [
+           "Ähnliche Umwelt kann ähnliche Formen erzeugen",
+           "Ähnliche Formen haben stets die gleichen Gene",
+           "Ähnliche Umwelt verhindert jede Anpassung"
+          ],
+          "answer": 0,
+          "explain": "Die Organe entstanden unabhängig voneinander."
+         }
+        ]
+       },
+       {
+        "heading": "Reste der Vergangenheit",
+        "narration": [
+         "Die Vorfahren der **Wale** lebten an Land und hatten Hinterbeine. Übrig sind kleine Knochen im Körper, die nicht mehr mit der Wirbelsäule verbunden sind.",
+         "Sehr selten tritt ein altes Merkmal bei einem Einzelnen wieder auf. Das ist ein **Atavismus**. Er zeigt, dass die Anlagen dafür noch im Erbgut stecken."
+        ],
+        "challenge": {
+         "prompt": "Was sagen die Beckenknochen des Wals aus?",
+         "options": [
+          "Seine Nachkommen werden Beine haben",
+          "Seine Vorfahren hatten Hinterbeine",
+          "Seine Vorfahren waren alle Fische"
+         ],
+         "answer": 1,
+         "explain": "Ohne diese Geschichte wären die Knochen schwer zu erklären."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Worin unterscheiden sich Rudiment und Atavismus?",
+          "options": [
+           "Atavismen haben nur einzelne Individuen",
+           "Atavismen haben alle Tiere der Art",
+           "Rudimente haben nur einzelne Individuen"
+          ],
+          "answer": 0,
+          "explain": "Ein Steissbein haben alle Menschen, das ist ein Rudiment."
+         }
+        ]
+       },
+       {
+        "heading": "Vergleich der Moleküle",
+        "narration": [
+         "Das Protein **Cytochrom c** hat beim Menschen 104 Aminosäuren. Beim Schimpansen ist die Reihenfolge gleich, beim Rhesusaffen weicht eine ab. Je ferner die Verwandtschaft, desto mehr Unterschiede findet man.",
+         "Aus der Zahl der Unterschiede schätzt man, wann sich zwei Arten getrennt haben: die **molekulare Uhr**. Man eicht sie mit datierten Fossilien. Sie geht nicht überall gleich schnell, darum bleiben es Schätzungen.",
+         "Auch **Mitochondrien** und Chloroplasten verraten ihre Herkunft: Sie haben eigene ringförmige DNA und Ribosomen wie Bakterien. Das stützt die **Endosymbiontentheorie**, nach der sie von aufgenommenen Bakterien abstammen."
+        ],
+        "challenge": {
+         "prompt": "Art A und B unterscheiden sich in einem Protein an 2 Stellen, A und C an 15 Stellen. Was ist wahrscheinlich?",
+         "options": [
+          "A ist mit B näher verwandt",
+          "A ist mit C näher verwandt",
+          "B und C sind dieselbe Art"
+         ],
+         "answer": 0,
+         "explain": "Seit der Trennung von A und B haben sich weniger Veränderungen angesammelt."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was spricht für die Herkunft aller Lebewesen von gemeinsamen Vorfahren?",
+          "options": [
+           "die fast gleiche Körpergrösse",
+           "der fast gleiche genetische Code",
+           "die genau gleiche Zahl an Genen"
+          ],
+          "answer": 1,
+          "explain": "Ein menschliches Gen kann sogar in Bakterien richtig abgelesen werden."
+         },
+         {
+          "type": "gap",
+          "prompt": "Organe mit gleichem Grundbauplan durch gemeinsame Abstammung heissen ___.",
+          "answers": [
+           "homolog",
+           "homologe"
+          ],
+          "hint": "Das Gegenstück zu analog.",
+          "explain": "Ihre Aufgabe kann verschieden sein."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Homologie",
+       "definition": "Ähnlichkeit durch gemeinsame Abstammung"
+      },
+      {
+       "term": "Analogie",
+       "definition": "Ähnlichkeit in der Funktion ohne gemeinsamen Ursprung des Organs"
+      },
+      {
+       "term": "Konvergenz",
+       "definition": "unabhängige Entwicklung ähnlicher Merkmale unter ähnlichen Bedingungen"
+      },
+      {
+       "term": "Rudiment",
+       "definition": "zurückgebildetes Organ, das seine ursprüngliche Aufgabe weitgehend verloren hat"
+      },
+      {
+       "term": "Atavismus",
+       "definition": "Merkmal früherer Vorfahren, das bei einzelnen Individuen wieder auftritt"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Das Steissbein des Menschen ist ein Rudiment.",
+       "isTrue": true,
+       "explain": "Es ist der Rest einer Schwanzwirbelsäule."
+      },
+      {
+       "statement": "Mitochondrien haben eigene DNA.",
+       "isTrue": true,
+       "explain": "Das passt zu ihrer Herkunft von Bakterien."
+      },
+      {
+       "statement": "Die Flügel von Vogel und Schmetterling sind homolog.",
+       "isTrue": false,
+       "explain": "Sie haben einen verschiedenen Grundbauplan und sind analog."
+      },
+      {
+       "statement": "Homologe Organe sehen immer gleich aus.",
+       "isTrue": false,
+       "explain": "Sie können sich stark verändert haben, der Grundbauplan bleibt."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was zeigt eine Analogie an?",
+       "options": [
+        "nahe Verwandtschaft",
+        "gleiche Gene",
+        "ähnliche Anpassung"
+       ],
+       "answer": 2,
+       "explain": "Ähnliche Umwelt führt zu ähnlichen Lösungen."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Zurückgebildete Organe wie die Beckenknochen des Wals heissen ___.",
+       "answer": "Rudimente | Rudiment",
+       "hint": "Denk an «rudimentär»."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Haie und Delfine haben beide eine Stromlinienform. Wie ist das zu erklären?",
+       "options": [
+        "Abstammung des Delfins vom Hai",
+        "Kreuzung zwischen Hai und Delfin",
+        "Anpassung an schnelles Schwimmen"
+       ],
+       "answer": 2,
+       "explain": "Der Delfin ist ein Säugetier. Die Körperform ist konvergent entstanden."
+      },
+      {
+       "question": "Bei zwei Arten ist ein Protein genau gleich. Was lässt sich daraus schliessen?",
+       "options": [
+        "Sie gehören sicher zur gleichen Art",
+        "Sie leben sicher im gleichen Gebiet",
+        "Sie sind wahrscheinlich nah verwandt"
+       ],
+       "answer": 2,
+       "explain": "Mensch und Schimpanse haben dasselbe Cytochrom c und sind doch zwei Arten."
+      },
+      {
+       "question": "Welches Paar ist homolog?",
+       "options": [
+        "Fledermausflügel und Käferflügel",
+        "Fledermausflügel und Menschenarm",
+        "Maulwurfshand und Grillenbein"
+       ],
+       "answer": 1,
+       "explain": "Beide enthalten die gleichen Knochen in gleicher Lage."
+      },
+      {
+       "question": "Warum überzeugen die Belege für die Evolution besonders, wenn man sie zusammen betrachtet?",
+       "options": [
+        "Jede Methode widerspricht allen anderen",
+        "Nur Fossilien liefern zuverlässige Daten",
+        "Unabhängige Methoden ergeben dasselbe Bild"
+       ],
+       "answer": 2,
+       "explain": "Stammbäume aus Knochen und aus DNA stimmen weitgehend überein."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Argumente aus der Embryologie",
+     "lernziele": [
+      "biologie-57"
+     ],
+     "sources": [
+      {
+       "source": 8,
+       "location": "Wikipedia – Embryologie, CC BY-SA 4.0"
+      },
+      {
+       "source": 9,
+       "location": "Wikipedia – Biogenetische Grundregel, CC BY-SA 4.0"
+      },
+      {
+       "source": 10,
+       "location": "Wikipedia – Homologie (Biologie), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Die **Embryologie** untersucht die Entwicklung von der befruchteten Eizelle an. Frühe Embryonen verschiedener Wirbeltiere sind einander oft **ähnlicher** als die erwachsenen Tiere.",
+      "Sie legen gleiche Strukturen an: eine Chorda, einen Schwanz und **Kiemenbögen** mit Furchen dazwischen, oft Kiemenspalten genannt. Beim Fisch werden daraus Kiemen. Beim Menschen entstehen daraus Teile von Kiefer, Mittelohr und Hals.",
+      "Die einfachste Erklärung ist ein **gemeinsamer Vorfahre**. Seine Anlagen werden vererbt und je nach Gruppe verschieden umgebaut.",
+      "**Haeckel** ging 1866 weiter: Der Embryo wiederhole die ganze Stammesgeschichte. Als Gesetz ist das **widerlegt**. Die Ähnlichkeit der Embryonen bleibt trotzdem ein Argument."
+     ],
+     "intro": {
+      "hook": "Du hattest als Embryo einen kleinen Schwanz und Spalten am Hals.",
+      "why": "",
+      "goals": [
+       "Du deutest Ähnlichkeiten von Embryonen und beurteilst die Regel von Haeckel."
+      ]
+     },
+     "keyPoints": [
+      "Ähnliche Anlagen: ja. Ganze Stammesgeschichte im Zeitraffer: nein.",
+      "Der menschliche Embryo ist nie ein Fisch und hat nie Kiemen zum Atmen."
+     ],
+     "examples": [
+      {
+       "concept": "Bartenwale",
+       "example": "Ihre Embryonen legen Zähne an, die vor der Geburt wieder verschwinden. Das passt zu Vorfahren mit Zähnen."
+      }
+     ],
+     "story": {
+      "title": "Argumente aus der Embryologie",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Gleiche Anlage, anderes Ergebnis",
+        "narration": [
+         "Der menschliche Embryo hat zuerst eine Chorda und einen Schwanz. Der Schwanz wird später **zurückgebildet**, übrig bleibt das Steissbein.",
+         "Solche Anlagen helfen, **Homologien** zu erkennen, die man beim erwachsenen Tier nicht mehr sieht. Aus Knochen des Kiefers der Vorfahren wurden zum Beispiel zwei Gehörknöchelchen der Säugetiere."
+        ],
+        "challenge": {
+         "prompt": "Was wird beim Menschen aus den Kiemenbögen?",
+         "options": [
+          "Teile von Kiefer, Mittelohr und Hals",
+          "Kiemen, die bis zur Geburt arbeiten",
+          "Teile von Lunge, Herz und Magen"
+         ],
+         "answer": 0,
+         "explain": "Die Anlage ist gleich wie beim Fisch, das Ergebnis verschieden."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Warum legen Fisch, Huhn und Mensch ähnliche Strukturen an?",
+          "options": [
+           "Sie leben zuerst alle im Meer",
+           "Sie fressen zuerst alle dasselbe",
+           "Sie haben gemeinsame Vorfahren"
+          ],
+          "answer": 2,
+          "explain": "Die Anlagen stammen aus gemeinsamem Erbgut."
+         },
+         {
+          "type": "choice",
+          "prompt": "Welcher Rest erinnert beim Erwachsenen an den Schwanz des Embryos?",
+          "options": [
+           "das Brustbein",
+           "das Schlüsselbein",
+           "das Steissbein"
+          ],
+          "answer": 2,
+          "explain": "Es liegt am unteren Ende der Wirbelsäule."
+         }
+        ]
+       },
+       {
+        "heading": "Haeckel kritisch gesehen",
+        "narration": [
+         "Haeckels Satz lautet: «Die Ontogenese rekapituliert die Phylogenese.» Embryonen gleichen aber **Embryonen** anderer Arten, nicht deren erwachsenen Vorfahren. Zudem haben sie eigene Anpassungen, zum Beispiel die Plazenta.",
+         "Seine **Zeichnungen** stellten die Embryonen zu ähnlich dar. Schon Zeitgenossen warfen ihm Fälschung vor. Heute stützt man sich auf genaue Bilder und auf den Vergleich von Genen, die den Körperbau steuern.",
+         "Vorsichtiger ist die Regel des Embryologen **von Baer** von 1828: Embryonen verschiedener Arten ähneln sich stärker als die erwachsenen Tiere. Auch sie hat Ausnahmen."
+        ],
+        "challenge": {
+         "prompt": "Was ist an Haeckels Regel falsch?",
+         "options": [
+          "Embryonen verschiedener Arten sind sich nie ähnlich",
+          "Embryonen haben gar keine Anlage für einen Schwanz",
+          "Embryonen wiederholen nicht die Stammesgeschichte"
+         ],
+         "answer": 2,
+         "explain": "Ähnliche Anlagen gibt es, aber keine erwachsenen Vorfahren im Zeitraffer."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Widerlegt der Fehler von Haeckel die Evolution?",
+          "options": [
+           "Nein, andere Belege sind unabhängig davon",
+           "Ja, denn alle Belege stammen von ihm",
+           "Ja, denn Embryonen sind alle verschieden"
+          ],
+          "answer": 0,
+          "explain": "Fossilien, Körperbau, Verbreitung und DNA stützen sie ohne seine Regel."
+         },
+         {
+          "type": "gap",
+          "prompt": "Die Entwicklung des einzelnen Lebewesens heisst ___.",
+          "answers": [
+           "Ontogenese"
+          ],
+          "hint": "Das Gegenstück ist die Phylogenese.",
+          "explain": "Sie beginnt mit der befruchteten Eizelle."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Embryologie",
+       "definition": "Lehre von der Entwicklung der befruchteten Eizelle und des Embryos"
+      },
+      {
+       "term": "Ontogenese",
+       "definition": "Entwicklung eines einzelnen Lebewesens"
+      },
+      {
+       "term": "Phylogenese",
+       "definition": "Stammesgeschichte einer Gruppe von Lebewesen"
+      },
+      {
+       "term": "Kiemenbögen",
+       "definition": "Anlagen am Hals früher Wirbeltierembryonen, aus denen je nach Gruppe Verschiedenes wird"
+      },
+      {
+       "term": "biogenetische Grundregel",
+       "definition": "Haeckels Behauptung, die Ontogenese wiederhole die Phylogenese"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Ähnliche Embryonen sprechen für gemeinsame Abstammung.",
+       "isTrue": true,
+       "explain": "Die gleichen Anlagen wurden von Vorfahren geerbt."
+      },
+      {
+       "statement": "Haeckel zeichnete die Embryonen ähnlicher, als sie wirklich sind.",
+       "isTrue": true,
+       "explain": "Unterschiede zwischen den Embryonen fehlten darin."
+      },
+      {
+       "statement": "Der menschliche Embryo atmet mit Kiemen.",
+       "isTrue": false,
+       "explain": "Er hat nur Anlagen am Hals. Sauerstoff erhält er über die Plazenta."
+      },
+      {
+       "statement": "Haeckels Regel gilt heute als Naturgesetz.",
+       "isTrue": false,
+       "explain": "Als Gesetz ist sie widerlegt."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist das eigentliche Argument aus der Embryologie?",
+       "options": [
+        "gleiche Grösse aller erwachsenen Tiere",
+        "gleiche Dauer jeder Schwangerschaft",
+        "gleiche Anlagen trotz verschiedener Endform"
+       ],
+       "answer": 2,
+       "explain": "Ohne gemeinsame Abstammung wäre das schwer zu erklären."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Stammesgeschichte einer Gruppe heisst ___.",
+       "answer": "Phylogenese",
+       "hint": "Das Gegenstück zur Ontogenese."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Embryonen einer Walart legen Zähne an, erwachsene Tiere haben keine. Wie deutest du das?",
+       "options": [
+        "Die Nachkommen werden Zähne haben",
+        "Die Embryonen fressen schon Fisch",
+        "Die Vorfahren hatten Zähne"
+       ],
+       "answer": 2,
+       "explain": "Die geerbte Anlage wird noch gebildet und dann abgebaut."
+      },
+      {
+       "question": "Welcher Satz entspricht der Regel von von Baer?",
+       "options": [
+        "Embryonen gleichen erwachsenen Vorfahren",
+        "Embryonen ähneln sich mehr als Erwachsene",
+        "Embryonen aller Arten sind genau gleich"
+       ],
+       "answer": 1,
+       "explain": "Die Behauptung mit den erwachsenen Vorfahren stammt von Haeckel."
+      },
+      {
+       "question": "Was bedeutet Phylogenese?",
+       "options": [
+        "Entwicklung eines Kindes",
+        "Bildung von Fossilien",
+        "Stammesgeschichte"
+       ],
+       "answer": 2,
+       "explain": "Sie umfasst viele Generationen und Arten."
+      },
+      {
+       "question": "Warum sind Haeckels Zeichnungen als Beleg ungeeignet?",
+       "options": [
+        "Sie zeigen nur ausgestorbene Tiere",
+        "Sie zeigen die Embryonen zu ähnlich",
+        "Sie zeigen nur erwachsene Tiere"
+       ],
+       "answer": 1,
+       "explain": "Ein Beleg muss die wirklichen Unterschiede zeigen."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

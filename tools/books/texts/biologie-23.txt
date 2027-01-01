@@ -1,0 +1,165 @@
+# Atmung | 🫁
+SUM Der Bau der Atemwege, die Mechanik von Ein- und Ausatmen und der Gasaustausch in den Lungenbläschen.
+SRC Serlo – Die Lunge | https://de.serlo.org/biologie/77721/die-lunge
+SRC Serlo – Die äussere Atmung | https://de.serlo.org/biologie/77093/die-aeussere-atmung
+LIC CC BY-SA 4.0
+
+== Der Weg der Luft
+FROM 1 2
+HOOK Deine Lunge ist ein Baum, der auf dem Kopf steht.
+GOAL Du beschreibst den Weg der Luft von der Nase bis zu den Lungenbläschen.
+T Die Luft strömt durch Nase oder Mund in den **Rachen**, dann durch den **Kehlkopf** in die **Luftröhre**. In der Nase wird sie angewärmt, befeuchtet und gereinigt.
+T Die Luftröhre teilt sich in zwei **Hauptbronchien**. In den Lungenflügeln verzweigen sie sich zu immer feineren **Bronchien** und **Bronchiolen**. Am Ende sitzen die **Lungenbläschen** (Alveolen). Nur dort findet der Gasaustausch statt.
+T Der rechte Lungenflügel hat drei Lappen, der linke zwei. Links braucht das Herz Platz.
+K Nase, Rachen, Kehlkopf, Luftröhre, Bronchien, Bronchiolen, Alveolen.
+K Hunderte Millionen Alveolen ergeben eine sehr grosse Austauschfläche.
+E Nasenatmung :: An kalten Tagen kommt die Luft durch die Nase wärmer und feuchter in die Lunge als durch den Mund.
+D Alveole :: Lungenbläschen, in dem Sauerstoff und Kohlendioxid ausgetauscht werden
+D Bronchien :: verzweigte Atemwege in der Lunge
+D Kehldeckel :: Deckel, der beim Schlucken die Luftröhre verschliesst
+D Flimmerhärchen :: feine Fortsätze von Zellen, die Schleim und Staub Richtung Rachen bewegen
+S Reinigen und abzweigen
+N Im Rachen kreuzen sich Speiseweg und Luftweg. Beim Schlucken legt sich der **Kehldeckel** über den Eingang der Luftröhre. Gelangt doch etwas hinein, musst du husten.
+N Die Atemwege sind mit **Schleim** ausgekleidet. Staub und Keime bleiben kleben. Flimmerhärchen schieben den Schleim zum Rachen, wo du ihn verschluckst oder aushustest.
+Q Wozu dient der Schleim in den Atemwegen?
++ Er hält Staub und Keime fest
+- Er nimmt Sauerstoff ins Blut auf
+- Er verschliesst beim Schlucken den Kehlkopf
+! Die Flimmerhärchen transportieren ihn danach ab.
+P Tabakrauch schädigt die Flimmerhärchen. Was ist eine direkte Folge?
++ Schleim bleibt in den Bronchien liegen
+- Die Nase wärmt die Luft stärker an
+- Der Kehldeckel bleibt für immer zu
+! Ohne Flimmerhärchen muss der Schleim ausgehustet werden.
+S Die Lungenbläschen
+N Jede Alveole ist von einem Netz aus Kapillaren umgeben. Ihre Wand ist hauchdünn und feucht. Zusammen haben die Alveolen eine Fläche von rund **100 Quadratmetern**.
+N Zwei Dinge machen den Austausch schnell: die **grosse Fläche** und der **kurze Weg** zwischen Luft und Blut.
+Q Warum gibt es so viele kleine Bläschen statt eines grossen Sacks?
++ Die Oberfläche ist viel grösser
+- Das Gesamtvolumen ist viel kleiner
+- Der Weg ins Blut wird länger
+! Gleich viel Volumen, auf viele Bläschen verteilt, hat mehr Oberfläche.
+P Wo findet der Gasaustausch statt?
++ in den Alveolen
+- in den Bronchien
+- in der Luftröhre
+! Die Bronchien leiten die Luft nur weiter.
+G Die Luftröhre teilt sich in zwei Haupt___. :: bronchien :: Eine führt in jeden Lungenflügel. ! Sie verzweigen sich in der Lunge weiter.
+W Der linke Lungenflügel hat zwei Lappen. :: Das Herz nimmt links etwas Platz ein. Rechts sind es drei.
+W Beim Schlucken ist die Luftröhre verschlossen. :: Der Kehldeckel schützt sie vor Speisen.
+F Die Speiseröhre führt in die Lunge. :: Sie führt in den Magen. In die Lunge führt die Luftröhre.
+F Mundatmung reinigt und wärmt die Luft besser als Nasenatmung. :: Die Nase reinigt, wärmt und befeuchtet besser.
+C Das Fachwort für Lungenbläschen ist ___. :: Alveole | Alveolen :: Es beginnt mit A.
+O Bringe den Weg der Luft in Ordnung :: Nase :: Rachen :: Kehlkopf :: Luftröhre :: Bronchien :: Bronchiolen :: Alveolen
+Z Was liegt direkt unter dem Kehlkopf?
++ die Luftröhre
+- der Rachen
+- eine Alveole
+! Die Luftröhre teilt sich weiter unten in die Hauptbronchien.
+X Welche Eigenschaft der Alveolen fördert den Gasaustausch?
++ eine sehr dünne Wand
+- eine dicke Muskelschicht
+- eine trockene Oberfläche
+! Der Weg für die Gase ist dann sehr kurz.
+X Bei einer Krankheit verschmelzen viele Alveolen zu grossen Säcken. Was folgt daraus?
++ Die Austauschfläche wird kleiner
+- Die Austauschfläche wird grösser
+- Die Atemluft wird nicht mehr warm
+! Darum gelangt weniger Sauerstoff ins Blut.
+X Was verhindert normalerweise, dass Essen in die Luftröhre gelangt?
++ der Kehldeckel
+- das Zwerchfell
+- die Flimmerhärchen
+! Er legt sich beim Schlucken über den Eingang.
+X In welcher Richtung bewegen die Flimmerhärchen den Schleim?
++ zum Rachen hin
+- zu den Alveolen hin
+- ins Blut hinein
+! So gelangt der Staub aus den Atemwegen hinaus.
+FIG 1.0 intro :: Die Luftröhre verzweigt sich wie ein umgedrehter Baum. An den feinsten Zweigen sitzen die Lungenbläschen.
+FIG 1.1 0 :: Staub klebt im Schleim. Die Flimmerhärchen darunter schieben ihn Richtung Rachen.
+FIG 1.2 0 :: Vorne liegt die Luftröhre, dahinter die Speiseröhre. Beim Atmen steht der Kehldeckel aufrecht.
+FIG 1.3 1 :: Alveole im Schnitt: Das Blut kommt sauerstoffarm an (blau) und geht sauerstoffreich weiter (rot).
+
+== Atembewegung und Gasaustausch
+FROM 2 1
+HOOK Die Lunge kann sich nicht selbst aufblähen. Trotzdem strömt die Luft hinein.
+GOAL Du erklärst Ein- und Ausatmen sowie den Austausch der Gase durch Diffusion.
+T Beim **Einatmen** ziehen sich das **Zwerchfell** und die äusseren Zwischenrippenmuskeln zusammen. Das gewölbte Zwerchfell wird flacher, die Rippen heben sich. Der Brustraum wird grösser. In der Lunge entsteht ein Unterdruck, und Luft strömt ein.
+T Beim ruhigen **Ausatmen** erschlaffen diese Muskeln. Das Zwerchfell wölbt sich wieder nach oben, die elastische Lunge zieht sich zusammen, und die Luft strömt aus.
+T In den Alveolen wandern die Gase durch **Diffusion** vom Ort hoher zum Ort tiefer Konzentration: Sauerstoff ins Blut, Kohlendioxid in die Atemluft. Im Gewebe ist es umgekehrt.
+T Die **äussere Atmung** ist der Gasaustausch in der Lunge. Die **innere Atmung** ist die Zellatmung in den Mitochondrien.
+K Brustraum grösser: Unterdruck, Luft strömt ein.
+K Gase diffundieren immer entlang ihres Konzentrationsgefälles.
+E Bauchatmung :: Das Zwerchfell senkt sich und schiebt die Bauchorgane nach unten. Der Bauch wölbt sich vor.
+D Zwerchfell :: Muskelplatte zwischen Brustraum und Bauchraum, wichtigster Atemmuskel
+D Diffusion :: Ausbreitung von Teilchen vom Ort hoher zum Ort tiefer Konzentration, ohne Energieaufwand der Zelle
+D Pleuraspalt :: schmaler Spalt mit Flüssigkeit zwischen Lunge und Brustwand
+S Wie Luft einströmt
+N Zuerst wird der Raum grösser, **dann** strömt die Luft nach. Nicht umgekehrt. Bei einem Blasebalg ist es genauso.
+N Die Lunge folgt der Brustwand, weil im **Pleuraspalt** dazwischen ein Unterdruck und ein dünner Flüssigkeitsfilm sind. Gelangt Luft in den Spalt, fällt die Lunge zusammen.
+Q Was macht das Zwerchfell beim Einatmen?
++ Es zieht sich zusammen und wird flacher
+- Es erschlafft und wölbt sich nach oben
+- Es zieht sich zusammen und wölbt sich hoch
+! In Ruhe ist es gewölbt. Die Anspannung zieht es nach unten.
+P Warum strömt beim Einatmen Luft in die Lunge?
++ In der Lunge entsteht ein Unterdruck
+- Die Lungenmuskeln saugen sie an
+- Die Bronchien pumpen sie hinein
+! Die Lunge selbst hat keine Muskeln, die sie weiten.
+P Durch eine Verletzung dringt Luft in den Pleuraspalt. Was geschieht mit der Lunge?
++ Sie fällt auf dieser Seite zusammen
+- Sie dehnt sich auf dieser Seite stark aus
+- Sie arbeitet ganz normal weiter
+! Ohne Unterdruck folgt sie der Brustwand nicht mehr.
+S Austausch durch Diffusion
+N Das ankommende Blut ist arm an Sauerstoff und reich an Kohlendioxid. In der Alveole ist es umgekehrt. Darum wandern beide Gase **gleichzeitig in Gegenrichtung**.
+N Der Sauerstoff wird an **Hämoglobin** gebunden. Kohlendioxid reist vor allem gelöst als Hydrogencarbonat im Blut.
+N Eingeatmete Luft enthält rund 21 % Sauerstoff, ausgeatmete noch etwa 16 bis 17 %.
+Q In welche Richtung diffundiert Kohlendioxid in der Lunge?
++ vom Blut in die Alveole
+- von der Alveole ins Blut
+- vom Blut ins Gewebe
+! Im Blut ist seine Konzentration höher als in der Atemluft.
+P Warum kann man bei der Atemspende jemanden mit ausgeatmeter Luft versorgen?
++ Sie enthält noch viel Sauerstoff
+- Sie enthält nur Kohlendioxid
+- Sie enthält mehr Sauerstoff als Frischluft
+! Nur ein Teil des Sauerstoffs wird bei einem Atemzug aufgenommen.
+G Die Gase wechseln durch ___ zwischen Luft und Blut. :: Diffusion :: Ausbreitung entlang des Konzentrationsgefälles. ! Dafür braucht es keine Energie der Zellen.
+W Im Gewebe gibt das Blut Sauerstoff ab. :: Dort verbrauchen die Zellen ihn, die Konzentration ist tief.
+W Ruhiges Ausatmen braucht kaum Muskelarbeit. :: Die Muskeln erschlaffen, und die elastische Lunge zieht sich zusammen.
+F Beim Einatmen wird der Brustraum kleiner. :: Er wird grösser. Erst dadurch strömt Luft ein.
+F Die innere Atmung findet in den Bronchien statt. :: So nennt man die Zellatmung in den Mitochondrien.
+C Der wichtigste Atemmuskel ist das ___. :: Zwerchfell :: Er trennt Brust- und Bauchraum.
+O Bringe das Einatmen in Ordnung :: Zwerchfell und Zwischenrippenmuskeln ziehen sich zusammen :: der Brustraum wird grösser :: in der Lunge entsteht ein Unterdruck :: Luft strömt ein
+Z Was ist die Folge, wenn das Zwerchfell erschlafft?
++ Luft strömt aus
+- Luft strömt ein
+- Die Rippen heben sich
+! Der Brustraum wird dabei kleiner.
+X Welche Aussage beschreibt die äussere Atmung?
++ Gase wechseln zwischen Luft und Blut
+- Glucose wird im Mitochondrium abgebaut
+- Sauerstoff wird in der Zelle zu Wasser
+! Die beiden anderen Aussagen gehören zur Zellatmung.
+X In grosser Höhe enthält die Luft pro Liter weniger Sauerstoff. Was ist die Folge in der Alveole?
++ Sauerstoff diffundiert langsamer ins Blut
+- Kohlendioxid diffundiert nun ins Blut
+- Die Diffusion verbraucht nun viel ATP
+! Das Konzentrationsgefälle ist kleiner.
+X Was hält die Lunge an der Brustwand?
++ der Unterdruck im Pleuraspalt
+- die Muskeln der Alveolen
+- die Knorpel der Luftröhre
+! Ein Flüssigkeitsfilm hält die beiden Häute zusammen.
+X Welcher Vorgang braucht beim ruhigen Atmen Muskelkraft?
++ das Einatmen
+- das Ausatmen
+- die Diffusion
+! Ausatmen geschieht durch Erschlaffen, Diffusion läuft von selbst.
+FIG 2.0 intro :: Die Lunge hängt im Brustraum. Unter ihr liegt das Zwerchfell, rundherum der schmale Spalt zur Brustwand.
+FIG 2.1 0 :: Links ist das Zwerchfell entspannt und gewölbt. Rechts ist es angespannt und flach, der Brustraum ist höher.
+FIG 2.2 0 :: Zwischen Rippenfell und Lungenfell liegt nur ein dünner Flüssigkeitsfilm. Dort herrscht Unterdruck.
+FIG 2.3 1 :: Sauerstoff (gelb) wandert von der Alveole ins Blut. Kohlendioxid (blau) wandert in die Gegenrichtung (schematisch).

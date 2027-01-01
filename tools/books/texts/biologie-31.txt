@@ -1,0 +1,254 @@
+# Motoneuron und Nervenimpuls | ⚡
+SUM Der Bau eines Motoneurons, das Ruhepotential, das Aktionspotential und seine Weiterleitung mit den beteiligten Ionen.
+SRC Serlo – Aufbau eines Neurons | https://de.serlo.org/biologie/33055/aufbau-eines-neurons
+SRC Serlo – Das Ruhepotential | https://de.serlo.org/biologie/33157/das-ruhepotential
+SRC Serlo – Das Aktionspotential | https://de.serlo.org/biologie/33412/das-aktionspotential
+SRC Serlo – Erregungsleitung im Axon | https://de.serlo.org/biologie/34019/erregungsleitung-im-axon
+LIC CC BY-SA 4.0
+
+== Ein Motoneuron zeichnen
+FROM 1
+HOOK Eine einzige Zelle kann vom Rücken bis in den Fuss reichen.
+GOAL Du zeichnest ein Motoneuron und beschriftest seine Teile.
+T Ein **Neuron** ist eine Nervenzelle. Es nimmt Signale auf, verrechnet sie und leitet sie weiter. Ein **Motoneuron** leitet sie zu Muskelfasern.
+T Der **Zellkörper** (Soma) enthält den Zellkern. Viele kurze, verzweigte **Dendriten** nehmen Signale auf. Ein einziges langes **Axon** leitet das Signal weg. Es beginnt am **Axonhügel** und teilt sich am Ende in Zweige mit **Endknöpfchen**.
+T Um das Axon wickeln sich **Schwann-Zellen**. Ihre vielen Membranlagen bilden die **Myelinscheide**, eine isolierende Hülle. Zwischen zwei Schwann-Zellen bleibt eine Lücke frei, der **Ranvier-Schnürring**.
+K Richtung: Dendriten, Soma, Axonhügel, Axon, Endknöpfchen.
+K Viele Dendriten, aber nur ein Axon.
+E So zeichnest du :: Runder Zellkörper mit Kern, kurze Äste rundherum, ein langer Strich nach rechts mit unterbrochener Hülle, am Ende Zweige mit Knöpfchen auf einer Muskelfaser.
+D Dendrit :: kurzer, verzweigter Fortsatz, der Signale aufnimmt und zum Zellkörper leitet
+D Axon :: langer Fortsatz, der Signale vom Zellkörper wegleitet
+D Myelinscheide :: isolierende Hülle aus vielen Membranlagen um ein Axon
+D Ranvier-Schnürring :: Lücke in der Myelinscheide, an der das Axon frei liegt
+D Endknöpfchen :: verdicktes Ende eines Axonzweigs, das das Signal an die nächste Zelle übergibt
+S Die Teile und ihre Aufgabe
+N Der Zellkörper eines Motoneurons für Arm oder Bein liegt in der grauen Substanz des Rückenmarks. Das Axon verlässt das Rückenmark und zieht im Nerv bis zum **Muskel**.
+N Ein Motoneuron versorgt mehrere Muskelfasern zugleich. Sie ziehen sich gemeinsam zusammen.
+Q Welcher Teil nimmt die Signale anderer Nervenzellen auf?
++ die Dendriten
+- die Endknöpfchen
+- die Schnürringe
+! Auch der Zellkörper kann Signale empfangen. Die Endknöpfchen geben sie weiter.
+P Wo liegt der Zellkörper eines Motoneurons für den Wadenmuskel?
++ im Rückenmark
+- im Wadenmuskel
+- im Kniegelenk
+! Nur das Axon zieht hinunter bis zur Wade.
+P Du zeichnest eine Nervenzelle mit drei langen Axonen. Was ist falsch?
++ Ein Neuron hat nur ein Axon
+- Ein Neuron hat gar kein Axon
+- Ein Neuron hat immer zwei Axone
+! Das eine Axon kann sich aber am Ende verzweigen.
+S Die Hülle
+N Die Myelinscheide besteht vor allem aus **Lipiden**. Ionen kommen dort kaum durch die Membran. Nur an den Schnürringen ist das Axon für Ionen offen.
+Q Wozu dient die Myelinscheide?
++ Sie isoliert das Axon elektrisch
+- Sie versorgt das Axon mit Blut
+- Sie verbindet zwei Nervenzellen
+! Dadurch wird das Signal viel schneller geleitet.
+P Welche Zellen bilden die Hülle eines Motoneurons ausserhalb des ZNS?
++ Schwann-Zellen
+- Plasmazellen
+- Muskelfasern
+! Sie wickeln sich viele Male um das Axon.
+G Die Lücken in der Myelinscheide heissen Ranvier-___. :: Schnürringe | Schnürring :: Sie sehen aus wie eingeschnürte Stellen. ! Dort entstehen die Signale neu.
+W Das Axon beginnt am Axonhügel. :: Dort entscheidet sich, ob ein Signal losgeschickt wird.
+W Die Myelinscheide hat Lücken. :: Es sind die Ranvier-Schnürringe.
+F Dendriten leiten Signale zu den Muskelfasern. :: Das tut das Axon. Dendriten leiten zum Zellkörper.
+F Ein Nerv und ein Neuron sind dasselbe. :: Ein Neuron ist eine Zelle. Ein Nerv ist ein Bündel aus vielen Axonen.
+C Das Fachwort für den Zellkörper einer Nervenzelle ist ___. :: Soma :: Vier Buchstaben, griechisch für Körper.
+O Bringe den Weg des Signals in Ordnung :: Dendrit :: Soma :: Axonhügel :: Axon :: Endknöpfchen :: Muskelfaser
+Z Welcher Teil enthält den Zellkern?
++ das Soma
+- das Axon
+- das Endknöpfchen
+! Soma ist der Zellkörper.
+X Woran erkennst du auf einem Bild das Axon?
++ langer, einzelner Fortsatz
+- viele kurze, verästelte Fortsätze
+- runder Körper mit Zellkern
+! Die kurzen Fortsätze sind Dendriten.
+X Welche Reihenfolge von innen nach aussen stimmt?
++ Axon, Myelinscheide
+- Myelinscheide, Axon
+- Soma, Endknöpfchen
+! Die Hülle liegt aussen um das Axon.
+X Was ist an einem Ranvier-Schnürring besonders?
++ Ionen können durch die Membran treten
+- Das Axon ist dort ganz unterbrochen
+- Dort liegt ein weiterer Zellkern
+! Das Axon läuft durch, nur die Hülle fehlt.
+X Was macht ein Motoneuron?
++ Es leitet Befehle zu Muskelfasern
+- Es meldet Schmerz an das Gehirn
+- Es bildet die Flüssigkeit Liquor
+! Schmerz melden sensorische Neurone.
+FIG 1.0 intro :: Die gelbe Linie ist eine einzige Zelle: ein Motoneuron vom Rückenmark bis zum Muskel im Unterarm.
+FIG 1.1 0 :: Viele kurze Dendriten (gelb), ein Soma mit Zellkern und genau ein langes Axon. :: ? => Dendriten
+FIG 1.3 0 :: Das Axon verzweigt sich am Ende. Jedes Endknöpfchen sitzt auf einer Muskelfaser.
+FIG 1.2 1 :: Links das Axon mit Hülle und Lücken, rechts quer geschnitten: Die Schwann-Zelle ist viele Male herumgewickelt. :: ? => Schnürring; Fragezeichen => der Aufschrift Schnürring
+
+== Ruhepotential und Aktionspotential
+FROM 2 3
+HOOK Jeder Gedanke beginnt damit, dass Natrium-Ionen durch winzige Tore stürzen.
+GOAL Du erklärst mit Ionen, wie das Ruhepotential und das Aktionspotential entstehen.
+T In Ruhe ist das Innere des Axons gegenüber aussen negativ, bei etwa $-70$ mV. Das ist das **Ruhepotential**. Innen sind viele $\mathrm{K^+}$-Ionen und negativ geladene Proteine, aussen viele $\mathrm{Na^+}$-Ionen.
+T Die Membran lässt in Ruhe vor allem $\mathrm{K^+}$ durch. Einige $\mathrm{K^+}$ wandern entlang des Konzentrationsgefälles nach aussen. Die negativen Proteine bleiben zurück. Darum wird es innen negativ. Die **Natrium-Kalium-Pumpe** hält die Verteilung unter ATP-Verbrauch aufrecht.
+T Wird die Membran bis zur **Schwelle** von etwa $-50$ mV erregt, öffnen sich viele $\mathrm{Na^+}$-Kanäle. $\mathrm{Na^+}$ strömt ein, und das Innere wird kurz positiv: das **Aktionspotential**. Danach strömt $\mathrm{K^+}$ aus, und das Innere wird wieder negativ.
+K Ruhe: $\mathrm{K^+}$ sickert hinaus, innen negativ.
+K Depolarisation: $\mathrm{Na^+}$ hinein. Repolarisation: $\mathrm{K^+}$ hinaus.
+K Alles oder nichts: Über der Schwelle ist das Aktionspotential immer gleich hoch.
+E Starker und schwacher Druck auf die Haut :: Das einzelne Aktionspotential ist gleich gross. Starker Druck löst mehr Aktionspotentiale pro Sekunde aus.
+D Ruhepotential :: Spannung an der Membran einer nicht erregten Nervenzelle, innen etwa $-70$ mV
+D Aktionspotential :: kurze Umkehr der Membranspannung nach Überschreiten der Schwelle
+D Depolarisation :: Die Spannung wird weniger negativ und kurz positiv, weil $\mathrm{Na^+}$ einströmt.
+D Repolarisation :: Rückkehr zu negativer Spannung, weil $\mathrm{K^+}$ ausströmt
+D Refraktärzeit :: kurze Zeit nach einem Aktionspotential, in der die Stelle nicht oder nur schwer erregbar ist
+S Die Spannung in Ruhe
+N Zwei Kräfte wirken auf $\mathrm{K^+}$: Das Konzentrationsgefälle treibt es hinaus, die negative Ladung innen zieht es zurück. Beim Ruhepotential halten sich die beiden fast die Waage.
+N Etwas $\mathrm{Na^+}$ sickert ständig ein. Die Pumpe befördert pro ATP **drei** $\mathrm{Na^+}$ hinaus und **zwei** $\mathrm{K^+}$ hinein.
+Q Warum ist das Innere in Ruhe negativ?
++ $\mathrm{K^+}$ wandert hinaus, Proteine bleiben
+- $\mathrm{Na^+}$ wandert hinein, $\mathrm{K^+}$ bleibt
+- $\mathrm{Na^+}$ fehlt im ganzen Gewebe
+! Mit jedem $\mathrm{K^+}$ geht eine positive Ladung nach aussen.
+P Was würde geschehen, wenn kein ATP mehr da wäre?
++ Die Ionenunterschiede gleichen sich aus
+- Die Ionenunterschiede werden grösser
+- Die Pumpe läuft in Ruhe weiter
+! Die Natrium-Kalium-Pumpe braucht ATP. Ohne sie geht das Ruhepotential verloren.
+S Der Ablauf des Impulses
+N Die **Depolarisation** dauert weniger als eine Millisekunde. Die Spannung steigt bis etwa $+30$ mV. Dann schliessen sich die $\mathrm{Na^+}$-Kanäle mit einem Stöpsel: Sie sind **inaktiviert**.
+N Etwas verzögert öffnen sich zusätzliche $\mathrm{K^+}$-Kanäle. $\mathrm{K^+}$ strömt aus, die Spannung fällt, sogar kurz unter den Ruhewert. Das heisst **Hyperpolarisation**.
+Q Welche Ionenbewegung bewirkt den steilen Anstieg der Spannung?
++ $\mathrm{Na^+}$ strömt ein
+- $\mathrm{K^+}$ strömt ein
+- $\mathrm{K^+}$ strömt aus
+! Positive Ladung kommt hinein, das Innere wird kurz positiv.
+P Ein Gift verschliesst die $\mathrm{Na^+}$-Kanäle. Was ist die Folge?
++ Es entsteht kein Aktionspotential
+- Das Aktionspotential wird höher
+- Das Aktionspotential hört nie auf
+! Der Kugelfisch enthält ein solches Gift. Es lähmt die Muskeln.
+P# Die Spannung steigt von $-70$ mV auf $+30$ mV. Um wie viele Millivolt ändert sie sich? :: 100 ! $30-(-70)=100$.
+S Alles oder nichts
+N Bleibt der Reiz unter der Schwelle, geschieht nichts. Über der Schwelle läuft immer das ganze Aktionspotential ab. Die **Stärke** eines Reizes steckt in der Anzahl der Impulse pro Sekunde.
+N In der **absoluten Refraktärzeit** sind die $\mathrm{Na^+}$-Kanäle offen oder inaktiviert. Kein Reiz wirkt. In der **relativen** genügt nur ein besonders starker Reiz.
+Q Wie meldet ein Axon einen stärkeren Reiz?
++ mit mehr Impulsen pro Sekunde
+- mit höheren einzelnen Impulsen
+- mit schneller laufenden Ionen
+! Die Höhe des Aktionspotentials ist immer gleich.
+P Warum löst ein Reiz direkt nach der Spitze kein neues Aktionspotential aus?
++ Die $\mathrm{Na^+}$-Kanäle sind inaktiviert
+- Es gibt aussen kein $\mathrm{Na^+}$ mehr
+- Die Membran ist ganz aufgelöst
+! Nur sehr wenige Ionen wandern pro Impuls. Der Vorrat aussen reicht für sehr viele Impulse.
+G Die Umkehr der Spannung bei einem Impuls heisst ___. :: Aktionspotential :: Das Gegenstück zum Ruhepotential. ! Es dauert nur wenige Millisekunden.
+W Innen ist die Konzentration von $\mathrm{K^+}$ höher als aussen. :: Die Pumpe sorgt dafür.
+W Das Aktionspotential folgt dem Alles-oder-nichts-Prinzip. :: Entweder läuft es ganz ab oder gar nicht.
+F Beim Ruhepotential stehen alle Ionen still. :: Sie wandern ständig, aber in der Summe ändert sich nichts.
+F Die Repolarisation entsteht, weil die Pumpe $\mathrm{Na^+}$ hinausbefördert. :: Sie entsteht durch den Ausstrom von $\mathrm{K^+}$. Die Pumpe arbeitet viel langsamer.
+C In der Depolarisation strömen ___-Ionen in die Zelle. :: Natrium | Na+ | Na :: Aussen sind sie häufiger als innen.
+O Bringe das Aktionspotential in Ordnung :: Schwelle wird überschritten :: $\mathrm{Na^+}$-Kanäle öffnen sich :: $\mathrm{Na^+}$-Kanäle werden inaktiviert :: $\mathrm{K^+}$ strömt aus :: Spannung fällt unter den Ruhewert :: Ruhepotential ist wieder erreicht
+Z Welche Spannung hat ein ruhendes Axon ungefähr?
++ $-70$ mV
+- $+30$ mV
+- $0$ mV
+! Das Vorzeichen gibt an, dass das Innere negativ ist.
+X Was geschieht bei der Repolarisation?
++ $\mathrm{K^+}$ verlässt die Zelle
+- $\mathrm{Na^+}$ betritt die Zelle
+- $\mathrm{K^+}$ betritt die Zelle
+! Positive Ladung geht verloren, das Innere wird wieder negativ.
+X Zwei Reize überschreiten die Schwelle, einer knapp, einer deutlich. Was gilt für die Aktionspotentiale?
++ Beide sind gleich hoch
+- Der starke gibt ein höheres
+- Der schwache gibt keines
+! Das ist das Alles-oder-nichts-Prinzip.
+X Was leistet die Natrium-Kalium-Pumpe?
++ Sie hält die Ionenunterschiede aufrecht
+- Sie löst jedes Aktionspotential aus
+- Sie öffnet die Kanäle an der Schwelle
+! Dafür braucht sie ATP.
+X Die Konzentration von $\mathrm{Na^+}$ ausserhalb wird stark gesenkt. Was ist zu erwarten?
++ Die Spitze des Impulses ist niedriger
+- Die Spitze des Impulses ist viel höher
+- Das Innere ist in Ruhe stark positiv
+! Das Gefälle, das $\mathrm{Na^+}$ hineintreibt, ist kleiner.
+FIG 2.1 0 :: Aussen viel $\mathrm{Na^+}$, innen viel $\mathrm{K^+}$. Innen ist die Membran negativ.
+FIG 2.2 1 :: Ein $\mathrm{Na^+}$-Kanal kennt drei Zustände: zu, offen und inaktiviert. Im dritten sperrt ihn ein Stöpsel.
+FIG 2.3 2 :: Nach der Spitze wirkt zuerst gar kein Reiz (absolute Refraktärzeit), danach nur ein starker (relative). Schematisch. :: ? => nichts
+
+== Die Weiterleitung im Axon
+FROM 4
+HOOK Die Ionen bleiben fast am Ort. Was wandert, ist die Erregung.
+GOAL Du erklärst die kontinuierliche und die saltatorische Erregungsleitung.
+T An einer erregten Stelle ist das Innere des Axons positiv, daneben noch negativ. Zwischen den beiden Stellen fliessen kleine **Ausgleichsströme**. Sie erregen die Nachbarstelle bis zur Schwelle. Dort entsteht ein neues Aktionspotential.
+T Ohne Myelinscheide muss jede Stelle neu erregt werden. Das ist die **kontinuierliche** Leitung. Sie ist langsam.
+T Mit Myelinscheide entsteht das Aktionspotential nur an den **Schnürringen**. Die Erregung springt von Ring zu Ring. Das ist die **saltatorische** Leitung. Sie ist viel schneller und spart Energie.
+K Das Signal wird unterwegs immer neu gebildet und darum nicht schwächer.
+K Die Refraktärzeit verhindert, dass es zurückläuft.
+E Dominosteine :: Jeder Stein kippt nur an seinem Platz. Trotzdem läuft die Welle durch die ganze Reihe.
+D Ausgleichsstrom :: kleiner Ionenstrom zwischen erregter und unerregter Stelle
+D kontinuierliche Leitung :: Weiterleitung, bei der jede Stelle des Axons erregt wird
+D saltatorische Leitung :: sprunghafte Weiterleitung von Schnürring zu Schnürring
+S Von Stelle zu Stelle
+N Das Aktionspotential an der Stelle A erregt die Stelle B. Jetzt ist A in der **Refraktärzeit**. Die Erregung kann nur nach C weiterlaufen, nicht zurück.
+N Im Körper beginnt der Impuls am Axonhügel. Darum läuft er immer Richtung Endknöpfchen.
+Q Warum läuft die Erregung nicht zum Zellkörper zurück?
++ Die Stelle dahinter ist refraktär
+- Die Stelle dahinter hat keine Membran
+- Die Ionen sind dort aufgebraucht
+! Ihre Natriumkanäle sind noch inaktiviert.
+P Warum wird das Signal auf einem Meter Länge nicht schwächer?
++ Es entsteht unterwegs immer neu
+- Es wird am Ende einmal verstärkt
+- Es wandert als einzelnes Ion mit
+! Jedes Aktionspotential ist gleich hoch wie das vorige.
+S In Sprüngen
+N In marklosen Fasern sind es meist ein bis drei Meter pro Sekunde. Dicke Fasern mit Myelinscheide schaffen bis über **hundert Meter pro Sekunde**.
+N Wird die Myelinscheide zerstört, wie bei der **Multiplen Sklerose** im ZNS, werden Signale langsamer oder fallen ganz aus.
+Q Wo entstehen bei einer markhaltigen Faser die Aktionspotentiale?
++ an den Schnürringen
+- unter der Myelinscheide
+- in den Schwann-Zellen
+! Nur dort können Ionen durch die Membran strömen.
+P# Ein Signal läuft mit 100 m/s durch ein 1 m langes Axon. Wie viele Millisekunden braucht es? :: 10 ! $1:100=0{,}01$ s, das sind $10$ ms.
+P Welcher Vorteil ergibt sich aus der saltatorischen Leitung?
++ hohe Geschwindigkeit bei wenig Energie
+- höhere Aktionspotentiale als sonst
+- Leitung in beide Richtungen zugleich
+! Die Pumpe muss nur an den Ringen Ionen zurückbefördern.
+W Die saltatorische Leitung ist schneller als die kontinuierliche. :: Es müssen weniger Stellen erregt werden.
+W Jedes neue Aktionspotential ist gleich hoch. :: Darum ist die Leitung verlustfrei.
+F Die Ionen wandern vom Axonhügel bis zum Endknöpfchen. :: Sie bewegen sich nur ein kleines Stück quer durch die Membran und daneben.
+F Die Myelinscheide leitet den Strom besonders gut. :: Sie isoliert. Gerade darum springt die Erregung.
+C Die sprunghafte Leitung heisst ___ Leitung. :: saltatorische :: Das lateinische «saltare» bedeutet springen oder tanzen.
+Z Was treibt die Erregung zur nächsten Stelle?
++ Ausgleichsströme
+- die Blutströmung
+- die Schwerkraft
+! Sie fliessen zwischen positivem und negativem Bereich.
+X Ein Axon wird künstlich in der Mitte gereizt. Wohin läuft die Erregung?
++ in beide Richtungen
+- nur zum Zellkörper
+- nur zum Endknöpfchen
+! Auf keiner Seite ist die Membran refraktär. Im Körper beginnt der Impuls aber am Axonhügel.
+X Was geschieht, wenn die Myelinscheide fehlt?
++ Die Leitung wird langsamer
+- Die Leitung wird schneller
+- Das Axon bildet mehr Dendriten
+! Bei Krankheiten wie Multipler Sklerose ist das der Fall.
+X Welche Faser leitet am schnellsten?
++ dick mit Myelinscheide
+- dick ohne Myelinscheide
+- dünn ohne Myelinscheide
+! Dicke und Hülle erhöhen beide die Geschwindigkeit.
+X Was ist die Aufgabe der Refraktärzeit bei der Leitung?
++ Sie gibt eine Richtung vor
+- Sie erhöht die Spannung
+- Sie öffnet die Schnürringe
+! Die Stelle hinter dem Impuls ist kurz nicht erregbar.
+FIG 2.0 intro :: Wie bei einer Welle im Stadion: Die Erregung wandert, die Teilchen bleiben fast am Ort.
+FIG 2.4 1 :: Oben ohne Hülle: viele kleine Schritte. Unten mit Hülle: Sprünge von Lücke zu Lücke.

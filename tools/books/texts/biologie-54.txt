@@ -1,0 +1,173 @@
+# Viren | 🦠
+SUM Woraus ein Virus besteht, warum es kein Lebewesen ist und wie es sich in einer Wirtszelle vermehrt.
+SRC Serlo – Virusinfektionen | https://de.serlo.org/biologie/64515/virusinfektionen
+LIC CC BY-SA 4.0
+
+== Der Aufbau
+FROM 1
+HOOK Ein Virus ist ein verpackter Bauplan, der auf eine fremde Fabrik wartet.
+GOAL Du beschreibst den Aufbau eines Virus und erklärst, warum es nicht als Lebewesen gilt.
+T Ein Virus besteht mindestens aus zwei Teilen: aus **Erbgut** und einer Schutzhülle aus Proteinen, dem **Kapsid**. Das Erbgut ist entweder **DNA** oder **RNA**, nie beides.
+T Manche Viren haben aussen zusätzlich eine **Virushülle** aus Lipiden. Sie stammt aus einer Membran der Wirtszelle. Darin stecken Proteine des Virus, oft **Spikes** genannt. Ohne diese Hülle heisst ein Virus unbehüllt oder nackt.
+T Viren haben keine Zellen, keine Ribosomen und **keinen eigenen Stoffwechsel**. Sie können sich nur in einer lebenden **Wirtszelle** vermehren. Darum zählt man sie meist nicht zu den Lebewesen.
+K Immer: Erbgut und Kapsid. Manchmal: Lipidhülle mit Spikes.
+K Kein Stoffwechsel, keine Vermehrung ohne Wirtszelle.
+E Händewaschen :: Seife löst die Lipidhülle auf. Behüllte Viren wie die Grippeviren werden dadurch unschädlich.
+D Kapsid :: Proteinhülle um das Erbgut eines Virus, aus vielen gleichen Bausteinen
+D Virion :: einzelnes Virusteilchen ausserhalb einer Zelle
+D Wirtszelle :: Zelle, in der sich ein Virus vermehrt
+D Bakteriophage :: Virus, das Bakterien befällt, kurz Phage
+S Klein und einfach
+N Die meisten Viren messen etwa 20 bis 300 Nanometer. Ein Bakterium ist oft zehn- bis hundertmal so lang. Im gewöhnlichen **Lichtmikroskop** sieht man sie nicht.
+N Das Kapsid ist oft fast kugelig mit zwanzig Flächen (**ikosaedrisch**) oder eine gewundene Röhre (**helikal**). Wenige Bauteile, vielfach wiederholt, sparen Erbgut.
+Q Welche beiden Bestandteile hat jedes vollständige Virusteilchen?
++ Erbgut und Proteinhülle
+- Erbgut und Ribosomen
+- Proteinhülle und Mitochondrien
+! Ribosomen und Mitochondrien gibt es nur in Zellen.
+P# Ein Virus ist 100 nm gross, ein Bakterium 2000 nm lang. Wievielmal so lang ist das Bakterium? :: 20 ! $2000:100=20$.
+S Mit und ohne Hülle
+N Die **Spikes** sind die Schlüssel des Virus. Sie passen auf bestimmte Rezeptoren der Wirtszelle. Antikörper, die sich daran heften, können das Virus stoppen.
+N **Phagen** wie T4 sind besonders gebaut: Der Kopf enthält die DNA, darunter folgen ein Schwanz und dünne Schwanzfibern zum Festhalten.
+Q Woher stammt die Lipidhülle eines behüllten Virus?
++ aus einer Membran der Wirtszelle
+- aus dem eigenen Stoffwechsel
+- aus der Zellwand von Bakterien
+! Beim Verlassen nimmt das Virus ein Stück davon mit.
+P Warum sind Viren ohne Lipidhülle oft widerstandsfähiger gegen Seife?
++ Ihnen fehlt der Teil, den Seife auflöst
+- Ihnen fehlt das Erbgut, das Seife zerstört
+- Ihnen fehlt das Kapsid, das Seife bindet
+! Seife wirkt vor allem auf Lipide.
+S Lebewesen oder nicht?
+N Lebewesen bestehen aus Zellen, haben einen Stoffwechsel, wachsen und vermehren sich selbst. Ein Virus ausserhalb der Zelle tut nichts davon. Es hat aber **Erbgut**, verändert sich durch Mutationen und unterliegt der Evolution.
+N **Antibiotika** helfen nicht gegen Viren. Sie greifen Teile von Bakterien an, zum Beispiel die Zellwand oder die bakteriellen Ribosomen.
+Q Warum gelten Viren meist nicht als Lebewesen?
++ Sie haben keinen eigenen Stoffwechsel
+- Sie haben kein eigenes Erbgut
+- Sie verändern sich niemals
+! Allein können sie weder Energie umwandeln noch Proteine bilden.
+P Jemand nimmt bei einer Grippe ein Antibiotikum. Was bewirkt es gegen die Grippeviren?
++ nichts
+- es löst das Kapsid auf
+- es zerstört ihre Ribosomen
+! Viren haben keine eigenen Ribosomen und keine Zellwand, die es angreifen könnte.
+G Die Proteinhülle eines Virus heisst ___. :: Kapsid | Capsid :: Denk an eine Kapsel. ! Sie schützt das Erbgut.
+W Das Erbgut eines Virus kann RNA sein. :: Zum Beispiel bei Grippeviren und HIV.
+W Viren können mutieren. :: Beim Kopieren ihres Erbguts entstehen Fehler.
+F Viren sind besonders kleine Bakterien. :: Bakterien sind Zellen mit Stoffwechsel, Viren nicht.
+F Jedes Virus hat eine Lipidhülle. :: Viele sind unbehüllt, zum Beispiel Polioviren.
+C Ein Virus, das Bakterien befällt, heisst Bakterio___. :: phage | Bakteriophage :: Griechisch für Fresser.
+Z Was fehlt einem Virus im Vergleich zu einer Bakterienzelle?
++ Ribosomen
+- Erbgut
+- Proteine
+! Darum braucht es die Ribosomen der Wirtszelle.
+X Welche Aussage über das Erbgut von Viren stimmt?
++ Es ist DNA oder RNA
+- Es ist immer DNA und RNA
+- Es besteht aus Proteinen
+! Nach der Art des Erbguts teilt man Viren ein.
+X Woran docken Spikes an?
++ an Rezeptoren der Wirtszelle
+- an Ribosomen der Wirtszelle
+- an DNA im Zellkern
+! Nur Zellen mit passendem Rezeptor werden befallen.
+X Ein Forscher findet ein Teilchen mit Ribosomen und eigenem Stoffwechsel. Was ist es sicher nicht?
++ ein Virus
+- ein Bakterium
+- eine Zelle
+! Viren besitzen beides nicht.
+X Warum kann man Viren nicht auf einem Nährboden ohne Zellen züchten?
++ Sie vermehren sich nur in Zellen
+- Sie brauchen dazu starkes Licht
+- Sie fressen den Nährboden zu rasch
+! Im Labor verwendet man Zellkulturen.
+FIG 1.0 intro :: Massstabsgetreu neben einem Bakterium ist ein Virus nur ein Punkt. Vergrössert: aussen Protein, innen Erbgut.
+FIG 1.1 0 :: Zwei Bauformen: links ein ikosaedrisches, rechts ein helikales Kapsid.
+FIG 1.2 1 :: Behülltes Virus im Schnitt: innen Erbgut und Kapsid, darum die Lipidhülle mit Spikes.
+FIG 1.3 1 :: Der Phage T4: Kopf mit DNA, Schwanz und Schwanzfibern auf der Oberfläche eines Bakteriums. :: ? => Fibern
+
+== Die Vermehrung
+FROM 1
+HOOK Aus einem eingedrungenen Virus können in kurzer Zeit Hunderte werden.
+GOAL Du beschreibst die Schritte der Virusvermehrung und den lytischen und lysogenen Zyklus.
+T **1. Andocken:** Das Virus bindet an einen passenden Rezeptor der Wirtszelle (Adsorption). **2. Eindringen:** Das Virus oder nur sein Erbgut gelangt hinein, und das Erbgut wird frei.
+T **3. Bilden:** In der Zelle wird das Virus-Erbgut kopiert, und ihre Ribosomen bauen Virusproteine. **4. Zusammenbau:** Aus den Teilen entstehen neue Viren. **5. Freisetzen:** Die Zelle platzt (**Lyse**), oder behüllte Viren schnüren sich einzeln ab (**Knospung**).
+T Bei Phagen unterscheidet man zwei Wege. Im **lytischen** Zyklus wird die Zelle sofort zur Virusfabrik und platzt. Im **lysogenen** Zyklus wird das Phagen-Erbgut ins Bakterienchromosom eingebaut. Es wird bei jeder Teilung mitkopiert und schadet vorerst nicht.
+K Andocken, Eindringen, Bilden, Zusammenbau, Freisetzen.
+K Lytisch: sofort, Zelle stirbt. Lysogen: eingebaut, ruhend.
+E Herpesviren :: Nach der ersten Ansteckung bleiben sie ruhend in Nervenzellen. Bei Stress oder Krankheit werden sie wieder aktiv: Fieberbläschen.
+D Adsorption :: Anheften des Virus an die Oberfläche der Wirtszelle
+D Lyse :: Auflösen oder Platzen einer Zelle
+D Knospung :: Abschnüren eines Virus mit einem Stück der Zellmembran
+D Prophage :: Phagen-DNA, die ins Chromosom des Bakteriums eingebaut ist
+S Andocken und umprogrammieren
+N Ohne passenden **Rezeptor** kein Eintritt. Darum befallen viele Viren nur bestimmte Arten und dort nur bestimmte Zellen. Grippeviren befallen Zellen der Atemwege, HIV vor allem T-Helferzellen.
+N Ein Phage spritzt nur seine **DNA** ins Bakterium. Viren von Tieren werden oft als Ganzes aufgenommen und erst in der Zelle ausgepackt. Manche bringen eigene Enzyme mit: HIV schreibt damit seine RNA in DNA um.
+Q Warum befällt ein Virus nicht jede Zelle?
++ Es braucht einen passenden Rezeptor
+- Es kann nur eine einzige Zelle riechen
+- Es wird vom Zellkern eingeladen
+! Spikes und Rezeptor müssen zusammenpassen.
+P Wer stellt die Proteine neuer Viren her?
++ die Ribosomen der Wirtszelle
+- die Ribosomen des Virus
+- das Kapsid des alten Virus
+! Das Virus liefert nur die Anleitung.
+S Hinaus aus der Zelle
+N Bei der **Lyse** werden alle Viren auf einmal frei, und die Zelle stirbt. Bei der **Knospung** verlassen sie die Zelle nach und nach und nehmen dabei ihre Hülle mit.
+Q Wie verlassen behüllte Viren meist die Zelle?
++ durch Knospung
+- durch Lyse
+- durch Zellteilung
+! Die mitgenommene Membran wird zur Virushülle.
+P# In einem Modell setzt jede befallene Zelle 100 Viren frei, und jedes befällt eine neue Zelle. Wie viele Viren sind es nach 2 Runden, wenn du mit einem beginnst? :: 10000 | 10 000 ! $100\cdot100=10\,000$.
+S Zwei Wege bei Phagen
+N Im lysogenen Zyklus heisst die eingebaute DNA **Prophage**. Durch UV-Licht oder andere Belastungen kann sie wieder herausgeschnitten werden. Dann beginnt der lytische Zyklus.
+Q Was geschieht im lysogenen Zyklus, wenn sich das Bakterium teilt?
++ Beide Tochterzellen erben die Phagen-DNA
+- Beide Tochterzellen platzen sofort
+- Die Phagen-DNA wird dabei abgebaut
+! Sie ist ein Teil des Chromosoms und wird mitkopiert.
+P Ein Bakterium mit Prophage wird mit UV-Licht bestrahlt und platzt bald. Warum?
++ Der lytische Zyklus hat begonnen
+- Der Prophage hat sich aufgelöst
+- Das Bakterium hat sich zu oft geteilt
+! Die DNA wurde herausgeschnitten, und neue Phagen sind entstanden.
+G Der Zyklus, in dem die Zelle rasch zerstört wird, heisst ___. :: lytisch | lytischer | lytischer Zyklus :: Vergleiche mit Lyse. ! Die Zelle platzt und gibt viele Phagen frei.
+W Ein Virus nutzt die Enzyme und Ribosomen der Wirtszelle. :: Es hat selbst keinen Stoffwechsel.
+W Manche Viren können lange ruhen. :: Ihr Erbgut bleibt in der Zelle und kann später aktiv werden.
+F Viren vermehren sich durch Zellteilung. :: Sie werden in der Wirtszelle aus Einzelteilen zusammengebaut.
+F Der Phage T4 schlüpft ganz in das Bakterium hinein. :: Nur die DNA gelangt hinein, die Proteinhülle bleibt draussen.
+C Eingebaute Phagen-DNA im Bakterienchromosom heisst ___. :: Prophage :: Eine Vorstufe («pro») des Phagen.
+O Bringe die Vermehrung in Ordnung :: Virus dockt am Rezeptor an :: Erbgut gelangt in die Zelle :: Erbgut wird kopiert, Proteine werden gebildet :: neue Viren werden zusammengebaut :: Viren verlassen die Zelle
+Z Was ist der Unterschied zwischen lytisch und lysogen?
++ Lysogen ruht das Erbgut im Chromosom
+- Lytisch ruht das Erbgut im Chromosom
+- Lysogen platzt die Zelle sofort auf
+! Im lytischen Zyklus wird sofort vermehrt.
+X Ein Medikament blockiert die Spikes eines Virus. Welcher Schritt fällt aus?
++ das Andocken
+- der Zusammenbau
+- die Lyse
+! Ohne Bindung an den Rezeptor gelangt das Virus nicht hinein.
+X Was gelangt beim Phagen in die Bakterienzelle?
++ nur die DNA
+- nur das Kapsid
+- nur der Schwanz
+! Die DNA enthält die ganze Anleitung für neue Phagen.
+X Ein Virus findet an menschlichen Zellen keinen passenden Rezeptor. Warum macht es Menschen nicht krank?
++ Es kann nicht in die Zellen gelangen
+- Es wird in den Zellen sofort verdaut
+- Es hat selbst kein Erbgut mehr
+! Viele Viren sind darum auf wenige Arten beschränkt.
+X In welchem Schritt entstehen viele Kopien des Virus-Erbguts?
++ nach dem Eindringen in die Zelle
+- vor dem Andocken an die Zelle
+- nach dem Platzen der Zelle
+! Kopiert wird mit den Mitteln der Wirtszelle.
+FIG 2.0 intro :: Ein Phage befällt ein Bakterium, viele kommen heraus (nur wenige gezeichnet).
+FIG 2.1 0 :: Die Schwanzfibern passen nur zu bestimmten Rezeptoren. Andere Bakterien werden nicht befallen.
+FIG 2.2 1 :: Zusammenbau: Köpfe, DNA und Schwänze fügen sich im Bakterium zu Phagen zusammen.
+FIG 2.3 2 :: Die Phagen-DNA (gelb) ist ins Chromosom eingebaut und gelangt in beide Tochterzellen.

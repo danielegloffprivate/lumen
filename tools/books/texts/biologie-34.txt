@@ -1,0 +1,269 @@
+# Das Auge | 👁️
+SUM Wie das Auge gebaut ist, wie es scharf stellt, was bei Kurz- und Weitsichtigkeit hilft und wie eine Farbsehschwäche entsteht.
+SRC Serlo – Das Auge | https://de.serlo.org/biologie/70830/das-auge
+SRC Serlo – X-gonosomal-rezessiver Erbgang | https://de.serlo.org/biologie/77353/x-gonosomal-rezessiver-erbgang
+SRC Wikipedia – Kurzsichtigkeit | https://de.wikipedia.org/wiki/Kurzsichtigkeit
+SRC Wikipedia – Übersichtigkeit | https://de.wikipedia.org/wiki/Übersichtigkeit
+SRC Wikipedia – Presbyopie | https://de.wikipedia.org/wiki/Presbyopie
+SRC Wikipedia – Astigmatismus (Medizin) | https://de.wikipedia.org/wiki/Astigmatismus_(Medizin)
+LIC CC BY-SA 4.0
+
+== Bau und Funktion
+FROM 1
+HOOK Das Bild in deinem Auge steht auf dem Kopf, und niemand merkt es.
+GOAL Du benennst die Teile des Auges und erklärst Scharfstellen und Hell-Dunkel-Anpassung.
+T Die Wand des Augapfels hat drei Schichten. Aussen liegt die feste **Lederhaut**, vorne geht sie in die durchsichtige **Hornhaut** über. In der Mitte versorgt die **Aderhaut** das Auge mit Blut. Innen liegt die **Netzhaut** mit den Lichtsinneszellen.
+T Das Licht geht durch Hornhaut, Augenkammer, **Pupille**, **Linse** und Glaskörper. Hornhaut und Linse brechen es. Auf der Netzhaut entsteht ein kleines, scharfes Bild, das auf dem Kopf steht.
+T Die Netzhaut wandelt Licht in elektrische Signale um. Der **Sehnerv** leitet sie ans Gehirn. Erst dort entsteht, was du siehst.
+T **Stäbchen** sind sehr lichtempfindlich und dienen dem Sehen in der Dämmerung, ohne Farben. **Zapfen** brauchen mehr Licht und sehen Farben und Einzelheiten.
+K Nähe: Ziliarmuskel gespannt, Linse rund. Ferne: Ziliarmuskel entspannt, Linse flach.
+K Gelber Fleck: schärfstes Sehen. Blinder Fleck: keine Sinneszellen.
+E Nachts sind alle Katzen grau :: Bei wenig Licht arbeiten nur die Stäbchen. Sie unterscheiden keine Farben.
+D Iris :: farbiger Ring um die Pupille, regelt wie eine Blende den Lichteinfall
+D Akkommodation :: Scharfstellen auf verschiedene Entfernungen durch Ändern der Linsenform
+D Adaptation :: Anpassung des Auges an Helligkeit und Dunkelheit
+D gelber Fleck :: Stelle der Netzhaut mit besonders vielen Zapfen und dem schärfsten Sehen
+D blinder Fleck :: Austrittsstelle des Sehnervs ohne Sinneszellen
+S Der Weg des Lichts
+N Den grössten Teil der Brechung leistet die **Hornhaut**. Die Linse übernimmt die Feinarbeit, denn nur sie kann ihre Form ändern.
+N Den **blinden Fleck** bemerkst du nicht. Das andere Auge und das Gehirn füllen die Lücke.
+Q Wo werden Lichtreize in elektrische Signale umgewandelt?
++ in der Netzhaut
+- in der Aderhaut
+- in der Hornhaut
+! Dort liegen Stäbchen und Zapfen.
+P Warum siehst du mit dem blinden Fleck nichts?
++ Dort fehlen Stäbchen und Zapfen
+- Dort verdeckt die Iris das Licht
+- Dort ist die Linse nicht durchsichtig
+! An dieser Stelle verlässt der Sehnerv das Auge.
+S Hell und dunkel
+N Die **Iris** hat zwei Arten von Muskeln. Der Ringmuskel macht die Pupille eng, strahlenförmige Muskeln machen sie weit. Das dauert nur wenige Sekunden.
+N Länger dauert die Anpassung der Netzhaut: Nach etwa einer halben Stunde im Dunkeln sind die **Stäbchen** am empfindlichsten.
+Q Was geschieht, wenn du aus dem Keller in die Sonne trittst?
++ Die Pupille wird enger
+- Die Pupille wird weiter
+- Die Linse wird trüber
+! So gelangt weniger Licht auf die Netzhaut.
+P Warum erkennst du in der Dämmerung kaum Farben?
++ Die Zapfen erhalten zu wenig Licht
+- Die Stäbchen erhalten zu viel Licht
+- Die Pupille ist dann ganz geschlossen
+! Nur die Zapfen unterscheiden Farben, und sie sind weniger empfindlich.
+S Nah und fern
+N Die Linse hängt an **Linsenbändern** am ringförmigen **Ziliarmuskel**. Spannt er sich an, wird der Ring enger, und die Bänder werden locker. Die elastische Linse zieht sich rund zusammen und bricht stärker.
+N Entspannt sich der Muskel, ziehen die Bänder die Linse **flach**. Darum ist der Blick in die Ferne weniger anstrengend als langes Lesen.
+Q In welchem Zustand ist das Auge beim Lesen?
++ Ziliarmuskel gespannt, Linse rund
+- Ziliarmuskel gespannt, Linse flach
+- Ziliarmuskel entspannt, Linse flach
+! In der Nähe braucht es eine stärkere Brechung.
+P Warum hilft ein Blick aus dem Fenster gegen müde Augen?
++ Der Ziliarmuskel entspannt sich
+- Der Ziliarmuskel spannt sich an
+- Die Linsenbänder werden locker
+! Für die Ferne muss er nicht arbeiten.
+G Die Anpassung der Linse an die Entfernung heisst ___. :: Akkommodation :: Sie beginnt mit Akko. ! Die Anpassung an die Helligkeit heisst Adaptation.
+W Das Bild auf der Netzhaut steht auf dem Kopf. :: Die Strahlen von oben treffen unten auf und umgekehrt.
+W Die Hornhaut ist durchsichtig. :: Nur so kann Licht ins Auge gelangen.
+F Die Pupille ist eine schwarze Scheibe. :: Sie ist ein Loch in der Iris. Dahinter ist es dunkel.
+F Für den Blick in die Ferne ist der Ziliarmuskel gespannt. :: Er ist entspannt, und die Bänder ziehen die Linse flach.
+C Die Sinneszellen für Farben heissen ___. :: Zapfen :: Auch Nadelbäume tragen sie.
+O Bringe den Weg des Lichts in Ordnung :: Hornhaut :: Pupille :: Linse :: Glaskörper :: Netzhaut
+Z Welcher Teil regelt die Menge des Lichts?
++ die Iris
+- die Aderhaut
+- der Sehnerv
+! Sie verändert die Grösse der Pupille.
+X Welche Zellen arbeiten beim Sehen in einer dunklen Nacht?
++ Stäbchen
+- Zapfen
+- Schwann-Zellen
+! Sie reagieren schon auf sehr wenig Licht.
+X Was geschieht, wenn der Ziliarmuskel sich entspannt?
++ Die Linse wird flach gezogen
+- Die Linse wird kugelig rund
+- Die Pupille wird sehr eng
+! Die Linsenbänder sind jetzt straff.
+X Welche Aufgabe hat die Aderhaut?
++ die Netzhaut versorgen
+- Licht in Signale umwandeln
+- das Bild scharf stellen
+! Sie enthält viele Blutgefässe.
+X Warum schaust du einen kleinen Gegenstand direkt an?
++ Sein Bild fällt auf den gelben Fleck
+- Sein Bild fällt auf den blinden Fleck
+- Sein Bild bleibt so auf der Linse
+! Dort stehen die Zapfen am dichtesten.
+FIG 1.0 intro :: Die Strahlen kreuzen sich im Auge. Darum steht das Bild hinten auf dem Kopf und ist klein.
+FIG 1.1 0 :: Drei Schichten: Lederhaut, Aderhaut, Netzhaut. Vorne ist die äusserste Schicht durchsichtig: die Hornhaut. :: ? => Hornhaut; Fragezeichen => der Aufschrift Hornhaut
+FIG 1.2 1 :: Die Iris als Blende: Der Ringmuskel macht die Pupille eng, strahlenförmige Muskeln machen sie weit.
+FIG 1.3 2 :: Blick in die Ferne: Der Ziliarmuskel ist entspannt, die Bänder sind straff und ziehen die Linse flach.
+
+== Sehfehler korrigieren
+FROM 1 3 4 5 6
+HOOK Ein Millimeter mehr oder weniger Länge macht das Bild unscharf.
+GOAL Du erklärst Kurz-, Weit- und Alterssichtigkeit und die passende Linse.
+T Scharf ist das Bild nur, wenn sich die Lichtstrahlen genau **auf der Netzhaut** treffen. Dazu müssen Brechkraft und Länge des Auges zusammenpassen.
+T **Kurzsichtig**: Der Augapfel ist meist zu lang. Strahlen aus der Ferne treffen sich **vor** der Netzhaut. In der Nähe sieht man gut, in der Ferne unscharf. Es hilft eine **Zerstreuungslinse**.
+T **Weitsichtig** (Fachwort: übersichtig): Der Augapfel ist meist zu kurz. Die Strahlen würden sich erst **hinter** der Netzhaut treffen. Vor allem in der Nähe wird es unscharf. Es hilft eine **Sammellinse**.
+T **Alterssichtigkeit**: Mit den Jahren verliert die Linse ihre Elastizität. Sie wird für die Nähe nicht mehr rund genug. Auch hier hilft eine Sammellinse, die Lesebrille.
+K Zu lang: kurzsichtig, Zerstreuungslinse (Minus).
+K Zu kurz: weitsichtig, Sammellinse (Plus).
+E Brille mit $-2{,}5$ Dioptrien :: Das Minus zeigt eine Zerstreuungslinse. Die Person ist kurzsichtig.
+D Zerstreuungslinse :: konkave Linse, in der Mitte dünner als am Rand; Strahlen laufen danach auseinander
+D Sammellinse :: konvexe Linse, in der Mitte dicker als am Rand; Strahlen laufen danach zusammen
+D Dioptrie :: Einheit der Brechkraft einer Linse
+D Alterssichtigkeit :: nachlassende Fähigkeit, in der Nähe scharf zu stellen, weil die Linse steifer wird
+S Zu lang oder zu kurz
+N Beim **kurzsichtigen** Auge ist die Brechung für seine Länge zu stark. Die Zerstreuungslinse spreizt die Strahlen ein wenig. Der Treffpunkt rückt nach hinten auf die Netzhaut.
+N Beim **weitsichtigen** Auge fehlt Brechkraft. Junge Menschen gleichen das oft aus, indem sie ständig akkommodieren. Das kann ermüden.
+Q Wo treffen sich beim kurzsichtigen Auge die Strahlen aus der Ferne?
++ vor der Netzhaut
+- hinter der Netzhaut
+- auf der Hornhaut
+! Der Augapfel ist für die Brechkraft zu lang.
+P Jemand liest mühelos, erkennt aber die Wandtafel nicht scharf. Welche Linse hilft?
++ eine Zerstreuungslinse
+- eine Sammellinse
+- eine flache Glasscheibe
+! Die Person ist kurzsichtig. Die Strahlen müssen etwas gespreizt werden.
+P Warum hilft bei Weitsichtigkeit eine Sammellinse?
++ Sie ergänzt die fehlende Brechkraft
+- Sie verringert die Brechkraft
+- Sie verlängert den Augapfel
+! Die Strahlen treffen sich dann weiter vorne, also auf der Netzhaut.
+S Die Linse wird steifer
+N Ab etwa 45 Jahren merken es viele: Die Zeitung muss immer weiter **weg**. Der Ziliarmuskel arbeitet noch, aber die Linse wird nicht mehr rund.
+N Ein weiterer Fehler ist die **Hornhautverkrümmung** (Astigmatismus). Die Hornhaut ist nicht in alle Richtungen gleich stark gewölbt. Ein Punkt erscheint als Strich. Es helfen Zylinderlinsen.
+N Kontaktlinsen wirken nach dem gleichen Prinzip wie Brillen. Eine Laseroperation verändert die Krümmung der **Hornhaut**.
+Q Was ist die Ursache der Alterssichtigkeit?
++ Die Linse verliert ihre Elastizität
+- Der Augapfel wächst in die Länge
+- Die Zapfen sterben nach und nach ab
+! Die Linse kann sich für die Nähe nicht mehr genug wölben.
+P Eine Person war immer normalsichtig und braucht mit 50 eine Brille. Wofür vor allem?
++ zum Lesen
+- zum Autofahren
+- für das Farbensehen
+! In die Ferne reicht die flache Linse weiterhin.
+G Bei Kurzsichtigkeit ist der Augapfel meist zu ___. :: lang :: Kurz oder lang? ! Darum liegt der Treffpunkt der Strahlen vor der Netzhaut.
+W Kurzsichtige sehen in der Nähe scharf. :: Strahlen naher Gegenstände laufen auseinander und treffen sich weiter hinten, auf der Netzhaut.
+W Eine Lesebrille hat Sammellinsen. :: Sie ersetzt die fehlende Wölbung der Augenlinse.
+F Kurzsichtig heisst: Der Augapfel ist zu kurz. :: Er ist meist zu lang. «Kurz» meint die Sehweite.
+F Eine Brille heilt den Sehfehler. :: Sie gleicht ihn nur aus, solange man sie trägt.
+C Die Brechkraft einer Linse gibt man in ___ an. :: Dioptrien | Dioptrie :: Abgekürzt dpt.
+Z Welche Linse ist in der Mitte dünner als am Rand?
++ Zerstreuungslinse
+- Sammellinse
+- Augenlinse
+! Man nennt sie auch konkav.
+X Eine Brille hat $+3$ Dioptrien. Was trifft am ehesten zu?
++ Die Person ist weitsichtig
+- Die Person ist kurzsichtig
+- Die Person ist farbenblind
+! Plus steht für eine Sammellinse.
+X Was bewirkt die passende Brille in jedem Fall?
++ Der Treffpunkt liegt auf der Netzhaut
+- Der Treffpunkt liegt vor der Netzhaut
+- Das Bild steht auf der Netzhaut aufrecht
+! Ein scharfes Bild steht weiterhin auf dem Kopf.
+X Warum bemerken junge Weitsichtige den Fehler oft nicht?
++ Ihre Linse gleicht ihn aus
+- Ihr Augapfel ist zu lang
+- Ihre Zapfen sehen schärfer
+! Sie akkommodieren auch beim Blick in die Ferne.
+X Die Hornhaut ist in einer Richtung stärker gewölbt als in der anderen. Was ist die Folge?
++ Ein Punkt erscheint als Strich
+- Rot und Grün werden verwechselt
+- Das Bild steht plötzlich aufrecht
+! Das ist eine Hornhautverkrümmung.
+X Ein Laser macht die Hornhaut in der Mitte flacher. Welchem Sehfehler hilft das?
++ der Kurzsichtigkeit
+- der Weitsichtigkeit
+- der Farbsehschwäche
+! Die Brechkraft nimmt ab, und der Treffpunkt rückt nach hinten.
+FIG 2.0 intro :: Nur wenn die Länge passt, treffen sich die Strahlen auf der Netzhaut. :: ? => unscharf
+FIG 2.1 0 :: Oben spreizt eine Zerstreuungslinse die Strahlen, unten führt eine Sammellinse sie zusammen.
+FIG 2.2 0 :: Weitsichtiges Auge: Die Strahlen erreichen die Netzhaut, bevor sie zusammenkommen.
+FIG 2.3 1 :: Alterssichtigkeit: Der kleinste Abstand für scharfes Sehen wird grösser (schematisch).
+
+== Farbsehschwäche
+FROM 2 1
+HOOK Eine rote und eine grüne Tomate, für manche fast gleich: Schuld ist oft ein einziges Gen auf dem X.
+GOAL Du erklärst das Farbensehen und die Vererbung der Rot-Grün-Sehschwäche.
+T Es gibt drei Arten von **Zapfen**. Sie reagieren am stärksten auf kurzwelliges (blaues), mittleres (grünes) und langwelliges (rotes) Licht. Das Gehirn vergleicht ihre Signale und macht daraus alle Farben.
+T Bei der **Rot-Grün-Sehschwäche** ist der Farbstoff der Grün- oder der Rot-Zapfen verändert. Fehlt er ganz, spricht man von Rot-Grün-**Blindheit**. Rot und Grün sind dann schwer oder nicht zu unterscheiden.
+T Die Gene für diese beiden Farbstoffe liegen auf dem **X-Chromosom**. Der Defekt ist rezessiv. Männer haben nur ein X, darum genügt bei ihnen ein verändertes Allel. Bei Frauen gleicht ein normales zweites X den Fehler aus.
+K Erbgang: X-gonosomal-rezessiv.
+K Väter geben ihr X nur an Töchter weiter, an Söhne das Y.
+E Vater betroffen, Mutter ohne das Allel :: Alle Töchter tragen das Allel, sehen aber normal. Alle Söhne sehen normal.
+D Rot-Grün-Sehschwäche :: angeborene Schwierigkeit, Rot und Grün zu unterscheiden
+D Konduktorin :: Überträgerin: Frau mit einem veränderten X, die selbst nicht betroffen ist
+D X-gonosomal-rezessiv :: Das veränderte Gen liegt auf dem X und wirkt nur, wenn kein normales Allel da ist.
+D Farbtafel :: Testbild aus bunten Punkten mit einer versteckten Zahl
+S Drei Zapfen, viele Farben
+N Siehst du **Gelb**, sind Grün- und Rot-Zapfen etwa gleich stark erregt. Weil sich diese beiden Zapfenarten ähnlich sind, gehen gerade Rot und Grün leicht durcheinander.
+N Menschen mit Rot-Grün-Sehschwäche sehen nicht schwarz-weiss. Blau und Gelb unterscheiden sie gut. Getestet wird mit **Farbtafeln**.
+Q Was ist bei einer Rot-Grün-Sehschwäche verändert?
++ der Farbstoff bestimmter Zapfen
+- die Brechkraft der Hornhaut
+- die Anzahl der Stäbchen
+! Betroffen sind die Grün- oder die Rot-Zapfen.
+P Warum hilft eine gewöhnliche Brille nicht gegen eine Farbsehschwäche?
++ Sie verändert nur den Weg des Lichts
+- Sie lässt gar kein rotes Licht durch
+- Sie wirkt nur bei kurzen Wellen
+! Der Fehler liegt in den Sinneszellen, nicht in der Brechung.
+S Warum trifft es mehr Männer?
+N In Europa sind rund 8 % der Männer betroffen, aber weniger als 1 % der Frauen. Eine Frau ist nur betroffen, wenn **beide** X das Allel tragen.
+N Eine **Konduktorin** gibt das veränderte X mit einer Wahrscheinlichkeit von 50 % an jedes Kind weiter.
+Q Die Mutter ist Konduktorin, der Vater sieht normal. Wie gross ist die Wahrscheinlichkeit, dass ein Sohn betroffen ist?
++ 50 %
+- 25 %
+- 100 %
+! Er erhält sein X von der Mutter, und eines ihrer beiden X ist verändert.
+P Wann ist eine Tochter betroffen?
++ wenn beide Eltern ihr das Allel geben
+- wenn nur die Mutter es ihr gibt
+- wenn nur der Vater es ihr gibt
+! Dann fehlt ihr ein normales Allel. Der Vater ist in diesem Fall selbst betroffen.
+P Ein betroffener Mann hat einen betroffenen Sohn. Von wem hat der Sohn das Allel?
++ von der Mutter
+- vom Vater
+- von beiden zusammen
+! Vom Vater erhält ein Sohn das Y, nicht das X.
+G Eine Frau mit einem veränderten und einem normalen X heisst ___. :: Konduktorin | Überträgerin :: Sie gibt weiter, ohne betroffen zu sein. ! Ihr normales Allel genügt für das Farbensehen.
+W Männer sind häufiger betroffen als Frauen. :: Sie haben nur ein X-Chromosom.
+W Der Mensch hat drei Arten von Zapfen. :: Aus ihrem Verhältnis bildet das Gehirn alle Farben.
+F Wer eine Rot-Grün-Sehschwäche hat, sieht nur Grautöne. :: Blau und Gelb werden gut unterschieden.
+F Ein betroffener Vater vererbt das Allel an alle Söhne. :: Söhne erhalten sein Y. Das Allel geht an die Töchter.
+C Das Gen für die Rot-Grün-Sehschwäche liegt auf dem ___-Chromosom. :: X :: Männer haben davon nur eines.
+Z Warum genügt bei Männern ein verändertes Allel?
++ Sie haben kein zweites X
+- Sie haben zwei Y-Chromosomen
+- Das Allel ist bei ihnen dominant
+! Ein normales Allel, das ausgleicht, fehlt.
+X Eine Frau ist selbst betroffen, ihr Mann nicht. Was gilt für die Söhne?
++ Alle sind betroffen
+- Keiner ist betroffen
+- Die Hälfte ist betroffen
+! Beide X der Mutter tragen das Allel, und Söhne erhalten eines davon.
+X Der Vater ist betroffen, die Mutter trägt das Allel nicht. Was gilt für die Töchter?
++ Alle sind Konduktorinnen
+- Alle sind selbst betroffen
+- Keine trägt das Allel
+! Sie erhalten das einzige X des Vaters und ein normales X der Mutter.
+X Welche Zapfen sind bei Gelb etwa gleich stark erregt?
++ Grün- und Rot-Zapfen
+- Blau- und Grün-Zapfen
+- Blau- und Rot-Zapfen
+! Gelbes Licht liegt zwischen Grün und Rot.
+X Wie prüft man eine Farbsehschwäche einfach?
++ mit Tafeln aus farbigen Punkten
+- mit Buchstaben in Schwarz auf Weiss
+- mit einer hellen Lampe im Dunkeln
+! Die Zahl im Bild unterscheidet sich nur durch die Farbe.
+FIG 3.2 0 :: Jede Zapfenart hat ihren eigenen Bereich. Die Kurven der Grün- und Rot-Zapfen liegen dicht beieinander (schematisch).
+FIG 3.1 0 :: So ist eine Farbtafel gebaut: Die Zahl hebt sich nur durch die Farbe ab. Echte Tafeln für die Rot-Grün-Sehschwäche nehmen Rot- und Grüntöne statt Rot und Blau.
+FIG 3.3 1 :: Gelb ist das veränderte X. Beim Mann genügt eines, bei der Frau gleicht ein normales X es aus.

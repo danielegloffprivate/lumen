@@ -1,0 +1,283 @@
+# Belege für die Evolution | 🦴
+SUM Was Fossilien, Gesteinsschichten, Körperbau, Verbreitung, Moleküle und Embryonen über die Abstammung verraten.
+SRC Serlo – Belege für die Evolution | https://de.serlo.org/biologie/80524/belege-fuer-die-evolution
+SRC Serlo – Belege der Paläontologie | https://de.serlo.org/biologie/115817/belege-der-palaeontologie
+SRC Serlo – Der Archaeopteryx – Saurier oder Vogel? | https://de.serlo.org/biologie/27589/der-archaeopteryx-saurier-oder-vogel
+SRC Serlo – Belege der Biogeographie | https://de.serlo.org/biologie/116006/belege-der-biogeographie
+SRC Serlo – Rudimentäre Organe und Atavismen | https://de.serlo.org/biologie/116004/rudimentaere-organe-und-atavismen
+SRC Serlo – Divergenz und Konvergenz | https://de.serlo.org/biologie/115932/divergenz-und-konvergenz
+SRC Serlo – Endosymbiontentheorie | https://de.serlo.org/biologie/77673/endosymbiontentheorie
+SRC Wikipedia – Embryologie | https://de.wikipedia.org/wiki/Embryologie
+SRC Wikipedia – Biogenetische Grundregel | https://de.wikipedia.org/wiki/Biogenetische_Grundregel
+SRC Wikipedia – Homologie (Biologie) | https://de.wikipedia.org/wiki/Homologie_(Biologie)
+SRC Wikipedia – Cytochrom c | https://de.wikipedia.org/wiki/Cytochrom_c
+SRC Wikipedia – Molekulare Uhr | https://de.wikipedia.org/wiki/Molekulare_Uhr
+LIC CC BY-SA 4.0
+
+== Fossilien, Schichten und Kontinente
+FROM 2 3 4
+HOOK Der Boden ist ein Archiv: Je tiefer du gräbst, desto älter sind meist die Seiten.
+GOAL Du deutest Fossilien, Gesteinsschichten und die Verbreitung von Arten als Argumente für die Evolution.
+T **Paläontologie**: **Fossilien** sind Reste oder Spuren früherer Lebewesen. Sie zeigen, dass andere Arten lebten als heute. Ihre Reihenfolge passt zu einer gemeinsamen Abstammung: Fische erscheinen vor Amphibien, Reptilien vor Vögeln.
+T **Geologie**: In ungestörten Ablagerungen liegen die jüngeren **Schichten** über den älteren. So kann man Fossilien zeitlich ordnen. Mit radioaktiven Stoffen bestimmt man das Alter in Jahren.
+T **Übergangsformen** tragen Merkmale von zwei Gruppen. **Archaeopteryx** hatte Federn wie Vögel, aber Zähne und einen langen Knochenschwanz wie Reptilien.
+T **Biogeographie**: Die Verbreitung der Arten passt zur Geschichte der **Kontinente**. Getrennte Gebiete haben eigene Arten, die mit denen der nächsten Landmasse verwandt sind.
+K Nicht ein einzelner Fund überzeugt, sondern dass viele unabhängige Belege zum gleichen Bild passen.
+K Tiefer heisst in ungestörten Schichten älter.
+E Beuteltiere in Australien :: Der Kontinent war lange isoliert. Dort entwickelten sich viele Arten von Beuteltieren, während andernorts Plazentatiere vorherrschten.
+D Fossil :: erhaltener Rest oder Abdruck eines Lebewesens aus früherer Zeit
+D Übergangsform :: Lebewesen mit Merkmalen einer älteren und einer jüngeren Gruppe
+D Biogeographie :: Lehre von der räumlichen Verbreitung der Lebewesen und ihren Ursachen
+D Halbwertszeit :: Zeit, in der die Hälfte eines radioaktiven Stoffes zerfällt
+S Wie Fossilien entstehen und wie alt sie sind
+N Meist verwest ein toter Körper. Wird er rasch von Schlamm oder Sand **ohne Sauerstoff** zugedeckt, können Knochen, Zähne und Schalen versteinern. Weiches bleibt selten erhalten. Darum gibt es Lücken.
+N Mit **Kohlenstoff-14** (Halbwertszeit 5730 Jahre) datiert man Reste bis etwa 50 000 Jahre. Für ältere Gesteine braucht es Stoffe, die viel langsamer zerfallen.
+Q In ungestörten Schichten liegt Fossil A tiefer als Fossil B. Was folgt daraus?
++ A ist älter als B
+- B ist älter als A
+- A ist ein Nachkomme von B
+! Die unteren Schichten wurden früher abgelagert.
+P# In einem Knochen ist noch ein Viertel des ursprünglichen Kohlenstoff-14 vorhanden. Wie viele Halbwertszeiten sind vergangen? :: 2 ! Nach einer bleibt $\frac{1}{2}$, nach zwei $\frac{1}{4}$.
+P Warum eignet sich Kohlenstoff-14 nicht für Saurierknochen?
++ Er ist nach so langer Zeit zerfallen
+- Er kommt in Knochen niemals vor
+- Er zerfällt dafür viel zu langsam
+! Die grossen Saurier starben vor 66 Millionen Jahren aus.
+S Archaeopteryx
+N Er lebte vor rund 150 Millionen Jahren. **Wie Reptilien**: Zähne, lange Schwanzwirbelsäule, Krallen an den Fingern. **Wie Vögel**: Federn, Flügel, Gabelbein.
+N Eine Übergangsform muss nicht der direkte **Vorfahre** heutiger Vögel sein. Sie zeigt aber, dass solche Zwischenstufen existierten.
+Q Welches Merkmal des Archaeopteryx passt zu den Reptilien?
++ Zähne im Kiefer
+- Federn am Flügel
+- das Gabelbein
+! Heutige Vögel haben einen Schnabel ohne Zähne.
+P Was belegt Archaeopteryx?
++ Vögel sind mit Reptilien verwandt
+- Reptilien stammen von Vögeln ab
+- Vögel gab es vor allen Fischen
+! Er verbindet Merkmale beider Gruppen.
+S Inseln und Kontinente
+N Vor etwa 250 Millionen Jahren hingen die Kontinente zusammen: **Pangäa**. Gleiche Fossilien auf heute getrennten Kontinenten passen dazu.
+N Die **Galápagos-Inseln** liegen rund 1000 km vor Südamerika. Ihre Finken ähneln südamerikanischen Arten, obwohl das Klima dort anders ist. Die einfachste Erklärung: Wenige Vorfahren kamen vom Festland, und daraus entstanden neue Arten.
+Q Warum sind Inselarten oft mit Arten des nächsten Festlands verwandt?
++ Ihre Vorfahren kamen von dort
+- Auf beiden ist das Klima gleich
+- Auf beiden fressen sie dasselbe
+! Nach der Trennung haben sie sich verändert.
+P Fossilien derselben Landtierart liegen in Südamerika und in Afrika. Was erklärt das am besten?
++ Die Kontinente hingen einst zusammen
+- Die Tiere schwammen über den Atlantik
+- Die Art entstand zweimal genau gleich
+! Später trennte die Plattentektonik die beiden Gebiete.
+G Der Urkontinent vor 250 Millionen Jahren heisst ___. :: Pangäa | Pangaea | Pangea :: Griechisch für «ganze Erde». ! Er zerbrach später in die heutigen Kontinente.
+W Fossilien zeigen, dass Arten ausgestorben sind. :: Viele gefundene Formen leben heute nicht mehr.
+W Knochen und Zähne versteinern leichter als Muskeln. :: Weiches wird meist rasch zersetzt.
+F Lücken bei den Fossilien widerlegen die Evolution. :: Versteinerung ist selten, darum sind Lücken zu erwarten.
+F Archaeopteryx hatte alle Merkmale heutiger Vögel. :: Er hatte zum Beispiel Zähne und einen langen Knochenschwanz.
+C Die Wissenschaft von den Lebewesen früherer Zeiten heisst ___. :: Paläontologie :: «Palaios» heisst alt.
+O Bringe die Entstehung eines Fossils in Ordnung :: Tier stirbt :: Schlamm deckt es rasch zu :: weiche Teile werden abgebaut :: Mineralstoffe ersetzen die Knochen :: Abtragung legt das Fossil frei
+Z Was ist eine Übergangsform?
++ ein Lebewesen mit Merkmalen zweier Gruppen
+- ein Jungtier kurz vor dem Erwachsensein
+- ein Tier, das im Herbst wandert
+! Ein Beispiel ist Archaeopteryx.
+X Ein Kaninchen-Fossil in Schichten, die älter sind als alle Fische, würde die Theorie stark erschüttern. Warum?
++ Säugetiere müssten jünger sein
+- Kaninchen versteinern niemals
+- Fische leben nur im Süsswasser
+! Die Reihenfolge der Gruppen ist eine überprüfbare Vorhersage. Ein solcher Fund fehlt bis heute.
+X Ein Rest enthält noch die Hälfte des Kohlenstoff-14. Wie alt ist er ungefähr?
++ 5730 Jahre
+- 11 460 Jahre
+- 2865 Jahre
+! Es ist genau eine Halbwertszeit vergangen.
+X Welcher Ort ist für die Bildung von Fossilien günstig?
++ schlammiger Meeresgrund
+- warmer, feuchter Waldboden
+- windige, kahle Felskuppe
+! Rasche Bedeckung ohne Sauerstoff verhindert die Zersetzung.
+X Warum sprechen die Arten auf Inseln für die Evolution?
++ Sie wandelten sich nach der Besiedlung
+- Sie sind auf allen Inseln gleich
+- Sie haben keine Verwandten
+! Darum gleichen sie Festlandarten und sind doch eigen.
+FIG 1.1 1 :: Archaeopteryx mit Zähnen und langem Knochenschwanz wie Reptilien, aber mit Federn wie Vögel.
+FIG 1.4 2 :: Die Galápagos-Inseln liegen rund 1000 km vor der Küste Südamerikas.
+
+== Körperbau und Moleküle
+FROM 1 5 6 7 10 11 12
+HOOK Warum hat ein Wal Beckenknochen, obwohl er keine Beine hat?
+GOAL Du deutest Homologie, Analogie, Rudimente und molekulare Ähnlichkeiten.
+T **Homologe** Organe haben den gleichen Grundbauplan, weil sie von einem gemeinsamen Vorfahren stammen. Die Aufgabe kann verschieden sein: Arm des Menschen, Flosse des Wals, Flügel der Fledermaus.
+T **Analoge** Organe haben die gleiche Aufgabe, aber einen anderen Grundbauplan. Sie entstanden unabhängig unter ähnlichen Bedingungen. Das heisst **Konvergenz**. Analogie ist kein Beleg für nahe Verwandtschaft.
+T **Rudimente** sind zurückgebildete Organe ohne ihre frühere Aufgabe, zum Beispiel Beckenknochen beim Wal oder das Steissbein beim Menschen.
+T **Molekularbiologie**: Alle Lebewesen nutzen DNA und fast denselben **genetischen Code**. Je näher zwei Arten verwandt sind, desto ähnlicher sind in der Regel ihre DNA und ihre Proteine.
+K Homolog: gleiche Herkunft. Analog: gleiche Funktion.
+K Wenige Unterschiede in der DNA: meist jüngerer gemeinsamer Vorfahre.
+E Flügel von Vogel und Fliege :: Beide dienen dem Fliegen. Der Vogelflügel ist ein umgebauter Arm mit Knochen, der Fliegenflügel eine Chitinhaut. Sie sind analog.
+D Homologie :: Ähnlichkeit durch gemeinsame Abstammung
+D Analogie :: Ähnlichkeit in der Funktion ohne gemeinsamen Ursprung des Organs
+D Konvergenz :: unabhängige Entwicklung ähnlicher Merkmale unter ähnlichen Bedingungen
+D Rudiment :: zurückgebildetes Organ, das seine ursprüngliche Aufgabe weitgehend verloren hat
+D Atavismus :: Merkmal früherer Vorfahren, das bei einzelnen Individuen wieder auftritt
+S Gleicher Bauplan oder gleiche Aufgabe?
+N Drei Kriterien sprechen für Homologie: gleiche **Lage** im Bauplan, gleicher **Feinbau** mit vielen Einzelheiten, **Zwischenformen**, die verschiedene Formen verbinden.
+N Die Grabhand des Maulwurfs ist ein umgebauter Arm mit Knochen. Das Grabbein der Maulwurfsgrille besteht aus **Chitin**. Beide sehen ähnlich aus, weil beide im Boden graben.
+Q Was sind der Arm des Menschen und die Brustflosse des Wals?
++ homologe Organe
+- analoge Organe
+- rudimentäre Organe
+! Beide haben Oberarmknochen, Unterarmknochen und Handknochen in gleicher Reihenfolge.
+P Kakteen in Amerika und manche Wolfsmilchgewächse in Afrika speichern Wasser im dicken Stamm. Sie sind nicht nah verwandt. Was ist das?
++ Konvergenz
+- Homologie
+- Gendrift
+! Trockenheit hat in beiden Gebieten ähnliche Lösungen begünstigt.
+P Warum ist Analogie kein Beleg für nahe Verwandtschaft?
++ Ähnliche Umwelt kann ähnliche Formen erzeugen
+- Ähnliche Formen haben stets die gleichen Gene
+- Ähnliche Umwelt verhindert jede Anpassung
+! Die Organe entstanden unabhängig voneinander.
+S Reste der Vergangenheit
+N Die Vorfahren der **Wale** lebten an Land und hatten Hinterbeine. Übrig sind kleine Knochen im Körper, die nicht mehr mit der Wirbelsäule verbunden sind.
+N Sehr selten tritt ein altes Merkmal bei einem Einzelnen wieder auf. Das ist ein **Atavismus**. Er zeigt, dass die Anlagen dafür noch im Erbgut stecken.
+Q Was sagen die Beckenknochen des Wals aus?
++ Seine Vorfahren hatten Hinterbeine
+- Seine Nachkommen werden Beine haben
+- Seine Vorfahren waren alle Fische
+! Ohne diese Geschichte wären die Knochen schwer zu erklären.
+P Worin unterscheiden sich Rudiment und Atavismus?
++ Atavismen haben nur einzelne Individuen
+- Atavismen haben alle Tiere der Art
+- Rudimente haben nur einzelne Individuen
+! Ein Steissbein haben alle Menschen, das ist ein Rudiment.
+S Vergleich der Moleküle
+N Das Protein **Cytochrom c** hat beim Menschen 104 Aminosäuren. Beim Schimpansen ist die Reihenfolge gleich, beim Rhesusaffen weicht eine ab. Je ferner die Verwandtschaft, desto mehr Unterschiede findet man.
+N Aus der Zahl der Unterschiede schätzt man, wann sich zwei Arten getrennt haben: die **molekulare Uhr**. Man eicht sie mit datierten Fossilien. Sie geht nicht überall gleich schnell, darum bleiben es Schätzungen.
+N Auch **Mitochondrien** und Chloroplasten verraten ihre Herkunft: Sie haben eigene ringförmige DNA und Ribosomen wie Bakterien. Das stützt die **Endosymbiontentheorie**, nach der sie von aufgenommenen Bakterien abstammen.
+Q Art A und B unterscheiden sich in einem Protein an 2 Stellen, A und C an 15 Stellen. Was ist wahrscheinlich?
++ A ist mit B näher verwandt
+- A ist mit C näher verwandt
+- B und C sind dieselbe Art
+! Seit der Trennung von A und B haben sich weniger Veränderungen angesammelt.
+P Was spricht für die Herkunft aller Lebewesen von gemeinsamen Vorfahren?
++ der fast gleiche genetische Code
+- die fast gleiche Körpergrösse
+- die genau gleiche Zahl an Genen
+! Ein menschliches Gen kann sogar in Bakterien richtig abgelesen werden.
+G Organe mit gleichem Grundbauplan durch gemeinsame Abstammung heissen ___. :: homolog | homologe :: Das Gegenstück zu analog. ! Ihre Aufgabe kann verschieden sein.
+W Das Steissbein des Menschen ist ein Rudiment. :: Es ist der Rest einer Schwanzwirbelsäule.
+W Mitochondrien haben eigene DNA. :: Das passt zu ihrer Herkunft von Bakterien.
+F Die Flügel von Vogel und Schmetterling sind homolog. :: Sie haben einen verschiedenen Grundbauplan und sind analog.
+F Homologe Organe sehen immer gleich aus. :: Sie können sich stark verändert haben, der Grundbauplan bleibt.
+C Zurückgebildete Organe wie die Beckenknochen des Wals heissen ___. :: Rudimente | Rudiment :: Denk an «rudimentär».
+Z Was zeigt eine Analogie an?
++ ähnliche Anpassung
+- nahe Verwandtschaft
+- gleiche Gene
+! Ähnliche Umwelt führt zu ähnlichen Lösungen.
+X Haie und Delfine haben beide eine Stromlinienform. Wie ist das zu erklären?
++ Anpassung an schnelles Schwimmen
+- Abstammung des Delfins vom Hai
+- Kreuzung zwischen Hai und Delfin
+! Der Delfin ist ein Säugetier. Die Körperform ist konvergent entstanden.
+X Bei zwei Arten ist ein Protein genau gleich. Was lässt sich daraus schliessen?
++ Sie sind wahrscheinlich nah verwandt
+- Sie gehören sicher zur gleichen Art
+- Sie leben sicher im gleichen Gebiet
+! Mensch und Schimpanse haben dasselbe Cytochrom c und sind doch zwei Arten.
+X Welches Paar ist homolog?
++ Fledermausflügel und Menschenarm
+- Fledermausflügel und Käferflügel
+- Maulwurfshand und Grillenbein
+! Beide enthalten die gleichen Knochen in gleicher Lage.
+X Warum überzeugen die Belege für die Evolution besonders, wenn man sie zusammen betrachtet?
++ Unabhängige Methoden ergeben dasselbe Bild
+- Jede Methode widerspricht allen anderen
+- Nur Fossilien liefern zuverlässige Daten
+! Stammbäume aus Knochen und aus DNA stimmen weitgehend überein.
+FIG 1.0 intro :: Der Wal hat noch kleine Beckenknochen, aber keine Hinterbeine.
+FIG 1.2 0 :: Links die Grabhand des Maulwurfs mit Knochen, rechts das Grabbein der Maulwurfsgrille aus Chitin: analoge Organe.
+FIG 2.2 2 :: Molekulare Uhr: Nach der Trennung sammeln sich in beiden Linien Mutationen an, hier zusammen 4 Unterschiede.
+FIG 2.1 2 :: Vergleich an der Position 66 von Cytochrom c: Mensch und Schimpanse gleich, Rhesusaffe anders.
+
+== Argumente aus der Embryologie
+FROM 8 9 10
+HOOK Du hattest als Embryo einen kleinen Schwanz und Spalten am Hals.
+GOAL Du deutest Ähnlichkeiten von Embryonen und beurteilst die Regel von Haeckel.
+T Die **Embryologie** untersucht die Entwicklung von der befruchteten Eizelle an. Frühe Embryonen verschiedener Wirbeltiere sind einander oft **ähnlicher** als die erwachsenen Tiere.
+T Sie legen gleiche Strukturen an: eine Chorda, einen Schwanz und **Kiemenbögen** mit Furchen dazwischen, oft Kiemenspalten genannt. Beim Fisch werden daraus Kiemen. Beim Menschen entstehen daraus Teile von Kiefer, Mittelohr und Hals.
+T Die einfachste Erklärung ist ein **gemeinsamer Vorfahre**. Seine Anlagen werden vererbt und je nach Gruppe verschieden umgebaut.
+T **Haeckel** ging 1866 weiter: Der Embryo wiederhole die ganze Stammesgeschichte. Als Gesetz ist das **widerlegt**. Die Ähnlichkeit der Embryonen bleibt trotzdem ein Argument.
+K Ähnliche Anlagen: ja. Ganze Stammesgeschichte im Zeitraffer: nein.
+K Der menschliche Embryo ist nie ein Fisch und hat nie Kiemen zum Atmen.
+E Bartenwale :: Ihre Embryonen legen Zähne an, die vor der Geburt wieder verschwinden. Das passt zu Vorfahren mit Zähnen.
+D Embryologie :: Lehre von der Entwicklung der befruchteten Eizelle und des Embryos
+D Ontogenese :: Entwicklung eines einzelnen Lebewesens
+D Phylogenese :: Stammesgeschichte einer Gruppe von Lebewesen
+D Kiemenbögen :: Anlagen am Hals früher Wirbeltierembryonen, aus denen je nach Gruppe Verschiedenes wird
+D biogenetische Grundregel :: Haeckels Behauptung, die Ontogenese wiederhole die Phylogenese
+S Gleiche Anlage, anderes Ergebnis
+N Der menschliche Embryo hat zuerst eine Chorda und einen Schwanz. Der Schwanz wird später **zurückgebildet**, übrig bleibt das Steissbein.
+N Solche Anlagen helfen, **Homologien** zu erkennen, die man beim erwachsenen Tier nicht mehr sieht. Aus Knochen des Kiefers der Vorfahren wurden zum Beispiel zwei Gehörknöchelchen der Säugetiere.
+Q Was wird beim Menschen aus den Kiemenbögen?
++ Teile von Kiefer, Mittelohr und Hals
+- Kiemen, die bis zur Geburt arbeiten
+- Teile von Lunge, Herz und Magen
+! Die Anlage ist gleich wie beim Fisch, das Ergebnis verschieden.
+P Warum legen Fisch, Huhn und Mensch ähnliche Strukturen an?
++ Sie haben gemeinsame Vorfahren
+- Sie leben zuerst alle im Meer
+- Sie fressen zuerst alle dasselbe
+! Die Anlagen stammen aus gemeinsamem Erbgut.
+P Welcher Rest erinnert beim Erwachsenen an den Schwanz des Embryos?
++ das Steissbein
+- das Brustbein
+- das Schlüsselbein
+! Es liegt am unteren Ende der Wirbelsäule.
+S Haeckel kritisch gesehen
+N Haeckels Satz lautet: «Die Ontogenese rekapituliert die Phylogenese.» Embryonen gleichen aber **Embryonen** anderer Arten, nicht deren erwachsenen Vorfahren. Zudem haben sie eigene Anpassungen, zum Beispiel die Plazenta.
+N Seine **Zeichnungen** stellten die Embryonen zu ähnlich dar. Schon Zeitgenossen warfen ihm Fälschung vor. Heute stützt man sich auf genaue Bilder und auf den Vergleich von Genen, die den Körperbau steuern.
+N Vorsichtiger ist die Regel des Embryologen **von Baer** von 1828: Embryonen verschiedener Arten ähneln sich stärker als die erwachsenen Tiere. Auch sie hat Ausnahmen.
+Q Was ist an Haeckels Regel falsch?
++ Embryonen wiederholen nicht die Stammesgeschichte
+- Embryonen verschiedener Arten sind sich nie ähnlich
+- Embryonen haben gar keine Anlage für einen Schwanz
+! Ähnliche Anlagen gibt es, aber keine erwachsenen Vorfahren im Zeitraffer.
+P Widerlegt der Fehler von Haeckel die Evolution?
++ Nein, andere Belege sind unabhängig davon
+- Ja, denn alle Belege stammen von ihm
+- Ja, denn Embryonen sind alle verschieden
+! Fossilien, Körperbau, Verbreitung und DNA stützen sie ohne seine Regel.
+G Die Entwicklung des einzelnen Lebewesens heisst ___. :: Ontogenese :: Das Gegenstück ist die Phylogenese. ! Sie beginnt mit der befruchteten Eizelle.
+W Ähnliche Embryonen sprechen für gemeinsame Abstammung. :: Die gleichen Anlagen wurden von Vorfahren geerbt.
+W Haeckel zeichnete die Embryonen ähnlicher, als sie wirklich sind. :: Unterschiede zwischen den Embryonen fehlten darin.
+F Der menschliche Embryo atmet mit Kiemen. :: Er hat nur Anlagen am Hals. Sauerstoff erhält er über die Plazenta.
+F Haeckels Regel gilt heute als Naturgesetz. :: Als Gesetz ist sie widerlegt.
+C Die Stammesgeschichte einer Gruppe heisst ___. :: Phylogenese :: Das Gegenstück zur Ontogenese.
+Z Was ist das eigentliche Argument aus der Embryologie?
++ gleiche Anlagen trotz verschiedener Endform
+- gleiche Grösse aller erwachsenen Tiere
+- gleiche Dauer jeder Schwangerschaft
+! Ohne gemeinsame Abstammung wäre das schwer zu erklären.
+X Embryonen einer Walart legen Zähne an, erwachsene Tiere haben keine. Wie deutest du das?
++ Die Vorfahren hatten Zähne
+- Die Nachkommen werden Zähne haben
+- Die Embryonen fressen schon Fisch
+! Die geerbte Anlage wird noch gebildet und dann abgebaut.
+X Welcher Satz entspricht der Regel von von Baer?
++ Embryonen ähneln sich mehr als Erwachsene
+- Embryonen gleichen erwachsenen Vorfahren
+- Embryonen aller Arten sind genau gleich
+! Die Behauptung mit den erwachsenen Vorfahren stammt von Haeckel.
+X Was bedeutet Phylogenese?
++ Stammesgeschichte
+- Entwicklung eines Kindes
+- Bildung von Fossilien
+! Sie umfasst viele Generationen und Arten.
+X Warum sind Haeckels Zeichnungen als Beleg ungeeignet?
++ Sie zeigen die Embryonen zu ähnlich
+- Sie zeigen nur ausgestorbene Tiere
+- Sie zeigen nur erwachsene Tiere
+! Ein Beleg muss die wirklichen Unterschiede zeigen.
+FIG 1.3 0 :: Frühe Embryonen von Fisch, Huhn und Mensch, stark vereinfacht: Alle haben am Hals Furchen zwischen den Kiemenbögen (gelb).

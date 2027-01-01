@@ -1,0 +1,239 @@
+# Immunabwehr | 🛡️
+SUM Wie der Körper Erreger aussperrt, wie er sie allgemein und gezielt bekämpft und wie aktive und passive Immunität entstehen.
+SRC Serlo – Das Immunsystem des Menschen | https://de.serlo.org/biologie/77781/das-immunsystem-des-menschen
+SRC Serlo – Immunisierung | https://de.serlo.org/biologie/77735/immunisierung
+SRC Serlo – Das Blut | https://de.serlo.org/biologie/64572/das-blut
+SRC Serlo – Allergien: Eine Überreaktion des Immunsystems | https://de.serlo.org/biologie/80401/allergien-eine-ueberreaktion-des-immunsystems
+LIC CC BY-SA 4.0
+
+== Barrieren und Fresszellen
+FROM 1 3
+HOOK Die meisten Keime scheitern, bevor dein Immunsystem sie überhaupt genauer ansieht.
+GOAL Du beschreibst die unspezifische Abwehr.
+T Die **unspezifische Abwehr** ist angeboren. Sie wirkt sofort und gegen alle Erreger auf die gleiche Art. Ein Gedächtnis hat sie nicht.
+T Die erste Linie sind **Barrieren**: die Haut mit ihrem sauren Schutzfilm, Schleimhäute, Tränen und Speichel mit dem Enzym Lysozym, Magensäure, Flimmerhärchen und der Harn, der Keime ausspült.
+T Dringt ein Erreger trotzdem ein, treffen ihn weisse Blutzellen. **Fresszellen** wie Makrophagen und viele Granulozyten nehmen ihn auf und verdauen ihn. **Natürliche Killerzellen** töten befallene Körperzellen.
+K Unspezifisch: sofort, gegen alles gleich, ohne Gedächtnis.
+K Erst Barrieren, dann Fresszellen und Entzündung.
+E Kleine Schnittwunde :: Die Haut ist offen, Keime dringen ein. Die Stelle wird rot, warm und dick: eine Entzündung.
+D Phagozytose :: Aufnehmen und Verdauen eines Teilchens durch eine Zelle
+D Makrophage :: grosse Fresszelle, die Erreger aufnimmt und Bruchstücke davon vorzeigt
+D Lysozym :: Enzym in Tränen und Speichel, das Bakterienwände angreift
+D Entzündung :: Reaktion des Gewebes mit Rötung, Wärme, Schwellung und Schmerz
+S Aussen abwehren
+N Gesunde **Haut** lässt kaum Erreger durch. Darum beginnen viele Infektionen an Wunden oder an Schleimhäuten.
+N Auch harmlose Bakterien auf Haut und im Darm helfen: Sie besetzen den Platz und die Nahrung, die Krankheitserreger bräuchten.
+Q Welche Abwehr wirkt schon, bevor ein Keim in den Körper eindringt?
++ der saure Schutzfilm der Haut
+- die Makrophagen im Gewebe
+- die Antikörper im Blutplasma
+! Er gehört zu den äusseren Barrieren.
+P Wie schützt die Magensäure?
++ Sie tötet viele verschluckte Keime
+- Sie spült Keime aus der Blase
+- Sie bildet Antikörper im Magen
+! Mit dem Essen gelangen ständig Keime in den Magen.
+S Innen auffressen
+N Eine Fresszelle erkennt allgemeine Merkmale von Keimen, umfliesst den Keim und schliesst ihn in ein Bläschen ein. Dort zerlegen ihn **Enzyme**.
+N Bei einer **Entzündung** setzen Zellen Botenstoffe wie Histamin frei. Die Gefässe werden weiter und durchlässiger. So gelangen mehr weisse Blutzellen zum Ort der Infektion.
+Q Warum wird eine entzündete Stelle rot und warm?
++ Die Gefässe dort werden weiter
+- Die Keime dort geben Wärme ab
+- Die Haut dort verliert ihr Blut
+! Es fliesst mehr warmes Blut hinein.
+P Was macht ein Makrophage mit einem Bakterium?
++ Er nimmt es auf und verdaut es
+- Er sperrt es ausserhalb der Haut aus
+- Er verwandelt es in einen Antikörper
+! Das heisst Phagozytose.
+W Die unspezifische Abwehr ist angeboren. :: Sie muss einen Erreger nicht zuerst kennenlernen.
+W Flimmerhärchen gehören zu den Barrieren. :: Sie befördern Keime mit dem Schleim aus den Atemwegen.
+F Die unspezifische Abwehr merkt sich jeden Erreger. :: Ein Gedächtnis hat nur die spezifische Abwehr.
+F Eine Entzündung ist immer ein Zeichen, dass die Abwehr versagt. :: Sie ist ein Teil der Abwehr und bringt Abwehrzellen ans Ziel.
+C Das Auffressen von Keimen durch Zellen heisst ___. :: Phagozytose :: Das Wort beginnt mit Phago.
+O Bringe die Phagozytose in Ordnung :: Fresszelle erkennt den Keim :: Fresszelle umfliesst den Keim :: Keim liegt in einem Bläschen :: Enzyme zerlegen den Keim
+Z Was gehört zur unspezifischen Abwehr?
++ Makrophagen
+- Gedächtniszellen
+- Antikörper
+! Gedächtniszellen und Antikörper sind auf einen bestimmten Erreger zugeschnitten.
+X Was ist für die unspezifische Abwehr typisch?
++ Sie reagiert sofort
+- Sie braucht Tage zum Start
+- Sie wirkt nur gegen Viren
+! Sie ist bei jedem Erreger gleich und immer bereit.
+X Warum ist eine grosse Verbrennung auch wegen Infektionen gefährlich?
++ Die Barriere der Haut fehlt
+- Der Magen bildet keine Säure mehr
+- Die Leukozyten verbrennen alle
+! Keime dringen ungehindert ins Gewebe ein.
+X Welche Zellen töten befallene Körperzellen?
++ Killerzellen
+- rote Blutzellen
+- Blutplättchen
+! Natürliche Killerzellen lösen in befallenen Zellen den Zelltod aus.
+X Welche Wirkung hat Histamin bei einer Entzündung?
++ Es macht Gefässe durchlässiger
+- Es verdaut eingedrungene Bakterien
+- Es verschliesst die offene Wunde
+! So kommen Abwehrzellen leichter ins Gewebe.
+FIG 1.0 intro :: Die meisten Keime prallen an der Haut ab. Wer hineinkommt, trifft auf Fresszellen und später auf passende Antikörper.
+FIG 1.1 1 :: Phagozytose: Keim erkennen, umfliessen, im Bläschen zerlegen.
+
+== Die spezifische Abwehr
+FROM 1 2 3
+HOOK Für fast jeden Erreger gibt es in dir schon eine Zelle, die genau auf ihn passt.
+GOAL Du erklärst, wie B-Zellen, T-Zellen und Antikörper einen bestimmten Erreger bekämpfen.
+T Die **spezifische Abwehr** erkennt jeden Erreger an seinen **Antigenen**. Das sind Strukturen, meist auf seiner Oberfläche, an die genau passende Abwehrstoffe binden. Zuständig sind die **Lymphozyten**: B-Zellen und T-Zellen.
+T Ein Makrophage zeigt Bruchstücke des Erregers vor. Eine passende **T-Helferzelle** bindet daran und gibt das Startsignal für die anderen.
+T Passende **B-Zellen** teilen sich und werden zu **Plasmazellen**. Diese bilden massenhaft **Antikörper**. **T-Killerzellen** zerstören Körperzellen, die von Viren befallen sind.
+T Ein Teil der Zellen bleibt als **Gedächtniszellen** übrig. Kommt derselbe Erreger wieder, ist die Antwort schneller und stärker.
+K Antigen: was erkannt wird. Antikörper: was daran bindet.
+K Spezifisch: passgenau, beim ersten Mal langsam, mit Gedächtnis.
+E Windpocken :: Wer sie einmal hatte, erkrankt in der Regel nicht ein zweites Mal daran.
+D Antigen :: Struktur, die das Immunsystem erkennt und die eine spezifische Abwehr auslöst
+D Antikörper :: Y-förmiges Protein, das genau an ein bestimmtes Antigen bindet
+D T-Helferzelle :: Lymphozyt, der B-Zellen und T-Killerzellen aktiviert
+D Plasmazelle :: ausgereifte B-Zelle, die Antikörper bildet
+D Gedächtniszelle :: langlebiger Lymphozyt, der bei erneutem Kontakt rasch reagiert
+S Vom Vorzeigen zum Antikörper
+N Antikörper töten meist nicht selbst. Sie **verkleben** Erreger, blockieren ihre Andockstellen und markieren sie für Fresszellen.
+N Antikörper wirken in Körperflüssigkeiten. Steckt ein Virus schon **in einer Zelle**, erreichen sie es nicht. Dann braucht es die T-Killerzellen.
+Q Welche Zellen bilden Antikörper?
++ Plasmazellen
+- Makrophagen
+- T-Killerzellen
+! Plasmazellen entstehen aus aktivierten B-Zellen.
+P Ein Virus hat sich in Körperzellen versteckt. Wer bekämpft diese Zellen?
++ T-Killerzellen
+- Antikörper
+- Plasmazellen
+! Sie erkennen befallene Zellen und lösen deren Tod aus.
+P Was geschieht, wenn T-Helferzellen fehlen?
++ Die ganze spezifische Abwehr ist schwach
+- Nur die Barriere der Haut fällt aus
+- Die Antikörper vermehren sich ungebremst
+! Ohne ihr Signal werden B-Zellen und T-Killerzellen kaum aktiv.
+S Das Gedächtnis
+N Beim ersten Kontakt dauert es ein bis zwei Wochen, bis viele Antikörper da sind. In dieser Zeit wirst du krank. Beim zweiten Kontakt springen **Gedächtniszellen** ein, oft bevor du etwas merkst.
+N Manchmal reagiert das System auf harmlose Stoffe, zum Beispiel auf Pollen. Das ist eine **Allergie**. Beim ersten Kontakt wird der Körper nur empfindlich gemacht, die Beschwerden kommen erst später.
+Q Warum verläuft die zweite Antwort auf denselben Erreger schneller?
++ Gedächtniszellen sind schon da
+- Die Haut ist dicker geworden
+- Der Erreger ist schwächer geworden
+! Die passenden Zellen müssen nicht erst gesucht und vermehrt werden.
+P Warum schützt eine überstandene Masernerkrankung nicht vor Mumps?
++ Die Antigene sind verschieden
+- Die Gedächtniszellen sterben sofort
+- Mumps ist eine Allergie
+! Gedächtniszellen und Antikörper passen nur zu einem bestimmten Antigen.
+G Das Merkmal eines Erregers, an das ein Antikörper bindet, heisst ___. :: Antigen :: Es klingt ähnlich wie Antikörper. ! Jeder Antikörper passt zu einem bestimmten Antigen.
+W Antikörper sind Proteine. :: Sie bestehen aus Aminosäureketten und sind Y-förmig.
+W T-Helferzellen steuern die spezifische Abwehr. :: Sie aktivieren B-Zellen und T-Killerzellen.
+F Ein Antikörper passt auf alle Erreger. :: Er passt nur auf ein bestimmtes Antigen.
+F Beim ersten Kontakt sind sofort viele Antikörper da. :: Es dauert ein bis zwei Wochen.
+C B-Zellen, die Antikörper bilden, heissen ___. :: Plasmazellen :: Der Name erinnert an den flüssigen Teil des Blutes.
+O Bringe die Antwort auf einen neuen Erreger in Ordnung :: Makrophage frisst den Erreger :: Makrophage zeigt Bruchstücke vor :: T-Helferzelle bindet und gibt Signal :: B-Zellen werden zu Plasmazellen :: Antikörper binden an den Erreger
+Z Was haben B-Zellen und T-Zellen gemeinsam?
++ Sie sind Lymphozyten
+- Sie bilden beide Antikörper
+- Sie sind rote Blutzellen
+! Beide gehören zu den weissen Blutzellen der spezifischen Abwehr.
+X Was ist ein Unterschied zwischen spezifischer und unspezifischer Abwehr?
++ Nur die spezifische hat ein Gedächtnis
+- Nur die spezifische nutzt weisse Blutzellen
+- Nur die unspezifische bildet Antikörper
+! Weisse Blutzellen wirken in beiden mit.
+X Wie helfen Antikörper gegen Bakterien?
++ Sie markieren sie für Fresszellen
+- Sie fressen sie als ganze Zelle auf
+- Sie verwandeln sie in Gedächtniszellen
+! Antikörper sind Proteine und können selbst nichts fressen.
+X Warum kommt es beim ersten Kontakt mit Pollen noch zu keiner Allergie?
++ Der Körper wird erst empfindlich gemacht
+- Die Pollen haben noch keine Antigene
+- Die Haut hält alle Pollen auf
+! Dieser Vorgang heisst Sensibilisierung.
+X Welche Zellen zeigen T-Helferzellen Bruchstücke eines Erregers?
++ Makrophagen
+- rote Blutzellen
+- Blutplättchen
+! Der Rezeptor der T-Helferzelle muss zum Bruchstück passen.
+FIG 1.2 0 :: Der Makrophage zeigt ein Bruchstück des Keims vor. Der Rezeptor der T-Helferzelle passt genau darauf.
+FIG 1.3 1 :: Antikörpermenge nach dem ersten und dem zweiten Kontakt mit demselben Erreger (schematisch).
+
+== Aktive und passive Immunität
+FROM 2
+HOOK Selbst trainieren oder fertige Waffen bekommen: Das ist der ganze Unterschied.
+GOAL Du unterscheidest aktive und passive Immunität mit Beispielen.
+T **Aktive Immunität**: Der Körper bildet selbst Antikörper und Gedächtniszellen. Das geschieht durch eine Krankheit oder durch eine **Impfung**. Der Impfstoff enthält abgeschwächte oder abgetötete Erreger, Teile davon oder den Bauplan für ein Antigen.
+T Der Schutz braucht Tage bis Wochen, hält dafür lange. Manche Impfungen muss man auffrischen.
+T **Passive Immunität**: Der Körper erhält fertige **Antikörper** von aussen. Der Schutz ist sofort da, hält aber nur Wochen bis wenige Monate, denn die Antikörper werden abgebaut. Gedächtniszellen entstehen dabei nicht.
+K Aktiv: selbst gebildet, langsam, lange Wirkung.
+K Passiv: fertig erhalten, sofort, kurze Wirkung.
+E Tetanus :: Vorbeugend hilft die Impfung (aktiv). Nach einer verdächtigen Wunde ohne Impfschutz gibt man zusätzlich fertige Antikörper (passiv).
+D Impfung :: Gabe eines ungefährlichen Antigens oder seines Bauplans, damit der Körper selbst Schutz aufbaut
+D Antiserum :: Präparat mit fertigen Antikörpern gegen einen Erreger oder ein Gift
+D Nestschutz :: vorübergehender Schutz des Neugeborenen durch Antikörper der Mutter
+D Auffrischung :: spätere Impfdosis, die das Immungedächtnis erneuert
+S Aktiv: das Training
+N Eine Impfung ahmt den ersten Kontakt nach, ohne dass die Krankheit ausbricht. Kommt später der echte Erreger, läuft sofort die **schnelle zweite Antwort**.
+N Auch wer eine Krankheit durchmacht, wird aktiv immun. Das Risiko ist aber viel grösser als bei der Impfung.
+Q Was entsteht nach einer Impfung im Körper?
++ eigene Antikörper und Gedächtniszellen
+- nur fremde Antikörper eines Spenders
+- neue Barrieren auf der Haut
+! Das Immunsystem arbeitet selbst, darum heisst es aktiv.
+P Warum schützt eine Impfung nicht schon am gleichen Tag?
++ Der Körper muss zuerst Zellen vermehren
+- Der Impfstoff muss zuerst abgebaut sein
+- Die Haut muss zuerst ganz verheilen
+! Die erste Immunantwort dauert ein bis zwei Wochen.
+S Passiv: die Soforthilfe
+N Passive Immunisierung hilft, wenn es **eilt**: nach einem Schlangenbiss, nach dem Biss eines tollwütigen Tiers oder bei Tetanusgefahr ohne Impfschutz.
+N Auch von Natur aus gibt es sie: Antikörper der Mutter gelangen durch die Plazenta und mit der Muttermilch zum Kind. Dieser **Nestschutz** lässt nach einigen Monaten nach.
+Q Welche Form der Immunität hat ein Neugeborenes durch seine Mutter?
++ passive
+- aktive
+- gar keine
+! Es hat die Antikörper fertig erhalten.
+P Warum hält passiver Schutz nur kurz?
++ Die Antikörper werden abgebaut
+- Die Gedächtniszellen sterben ab
+- Der Erreger verändert sich rasch
+! Gedächtniszellen, die neue bilden könnten, entstehen dabei nicht.
+G Werden fertige Antikörper gespritzt, heisst das ___ Immunisierung. :: passive :: Der Körper muss selbst nichts leisten. ! Der Schutz ist sofort da, hält aber nur kurz.
+W Nach einer durchgemachten Krankheit ist man aktiv immunisiert. :: Der Körper hat Antikörper und Gedächtniszellen selbst gebildet.
+W Ein Antiserum wirkt schneller als eine Impfung. :: Die Antikörper sind schon fertig.
+F Bei passiver Immunisierung entstehen Gedächtniszellen. :: Der Körper bekommt nur Antikörper und lernt nichts.
+F Ein Impfstoff enthält immer lebende, gefährliche Erreger. :: Er enthält abgeschwächte oder abgetötete Erreger, Teile davon oder einen Bauplan.
+C Den Schutz des Neugeborenen durch Antikörper der Mutter nennt man ___. :: Nestschutz :: Denk an junge Vögel.
+Z Jemand hat vor 5 Jahren eine Impfung erhalten und ist noch geschützt. Was ist das?
++ aktive Immunität
+- passive Immunität
+- unspezifische Abwehr
+! Nur selbst gebildete Gedächtniszellen schützen so lange.
+X Jemand wird von einer Giftschlange gebissen. Was hilft sofort?
++ fertige Antikörper gegen das Gift
+- eine Impfung mit schwachem Gift
+- das Warten auf Gedächtniszellen
+! Eine aktive Antwort käme zu spät.
+X Was unterscheidet aktive von passiver Immunität?
++ wer die Antikörper bildet
+- wo die Antikörper wirken
+- woraus Antikörper bestehen
+! Aktiv: der eigene Körper. Passiv: ein anderer Organismus oder ein Labor.
+X Warum wird eine Impfung manchmal aufgefrischt?
++ Das Immungedächtnis lässt nach
+- Der Impfstoff bleibt zu lange im Blut
+- Die Antikörper greifen den Körper an
+! Eine weitere Dosis regt neue Gedächtniszellen an.
+X Was muss ein Impfstoff mit dem echten Erreger gemeinsam haben?
++ das Antigen
+- die Gefährlichkeit
+- den Stoffwechsel
+! Nur so passen die gebildeten Antikörper später zum Erreger.
+FIG 2.0 intro :: Die Antikörperspritze schützt sofort, aber kurz. Der Schutz der Impfung baut sich langsam auf und bleibt lange (schematisch).
+FIG 2.1 0 :: Gleiche Oberfläche wie der echte Erreger, aber unschädlich gemacht: So lernt das Immunsystem das Antigen kennen.
+FIG 2.2 1 :: Passiv: Die Antikörper kommen fertig aus der Spritze. Die eigenen Abwehrzellen bleiben untätig.
+FIG 2.3 1 :: Antikörper der Mutter gelangen durch die Plazenta zum Kind. Das Blut der beiden mischt sich nicht.

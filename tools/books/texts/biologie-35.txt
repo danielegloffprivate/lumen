@@ -1,0 +1,273 @@
+# Gesundheit und Körpersysteme | ❤️
+SUM Wie Ernährung, Diabetes, Rauchen und HIV auf die Systeme des Körpers wirken und was Vorsorge bedeutet.
+SRC Serlo – Der Herzinfarkt | https://de.serlo.org/biologie/139475/der-herzinfarkt
+SRC Serlo – BMI - Body Mass Index | https://de.serlo.org/biologie/24027/bmi-body-mass-index
+SRC Serlo – Sucht und Abhängigkeit | https://de.serlo.org/biologie/23988/sucht-und-abhaengigkeit
+SRC Serlo – Virusinfektionen | https://de.serlo.org/biologie/64515/virusinfektionen
+SRC Serlo – Das Immunsystem des Menschen | https://de.serlo.org/biologie/77781/das-immunsystem-des-menschen
+SRC Serlo – Was sind Hormone? | https://de.serlo.org/biologie/40346/was-sind-hormone
+SRC Wikipedia – Diabetes mellitus | https://de.wikipedia.org/wiki/Diabetes_mellitus
+SRC Wikipedia – Prävention | https://de.wikipedia.org/wiki/Prävention
+SRC Wikipedia – Tabakrauchen | https://de.wikipedia.org/wiki/Tabakrauchen
+SRC Wikipedia – Chronisch obstruktive Lungenerkrankung | https://de.wikipedia.org/wiki/Chronisch_obstruktive_Lungenerkrankung
+SRC Wikipedia – HIV | https://de.wikipedia.org/wiki/HIV
+SRC Wikipedia – AIDS | https://de.wikipedia.org/wiki/AIDS
+SRC Wikipedia – Präexpositionsprophylaxe | https://de.wikipedia.org/wiki/Präexpositionsprophylaxe
+LIC CC BY-SA 4.0
+
+== Ernährung, Diabetes und Vorsorge
+FROM 1 2 6 7 8
+HOOK Was im Blut zu viel ist, trifft nicht ein Organ, sondern alle.
+GOAL Du erklärst Risikofaktoren, beide Typen von Diabetes und die Stufen der Vorsorge.
+T Organe hängen über das Blut zusammen. Darum wirkt die **Ernährung** auf den ganzen Körper. Ausgewogen heisst: viel Wasser, Gemüse und Früchte, dazu Vollkorn, Proteine und Öle in passender Menge, wenig Zucker und Salz.
+T Lagern sich Fett und Kalk in der Wand der Arterien ab, werden sie eng. Das ist **Arteriosklerose**. Verschliesst sich ein Herzkranzgefäss, stirbt Herzmuskel ab: ein **Herzinfarkt**. Risikofaktoren sind Bluthochdruck, Rauchen, Diabetes, hohe Blutfettwerte, Bewegungsmangel und starkes Übergewicht.
+T Bei **Diabetes mellitus** ist der Blutzucker dauernd zu hoch. **Typ 1**: Das Immunsystem zerstört die Beta-Zellen, Insulin fehlt. **Typ 2**: Die Zellen sprechen schlecht auf Insulin an, sie sind **resistent**. Typ 2 ist viel häufiger. Veranlagung, Übergewicht und wenig Bewegung fördern ihn.
+T **Vorsorge** setzt an drei Zeitpunkten an: Krankheit vermeiden, früh erkennen, Folgen verhindern.
+K Typ 1: Insulin fehlt. Typ 2: Insulin wirkt schlecht.
+K Risikofaktor heisst: Das Risiko steigt. Es heisst nicht: Die Krankheit kommt sicher.
+E Impfung, Darmspiegelung, Herztraining nach einem Infarkt :: vermeiden, früh erkennen, Folgen verhindern
+D Risikofaktor :: Umstand, der die Wahrscheinlichkeit einer Krankheit erhöht
+D Arteriosklerose :: Verengung und Verhärtung von Arterien durch Ablagerungen in der Wand
+D Insulinresistenz :: Zellen reagieren schwächer auf Insulin.
+D BMI :: Körpermasse in Kilogramm geteilt durch die Körpergrösse in Metern im Quadrat
+D Prävention :: Massnahmen, die Krankheiten verhindern oder ihre Folgen mildern
+S Diabetes und die Gefässe
+N Dauernd hoher Blutzucker schädigt die **Gefässe**. Sind grosse betroffen, drohen Herzinfarkt und Schlaganfall. Sind feine betroffen, leiden Augen, Nieren und Nerven, oft zuerst in den Füssen.
+N Typ 1 wird mit **Insulin** behandelt. Bei Typ 2 helfen zuerst oft Bewegung, andere Ernährung und Medikamente, später manchmal auch Insulin.
+Q Was ist die Ursache von Diabetes Typ 1?
++ Die Beta-Zellen sind zerstört
+- Die Muskelzellen sind resistent
+- Die Leber ist voll mit Glykogen
+! Das eigene Immunsystem greift sie an. Darum fehlt Insulin.
+P Warum kann Diabetes zu einem Nierenschaden führen?
++ Hoher Blutzucker schädigt feine Gefässe
+- Hoher Blutzucker verstopft den Harnleiter
+- Das Insulin zerstört die Nierenkörperchen
+! Die Niere filtert mit sehr vielen feinen Gefässen.
+S Der BMI als grober Richtwert
+N Der BMI setzt Masse und Grösse ins Verhältnis. Für Erwachsene gilt der Bereich von 18,5 bis 25 als Normalgewicht.
+N Der Wert ist nur ein **grober** Richtwert für Gruppen. Er unterscheidet nicht zwischen Muskeln und Fett und berücksichtigt den Körperbau nicht. Für Kinder und Jugendliche gelten andere Tabellen.
+B Den BMI berechnen :: Ein Erwachsener wiegt 81 kg und ist 1,80 m gross. Wie gross ist sein BMI? :: \mathrm{BMI}=25\ \mathrm{kg/m^2}
+B> Grösse im Quadrat :: 1{,}80^2=3{,}24
+B> Masse durch das Ergebnis :: 81:3{,}24=25
+B> Einheit ergänzen :: 25\ \mathrm{kg/m^2}
+Q Warum sagt der BMI bei einer Kraftsportlerin wenig über das Körperfett aus?
++ Er unterscheidet Muskeln nicht von Fett
+- Er berücksichtigt die Grösse nicht
+- Er gilt nur für Menschen unter 1,60 m
+! Muskeln erhöhen die Masse, ohne dass Fett dazukommt.
+P# Eine Erwachsene wiegt 64 kg und ist 1,60 m gross. Wie gross ist ihr BMI? :: 25 ! $1{,}60^2=2{,}56$ und $64:2{,}56=25$.
+S Vorsorge in drei Stufen
+N **Primär**: bevor etwas entsteht, zum Beispiel Impfen, Bewegung, Nichtrauchen. **Sekundär**: früh erkennen, zum Beispiel mit einer Blutdruckmessung oder einer Darmspiegelung.
+N **Tertiär**: Nach einer Erkrankung Rückfälle und Folgen verhindern, zum Beispiel mit einer Rehabilitation nach einem Herzinfarkt.
+Q Zu welcher Stufe gehört die Suche nach Polypen im Darm, bevor Beschwerden auftreten?
++ sekundäre Prävention
+- primäre Prävention
+- tertiäre Prävention
+! Hier geht es um das frühe Erkennen.
+P Bluthochdruck heisst oft «stiller» Risikofaktor. Warum ist Messen darum wichtig?
++ Man spürt ihn meist lange nicht
+- Man hört ihn beim Atmen nicht
+- Man hat ihn nur beim Schlafen
+! Die Gefässe werden trotzdem belastet.
+G Die Verengung der Arterien durch Ablagerungen heisst ___. :: Arteriosklerose | Atherosklerose :: Vorne steckt «Arterie» drin. ! Sie kann zu Herzinfarkt und Schlaganfall führen.
+W Bei Typ 2 ist anfangs meist genug Insulin da. :: Die Zellen reagieren aber zu schwach darauf.
+W Bewegung macht Zellen empfindlicher für Insulin. :: Muskeln nehmen dann leichter Glucose auf.
+F Diabetes entsteht einfach durch zu viel Zucker im Essen. :: Typ 1 hat damit nichts zu tun. Bei Typ 2 wirken Veranlagung, Gewicht und Bewegung zusammen.
+F Wer einen Risikofaktor hat, wird sicher krank. :: Nur die Wahrscheinlichkeit ist höher.
+C Zellen, die schlecht auf Insulin reagieren, sind insulin___. :: resistent | resistente :: Dasselbe Wort braucht man bei Bakterien und Antibiotika.
+O Bringe die Entstehung eines Herzinfarkts in Ordnung :: Ablagerungen in der Arterienwand :: Gefäss wird enger :: Blutgerinnsel verschliesst das Gefäss :: Herzmuskel erhält keinen Sauerstoff :: Muskelgewebe stirbt ab
+Z Welcher Typ von Diabetes ist eine Autoimmunkrankheit?
++ Typ 1
+- Typ 2
+- beide Typen
+! Das Immunsystem greift die eigenen Beta-Zellen an.
+X Was gehört zur primären Prävention?
++ eine Impfung
+- eine Rehabilitation
+- eine Krebsoperation
+! Sie verhindert die Krankheit, bevor sie entsteht.
+X Was ist beim Herzinfarkt das eigentliche Problem?
++ Herzmuskel erhält kein Blut
+- Das Herz pumpt zu viel Blut
+- Die Lunge erhält keine Luft
+! Ein Herzkranzgefäss ist verschlossen.
+X Jemand mit Typ 2 bewegt sich mehr und nimmt ab. Was verbessert sich?
++ die Wirkung des Insulins
+- die Zahl der Beta-Zellen
+- die Wirkung der Antikörper
+! Die Insulinresistenz nimmt ab.
+X Warum müssen Menschen mit Diabetes die Füsse gut kontrollieren lassen?
++ Geschädigte Nerven melden Wunden schlecht
+- Insulin sammelt sich in den Zehen an
+- Glykogen macht die Haut dort hart
+! Auch die Durchblutung ist oft schlechter, und Wunden heilen langsam.
+FIG 1.0 intro :: Insulin wirkt wie ein Schlüssel, der Glucose den Weg in die Zelle öffnet. Fehlt es, bleibt sie im Blut.
+FIG 1.3 0 :: Gleich viel Insulin, andere Wirkung: Die resistente Zelle nimmt kaum Glucose auf.
+FIG 1.2 0 :: Zu viel Glucose im Blut schädigt grosse und kleine Gefässe und damit viele Organe. :: ? => Augen; ein Fragezeichen => Augen
+FIG 4.3 2 :: Drei Zeitpunkte: vor der Gefährdung, bei Gefährdeten und nach dem Ausbruch (schematisch).
+
+== Rauchen
+FROM 3 1 5 9 10
+HOOK Nikotin macht süchtig, Teer und Kohlenmonoxid machen krank.
+GOAL Du erklärst, wie Rauchen Lunge, Kreislauf und Gehirn beeinflusst.
+T Im Tabakrauch sind Tausende Stoffe. **Teer** lähmt und zerstört die **Flimmerhärchen**. Schleim und Schmutz bleiben liegen, und Infektionen werden häufiger. Viele Stoffe im Teer erzeugen **Krebs**, vor allem in der Lunge.
+T Wird die Lunge dauernd gereizt, verengen sich die Bronchien, und Wände zwischen den Alveolen gehen verloren. Diese Krankheit heisst **COPD**. Die Fläche für den Gasaustausch schrumpft.
+T **Kohlenmonoxid** besetzt das Hämoglobin. Das Blut trägt weniger Sauerstoff. **Nikotin** verengt Gefässe und erhöht Puls und Blutdruck. Zusammen fördern sie Arteriosklerose.
+T Nikotin wirkt im Gehirn auf das **Belohnungssystem**. Es macht rasch **abhängig**.
+K Teer: Lunge und Krebs. Kohlenmonoxid: Sauerstofftransport. Nikotin: Sucht und Gefässe.
+K Aufhören lohnt sich in jedem Alter.
+E Raucherhusten :: Am Morgen husten viele stark. Ohne Flimmerhärchen muss der Husten den Schleim entfernen.
+D Teer :: Gemisch aus vielen festen Stoffen im Rauch, von denen viele Krebs erzeugen
+D COPD :: dauerhafte Lungenkrankheit mit verengten Atemwegen und zerstörten Alveolen
+D Toleranz :: Der Körper gewöhnt sich an einen Stoff und braucht für die gleiche Wirkung mehr.
+D körperliche Abhängigkeit :: Fehlt der Stoff, treten Entzugserscheinungen auf.
+D psychische Abhängigkeit :: starkes Verlangen nach einem Stoff oder Verhalten
+S Lunge und Blut
+N Hämoglobin bindet **Kohlenmonoxid** über zweihundertmal stärker als Sauerstoff. Schon wenig davon verringert den Sauerstofftransport.
+N **Passivrauchen** heisst: den Rauch anderer einatmen. Auch das erhöht das Risiko für Herz- und Lungenkrankheiten. Besonders empfindlich sind Kinder und Ungeborene.
+Q Warum haben Rauchende häufiger Infektionen der Atemwege?
++ Die Flimmerhärchen arbeiten nicht mehr gut
+- Die Alveolen werden immer zahlreicher
+- Der Rauch enthält lebende Bakterien
+! Schleim mit Keimen wird nicht mehr nach oben befördert.
+P Warum geraten Rauchende bei Anstrengung schneller ausser Atem?
++ Ihr Blut trägt weniger Sauerstoff
+- Ihr Blut trägt mehr Sauerstoff
+- Ihr Herz schlägt gar nicht schneller
+! Kohlenmonoxid besetzt einen Teil des Hämoglobins. Oft ist auch die Lunge geschädigt.
+S Sucht
+N Nikotin erreicht das Gehirn in 10 bis 20 Sekunden. Dort bindet es an Rezeptoren für **Acetylcholin**, und das Belohnungssystem setzt mehr **Dopamin** frei. Das Gehirn lernt: wiederholen.
+N Mit der Zeit entsteht **Toleranz**. Ohne Nikotin kommen Entzugserscheinungen wie Unruhe, Reizbarkeit und schlechte Konzentration. Sie lassen nach einigen Wochen nach.
+Q Welcher Stoff im Rauch macht abhängig?
++ Nikotin
+- Teer
+- Kohlenmonoxid
+! Die anderen schaden, lösen aber die Sucht nicht aus.
+P Jemand braucht für die gleiche Wirkung immer mehr. Wie heisst das?
++ Toleranz
+- Immunität
+- Resistenz
+! Nervenzellen passen ihre Rezeptoren an.
+P Was ist ein Zeichen der körperlichen Abhängigkeit?
++ Zittern und Unruhe beim Verzicht
+- Freude an einem neuen Hobby
+- gute Laune nach dem Sport
+! Entzugserscheinungen zeigen, dass sich der Körper angepasst hat.
+G Kohlenmonoxid bindet im Blut an das ___. :: Hämoglobin :: Der rote Blutfarbstoff. ! Dort verdrängt es den Sauerstoff.
+W Passivrauchen kann krank machen. :: Der Rauch enthält dieselben schädlichen Stoffe.
+W Nach dem Aufhören sinkt das Risiko für das Herz wieder. :: Es nähert sich über Jahre dem Wert von Nichtrauchenden.
+F Nikotin ist der Hauptgrund für Lungenkrebs. :: Dafür sind vor allem Stoffe im Teer verantwortlich.
+F Rauchen schadet nur der Lunge. :: Auch Herz, Gefässe und viele andere Organe sind betroffen.
+C Der Stoff im Rauch, der die Flimmerhärchen verklebt, heisst ___. :: Teer :: Auch im Strassenbau gab es ihn früher.
+O Bringe den Weg des Nikotins in Ordnung :: Rauch gelangt in die Lunge :: Nikotin tritt ins Blut über :: linkes Herz pumpt das Blut weiter :: Nikotin erreicht das Gehirn :: Belohnungssystem wird aktiv
+Z Was geschieht bei COPD mit den Alveolen?
++ Ihre Wände gehen verloren
+- Sie werden immer zahlreicher
+- Sie füllen sich mit Glykogen
+! Es bleiben wenige grosse Säcke mit kleiner Fläche.
+X Welche Wirkung hat Nikotin auf die Gefässe?
++ Es verengt sie
+- Es erweitert sie
+- Es löst sie auf
+! Der Blutdruck steigt, und das Herz muss mehr leisten.
+X Warum erhöht Rauchen das Risiko für einen Herzinfarkt?
++ Es fördert Ablagerungen in den Arterien
+- Es senkt den Blutdruck unter den Normalwert
+- Es lässt den Herzmuskel schneller wachsen
+! Ein Herzkranzgefäss verschliesst sich dann leichter.
+X Warum fällt das Aufhören schwer, obwohl man die Folgen kennt?
++ Nikotin wirkt auf das Belohnungssystem
+- Teer hält die Lunge künstlich offen
+- Kohlenmonoxid ersetzt die Nahrung
+! Das Verlangen entsteht im Gehirn und nicht durch Wissen.
+X Bei COPD ist die Fläche der Alveolen kleiner. Was folgt daraus?
++ Weniger Sauerstoff gelangt ins Blut
+- Mehr Kohlendioxid wird abgeatmet
+- Die Atemzüge werden ganz überflüssig
+! Der Gasaustausch hängt von der Fläche ab.
+FIG 2.0 intro :: Nikotin gelangt aus der Lunge ins Blut und über das Herz ins Gehirn, in 10 bis 20 Sekunden.
+FIG 2.1 0 :: Links viele kleine Alveolen, rechts ein grosser Sack mit viel weniger Fläche.
+FIG 2.2 0 :: Oben eine offene Arterie, unten eine verengte: Es kommt weniger Blut durch.
+
+== HIV und AIDS
+FROM 4 5 11 12 13
+HOOK Ein Virus, das ausgerechnet die Zellen befällt, die die Abwehr steuern.
+GOAL Du erklärst, wie HIV das Immunsystem schwächt, und unterscheidest HIV und AIDS.
+T Ein **Virus** besteht aus Erbgut und einer Hülle aus Proteinen. Es kann sich nur in lebenden Zellen vermehren. **HIV** ist das Humane Immundefizienz-Virus.
+T HIV befällt vor allem **T-Helferzellen**. Sein Erbgut ist RNA. Ein Enzym des Virus schreibt sie in DNA um, und diese wird ins Erbgut der Zelle eingebaut. Die Zelle bildet dann neue Viren und geht zugrunde.
+T Ohne Behandlung nimmt die Zahl der T-Helferzellen über Jahre ab. Die spezifische Abwehr bricht zusammen. Sonst harmlose Erreger werden gefährlich. Dieses späte Stadium heisst **AIDS**.
+T Übertragen wird HIV durch Blut, Sperma, Vaginalflüssigkeit, die Schleimhaut des Enddarms und Muttermilch. Im Alltag, beim Händeschütteln oder Küssen, steckt man sich nicht an.
+K HIV ist das Virus, AIDS das späte Stadium der Krankheit.
+K Medikamente unterdrücken HIV, entfernen es aber nicht aus dem Körper.
+E Opportunistische Infektion :: Ein Pilz, der bei gesunden Menschen kaum stört, löst bei AIDS eine schwere Lungenentzündung aus.
+D HIV :: Virus, das vor allem T-Helferzellen befällt und die Abwehr schwächt
+D AIDS :: spätes Stadium der HIV-Infektion mit zusammengebrochener Abwehr
+D Retrovirus :: RNA-Virus, dessen Erbgut in der Wirtszelle in DNA umgeschrieben wird
+D Virostatikum :: Medikament, das die Vermehrung von Viren hemmt
+S Angriff auf die Zentrale
+N T-Helferzellen aktivieren B-Zellen und T-Killerzellen. Fehlen sie, fallen beide Teile der **spezifischen Abwehr** aus.
+N In den ersten Wochen kann eine HIV-Infektion wie eine Grippe wirken. Danach folgen oft **Jahre ohne Beschwerden**. Ansteckend ist man unbehandelt trotzdem. Sicherheit gibt nur ein Test.
+Q Warum schwächt HIV die ganze spezifische Abwehr?
++ Es zerstört die T-Helferzellen
+- Es zerstört die roten Blutzellen
+- Es verdickt die Schleimhäute
+! Ohne ihr Signal werden B-Zellen und T-Killerzellen kaum aktiv.
+P Jemand hat HIV, aber noch viele T-Helferzellen und keine Beschwerden. Hat die Person AIDS?
++ Nein, sie ist nur infiziert
+- Ja, jede Infektion ist AIDS
+- Ja, aber nur ohne Fieber
+! AIDS nennt man erst das späte Stadium.
+S Schutz und Behandlung
+N **Kondome** senken das Risiko stark. Blutkonserven werden geprüft, Spritzen nur einmal benutzt. Medikamente können auch vorbeugend helfen: vor einem Risiko (PrEP) oder rasch danach (PEP).
+N Die **antiretrovirale Therapie** hemmt die Vermehrung an mehreren Stellen. Ist das Virus im Blut dauerhaft nicht mehr nachweisbar, wird HIV beim Sex nicht übertragen. Die Therapie muss man ein Leben lang weiterführen, denn die eingebaute DNA bleibt.
+Q Warum wirken Antibiotika nicht gegen HIV?
++ Viren haben keinen eigenen Stoffwechsel
+- Viren sind dafür viel zu gross
+- Viren leben nur ausserhalb von Zellen
+! Antibiotika greifen Strukturen und Vorgänge von Bakterien an.
+P Warum gelingt mit den üblichen Medikamenten keine Heilung?
++ Virus-DNA steckt im Erbgut von Zellen
+- Das Virus hat gar kein eigenes Erbgut
+- Die Medikamente erreichen das Blut nicht
+! Setzt man die Therapie ab, entstehen wieder neue Viren.
+P Auf welchem Weg wird HIV übertragen?
++ durch ungeschützten Sex
+- durch gemeinsames Essen
+- durch einen Händedruck
+! Im Alltag besteht kein Risiko.
+G Das späte Stadium der HIV-Infektion heisst ___. :: AIDS | Aids :: Vier Buchstaben. ! Jetzt werden auch sonst harmlose Erreger gefährlich.
+W Eine HIV-Infektion kann lange unbemerkt bleiben. :: Oft vergehen Jahre ohne Beschwerden.
+W Unter wirksamer Therapie können Menschen mit HIV nahezu normal alt werden. :: Die Viren vermehren sich kaum, und die Abwehr bleibt erhalten.
+F HIV und AIDS bedeuten dasselbe. :: HIV ist das Virus, AIDS das späte Krankheitsstadium.
+F HIV wird durch Mückenstiche übertragen. :: Das Virus vermehrt sich nicht in Mücken und wird nicht weitergegeben.
+C HIV hat als Erbgut ___. :: RNA :: Nicht DNA, sondern die verwandte Nukleinsäure.
+O Bringe den Verlauf ohne Behandlung in Ordnung :: Ansteckung :: HIV befällt T-Helferzellen :: Zahl der T-Helferzellen sinkt über Jahre :: spezifische Abwehr bricht zusammen :: opportunistische Infektionen treten auf
+Z Welche Zellen befällt HIV vor allem?
++ T-Helferzellen
+- rote Blutzellen
+- Nervenzellen
+! Sie steuern die spezifische Abwehr.
+X Was ist das Besondere an einem Retrovirus?
++ Aus seiner RNA entsteht DNA
+- Aus seiner DNA entsteht Fett
+- Es vermehrt sich ohne Zellen
+! Diese DNA wird ins Erbgut der Wirtszelle eingebaut.
+X Woran sterben Menschen mit unbehandeltem AIDS meist?
++ an anderen Infektionen oder Krebs
+- an zu vielen T-Helferzellen
+- an einer Verklumpung des Blutes
+! Die geschwächte Abwehr kann sie nicht mehr aufhalten.
+X Welches Verhütungsmittel schützt vor HIV?
++ das Kondom
+- die Pille
+- die Kupferspirale
+! Nur das Kondom verhindert den Kontakt mit den Körperflüssigkeiten.
+X Was zeigt ein starker Abfall der T-Helferzellen im Blut?
++ Die Abwehr wird schwächer
+- Die Therapie wirkt sehr gut
+- Die Impfung war erfolgreich
+! Diese Zellzahl wird bei HIV darum regelmässig gemessen.
+FIG 3.0 intro :: Die T-Helferzelle (gelb) steuert die anderen Abwehrzellen. Genau sie greift HIV an.
+FIG 3.2 0 :: Die Zahl der T-Helferzellen ohne Behandlung: kurzer Einbruch, leichte Erholung, langsamer Abfall (schematisch).
+FIG 3.1 1 :: Aus der RNA des Virus entsteht DNA. Sie wird ins Erbgut im Zellkern eingebaut.

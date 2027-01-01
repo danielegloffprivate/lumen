@@ -1,0 +1,183 @@
+# Blutgruppen AB0 und Rhesus | 🩸
+SUM Was die Blutgruppen unterscheidet, welches Blut wer erhalten darf und warum der Rhesusfaktor in der Schwangerschaft wichtig ist.
+SRC Serlo – Das AB0-System | https://de.serlo.org/biologie/78063/das-ab0-system
+SRC Serlo – Das Rhesus-System | https://de.serlo.org/biologie/130954/das-rhesus-system
+LIC CC BY-SA 4.0
+
+== Das AB0-System
+FROM 1
+HOOK Ein einziger Zuckerbaustein entscheidet, ob eine Transfusion rettet oder schadet.
+GOAL Du bestimmst zu jeder Blutgruppe Antigene, Antikörper und verträgliche Spenden.
+T Auf den roten Blutzellen sitzen Zuckerketten, die **Antigene** A und B. **Gruppe A** trägt A, **Gruppe B** trägt B, **Gruppe AB** beide, **Gruppe 0** keines von beiden.
+T Im Plasma schwimmen **Antikörper** gegen das Antigen, das man selbst nicht hat. Wer Gruppe A hat, besitzt Anti-B. Gruppe B hat Anti-A, Gruppe 0 beide, Gruppe AB keine. Diese Antikörper entstehen schon im ersten Lebensjahr, ohne Kontakt mit fremdem Blut.
+T Treffen Antikörper auf das passende Antigen, verkleben sie die Zellen miteinander. Das Blut **verklumpt**. Das kann lebensgefährlich sein.
+K Antigene sitzen auf den Zellen, Antikörper schwimmen im Plasma.
+K Normalerweise hat niemand Antikörper gegen die eigenen Antigene.
+K Im AB0-System passen Erythrozyten von 0 zu allen, und Gruppe AB verträgt Erythrozyten von allen.
+E Gruppe B :: Antigen B auf den Zellen, Anti-A im Plasma. Verträglich sind rote Blutzellen von B und von 0.
+D Agglutination :: Verklumpung von Zellen, weil Antikörper sie verbinden
+D Universalspender :: Person der Gruppe 0 (genauer 0 Rh-negativ), deren rote Blutzellen für alle verträglich sind
+D Erythrozytenkonzentrat :: rote Blutzellen ohne den grössten Teil des Plasmas, für Transfusionen
+D Kodominanz :: Zwei Allele wirken sich beide voll auf das Merkmal aus.
+S Marken auf den Zellen
+N Alle haben die gleiche Vorstufe, das H-Antigen. Bei Gruppe A hängt ein Enzym einen Baustein an, bei Gruppe B ein anderes Enzym einen anderen. Bei Gruppe 0 fehlt ein wirksames Enzym.
+N Karl Landsteiner entdeckte die Blutgruppen um 1900. Er mischte **Serum** (Plasma ohne Gerinnungsstoffe) und Blutzellen verschiedener Personen und sah, dass nur manche Mischungen verklumpten.
+Q Welche Antikörper hat eine Person mit Gruppe A im Plasma?
++ Anti-B
+- Anti-A
+- Anti-A und Anti-B
+! Anti-A würde die eigenen Zellen verklumpen.
+P Auf roten Blutzellen findet man weder A noch B. Welche Gruppe ist das?
++ Gruppe 0
+- Gruppe AB
+- Gruppe A
+! Im Plasma dieser Person sind Anti-A und Anti-B.
+P Eine Blutprobe verklumpt mit Anti-A, aber nicht mit Anti-B. Welche Gruppe liegt vor?
++ Gruppe A
+- Gruppe B
+- Gruppe 0
+! Nur Zellen mit dem Antigen A reagieren mit Anti-A.
+S Wer darf wem spenden?
+N Bei einer Transfusion gibt man meist nur **rote Blutzellen**. Wichtig ist dann: Hat der Empfänger Antikörper gegen die gespendeten Zellen?
+N Gruppe 0 hat keine Antigene A und B. Ihre Zellen passen darum zu allen. Ihr Plasma enthält aber Anti-A und Anti-B, deshalb überträgt man nicht das ganze Blut.
+Q Welche roten Blutzellen verträgt eine Person mit Gruppe 0?
++ nur solche der Gruppe 0
+- solche aller Gruppen
+- solche der Gruppen 0 und AB
+! Sie hat Anti-A und Anti-B, also stören beide Antigene.
+P Warum verträgt Gruppe AB rote Blutzellen aller Gruppen?
++ Ihr Plasma hat weder Anti-A noch Anti-B
+- Ihre Zellen tragen weder A noch B
+- Ihr Plasma hat Anti-A und auch Anti-B
+! Ohne Antikörper verklumpt nichts.
+S Vererbung
+N Es gibt drei Allele: A, B und 0. Jeder Mensch hat zwei davon. A und B sind **dominant** über 0. Zusammen sind A und B **kodominant**: Beide Antigene werden gebildet.
+N Gruppe A kann also AA oder A0 sein. Gruppe 0 ist 00.
+Q Die Eltern haben die Genotypen A0 und B0. Welche Blutgruppen können ihre Kinder haben?
++ A, B, AB und 0
+- nur A und B
+- nur AB
+! Die vier Kombinationen sind AB, A0, B0 und 00.
+P Ein Elternteil hat Gruppe AB, der andere Gruppe 0. Welche Gruppen sind bei Kindern möglich?
++ A oder B
+- AB oder 0
+- nur AB
+! AB gibt A oder B weiter, 00 immer 0. Es entsteht A0 oder B0.
+G Gruppe 0 hat den Genotyp ___. :: 00 :: Zwei gleiche Allele. ! Mit einem A oder B wäre die Gruppe nicht 0.
+W Gruppe 0 hat Anti-A und Anti-B im Plasma. :: Beide Antigene fehlen ihr auf den Zellen.
+W Die Allele A und B sind kodominant. :: Bei AB werden beide Antigene gebildet.
+F Gruppe AB hat Anti-A und Anti-B im Plasma. :: Dann würden die eigenen Zellen verklumpen.
+F Eine Person mit Gruppe A kann rote Blutzellen der Gruppe AB erhalten. :: Sie hat Anti-B, und AB-Zellen tragen B.
+C Die Verklumpung durch Antikörper heisst mit dem Fachwort ___. :: Agglutination :: Es beginnt mit A und klingt nach «kleben».
+Z Welche Gruppe ist Universalspender für rote Blutzellen?
++ Gruppe 0
+- Gruppe AB
+- Gruppe A
+! Ihre Zellen tragen weder A noch B.
+X Eine Person mit Gruppe B braucht rote Blutzellen. Welche sind verträglich?
++ B und 0
+- B und AB
+- A und 0
+! Sie hat Anti-A. Zellen mit A würden verklumpen.
+X Eine Blutprobe verklumpt mit Anti-A und mit Anti-B. Welche Gruppe ist es?
++ Gruppe AB
+- Gruppe 0
+- Gruppe B
+! Die Zellen tragen beide Antigene.
+X Beide Eltern haben Gruppe 0. Welche Gruppe hat das Kind?
++ nur 0
+- A, B oder 0
+- 0 oder AB
+! Beide können nur das Allel 0 weitergeben.
+X Warum gibt man von Gruppe 0 nicht das ganze Blut an Gruppe A?
++ Das Plasma enthält Anti-A
+- Die Zellen tragen das Antigen A
+- Das Plasma enthält Antigen B
+! Das Anti-A des Spenders könnte Zellen des Empfängers verklumpen.
+FIG 1.0 intro :: Drei rote Blutkörperchen: nur Antigen A, nur Antigen B und beide zusammen.
+FIG 1.1 0 :: Der Unterschied ist nur der letzte Baustein: Ein Enzym hängt an die Vorstufe H einen Zucker an.
+FIG 1.2 0 :: Blutgruppe A: Auf den Zellen sitzt A, im Plasma schwimmt Anti-B.
+FIG 1.3 1 :: Links keine Reaktion. Rechts verbinden Antikörper die Zellen zu Klümpchen.
+FIG 1.4 2 :: Kreuzung A0 mit B0: Die Gruppen AB, A, B und 0 sind gleich wahrscheinlich.
+
+== Der Rhesusfaktor
+FROM 2
+HOOK Das Plus oder Minus hinter der Blutgruppe ist vor allem in der Schwangerschaft wichtig.
+GOAL Du erklärst den Rhesusfaktor und die Gefahr beim zweiten Rh-positiven Kind.
+T Der **Rhesusfaktor D** ist ein Protein in der Membran der roten Blutzellen. Wer es hat, ist **Rh-positiv**. Wer es nicht hat, ist **Rh-negativ**. Das Allel D ist dominant über d. In Mitteleuropa sind rund 85 % der Menschen Rh-positiv.
+T Anti-A und Anti-B sind ohne Kontakt mit fremdem Blut da. **Anti-D** dagegen bilden Rh-negative Menschen erst, wenn Rh-positives Blut in ihren Kreislauf gelangt.
+T Ist die Mutter Rh-negativ und das Kind Rh-positiv, kann bei der Geburt Blut des Kindes übertreten. Die Mutter bildet dann Anti-D. Beim nächsten Rh-positiven Kind gelangen diese Antikörper durch die **Plazenta** und zerstören seine roten Blutzellen.
+K Rh-positiv: Antigen D vorhanden, Genotyp DD oder Dd.
+K Anti-D entsteht erst nach Kontakt mit Rh-positivem Blut.
+K Die Anti-D-Prophylaxe verhindert, dass die Mutter eigene Antikörper bildet.
+E 0 Rh-negativ :: Diese Zellen tragen weder A, B noch D. Darum nimmt man sie im Notfall, wenn die Blutgruppe unbekannt ist.
+D Rhesusfaktor D :: Protein auf den roten Blutzellen Rh-positiver Menschen
+D Anti-D :: Antikörper gegen den Rhesusfaktor D
+D Hämolyse :: Zerstörung roter Blutzellen
+D Anti-D-Prophylaxe :: Gabe von Anti-D an eine Rh-negative Frau, bevor ihr Körper selbst Antikörper bildet
+S Vererbung und Transfusion
+N Rh-negativ ist **rezessiv**. Nur der Genotyp dd führt dazu. Zwei Rh-positive Eltern mit Dd können darum ein Rh-negatives Kind haben.
+N Rh-negative Menschen sollen kein Rh-positives Blut erhalten, denn danach bilden viele von ihnen Anti-D. Eine zweite Transfusion wäre dann gefährlich.
+Q Welchen Genotyp hat ein Rh-negativer Mensch?
++ dd
+- Dd
+- DD
+! Schon ein Allel D genügt für das Protein.
+P Beide Eltern sind Dd. Wie gross ist die Wahrscheinlichkeit für ein Rh-negatives Kind?
++ 25 %
+- 50 %
+- 75 %
+! Von den vier Kombinationen DD, Dd, dD, dd ist nur eine dd.
+S Mutter und Kind
+N Die Blutkreisläufe von Mutter und Kind sind getrennt. Blutzellen gehen kaum durch die Plazenta, Antikörper vom Typ **IgG** schon. Anti-D ist vom Typ IgG.
+N Das **erste** Rh-positive Kind ist meist nicht betroffen, denn die Mutter bildet die Antikörper erst nach der Geburt. Gefährdet ist das nächste.
+N Die **Anti-D-Prophylaxe** gibt man in der Schwangerschaft und kurz nach der Geburt. Die gespritzten Antikörper fangen die Zellen des Kindes ab, bevor das Immunsystem der Mutter reagiert.
+Q In welchem Fall droht die Unverträglichkeit?
++ Mutter Rh-negativ, Kind Rh-positiv
+- Mutter Rh-positiv, Kind Rh-negativ
+- Mutter und Kind beide Rh-negativ
+! Nur dann fehlt der Mutter ein Antigen, das das Kind hat.
+P Warum ist das erste Rh-positive Kind meist nicht betroffen?
++ Die Mutter hat noch kein Anti-D
+- Das Kind hat noch kein Antigen D
+- Die Plazenta hält Anti-D zurück
+! Der Kontakt mit kindlichem Blut geschieht vor allem bei der Geburt.
+P Welche Art der Immunisierung ist die Anti-D-Prophylaxe?
++ eine passive
+- eine aktive
+- eine unspezifische
+! Die Frau erhält fertige Antikörper.
+W Rh-positive Eltern können ein Rh-negatives Kind haben. :: Das geht, wenn beide den Genotyp Dd haben.
+W Anti-D kann die Plazenta durchqueren. :: Es sind IgG-Antikörper, und diese werden hindurchtransportiert.
+F Rh-negative Menschen haben von Geburt an Anti-D. :: Sie bilden es erst nach Kontakt mit Rh-positivem Blut.
+F Ist die Mutter Rh-positiv, droht dem Kind eine Rhesus-Unverträglichkeit. :: Sie hat das Antigen D selbst und bildet kein Anti-D.
+C Die Zerstörung roter Blutzellen heisst ___. :: Hämolyse :: Der erste Teil steht für Blut, der zweite für Auflösung.
+O Bringe die Entstehung der Unverträglichkeit in Ordnung :: erstes Rh-positives Kind wird geboren :: Blut des Kindes gelangt in die Mutter :: Mutter bildet Anti-D :: zweites Rh-positives Kind wächst heran :: Anti-D zerstört dessen rote Blutzellen
+Z Was bedeutet Rh-positiv?
++ Die Zellen tragen das Antigen D
+- Das Plasma enthält Anti-D
+- Die Zellen tragen A und B
+! Der Rhesusfaktor ist unabhängig vom AB0-System.
+X Die Mutter ist dd, der Vater DD. Welchen Rhesusfaktor haben die Kinder?
++ alle positiv
+- alle negativ
+- je zur Hälfte
+! Alle Kinder sind Dd, und D ist dominant.
+X Was bewirkt die Anti-D-Prophylaxe?
++ Die Mutter bildet selbst kein Anti-D
+- Das Kind verliert sein Antigen D
+- Die Plazenta wird für Blut dicht
+! Zellen des Kindes werden entfernt, bevor die Mutter reagiert.
+X Warum kann die AB0-Unverträglichkeit schon bei der ersten Transfusion auftreten, die Rhesus-Unverträglichkeit meist nicht?
++ Anti-A und Anti-B sind schon vorhanden
+- Anti-D wirkt nur bei kleinen Kindern
+- Das Antigen D kommt nur selten vor
+! Anti-D entsteht erst nach dem ersten Kontakt.
+X Welche roten Blutzellen sind im Notfall für fast alle verträglich?
++ 0 Rh-negativ
+- AB Rh-positiv
+- 0 Rh-positiv
+! Ihnen fehlen die Antigene A, B und D.
+FIG 2.1 0 :: Mutter dd und Vater DD: Alle Kinder sind Dd und damit Rh-positiv.
+FIG 2.0 1 :: Mutter und Kind haben getrenntes Blut. Antikörper der Mutter können aber durch die Plazenta gelangen.
+FIG 2.2 1 :: Die Plazenta hält Blutzellen zurück, lässt aber IgG-Antikörper wie Anti-D hindurch.

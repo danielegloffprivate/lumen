@@ -1,0 +1,175 @@
+# Vier Tierstämme | 🪼
+SUM Die Hauptmerkmale von Nesseltieren, Ringelwürmern, Gliederfüssern und Chordatieren.
+SRC Serlo – Was macht Hohltiere aus | https://de.serlo.org/biologie/114587/was-macht-hohltiere-aus
+SRC Serlo – Was Ringelwürmer ausmacht | https://de.serlo.org/biologie/114329/was-ringelwuermer-ausmacht
+SRC Serlo – Was Insekten ausmacht | https://de.serlo.org/biologie/32429/was-insekten-ausmacht
+SRC Serlo – Was Spinnentiere ausmacht | https://de.serlo.org/biologie/32427/was-spinnentiere-ausmacht
+SRC Serlo – Die menschliche Wirbelsäule | https://de.serlo.org/biologie/48684/die-menschliche-wirbelsaeule
+SRC Serlo – Taxonomie – Lebewesen ordnen | https://de.serlo.org/biologie/70650/taxonomie-lebewesen-ordnen
+SRC Wikipedia – Chordatiere | https://de.wikipedia.org/wiki/Chordatiere
+LIC CC BY-SA 4.0
+
+== Nesseltiere und Ringelwürmer
+FROM 1 2
+HOOK Eine Qualle hat kein Gehirn, kein Herz und trotzdem eine der schnellsten Waffen im Tierreich.
+GOAL Du beschreibst die Bauweise von Nesseltieren und Ringelwürmern.
+T **Nesseltiere** leben im Wasser: Quallen, Korallen, Seeanemonen. Ihr Körper besteht aus nur **zwei Zellschichten**, der äusseren (Ektoderm) und der inneren (Entoderm). Dazwischen liegt eine gallertige Schicht.
+T Sie sind **radialsymmetrisch**: wie ein Rad um eine Mitte gebaut. Im Inneren liegt ein Hohlraum für die Verdauung mit nur einer Öffnung. Ihr Kennzeichen sind **Nesselzellen**. Die Nerven bilden ein lockeres Netz ohne Gehirn.
+T **Ringelwürmer** sind zum Beispiel Regenwurm, Wattwurm und Egel. Ihr Körper besteht aus vielen Abschnitten, den **Segmenten**, die innen fast gleich gebaut sind.
+T Sie sind **bilateralsymmetrisch**: Es gibt eine linke und eine rechte Hälfte, ein Vorne und ein Hinten. Der Darm geht von Mund bis After durch. Das Blut fliesst in geschlossenen Gefässen.
+K Nesseltiere: zwei Schichten, Nesselzellen, Nervennetz, eine Öffnung.
+K Ringelwürmer: Segmente, flüssigkeitsgefüllte Kammern, Bauchmark, Mund und After.
+E Polyp und Meduse :: Zwei Gestalten derselben Tiergruppe: Der Polyp sitzt fest, die Meduse schwimmt.
+D Nesselzelle :: Zelle mit einer Kapsel, aus der bei Berührung ein giftiger Faden schnellt
+D Polyp :: festsitzende, schlauchförmige Gestalt der Nesseltiere
+D Meduse :: frei schwimmende, schirmförmige Gestalt der Nesseltiere, auch Qualle
+D Segment :: Körperabschnitt, der sich in ähnlicher Form wiederholt
+D Coelom :: flüssigkeitsgefüllte Leibeshöhle neben dem Darm
+S Waffen und Gestalten der Nesseltiere
+N In der Nesselzelle liegt ein aufgerollter Faden in einer **Kapsel**. Berührt ein Beutetier den feinen Fortsatz aussen, schiesst der Faden heraus und spritzt Gift. Jede Kapsel wirkt nur einmal.
+N Viele Arten wechseln zwischen zwei Generationen. Der **Polyp** schnürt ungeschlechtlich Medusen ab. Die **Medusen** bilden Eizellen und Spermien. Aus der Larve entsteht wieder ein Polyp. Das heisst Generationswechsel. Korallen und Seeanemonen bilden keine Medusen.
+Q Welches Merkmal haben nur die Nesseltiere?
++ Nesselzellen
+- einen Mund
+- Nervenzellen
+! Nach ihnen ist der Stamm benannt.
+P Wie gelangen unverdaute Reste aus einer Seeanemone?
++ durch die Mundöffnung
+- durch einen After
+- durch die Nesselzellen
+! Der Hohlraum hat nur eine Öffnung für Aufnahme und Abgabe.
+P Wie entstehen bei vielen Arten die frei schwimmenden Medusen?
++ Der Polyp schnürt sie ab
+- Sie schlüpfen aus Eiern der Polypen
+- Zwei Polypen wachsen zusammen
+! Das ist der ungeschlechtliche Teil des Generationswechsels.
+S Der Wurm aus Ringen
+N In fast jedem Segment liegen ein Stück Darm, Blutgefässe, Nervenknoten, Ausscheidungsorgane und zwei Kammern des **Coeloms**. Die Flüssigkeit darin gibt dem weichen Körper Halt, obwohl er kein Skelett hat.
+N Zwei Muskelschichten arbeiten gegeneinander: **Ringmuskeln** machen den Regenwurm dünn und lang, **Längsmuskeln** dick und kurz. Mit Borsten hält er sich fest. Er lockert und düngt den Boden.
+Q Was geschieht, wenn sich beim Regenwurm die Ringmuskeln zusammenziehen?
++ Er wird dünn und lang
+- Er wird dick und kurz
+- Er rollt sich zu einer Kugel
+! Die Flüssigkeit lässt sich nicht zusammendrücken und weicht in die Länge aus.
+P Wo liegt der Nervenstrang beim Ringelwurm?
++ auf der Bauchseite unter dem Darm
+- auf der Rückenseite über dem Darm
+- im Inneren einer festen Wirbelsäule
+! Er heisst darum Bauchmark und hat in jedem Segment einen Nervenknoten.
+G Ein Körper mit linker und rechter Hälfte ist ___symmetrisch. :: bilateral :: Das lateinische «bi» heisst zwei. ! Quallen sind dagegen radialsymmetrisch.
+W Korallen sind Tiere. :: Sie bestehen aus vielen Polypen, die oft Kalk abscheiden.
+W Der Regenwurm hat einen geschlossenen Blutkreislauf. :: Das Blut bleibt in den Gefässen.
+F Quallen haben ein einfaches Gehirn im Schirm. :: Sie haben nur ein Nervennetz ohne Gehirn.
+F Beim Ringelwurm sind alle Organe in einem einzigen Segment. :: Viele Organe wiederholen sich in fast jedem Segment.
+C Die frei schwimmende Gestalt der Nesseltiere heisst ___. :: Meduse | Qualle :: So heisst auch eine Gestalt der griechischen Sage.
+O Bringe den Generationswechsel in Ordnung :: Polyp sitzt am Boden fest :: Polyp schnürt Medusen ab :: Medusen bilden Eizellen und Spermien :: Larve entsteht :: Larve setzt sich fest
+Z Welche Symmetrie hat eine Qualle?
++ Radialsymmetrie
+- Bilateralsymmetrie
+- gar keine
+! Man kann sie durch die Mitte auf viele Arten in gleiche Hälften teilen.
+X Ein Tier ist wurmförmig, hat Segmente, Borsten und keine Beine. Wozu gehört es?
++ zu den Ringelwürmern
+- zu den Nesseltieren
+- zu den Chordatieren
+! Segmente und Borsten sind typisch für sie.
+X Aus wie vielen Zellschichten ist der Körper der Nesseltiere aufgebaut?
++ aus zwei
+- aus drei
+- aus einer
+! Ektoderm aussen und Entoderm innen.
+X Warum hat der Regenwurm auch ohne Skelett Halt?
++ Flüssigkeit in den Kammern stützt ihn
+- Ein Panzer aus Chitin umgibt ihn ganz
+- Ein knorpeliger Stab durchzieht ihn
+! Die Muskeln drücken gegen die Flüssigkeit im Coelom.
+X Worin unterscheiden sich die beiden Stämme beim Darm?
++ Nur Ringelwürmer haben Mund und After
+- Nur Nesseltiere haben Mund und After
+- Ringelwürmer haben keinen Darm
+! Die Nahrung fliesst bei ihnen in eine Richtung hindurch.
+FIG 1.0 intro :: Gelb sind die Nerven: bei der Qualle ein Netz, beim Wurm ein Strang mit einem Knoten im Kopf.
+FIG 1.2 0 :: In Ruhe liegt der Faden aufgerollt in der Kapsel. Bei Berührung schnellt er in die Haut.
+FIG 1.3 0 :: Generationswechsel: Der Polyp schnürt Medusen ab, aus deren Larven werden neue Polypen.
+FIG 1.4 1 :: Ringelwurm im Längsschnitt: oben ein Blutgefäss, in der Mitte der Darm, unten das Bauchmark.
+
+== Gliederfüsser und Chordatiere
+FROM 3 4 5 6 7
+HOOK Der eine Stamm trägt sein Skelett aussen, der andere innen.
+GOAL Du beschreibst die Merkmale von Gliederfüssern und Chordatieren.
+T **Gliederfüsser** (Arthropoden) sind Insekten, Spinnentiere, Krebstiere und Tausendfüsser. Sie sind der artenreichste Stamm der Tiere.
+T Sie tragen ein **Aussenskelett** aus **Chitin**. Ihre Beine bestehen aus Gliedern mit Gelenken. Der Panzer wächst nicht mit, darum müssen sie sich **häuten**. Der Blutkreislauf ist offen, das Nervensystem liegt auf der Bauchseite.
+T Zu den **Chordatieren** gehören alle Wirbeltiere und einige kleine Meerestiere. Ihr Kennzeichen ist die **Chorda**, ein biegsamer Stützstab im Rücken. Darüber liegt ein hohles **Nervenrohr**. Dazu kommen Kiemenspalten und ein Schwanz hinter dem After, wenigstens beim Embryo.
+T Bei den Wirbeltieren wird die Chorda durch die **Wirbelsäule** ersetzt. Ihr Skelett liegt innen und wächst mit.
+K Gliederfüsser: Aussenskelett, gegliederte Beine, Nerven am Bauch.
+K Chordatiere: Chorda, Nerven am Rücken.
+K Insekt: drei Körperabschnitte, sechs Beine. Spinnentier: meist zwei Abschnitte, acht Beine.
+E Du bist ein Chordatier :: Als Embryo hattest du eine Chorda. Reste davon liegen in den Kernen deiner Bandscheiben.
+D Chitin :: fester, leichter Stoff aus Zuckerbausteinen im Panzer der Gliederfüsser
+D Häutung :: Abwerfen des alten Panzers, damit das Tier wachsen kann
+D offener Blutkreislauf :: Das Blut verlässt die Gefässe und fliesst frei zwischen den Organen.
+D Chorda :: biegsamer Stab, der den Rücken stützt, liegt unter dem Nervenrohr
+D Stamm :: hohe Stufe der Ordnung der Lebewesen; fasst Gruppen mit gleichem Grundbauplan zusammen
+S Panzer und Beine
+N Beim **Insekt** sind Kopf, Brust und Hinterleib getrennt. Die drei Beinpaare und die Flügel sitzen an der Brust. Beim **Spinnentier** sind Kopf und Brust verschmolzen und tragen vier Beinpaare. Dazu kommen Kieferklauen.
+N Das Herz liegt am Rücken. Es pumpt die **Hämolymphe** durch den offenen Körperraum. Bei Insekten bringt sie vor allem Nährstoffe. Sauerstoff gelangt durch feine Luftröhren, die **Tracheen**, direkt zu den Organen.
+Q Ein Tier hat acht Beine und zwei Körperabschnitte. Was ist es?
++ ein Spinnentier
+- ein Insekt
+- ein Ringelwurm
+! Insekten haben sechs Beine und drei Abschnitte.
+P Warum muss ein Krebs seinen Panzer abwerfen?
++ Der Panzer wächst nicht mit
+- Der Panzer wird im Wasser weich
+- Der Panzer verhindert das Atmen
+! Direkt nach der Häutung ist er weich und wird rasch grösser.
+P# Wie viele Beine haben drei Käfer und zwei Spinnen zusammen? :: 34 ! $3\cdot6+2\cdot8=18+16=34$.
+S Der Stab im Rücken
+N Das **Lanzettfischchen** ist ein kleines Chordatier ohne Wirbelsäule. Es behält die Chorda ein Leben lang.
+N Bei Fischen werden aus Kiemenspalten Kiemen. Beim Menschen entstehen aus dieser Anlage andere Teile in **Kopf und Hals**.
+N Achtung bei der Ordnung: «Wirbeltiere» sind ein **Unterstamm**. Der Stamm heisst Chordatiere.
+Q Wo liegt das Nervensystem der Chordatiere?
++ auf der Rückenseite über der Chorda
+- auf der Bauchseite unter dem Darm
+- als lockeres Netz im ganzen Körper
+! Bei Gliederfüssern und Ringelwürmern liegt es dagegen am Bauch.
+P Was wird bei Wirbeltieren anstelle der Chorda zur Stütze des Rückens?
++ die Wirbelsäule
+- das Brustbein
+- der Chitinpanzer
+! Sie umgibt und schützt zugleich das Rückenmark.
+G Der Stoff im Aussenskelett der Gliederfüsser heisst ___. :: Chitin :: Er beginnt mit Ch. ! Auch die Zellwände der Pilze enthalten ihn.
+W Insekten und Krebstiere gehören zum gleichen Stamm. :: Beide haben ein Aussenskelett und gegliederte Beine.
+W Jeder Mensch hatte als Embryo eine Chorda. :: Sie ist ein Merkmal aller Chordatiere.
+F Spinnen sind Insekten. :: Sie haben acht Beine und zwei Körperabschnitte.
+F Der Panzer eines Käfers wächst mit dem Tier. :: Er muss sich als Larve mehrmals häuten.
+C Das Fachwort für Gliederfüsser ist ___. :: Arthropoden :: «Arthro» steckt auch in Arthrose, einer Gelenkkrankheit.
+Z Was ist typisch für Gliederfüsser?
++ gegliederte Beine
+- eine Wirbelsäule
+- Nesselzellen
+! Der Name sagt es schon.
+X Ein Fossil zeigt einen Panzer, drei Körperabschnitte und sechs gegliederte Beine. Wozu gehört es?
++ zu den Insekten
+- zu den Spinnentieren
+- zu den Ringelwürmern
+! Die Zahl der Beine und Abschnitte entscheidet.
+X Was unterscheidet das Skelett einer Maus von dem einer Heuschrecke?
++ Es liegt innen und wächst mit
+- Es liegt aussen und wird gewechselt
+- Es besteht aus Chitin statt Knochen
+! Die Heuschrecke hat ein Aussenskelett und muss sich häuten.
+X Welche vier Merkmale gehören zu Chordatieren?
++ Chorda, Nervenrohr, Kiemenspalten, Schwanz
+- Chorda, Chitin, Nesselzellen, Segmente
+- Bauchmark, Borsten, Kiemenspalten, Schwanz
+! Bei manchen sieht man sie nur im Embryo.
+X Was heisst «offener Blutkreislauf»?
++ Blut fliesst auch ausserhalb von Gefässen
+- Blut tritt durch die Haut nach aussen
+- Blut kommt ganz ohne Herz voran
+! Das Herz am Rücken pumpt es in den Körperraum.
+FIG 2.2 0 :: Links ein Käfer mit drei Abschnitten und sechs Beinen, rechts eine Spinne mit zwei Abschnitten und acht Beinen.
+FIG 2.1 0 :: Der Panzer bleibt lange gleich gross. Nur nach einer Häutung wächst der Krebs (schematisch).
+FIG 2.3 0 :: Offener Kreislauf der Heuschrecke: Das Herz am Rücken pumpt nach vorne, danach strömt das Blut frei zurück.
+FIG 2.4 1 :: Bauplan der Chordatiere: Chorda (gelb), darüber das Nervenrohr, darunter Kiemenspalten und Darm. :: Stab: ? => Chorda
