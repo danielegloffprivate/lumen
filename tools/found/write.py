@@ -9,6 +9,7 @@ first: englisch--zweitsprache-05.txt (also for show). LaTeX as it is, no doubled
     # Title | emoji                      SRC Serlo – Mitternachtsformel | https://…   (one line per source, before the first block)
     SUM one sentence                     LIC CC BY-SA 4.0
     == Title of a block                  FROM 1 2        (numbers of its sources; for a book: FROM 1 @ Seite 64–65, Geografie – Rotation)
+    BEYOND what the sources of this block do not say, in a few words; the app shows it below the lesson
     HOOK line that makes curious         GOAL one goal
     T paragraph of the theory            K key point
     E concept :: example                 D term :: definition
@@ -109,6 +110,7 @@ def read(path):
                  'story': {'title': s, 'setting': '', 'ending': '', 'scenes': []}, 'terms': [], 'facts': [], 'quiz': [], 'cloze': [], 'sequences': [], 'exam': [],
                  'math': {'formulas': [], 'workedExamples': [], 'templates': [], 'hard': []}}
             blocks.append(b); scene = item = worked = None
+        elif tag == 'BEYOND': b['beyond'] = s
         elif tag == 'FROM':
             refs, _, place = s.partition('@')
             for n in refs.split():

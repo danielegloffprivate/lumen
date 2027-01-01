@@ -229,6 +229,7 @@ export function normalizeBlock(raw, extra = {}, { sourceCount = 1 } = {}) {
     keyPoints: arr(r.keyPoints).map((x) => s(x)).filter(Boolean),
     examples: arr(r.examples).map((e) => ({ concept: s(e?.concept), example: s(e?.example) })).filter((e) => e.example),
     sources: normSourceRefs(r.sources, sourceCount, r.sourceLocation),
+    ...(s(r.beyond) && { beyond: s(r.beyond) }), // what its sources do not say
     lernziele: [...new Set(arr(r.lernziele).map((x) => s(x)).filter(Boolean))],
     story: { title: s(story.title, s(r.title)), setting: s(story.setting), scenes, ending: s(story.ending) },
     terms: arr(r.terms).map((t) => ({ term: s(t?.term), definition: s(t?.definition) })).filter((t) => t.term && t.definition),

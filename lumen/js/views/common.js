@@ -78,7 +78,8 @@ export function sourceLine(lb) {
 export function lessonFoot(lb, stage) {
   const from = sourceLine(lb);
   return h('div', { class: 'lesson-foot' }, from,
-    from && h('p', { class: 'small muted source-line' }, 'Lesson, tasks and answers: written by Claude from this source and checked against it'), h('button', { class: 'btn ghost small', onclick: async () => {
+    from && h('p', { class: 'small muted source-line' }, 'Lesson, tasks and answers: written by Claude from this source and checked against it'),
+    from && lb.beyond && h('p', { class: 'small muted source-line' }, 'Not in this source, only from Claude’s own knowledge: ', h('span', { lang: 'de' }, lb.beyond)), h('button', { class: 'btn ghost small', onclick: async () => {
     try {
       const undo = await flagPlace(lb, stage.innerText);
       toast('Noted. You find all notes in Settings, under Learning.', '', { label: 'Undo', onclick: undo });
