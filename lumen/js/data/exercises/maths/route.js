@@ -1092,12 +1092,6 @@ const perpTap = perp('perpTap', {
   goal: 'Tippe auf die Spitze eines Pfeils, der senkrecht auf $\\vec a$ steht. Er beginnt im Ursprung, die Länge ist egal.',
   end: 'Komponenten tauschen und ein Vorzeichen drehen: Dann ist das Skalarprodukt null und der Winkel ein rechter.',
 });
-const onb = perp('onb', {
-  n: 'b_1',
-  len: true,
-  goal: 'Ergänze $\\vec b_1$ zu einer Orthogonalbasis mit gleich langen Vektoren: Tippe auf die Spitze von $\\vec b_2$. Er beginnt im Ursprung.',
-  end: 'Senkrecht und gleich lang. Durch die Länge geteilt wird daraus eine Orthonormalbasis.',
-});
 const normalTap = named('normalTap', () => {
   const l = pts2(2, 3);
   if (!l) return null;

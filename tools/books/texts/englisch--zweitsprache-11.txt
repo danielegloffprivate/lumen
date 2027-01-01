@@ -17,10 +17,21 @@ SRC Wikibooks – Englisch: Grammatik/ some & any | https://de.wikibooks.org/wik
 SRC Wikibooks – Englisch: Grammatik/ Substantiv Plural | https://de.wikibooks.org/wiki/Englisch:_Grammatik/_Substantiv_Plural
 SRC Wikipedia – Gerundium | https://de.wikipedia.org/wiki/Gerundium
 SRC Wikibooks – Englisch: Grammatik/ Eigenschaftswörter | https://de.wikibooks.org/wiki/Englisch:_Grammatik/_Eigenschaftswörter
+SRC Wikipedia – Inversion (Sprache) | https://de.wikipedia.org/wiki/Inversion_(Sprache)
+SRC Wikipedia – Simple Present | https://de.wikipedia.org/wiki/Simple_Present
+SRC Wikibooks – Englisch: Grammatik/ Pronomina | https://de.wikibooks.org/wiki/Englisch:_Grammatik/_Pronomina
+SRC Wikibooks – Englisch: Grammatik/ Konjugationstabelle | https://de.wikibooks.org/wiki/Englisch:_Grammatik/_Konjugationstabelle
+SRC Wikipedia – Präposition | https://de.wikipedia.org/wiki/Präposition
+SRC Wikipedia – Reziprokpronomen | https://de.wikipedia.org/wiki/Reziprokpronomen
+SRC Wikipedia – Kausativ | https://de.wikipedia.org/wiki/Kausativ
+SRC Wikipedia – Irrealis | https://de.wikipedia.org/wiki/Irrealis
+SRC Wikipedia – Partizip | https://de.wikipedia.org/wiki/Partizip
+SRC Wikibooks – Englisch: Unregelmässige Verben | https://de.wikibooks.org/wiki/Englisch:_Unregelm%C3%A4%C3%9Fige_Verben
 LIC CC BY-SA 4.0
 
 == Satzbau: Wer tut was?
 FROM 1
+BEYOND die Stellung von always und often nach einer Form von be
 HOOK Im Deutschen darf «Gestern traf ich Tom» das Verb nach vorne ziehen. Im Englischen geht das schief.
 GOAL Du kannst englische Aussagesätze mit richtiger Wortstellung bauen.
 FIG 1.0 intro :: Erst die kleinen Wörter und die feste Reihenfolge machen aus Inhaltswörtern einen Satz.
@@ -106,7 +117,8 @@ X Welcher Satz ist richtig?
 ! Ohne to kommt die Person vor der Sache.
 
 == Fragen und Verneinung
-FROM 1 2
+FROM 1 2 18
+BEYOND positiv und negativ bei question tags, die Kurzantworten
 HOOK Ein kleines Wort macht fast alle Fragen und Verneinungen möglich: do.
 GOAL Du kannst Fragen, Verneinungen und question tags richtig bilden.
 T **do, does, did.** Hat der Satz kein Hilfsverb, hilft **do**: «Do you like tea?» «He **does** not like tea.» «**Did** they win?» Das Vollverb steht dann in der **Grundform**, denn do trägt schon das -s oder die Vergangenheit.
@@ -191,7 +203,8 @@ X Welche Frage fragt nach dem Subjekt?
 ! In «Who invited you?» ist Who die Person, die handelt.
 
 == Present simple und present progressive
-FROM 1 2 3
+FROM 1 2 3 19
+BEYOND die Zustandsverben ohne -ing, die Schreibregeln für -ing und -ies
 HOOK «I work» und «I'm working» heissen auf Deutsch beide «ich arbeite». Im Englischen ist das nicht dasselbe.
 GOAL Du kannst zwischen present simple und present progressive wählen und beide richtig bilden.
 T **Present simple.** Für Gewohnheiten, Tatsachen und Dauerzustände: «I play football every Saturday.» «Water boils at 100 degrees.» Bei he, she, it kommt ein **-s**: he works, she goes, it flies.
@@ -270,6 +283,7 @@ X Welcher Satz ist richtig?
 
 == Past simple und past progressive
 FROM 6 1
+BEYOND die Verdoppelung des Konsonanten wie in stopped
 HOOK Gestern, 2019, vor zwei Minuten: Ist der Zeitpunkt vorbei, brauchst du das past simple.
 GOAL Du kannst über Vergangenes erzählen und past simple und past progressive unterscheiden.
 T **Past simple.** Für Abgeschlossenes zu einem **vergangenen Zeitpunkt**: «I saw her yesterday.» Signalwörter: yesterday, last week, in 2019, two days ago, when I was ten.
@@ -344,9 +358,11 @@ X «Was hast du gemacht, als ich dich anrief?» (Was war gerade im Gang?)
 + What were you doing when I called you?
 - What have you done when I called you?
 ! Die Handlung war gerade im Gang: were you doing. «What did you do» fragt nach der Reaktion danach.
+FIG {"scene": "intro", "cap": "I was sleeping when the phone rang. Das Schlafen war im Gang (blau), das Klingeln kam kurz dazu (gelb).", "alt": "Zeitachse: Ein langer blauer Balken «I was sleeping» im past progressive. Ein gelber Pfeil trifft ihn an einer Stelle: «the phone rang» im past simple.", "view": [0, 10, 0.5, 5.3], "items": [{"k": "arrow", "from": [0.3, 1.4], "to": [9.8, 1.4], "c": "m", "w": 2}, {"k": "text", "at": [9.75, 1.25], "s": "Zeit", "pos": "sw", "c": "m", "size": 12}, {"k": "rect", "at": [0.9, 1.95], "wh": [7.6, 0.85], "c": "b", "lw": 1.5}, {"k": "text", "at": [3.2, 2.37], "s": "I was sleeping", "pos": "c"}, {"k": "arrow", "from": [6.3, 4.0], "to": [6.3, 2.95], "c": "a", "w": 3.5}, {"k": "line", "pts": [[6.3, 2.95], [6.3, 1.4]], "c": "a", "w": 2}, {"k": "dot", "at": [6.3, 1.4], "c": "a", "r": 6}, {"k": "text", "at": [6.5, 4.1], "s": ["past simple: kurzes Ereignis", "the phone rang"], "pos": "n"}, {"k": "text", "at": [0.9, 2.95], "s": ["past progressive:", "war im Gang"], "pos": "ne"}]}
 
 == Present perfect
 FROM 1 4 5
+BEYOND yet, so far und recently als Signalwörter
 HOOK «I've lost my key»: Wann, ist egal. Wichtig ist, dass du jetzt vor der Tür stehst.
 GOAL Du kannst das present perfect bilden, vom past simple unterscheiden und since und for richtig brauchen.
 T **Bildung.** have / has + **past participle** (3. Form): «I have finished.» «She has gone.» Kurz: I've, she's.
@@ -430,9 +446,11 @@ X Your eyes are red. …?
 + Have you been crying
 - Have you be crying
 ! Die Handlung dauerte an und hat sichtbare Folgen jetzt: have been + -ing.
+FIG {"scene": "intro", "cap": "Since nennt den Punkt, an dem etwas begann. For nennt die Länge bis jetzt. Deutsch heisst beides «seit», das Verb steht im present perfect.", "alt": "Zwei Zeitachsen bis jetzt. Oben ein gelber Punkt am Anfang: since 2020, Startpunkt. Unten ein gelber Balken über die ganze Dauer: for three years, Zeitspanne.", "view": [0, 10, 0, 5.5], "items": [{"k": "line", "pts": [[0.3, 4.3], [8.9, 4.3]], "c": "m", "w": 2}, {"k": "line", "pts": [[8.9, 4.0], [8.9, 4.6]], "c": "t", "w": 3}, {"k": "text", "at": [8.9, 3.95], "s": "jetzt", "pos": "s"}, {"k": "line", "pts": [[0.3, 1.2], [8.9, 1.2]], "c": "m", "w": 2}, {"k": "line", "pts": [[8.9, 0.9], [8.9, 1.5]], "c": "t", "w": 3}, {"k": "text", "at": [8.9, 0.85], "s": "jetzt", "pos": "s"}, {"k": "arrow", "from": [2.3, 4.3], "to": [8.75, 4.3], "c": "b", "w": 3}, {"k": "dot", "at": [2.3, 4.3], "c": "a", "r": 9}, {"k": "text", "at": [2.3, 4.65], "s": "since 2020", "pos": "n", "size": 15}, {"k": "text", "at": [2.3, 3.95], "s": "Startpunkt", "pos": "s", "c": "m"}, {"k": "rect", "at": [2.3, 0.95], "wh": [6.6, 0.5], "c": "a", "solid": true, "lw": 1}, {"k": "text", "at": [5.6, 1.55], "s": "for three years", "pos": "n", "size": 15}, {"k": "text", "at": [5.6, 0.85], "s": "Zeitspanne", "pos": "s", "c": "m"}]}
 
 == Past perfect: die Vorvergangenheit
 FROM 1
+BEYOND used to, die Signalwörter und wann das past simple genügt
 HOOK Der Zug war schon weg, als wir kamen. Zwei Ereignisse, eine Reihenfolge, ein kleines had.
 GOAL Du kannst zeigen, welches von zwei vergangenen Ereignissen früher war.
 T **Bildung.** had + 3. Form, für alle Personen gleich: I had seen, she had seen. Kurz: I'd seen. Verneint: hadn't seen.
@@ -497,6 +515,7 @@ X «I used to play the piano» bedeutet:
 
 == Über die Zukunft sprechen
 FROM 1 7
+BEYOND present simple statt will nach when, until und as soon as
 HOOK Das Deutsche sagt «Ich gehe morgen». Das Englische will wissen: Ist es geplant, abgemacht oder gerade erst beschlossen?
 GOAL Du kannst will, going to, present progressive und present simple für die Zukunft unterscheiden.
 T **will** + Grundform: **Spontaner Entschluss**, Versprechen, Vermutung. «The phone's ringing. I**'ll** get it.» «I think it **will** rain.» Verneint: won't.
@@ -570,9 +589,11 @@ X By next June I … school.
 - am finishing already
 + will have finished
 ! Bis dann abgeschlossen: will have + 3. Form.
+FIG {"scene": "intro", "cap": "Welche Form du nimmst, hängt davon ab, wie sicher und wie geplant etwas ist. Vermutung: will. Sichtbares Anzeichen: going to.", "alt": "Tabelle mit sechs Zeilen: will für spontane Entschlüsse, going to für Absichten, present progressive für Abgemachtes, present simple für Fahrpläne, will have und dritte Form für bis dann fertig, will be und -ing für mittendrin.", "view": [0, 10.05, 0.1, 8.65], "items": [{"k": "rect", "at": [0.05, 7.3], "wh": [9.95, 1.25], "c": "a", "lw": 1.5}, {"k": "text", "at": [0.3, 8.15], "s": "will", "pos": "e"}, {"k": "text", "at": [0.3, 7.68], "s": "spontan, Vermutung", "pos": "e", "size": 12, "c": "m"}, {"k": "text", "at": [9.75, 7.92], "s": "I’ll close the window.", "pos": "w"}, {"k": "rect", "at": [0.05, 5.88], "wh": [9.95, 1.25], "c": "b", "lw": 1.5}, {"k": "text", "at": [0.3, 6.73], "s": "be going to", "pos": "e"}, {"k": "text", "at": [0.3, 6.26], "s": "Absicht, Anzeichen", "pos": "e", "size": 12, "c": "m"}, {"k": "text", "at": [9.75, 6.5], "s": "I’m going to study law.", "pos": "w"}, {"k": "rect", "at": [0.05, 4.46], "wh": [9.95, 1.25], "c": "c", "lw": 1.5}, {"k": "text", "at": [0.3, 5.31], "s": "present progressive", "pos": "e"}, {"k": "text", "at": [0.3, 4.84], "s": "fest abgemacht", "pos": "e", "size": 12, "c": "m"}, {"k": "text", "at": [9.75, 5.08], "s": "I’m meeting Lisa at six.", "pos": "w"}, {"k": "rect", "at": [0.05, 3.04], "wh": [9.95, 1.25], "c": "t", "lw": 1.5}, {"k": "text", "at": [0.3, 3.89], "s": "present simple", "pos": "e"}, {"k": "text", "at": [0.3, 3.42], "s": "Fahrplan", "pos": "e", "size": 12, "c": "m"}, {"k": "text", "at": [9.75, 3.66], "s": "The train leaves at 7.15.", "pos": "w"}, {"k": "rect", "at": [0.05, 1.62], "wh": [9.95, 1.25], "c": "m", "lw": 1.5}, {"k": "text", "at": [0.3, 2.47], "s": "will have + 3. Form", "pos": "e"}, {"k": "text", "at": [0.3, 2.0], "s": "bis dann fertig", "pos": "e", "size": 12, "c": "m"}, {"k": "text", "at": [9.75, 2.24], "s": "I will have finished.", "pos": "w"}, {"k": "rect", "at": [0.05, 0.2], "wh": [9.95, 1.25], "c": "m", "lw": 1.5}, {"k": "text", "at": [0.3, 1.05], "s": "will be + -ing", "pos": "e"}, {"k": "text", "at": [0.3, 0.58], "s": "dann mittendrin", "pos": "e", "size": 12, "c": "m"}, {"k": "text", "at": [9.75, 0.82], "s": "I will be flying to Oslo.", "pos": "w"}]}
 
 == Bedingungssätze mit if
 FROM 8 1
+BEYOND Typ 0, das Komma, unless, kein will im if-Satz
 HOOK Wenn ich reich wäre … Ein kleines if, vier Arten von Wirklichkeit.
 GOAL Du kannst die if-Sätze Typ 0 bis 3 bilden und unterscheiden.
 T **Typ 0, immer so:** if + present simple, present simple. «If you heat ice, it **melts**.»
@@ -649,9 +670,11 @@ X «If I had learnt to swim as a child, I would feel safer now.» Worum geht es?
 - eine allgemeine Regel
 + frühere Bedingung, heutige Folge
 ! Ein gemischter Satz: had learnt (früher), would feel (jetzt).
+FIG {"scene": "intro", "cap": "Die vier Typen mit if. Im if-Teil steht normalerweise weder will noch would.", "alt": "Tabelle: Typ 0 present simple und present simple. Typ 1 present simple und will. Typ 2 past simple und would. Typ 3 past perfect und would have mit dritter Form.", "view": [0, 10.1, 0.05, 10.7], "items": [{"k": "text", "at": [2.4, 10.35], "s": "if-Teil", "pos": "c"}, {"k": "text", "at": [7.55, 10.35], "s": "Hauptsatz", "pos": "c"}, {"k": "text", "at": [0.2, 9.67], "s": "Typ 0: immer so", "pos": "e", "c": "m", "size": 12}, {"k": "rect", "at": [0.2, 7.75], "wh": [4.5, 1.6], "c": "t", "lw": 1.5}, {"k": "text", "at": [2.45, 8.838], "s": "present simple", "pos": "c"}, {"k": "text", "at": [2.45, 8.214], "s": "If you heat ice,", "pos": "c", "size": 12}, {"k": "rect", "at": [5.3, 7.75], "wh": [4.6, 1.6], "c": "t", "lw": 1.5}, {"k": "text", "at": [7.6, 8.838], "s": "present simple", "pos": "c"}, {"k": "text", "at": [7.6, 8.214], "s": "it melts.", "pos": "c", "size": 12}, {"k": "text", "at": [0.2, 7.15], "s": "Typ 1: gut möglich", "pos": "e", "c": "m", "size": 12}, {"k": "rect", "at": [0.2, 5.23], "wh": [4.5, 1.6], "c": "b", "lw": 1.5}, {"k": "text", "at": [2.45, 6.318], "s": "present simple", "pos": "c"}, {"k": "text", "at": [2.45, 5.694], "s": "If it rains,", "pos": "c", "size": 12}, {"k": "rect", "at": [5.3, 5.23], "wh": [4.6, 1.6], "c": "b", "lw": 1.5}, {"k": "text", "at": [7.6, 6.318], "s": "will + Grundform", "pos": "c"}, {"k": "text", "at": [7.6, 5.694], "s": "we will stay at home.", "pos": "c", "size": 12}, {"k": "text", "at": [0.2, 4.63], "s": "Typ 2: unwahrscheinlich oder nur gedacht", "pos": "e", "c": "m", "size": 12}, {"k": "rect", "at": [0.2, 2.71], "wh": [4.5, 1.6], "c": "a", "lw": 1.5}, {"k": "text", "at": [2.45, 3.798], "s": "past simple", "pos": "c"}, {"k": "text", "at": [2.45, 3.174], "s": "If I had a car,", "pos": "c", "size": 12}, {"k": "rect", "at": [5.3, 2.71], "wh": [4.6, 1.6], "c": "a", "lw": 1.5}, {"k": "text", "at": [7.6, 3.798], "s": "would + Grundform", "pos": "c"}, {"k": "text", "at": [7.6, 3.174], "s": "I would drive.", "pos": "c", "size": 12}, {"k": "text", "at": [0.2, 2.11], "s": "Typ 3: vorbei, nicht mehr zu ändern", "pos": "e", "c": "m", "size": 12}, {"k": "rect", "at": [0.2, 0.19], "wh": [4.5, 1.6], "c": "c", "lw": 1.5}, {"k": "text", "at": [2.45, 1.278], "s": "past perfect", "pos": "c"}, {"k": "text", "at": [2.45, 0.654], "s": "If I had studied more,", "pos": "c", "size": 12}, {"k": "rect", "at": [5.3, 0.19], "wh": [4.6, 1.6], "c": "c", "lw": 1.5}, {"k": "text", "at": [7.6, 1.278], "s": "would have + 3. Form", "pos": "c"}, {"k": "text", "at": [7.6, 0.654], "s": "I would have passed.", "pos": "c", "size": 12}]}
 
 == Das Passiv
 FROM 9 1
+BEYOND wann man das Passiv braucht (Täter unbekannt oder unwichtig)
 HOOK My bike was stolen. Wer es war, weiss niemand. Genau dafür gibt es das Passiv.
 GOAL Du kannst Sätze in allen wichtigen Zeiten ins Passiv setzen.
 T **Bildung.** Eine Form von **be** + **3. Form**: «The letter **is written**.» Die Zeit steckt nur in be: is / was / has been / will be / can be written.
@@ -728,9 +751,11 @@ X «He is said to be very rich» bedeutet:
 - Er sagte, dass er reich wird.
 + Man sagt, er sei sehr reich.
 ! Andere sagen das über ihn: Er soll reich sein.
+FIG {"scene": "intro", "cap": "The letter is written, was written, has been written: Die Zeit steckt nur in be (gelb). Die 3. Form bleibt immer gleich (blau).", "alt": "Tabelle: The letter, dann eine Form von be: is, is being, was, has been, will be, can be. Rechts steht für alle Zeilen dieselbe dritte Form written.", "view": [0, 10.05, 0.05, 6.8], "items": [{"k": "rect", "at": [3.95, 0.15], "wh": [1.25, 5.9], "c": "m", "lw": 1.5}, {"k": "text", "at": [4.575, 3.1], "s": ["The", "letter"], "pos": "c", "size": 12}, {"k": "rect", "at": [7.75, 0.15], "wh": [2.15, 5.9], "c": "b", "lw": 1.5}, {"k": "text", "at": [8.83, 3.1], "s": "written.", "pos": "c", "size": 15}, {"k": "text", "at": [6.45, 6.45], "s": "be", "pos": "c"}, {"k": "text", "at": [8.83, 6.45], "s": "3. Form", "pos": "c"}, {"k": "text", "at": [0.15, 6.45], "s": "Zeit", "pos": "e", "c": "m"}, {"k": "text", "at": [0.15, 5.6], "s": "present simple", "pos": "e", "c": "m", "size": 12}, {"k": "rect", "at": [5.4, 5.15], "wh": [2.15, 0.9], "c": "a", "lw": 1.5}, {"k": "text", "at": [6.475, 5.6], "s": "is", "pos": "c"}, {"k": "text", "at": [0.15, 4.6], "s": "present progressive", "pos": "e", "c": "m", "size": 12}, {"k": "rect", "at": [5.4, 4.15], "wh": [2.15, 0.9], "c": "a", "lw": 1.5}, {"k": "text", "at": [6.475, 4.6], "s": "is being", "pos": "c"}, {"k": "text", "at": [0.15, 3.6], "s": "past simple", "pos": "e", "c": "m", "size": 12}, {"k": "rect", "at": [5.4, 3.15], "wh": [2.15, 0.9], "c": "a", "lw": 1.5}, {"k": "text", "at": [6.475, 3.6], "s": "was", "pos": "c"}, {"k": "text", "at": [0.15, 2.6], "s": "present perfect", "pos": "e", "c": "m", "size": 12}, {"k": "rect", "at": [5.4, 2.15], "wh": [2.15, 0.9], "c": "a", "lw": 1.5}, {"k": "text", "at": [6.475, 2.6], "s": "has been", "pos": "c"}, {"k": "text", "at": [0.15, 1.6], "s": "will future", "pos": "e", "c": "m", "size": 12}, {"k": "rect", "at": [5.4, 1.15], "wh": [2.15, 0.9], "c": "a", "lw": 1.5}, {"k": "text", "at": [6.475, 1.6], "s": "will be", "pos": "c"}, {"k": "text", "at": [0.15, 0.6], "s": "Modalverb", "pos": "e", "c": "m", "size": 12}, {"k": "rect", "at": [5.4, 0.15], "wh": [2.15, 0.9], "c": "a", "lw": 1.5}, {"k": "text", "at": [6.475, 0.6], "s": "can be", "pos": "c"}]}
 
 == Indirekte Rede
-FROM 10 1
+FROM 10 18
+BEYOND welche Zeit zu welcher wird, die Zeitangaben, Fragen mit if, Befehle mit to
 HOOK «I am tired», sagt Tom. Am nächsten Tag erzählst du es weiter. Was ändert sich?
 GOAL Du kannst wiedergeben, was jemand gesagt, gefragt oder befohlen hat.
 T **Zeit zurück.** Steht das Einleitungsverb in der Vergangenheit (he said, she told me), rückt die Zeit **einen Schritt zurück**: am → was, have → had, did → had done, will → would, can → could, may → might, must → had to. Das Deutsche braucht den Konjunktiv, das Englische ändert die **Zeit**.
@@ -808,7 +833,8 @@ X «Mum says she is tired.» Warum steht hier is und nicht was?
 ! Ohne Einleitung in der Vergangenheit verschiebt sich die Zeit nicht.
 
 == Relativsätze
-FROM 11
+FROM 11 20
+BEYOND where, which für einen ganzen Satz, die Präposition am Schluss
 HOOK The man who … the book which … the friend whose … Ein Wort verbindet zwei Sätze.
 GOAL Du kannst who, which, that, whose und where richtig brauchen und Kommas setzen.
 T **Wahl.** **Who** für Personen, **which** für Dinge und Tiere, **that** für beides, **whose** (dessen, deren) für Besitz, **where** für Orte.
@@ -886,6 +912,7 @@ X This is the village … my grandparents got married.
 
 == Nomen, Plural und Artikel
 FROM 12 13 15 1
+BEYOND Berufe mit a, wann kein Artikel steht, the bei Ländern, unzählbare Nomen
 HOOK Die Natur, das Leben, der Kilimandscharo: Im Deutschen mit Artikel, im Englischen ohne.
 GOAL Du kannst Plurale bilden und a, an, the oder gar keinen Artikel wählen.
 T **Plural.** Meist **-s**. Nach s, sh, ch, x: **-es** (buses, boxes). Konsonant + y: **-ies** (families). Oft f → **-ves** (wives, wolves). Ganz eigen: man/men, woman/women, child/children, foot/feet, tooth/teeth, mouse/mice; sheep und fish bleiben meist gleich.
@@ -969,7 +996,8 @@ X After school she goes to … bed early.
 ! Go to bed: feste Wendung ohne Artikel.
 
 == Mengen: some, any, much, many
-FROM 14 1
+FROM 14
+BEYOND much und many, little und few, somebody und anybody
 HOOK How much oder how many? Ein Blick auf das Nomen verrät es.
 GOAL Du kannst Mengenwörter richtig wählen.
 T **some** in positiven Sätzen, **any** in Verneinungen und den meisten Fragen: «I've got **some** milk.» «I haven't got **any** milk.» «Have you got **any** milk?»
@@ -1035,6 +1063,7 @@ X I've got … good friends in Geneva, so I often go there.
 
 == Modalverben
 FROM 1
+BEYOND might, could und can’t bei Vermutungen
 HOOK «You must not» heisst nicht «du musst nicht». Dieser Fehler kann peinlich werden.
 GOAL Du kannst Fähigkeit, Erlaubnis, Pflicht, Rat und Vermutung ausdrücken.
 T **Form.** can, could, may, might, must, should, will, would: **kein -s**, **kein do**, danach **Grundform ohne to**: «She can swim.» «Can she swim?» «She cannot swim.»
@@ -1112,9 +1141,11 @@ X The film was terrible. We … stayed at home.
 + should have
 - must have
 ! Bedauern im Rückblick: should have + 3. Form.
+FIG {"scene": "intro", "cap": "Oben: must not und «muss nicht» klingen ähnlich, heissen aber nicht dasselbe. Unten: Mit Modalverben sagst du auch, wie sicher du etwas vermutest.", "alt": "Zwei Kästen: must not heisst darf nicht, don’t have to heisst muss nicht. Darunter eine Skala von can’t (unmöglich) über might (vielleicht) bis must (sicher).", "view": [0, 10, 0.05, 7.1], "items": [{"k": "rect", "at": [0.1, 4.0], "wh": [4.75, 2.9], "c": "c", "lw": 1.5}, {"k": "text", "at": [2.475, 6.4], "s": "must not", "pos": "c", "size": 15}, {"k": "text", "at": [2.475, 5.7], "s": "darf nicht (Verbot)", "pos": "c", "size": 12, "c": "m"}, {"k": "text", "at": [2.475, 4.75], "s": ["You must not", "use your phone."], "pos": "c"}, {"k": "rect", "at": [5.15, 4.0], "wh": [4.75, 2.9], "c": "b", "lw": 1.5}, {"k": "text", "at": [7.525, 6.4], "s": "don’t have to", "pos": "c", "size": 15}, {"k": "text", "at": [7.525, 5.7], "s": "muss nicht (freiwillig)", "pos": "c", "size": 12, "c": "m"}, {"k": "text", "at": [7.525, 4.75], "s": ["You don’t have to", "pay on Sundays."], "pos": "c"}, {"k": "arrow", "from": [0.6, 1.6], "to": [9.6, 1.6], "c": "m", "w": 2}, {"k": "dot", "at": [1.5, 1.6], "c": "c", "r": 7}, {"k": "text", "at": [1.5, 1.9], "s": "can’t", "pos": "n", "size": 15}, {"k": "text", "at": [1.5, 1.3], "s": "unmöglich", "pos": "s", "size": 12}, {"k": "dot", "at": [5, 1.6], "c": "m", "r": 7}, {"k": "text", "at": [5, 1.9], "s": "might", "pos": "n", "size": 15}, {"k": "text", "at": [5, 1.3], "s": "vielleicht", "pos": "s", "size": 12}, {"k": "dot", "at": [8.3, 1.6], "c": "b", "r": 7}, {"k": "text", "at": [8.3, 1.9], "s": "must", "pos": "n", "size": 15}, {"k": "text", "at": [8.3, 1.3], "s": "sicher", "pos": "s", "size": 12}, {"k": "text", "at": [5, 3.15], "s": "Vermutung: They … be at home.", "pos": "c"}, {"k": "text", "at": [5, 0.35], "s": "immer sicherer, dass sie zu Hause sind", "pos": "c", "c": "m", "size": 12}]}
 
 == Gerund oder Infinitiv?
 FROM 16 1
+BEYOND die Verben mit to, want + Person + to, remember und look forward to
 HOOK I enjoy reading, but I want to sleep. Das erste Verb bestimmt, wie das zweite aussieht.
 GOAL Du weisst, nach welchen Verben -ing und nach welchen to + Grundform steht.
 T **Gerund (-ing).** Das Verb wird zum Nomen. Es steht als **Subjekt** («Smoking is unhealthy»), **nach Präpositionen** («good **at** drawing», «without saying goodbye») und nach bestimmten Verben.
@@ -1191,7 +1222,8 @@ X She refused … the question.
 ! Refuse + to + Grundform.
 
 == Adjektiv, Adverb und Vergleich
-FROM 17 1
+FROM 17
+BEYOND die Adverbien (-ly, well, hard), das Adjektiv nach look und feel, je … desto
 HOOK He drives good? Nein: He drives well. Wie jemand etwas tut, sagt ein Adverb.
 GOAL Du kannst Adjektive und Adverbien unterscheiden und richtig steigern.
 T **Adjektiv** beschreibt ein **Nomen**: a careful driver. **Adverb** beschreibt ein **Verb**, ein Adjektiv oder einen ganzen Satz: She drives **carefully**. Bildung: meist **-ly** (quick → quickly, happy → happily).
@@ -1273,7 +1305,8 @@ X Welcher Satz ist richtig?
 ! Nach look (aussehen) steht das Adjektiv.
 
 == Unregelmässige Verben 1: gleiche Formen
-FROM 6
+FROM 27 6 1
+BEYOND die Einteilung in Gruppen
 HOOK Rund hundert Verben brauchst du wirklich. In Gruppen gelernt, helfen sie einander.
 GOAL Du kennst die Formen der Verben, bei denen zwei oder drei Formen gleich sind.
 FIG 1.1 intro :: Bei regelmässigen Verben sind 2. und 3. Form gleich, viele unregelmässige haben zwei verschiedene.
@@ -1350,7 +1383,8 @@ X «He fell» und «he felt»: Was stimmt?
 ! Fall, fell, fallen: fallen. Feel, felt, felt: fühlen.
 
 == Unregelmässige Verben 2: drei verschiedene Formen
-FROM 6
+FROM 27 6 1
+BEYOND die Einteilung in Gruppen, been und gone
 HOOK I have went? Autsch. Die 3. Form zeigt sofort, wie sicher dein Englisch ist.
 GOAL Du kennst die Formen der Verben mit eigener 3. Form.
 T **i – a – u:** begin, began, **begun**; drink, drank, **drunk**; sing, sang, **sung**; swim, swam, **swum**; ring, rang, **rung**.
@@ -1429,7 +1463,8 @@ X Welche Reihe ist richtig?
 ! «She wore a red dress.» «She has worn it before.»
 
 == Präpositionen für Zeit und Ort
-FROM 1
+FROM 22
+BEYOND die Regeln zu at, on, in, by, until, into und to
 HOOK «Ich mache es bis Freitag» und «Ich warte bis Freitag»: zweimal bis, im Englischen zwei verschiedene Wörter.
 GOAL Du kannst at, in, on, by, until, to und into richtig wählen.
 T **Zeit.** **at** für Uhrzeiten: at six o'clock, at noon, auch at night und at Christmas. **on** für Tage und Daten: on Monday, on 3 May, on Monday morning. **in** für längere Zeiträume: in May, in 2020, in summer, in the morning.
@@ -1508,9 +1543,11 @@ X «Let's meet … the bus stop … Monday morning.»
 + at / on
 - in / in
 ! Die Haltestelle ist ein Punkt (at), Monday morning ein Tag (on).
+FIG {"scene": "intro", "cap": "Der Trichter für die Zeit: oben das Grosse mit in, dann der Tag mit on, unten der Punkt mit at. Ausnahme: at night, aber in the morning.", "alt": "Trichter mit drei Stufen. Oben breit: in für Zeiträume wie in 2020, in summer, in May. Mitte: on für Tage und Daten wie on Monday, on 3 May. Unten schmal: at für Uhrzeiten wie at six o’clock.", "view": [0, 10, 0.1, 6.4], "items": [{"k": "poly", "pts": [[0.2, 6.3], [9.8, 6.3], [8.8, 4.35], [1.2, 4.35]], "c": "b"}, {"k": "text", "at": [5, 5.85], "s": "in", "pos": "c", "size": 17}, {"k": "text", "at": [5, 5.32], "s": "Zeitraum", "pos": "c", "c": "m", "size": 12}, {"k": "text", "at": [5, 4.8], "s": "in 2020, in summer, in May", "pos": "c"}, {"k": "poly", "pts": [[1.2, 4.25], [8.8, 4.25], [7.8, 2.3], [2.2, 2.3]], "c": "a"}, {"k": "text", "at": [5, 3.8], "s": "on", "pos": "c", "size": 17}, {"k": "text", "at": [5, 3.27], "s": "Tag, Datum", "pos": "c", "c": "m", "size": 12}, {"k": "text", "at": [5, 2.75], "s": "on Monday, on 3 May", "pos": "c"}, {"k": "poly", "pts": [[2.2, 2.2], [7.8, 2.2], [6.8, 0.25], [3.2, 0.25]], "c": "c"}, {"k": "text", "at": [5, 1.75], "s": "at", "pos": "c", "size": 17}, {"k": "text", "at": [5, 1.22], "s": "Uhrzeit", "pos": "c", "c": "m", "size": 12}, {"k": "text", "at": [5, 0.7], "s": "at six o’clock", "pos": "c"}]}
 
 == Myself, each other und have something done
-FROM 1
+FROM 20 1 23 24
+BEYOND by myself, Verben ohne sich, each other, have something done
 HOOK «They looked at themselves» und «They looked at each other»: Einmal braucht es Spiegel, einmal nicht.
 GOAL Du kannst Reflexivpronomen, each other und have something done richtig verwenden.
 T **Formen.** myself, yourself, himself, herself, itself; Mehrzahl: ourselves, yourselves, themselves. Man braucht sie, wenn Subjekt und Objekt **dieselbe Person** sind: «He hurt **himself**.»
@@ -1591,7 +1628,8 @@ X Welcher Satz ist richtig?
 ! Remember steht ohne Pronomen und ohne Präposition.
 
 == Wünsche, so und such, each, both, neither
-FROM 1
+FROM 25
+BEYOND wish und if only, so und such, each und every, both, either und neither
 HOOK I wish I had more time. Warum steht da had, wenn es um heute geht?
 GOAL Du kannst Wünsche ausdrücken und so, such, each, every, all, both, either und neither richtig einsetzen.
 T **wish und if only.** Was heute anders sein soll, steht im **past simple**: «I wish I **had** a garden.» Was früher hätte anders sein sollen, steht im **past perfect**: «If only I **had listened**!» Stört dich jemand, hilft **would**: «I wish you **would stop** singing.»
@@ -1667,7 +1705,8 @@ X Deine Nachbarin übt jede Nacht Trompete. Was sagst du?
 ! Eine störende Gewohnheit soll aufhören: wish + would.
 
 == Partizipialsätze und Inversion
-FROM 1 16
+FROM 18 16 26
+BEYOND die Regeln zu Partizipialsätzen (Grund, Passiv, gleiches Subjekt)
 HOOK «Walking home, a bear attacked me.» Wer ging hier nach Hause? Leider der Bär.
 GOAL Du kannst Sätze mit Partizipien verkürzen und einfache Inversionen verstehen und bilden.
 T **Gleichzeitig oder weil: -ing.** «**Walking** home, I met Sara» (als ich nach Hause ging). «**Feeling** ill, he stayed in bed» (weil er sich krank fühlte).

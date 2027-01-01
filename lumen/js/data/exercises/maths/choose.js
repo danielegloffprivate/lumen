@@ -1168,7 +1168,6 @@ const incline = forms(
   ['m*a=m*g*sina-FR', 'sina FR'],
   ['m*a=m*g*sina-mu*m*g*cosa', 'mu sina'],
 );
-const spring = forms(['F=D*(x-x0)', 'x D x0'], ['E=1/2*D*s^2', 's D'], ['D*s=m*g', 's m']);
 const friction = forms(
   ['F=mu*m*g', 'mu m'],
   ['m*a=F-FR', 'F FR a'],
@@ -1241,7 +1240,6 @@ const snell = forms(
 const interfer = forms(['x=k*lam*l/d', 'd lam l'], ['x=(k+1/2)*lam*l/d', 'k d lam']);
 const decay = forms(['N=N0*e^(-lam*t)', 't lam'], ['N=N0*(1/2)^(t/T)', 't T', '$T$ ist die Halbwertszeit.']);
 const growth = forms(['N=N0*e^(lam*t)', 't lam'], ['N=N0*b^(t/T)', 't T', '$b$ ist der Wachstumsfaktor pro Zeit $T$.']);
-const gas = forms(['p*V=n*R*T', 'T n V'], ['p1*V1=p2*V2', 'V2 p2'], ['p1*V1/T1=p2*V2/T2', 'T2 p2 V2'], ['p*V/T=n*R', 'T V']);
 const linearPhys = forms(['F=E*A*dl/l0', 'dl A l0'], ['R=rho*l/A', 'A l'], ['p1*V1=p2*V2', 'V2 p2']);
 const pendulum = forms(['T=2*pi*sqrt(l/g)', 'l g'], ['T=2*pi*sqrt(Jr/(m*g*d))', 'Jr d']);
 const oscillator = forms(['T=2*pi*sqrt(m/D)', 'm D'], ['om=sqrt(D/m)', 'D m'], ['1/2*D*s^2+1/2*m*v^2=E', 'v s']);
@@ -1254,13 +1252,6 @@ const standing = forms(['L=n*lam/2', 'lam n'], ['f=n*v/(2*L)', 'L v n']);
 const inelastic = forms(['m1*v1+m2*v2=(m1+m2)*u', 'u v1 v2'], ['m1*v1=(m1+m2)*u', 'v1 u m2'], ['m1*v1-m2*v2=(m1+m2)*u', 'u v1 v2']);
 const throwUp = forms(['h=v0^2*sina^2/(2*g)', 'v0 sina g'], ['h=1/2*g*t^2', 't'], ['v=v0*sina-g*t', 't v0']);
 const lift = forms(['W=1/2*D*s^2', 's D'], ['W=m*g*(s-s0)', 's s0 m'], ['W=1/2*D*(x^2-x0^2)', 'x x0 D']);
-const coulombW = forms(
-  ['W=Q*E*s', 's E'],
-  ['1/2*m*v^2=Q*U', 'v U'],
-  ['E=U/d', 'd'],
-  ['W=Q*(U1-U2)', 'U1 U2'],
-  ['F=q*Q/(4*pi*eps0*r^2)', 'r q'],
-);
 const lever = forms(['F1*r1=F2*r2', 'r2 F2 r1'], ['M=r*F*sina', 'r F sina'], ['F1*r1+F2*r2=F*d', 'r1 r2 F1 F2'], ['F1*r1=F2*(l-r1)', 'l']);
 const inertia = forms(
   ['J=1/2*m*r^2', 'r m'],

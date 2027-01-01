@@ -90,6 +90,56 @@
     "kind": "url",
     "name": "Wikibooks – Englisch: Grammatik/ Eigenschaftswörter",
     "url": "https://de.wikibooks.org/wiki/Englisch:_Grammatik/_Eigenschaftswörter"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Inversion (Sprache)",
+    "url": "https://de.wikipedia.org/wiki/Inversion_(Sprache)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Simple Present",
+    "url": "https://de.wikipedia.org/wiki/Simple_Present"
+   },
+   {
+    "kind": "url",
+    "name": "Wikibooks – Englisch: Grammatik/ Pronomina",
+    "url": "https://de.wikibooks.org/wiki/Englisch:_Grammatik/_Pronomina"
+   },
+   {
+    "kind": "url",
+    "name": "Wikibooks – Englisch: Grammatik/ Konjugationstabelle",
+    "url": "https://de.wikibooks.org/wiki/Englisch:_Grammatik/_Konjugationstabelle"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Präposition",
+    "url": "https://de.wikipedia.org/wiki/Präposition"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Reziprokpronomen",
+    "url": "https://de.wikipedia.org/wiki/Reziprokpronomen"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Kausativ",
+    "url": "https://de.wikipedia.org/wiki/Kausativ"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Irrealis",
+    "url": "https://de.wikipedia.org/wiki/Irrealis"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Partizip",
+    "url": "https://de.wikipedia.org/wiki/Partizip"
+   },
+   {
+    "kind": "url",
+    "name": "Wikibooks – Englisch: Unregelmässige Verben",
+    "url": "https://de.wikibooks.org/wiki/Englisch:_Unregelm%C3%A4%C3%9Fige_Verben"
    }
   ]
  },
@@ -366,7 +416,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Stellung von always und often nach einer Form von be"
     },
     {
      "title": "Fragen und Verneinung",
@@ -381,6 +432,10 @@
       {
        "source": 2,
        "location": "Wikibooks – Englisch: Grammatik/ simple present, CC BY-SA 4.0"
+      },
+      {
+       "source": 18,
+       "location": "Wikipedia – Inversion (Sprache), CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -661,7 +716,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "positiv und negativ bei question tags, die Kurzantworten"
     },
     {
      "title": "Present simple und present progressive",
@@ -680,6 +736,10 @@
       {
        "source": 3,
        "location": "Wikibooks – Englisch: Grammatik/ present progressiv, CC BY-SA 4.0"
+      },
+      {
+       "source": 19,
+       "location": "Wikipedia – Simple Present, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -944,7 +1004,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Zustandsverben ohne -ing, die Schreibregeln für -ing und -ies"
     },
     {
      "title": "Past simple und past progressive",
@@ -1218,7 +1279,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Verdoppelung des Konsonanten wie in stopped"
     },
     {
      "title": "Present perfect",
@@ -1524,7 +1586,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "yet, so far und recently als Signalwörter"
     },
     {
      "title": "Past perfect: die Vorvergangenheit",
@@ -1740,7 +1803,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "used to, die Signalwörter und wann das past simple genügt"
     },
     {
      "title": "Über die Zukunft sprechen",
@@ -1999,7 +2063,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "present simple statt will nach when, until und as soon as"
     },
     {
      "title": "Bedingungssätze mit if",
@@ -2284,7 +2349,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "Typ 0, das Komma, unless, kein will im if-Satz"
     },
     {
      "title": "Das Passiv",
@@ -2563,7 +2629,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "wann man das Passiv braucht (Täter unbekannt oder unwichtig)"
     },
     {
      "title": "Indirekte Rede",
@@ -2576,8 +2643,8 @@
        "location": "Wikipedia – Indirekte Rede, CC BY-SA 4.0"
       },
       {
-       "source": 1,
-       "location": "Wikipedia – Englische Grammatik, CC BY-SA 4.0"
+       "source": 18,
+       "location": "Wikipedia – Inversion (Sprache), CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -2840,7 +2907,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "welche Zeit zu welcher wird, die Zeitangaben, Fragen mit if, Befehle mit to"
     },
     {
      "title": "Relativsätze",
@@ -2851,6 +2919,10 @@
       {
        "source": 11,
        "location": "Wikibooks – Englisch: Grammatik/ Relativsätze, CC BY-SA 4.0"
+      },
+      {
+       "source": 20,
+       "location": "Wikibooks – Englisch: Grammatik/ Pronomina, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -3095,7 +3167,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "where, which für einen ganzen Satz, die Präposition am Schluss"
     },
     {
      "title": "Nomen, Plural und Artikel",
@@ -3391,7 +3464,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "Berufe mit a, wann kein Artikel steht, the bei Ländern, unzählbare Nomen"
     },
     {
      "title": "Mengen: some, any, much, many",
@@ -3402,10 +3476,6 @@
       {
        "source": 14,
        "location": "Wikibooks – Englisch: Grammatik/ some & any, CC BY-SA 4.0"
-      },
-      {
-       "source": 1,
-       "location": "Wikipedia – Englische Grammatik, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -3627,7 +3697,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "much und many, little und few, somebody und anybody"
     },
     {
      "title": "Modalverben",
@@ -3916,7 +3987,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "might, could und can’t bei Vermutungen"
     },
     {
      "title": "Gerund oder Infinitiv?",
@@ -4180,7 +4252,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Verben mit to, want + Person + to, remember und look forward to"
     },
     {
      "title": "Adjektiv, Adverb und Vergleich",
@@ -4191,10 +4264,6 @@
       {
        "source": 17,
        "location": "Wikibooks – Englisch: Grammatik/ Eigenschaftswörter, CC BY-SA 4.0"
-      },
-      {
-       "source": 1,
-       "location": "Wikipedia – Englische Grammatik, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -4475,7 +4544,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Adverbien (-ly, well, hard), das Adjektiv nach look und feel, je … desto"
     },
     {
      "title": "Unregelmässige Verben 1: gleiche Formen",
@@ -4484,8 +4554,16 @@
      ],
      "sources": [
       {
+       "source": 27,
+       "location": "Wikibooks – Englisch: Unregelmässige Verben, CC BY-SA 4.0"
+      },
+      {
        "source": 6,
        "location": "Wikipedia – Simple Past, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Englische Grammatik, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -4764,7 +4842,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Einteilung in Gruppen"
     },
     {
      "title": "Unregelmässige Verben 2: drei verschiedene Formen",
@@ -4773,8 +4852,16 @@
      ],
      "sources": [
       {
+       "source": 27,
+       "location": "Wikibooks – Englisch: Unregelmässige Verben, CC BY-SA 4.0"
+      },
+      {
        "source": 6,
        "location": "Wikipedia – Simple Past, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Englische Grammatik, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -5067,7 +5154,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Einteilung in Gruppen, been und gone"
     },
     {
      "title": "Präpositionen für Zeit und Ort",
@@ -5076,8 +5164,8 @@
      ],
      "sources": [
       {
-       "source": 1,
-       "location": "Wikipedia – Englische Grammatik, CC BY-SA 4.0"
+       "source": 22,
+       "location": "Wikipedia – Präposition, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -5359,7 +5447,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Regeln zu at, on, in, by, until, into und to"
     },
     {
      "title": "Myself, each other und have something done",
@@ -5368,8 +5457,20 @@
      ],
      "sources": [
       {
+       "source": 20,
+       "location": "Wikibooks – Englisch: Grammatik/ Pronomina, CC BY-SA 4.0"
+      },
+      {
        "source": 1,
        "location": "Wikipedia – Englische Grammatik, CC BY-SA 4.0"
+      },
+      {
+       "source": 23,
+       "location": "Wikipedia – Reziprokpronomen, CC BY-SA 4.0"
+      },
+      {
+       "source": 24,
+       "location": "Wikipedia – Kausativ, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -5650,7 +5751,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "by myself, Verben ohne sich, each other, have something done"
     },
     {
      "title": "Wünsche, so und such, each, both, neither",
@@ -5659,8 +5761,8 @@
      ],
      "sources": [
       {
-       "source": 1,
-       "location": "Wikipedia – Englische Grammatik, CC BY-SA 4.0"
+       "source": 25,
+       "location": "Wikipedia – Irrealis, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -5932,7 +6034,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "wish und if only, so und such, each und every, both, either und neither"
     },
     {
      "title": "Partizipialsätze und Inversion",
@@ -5941,12 +6044,16 @@
      ],
      "sources": [
       {
-       "source": 1,
-       "location": "Wikipedia – Englische Grammatik, CC BY-SA 4.0"
+       "source": 18,
+       "location": "Wikipedia – Inversion (Sprache), CC BY-SA 4.0"
       },
       {
        "source": 16,
        "location": "Wikipedia – Gerundium, CC BY-SA 4.0"
+      },
+      {
+       "source": 26,
+       "location": "Wikipedia – Partizip, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -6231,7 +6338,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Regeln zu Partizipialsätzen (Grund, Passiv, gleiches Subjekt)"
     }
    ]
   }

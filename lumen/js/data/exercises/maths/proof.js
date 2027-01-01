@@ -2607,7 +2607,6 @@ const some = (k, lo = -4, hi = 5, ...not) => Array.from({ length: k }, () => R.i
 const minus = (a, c) => a.map((x, i) => x - c[i]),
   dot = (a, c) => times(a, c),
   pt = (a) => `(${a.map((x) => (x < 0 ? `{${x}}` : x)).join('\\,|\\,')})`;
-const terms = (a, op = '+') => a.map((x, i) => (i ? op : '') + x).join('');
 put('m71-2', () => {
   const [A, B, C] = [some(2), some(2), some(2)],
     u = minus(B, A),

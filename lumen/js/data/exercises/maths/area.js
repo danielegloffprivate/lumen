@@ -793,39 +793,6 @@ const pvWork = () => {
     },
   );
 };
-const pvCycle = () => {
-  const q = R.int(1, 2) * 100,
-    p = q + R.int(1, 4) * 100,
-    a = R.int(1, 2),
-    b = a + R.int(1, 4),
-    W = (p - q) * (b - a),
-    eta = R.pick([10, 20, 25, 40]),
-    Q = (W * 100) / eta;
-  return G(
-    `Kreisprozess: Das Gas dehnt sich bei ${U(p, 'kPa')} aus und gibt A und B als Arbeit ab. Beim Zusammendrücken bei ${U(q, 'kPa')} bekommt es B zurück. Wie gross sind die Felder? $1\\,\\mathrm{kPa} \\cdot 1\\,\\mathrm{L} = 1\\,\\mathrm{J}$.`,
-    { x: b, y: p, gy: 100, xn: 'V in L', yn: 'p in kPa', u: 'J' },
-    [rect('A', a, b, p, q), rect('B', a, b, q)],
-    {
-      do: `Pro Umlauf nimmt das Gas ${U(Q, 'J')} Wärme auf. Wie gross ist der Wirkungsgrad in Prozent?`,
-      label: '\\eta =',
-      unit: '%',
-      ans: String(eta),
-      w: [100 / Q, 0],
-    },
-    `Nutzarbeit ist nur, was die Linie einschliesst: $\\eta = \\frac{${W}}{${Q}} = ${T(eta / 100)}$. Feld B geht wieder ins Gas zurück.`,
-    {
-      lines: [
-        [
-          [a, q],
-          [a, p],
-          [b, p],
-          [b, q],
-          [a, q],
-        ],
-      ],
-    },
-  );
-};
 const riemann = () => {
   const up = R.pick([true, false]),
     n = R.int(3, 4),

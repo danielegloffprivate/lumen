@@ -332,7 +332,6 @@ const spring = F('Löse nach $x$ auf.', 'E=1/2*D*x^2', [
   [...D('D'), '2E/D=x^2'],
   [...SQ, 'sqrt(2E/D)=x'],
 ]);
-const hooke = F('Löse nach $D$ auf.', 'F=D*x', [[...D('x'), 'F/x=D']]);
 const density = F('Löse nach $V$ auf ($d$ ist hier die Dichte).', 'd=m/V', [
   [...M('V'), 'd*V=m'],
   [...D('d'), 'V=m/d'],

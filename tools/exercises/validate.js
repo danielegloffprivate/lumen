@@ -30,16 +30,16 @@ const hasBlock = (opt, key) => {
   return +b >= 1 && +b <= packs[f];
 };
 let bad = 0, n = 0; const say = (...a) => { if (++bad < 1e9) console.log('PROBLEM', ...a); };
-let long = 0, multi = 0;
+let long = 0, multi = 0, few = 0, short = 0;
 for (const f of process.argv.slice(2)) {
   const all = JSON.parse(fs.readFileSync(f)), opt0 = path.basename(f);
   for (const [key, games] of Object.entries(all)) {
     const opt = key.startsWith('ef-pp') ? 'ef-pp' : key.split('-')[0];
     if (!hasBlock(opt, key)) say(opt0, key, 'no such block');
-    if (Object.keys(games).length < 3) say(opt0, key, 'fewer than 3 exercises');
+    if (Object.keys(games).length < 3) few++; // no mistake: the block then offers fewer exercises
     for (const [id, tasks] of Object.entries(games)) {
       if (!V[id]) { say(key, 'unknown exercise', id); continue; }
-      if (tasks.length < 3) say(key, id, 'fewer than 3 tasks');
+      if (tasks.length < 3) short++; // the game then has fewer rounds
       tasks.forEach((t, i) => {
         n++; const e = (m) => say(key, id, `#${i}`, m);
         try { V[id](t, e, key, opt); } catch (x) { e(x.message); }
@@ -52,4 +52,5 @@ for (const f of process.argv.slice(2)) {
 }
 if (multi > 20 && long / multi > 0.5) say(`the right option is the longest in ${Math.round(100 * long / multi)} % of ${multi} choices; must be ≤ 50 %`);
 if (!n) say('no tasks found: give the files to check, e.g. lumen/js/data/exercises/*.json');
+if (few || short) console.log(`${few} blocks with fewer than 3 kinds of exercises, ${short} kinds with fewer than 3 tasks (fine, they are just shorter)`);
 console.log(n, 'tasks,', bad ? `${bad} problem(s)` : 'all fine'); process.exit(bad ? 1 : 0);

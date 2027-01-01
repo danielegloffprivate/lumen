@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
-import { app, readJson } from './app.mjs';
+import { app } from './app.mjs';
 
 const { checkAnswer, calc } = await app('math/expr.js');
 const { instantiate } = await app('math/templates.js');
