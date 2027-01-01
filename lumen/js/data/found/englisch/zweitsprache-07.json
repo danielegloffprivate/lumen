@@ -1,1 +1,725 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Free Writing on the Text's Theme","emoji":"✍️","summary":"How to build a clear, complete argumentative answer of at least 330 words on the theme of the exam text.","sources":[{"kind":"url","name":"Argumentative Essays - Purdue OWL","url":"https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html"},{"kind":"url","name":"How to Structure an Argument - iSchool Writing Resources, University of Illinois","url":"https://publish.illinois.edu/ischoolwritingresources/how-to-structure-an-argument/"}]},"groups":[{"title":"Writing Your Own Argument","blocks":[{"title":"Building an Argument on the Text's Theme","emoji":"✍️","lernziele":["zweitsprache-07"],"sources":[{"source":1,"location":"Argumentative essays: thesis, transitions, body paragraphs, evidence, conclusion"},{"source":2,"location":"Parts of an argument"}],"overview":["In this exam task you leave the text behind. You write your **own opinion** on its theme. The answer must be at least 330 words. That is enough room for a real argument, not just a few lines.","A good argument works like a **written debate**. It has a beginning, a middle and an end. The reader should never wonder what you want to say.","The beginning is your introduction. You give a short overview of the topic. You say why it matters. This is called the **exigence**. Then you state your **thesis**: your clear position.","The middle is your body paragraphs. Each one covers **one idea**. Each one links back to the thesis. You give evidence and explain **how and why** it supports your point. You also look at the other side and show why it is weaker.","The end is your conclusion. Do not just copy your thesis again. Look at it again **in light of** your evidence. Sum up the main points. Add **no new information**."],"intro":{"hook":"Imagine a debate where the speaker never says which side they are on. Confusing, right? A 330-word answer without a clear thesis feels exactly like that.","why":"In the exam, you must show you can think and argue in English, not just repeat the text. A clear structure makes your ideas easy to follow and easy to mark.","goals":["You can write an introduction that ends with a clear thesis.","You can build body paragraphs with one idea, evidence and explanation each.","You can handle an opposing view and write a conclusion without new information."]},"keyPoints":["Your thesis goes in the first paragraph, after a short overview and the reason the topic matters.","One body paragraph = one general idea that connects to the thesis.","Evidence is not enough on its own: explain how and why it supports your thesis.","Evidence can be factual, logical, statistical or anecdotal.","Address opposing views: show why they are uninformed or outdated instead of simply calling them wrong.","The conclusion revisits the thesis in light of the evidence and adds nothing new."],"examples":[{"concept":"Introduction with exigence and thesis","example":"Text theme: social media and teenagers. 'Most teenagers spend hours online every day. This shapes how they make friends. I believe social media helps young people stay connected, but only if they set clear limits.'"},{"concept":"Anecdotal evidence","example":"'When my cousin moved to Canada, video calls kept our friendship alive.' A personal story is a valid type of support."},{"concept":"Dealing with an opposing view","example":"'Some say online friends are not real friends. This view ignores how many friendships today start at school and simply continue online.'"},{"concept":"Transition","example":"'Despite these benefits, social media also has a darker side.' The sentence closes the last idea and opens the next one."}],"story":{"title":"The 330-Word Challenge","setting":"You sit in the English Matura exam. You have just read a text about remote work. Now the task says: give your own view on the topic in at least 330 words.","ending":"You hand in a clear, complete argument. Every paragraph has a job, and the reader always knows where you stand.","scenes":[{"heading":"The first lines","narration":["You start with: 'Since the pandemic, many people work from home. This changes cities, families and careers.'","Now you need one more sentence to finish the introduction.","The part you have just written has a name: the **exigence**, the reason why the topic matters. After it, still in the first paragraph, comes the **thesis**.","A thesis is your clear position. Someone must be able to disagree with it. \"Many people have a car\" is only a fact. \"Cities should close their centres to cars\" is a thesis."],"challenge":{"prompt":"What should come next?","options":["A long summary of the text you read","A clear thesis stating your position","A surprising new fact you will not discuss again"],"answer":1,"explain":"The introduction gives an overview, says why the topic matters, and then states the thesis."},"practice":[{"type":"gap","prompt":"The part of an introduction that shows why the topic matters is called the ___.","answers":["exigence","the exigence"],"hint":"It is related to 'exigent', which means urgent.","explain":"First comes the exigence, then the thesis, both in the first paragraph."},{"type":"choice","prompt":"Which sentence is NOT a thesis?","options":["Schools should start at nine o'clock.","Homework does more harm than good.","Many schools in Switzerland start before eight o'clock.","Parents should not check their children's phones."],"answer":2,"explain":"It is a fact that you can look up. A thesis is a position that someone can disagree with."}]},{"heading":"Too many ideas","narration":["Your first body paragraph talks about saving time, lonely workers and office rents all at once.","It feels crowded.","You think of the **five-paragraph approach**: introduction, three body paragraphs, conclusion. It is one common method among many, not a law."],"challenge":{"prompt":"How do you fix it?","options":["Give each idea its own paragraph linked to the thesis","Delete the thesis so the ideas fit better","Put all three ideas into the conclusion"],"answer":0,"explain":"Each body paragraph should focus on one general idea that connects to the thesis."},"practice":[{"type":"choice","prompt":"Your thesis: 'Cities need more trees.' Which paragraph plan is best?","options":["1 cooler air, 2 cleaner air, 3 places to rest","1 trees, 2 more trees, 3 cities","1 cooler air and costs and birds, 2 history of parks, 3 parking","1 cooler air, 2 my holiday in the forest, 3 types of trees"],"answer":0,"explain":"Each paragraph has one idea, and each idea supports the thesis."},{"type":"gap","prompt":"The five-paragraph approach has an introduction, three body paragraphs and a ___.","answers":["conclusion"],"hint":"It closes the essay.","explain":"1 + 3 + 1 = 5. The approach is common, but it is not a law."}]},{"heading":"The bare fact","narration":["You write: 'Commuting can take over an hour a day.'","Then you jump straight to the next paragraph.","A sentence like this is evidence. Evidence can be **factual** (a fact), **logical** (a chain of reasons), **statistical** (numbers) or **anecdotal** (a short true story from experience). All four are allowed. A rumour is not evidence. But no piece of evidence argues for you on its own."],"challenge":{"prompt":"What is missing?","options":["A second fact to back up the first","A rhetorical question to the reader","How this fact supports your thesis"],"answer":2,"explain":"You must explain how and why the evidence supports your thesis."},"practice":[{"type":"gap","prompt":"'My neighbour sold her car last year and has never missed it.' A short true story like this is ___ evidence.","answers":["anecdotal","anecdote"],"hint":"The noun is 'anecdote'.","explain":"Evidence can be factual, logical, statistical or anecdotal."},{"type":"choice","prompt":"Thesis: 'Schools should ban phones.' Evidence: 'In a survey, 60% of pupils say messages distract them.' Which sentence explains the link best?","options":["This number comes from a survey.","So 40% of pupils say something different.","Phones have become much cheaper.","A ban would remove this distraction, so pupils could focus better."],"answer":3,"explain":"It shows how the evidence supports the thesis. The other sentences leave the reader alone with the number."}]},{"heading":"The other side","narration":["You know many people say home office makes workers lonely.","You are tempted to leave this out because it does not fit your view.","Simply calling the other side \"wrong\" convinces nobody. Show with a reason why its view is **uninformed or outdated**: \"Many fear that home workers are lazy, but this idea comes from a time before video calls.\""],"challenge":{"prompt":"What is the best move?","options":["Leave it out so your argument looks stronger","Mention it and explain why it is weaker","Mention it and call it wrong without reasons"],"answer":1,"explain":"Leaving out evidence against your thesis is considered unethical. Show why the opposing view is weaker instead."},"practice":[{"type":"choice","prompt":"Thesis: 'Schools should serve vegetarian lunches.' Which sentence deals with the other side best?","options":["People who want meat are simply wrong.","Some fear a lack of protein, but beans and eggs provide enough.","Some people disagree, but I will not talk about them.","Some fear a lack of protein, and they are right."],"answer":1,"explain":"It names the opposing view fairly and shows with a reason why it is weaker."},{"type":"gap","prompt":"You leave out strong evidence against your thesis on purpose. This is considered dishonest or ___.","answers":["unethical","unfair","not ethical"],"hint":"It goes against 'ethics'.","explain":"A fair writer mentions the other side and shows why it is weaker."}]},{"heading":"The bridge","narration":["Between your \"pro\" paragraph and your \"contra\" paragraph there is a gap. The reader stumbles.","You need a **transition**: a sentence that closes one idea and sets up the next. \"Home office saves time. However, this gain has a price.\" Now the reader can follow the logic."],"challenge":{"prompt":"You move from money to health. Which sentence is a transition?","options":["Home office also saves money on lunch.","Health is important for all of us.","Money is not everything, though: health counts too."],"answer":2,"explain":"The first half closes the idea of money, the second half opens the idea of health.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"'Trains are clean. ___, they are often late.' Write one word that signals a contrast and can stand before the comma.","answers":["However","Nevertheless","Nonetheless","Still","Unfortunately","Yet"],"hint":"'But' cannot stand here with a comma.","explain":"'However' closes the first idea and prepares the reader for the opposite one."},{"type":"choice","prompt":"Your paragraph on costs ends. The next one is about safety. Which transition is best?","options":["Costs are important. Costs are high.","Now comes my next paragraph.","The price is fair, but is the product also safe?","In conclusion, the product is good."],"answer":2,"explain":"It closes the idea of the price and opens the idea of safety. The second sentence only announces something."}]},{"heading":"The last paragraph","narration":["You are at 300 words. You have one paragraph left.","You have a great new argument about traffic you have not mentioned yet.","A conclusion looks at the thesis again **in light of** the evidence. It says what your points have shown together. A phrase such as \"All things considered\" can open it. Copying the thesis word for word is not enough."],"challenge":{"prompt":"What do you do in the conclusion?","options":["Add the new traffic argument as a final point","Copy your thesis word for word to close","Revisit your thesis and sum up your points"],"answer":2,"explain":"A conclusion adds no new information and does more than repeat the thesis."},"practice":[{"type":"choice","prompt":"Thesis: 'Shops should close on Sundays.' Which sentence fits the conclusion best?","options":["Shops should close on Sundays.","Another reason is the noise of the delivery lorries.","Shops are a very interesting topic.","All things considered, a free Sunday gives workers rest and families time, and this outweighs the lost sales."],"answer":3,"explain":"It looks at the thesis again in light of the points. The second sentence brings in a new argument."},{"type":"gap","prompt":"A conclusion does not just repeat the thesis word for word. It looks at it again in light of the ___.","answers":["evidence","arguments","proof","points","reasons","examples","argument"],"hint":"You presented it in the body paragraphs.","explain":"The conclusion shows what your points have proved together."}]}]},"terms":[{"term":"Thesis","definition":"Your clear position on the topic, stated in the introduction."},{"term":"Exigence","definition":"The reason why the topic matters and is worth discussing."},{"term":"Body paragraph","definition":"A paragraph that develops one general idea linked to the thesis."},{"term":"Evidence","definition":"Factual, logical, statistical or anecdotal support for your thesis."},{"term":"Warrant","definition":"Your explanation of how and why the evidence supports the thesis."},{"term":"Transition","definition":"A link that closes the previous idea and introduces the next one."},{"term":"Five-paragraph approach","definition":"A common structure: introduction, three body paragraphs, conclusion."}],"facts":[{"statement":"The thesis belongs in the first paragraph.","isTrue":true,"explain":"The introduction ends with the thesis."},{"statement":"A body paragraph should cover as many ideas as possible.","isTrue":false,"explain":"Each body paragraph should focus on one general idea."},{"statement":"Anecdotal evidence is one accepted type of support.","isTrue":true,"explain":"Evidence can be factual, logical, statistical or anecdotal."},{"statement":"The conclusion is the best place for a new argument.","isTrue":false,"explain":"The conclusion should introduce no new information."},{"statement":"Leaving out evidence that goes against your thesis is considered unethical.","isTrue":true,"explain":"Good arguments do not hide contrary evidence."},{"statement":"The best way to handle an opposing view is to call it wrong.","isTrue":false,"explain":"Show how it may be uninformed or outdated instead."},{"statement":"The five-paragraph approach is the only acceptable structure.","isTrue":false,"explain":"It is a common method, but one among many."},{"statement":"Transitions help the reader follow the logic from one idea to the next.","isTrue":true,"explain":"They close one idea and set up the next."}],"quiz":[{"question":"What does the introduction end with?","options":["A summary of the conclusion","A question to the reader","The thesis","A list of all evidence"],"answer":2,"explain":"Overview, exigence, then thesis."},{"question":"What is the 'exigence'?","options":["Why the topic matters","The final sentence","A type of evidence","An opposing view"],"answer":0,"explain":"Exigence is the reason the topic is important."},{"question":"What must follow your evidence in a body paragraph?","options":["A new piece of evidence on the topic","An explanation linking it to the thesis","A short summary of the whole essay","A restatement of the thesis in other words"],"answer":1,"explain":"You explain how and why the evidence supports your thesis."},{"question":"Which is NOT one of the listed types of evidence?","options":["Statistical","Anecdotal","Logical","Rumoured"],"answer":3,"explain":"The listed types are factual, logical, statistical and anecdotal."},{"question":"What should a conclusion do?","options":["Introduce one final, new argument for the thesis","Revisit the thesis in light of the evidence","Repeat the thesis word for word as the last line","Add one more example to support the evidence"],"answer":1,"explain":"It reassesses the thesis and sums up the main points."},{"question":"How many body paragraphs does the five-paragraph approach have?","options":["One","Two","Three","Five"],"answer":2,"explain":"Introduction, three body paragraphs, conclusion."}],"cloze":[{"sentence":"Your position on the topic is called the ___.","answer":"thesis","hint":"It ends the introduction."},{"sentence":"Each body paragraph should focus on one general ___.","answer":"idea","hint":"Not many, just one."},{"sentence":"A ___ closes one idea and sets up the next.","answer":"transition","hint":"Words like 'however' or 'despite this'."},{"sentence":"The conclusion should introduce no new ___.","answer":"information","hint":"Synthesize, don't add."},{"sentence":"Show that opposing views may be uninformed or ___.","answer":"outdated","hint":"Old, no longer true."}],"sequences":[{"prompt":"Put the parts of the introduction in order.","items":["General overview of the topic","Why the topic matters","Your thesis","First body paragraph"]}],"exam":[{"question":"The text is about fast fashion. Which sentence is the strongest thesis?","options":["Fast fashion is a topic that many people talk about.","The text about fast fashion was interesting to read.","Fast fashion should be taxed for its environmental harm.","Many clothes are made in factories in different countries."],"answer":2,"explain":"A thesis takes a clear, arguable position."},{"question":"A paragraph says: '70% of students use their phones in class.' It then ends. What is the main weakness?","options":["It is not linked to the thesis","Statistics are not allowed in essays","The statistic belongs in the conclusion","It needs an anecdote instead of a number"],"answer":0,"explain":"Evidence needs an explanation of how and why it supports the thesis."},{"question":"You argue for a four-day school week. Which way of handling the opposing view is best?","options":["'People who disagree with this idea are simply wrong.'","Leave the opposing view out so your case looks stronger.","Raise the opposing view for the first time in the conclusion.","'Critics fear lower grades, but their studies are outdated.'"],"answer":3,"explain":"Show that the opposing view may be uninformed or outdated, with a reason."},{"question":"Which conclusion sentence fits the guidance best?","options":["'Another benefit of a four-day week is lower heating costs for schools.'","'On balance, the evidence shows a four-day week helps pupils.'","'In this essay I wrote about school and the four-day week.'","'Thesis: a four-day week is good for pupils and teachers.'"],"answer":1,"explain":"It revisits the thesis in light of the evidence without new information."},{"question":"Your first body paragraph discusses both health and money. What is the best fix?","options":["Merge it with the introduction","Delete the money part and the thesis","Split it into two paragraphs, one per idea","Move both ideas into the conclusion"],"answer":2,"explain":"One body paragraph should cover one general idea."},{"question":"Which sentence works best as a transition between a 'pro' and a 'contra' paragraph?","options":["'Despite these benefits, there are serious drawbacks.'","'Fast fashion is cheap, and many young people buy it.'","'In conclusion, fast fashion has both pros and cons.'","'Another advantage is that fast fashion is always trendy.'"],"answer":0,"explain":"It closes the previous idea and introduces the next one."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Writing your own text on a theme",
+  "emoji": "📝",
+  "summary": "How to plan, structure and polish a free text on the theme of the exam text, from the first idea to the last check.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Erörterung",
+    "url": "https://de.wikipedia.org/wiki/Erörterung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Argument",
+    "url": "https://de.wikipedia.org/wiki/Argument"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen",
+    "url": "https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Writing your own text on a theme",
+   "blocks": [
+    {
+     "title": "Plan before you write",
+     "lernziele": [
+      "zweitsprache-07"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Argument, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**The task.** The exam asks you to write freely on the **theme** of the text you have read. All your answers together must have at least **330 words**. So plan your words: for example 130 for the questions and 200 for your own text.",
+      "**Read the task twice.** What exactly is the question? “Do phones make us lonely?” is not “Are phones useful?”",
+      "**Collect, choose, order.** Write down everything for two minutes. Choose the **two or three best** ideas. Order them: the strongest at the end.",
+      "**Thesis.** Your answer to the question in one sentence: “Phones connect us, but they cannot replace real meetings.” Every paragraph must support it."
+     ],
+     "intro": {
+      "hook": "Ten minutes of planning save you half an hour of panic.",
+      "why": "",
+      "goals": [
+       "You can turn a task into a clear plan with a thesis and three to four paragraphs."
+      ]
+     },
+     "keyPoints": [
+      "One paragraph, one idea."
+     ],
+     "examples": [
+      {
+       "concept": "Question",
+       "example": "Should shops be closed on Sundays?"
+      },
+      {
+       "concept": "Thesis",
+       "example": "Shops should stay closed on Sundays because everyone needs a common day of rest."
+      },
+      {
+       "concept": "Plan",
+       "example": "Introduction – rest – family time – other side: tourists – conclusion"
+      }
+     ],
+     "story": {
+      "title": "Plan before you write",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "What is the question?",
+        "narration": [
+         "Task: “**Is it better** to live in a city **or** in the country?” You must **compare** and **decide**. An essay about your last holiday in Paris misses the point (verfehlt das Thema). Test each idea: Does it help to **answer the question**?"
+        ],
+        "challenge": {
+         "prompt": "Task: “Do social media make us lonely?” Which idea fits?",
+         "options": [
+          "Social media were invented by students a long time ago in America.",
+          "People with many online friends may still have nobody to talk to.",
+          "My favourite app has a new design."
+         ],
+         "answer": 1,
+         "explain": "It says something about social media and loneliness."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Which sentence is a good thesis for “Should zoos be closed?”",
+          "options": [
+           "This text is about zoos.",
+           "Zoos: yes or no? That is an interesting question.",
+           "Zoos should only keep animals they help to protect."
+          ],
+          "answer": 2,
+          "explain": "It is a full sentence and a clear answer."
+         }
+        ]
+       },
+       {
+        "heading": "One paragraph, one idea",
+        "narration": [
+         "A good paragraph has a **topic sentence**, a **reason**, an **example** and a short **link** back to the thesis. “Working from home saves time. Nobody has to travel. My aunt, for instance, gains two hours a day. Time like this is worth more than money.”"
+        ],
+        "challenge": {
+         "prompt": "What is missing? “Working from home saves time. It is good. It is really very good.”",
+         "options": [
+          "a reason and an example",
+          "a second topic",
+          "a question to the reader"
+         ],
+         "answer": 0,
+         "explain": "The writer only repeats the claim and proves nothing."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "What should you do with a second, different idea?",
+          "options": [
+           "put it in brackets",
+           "start a new paragraph",
+           "write it in the same sentence"
+          ],
+          "answer": 1,
+          "explain": "One paragraph, one idea."
+         },
+         {
+          "type": "gap",
+          "prompt": "Complete: The first sentence of a paragraph often names its idea. It is called the ___ sentence.",
+          "answers": [
+           "topic"
+          ],
+          "hint": "",
+          "explain": "The topic sentence tells the reader what to expect.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "thesis",
+       "definition": "your main statement, the answer to the question"
+      },
+      {
+       "term": "paragraph",
+       "definition": "a part of a text with one idea (Abschnitt)"
+      },
+      {
+       "term": "theme",
+       "definition": "the general subject of a text"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "The strongest argument often comes last in the main part.",
+       "isTrue": true,
+       "explain": "The reader remembers it best."
+      },
+      {
+       "statement": "A thesis is a full sentence.",
+       "isTrue": true,
+       "explain": "It answers the question."
+      },
+      {
+       "statement": "You should use every idea you collected.",
+       "isTrue": false,
+       "explain": "Choose the best two or three and develop them."
+      },
+      {
+       "statement": "The 330 words are counted without the answers to the questions.",
+       "isTrue": false,
+       "explain": "The minimum is for all your answers together."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Which idea should usually come last in the main part?",
+       "options": [
+        "the weakest",
+        "the strongest",
+        "the longest"
+       ],
+       "answer": 1,
+       "explain": "The reader remembers the last argument best."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Your answer to the question in one sentence is called the ___. (These)",
+       "answer": "thesis",
+       "hint": "The German word is These.",
+       "exact": true
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Planning a text",
+       "items": [
+        "Read the task twice and underline the key words",
+        "Collect ideas for two minutes",
+        "Choose the best ideas and order them",
+        "Write a thesis, then start with the text"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "The task is “Is money important for happiness?” What is a good first step?",
+       "options": [
+        "write the last sentence",
+        "underline money and happiness",
+        "count 330 words"
+       ],
+       "answer": 1,
+       "explain": "The key words show you what you must connect."
+      },
+      {
+       "question": "Which plan is clear?",
+       "options": [
+        "city, my holiday, prices, city again, trees",
+        "introduction, work, culture, disadvantage, conclusion",
+        "introduction, introduction, conclusion"
+       ],
+       "answer": 1,
+       "explain": "Each part has its own idea, and the order makes sense."
+      },
+      {
+       "question": "You have answered the questions on the text in 120 words. How long must your free text be at least?",
+       "options": [
+        "120 words",
+        "210 words",
+        "330 words"
+       ],
+       "answer": 1,
+       "explain": "330 minus 120 makes 210. A few words more are safer."
+      },
+      {
+       "question": "Which sentence does NOT belong in a paragraph about noise in cities?",
+       "options": [
+        "Country houses are often cheaper.",
+        "Traffic never stops, not even at night.",
+        "Many people sleep with closed windows."
+       ],
+       "answer": 0,
+       "explain": "Prices are a different idea and need their own paragraph."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Beginning and end",
+     "lernziele": [
+      "zweitsprache-07"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Introduction** (40 to 60 words). 1. A **hook**: a short scene, a fact, a surprising question. 2. The link to the **theme**. 3. The **question** or your thesis.",
+      "**Conclusion** (about 40 words). Give a clear **answer**, do not add new arguments. You may end with a look into the future or come back to the scene from the beginning.",
+      "**Avoid** empty beginnings like “In this text I will write about …” and “Since the beginning of time …”.",
+      "**Link to the text.** The theme comes from the exam text, so you may mention it in one sentence: “Like Mrs Hall in the text, many shopkeepers …”"
+     ],
+     "intro": {
+      "hook": "The first sentence opens the door, the last one stays in the head.",
+      "why": "",
+      "goals": [
+       "You can write an introduction that leads to the question and a conclusion that answers it."
+      ]
+     },
+     "keyPoints": [
+      "Introduction: from wide to narrow. Conclusion: answer, no new ideas."
+     ],
+     "examples": [
+      {
+       "concept": "Hook: scene",
+       "example": "Four friends at one table, four phones, no word."
+      },
+      {
+       "concept": "Hook: question",
+       "example": "When did you last talk to a stranger on a train?"
+      },
+      {
+       "concept": "Conclusion phrases",
+       "example": "All in all, … / For these reasons, I believe that …"
+      }
+     ],
+     "story": {
+      "title": "Beginning and end",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Open the door",
+        "narration": [
+         "Topic: working from home. “At eight my mother opens her laptop. She is still wearing slippers. (**scene**) More and more people work from home. (**theme**) But does this really make their lives better? (**question**)” Three sentences, from the kitchen table to the big question."
+        ],
+        "challenge": {
+         "prompt": "Which first sentence is the best hook for a text about waste?",
+         "options": [
+          "Waste is a topic that is interesting.",
+          "Yesterday I counted the plastic in my bin: 31 pieces.",
+          "I am going to write about waste now."
+         ],
+         "answer": 1,
+         "explain": "It is concrete and surprising, and it leads to the topic."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "What should come at the end of an introduction?",
+          "options": [
+           "the question or your thesis",
+           "an example with many numbers",
+           "a sentence like “That's all”"
+          ],
+          "answer": 0,
+          "explain": "Then the reader knows where the text is going."
+         }
+        ]
+       },
+       {
+        "heading": "Close the door",
+        "narration": [
+         "Text about phones, last lines: “Phones can start a friendship. But they cannot hold a hand. Perhaps the four friends at the table should simply **turn them over**.” The ending **answers** the question and goes **back to the first scene**. No new argument appears."
+        ],
+        "challenge": {
+         "prompt": "Which sentence does NOT belong in a conclusion?",
+         "options": [
+          "Another important argument is the price.",
+          "All in all, the advantages are greater.",
+          "For these reasons, I would say no."
+         ],
+         "answer": 0,
+         "explain": "A new argument belongs in the main part."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Complete: For these ___, I believe that schools should start later.",
+          "answers": [
+           "reasons"
+          ],
+          "hint": "",
+          "explain": "For these reasons = aus diesen Gründen.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "introduction",
+       "definition": "the beginning of a text (Einleitung)"
+      },
+      {
+       "term": "conclusion",
+       "definition": "the end of a text with your final answer (Schluss)"
+      },
+      {
+       "term": "hook",
+       "definition": "a first sentence that catches the reader"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "A small scene can be a good beginning.",
+       "isTrue": true,
+       "explain": "It makes the topic concrete."
+      },
+      {
+       "statement": "The conclusion should fit the question from the introduction.",
+       "isTrue": true,
+       "explain": "So the text comes full circle (der Kreis schliesst sich)."
+      },
+      {
+       "statement": "The best argument should appear for the first time in the conclusion.",
+       "isTrue": false,
+       "explain": "No new arguments at the end."
+      },
+      {
+       "statement": "“In this essay I will write about phones” is a strong hook.",
+       "isTrue": false,
+       "explain": "It is correct, but it makes nobody curious."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the conclusion do?",
+       "options": [
+        "It gives a list of new examples.",
+        "It answers the main question.",
+        "It explains the title word by word."
+       ],
+       "answer": 1,
+       "explain": "The reader should know clearly what you think."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "The sentence that catches the reader at the beginning is called a ___. (Aufhänger, h…)",
+       "answer": "hook",
+       "hint": "Also something you hang a coat on.",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Which ending goes back to this beginning? “My grandfather has never owned a phone.”",
+       "options": [
+        "All in all, phones are useful today.",
+        "Phones will cost less in ten years.",
+        "Perhaps my grandfather has missed less than we think."
+       ],
+       "answer": 2,
+       "explain": "The grandfather appears again, and the text comes full circle."
+      },
+      {
+       "question": "Which phrase is good for a conclusion?",
+       "options": [
+        "To sum up, …",
+        "To begin with, …",
+        "For example, …"
+       ],
+       "answer": 0,
+       "explain": "To sum up = zusammengefasst."
+      },
+      {
+       "question": "Your introduction asks “Do we need more rules?” What must your conclusion contain?",
+       "options": [
+        "a question about another topic",
+        "the sentence “I don't know”",
+        "an answer about rules"
+       ],
+       "answer": 2,
+       "explain": "The end must answer the question from the beginning."
+      },
+      {
+       "question": "Which beginning goes from wide to narrow?",
+       "options": [
+        "My shoes are red. Shoes are fashion. The world is big.",
+        "Cities are growing. Streets are full. Should we ban cars?",
+        "Should we ban cars? Cars. Many cars."
+       ],
+       "answer": 1,
+       "explain": "It starts with the general situation and ends with the exact question."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Make it better: variety and final check",
+     "lernziele": [
+      "zweitsprache-07"
+     ],
+     "sources": [
+      {
+       "source": 3,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Vary the beginning.** Not every sentence should start with I or The. Start with a time (Last year), a place, a linking word (However) or an -ing form (Living in a city is …).",
+      "**Vary the length.** Mix long and short. A short sentence after a long one is strong. It works.",
+      "**Show what you can.** At B2 you should write clear, detailed texts. Use a few good structures: a conditional (If …, people would …), a relative clause (…, which means that …), although, the passive.",
+      "**Final check** in three rounds: 1. **Verbs:** tense and -s. 2. **Small words:** articles and prepositions. 3. **Spelling:** their/there, its/it's, capital letters."
+     ],
+     "intro": {
+      "hook": "“I think … I think … I think …” Your reader has understood that you think.",
+      "why": "",
+      "goals": [
+       "You can vary your sentences, use good links and find your own mistakes."
+      ]
+     },
+     "keyPoints": [
+      "Better a simple correct sentence than a complicated wrong one."
+     ],
+     "examples": [
+      {
+       "concept": "Instead of I think",
+       "example": "In my view, … / It seems to me that … / I am convinced that …"
+      },
+      {
+       "concept": "Instead of good",
+       "example": "useful, healthy, helpful, valuable, fair"
+      },
+      {
+       "concept": "Their, there, they're",
+       "example": "their house (ihr), over there (dort), they're late (sie sind)"
+      }
+     ],
+     "story": {
+      "title": "Make it better: variety and final check",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "A better sentence",
+        "narration": [
+         "Draft: “I think the city is good. I think it has many shops. I think it is loud.” Better: “**Although** the city is loud, it offers many shops, **which** saves me a lot of time.” Two links turn three poor sentences into one rich one."
+        ],
+        "challenge": {
+         "prompt": "Which sentence joins both ideas best? “Trains are slow. I like them.”",
+         "options": [
+          "Trains are slow, because I like them.",
+          "Trains are slow and trains I like them.",
+          "Although trains are slow, I like them."
+         ],
+         "answer": 2,
+         "explain": "Although shows the contrast. Because would give a wrong reason."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Join the ideas: My brother moved to Oslo, ___ surprised everybody. (one word, for the whole sentence before)",
+          "answers": [
+           "which"
+          ],
+          "hint": "",
+          "explain": "Which refers to the whole first part, not what.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "Which beginning brings variety after three sentences with “I”?",
+          "options": [
+           "I also think that …",
+           "For many families, however, …",
+           "I, for my part, think …"
+          ],
+          "answer": 1,
+          "explain": "It starts with other people and a contrast."
+         }
+        ]
+       },
+       {
+        "heading": "The last ten minutes",
+        "narration": [
+         "Mistakes to hunt: “My friend **live** in Basel” (lives). “In **the** nature” (in nature). “I **have seen** him yesterday” (saw). “**Their** is a problem” (There). These four types cause many lost points. Make your **own list** of your typical mistakes."
+        ],
+        "challenge": {
+         "prompt": "Which sentence is completely correct?",
+         "options": [
+          "Their are many people who lives alone.",
+          "There are many people who live alone.",
+          "There are many people which live alone."
+         ],
+         "answer": 1,
+         "explain": "There are, and people is plural: who live. Which is not used for people."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Correct the verb: “Everybody know this song.” Everybody ___ this song.",
+          "answers": [
+           "knows"
+          ],
+          "hint": "",
+          "explain": "Everybody is singular in English.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Write the correct word (their, there or they're): My neighbours have sold ___ car.",
+          "answers": [
+           "their"
+          ],
+          "hint": "",
+          "explain": "Their shows possession: ihr Auto.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "variety",
+       "definition": "using different forms (Abwechslung)"
+      },
+      {
+       "term": "draft",
+       "definition": "first version of a text (Entwurf)"
+      },
+      {
+       "term": "to revise",
+       "definition": "to improve a text; in Britain also: to study for an exam"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "“Living in a city is expensive” is a correct sentence.",
+       "isTrue": true,
+       "explain": "The -ing form is the subject."
+      },
+      {
+       "statement": "Short sentences can be strong.",
+       "isTrue": true,
+       "explain": "Especially after a long one."
+      },
+      {
+       "statement": "“Its raining” is spelt correctly.",
+       "isTrue": false,
+       "explain": "It needs an apostrophe: It's raining = It is raining."
+      },
+      {
+       "statement": "Good texts use the most difficult words possible.",
+       "isTrue": false,
+       "explain": "Good texts use the word that fits."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What is a draft?",
+       "options": [
+        "a first version",
+        "a strong argument",
+        "a final mark"
+       ],
+       "answer": 0,
+       "explain": "You improve a draft before you hand in the text."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "I am ___ that reading helps. (überzeugt, c…)",
+       "answer": "convinced",
+       "hint": "From the verb “convince”.",
+       "exact": true
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Checking your text",
+       "items": [
+        "Put your pen down for a moment",
+        "Check all verbs for tense and -s",
+        "Check articles and prepositions",
+        "Check spelling and count the words"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Which phrase can replace “I think”?",
+       "options": [
+        "According to me,",
+        "In my view,",
+        "After my meaning,"
+       ],
+       "answer": 1,
+       "explain": "In my view and in my opinion are correct. The others are translated from German."
+      },
+      {
+       "question": "Which pair of sentences shows variety?",
+       "options": [
+        "Tea is my favourite. In summer, however, I prefer juice.",
+        "I like tea. I like milk. I like both.",
+        "I like tea and I like tea in summer and tea."
+       ],
+       "answer": 0,
+       "explain": "Different beginnings and a linking word."
+      },
+      {
+       "question": "“The dog wagged … tail.” Which word is correct?",
+       "options": [
+        "it's",
+        "it",
+        "its"
+       ],
+       "answer": 2,
+       "explain": "Its shows possession. It's means it is or it has."
+      },
+      {
+       "question": "What should you check first at the end?",
+       "options": [
+        "whether your handwriting is beautiful",
+        "whether the title is funny",
+        "whether the verbs are correct"
+       ],
+       "answer": 2,
+       "explain": "Wrong verb forms are frequent and cost points."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

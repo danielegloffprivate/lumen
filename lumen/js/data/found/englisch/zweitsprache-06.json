@@ -1,1 +1,542 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Interpreting a Text with Textual Evidence","emoji":"📚","summary":"How to read a text closely and build a written interpretation that is backed by exact words from the text.","sources":[{"kind":"url","name":"A Short Guide to Close Reading for Literary Analysis (UW–Madison Writing Center)","url":"https://writing.wisc.edu/handbook/closereading/"},{"kind":"url","name":"Using Textual Evidence: A Lit Crit Toolbox (UVM Tutor Tips)","url":"https://site.uvm.edu/tutortips/?p=1629"}]},"groups":[{"title":"Text interpretation (written)","blocks":[{"title":"Close reading and quoting as evidence","emoji":"🔍","lernziele":["zweitsprache-06"],"sources":[{"source":1,"location":"Components of a literary text; From observation to interpretation"},{"source":2,"location":"Choosing, introducing, integrating and explaining quotations"}],"overview":["Interpreting a text means making a **claim** about it. You do not retell the plot. You argue what the text means and how it creates that meaning.","First you read **closely**. Read with a pencil. Mark words that stand out. Put question marks where you are confused. Note your thoughts in the margin.","Look at four parts of the text. **Subject**: what it is about. **Form**: how it is built. **Word choice**: which words the author picked. **Theme**: the big idea that links your observations.","Then you prove your claim with **quotations**. A quote is evidence. It cannot argue alone. You introduce it, present it, and then explain how it supports your point.","Keep quotes **short**. Quote only when the exact wording matters. Otherwise paraphrase and still give the location."],"intro":{"hook":"A quote without an explanation is like a witness who walks into court and says nothing.","why":"In the Matura you must interpret an English text in writing and refer to specific text elements. Examiners want proof from the text, not just your opinion.","goals":["You can read a text closely by looking at subject, form, word choice and theme.","You can turn observations into a clear claim about the text.","You can introduce, integrate and explain short quotations as evidence."]},"keyPoints":["An interpretation is an **argument** about the text, not a summary of it.","Close reading checks **subject, form, word choice and theme**.","Assume every word matters at first. Ask why the author chose this word and not a synonym.","A theme is the idea that **connects** several observations.","Use the pattern: **introduce → quote → explain**. Never end a paragraph on a bare quote.","Quote the shortest passage that proves your point. Mark any change to a quote with **[brackets]**."],"examples":[{"concept":"Word choice","example":"A story calls a new house \"a cage with curtains\". The word \"cage\" is surprising for a home. You ask: why does the narrator feel trapped?"},{"concept":"Dissonance","example":"A poem describes a sunny wedding day with words like \"cold\" and \"grey\". The clash between image and words is a clue that something is wrong."},{"concept":"Signal phrase","example":"Weak: \"I was alone.\" This shows she is sad. Better: The narrator admits that she felt \"alone\" even at her own party, which suggests her loneliness comes from inside, not from her situation."},{"concept":"Brackets","example":"Original: \"I hate this town.\" In your sentence: Tom says he \"hate[s] this town\". The bracket marks the change you made to fit your grammar."}],"story":{"title":"The Exam Room","setting":"You sit in your English exam. The task: interpret a short story about a girl who leaves her village.","ending":"You hand in an essay where every claim stands on words from the text. That is exactly what the examiners want.","scenes":[{"heading":"The first read","narration":["You read the story once. You have a pencil in your hand. The word \"cage\" appears three times.","Close reading looks at four parts of a text: **subject** (what it is about), **form** (how it is built), **word choice** (also called **diction**) and **theme** (the big idea). The author's life is not one of them.","Assume at first that every word matters. Words that **clash** with what they describe are a strong clue. A home called \"a cage\", a wedding called \"cold\": ask what the clash suggests."],"challenge":{"prompt":"What do you do with this repeated word?","options":["Ignore it, it is just style","Mark it and note why it might repeat","Count all the words in the text"],"answer":1,"explain":"Repeated words are worth marking. Repetition often points to an important idea."},"practice":[{"type":"gap","prompt":"Close reading looks at subject, form, word choice and ___, the big idea behind the text.","answers":["theme","the theme"],"hint":"It begins with 't' and is not the topic of one paragraph.","explain":"The four parts are subject, form, word choice (diction) and theme. The author's life is not one of them."},{"type":"choice","prompt":"In a story, a birthday party is described with 'silent', 'pale' and 'buried'. What is the best question to ask?","options":["Did the author hate birthdays?","How many guests were at the party?","Are the words spelled correctly?","What do these words of death suggest about the party?"],"answer":3,"explain":"The words clash with a happy event. A clash like this is a strong clue to a deeper meaning."}]},{"heading":"A look at the form","narration":["On the next page the girl finds a poem in **free verse**: no rhyme, no regular rhythm. That is a choice too. The missing order can fit her restless mood.","A strict form also has traditions. A **sonnet** has fourteen lines and a fixed rhyme scheme, often split into an octave of eight lines and a sestet of six. If a poet breaks the pattern, the break may signal a disruption. It is worth interpreting."],"challenge":{"prompt":"A poem rhymes perfectly until its last line, which rhymes with nothing. What do you do?","options":["Correct the line in your notes","Ask what this break might express","Skip it, since content matters more"],"answer":1,"explain":"A break in a pattern draws attention to itself. An interpreter asks what it does for the meaning.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"A poem with fourteen lines and a fixed rhyme scheme is called a ___.","answers":["sonnet"],"hint":"Shakespeare wrote 154 of them.","explain":"A sonnet is often split into an octave (eight lines) and a sestet (six lines)."},{"type":"choice","prompt":"A poem about life in the army has short lines with exactly the same rhythm. Which sentence interprets the form?","options":["The poem has short lines.","The strict rhythm echoes the marching and the lack of freedom.","The poem would sound better in free verse.","The poet probably had little time."],"answer":1,"explain":"An interpretation links the form to the meaning. The first sentence only describes it."}]},{"heading":"Finding the theme","narration":["Your notes show: \"cage\", a locked gate, and a bird the girl sets free. They all seem connected."],"challenge":{"prompt":"Which theme links these observations?","options":["Freedom versus being trapped","Cooking traditions","The weather in the village"],"answer":0,"explain":"A theme is the idea that connects several observations. Cage, gate and freed bird all point to freedom and captivity."},"practice":[{"type":"choice","prompt":"A story shows a boy who hides his accent, throws away his old clothes and gives a false name. Which is the best THEME?","options":["A boy and his clothes","The boy gives a false name","The wish to belong and the loss of identity","Moving to another country is expensive"],"answer":2,"explain":"A theme connects all the observations and is a big idea. The other options are a topic, a detail or something the story does not show."},{"type":"gap","prompt":"One observation is only a detail. A theme must ___ several observations.","answers":["connect","link","join","unite","combine","tie together"],"hint":"It works like a thread through beads.","explain":"A theme is the idea that links several of your observations."}]},{"heading":"Writing the claim","narration":["You start your first paragraph. You want to show you understand the text.","An **interpretation** is an argument about the text, not a summary of it. You say what the text means and how it creates that meaning. Then you prove it with evidence from the text."],"challenge":{"prompt":"Which opening is an interpretation?","options":["The girl grows up in a small village, and later she decides to leave it.","The story has many characters, and most of them live in the same village.","The village is a prison the girl must escape to become herself."],"answer":2,"explain":"Retelling the plot is not interpretation. A claim argues what the text means."},"practice":[{"type":"choice","prompt":"Which sentence is a claim that you could defend in an essay?","options":["Mr Reed sells his piano in chapter three.","The story has five chapters and two main characters.","I liked the ending of the story very much.","By selling his piano, Mr Reed gives up his last hope."],"answer":3,"explain":"It says what an event means, and someone could disagree. The others give plot, facts or taste."},{"type":"gap","prompt":"An essay that only retells what happens in the story is a ___, not an interpretation.","answers":["summary","plot summary","retelling"],"hint":"It shortens the plot.","explain":"An interpretation argues what the text means and proves it with evidence."}]},{"heading":"The passage that does not fit","narration":["Then you find a problem. In one scene the village baker is warm and helpful. That does not fit your claim about the prison.","You do not hide it. Ignoring evidence that complicates your argument is a mistake. You address the passage and **refine** your claim: the village has kind people, but its rules still lock the girl in."],"challenge":{"prompt":"What did the baker scene do for your essay?","options":["It proved that your whole claim was wrong","It gave you a plot detail to retell","It made your claim more exact"],"answer":2,"explain":"Evidence that complicates your view is useful. You take it seriously and sharpen the claim.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Evidence that does not fit is useful: you address it and ___ your claim, so that it becomes more exact.","answers":["refine","sharpen","adjust","improve","adapt","revise"],"hint":"The same verb is used for making sugar or oil purer.","explain":"You do not hide the passage. You make your claim more precise."},{"type":"choice","prompt":"Your claim: 'The father is cold.' Then you read that he secretly repairs his son's bike at night. Which refined claim is best?","options":["The father cares for his son but cannot show it openly.","The father is cold, and the bike is not important.","The father is the warmest person in the story.","The story contradicts itself, so no claim is possible."],"answer":0,"explain":"This claim explains both the cold behaviour and the secret help. The others ignore part of the evidence."}]},{"heading":"Using the quote","narration":["You want to use the line where the girl calls her home \"a cage\".","A **signal phrase** introduces the quote and names its speaker: \"the narrator **admits** that…\", \"the girl **suggests** that…\". Never end a paragraph on a bare quote.","Quote the shortest passage that proves your point, and only when the exact wording matters. Otherwise **paraphrase** and still give the location, for example the line number."],"challenge":{"prompt":"How should you use it?","options":["Write the quote alone as the last sentence of the paragraph","Introduce it, quote it, then explain how it supports your claim","Copy the whole page to be safe"],"answer":1,"explain":"Introduce, quote, explain. A quote does not speak for itself, and long copied passages weaken your argument."},"practice":[{"type":"choice","prompt":"Which sentence introduces a quote with a signal phrase?","options":["'I had no friends.' This is in line 12.","The boy is lonely. 'I had no friends.'","The narrator admits that he 'had no friends' (line 12).","'I had no friends', and so on."],"answer":2,"explain":"The signal phrase 'The narrator admits that' names the speaker and leads into the quote."},{"type":"gap","prompt":"The exact wording does not matter, so you put the passage in your own words and give the line. You ___ it.","answers":["paraphrase"],"hint":"The noun and the verb look the same.","explain":"Quote only when the exact wording matters. Otherwise paraphrase and still give the location."}]},{"heading":"Fitting the grammar","narration":["The text says \"I feel trapped.\" Your sentence is about the girl in the third person.","Often you need no change at all. You just start the quote later. The text says \"We had nothing left.\" You write: They say they \"had nothing left.\" If you do have to change something inside the quote, **the reader must be able to see it**."],"challenge":{"prompt":"How do you change the quote correctly?","options":["The girl says she \"feel[s] trapped\".","The girl says she \"feels trapped\" (no marking).","Change it to \"she is totally locked in\" in quotation marks."],"answer":0,"explain":"Quote exactly. If you change a verb form to fit your sentence, mark it with brackets."},"practice":[{"type":"choice","prompt":"Original: 'I hate this town.' Which sentence is correct?","options":["The boy says he 'hates this town'.","The boy says he 'hate[s] this town'.","The boy says he 'hate this town'.","The boy says he '(hates) this town'."],"answer":1,"explain":"You changed the verb form, so the added letter goes in square brackets."},{"type":"gap","prompt":"Original: 'I lost my way.' You write: She says she lost '[___] way.' Which word goes in the brackets?","answers":["her"],"hint":"The sentence is now about 'she'.","explain":"'My' becomes 'her' to fit your sentence. The brackets show that you changed the word."}]}]},"terms":[{"term":"Close reading","definition":"Careful, detailed analysis of how a text works, down to single words."},{"term":"Subject","definition":"What a text is about: its plot, main topics and images."},{"term":"Form","definition":"How a text is built: structure, point of view, sections, genre, and in poems line breaks, rhythm and rhyme."},{"term":"Diction","definition":"The author's choice of words, including their connotations."},{"term":"Theme","definition":"A major idea in a text that links several observations."},{"term":"Signal phrase","definition":"Words that introduce a quote and show who is speaking, e.g. \"the narrator admits\"."},{"term":"Volta","definition":"The turn in a sonnet, between the octave and the sestet."}],"facts":[{"statement":"A literary interpretation should make a claim about the text.","isTrue":true,"explain":"Literary analysis argues something about the text."},{"statement":"A good quote speaks for itself and needs no explanation.","isTrue":false,"explain":"You must explain how the quote supports your point."},{"statement":"Changes you make to a quote should be marked with brackets.","isTrue":true,"explain":"Brackets show where you changed a word to fit your sentence."},{"statement":"You should quote long passages so the reader sees everything.","isTrue":false,"explain":"Quote the least text that makes your point."},{"statement":"Words that clash with what they describe can be a useful clue.","isTrue":true,"explain":"Such dissonance often raises the first real questions about a text."},{"statement":"You should leave out evidence that complicates your argument.","isTrue":false,"explain":"Ignoring evidence that complicates your claim is a pitfall."},{"statement":"In free verse, the lack of rhyme is also a formal choice.","isTrue":true,"explain":"Even the absence of rhyme or regular rhythm is part of the form."},{"statement":"If a passage can be paraphrased without losing meaning, you must still quote it word for word.","isTrue":false,"explain":"Paraphrase it instead, but still give its location."}],"quiz":[{"question":"What is the main goal of a written text interpretation?","options":["Retell the plot","Argue what the text means and how","List all the characters","Give your opinion without evidence"],"answer":1,"explain":"An interpretation makes a claim about meaning and supports it with evidence from the text."},{"question":"Which is NOT one of the four components of close reading in the guide?","options":["Subject","Form","Word choice","Author's biography"],"answer":3,"explain":"The four components are subject, form, word choice and theme."},{"question":"What is a theme?","options":["The most important event in the plot","A big idea that links observations","A short summary of the whole text","The image that recurs most often"],"answer":1,"explain":"A theme connects several observations and questions."},{"question":"What should come after a quote in your paragraph?","options":["Nothing; the quote speaks for itself","A second quote to back up the first","How the quote supports your claim","A summary of the whole text"],"answer":2,"explain":"Introduce, quote, then explain."},{"question":"When should you paraphrase instead of quoting?","options":["When exact wording does not matter","Never; quoting is always more precise","Only when you write about poems","Whenever the quote is very short"],"answer":0,"explain":"Quote only when the exact words matter; otherwise paraphrase and cite the location."},{"question":"What does a signal phrase do?","options":["It sums up the essay's argument","It introduces the quote and its speaker","It replaces the quote with a paraphrase","It gives the line number of the quote"],"answer":1,"explain":"Signal phrases like \"suggests\" or \"admits\" introduce the quote and its speaker."}],"cloze":[{"sentence":"Literary interpretation is an ___ about the text, not a summary.","answer":"argument","hint":"You make a claim and prove it."},{"sentence":"The idea that links several of your observations is the ___.","answer":"theme","hint":"The big idea of the text."},{"sentence":"If you change a word inside a quote, mark it with ___.","answer":"brackets","hint":"[like this]"},{"sentence":"The author's choice of words is called ___.","answer":"diction","hint":"Also called word choice."},{"sentence":"Verbs like \"suggests\" or \"admits\" are used in a signal ___.","answer":"phrase","hint":"It introduces a quote."}],"sequences":[{"prompt":"Put the steps from reading to a finished claim in order.","items":["Read with a pencil and mark striking words","Note observations and questions on subject, form, word choice","Look for connections that point to a theme","Make a claim and support it with short quotes"]}],"exam":[{"question":"A student writes: \"The narrator is lonely. 'I sat by myself every evening.'\" The paragraph ends there. What is the main problem?","options":["The quote is too short","The quote is not explained","There is no plot summary","The quote should be a block quote"],"answer":1,"explain":"Ending on a bare quote is a pitfall. The student must explain how the quote proves the claim."},{"question":"A poem about a joyful festival repeatedly uses \"ash\", \"dust\" and \"silence\". Which interpretation step fits best?","options":["Treat these words as mere decoration","Ask what the clash suggests","Count the stanzas and the rhyme scheme","Summarise the festival scene by scene"],"answer":1,"explain":"Words that clash with what they describe are a clue worth questioning."},{"question":"Your claim: the city in a novel feels hostile. You found a passage that shows a kind stranger helping the hero. What should you do?","options":["Leave the passage out of your essay","Address it and refine your claim","Drop your claim and pick a new topic","Quote it and say nothing about it"],"answer":1,"explain":"Do not ignore evidence that complicates your argument; use it to sharpen your claim."},{"question":"Original line: \"We were never free.\" Which integration is correct in a sentence about \"they\"?","options":["They admit they \"were never free.\"","They admit they \"was never free.\"","They admit that \"they were totally free never.\"","They admit \"we were never free\" means nothing."],"answer":0,"explain":"The original words fit the sentence without change, so they are quoted exactly."},{"question":"Why might an author write a sonnet but break its usual rhyme scheme in the sestet?","options":["By accident; such breaks carry no meaning","To signal a disruption worth interpreting","Because sestets in sonnets never rhyme","To fit the poem onto fewer lines"],"answer":1,"explain":"Deviations from a form's tradition can carry meaning, as in Frost's \"Design\"."},{"question":"Which paragraph structure is strongest for an exam interpretation?","options":["Three quotes in a row, then one comment","Plot summary, then your personal feelings","Claim, introduced quote, explanation","A long block quote, then a short summary"],"answer":2,"explain":"A claim supported by a short, introduced and explained quote is the core pattern."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Interpreting a text",
+  "emoji": "🔎",
+  "summary": "How to read closely, move from observation to meaning and prove an interpretation with short quotations.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Hermeneutik",
+    "url": "https://de.wikipedia.org/wiki/Hermeneutik"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Liste rhetorischer Stilmittel",
+    "url": "https://de.wikipedia.org/wiki/Liste_rhetorischer_Stilmittel"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Gedichtinterpretation",
+    "url": "https://de.wikipedia.org/wiki/Gedichtinterpretation"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Erzählperspektive",
+    "url": "https://de.wikipedia.org/wiki/Erzählperspektive"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Interpreting a text",
+   "blocks": [
+    {
+     "title": "From observation to meaning",
+     "lernziele": [
+      "zweitsprache-06"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Hermeneutik, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Gedichtinterpretation, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Two different jobs.** A **summary** says what happens. An **interpretation** (Deutung) says what it **means** and how the text shows it.",
+      "**Collect observations.** Strange words, repetition, contrasts (light and dark), weather and places, what people do with their hands, what nobody says.",
+      "**Connect them.** One observation is weak. Two or three that point in the **same direction** make a strong interpretation.",
+      "**Stay with the text.** Different readers may find different meanings. But each meaning must **fit the words**. What you know about the whole text helps you with the details, and the other way round."
+     ],
+     "intro": {
+      "hook": "A sunny wedding, and the writer uses the word “cold” three times. That is no accident.",
+      "why": "",
+      "goals": [
+       "You can collect observations in a text and turn them into an interpretation."
+      ]
+     },
+     "keyPoints": [
+      "Observation → question → meaning. Never jump over the observation."
+     ],
+     "examples": [
+      {
+       "concept": "Observation",
+       "example": "The word “grey” appears three times on one page."
+      },
+      {
+       "concept": "Question",
+       "example": "Why grey, if it is a sunny day?"
+      },
+      {
+       "concept": "Meaning",
+       "example": "The colour shows how empty the day feels to the bride."
+      }
+     ],
+     "story": {
+      "title": "From observation to meaning",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Something does not fit",
+        "narration": [
+         "Invented text: “The sun shone on the church. Everyone laughed. Nora's hands were **cold**, and the flowers looked **grey**.” Sun and laughter on one side, cold and grey on the other. This **contrast** is the door into the text: perhaps Nora does not want this wedding."
+        ],
+        "challenge": {
+         "prompt": "“The sun shone and everyone laughed. Nora's hands were cold, and the flowers looked grey.” What does the contrast suggest?",
+         "options": [
+          "The weather is about to change.",
+          "Nora does not share the happy mood.",
+          "The flowers are old and cheap."
+         ],
+         "answer": 1,
+         "explain": "Everything around her is bright. The words about her are cold and grey."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Which sentence is an observation, not an interpretation?",
+          "options": [
+           "He is afraid of his father.",
+           "He looks at the door four times.",
+           "He feels trapped in the house."
+          ],
+          "answer": 1,
+          "explain": "You can count it in the text. Fear and feeling trapped are meanings."
+         }
+        ]
+       },
+       {
+        "heading": "Plot or meaning?",
+        "narration": [
+         "Plot: “Jim gives away his coat.” Meaning: “Jim wants to **leave his old life behind**.” Verbs help you to go deeper: this **shows**, **suggests**, **reveals** (enthüllt), **implies** (deutet an), **symbolises** that …"
+        ],
+        "challenge": {
+         "prompt": "Which sentence is an interpretation?",
+         "options": [
+          "Jim gives his coat to a stranger.",
+          "Giving away the coat suggests a new beginning.",
+          "Jim walks home without his coat."
+         ],
+         "answer": 1,
+         "explain": "It says what the action means. The others only tell the events."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Complete (andeuten, with -s): The dark sky ___ that something bad will happen.",
+          "answers": [
+           "suggests",
+           "implies",
+           "hints",
+           "indicates",
+           "signals",
+           "foreshadows"
+          ],
+          "hint": "",
+          "explain": "Suggest and imply are typical verbs for interpretation.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "Which two clues support “The family is not close”?",
+          "options": [
+           "They live in a house, and it has four rooms.",
+           "They have a dog, and it is brown.",
+           "They eat in silence, and nobody uses first names."
+          ],
+          "answer": 2,
+          "explain": "Silence and missing names both show distance."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "interpretation",
+       "definition": "what you think a text means, with reasons"
+      },
+      {
+       "term": "observation",
+       "definition": "something you can really see in the text"
+      },
+      {
+       "term": "contrast",
+       "definition": "a strong difference, for example light and dark"
+      },
+      {
+       "term": "close reading",
+       "definition": "looking carefully at single words and sentences"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "“The narrator repeats the word alone” is an observation.",
+       "isTrue": true,
+       "explain": "You can point to it in the text."
+      },
+      {
+       "statement": "Two different interpretations can both be good.",
+       "isTrue": true,
+       "explain": "If both are supported by the text."
+      },
+      {
+       "statement": "An interpretation tells the plot again in other words.",
+       "isTrue": false,
+       "explain": "That is a summary."
+      },
+      {
+       "statement": "One single word is always enough to prove an interpretation.",
+       "isTrue": false,
+       "explain": "Look for several clues that fit together."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What makes an interpretation convincing?",
+       "options": [
+        "It is as long as possible.",
+        "It rests on several clues in the text.",
+        "It agrees with the teacher."
+       ],
+       "answer": 1,
+       "explain": "You must be able to show where your idea comes from."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "A summary says what happens. An interpretation says what it ___. (bedeutet)",
+       "answer": "means",
+       "hint": "The noun is “meaning”.",
+       "exact": true
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "From reading to interpretation",
+       "items": [
+        "Notice something special in the text",
+        "Ask why it is there",
+        "Look for other places that fit",
+        "Write down the meaning with your clues"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "“The narrator describes the same empty street at the beginning and at the end.” What is this?",
+       "options": [
+        "an observation",
+        "an interpretation",
+        "a personal opinion"
+       ],
+       "answer": 0,
+       "explain": "It can be seen in the text. The next step is to ask why."
+      },
+      {
+       "question": "Which verb belongs to an interpretation?",
+       "options": [
+        "repeats",
+        "symbolises",
+        "contains"
+       ],
+       "answer": 1,
+       "explain": "Symbolises gives a meaning. Repeats and contains describe what is there."
+      },
+      {
+       "question": "In a story, a bird flies out of an open window just after Mary leaves her job. What is a sensible interpretation?",
+       "options": [
+        "Mary works in a zoo.",
+        "The bird stands for her new freedom.",
+        "Somebody forgot to clean the window."
+       ],
+       "answer": 1,
+       "explain": "Both leave a closed space. The two events fit together."
+      },
+      {
+       "question": "Two readers interpret a story differently. When is that fine?",
+       "options": [
+        "when both can support their view with the text",
+        "when both like the story",
+        "never, because a text has only one meaning"
+       ],
+       "answer": 0,
+       "explain": "The text decides which meanings are possible, not taste."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Quoting and explaining",
+     "lernziele": [
+      "zweitsprache-06"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Wikipedia – Liste rhetorischer Stilmittel, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Gedichtinterpretation, CC BY-SA 4.0"
+      },
+      {
+       "source": 4,
+       "location": "Wikipedia – Erzählperspektive, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Point – Evidence – Explanation.** 1. Say your **point**. 2. Give **evidence**: a short quotation (Zitat). 3. **Explain** how the words support your point. The third step is the most important one.",
+      "**Short quotations.** Often two to six words are enough. Build them into your own sentence: The town is described as “grey and silent”.",
+      "**Change nothing secretly.** If you must change a word for grammar, use square brackets. If you leave something out, write […]. Name the **line**: (l. 12).",
+      "**Devices.** Name a device only if you can explain its **effect**. Common ones: metaphor, simile (Vergleich with like or as), personification, repetition, contrast."
+     ],
+     "intro": {
+      "hook": "Without a quotation, it is only your opinion. With one, it is evidence (ein Beleg).",
+      "why": "",
+      "goals": [
+       "You can build a paragraph with point, quotation and explanation."
+      ]
+     },
+     "keyPoints": [
+      "Never let a quotation stand alone. Say what it shows."
+     ],
+     "examples": [
+      {
+       "concept": "Point",
+       "example": "The narrator feels lost in the city."
+      },
+      {
+       "concept": "Evidence",
+       "example": "He calls the streets “a grey sea without a shore” (l. 8)."
+      },
+      {
+       "concept": "Explanation",
+       "example": "The metaphor shows that he sees no safe place anywhere."
+      }
+     ],
+     "story": {
+      "title": "Quoting and explaining",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "The quotation in your sentence",
+        "narration": [
+         "Original: “I hate this town.” Your sentence is about Tom (he), so the grammar must fit: Tom says that he “hate**[s]** this town” (l. 3). Or choose fewer words and avoid the problem: Tom feels only **hatred** for the place."
+        ],
+        "challenge": {
+         "prompt": "Which quotation is used correctly?",
+         "options": [
+          "The sea is described as “a tired animal” (l. 5).",
+          "The sea is “like a tired animal” shows the mood.",
+          "The text says. “A tired animal”. That is good."
+         ],
+         "answer": 0,
+         "explain": "The quotation is part of a complete, correct sentence, with the line number."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "What does […] mean inside a quotation?",
+          "options": [
+           "Some words have been left out.",
+           "The reader should pause here.",
+           "There is a mistake in the text."
+          ],
+          "answer": 0,
+          "explain": "You may shorten a quotation, but you must show it."
+         }
+        ]
+       },
+       {
+        "heading": "Explain the effect",
+        "narration": [
+         "Invented line: “The **house held its breath**.” Weak: “This is a personification.” Strong: “The **personification** makes the house seem alive and **afraid**, so the reader expects something terrible.” First the name, then the **effect on the reader**."
+        ],
+        "challenge": {
+         "prompt": "“The house held its breath.” Which explanation is best?",
+         "options": [
+          "It is a personification, and this is a device.",
+          "Houses cannot really breathe, so it is wrong.",
+          "The house seems to be afraid, so we expect danger."
+         ],
+         "answer": 2,
+         "explain": "It explains what the image makes us feel."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Name the device: “Her voice was like broken glass.” This comparison with “like” is a ___.",
+          "answers": [
+           "simile",
+           "comparison"
+          ],
+          "hint": "",
+          "explain": "With like or as it is a simile. Without them it would be a metaphor.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Name the device: “His words were knives.” This image without “like” is a ___.",
+          "answers": [
+           "metaphor"
+          ],
+          "hint": "",
+          "explain": "The words are called knives directly.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "Which ending explains the quotation? The path is “endless and black”, …",
+          "options": [
+           "which shows that she has lost all hope.",
+           "which is a quotation from line four.",
+           "which comes before the next sentence."
+          ],
+          "answer": 0,
+          "explain": "Only this ending says what the words mean for the character."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "quotation",
+       "definition": "exact words from the text in quotation marks"
+      },
+      {
+       "term": "evidence",
+       "definition": "proof, a place in the text that supports your point"
+      },
+      {
+       "term": "metaphor",
+       "definition": "an image without “like”: the city is a sea"
+      },
+      {
+       "term": "simile",
+       "definition": "a comparison with “like” or “as”: as cold as ice"
+      },
+      {
+       "term": "personification",
+       "definition": "a thing acts like a person: the wind whispers"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "“As white as snow” is a simile.",
+       "isTrue": true,
+       "explain": "It compares with “as … as”."
+      },
+      {
+       "statement": "Square brackets show that you have changed a word.",
+       "isTrue": true,
+       "explain": "He says that he “hate[s]” the town."
+      },
+      {
+       "statement": "A long quotation is better because you need to write less yourself.",
+       "isTrue": false,
+       "explain": "The reader wants your explanation."
+      },
+      {
+       "statement": "It is enough to name a device.",
+       "isTrue": false,
+       "explain": "You must say what effect it has."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What should follow directly after a quotation?",
+       "options": [
+        "another quotation",
+        "the end of the essay",
+        "your explanation"
+       ],
+       "answer": 2,
+       "explain": "The reader wants to know what you see in these words."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Point – evidence – ___: these are the three steps of a good paragraph. (explain)",
+       "answer": "explanation",
+       "hint": "The noun of the verb “explain”.",
+       "exact": true
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Building a paragraph",
+       "items": [
+        "State your point in one sentence",
+        "Introduce a short quotation",
+        "Explain what its words show",
+        "Link back to your point"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Which one is a simile?",
+       "options": [
+        "The wind sang.",
+        "He ran like the wind.",
+        "He was a lion."
+       ],
+       "answer": 1,
+       "explain": "Like shows the comparison. The wind sang is personification, he was a lion is a metaphor."
+      },
+      {
+       "question": "Put into the right order: explanation (E), point (P), quotation (Q).",
+       "options": [
+        "Q – E – P",
+        "P – Q – E",
+        "E – Q – P"
+       ],
+       "answer": 1,
+       "explain": "First say your point, then prove it, then explain the proof."
+      },
+      {
+       "question": "Which sentence shows the effect of a repetition?",
+       "options": [
+        "The word “never” is used five times.",
+        "The writer likes the word “never”.",
+        "The repeated “never” shows how final her decision is."
+       ],
+       "answer": 2,
+       "explain": "It goes from the observation to the meaning."
+      },
+      {
+       "question": "What is wrong? The narrator is sad “I had nobody to talk to”.",
+       "options": [
+        "The quotation is too short.",
+        "The quotation is not linked to the sentence.",
+        "The narrator may not be sad."
+       ],
+       "answer": 1,
+       "explain": "Better: The narrator feels lonely because he has “nobody to talk to”."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

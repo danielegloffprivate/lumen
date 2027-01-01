@@ -1,0 +1,229 @@
+# Analysing a text and finding its core | 🔍
+SUM How to find topic, main idea and structure of an English text and separate important points from details.
+SRC Wikipedia – Argument | https://de.wikipedia.org/wiki/Argument
+SRC Wikipedia – Erörterung | https://de.wikipedia.org/wiki/Erörterung
+SRC Wikipedia – Liste rhetorischer Stilmittel | https://de.wikipedia.org/wiki/Liste_rhetorischer_Stilmittel
+SRC Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen | https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen
+LIC CC BY-SA 4.0
+
+== Topic, main idea, details
+FROM 1 4
+HOOK “What is the text about?” – “Bikes.” Right, but that is only the topic. What does it say about bikes?
+GOAL You can name the topic and the main idea of a text and separate them from details.
+FIG 1.0 intro :: The topic is the name of the whole thing. The main idea carries it, the details lie on top.
+T **Topic** (Thema): what the text is about. One or two words are enough: “cycling to school”.
+T **Main idea** (Kernaussage): what the text **says** about the topic. It is always a full sentence: “Cycling to school is good for teenagers and for cities.”
+T **Supporting details:** reasons, examples, numbers and quotes. They make the main idea stronger. If you take one away, the main idea is still there.
+T **Where to look.** In factual texts each paragraph usually has one point. It is often in the first sentence (**topic sentence**), but it may also come last or only be implied.
+K Topic = a few words. Main idea = a full sentence. Detail = could be left out.
+E Topic :: homework
+E Main idea :: Homework helps only when it is short and has a clear purpose.
+E Detail :: In one class, pupils with ten short tasks learnt more than pupils with two long ones.
+D topic :: the subject of a text, in a few words
+D main idea :: the most important message, in a full sentence
+D supporting detail :: example, number or reason for the main idea
+D topic sentence :: the sentence with the point of a paragraph
+W A main idea can be written as a full sentence. :: It says something about the topic.
+W An example is usually a detail. :: It supports the point but is not the point.
+F “Social media” is a good main idea. :: That is only a topic. What does the text say about it?
+F The topic sentence is always the first sentence. :: Often, but not always. It can also come at the end.
+C The sentence with the main point of a paragraph is called the topic ___. (Satz) :: sentence :: A group of words that ends with a full stop.
+O Finding the main idea :: Ask what the text is about: the topic :: Ask what it says about this topic :: Write the answer as one full sentence :: Check: do most details support this sentence?
+S Words that come back
+FIG 1.1 0 :: A word that keeps coming back leads you to the topic.
+N Invented text: “More and more pupils come by **bike**. The school has built a roof for two hundred **bikes**. ‘**Cycling** wakes me up,’ says one girl.” The words bike and cycling **come back** in different forms. That is the quickest way to the topic.
+Q “The library is full at noon. Students read there, sleep there, even eat there. Some call the library their second home.” What is the topic?
+- where students like to eat
++ how students use the library
+- the history of libraries
+! The library appears in every sentence, together with what students do there.
+P Which one is a main idea and not just a topic?
+- plastic in the sea
+- the big problem of plastic waste in the sea
++ Plastic in the sea harms animals and people.
+! It is a full sentence and says something about the topic.
+S What could you leave out?
+FIG 1.2 1 :: The details are the legs. They hold up the main idea.
+N Invented text: “Cycling to school has clear benefits (Vorteile). It costs almost nothing. It keeps you fit. And it cuts traffic.” The first sentence is the **table top**, the other three are the **legs**. Test: Could the sentence stand alone as a summary? Only the first one can.
+Q “Dogs help their owners in many ways. They make people go outside. They keep them company. They even lower stress.” Which sentence is the main idea?
++ Dogs help their owners in many ways.
+- They make people go outside.
+- They even lower the stress of their owners.
+! The other sentences are examples of how dogs help.
+P “Small shops are disappearing. Last year, for example, the bakery in our street closed after eighty years.” What is the bakery?
+- the topic of the whole text
++ an example
+- the writer's conclusion
+! “For example” shows a detail that supports the point.
+G Complete: Words like “for ___” show you that a detail follows. :: example | instance ! For example and for instance introduce details.
+Z What is the best description of a main idea?
+- the most surprising number
+- the last word of the text
++ what the text says about its topic
+! The topic is the subject. The main idea is the message.
+X “Teenagers need more sleep than adults. But school starts at 7.30, and many go to bed after eleven. So they are tired all week.” What is the main idea?
++ Many teenagers do not get enough sleep.
+- Schools should be closed on Mondays.
+- Adults go to bed after eleven.
+! Need, early start and late bedtime all lead to this point.
+X Which one is only a topic?
+- Tourism brings money but also noise.
++ tourism in the Alps
+- Tourism has changed our village.
+! It is not a full sentence and says nothing about tourism yet.
+X “Learning an instrument trains the memory. It also teaches patience. Above all, it is fun.” Which point is the most important for the writer?
+- patience
+- memory
++ fun
+! “Above all” (vor allem) marks the strongest point.
+X How can you test whether a sentence is a detail?
+- Count its words.
++ Leave it out and see if the message stays.
+- Check whether it has a question mark.
+! Without a detail the main idea is still clear.
+
+== How a text is built
+FROM 1 2
+HOOK However, therefore, for example: small words tell you where the text is going.
+GOAL You can describe the structure of a text and follow its line of argument.
+T **Signal words.** They are like road signs. **Addition:** also, moreover. **Contrast** (Gegensatz): but, however, on the other hand. **Reason and result:** because, therefore. **Conclusion:** so, in short, all in all.
+T **An argument** has a **claim** (Behauptung), at least one **reason** (Begründung) and often an **example or fact**. Ask: What does the writer want me to believe? Why should I?
+T **Common structures.** Problem – causes – solution. One side – other side – own view. First – then – finally (time order). Claim – reasons – conclusion.
+T **Fact or opinion?** A **fact** can be checked: “The school has 600 pupils.” An **opinion** is a view: “The school is too big.” Words like should, better, unfortunately (leider) show opinion.
+K After “but” and “however” you usually find what really matters to the writer.
+E Claim :: Schools should start later.
+E Reason :: because teenagers learn better when they have slept enough
+E Example :: At one school, marks went up after the change.
+D claim :: what somebody says is true
+D reason :: why it should be true
+D contrast :: difference, opposite
+D conclusion :: final point that follows from the rest
+W “The town has 9,000 inhabitants” is a fact. :: You can check it.
+W “However” signals a contrast. :: The next idea goes in another direction.
+F “This is the best film of the year” is a fact. :: “Best” is a judgement, so it is an opinion.
+F An argument is always a quarrel between two people. :: In a text it is a claim with reasons.
+C I like the city. ___, it is too loud for me. (jedoch, h…) :: however :: A contrast word with seven letters, with a comma after it.
+O Order the parts of a problem text :: The river smells and fish are dying. :: Two factories let dirty water into it. :: They should clean their water first. :: Then children could swim there again.
+S Follow the road signs
+N Invented text: “Electric scooters are quick and quiet. **However**, they often lie across the pavement. **Therefore**, the city wants fixed parking places.” Advantage, **contrast**, result. You can follow the line of thought even if you do not know every word.
+Q “The phone is cheap. However, its battery lasts only three hours.” What does “however” introduce?
+- another advantage
++ a disadvantage
+- an example
+! However shows a contrast, here between a good and a bad point.
+G Complete: The road was closed. ___, we took the train. (result) :: therefore | so | thus | as a result | consequently | hence | for this reason | for that reason | as a consequence | accordingly ! The second sentence is the result of the first.
+P Which structure does this text have? “Our lake is full of rubbish. People leave it after parties. More bins and fines could help.”
+- one side, other side, own view
+- first, then, finally
++ problem, cause, solution
+! Rubbish is the problem, parties are the cause, bins and fines the solution.
+S Fact or opinion?
+N Invented text: “The new cinema has six halls. It opened in May. **Sadly**, it shows **far too few** films for children.” The first two sentences can be **checked**. “Sadly” and “far too few” show what the writer **thinks**. Good analysis keeps the two apart.
+Q Which sentence is an opinion?
+- The museum was built in 1932.
+- The ticket costs 12 francs.
++ The ticket is far too expensive.
+! “Far too expensive” is a judgement. The price itself can be checked.
+P Which word shows the writer's opinion? “Unfortunately, the swimming pool closes in October.”
++ unfortunately
+- October
+- closes
+! Unfortunately = leider. It shows that the writer is sorry about it.
+G Complete: “Parents should read to their children” is a claim. “Because it helps them learn new words” is the ___. :: reason | justification | explanation | argument ! A reason answers the question why.
+Z Which word introduces a conclusion?
+- although
++ all in all
+- moreover
+! All in all = alles in allem. It sums the text up.
+X Which sentence is a claim?
++ Cities should have fewer cars.
+- Our city has two bridges.
+- I saw three cars this morning.
+! “Should” shows what the writer wants others to believe.
+X A text first gives two advantages and then says “On the other hand, …”. What do you expect next?
+- a third advantage
+- a summary of the text
++ a disadvantage
+! On the other hand turns to the other side.
+X “Many people think zoos are cruel. But without zoos, some animals would no longer exist.” What is the writer's view?
+- Zoos are cruel and should close.
++ Zoos can also do something good.
+- All animals live in zoos.
+! The writer's own point comes after “But”. First comes what others think.
+X What does a text do that is built as “first – then – finally”?
++ It follows the order of time.
+- It compares two opinions.
+- It gives a cause and a solution.
+! These words tell you the order of events or steps.
+
+== Purpose, tone and reader
+FROM 3 1
+HOOK The same fact can comfort you, frighten you or sell you something.
+GOAL You can say what a text wants, how it sounds and how its words work on the reader.
+T **Purpose** (Absicht). Why was the text written? To **inform**, to **persuade** (überzeugen), to **entertain** or to **criticise**. Many texts do two things at once.
+T **Tone** (Ton). How does the voice sound? Serious, humorous, ironic, angry, warm, neutral. Adjectives and verbs show it: “the crowd **walked**” or “the crowd **stormed**”.
+T **Word choice.** “Slim”, “thin” and “skinny” describe the same body but not the same feeling. This feeling around a word is called its **connotation**.
+T **Simple devices.** **Repetition** makes something stick. A **rhetorical question** expects no answer: “Who wants to live next to an airport?” An **exaggeration** (Übertreibung) makes a point bigger: “I've told you a million times.”
+K Do not only say **what** the writer writes. Say **how** and **why**.
+E Neutral :: The teacher spoke to the class.
+E Negative :: The teacher shouted at the class.
+E Analysis sentence :: The writer uses a rhetorical question to make readers feel concerned.
+D purpose :: the reason why a text was written
+D tone :: the attitude (Haltung) you hear in a text
+D connotation :: the feeling that comes with a word
+D rhetorical question :: a question that expects no answer
+W An advertisement mostly wants to persuade. :: It may inform too, but it wants you to buy.
+W Two words with the same basic meaning can have different connotations. :: Cheap sounds worse than inexpensive.
+F Rhetorical questions ask for information. :: The answer is already clear. They want agreement.
+F “The crowd stormed in” is more neutral than “the crowd came in”. :: “Stormed” sounds wild. “Came” is neutral.
+C A question that expects no answer is a ___ question. (rhetorisch) :: rhetorical :: The German adjective is rhetorisch.
+S What does the writer want?
+N Compare two invented sentences. “The park closes at eight.” It **informs**. “Do we really want our children to play in the dark?” It wants to **persuade**: it asks a question with only one possible answer and uses the word children to touch your feelings.
+Q What is the main purpose of this sentence? “Don't wait! Buy your ticket today and save 50 per cent!”
+- to inform about history
++ to persuade
+- to criticise
+! Commands and a special price should make you act.
+P Which one is a rhetorical question?
+- What time does the film start?
+- Where did you put my keys?
++ Who doesn't want to be happy?
+! The answer is clear: everybody wants to be happy.
+S Listen to the tone
+N “My neighbour has a **dog**.” “My neighbour has a **beast** that **barks** all night.” One choice of words, and the tone turns from neutral to annoyed. In your analysis, **name the word** and say **what it does**: “The noun *beast* makes the dog sound dangerous.”
+Q “The old man shuffled along the corridor.” What does “shuffled” (schlurfte) add to “walked”?
++ It makes him seem weak or tired.
+- It makes him seem young and quick.
+- It shows that he is angry.
+! Shuffling means walking without lifting the feet properly.
+P Which word has the most negative connotation?
+- economical
+- careful with money
++ stingy
+! Stingy = geizig. The other expressions praise the same behaviour.
+G Complete: “I've told you a million times” is an ___. (Übertreibung) :: exaggeration | overstatement | hyperbole ! The number is far too big on purpose.
+Z What is the tone of “What a genius! He locked himself out again.”?
+- neutral
+- admiring
++ ironic
+! A genius would not do this again and again. The words mean the opposite.
+X What should a good analysis sentence do?
+- retell the whole story
++ name a device and its effect
+- say whether you like the topic
+! For example: “The repetition of never shows her anger.”
+X “Homes, not profits! Parks, not parking!” Which device do you notice?
++ repetition of a pattern
+- a rhetorical question
+- a long description
+! Both parts are built in the same way: … not …
+X Which sentence sounds neutral?
+- The mob rushed into the shop.
++ The customers entered the shop.
+- The herd stormed the shop.
+! Mob, herd, rushed and stormed all make the people sound wild.
+X A newspaper calls a plan “a desperate gamble”. What does this tell you?
+- The plan is about a casino.
+- The plan is certain to work.
++ The writer doubts the plan.
+! A gamble is a risky game, and desperate (verzweifelt) sounds hopeless. The words judge the plan.
