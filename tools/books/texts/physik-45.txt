@@ -1,0 +1,209 @@
+# Reflexion und Brechung | 🔍
+SUM Wie Licht zurückgeworfen wird und warum es beim Übergang in einen anderen Stoff abknickt.
+SRC Grund-Wissen – Reflexion von Licht | https://www.grund-wissen.de/physik/optik/lichtreflexion.html
+SRC Grund-Wissen – Lichtbrechung | https://www.grund-wissen.de/physik/optik/lichtbrechung.html
+LIC CC BY-NC-SA 3.0
+
+== Das Reflexionsgesetz
+FROM 1
+HOOK Ein Rückstrahler am Velo wirft das Licht immer zum Auto zurück, egal aus welcher Richtung es kommt.
+GOAL Du formulierst das Reflexionsgesetz und wendest es an.
+T Trifft Licht auf eine Fläche, wird ein Teil zurückgeworfen: Es wird **reflektiert**. Um die Richtung zu beschreiben, zeichnet man im Auftreffpunkt das **Lot**, eine Gerade senkrecht zur Fläche.
+T Der **Einfallswinkel** $\alpha$ liegt zwischen einfallendem Strahl und Lot, der **Reflexionswinkel** $\alpha'$ zwischen reflektiertem Strahl und Lot.
+T Das **Reflexionsgesetz**: Beide Winkel sind gleich gross, $\alpha=\alpha'$. Einfallender Strahl, Lot und reflektierter Strahl liegen in einer Ebene.
+T An einer glatten Fläche bleiben parallele Strahlen parallel, du siehst ein Spiegelbild. An einer rauen Fläche gilt das Gesetz in jedem Punkt auch. Die Lote zeigen aber in viele Richtungen, und das Licht wird **gestreut**.
+K $\alpha=\alpha'$, immer vom Lot aus gemessen.
+K Winkel zur Fläche und Winkel zum Lot ergeben zusammen $90$ Grad.
+E Steil und flach :: Licht trifft mit $20$ Grad zum Lot auf einen Spiegel. Es verlässt ihn auf der anderen Seite des Lots auch mit $20$ Grad.
+D Lot :: Gerade, die im Auftreffpunkt senkrecht auf der Fläche steht
+D Einfallswinkel :: Winkel zwischen einfallendem Strahl und Lot; Zeichen $\alpha$
+D Reflexionswinkel :: Winkel zwischen reflektiertem Strahl und Lot; Zeichen $\alpha'$
+D Streuung :: Reflexion an einer rauen Fläche in viele Richtungen
+M Reflexionsgesetz :: \alpha=\alpha' :: Beide Winkel vom Lot aus.
+S Der Winkel zum Lot
+N Der häufigste Fehler: Man misst zum **Spiegel** statt zum **Lot**. Bildet ein Strahl $50$ Grad mit der Spiegelfläche, ist der Einfallswinkel $90-50=40$ Grad.
+Q# Ein Lichtstrahl bildet mit einem ebenen Spiegel einen Winkel von $25$ Grad. Wie gross ist der Reflexionswinkel in Grad? :: 65 ! Zum Lot sind es $90-25=65$ Grad, und $\alpha'=\alpha$.
+P# Licht fällt mit $35$ Grad zum Lot auf einen Spiegel. Welchen Winkel in Grad schliessen einfallender und reflektierter Strahl ein? :: 70 ! $35+35=70$.
+P Licht trifft genau senkrecht auf einen Spiegel. Was geschieht?
++ Es läuft auf demselben Weg zurück
+- Es läuft am Spiegel entlang weiter
+- Es wird um $90$ Grad abgelenkt
+! Der Einfallswinkel ist $0$ Grad, also auch der Reflexionswinkel.
+S Glatt und rau
+N Ein ruhiger See spiegelt die Berge, ein vom Wind aufgerauter nicht. Jedes kleine Stück Wasser reflektiert nach demselben Gesetz, aber in **eine andere Richtung**.
+Q Warum siehst du in einem weissen Blatt Papier kein Spiegelbild?
++ Die raue Fläche wirft das Licht in viele Richtungen
+- Papier wirft überhaupt kein Licht zurück
+- Das Reflexionsgesetz gilt nur für Metalle
+! Papier reflektiert sehr viel Licht, aber gestreut.
+P# Zwei Spiegel stehen im rechten Winkel. Ein Strahl trifft mit $30$ Grad zum Lot auf den ersten und dann auf den zweiten. Wie gross ist der Einfallswinkel am zweiten in Grad? :: 60 ! Die Lote stehen senkrecht aufeinander, also $90-30=60$.
+W Der Einfallswinkel wird vom Lot aus gemessen. :: Nicht von der Spiegelfläche aus.
+W Das Reflexionsgesetz gilt auch an rauen Flächen, in jedem einzelnen Punkt. :: Nur zeigen die Lote dort in verschiedene Richtungen.
+F Bei grösserem Einfallswinkel wird der Reflexionswinkel kleiner. :: Beide sind immer gleich gross.
+F Ein Strahl mit $30$ Grad zur Spiegelfläche hat den Einfallswinkel $30$ Grad. :: Es sind $90-30=60$ Grad.
+C Die Senkrechte auf der Fläche im Auftreffpunkt heisst ___. :: Lot :: Drei Buchstaben.
+Z Was sagt das Reflexionsgesetz?
++ Einfallswinkel und Reflexionswinkel sind gleich gross
+- Einfallswinkel und Reflexionswinkel ergeben $90$ Grad
+- Der Reflexionswinkel ist doppelt so gross wie der Einfallswinkel
+! Beide zum Lot gemessen.
+X Einfallender und reflektierter Strahl schliessen $80$ Grad ein. Wie gross ist der Einfallswinkel?
++ $40$ Grad
+- $80$ Grad
+- $10$ Grad
+! $2\alpha=80$.
+X Du drehst einen Spiegel so, dass der Einfallswinkel von $20$ auf $30$ Grad steigt. Um wie viel wächst der Winkel zwischen einfallendem und reflektiertem Strahl?
++ um $20$ Grad
+- um $10$ Grad
+- um $30$ Grad
+! Von $40$ auf $60$ Grad.
+X Ein Strahl trifft mit $90$ Grad zur Spiegelfläche auf. Wie gross ist der Einfallswinkel?
++ $0$ Grad
+- $90$ Grad
+- $45$ Grad
+! Der Strahl liegt auf dem Lot.
+X Wo liegt der reflektierte Strahl?
++ auf der anderen Seite des Lots als der einfallende
+- auf derselben Seite des Lots wie der einfallende
+- immer genau auf dem Lot selbst
+! Alle drei liegen in einer Ebene.
+FIG 1.0 intro
+FIG 1.1 0
+TPL 1:t1 1:t2 1:t3 1:t4 1:h2
+
+== Das Brechungsgesetz
+FROM 2
+HOOK Ein Trinkhalm im Wasserglas sieht geknickt aus. Geknickt ist aber nicht der Halm, sondern das Licht.
+GOAL Du formulierst das Brechungsgesetz und berechnest den Brechungswinkel.
+T Geht Licht schräg von einem durchsichtigen Stoff in einen anderen, ändert es seine Richtung: Es wird **gebrochen**. Der Grund ist die verschiedene Geschwindigkeit in den beiden Stoffen.
+T Die **Brechzahl** $n$ sagt, wievielmal langsamer das Licht im Stoff ist als im Vakuum: $n=\frac{c_0}{c}$. Luft hat $n\approx 1$, Wasser $1{,}33$, Glas rund $1{,}5$, Diamant $2{,}4$.
+T Das **Brechungsgesetz** von Snellius: $n_1\cdot\sin\alpha=n_2\cdot\sin\beta$. Dabei ist $\beta$ der **Brechungswinkel**, auch er vom Lot aus gemessen.
+T Merkregel: Ins **optisch dichtere** Medium (grösseres $n$) wird das Licht **zum Lot hin** gebrochen, ins dünnere vom Lot weg. Senkrecht auftreffendes Licht geht gerade weiter.
+K $n_1\cdot\sin\alpha=n_2\cdot\sin\beta$
+K Grösseres $n$: kleinerer Winkel zum Lot.
+K Für die Winkel selbst gilt die Formel nicht, nur für ihre Sinuswerte.
+E Zu flach geschätzt :: Ein Schwimmbecken wirkt von aussen weniger tief, als es ist, weil das Licht vom Boden beim Austritt geknickt wird.
+D Brechung :: Richtungsänderung des Lichts beim Übergang in einen anderen Stoff
+D Brechzahl :: $n=\frac{c_0}{c}$, Lichtgeschwindigkeit im Vakuum geteilt durch die im Stoff; auch Brechungsindex
+D Brechungswinkel :: Winkel zwischen gebrochenem Strahl und Lot; Zeichen $\beta$
+D optisch dichter :: mit grösserer Brechzahl
+M Brechungsgesetz :: n_1\cdot\sin\alpha=n_2\cdot\sin\beta :: $1$: Stoff vor der Grenze, $2$: Stoff danach.
+M Brechzahl :: n=\frac{c_0}{c} :: $c_0=3{,}0\cdot 10^8\ \frac{\mathrm{m}}{\mathrm{s}}$.
+B Von Luft in Wasser :: Licht fällt aus Luft ($n=1$) mit $40$ Grad auf Wasser ($n=1{,}33$). Wie gross ist der Brechungswinkel? :: $\beta\approx 28{,}9$ Grad
+B> Nach dem Sinus auflösen. :: \sin\beta=\frac{n_1}{n_2}\cdot\sin\alpha
+B> Einsetzen. :: \sin\beta=\frac{\sin 40°}{1{,}33}=\frac{0{,}6428}{1{,}33}\approx 0{,}4833
+B> Mit der Umkehrtaste des Rechners den Winkel holen. :: \beta\approx 28{,}9°
+S Zum Lot oder vom Lot weg?
+N Überlege zuerst die Richtung, dann rechne. Kommt bei Luft in Glas ein **grösserer** Winkel heraus, hast du $n_1$ und $n_2$ vertauscht.
+Q Licht geht schräg von Wasser ($n=1{,}33$) in Luft ($n=1$). Was geschieht?
++ Es wird vom Lot weg gebrochen
+- Es wird zum Lot hin gebrochen
+- Es geht gerade weiter
+! Luft ist optisch dünner, der Winkel zum Lot wird grösser.
+P# In einem Stoff hat Licht die Geschwindigkeit $2{,}0\cdot 10^8\ \frac{\mathrm{m}}{\mathrm{s}}$, im Vakuum $3{,}0\cdot 10^8\ \frac{\mathrm{m}}{\mathrm{s}}$. Wie gross ist die Brechzahl? :: 1.5 ! $\frac{3{,}0}{2{,}0}=1{,}5$.
+P Licht trifft senkrecht auf eine Glasplatte. Was geschieht mit seiner Richtung?
++ Sie bleibt gleich
+- Sie ändert sich um $90$ Grad
+- Sie ändert sich zum Rand der Platte hin
+! $\sin 0°=0$, also ist auch $\beta=0$ Grad. Das Licht wird trotzdem langsamer.
+S Mit dem Sinus rechnen
+N Den Winkel bekommst du aus dem Sinus mit der **Umkehrfunktion** (Taste $\sin^{-1}$). Stelle den Rechner auf **Grad**.
+Q# Licht fällt aus Luft ($n_1=1$) auf Glas mit $n_2=1{,}5$. Der Sinus des Einfallswinkels ist $0{,}6$. Wie gross ist der Sinus des Brechungswinkels? :: 0.4 ! $\frac{0{,}6}{1{,}5}=0{,}4$.
+P# Licht fällt aus Luft auf einen Stoff. Gemessen sind $\sin\alpha=0{,}72$ und $\sin\beta=0{,}45$. Wie gross ist die Brechzahl des Stoffs? :: 1.6 ! $n_2=\frac{0{,}72}{0{,}45}=1{,}6$.
+P# Licht fällt aus Luft ($n=1$) mit $30$ Grad zum Lot auf Diamant ($n=2{,}4$). Wie gross ist $\beta$ in Grad? Runde auf eine Nachkommastelle. :: asin(0.5/2.4)*180/pi ! $\sin\beta=\frac{0{,}5}{2{,}4}\approx 0{,}2083$, also rund $12{,}0$ Grad.
+W Im Wasser ist Licht langsamer als in Luft. :: Die Brechzahl von Wasser ist grösser.
+W Licht, das schräg von Luft in Glas geht, wird zum Lot hin gebrochen. :: Glas ist optisch dichter.
+F Der Brechungswinkel in Wasser ist immer der Einfallswinkel geteilt durch $1{,}33$. :: Das gilt nur für die Sinuswerte.
+F Die Brechzahl kann für Wasser $0{,}75$ sein. :: Licht wäre dann schneller als im Vakuum.
+C Der Stoff mit der grösseren Brechzahl heisst optisch ___. :: dichter :: Gegenteil von dünner.
+Z Was ist die Ursache der Brechung?
++ Licht ist in verschiedenen Stoffen verschieden schnell
+- Licht wird in dichten Stoffen schwerer
+- Licht wird an der Grenze immer ganz zurückgeworfen
+! Das Verhältnis der Geschwindigkeiten steckt in der Brechzahl.
+X Glas hat $n=1{,}5$. Wie schnell ist Licht darin ($c_0=3{,}0\cdot 10^8\ \frac{\mathrm{m}}{\mathrm{s}}$)?
++ $2{,}0\cdot 10^8\ \frac{\mathrm{m}}{\mathrm{s}}$
+- $4{,}5\cdot 10^8\ \frac{\mathrm{m}}{\mathrm{s}}$
+- $3{,}0\cdot 10^8\ \frac{\mathrm{m}}{\mathrm{s}}$
+! $c=\frac{c_0}{n}$.
+X Licht geht aus Luft mit demselben Einfallswinkel einmal in Wasser ($1{,}33$) und einmal in Diamant ($2{,}4$). Wo wird es stärker zum Lot hin gebrochen?
++ im Diamant
+- im Wasser
+- in beiden gleich stark
+! Je grösser $n_2$, desto kleiner $\sin\beta$.
+X Was bedeutet $\alpha$ im Brechungsgesetz?
++ den Winkel zwischen einfallendem Strahl und Lot
+- den Winkel zwischen einfallendem Strahl und Fläche
+- den Winkel zwischen den beiden Strahlen
+! Wie beim Reflexionsgesetz.
+X Ein Strahl geht von Stoff A in Stoff B und wird vom Lot weg gebrochen. Was folgt?
++ A hat die grössere Brechzahl als B
+- B hat die grössere Brechzahl als A
+- In B ist das Licht langsamer als in A
+! Grösserer Winkel heisst kleinere Brechzahl.
+FIG 2.1 0 :: Von Luft in Wasser, massstäblich: Im Wasser liegt der Strahl näher am Lot. Gestrichelt ist der Weg ohne Brechung.
+TPL 2:t1 2:t3 2:t4 ~2:t6 2:h2
+
+== Totalreflexion
+FROM 2
+HOOK Dein Internet läuft durch haarfeine Glasfasern. Das Licht darin folgt auch sanften Kurven, ohne hinauszufallen.
+GOAL Du erklärst die Totalreflexion und berechnest den Grenzwinkel.
+T Läuft Licht von einem optisch dichteren in ein dünneres Medium, wird der Brechungswinkel grösser als der Einfallswinkel. Bei einem bestimmten Einfallswinkel erreicht er $90$ Grad: Der Strahl läuft genau an der Grenze entlang. Das ist der **Grenzwinkel** $\alpha_G$.
+T Ist der Einfallswinkel noch grösser, kann kein Licht mehr hinaus. Alles wird nach dem Reflexionsgesetz zurückgeworfen: **Totalreflexion**.
+T Mit $\beta=90$ Grad und $\sin 90°=1$ folgt $\sin\alpha_G=\frac{n_2}{n_1}$. Gegen Luft ist das $\frac{1}{n_1}$.
+K Nur vom dichteren ins dünnere Medium.
+K $\sin\alpha_G=\frac{n_2}{n_1}$
+E Glasfaser :: Das Licht trifft so flach auf die Wand, dass es jedes Mal total reflektiert wird. So läuft es kilometerweit.
+D Totalreflexion :: vollständige Reflexion an der Grenze zu einem optisch dünneren Medium
+D Grenzwinkel :: Einfallswinkel, bei dem der Brechungswinkel $90$ Grad ist; Zeichen $\alpha_G$
+D Glasfaser :: dünne Faser, in der Licht durch Totalreflexion geführt wird
+M Grenzwinkel :: \sin\alpha_G=\frac{n_2}{n_1} :: $n_1$ ist die grössere Brechzahl.
+B Grenzwinkel von Glas :: Licht läuft in Glas ($n=1{,}5$) gegen Luft ($n=1$). Ab welchem Winkel wird es total reflektiert? :: $\alpha_G\approx 41{,}8$ Grad
+B> Formel. :: \sin\alpha_G=\frac{1}{1{,}5}\approx 0{,}6667
+B> Winkel bestimmen. :: \alpha_G\approx 41{,}8°
+S Wann tritt sie auf?
+N Zwei Bedingungen: Das Licht kommt aus dem **dichteren** Medium, und der Einfallswinkel ist **grösser als der Grenzwinkel**. Fehlt eine davon, geht ein Teil des Lichts hindurch.
+Q Kann Licht, das aus Luft auf Wasser trifft, total reflektiert werden?
++ Nein, es kommt aus dem optisch dünneren Medium
+- Ja, wenn es flach genug auf das Wasser trifft
+- Ja, wenn es genau senkrecht auf das Wasser trifft
+! Ein Teil des Lichts dringt immer ein.
+P Glas hat gegen Luft den Grenzwinkel $41{,}8$ Grad. Im Glas trifft ein Strahl mit $55$ Grad auf die Grenze. Was geschieht?
++ Er wird ganz ins Glas zurückgeworfen
+- Er tritt aus und wird vom Lot weg gebrochen
+- Er läuft genau an der Grenze entlang
+! $55$ ist grösser als der Grenzwinkel.
+P# Licht läuft aus einer Flüssigkeit mit $n=1{,}25$ gegen Luft ($n=1$). Wie gross ist der Sinus des Grenzwinkels? :: 0.8 ! $\frac{1}{1{,}25}=0{,}8$.
+P# Wie gross ist der Grenzwinkel von Wasser ($n=1{,}33$) gegen Luft ($n=1$) in Grad? Runde auf eine Nachkommastelle. :: asin(1/1.33)*180/pi ! $\sin\alpha_G\approx 0{,}7519$, also rund $48{,}8$ Grad.
+W Bei der Totalreflexion gilt das Reflexionsgesetz. :: Einfalls- und Reflexionswinkel sind gleich.
+W Beim Grenzwinkel ist der Brechungswinkel $90$ Grad. :: So ist er definiert.
+F Totalreflexion gibt es beim Übergang von Luft in Glas. :: Nur vom dichteren ins dünnere Medium.
+F Unterhalb des Grenzwinkels bleibt alles Licht im Glas. :: Dort geht ein Teil hinaus.
+C Der Einfallswinkel, ab dem Totalreflexion beginnt, heisst ___. :: Grenzwinkel :: Er liegt genau an der Grenze.
+Z Was geschieht oberhalb des Grenzwinkels?
++ Alles Licht wird reflektiert
+- Alles Licht wird gebrochen
+- Alles Licht wird verschluckt
+! Ein gebrochener Strahl ist nicht mehr möglich.
+X Worauf beruht die Glasfaser?
++ auf Totalreflexion
+- auf Streuung
+- auf Brechung zum Lot hin
+! Das Licht trifft immer flach genug auf die Wand.
+X Diamant hat eine sehr grosse Brechzahl. Was bedeutet das für seinen Grenzwinkel gegen Luft?
++ Er ist klein
+- Er ist gross
+- Er ist genau $90$ Grad
+! $\sin\alpha_G=\frac{1}{n}$. Darum wird viel Licht im Innern reflektiert, und er funkelt.
+X Ein Taucher schaut sehr schräg nach oben gegen die ruhige Wasseroberfläche. Was sieht er dort?
++ ein Spiegelbild der Unterwasserwelt
+- den Himmel genau senkrecht über ihm
+- nur schwarz, weil dort kein Licht ist
+! Oberhalb des Grenzwinkels spiegelt die Oberfläche von unten.
+X Ein Strahl läuft in Wasser ($n=1{,}33$) gegen Glas ($n=1{,}5$). Ist Totalreflexion möglich?
++ Nein, Glas ist optisch dichter
+- Ja, ab $41{,}8$ Grad
+- Ja, ab $48{,}8$ Grad
+! Sie braucht ein dünneres zweites Medium.
+FIG 2.2 0
+TPL 2:t2 2:t5 2:h4

@@ -1,0 +1,170 @@
+# Mit Gesetzen arbeiten | 📐
+SUM Ein Gesetz aus Worten als Formel schreiben, prüfen, was jede Grösse bewirkt, und wissen, wann es gilt.
+SRC Grund-Wissen – Stromstärke, Spannung und Widerstand | https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/stromstaerke-spannung-widerstand.html
+SRC Grund-Wissen – Ausdehnung bei Erwärmung | https://www.grund-wissen.de/physik/waermelehre/ausdehnung-bei-erwaermung.html
+SRC Grund-Wissen – Wärmekapazität und Phasenübergänge | https://www.grund-wissen.de/physik/waermelehre/waermekapazitaet-und-phasenuebergaenge.html
+LIC CC BY-NC-SA 3.0
+
+== Vom Satz zur Formel
+FROM 1 2 3
+HOOK «Je mehr, desto mehr» ist noch keine Physik. Erst die Formel sagt, wie viel.
+GOAL Du übersetzt Gesetze in Formeln und sagst voraus, was eine Änderung bewirkt.
+T Ein physikalisches Gesetz verbindet Grössen. Der Weg zur Formel: **Grössen benennen** und mit Zeichen und Einheit notieren. Dann für jede fragen: **proportional** (im Zähler) oder **umgekehrt proportional** (im Nenner)? Zum Schluss fehlt noch eine **Konstante**, die zum Material oder zur Natur gehört.
+T Beispiel: «Der Widerstand eines Drahts ist proportional zur Länge und umgekehrt proportional zum Querschnitt.» Also $R\sim\frac{l}{A}$. Das Zeichen $\sim$ heisst «ist proportional zu». Mit der Materialkonstante $\rho$ wird daraus die Gleichung $R=\rho\cdot\frac{l}{A}$.
+T Danach **diskutierst** du die Formel: Was geschieht, wenn eine Grösse doppelt so gross wird und die anderen gleich bleiben? Was ist bei null, was bei sehr grossen Werten?
+T Eine schnelle Kontrolle ist die **Einheitenprobe**: Links und rechts muss dieselbe Einheit stehen.
+K Proportional: Zähler. Umgekehrt proportional: Nenner.
+K Immer nur eine Grösse ändern, die anderen festhalten.
+K Die Einheiten beider Seiten müssen übereinstimmen.
+E Federgesetz :: «Die Kraft ist proportional zur Verlängerung»: $F=D\cdot\Delta l$. Die Federkonstante $D$ (auch Steifigkeit) sagt, wie steif die Feder ist. Für einen Draht oder ein Seil ist $D=\frac{E\cdot A}{l_0}$: $A$ Querschnitt, $l_0$ Länge, $E$ Elastizitätsmodul, eine Materialkonstante.
+D Parameter :: Grösse in einem Gesetz, die man einstellen kann und deren Wirkung man untersucht
+D Proportionalitätskonstante :: Zahl mit Einheit, die aus einer Proportionalität eine Gleichung macht
+D Einheitenprobe :: Kontrolle, ob auf beiden Seiten einer Gleichung dieselbe Einheit steht
+D Federkonstante :: Kraft pro Verlängerung einer Feder; Zeichen $D$, Einheit $\frac{\mathrm{N}}{\mathrm{m}}$
+M Aus Proportionalität wird Gleichung :: y\sim\frac{u}{w}\ \Rightarrow\ y=k\cdot\frac{u}{w} :: $k$ ist die Konstante, die man misst.
+M Federgesetz von Hooke :: F=D\cdot\Delta l :: $F$ in N, $\Delta l$ in m, $D$ in $\frac{\mathrm{N}}{\mathrm{m}}$.
+M Gesetz von Boyle-Mariotte :: p_1\cdot V_1=p_2\cdot V_2 :: Gas bei fester Temperatur und Menge: $p\sim\frac{1}{V}$.
+B Ein Gesetz aufstellen :: Versuche zeigen: Die Wärme $Q$ zum Erwärmen ist proportional zur Masse $m$ und zur Temperaturänderung $\Delta T$. Für $2$ kg Öl und $10$ K braucht es $36$ kJ. Wie lautet das Gesetz? :: $Q=c\cdot m\cdot\Delta T$ mit $c=1{,}8\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$
+B> Beide Grössen gehören in den Zähler. :: Q\sim m\cdot\Delta T
+B> Konstante einführen. :: Q=c\cdot m\cdot\Delta T
+B> Konstante aus der Messung. :: c=\frac{36}{2\cdot 10}=1{,}8\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}
+S Worte übersetzen
+N «Die Coulombkraft ist proportional zu beiden Ladungen und umgekehrt proportional zum **Quadrat** des Abstands.» Schritt für Schritt: $q_1$ und $q_2$ in den Zähler, $r^2$ in den Nenner, Konstante $k$ davor: $F=k\cdot\frac{q_1\cdot q_2}{r^2}$.
+Q «Die Stromstärke in einem Widerstand ist proportional zur Spannung und umgekehrt proportional zum Widerstand.» Welche Formel sagt das?
++ $I=\frac{U}{R}$
+- $I=\frac{R}{U}$
+- $I=U\cdot R$
+! $U$ in den Zähler, $R$ in den Nenner.
+P Welcher Satz passt zu $B=\frac{\mu_0\cdot I}{2\pi\cdot r}$?
++ $B$ ist proportional zum Strom und umgekehrt proportional zum Abstand
+- $B$ ist proportional zum Strom und zum Abstand
+- $B$ ist umgekehrt proportional zum Quadrat des Abstands
+! $I$ steht im Zähler, $r$ ohne Quadrat im Nenner.
+P Welche Formel für eine Geschwindigkeit $v$ (Strecke $s$, Zeit $t$) besteht die Einheitenprobe?
++ $v=\frac{s}{t}$
+- $v=s\cdot t$
+- $v=\frac{t}{s}$
+! $\frac{\mathrm{m}}{\mathrm{s}}$ entsteht nur aus Meter durch Sekunde.
+S Parameter verändern
+N Ändere in Gedanken eine Grösse um einen **Faktor** und verfolge ihn durch die Formel. Bei $P=\frac{U^2}{R}$: $U$ mal $3$ gibt $P$ mal $9$, $R$ mal $3$ gibt $P$ durch $3$.
+Q# Für einen Draht gilt $R=\rho\cdot\frac{l}{A}$. Die Länge wird vervierfacht und der Querschnitt verdoppelt. Mit welchem Faktor ändert sich $R$? :: 2 ! $\frac{4}{2}=2$.
+P# Ein Gas hat bei $6$ Litern den Druck $2$ bar. Man drückt es bei fester Temperatur auf $1{,}5$ Liter zusammen ($p\cdot V$ bleibt gleich). Wie viele bar sind es dann? :: 8 ! $\frac{2\cdot 6}{1{,}5}=8$.
+P# Eine Feder wird durch $3$ N um $0{,}02$ m länger ($F=D\cdot\Delta l$). Wie gross ist $D$ in $\frac{\mathrm{N}}{\mathrm{m}}$? :: 150 ! $\frac{3}{0{,}02}=150$.
+P In $F=D\cdot\Delta l$ wird die Feder durch eine mit grösserem $D$ ersetzt. Was geschieht bei gleicher Kraft?
++ Sie verlängert sich weniger
+- Sie verlängert sich mehr
+- Sie verlängert sich gleich viel
+! $\Delta l=\frac{F}{D}$.
+W Grössen im Nenner wirken umgekehrt: Werden sie grösser, wird das Ergebnis kleiner. :: Wenn alles andere gleich bleibt und positiv ist.
+W Die Einheitenprobe kann einen Fehler in einer Formel aufdecken. :: Stimmen die Einheiten nicht, ist die Formel falsch.
+F Stimmen die Einheiten, ist die Formel sicher richtig. :: Ein fehlender Zahlenfaktor wie $\frac{1}{2}$ fällt so nicht auf.
+F $y\sim x$ heisst, dass $y$ und $x$ gleich gross sind. :: Es heisst proportional: $y=k\cdot x$.
+C Die Kontrolle, ob auf beiden Seiten dieselbe Einheit steht, heisst ___. :: Einheitenprobe | Einheitenkontrolle | Dimensionsprobe :: Ein zusammengesetztes Wort: was man vergleicht, dann ein Wort für Test.
+O Bringe in Ordnung, wie man ein Gesetz aufstellt :: Grössen mit Zeichen und Einheit benennen :: für jede Grösse prüfen, ob sie in den Zähler oder Nenner gehört :: eine Konstante einführen :: die Konstante aus einer Messung bestimmen
+Z Was macht aus $F\sim\Delta l$ eine Gleichung?
++ eine Konstante mit passender Einheit
+- ein Gleichheitszeichen ohne Konstante
+- ein Quadrat bei der Verlängerung
+! $F=D\cdot\Delta l$.
+X In $E=\frac{U}{d}$ wird bei fester Spannung $d$ verdreifacht. Was geschieht mit $E$?
++ Es sinkt auf ein Drittel
+- Es verdreifacht sich
+- Es sinkt auf ein Neuntel
+! $d$ steht ohne Quadrat im Nenner.
+X «$F$ ist proportional zu $I$, $l$ und $B$.» Alle drei werden verdoppelt. Was gilt für $F$?
++ $F$ wird achtmal so gross
+- $F$ wird doppelt so gross
+- $F$ wird sechsmal so gross
+! $2\cdot 2\cdot 2=8$.
+X Welche Einheit hat $k$ in $F=k\cdot v$, wenn $F$ in N und $v$ in $\frac{\mathrm{m}}{\mathrm{s}}$ gemessen wird?
++ $\frac{\mathrm{N\cdot s}}{\mathrm{m}}$
+- $\frac{\mathrm{N\cdot m}}{\mathrm{s}}$
+- $\mathrm{N}$
+! $k=\frac{F}{v}$.
+X Bei einem Gas mit fester Temperatur und Menge gilt $p\cdot V=$ konstant. Was heisst das?
++ $p$ und $V$ sind umgekehrt proportional
+- $p$ und $V$ sind proportional
+- $p$ und $V$ ändern sich nie
+! Halbes Volumen gibt doppelten Druck.
+FIG 1.5 1 :: Halb so viel Platz, doppelt so viel Druck: $p\cdot V$ bleibt gleich, solange die Temperatur gleich bleibt.
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5
+TPL {"id": "h1", "title": "Das Seil im Lift", "skill": "Steifigkeit, Dehnung und nötiger Querschnitt", "difficulty": 3, "text": "Eine Liftkabine mit ${mk}$ kg (voll beladen) hängt an einem ${sl}$ m langen Stahlseil mit dem Querschnitt ${qa}$ mm². Der Elastizitätsmodul des Seils ist $E = {em}\\cdot 10^{11}$ N/m². Rechne mit $g = 9{,}81$ m/s² und vernachlässige das Eigengewicht des Seils. a) Berechne die Steifigkeit $D$ des Seils in N/mm. b) Um wie viele mm dehnt die Kabine das Seil? c) Das Seil soll sich nur um ${xm}$ mm verlängern. Welcher Querschnitt in mm² ist dafür nötig? Gib die Ergebnisse auf 2 Dezimalen an.", "params": [{"name": "mk", "min": 600, "max": 2000, "step": 50}, {"name": "sl", "min": 20, "max": 80, "step": 5}, {"name": "qa", "min": 150, "max": 400, "step": 10}, {"name": "em", "min": 1, "max": 2, "step": 0.1}, {"name": "xm", "min": 5, "max": 25, "step": 1}], "derived": [{"name": "dn", "expr": "em*100*qa/sl"}, {"name": "ff", "expr": "mk*9.81"}, {"name": "dl", "expr": "ff/dn"}, {"name": "q2", "expr": "qa*dl/xm"}], "constraints": ["xm < 0.85*dl", "xm > 0.3*dl", "dl < 70"], "answers": [{"label": "a) D in N/mm", "kind": "number", "exprs": ["dn"], "vars": [], "display": ""}, {"label": "b) Verlängerung in mm", "kind": "number", "exprs": ["dl"], "vars": [], "display": ""}, {"label": "c) Querschnitt in mm²", "kind": "number", "exprs": ["q2"], "vars": [], "display": ""}], "hint": "Rechne den Querschnitt in m² um und verwende $D = \\frac{E\\cdot A}{l_0}$.", "steps": ["$D = \\frac{E\\cdot A}{l_0} = \\frac{ {em}\\cdot 10^{11}\\cdot {qa}\\cdot 10^{-6}}{ {sl}} \\approx {=dn*1000:.0}$ N/m $\\approx {dn:.2}$ N/mm.", "Kraft auf das Seil: $F = m\\cdot g = {mk}\\cdot 9{,}81 = {ff}$ N.", "Hooke: $\\Delta l = \\frac{F}{D} = \\frac{ {ff}}{ {dn:.2}} \\approx {dl:.2}$ mm.", "Die Kraft bleibt gleich, also muss $D$ um den Faktor $\\frac{ {dl:.2}}{ {xm}} \\approx {=dl/xm:.4}$ grösser werden.", "$D$ ist proportional zu $A$, Material und Länge bleiben gleich. Der Querschnitt braucht also denselben Faktor.", "$A = {qa}\\cdot {=dl/xm:.4} \\approx {q2:.2}$ mm² (mit ungerundeten Werten)."]}
+
+== Wann gilt ein Gesetz?
+FROM 1 2 3
+HOOK Zieh eine Feder zu stark, und sie kehrt nie mehr zurück. Ihr Gesetz galt nur bis dahin.
+GOAL Du nennst Gültigkeitsbedingungen von Gesetzen und prüfst, ob du eine Formel anwenden darfst.
+T Jede Formel gilt nur unter **Bedingungen**. Manche stehen dabei («bei konstanter Temperatur»), andere muss man kennen. Ausserhalb gibt die Formel zwar Zahlen, aber falsche.
+T **Hooke**: $F=D\cdot\Delta l$ gilt nur im **elastischen Bereich**. Wird eine Feder überdehnt, bleibt sie verformt. **Ohm**: $I\sim U$ gilt bei konstanter Temperatur. Eine Glühlampe wird heiss und weicht ab.
+T **Gase**: $p\cdot V=$ konstant gilt bei fester Temperatur und fester Gasmenge, solange der Druck nicht sehr hoch und die Temperatur nicht sehr tief ist. Sonst wird das Gas flüssig. **Wärme**: $Q=c\cdot m\cdot\Delta T$ gilt nur ohne Änderung des Aggregatzustands.
+T Oft stecken auch **Vereinfachungen** darin: Punktladung, langer gerader Draht, keine Reibung. Prüfe, ob sie zu deinem Fall passen.
+K Vor dem Einsetzen fragen: Sind die Bedingungen erfüllt?
+K Werte weit ausserhalb der Messungen sind unsicher.
+E Fallgesetz :: $v=g\cdot t$ gilt ohne Luftwiderstand. Für einen Stein auf den ersten Metern passt es gut, für eine Vogelfeder oder einen Fallschirm gar nicht.
+D Gültigkeitsbereich :: Bedingungen und Werte, für die ein Gesetz stimmt
+D elastisch :: kehrt nach der Belastung in die alte Form zurück
+D ideales Gas :: Modell eines Gases aus winzigen Teilchen, die sich gegenseitig nicht anziehen
+D Extrapolation :: Vorhersage über den gemessenen Bereich hinaus
+M Ideales Gas :: \frac{p_1\cdot V_1}{T_1}=\frac{p_2\cdot V_2}{T_2} :: Gilt bei fester Gasmenge, $T$ in Kelvin.
+M Dehnung :: \varepsilon=\frac{\Delta l}{l_0} :: Verlängerung geteilt durch die ursprüngliche Länge. Gilt bei Hooke nur für kleine Werte.
+S Die Grenze im Graphen erkennen
+N Trägt man die Kraft gegen die Verlängerung auf, ist der Anfang eine Gerade. Ab einem Punkt wird der Graph **krumm**: Dort endet der Gültigkeitsbereich von Hooke.
+N Auch eine Tabelle zeigt es: $2$ N geben $1$ cm, $4$ N geben $2$ cm, $6$ N geben $3{,}8$ cm. Zwischen $4$ N und $6$ N stimmt die Proportionalität nicht mehr.
+Q An einer Feder misst man $5$ N bei $2$ cm, $10$ N bei $4$ cm und $15$ N bei $9$ cm Verlängerung. Was folgt?
++ Bei $15$ N gilt das Gesetz von Hooke nicht mehr
+- Das Gesetz von Hooke gilt für alle drei Messungen
+- Das Gesetz von Hooke gilt erst ab $15$ N
+! Proportional wären bei $15$ N nur $6$ cm.
+P# Ein Draht ist $2$ m lang. Das Gesetz von Hooke gilt für ihn bis zu einer Dehnung von $0{,}2$ Prozent. Um wie viele Millimeter darf er sich höchstens verlängern? :: 4 ! $0{,}002\cdot 2\ \mathrm{m}=0{,}004\ \mathrm{m}$.
+P Bei einer Glühlampe misst man $0{,}1$ A bei $1$ V und $0{,}3$ A bei $6$ V. Warum ist $I$ nicht proportional zu $U$?
++ Der Glühdraht wird heisser, sein Widerstand steigt
+- Der Glühdraht wird heisser, sein Widerstand sinkt
+- Bei Lampen wird ein Teil des Stroms verbraucht
+! Von $10\ \Omega$ steigt der Widerstand auf $20\ \Omega$.
+S Bedingungen prüfen
+N Ein Beispiel: $2$ kg Eis von $-5\,^\circ\mathrm{C}$ sollen zu Wasser von $10\,^\circ\mathrm{C}$ werden. Rechnest du nur $Q=c\cdot m\cdot 15\ \mathrm{K}$, fehlt das **Schmelzen**. Die Formel gilt für jeden Abschnitt ohne Zustandsänderung, nicht für den ganzen Weg.
+Q Luft in einer Spritze wird schnell zusammengedrückt und dabei warm. Darf man für diesen Augenblick $p_1\cdot V_1=p_2\cdot V_2$ verwenden?
++ Nein, die Temperatur bleibt nicht gleich
+- Ja, das Gesetz gilt für Gase immer
+- Nein, das Gesetz gilt nur für Flüssigkeiten
+! Erst wenn die Luft wieder abgekühlt ist, stimmt es.
+P Wofür gilt das Gesetz von Coulomb in der Form $F=k\cdot\frac{q_1\cdot q_2}{r^2}$?
++ für Ladungen, die klein sind im Vergleich zum Abstand
+- für grosse geladene Platten, die nahe beieinander sind
+- für ungeladene Körper mit grosser Masse
+! Es ist für Punktladungen formuliert, geht aber auch für gleichmässig geladene Kugeln.
+P# Ein Gas wird von $300$ K und $4$ Litern bei $1$ bar auf $600$ K und $2$ Liter gebracht, die Menge bleibt. Wie viele bar sind es? :: 4 ! $p_2=1\cdot\frac{4}{2}\cdot\frac{600}{300}=4$. Boyle-Mariotte allein gälte hier nicht.
+W Das Gesetz von Hooke gilt nur, solange die Feder elastisch bleibt. :: Überdehnt bleibt sie länger.
+W Das Gesetz von Boyle-Mariotte setzt eine feste Temperatur voraus. :: Und eine feste Gasmenge.
+F Liefert eine Formel eine Zahl, ist die Zahl auch richtig. :: Nur wenn die Bedingungen erfüllt sind.
+F $Q=c\cdot m\cdot\Delta T$ gilt auch, während Eis schmilzt. :: Dort ist $\Delta T=0$, und es braucht trotzdem Wärme.
+C Die Werte und Bedingungen, für die ein Gesetz stimmt, heissen sein ___. :: Gültigkeitsbereich | Gueltigkeitsbereich :: Ausserhalb davon liefert die Formel falsche Zahlen.
+Z Was prüfst du, bevor du in eine Formel einsetzt?
++ ob ihre Bedingungen erfüllt sind
+- ob das Ergebnis eine ganze Zahl wird
+- ob sie möglichst kurz ist
+! Sonst kann das Ergebnis falsch sein.
+X Welche Bedingung gehört zu $U=E\cdot d$?
++ Das Feld ist homogen
+- Die Ladung ist negativ
+- Die Temperatur ist konstant
+! Nur dann ist $E$ überall gleich.
+X Eine Feder ist für höchstens $10$ N gebaut. Mit $F=D\cdot\Delta l$ berechnet man ihre Verlängerung bei $100$ N. Was ist das Problem?
++ Die Rechnung liegt weit ausserhalb des Gültigkeitsbereichs
+- Die Federkonstante hat bei $100$ N eine andere Einheit
+- Es gibt keines, Formeln gelten für alle Werte
+! Die Feder wäre längst bleibend verformt.
+X Wann weicht ein wirkliches Gas stark vom idealen Gas ab?
++ bei hohem Druck und tiefer Temperatur
+- bei kleinem Druck und hoher Temperatur
+- bei Zimmertemperatur und Normaldruck
+! Dann sind die Teilchen nahe beieinander und ziehen sich an.
+X Ein Gesetz wurde zwischen $0$ und $50\,^\circ\mathrm{C}$ gemessen. Jemand sagt damit einen Wert für $2000\,^\circ\mathrm{C}$ voraus. Wie nennt man das?
++ Extrapolation
+- Einheitenprobe
+- Proportionalität
+! Solche Vorhersagen sind unsicher.
+FIG 2.0 intro :: Zu stark gezogen, kehrt die Feder nicht mehr ganz in ihre alte Länge zurück (gelb).
+FIG 2.1 0
+TPL 2:t1 2:t2 2:t4
+TPL {"id": "h1", "title": "Wo hört Hooke auf?", "skill": "Gültigkeitsgrenze aus Messwerten erkennen", "difficulty": 3, "text": "Ein ${sl}$ cm langer Kunststofffaden wird belastet. Du misst bei den Kräften ${f1}$ N, ${=2*f1}$ N, ${=3*f1}$ N und ${=4*f1}$ N der Reihe nach die Verlängerungen ${x1}$ cm, ${=2*x1}$ cm, ${=3*x1}$ cm und ${x4}$ cm. a) Berechne die Federkonstante $D$ im Bereich, in dem das Hookesche Gesetz gilt (in N/cm, auf 2 Dezimalen). b) Um wie viel Prozent ist die letzte gemessene Verlängerung grösser, als es Hooke voraussagt (auf 2 Dezimalen)? c) Wie gross ist die Dehnung in Prozent beim letzten Messpunkt, der noch zum Gesetz passt (auf 2 Dezimalen)?", "params": [{"name": "sl", "min": 100, "max": 200, "step": 10}, {"name": "f1", "min": 5, "max": 40, "step": 5}, {"name": "x1", "min": 0.5, "max": 2, "step": 0.1}, {"name": "ex", "min": 0.3, "max": 3, "step": 0.1}], "derived": [{"name": "x4", "expr": "4*x1+ex"}, {"name": "dd", "expr": "f1/x1"}, {"name": "pc", "expr": "100*ex/(4*x1)"}, {"name": "ep", "expr": "300*x1/sl"}], "constraints": ["ex > 0.4*x1", "ex < 2*x1", "ep < 5"], "answers": [{"label": "a) D in N/cm", "kind": "number", "exprs": ["dd"], "vars": [], "display": ""}, {"label": "b) Abweichung in %", "kind": "number", "exprs": ["pc"], "vars": [], "display": ""}, {"label": "c) Dehnung in %", "kind": "number", "exprs": ["ep"], "vars": [], "display": ""}], "hint": "Berechne für jeden Messpunkt den Quotienten $\\frac{F}{\\Delta l}$. Wo ist er nicht mehr gleich?", "steps": ["Quotienten: $\\frac{ {f1}}{ {x1}} = \\frac{ {=2*f1}}{ {=2*x1}} = \\frac{ {=3*f1}}{ {=3*x1}} \\approx {dd:.2}$ N/cm.", "Beim letzten Punkt: $\\frac{ {=4*f1}}{ {x4}} \\approx {=4*f1/x4:.2}$ N/cm. Das ist kleiner, also gilt Hooke dort nicht mehr.", "Im gültigen Bereich ist $D \\approx {dd:.2}$ N/cm.", "Hooke würde bei ${=4*f1}$ N die Verlängerung $4\\cdot {x1} = {=4*x1}$ cm voraussagen. Gemessen sind ${x4}$ cm, also ${ex}$ cm mehr.", "Abweichung: $\\frac{ {ex}}{ {=4*x1}} \\approx {pc:.2}\\,\\%$.", "Der letzte passende Punkt ist der dritte: $\\varepsilon = \\frac{\\Delta l}{l_0} = \\frac{ {=3*x1}}{ {sl}} \\approx {ep:.2}\\,\\%$."]}

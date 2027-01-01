@@ -1,0 +1,143 @@
+# Die elektrische Stromstärke | 🚰
+SUM Stromstärke ist Ladung pro Zeit. Was ein Ampere ist, in welche Richtung der Strom zählt und wie man ihn misst.
+SRC Grund-Wissen – Stromstärke, Spannung und Widerstand | https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/stromstaerke-spannung-widerstand.html
+SRC Grund-Wissen – Elektrische Ladung | https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/ladung.html
+LIC CC BY-NC-SA 3.0
+
+== Ladung pro Sekunde
+FROM 1 2
+HOOK Durch das Kabel eines Wasserkochers fliessen jede Sekunde über $10^{19}$ Elektronen. Sie kriechen dabei langsamer als eine Schnecke.
+GOAL Du erklärst die Stromstärke, definierst das Ampere und rechnest mit $I=\frac{Q}{t}$.
+T Ein **elektrischer Strom** ist bewegte Ladung. In Metallen sind es freie Elektronen, in Salzwasser Ionen. Eine Spannung treibt sie an.
+T Die **Stromstärke** sagt, wie viel Ladung pro Sekunde durch den Querschnitt eines Leiters fliesst: $I=\frac{\Delta Q}{\Delta t}$. Bei gleichmässigem Strom reicht $I=\frac{Q}{t}$.
+T Die Einheit ist das **Ampere**: $1\ \mathrm{A}=1\ \frac{\mathrm{C}}{\mathrm{s}}$. Bei einem Ampere kommen in jeder Sekunde rund $6{,}2\cdot 10^{18}$ Elektronen vorbei.
+T Die einzelnen Elektronen wandern in einem Draht nur etwa Bruchteile eines Millimeters pro Sekunde. Weil aber alle gleichzeitig loslaufen, leuchtet die Lampe sofort.
+K $I=\frac{Q}{t}$, also $Q=I\cdot t$
+K $1\ \mathrm{A}=1\ \frac{\mathrm{C}}{\mathrm{s}}$, $1\ \mathrm{mA}=0{,}001\ \mathrm{A}$
+E Werte :: LED: $0{,}02$ A. Wasserkocher: rund $9$ A. Blitz: rund $30\,000$ A.
+D elektrischer Strom :: gerichtete Bewegung von elektrischer Ladung
+D Stromstärke :: Ladung, die pro Zeit durch den Querschnitt fliesst; Zeichen $I$
+D Ampere :: Einheit der Stromstärke, $1\ \mathrm{A}=1\ \frac{\mathrm{C}}{\mathrm{s}}$
+M Stromstärke :: I=\frac{\Delta Q}{\Delta t} :: $Q$ in C, $t$ in s, $I$ in A.
+M Anzahl Elektronen :: N=\frac{Q}{e} :: $e=1{,}602\cdot 10^{-19}$ C.
+S Strom, Ladung, Zeit
+N In $10$ s fliessen $5$ C durch eine Lampe: $I=0{,}5$ A. Im Diagramm $I$ gegen $t$ ist die Ladung die **Fläche** unter der Linie.
+Q# In $2$ Minuten fliessen $60$ C durch ein Kabel. Wie gross ist die Stromstärke in Ampere? :: 0.5 ! $\frac{60}{120}=0{,}5$.
+P# Ein Akku liefert $3$ Stunden lang $0{,}5$ A. Wie viel Ladung in Coulomb ist geflossen? :: 5400 ! $0{,}5\cdot 3\cdot 3600=5400$.
+P Ein Akku ist mit $2000$ mAh beschriftet. Was gibt diese Zahl an?
++ eine Ladung
+- eine Stromstärke
+- eine Spannung
+! Strom mal Zeit: $2\ \mathrm{A}\cdot 3600\ \mathrm{s}=7200$ C.
+S Elektronen zählen
+N Teile die Ladung durch $e$: $1$ C enthält $\frac{1}{1{,}602\cdot 10^{-19}}\approx 6{,}2\cdot 10^{18}$ Elektronen. Eine Stromstärke von $1$ mA bedeutet also immer noch **Billiarden** Elektronen pro Sekunde.
+Q# Durch ein Gerät fliessen $3{,}204$ C. Wie viele Elektronen sind das, in Vielfachen von $10^{19}$ ($e=1{,}602\cdot 10^{-19}$ C)? Gib nur die Zahl vor der Zehnerpotenz an. :: 2 ! $\frac{3{,}204}{1{,}602\cdot 10^{-19}}=2\cdot 10^{19}$.
+P Warum leuchtet die Lampe beim Einschalten sofort, obwohl Elektronen langsam wandern?
++ Alle Elektronen im Kreis setzen sich fast zugleich in Bewegung
+- Die ersten Elektronen rasen mit Lichtgeschwindigkeit zur Lampe
+- In der Lampe sind Elektronen als Vorrat gespeichert
+! Wie in einem vollen Wasserschlauch: Vorne fliesst es sofort.
+W Ein Ampere ist ein Coulomb pro Sekunde. :: So ist die Einheit zu lesen.
+W Amperestunden geben eine Ladung an. :: Strom mal Zeit ist Ladung.
+F Die Stromstärke sagt, wie schnell ein einzelnes Elektron fliegt. :: Sie sagt, wie viel Ladung pro Sekunde durchkommt.
+F In Salzwasser fliessen freie Elektronen wie im Kupferdraht. :: Dort wandern Ionen.
+C Die Einheit der Stromstärke heisst ___. :: Ampere :: Zeichen $\mathrm{A}$.
+Z Was bedeutet $I=3$ A?
++ In jeder Sekunde fliessen $3$ C durch den Querschnitt
+- In jeder Sekunde fliessen $3$ Elektronen durch den Querschnitt
+- Jedes Coulomb bringt $3$ J Energie mit
+! $3$ J pro Coulomb wären dagegen eine Spannung von $3$ V.
+X Durch eine Lampe fliessen in $20$ s $4$ C. Wie gross ist $I$?
++ $0{,}2$ A
+- $5$ A
+- $80$ A
+! $\frac{4}{20}=0{,}2$.
+X Wie viele Ampere sind $250$ mA?
++ $0{,}25$ A
+- $2{,}5$ A
+- $250\,000$ A
+! $1000$ mA sind $1$ A.
+X Bei konstantem Strom wird die Zeit verdoppelt. Was gilt für die geflossene Ladung?
++ Sie verdoppelt sich
+- Sie bleibt gleich
+- Sie halbiert sich
+! $Q=I\cdot t$.
+X Was trägt in einem Kupferdraht den Strom?
++ freie Elektronen
+- Kupferatome
+- Protonen
+! Atome und ihre Kerne bleiben an ihrem Platz.
+FIG 1.0 intro
+FIG 1.3 0
+TPL ~1:t1 1:t2 ~1:t3 1:t4 ~1:t5 1:h1 1:h2
+
+== Stromkreis, Richtung und Messung
+FROM 1
+HOOK Die Lampe verbraucht keinen Strom. Hinter ihr fliesst genau gleich viel wie davor.
+GOAL Du gibst die Stromrichtung an und erklärst, wie man Strom misst.
+T Strom fliesst nur in einem **geschlossenen Kreis**. Die **technische Stromrichtung** ist festgelegt: ausserhalb der Batterie vom Pluspol zum Minuspol. Die Elektronen laufen in Wirklichkeit umgekehrt, weil sie negativ sind.
+T Ladung geht nicht verloren. In einem Kreis ohne Verzweigung ist die Stromstärke darum **überall gleich**. Die Lampe nimmt Energie auf, keine Ladung.
+T An einer Verzweigung, einem **Knoten**, teilt sich der Strom: Was hineinfliesst, fliesst auch hinaus. Das ist die **Knotenregel**.
+T Ein **Amperemeter** misst den Strom. Es wird **in den Kreis** eingebaut, in Reihe, damit der ganze Strom durch das Gerät geht. Sein Widerstand ist sehr klein.
+K Technische Stromrichtung: aussen von Plus nach Minus.
+K Knotenregel: Summe hinein = Summe hinaus.
+K Amperemeter in Reihe einbauen.
+E Knoten :: $0{,}8$ A fliessen hinein, $0{,}3$ A in den einen Zweig. Im anderen sind es $0{,}5$ A.
+D technische Stromrichtung :: vereinbarte Richtung des Stroms, aussen vom Pluspol zum Minuspol
+D Knotenregel :: An einer Verzweigung ist die Summe der hineinfliessenden Ströme gleich der Summe der hinausfliessenden
+D Amperemeter :: Messgerät für die Stromstärke, in Reihe geschaltet
+M Knotenregel :: I=I_1+I_2 :: Strom $I$ verzweigt sich in $I_1$ und $I_2$.
+S Richtung und Kreis
+N Die Festlegung «von Plus nach Minus» ist älter als die Entdeckung des Elektrons. Man behielt sie. Alle Rechnungen stimmen trotzdem.
+N **Gleichstrom** fliesst immer in dieselbe Richtung, zum Beispiel aus einer Batterie. **Wechselstrom** ändert sie dauernd, in der Steckdose $100$-mal pro Sekunde.
+Q In welche Richtung wandern die Elektronen im Draht ausserhalb der Batterie?
++ vom Minuspol zum Pluspol
+- vom Pluspol zum Minuspol
+- abwechselnd hin und her
+! Sie sind negativ und werden vom Pluspol angezogen.
+P Zwei Lämpchen sind hintereinander an eine Batterie angeschlossen. Durch welches fliesst der grössere Strom?
++ durch beide gleich viel
+- durch das erste nach dem Pluspol
+- durch das zweite nach dem Pluspol
+! Ohne Verzweigung ist der Strom überall gleich.
+S Knoten und Messgerät
+N Am Knoten zählst du: $2$ A hinein, hinaus über drei Zweige $0{,}5$ A, $0{,}7$ A und $0{,}8$ A. **Die Summe stimmt**.
+Q# In einen Knoten fliessen $1{,}2$ A und $0{,}6$ A hinein. Ein Zweig führt $1{,}5$ A weg. Wie viele Ampere fliessen im letzten Zweig weg? :: 0.3 ! $1{,}8-1{,}5=0{,}3$.
+P Warum hat ein Amperemeter einen sehr kleinen Widerstand?
++ Damit es den Strom im Kreis kaum verändert
+- Damit möglichst wenig Strom durch das Gerät fliesst
+- Damit die Batterie länger hält
+! Es soll messen, ohne zu stören.
+W Im unverzweigten Kreis ist der Strom überall gleich gross. :: Ladung geht nicht verloren.
+W Die Elektronen laufen gegen die technische Stromrichtung. :: Sie sind negativ geladen.
+F Eine Lampe verbraucht Strom. :: Sie setzt Energie um, die Ladung fliesst weiter.
+F Ein Amperemeter schliesst man parallel zur Lampe an. :: Es kommt in Reihe, damit der ganze Strom hindurchgeht.
+C An einer Verzweigung gilt die ___. :: Knotenregel :: Die Verzweigung heisst Knoten.
+Z Was ist die technische Stromrichtung ausserhalb der Batterie?
++ vom Pluspol zum Minuspol
+- vom Minuspol zum Pluspol
+- die Richtung der Elektronen
+! Sie ist eine Vereinbarung.
+X In einem unverzweigten Kreis misst man vor der Lampe $0{,}4$ A. Wie viel misst man hinter der Lampe?
++ $0{,}4$ A
+- etwas weniger als $0{,}4$ A
+- $0$ A
+! Strom wird nicht verbraucht.
+X Ein Strom von $5$ A teilt sich in zwei Zweige. Im ersten Zweig fliessen $3{,}5$ A. Wie viel fliesst im zweiten?
++ $1{,}5$ A
+- $8{,}5$ A
+- $2{,}5$ A
+! $5-3{,}5=1{,}5$.
+X Was geschieht im Kreis, wenn du an irgendeiner Stelle einen Draht abziehst (keine Verzweigung)?
++ Der Strom hört überall auf
+- Der Strom fliesst nur noch vor der Lücke
+- Der Strom fliesst nur noch nach der Lücke
+! Ohne geschlossenen Kreis fliesst kein Strom.
+X Wie wird ein Amperemeter angeschlossen?
++ in Reihe mit dem Bauteil
+- parallel zum Bauteil
+- direkt an beide Pole der Batterie
+! Direkt an der Batterie gäbe es wegen des kleinen Widerstands einen Kurzschluss.
+FIG 2.2 0
+FIG 1.2 1
+TPL 1:t6

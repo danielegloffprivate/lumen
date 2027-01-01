@@ -1,0 +1,167 @@
+# Fest, flüssig, gasförmig | 🧊
+SUM Die drei Aggregatzustände im Teilchenbild, die sechs Übergänge und wie Temperatur und Druck darüber entscheiden.
+SRC Grund-Wissen – Wärmekapazität und Phasenübergänge | https://www.grund-wissen.de/physik/waermelehre/waermekapazitaet-und-phasenuebergaenge.html
+SRC Grund-Wissen – Temperatur und Wärme | https://www.grund-wissen.de/physik/waermelehre/temperatur-und-waerme.html
+LIC CC BY-NC-SA 3.0
+
+== Drei Zustände, sechs Übergänge
+FROM 1 2
+HOOK Eis, Wasser und Dampf bestehen aus genau denselben Teilchen. Nur ihr Zusammenhalt ist anders.
+GOAL Du beschreibst die Aggregatzustände und benennst die Übergänge.
+T Im **festen** Zustand sitzen die Teilchen auf festen Plätzen und zittern dort. Form und Volumen sind fest. Im **flüssigen** Zustand berühren sie sich noch, können sich aber verschieben. Das Volumen ist fest, die Form nicht.
+T Im **gasförmigen** Zustand sind die Teilchen weit auseinander und fliegen frei. Ein Gas füllt jeden Raum, den es bekommt. Man kann es leicht zusammendrücken.
+T Die Übergänge haben Namen. Mit Wärmezufuhr: **schmelzen** (fest zu flüssig), **verdampfen** (flüssig zu gasförmig), **sublimieren** (fest direkt zu gasförmig). Rückwärts wird Wärme frei: **erstarren**, **kondensieren**, **resublimieren**.
+T Reine Stoffe schmelzen und erstarren bei derselben Temperatur, der **Schmelztemperatur**. Während des Übergangs bleibt die Temperatur gleich.
+K Fest: fester Platz. Flüssig: verschiebbar. Gasförmig: frei.
+K Schmelzen, Verdampfen und Sublimieren brauchen Wärme. Die Umkehrungen geben sie ab.
+E Nebel am Spiegel :: Dampf aus der Dusche wird am kalten Spiegel zu Tröpfchen. Das ist Kondensieren.
+D Aggregatzustand :: Zustandsform eines Stoffs: fest, flüssig oder gasförmig
+D sublimieren :: direkt vom festen in den gasförmigen Zustand übergehen
+D resublimieren :: direkt vom gasförmigen in den festen Zustand übergehen
+D kondensieren :: vom gasförmigen in den flüssigen Zustand übergehen
+D Schmelztemperatur :: Temperatur, bei der ein reiner Stoff schmilzt und auch erstarrt
+S Wie sich die Teilchen verhalten
+N Beim Schmelzen von Eis bleiben die Moleküle **dieselben**: Es ist vorher und nachher $\mathrm{H_2O}$. Gelöst wird nur die Ordnung zwischen ihnen.
+N Beim Verdampfen entfernen sie sich weit voneinander. Aus $1$ l Wasser wird bei $100\,^\circ\mathrm{C}$ und normalem Druck rund **$1700$ l** Dampf.
+Q Ein Stoff nimmt die Form des Gefässes an, lässt sich aber kaum zusammendrücken. Welcher Zustand ist das?
++ flüssig
+- fest
+- gasförmig
+! Die Teilchen berühren sich, können sich aber verschieben.
+P Warum kann man Gase so leicht zusammendrücken?
++ Zwischen ihren Teilchen ist viel leerer Raum
+- Ihre Teilchen sind besonders weich
+- Ihre Teilchen haben keine Masse
+! Beim Zusammendrücken rücken sie nur näher zusammen.
+S Die Übergänge benennen
+N Im Winter trocknet gefrorene Wäsche draussen, ohne dass sie vorher tropft: Das Eis **sublimiert**. Umgekehrt ist Raureif Wasserdampf, der direkt zu Eis wird: Er **resublimiert**.
+Q Wie heisst der Übergang von flüssig zu fest?
++ erstarren
+- kondensieren
+- resublimieren
+! Bei Wasser sagt man auch gefrieren.
+P An der kalten Flasche aus dem Kühlschrank bilden sich Tropfen. Was geschieht?
++ Wasserdampf der Luft kondensiert
+- Wasser dringt durch das Glas
+- Wasserdampf der Luft sublimiert
+! Die Luft an der Flasche kühlt ab, der Dampf wird flüssig.
+P Welche drei Übergänge geben Wärme ab?
++ erstarren, kondensieren, resublimieren
+- schmelzen, verdampfen, sublimieren
+- erstarren, verdampfen, sublimieren
+! Die Teilchen binden sich dabei fester aneinander. Die Energie, die vorher zum Lösen nötig war, wird wieder frei.
+W Ein reiner Stoff schmilzt und erstarrt bei derselben Temperatur. :: Für Wasser sind es bei normalem Druck $0\,^\circ\mathrm{C}$.
+W Beim Kondensieren wird Wärme frei. :: Es ist die Umkehrung des Verdampfens.
+F Beim Verdampfen zerfallen Wassermoleküle in Wasserstoff und Sauerstoff. :: Die Moleküle bleiben ganz, sie trennen sich nur voneinander.
+F In einer Flüssigkeit sitzen die Teilchen auf festen Plätzen. :: Das gilt für feste Körper.
+C Geht ein fester Stoff direkt in den gasförmigen Zustand über, nennt man das ___. :: sublimieren | Sublimation | Sublimieren :: Beginnt mit S. Trockeneis macht es.
+Z Was haben Schmelzen und Verdampfen gemeinsam?
++ Beide brauchen Wärme
+- Beide geben Wärme ab
+- Bei beiden steigt die Temperatur des Stoffs stark
+! Die Wärme löst den Zusammenhalt der Teilchen.
+X Der weisse Dampf über dem Topf ist sichtbar. Was siehst du genau?
++ kleine Wassertröpfchen
+- gasförmiges Wasser
+- heisse Luft
+! Wasserdampf als Gas ist unsichtbar. Sichtbar wird er, wenn er kondensiert.
+X Trockeneis (festes Kohlendioxid) wird an der Luft immer weniger, ohne dass es nass wird. Was geschieht?
++ Es sublimiert
+- Es schmilzt
+- Es kondensiert
+! Es geht direkt vom festen in den gasförmigen Zustand.
+X In welchem Zustand haben Teilchen feste Plätze?
++ im festen
+- im flüssigen
+- im gasförmigen
+! Dort können sie nur um ihren Platz schwingen.
+X Wasser mit $0\,^\circ\mathrm{C}$ gibt weiter Wärme ab. Was geschieht bei normalem Druck?
++ Es erstarrt, die Temperatur bleibt zunächst gleich
+- Es kühlt sofort unter $0\,^\circ\mathrm{C}$ ab und bleibt flüssig
+- Es schmilzt, und die Temperatur steigt langsam an
+! Die frei werdende Wärme ist die Erstarrungswärme.
+FIG 1.1 0
+
+== Temperatur und Druck entscheiden
+FROM 2
+HOOK Auf dem Mount Everest kocht Wasser schon bei etwa 70 Grad. Pasta wird dort nie richtig gar.
+GOAL Du erklärst, wovon Siede- und Schmelztemperatur abhängen, und unterscheidest Sieden und Verdunsten.
+T Ob ein Stoff fest, flüssig oder gasförmig ist, hängt von **Temperatur und Druck** ab. Bei normalem Druck (rund $1013$ hPa) siedet Wasser bei $100\,^\circ\mathrm{C}$.
+T Eine Flüssigkeit siedet, wenn sich in ihrem Innern **Dampfblasen** halten können. Ist der äussere Druck klein, geht das schon bei tieferer Temperatur. Im Dampfkochtopf ist der Druck höher, und das Wasser siedet erst bei rund $120\,^\circ\mathrm{C}$.
+T Nasse Wäsche trocknet auch bei $20\,^\circ\mathrm{C}$. Das ist **Verdunsten**: Nur an der Oberfläche entweichen die schnellsten Teilchen. Zurück bleiben die langsameren, darum kühlt die Flüssigkeit ab. Um $1$ kg Wasser bei $20\,^\circ\mathrm{C}$ zu verdunsten, braucht es rund $2450$ kJ, also noch etwas mehr als beim Sieden.
+K Kleinerer Druck: tiefere Siedetemperatur.
+K Sieden: im ganzen Volumen, bei der Siedetemperatur.
+K Verdunsten: nur an der Oberfläche, bei jeder Temperatur.
+E Schwitzen :: Schweiss verdunstet auf der Haut und holt sich die Wärme dafür aus dem Körper.
+D Siedetemperatur :: Temperatur, bei der eine Flüssigkeit bei gegebenem Druck siedet
+D Verdunsten :: Verdampfen nur an der Oberfläche, unterhalb der Siedetemperatur
+D Normaldruck :: mittlerer Luftdruck auf Meereshöhe, rund $1013$ hPa
+S Zustand ablesen
+N Kennst du Schmelz- und Siedetemperatur, kannst du den Zustand bestimmen: **Darunter** ist der Stoff fest, **dazwischen** flüssig, **darüber** gasförmig.
+N Ethanol schmilzt bei $-114\,^\circ\mathrm{C}$ und siedet bei $78\,^\circ\mathrm{C}$. Bei Zimmertemperatur ist es also flüssig.
+Q Quecksilber schmilzt bei $-39\,^\circ\mathrm{C}$ und siedet bei $357\,^\circ\mathrm{C}$. Was ist es bei $-50\,^\circ\mathrm{C}$?
++ fest
+- flüssig
+- gasförmig
+! $-50\,^\circ\mathrm{C}$ liegt unter der Schmelztemperatur.
+P Ethanol siedet bei $78\,^\circ\mathrm{C}$, Wasser bei $100\,^\circ\mathrm{C}$. Was verdampft stärker, wenn du eine Mischung langsam auf $80\,^\circ\mathrm{C}$ erwärmst?
++ das Ethanol
+- das Wasser
+- beide gleich stark
+! Darauf beruht das Destillieren.
+S Mit dem Druck spielen
+N In $2500$ m Höhe ist der Luftdruck kleiner. Faustregel: Pro $300$ m Höhe sinkt die Siedetemperatur um etwa $1\,^\circ\mathrm{C}$. Wasser siedet dort also bei etwa $92\,^\circ\mathrm{C}$. Alles dauert länger, weil das kochende Wasser **weniger heiss** ist.
+Q Warum wird das Essen im Dampfkochtopf schneller gar?
++ Das Wasser wird heisser als $100\,^\circ\mathrm{C}$
+- Das Wasser siedet schon bei $80\,^\circ\mathrm{C}$
+- Der Druck macht das Essen von aussen weich
+! Höherer Druck hebt die Siedetemperatur.
+P Man pumpt Luft aus einem Glas mit Wasser von $30\,^\circ\mathrm{C}$. Irgendwann sprudelt es. Warum?
++ Bei kleinem Druck sinkt die Siedetemperatur bis auf $30\,^\circ\mathrm{C}$
+- Das Pumpen erwärmt das Wasser auf $100\,^\circ\mathrm{C}$
+- Die Pumpe drückt von unten Luft durch das Wasser
+! Sieden braucht kein heisses Wasser, sondern passenden Druck.
+S Verdunsten kühlt
+N Der Wind bläst feuchte Luft weg. Darum trocknet Wäsche im Wind schneller. Auch Wärme, trockene Luft und eine **grosse Oberfläche** helfen.
+Q Warum frierst du nach dem Baden, besonders im Wind?
++ Verdunstendes Wasser entzieht der Haut Wärme
+- Wasser auf der Haut ist immer $0\,^\circ\mathrm{C}$ kalt
+- Kondensierendes Wasser gibt der Haut Wärme ab
+! Der Wind beschleunigt das Verdunsten.
+P Was unterscheidet Sieden von Verdunsten?
++ Beim Sieden entstehen Dampfblasen im Innern
+- Beim Verdunsten entsteht kein Gas
+- Verdunsten gibt es nur über $100\,^\circ\mathrm{C}$
+! Verdunsten geschieht nur an der Oberfläche.
+W Auf einem hohen Berg siedet Wasser unter $100\,^\circ\mathrm{C}$. :: Der Luftdruck ist dort kleiner.
+W Wasser kann bei $10\,^\circ\mathrm{C}$ verdunsten. :: Die schnellsten Teilchen entweichen bei jeder Temperatur.
+F Wasser siedet immer bei genau $100\,^\circ\mathrm{C}$. :: Nur bei Normaldruck.
+F Beim Verdunsten wird die zurückbleibende Flüssigkeit wärmer. :: Die schnellsten Teilchen gehen, also wird sie kälter.
+C Verdampft eine Flüssigkeit nur an der Oberfläche, heisst das ___. :: Verdunsten :: So trocknet die Wäsche.
+Z Wovon hängt es ab, ob Wasser flüssig ist?
++ von Temperatur und Druck
+- nur von der Temperatur
+- nur von der Menge
+! Beides zusammen bestimmt den Zustand.
+X Ein Stoff schmilzt bei $660\,^\circ\mathrm{C}$ und siedet bei $2467\,^\circ\mathrm{C}$. Was ist er bei $1000\,^\circ\mathrm{C}$?
++ flüssig
+- fest
+- gasförmig
+! $1000$ liegt zwischen den beiden Temperaturen.
+X Wo braucht ein gekochtes Ei am längsten?
++ auf einem $4000$ m hohen Berg
+- am Meer
+- im Dampfkochtopf
+! Je kleiner der Druck, desto weniger heiss ist das siedende Wasser.
+X Wann trocknet Wäsche am schnellsten?
++ ausgebreitet, bei Wind und trockener Luft
+- zusammengelegt, bei Wind und trockener Luft
+- ausgebreitet, bei Windstille und feuchter Luft
+! Grosse Oberfläche, und der Dampf wird weggetragen.
+X Was geschieht mit der Siedetemperatur, wenn der äussere Druck steigt?
++ Sie steigt
+- Sie sinkt
+- Sie bleibt gleich
+! Dampfblasen halten sich erst bei höherer Temperatur.
+FIG 1.3 1
+TPL 1:t6 1:t1 1:t2 1:t3 1:t4 1:h2 1:h3 1:h4

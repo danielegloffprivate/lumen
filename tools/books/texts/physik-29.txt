@@ -1,0 +1,161 @@
+# Wie sich Wärme ausbreitet | 🫖
+SUM Wärmeleitung, Wärmeströmung und Wärmestrahlung: wie sie funktionieren und wo du sie im Alltag erkennst.
+SRC Grund-Wissen – Ausbreitung von Wärme | https://www.grund-wissen.de/physik/waermelehre/ausbreitung-von-waerme.html
+LIC CC BY-NC-SA 3.0
+
+== Leitung, Strömung, Strahlung
+FROM 1
+HOOK Zwischen Sonne und Erde ist fast nichts. Trotzdem spürst du sie auf der Haut.
+GOAL Du beschreibst die drei Arten, wie Wärme übertragen wird.
+T **Wärmeleitung**: Schnelle Teilchen stossen ihre langsameren Nachbarn an und geben Energie weiter. Die Teilchen bleiben an ihrem Ort. Metalle leiten gut, weil auch ihre freien Elektronen Energie tragen. Holz, Kunststoff und vor allem ruhende Luft leiten schlecht.
+T **Wärmeströmung** (Konvektion): Eine warme Flüssigkeit oder ein warmes Gas bewegt sich und **nimmt die Energie mit**. Oft entsteht die Strömung von selbst, weil Warmes sich ausdehnt, leichter wird und aufsteigt.
+T **Wärmestrahlung**: Jeder Körper sendet elektromagnetische Wellen aus, heisse viel stärker als kalte. Diese Wellen brauchen **keinen Stoff**. Sie gehen auch durch das Vakuum.
+K Leitung: Energie wandert, Teilchen bleiben.
+K Strömung: Teilchen wandern und tragen Energie mit.
+K Strahlung: Wellen, auch durch leeren Raum.
+E Alle drei am Lagerfeuer :: Der Metallspiess wird am Griff heiss (Leitung). Über dem Feuer steigt heisse Luft auf (Strömung). Seitlich spürst du die Wärme im Gesicht (Strahlung).
+D Wärmeleitung :: Weitergabe von Energie durch Stösse von Teilchen zu Teilchen
+D Wärmeströmung :: Transport von Energie durch bewegte Flüssigkeiten oder Gase; auch Konvektion
+D Wärmestrahlung :: Übertragung von Energie durch elektromagnetische Wellen, auch im Vakuum
+D Vakuum :: Raum ohne Stoff
+S Von Teilchen zu Teilchen
+N Ein Kupferstab leitet Wärme etwa $15\,000$-mal so gut wie ruhende Luft. Wolle, Styropor und Daunen wärmen, weil sie **Luft einschliessen**. Sie erzeugen selbst keine Wärme.
+Q Warum hat eine Pfanne einen Griff aus Holz oder Kunststoff?
++ Diese Stoffe leiten Wärme schlecht
+- Diese Stoffe strahlen keine Wärme ab
+- Diese Stoffe haben eine tiefere Schmelztemperatur
+! So bleibt der Griff kühl.
+P Was geschieht mit den Teilchen eines Metallstabs, wenn er Wärme leitet?
++ Sie schwingen an ihrem Ort und stossen die Nachbarn an
+- Sie wandern vom heissen zum kalten Ende
+- Sie werden am kalten Ende neu gebildet
+! Bei der Wärmeleitung wandert Energie, kein Stoff.
+S Warmes steigt auf
+N Im Kochtopf wird das Wasser unten warm, dehnt sich aus und steigt. Kühleres Wasser sinkt nach. So entsteht ein **Kreislauf**. Auch Wind und Meeresströmungen transportieren so Wärme.
+N In einem festen Körper ist keine Strömung möglich: Seine Teilchen können nicht wegfliessen.
+Q Ein Heizkörper steht unter dem Fenster. Wie kommt die Wärme vor allem in die hintere Zimmerecke?
++ durch aufsteigende warme Luft, die im Zimmer umläuft
+- durch Leitung in der ruhenden Zimmerluft
+- durch Leitung im Fussboden
+! Ruhende Luft leitet sehr schlecht. Die Strömung verteilt die Wärme.
+P Wo ist Wärmeströmung nicht möglich?
++ in einem Eisenblock
+- in einem Kochtopf mit Suppe
+- in der Luft über einer Kerze
+! Dafür müssen sich Teilchen frei bewegen können.
+S Wellen ohne Stoff
+N **Dunkle, matte** Flächen nehmen Strahlung gut auf und senden sie auch gut aus. **Helle und blanke** Flächen werfen sie zurück. Darum wird ein schwarzes Auto in der Sonne heisser als ein weisses.
+Q Warum kommt die Energie der Sonne nur durch Strahlung zu uns?
++ Im Vakuum gibt es keine Teilchen für Leitung und Strömung
+- Die Sonne ist zu heiss für Leitung und Strömung
+- Die Luft der Erde hält Leitung und Strömung auf
+! Nur Wellen kommen durch den leeren Raum.
+P Welche Fläche nimmt am meisten Wärmestrahlung auf?
++ matt und schwarz
+- blank und silbern
+- glatt und weiss
+! Helle und blanke Flächen werfen viel zurück.
+W Wärmestrahlung kann durch ein Vakuum gehen. :: Sie besteht aus elektromagnetischen Wellen.
+W Metalle leiten Wärme gut. :: Ihre freien Elektronen tragen Energie.
+F Ein Wollpullover erzeugt Wärme. :: Er schliesst Luft ein und bremst den Verlust deiner Körperwärme.
+F Bei der Wärmeleitung wandern die Teilchen mit. :: Das ist bei der Wärmeströmung so.
+C Ein anderes Wort für Wärmeströmung ist ___. :: Konvektion :: Beginnt mit K.
+Z Bei welcher Art wandert der Stoff selbst?
++ bei der Wärmeströmung
+- bei der Wärmeleitung
+- bei der Wärmestrahlung
+! Die warme Flüssigkeit oder das warme Gas fliesst.
+X Eine Hand neben der Kerze spürt wenig, eine Hand hoch über der Kerze viel. Welche Art macht den Unterschied?
++ Wärmeströmung
+- Wärmeleitung in der Luft
+- Wärmeleitung im Wachs
+! Die heisse Luft steigt nach oben.
+X Welche Reihenfolge stimmt, vom besten zum schlechtesten Wärmeleiter?
++ Kupfer, Wasser, ruhende Luft
+- Wasser, Kupfer, ruhende Luft
+- Kupfer, ruhende Luft, Wasser
+! Metalle leiten sehr gut, Flüssigkeiten schlecht, Gase am schlechtesten.
+X Warum wird der Löffel in der heissen Suppe auch am Griff heiss?
++ wegen Wärmeleitung im Metall
+- wegen Wärmeströmung im Metall
+- wegen der Strahlung der Suppe allein
+! Die Energie wandert von Teilchen zu Teilchen.
+X Was haben Licht und Wärmestrahlung gemeinsam?
++ Beide sind elektromagnetische Wellen
+- Beide brauchen Luft, um sich auszubreiten
+- Beide bestehen aus bewegten Luftteilchen
+! Darum gehen beide durchs Vakuum.
+FIG 1.1 0
+FIG 1.2 1
+
+== Wärme aufhalten: Beispiele aus dem Alltag
+FROM 1
+HOOK Eine Thermosflasche weiss nicht, ob sie warm oder kalt halten soll. Sie lässt einfach kaum Wärme durch.
+GOAL Du erkennst die Übertragungsarten in Beispielen und erklärst, wie man sie bremst.
+T Meist wirken mehrere Arten zugleich. Frage dich der Reihe nach: Berühren sich die Körper? Fliesst etwas Warmes? Kommt die Wärme auch ohne Stoff dazwischen an?
+T **Leitung** bremst du mit schlechten Leitern und mit eingeschlossener Luft. **Strömung** bremst du, indem du die Luft in kleine Räume sperrst oder Öffnungen schliesst. **Strahlung** bremst du mit blanken Flächen.
+T Wie viel Wärme pro Sekunde durch eine Wand geht, wächst mit ihrer Fläche und mit dem Temperaturunterschied. Je dicker die Wand und je schlechter das Material leitet, desto weniger ist es.
+K Zuerst fragen: Berührung, Strömung oder Strahlung?
+K Doppelte Dicke: halber Wärmestrom durch Leitung.
+E Doppelverglasung :: Zwischen den Scheiben liegt eine dünne Gasschicht. Sie leitet schlecht und ist zu schmal für eine kräftige Strömung.
+D Wärmestrom :: Wärme, die pro Sekunde übertragen wird; Einheit Watt
+D Wärmedämmung :: Massnahmen, die den Wärmestrom klein halten
+D Kühlkörper :: Metallstück mit vielen Rippen, das Wärme an die Luft abgibt
+S Die Thermosflasche
+N Sie hat zwei Wände. Dazwischen ist ein **Vakuum**: Dort gibt es weder Leitung noch Strömung. Die **verspiegelten** Wände werfen die Strahlung zurück. Der Deckel verhindert, dass warme Luft und Dampf entweichen.
+Q Was verhindert die verspiegelte Wand der Thermosflasche?
++ den Verlust durch Strahlung
+- den Verlust durch Leitung
+- den Verlust durch Strömung
+! Leitung und Strömung verhindert das Vakuum.
+P Hält eine Thermosflasche auch Eistee kalt?
++ Ja, sie bremst den Wärmestrom in beide Richtungen
+- Nein, sie kann nur Warmes warm halten
+- Nein, denn Kälte geht durch das Vakuum
+! Jetzt soll die Wärme nicht hinein.
+S Haus und Computer
+N Ein Computerchip soll Wärme **loswerden**. Ein Kühlkörper aus Metall leitet sie weg, viele Rippen geben eine grosse Fläche, und ein Ventilator sorgt für Strömung.
+N Bei der Hauswand ist es umgekehrt: dicke Schicht, schlechter Leiter.
+Q Warum hat ein Kühlkörper viele Rippen?
++ Die grosse Oberfläche gibt mehr Wärme an die Luft ab
+- Die Rippen schliessen Luft ein und dämmen den Chip
+- Die Rippen machen das Metall zu einem schlechten Leiter
+! Der Wärmestrom wächst mit der Fläche.
+P# Durch eine Wand gehen $600$ W durch Leitung. Sie wird doppelt so dick gemacht, alles andere bleibt gleich. Wie viele Watt sind es noch? :: 300 ! Der Wärmestrom ist umgekehrt proportional zur Dicke.
+P Innen sind $20\,^\circ\mathrm{C}$. Draussen sinkt die Temperatur von $10\,^\circ\mathrm{C}$ auf $0\,^\circ\mathrm{C}$. Was geschieht mit dem Wärmestrom durch die Wand?
++ Er verdoppelt sich
+- Er halbiert sich
+- Er bleibt gleich
+! Der Temperaturunterschied steigt von $10$ K auf $20$ K.
+W Ein Vakuum verhindert Leitung und Strömung. :: Für beides braucht es Teilchen.
+W Eingeschlossene Luft dämmt gut. :: Sie leitet schlecht und kann kaum strömen.
+F Eine blanke Rettungsdecke erzeugt selbst Wärme. :: Ihre blanke Fläche wirft die Wärmestrahlung des Körpers zurück.
+F Ein Ventilator kühlt die Luft im geschlossenen Zimmer. :: Er bewegt sie nur. Dir wird kühler, weil die Strömung Wärme von der Haut wegträgt.
+C Zwischen den Wänden einer Thermosflasche ist ein ___. :: Vakuum :: Ein Raum ohne Stoff.
+Z Welche Massnahme bremst vor allem die Wärmestrahlung?
++ eine blanke Metallfolie
+- ein Deckel auf dem Topf
+- ein Griff aus Holz
+! Blanke Flächen werfen Strahlung zurück.
+X Der Sand am Strand wird mittags heiss. Welche Übertragungsart bringt die Energie von der Sonne?
++ Wärmestrahlung
+- Wärmeströmung
+- Wärmeleitung
+! Die Sonne berührt den Sand nicht, und dazwischen ist Vakuum.
+X Ein Haarföhn trocknet Haare. Welche Art überträgt die Wärme vor allem?
++ Wärmeströmung, bewegt von einem Ventilator
+- Wärmeleitung durch das Gehäuse
+- Wärmestrahlung der kalten Luft
+! Der warme Luftstrom trägt die Energie.
+X Warum bleibt es unter einer Daunendecke warm?
++ Die Luft zwischen den Daunen leitet schlecht und strömt kaum
+- Die Daunen geben dauernd selbst Wärme ab
+- Die Daunen sind sehr gute Wärmeleiter
+! Die Wärme kommt von deinem Körper.
+X Eine Wand lässt $200$ W durch Leitung durch. Die Fläche wird verdoppelt, die Dicke auch. Wie gross ist der Wärmestrom?
++ $200$ W
+- $400$ W
+- $100$ W
+! Doppelte Fläche verdoppelt, doppelte Dicke halbiert ihn.
+FIG 2.2 0
+FIG 2.1 1

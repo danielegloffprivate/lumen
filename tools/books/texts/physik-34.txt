@@ -1,0 +1,158 @@
+# Das elektrische Feld und seine Linien | 🧭
+SUM Was die Feldstärke bedeutet und wie man mit Feldlinien eine Karte des Felds zeichnet.
+SRC Grund-Wissen – Elektrische Felder | https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/elektrische-felder.html
+LIC CC BY-NC-SA 3.0
+
+== Was ein elektrisches Feld ist
+FROM 1
+HOOK Zwei Ladungen berühren sich nicht. Woher weiss die eine, dass die andere da ist?
+GOAL Du definierst die elektrische Feldstärke und berechnest damit Kräfte.
+T Eine Ladung verändert den Raum um sich herum: Sie erzeugt ein **elektrisches Feld**. Kommt eine zweite Ladung in dieses Feld, spürt sie an ihrem Ort eine Kraft.
+T Um das Feld zu messen, nimmt man eine kleine **Probeladung** $q$ und misst die Kraft $F$ auf sie. Die **elektrische Feldstärke** ist Kraft pro Ladung: $E=\frac{F}{q}$. Die Einheit ist $\frac{\mathrm{N}}{\mathrm{C}}$.
+T Doppelte Probeladung, doppelte Kraft: Das Verhältnis $\frac{F}{q}$ bleibt gleich. $E$ gehört also zum **Ort**, nicht zur Probeladung.
+T Die Feldstärke ist ein Vektor. Sie zeigt in die Richtung der Kraft auf eine **positive** Probeladung. Auf eine negative Ladung wirkt die Kraft genau entgegengesetzt.
+K $E=\frac{F}{q}$, Einheit $\frac{\mathrm{N}}{\mathrm{C}}$
+K Richtung: wie die Kraft auf eine positive Ladung.
+E Ablesen :: Auf $2\ \mathrm{\mu C}$ wirken $0{,}01$ N. Dann ist $E=\frac{0{,}01}{2\cdot 10^{-6}}=5000\ \frac{\mathrm{N}}{\mathrm{C}}$.
+D elektrisches Feld :: Zustand des Raums um Ladungen, in dem auf andere Ladungen Kräfte wirken
+D elektrische Feldstärke :: Kraft pro Ladung, $E=\frac{F}{q}$; Einheit $\frac{\mathrm{N}}{\mathrm{C}}$
+D Probeladung :: kleine Ladung, mit der man ein Feld ausmisst, ohne es zu stören
+M Definition der Feldstärke :: E=\frac{F}{q} :: Umgestellt: $F=q\cdot E$.
+M Feld einer Punktladung :: E=k\cdot\frac{|Q|}{r^2} :: Folgt aus dem Gesetz von Coulomb, geteilt durch $q$. $k=8{,}99\cdot 10^9\ \frac{\mathrm{N\cdot m^2}}{\mathrm{C^2}}$.
+B Kraft auf ein Staubkorn :: Im Feld $E=20\,000\ \frac{\mathrm{N}}{\mathrm{C}}$ sitzt ein Staubkorn mit $q=-3\ \mathrm{nC}$. Wie gross ist die Kraft, wohin zeigt sie? :: $F=6\cdot 10^{-5}$ N, gegen die Feldrichtung
+B> Betrag der Ladung in Coulomb. :: |q|=3\cdot 10^{-9}\ \mathrm{C}
+B> Kraft berechnen. :: F=3\cdot 10^{-9}\cdot 20\,000=6\cdot 10^{-5}\ \mathrm{N}
+B> Die Ladung ist negativ: Die Kraft zeigt gegen das Feld. :: \vec F=q\cdot\vec E,\quad q<0
+S Kraft pro Ladung
+N Kennst du $E$ an einem Ort, kennst du die Kraft auf **jede** Ladung dort: $F=q\cdot E$.
+Q# Auf eine Probeladung von $4\cdot 10^{-6}$ C wirkt $0{,}02$ N. Wie gross ist $E$ in $\frac{\mathrm{N}}{\mathrm{C}}$? :: 5000 ! $\frac{0{,}02}{4\cdot 10^{-6}}=5000$.
+P An einem Ort im elektrischen Feld ersetzt man die Probeladung durch eine doppelt so grosse. Was geschieht dort mit der Feldstärke $E$?
++ $E$ bleibt gleich
+- $E$ verdoppelt sich
+- $E$ halbiert sich
+! Die Kraft verdoppelt sich, das Verhältnis bleibt.
+P# Im Feld $E=3000\ \frac{\mathrm{N}}{\mathrm{C}}$ sitzt eine Ladung von $2\cdot 10^{-3}$ C. Wie gross ist die Kraft in N? :: 6 ! $2\cdot 10^{-3}\cdot 3000=6$.
+S Die Richtung
+N Um eine positive Ladung zeigt das Feld überall **von ihr weg**, um eine negative **zu ihr hin**.
+N Mehrere Ladungen: An jedem Ort addierst du die Feldpfeile der einzelnen Ladungen.
+Q Links von dir liegt eine negative Kugel. Wohin zeigt das elektrische Feld an deinem Ort?
++ nach links, zur Kugel
+- nach rechts, von der Kugel weg
+- nach oben
+! Eine positive Probeladung würde zur negativen Kugel gezogen.
+P Ein elektrisches Feld zeigt nach rechts. Wohin wird ein Elektron gezogen?
++ nach links
+- nach rechts
+- gar nicht
+! Das Elektron ist negativ, die Kraft ist dem Feld entgegengesetzt.
+W Auch wo gerade keine Probeladung ist, kann ein Feld sein. :: Das Feld gehört zum Raum um die erzeugende Ladung.
+W Um eine positive Ladung zeigt das Feld nach aussen. :: Eine positive Probeladung wird abgestossen.
+F Die Feldstärke hängt von der Grösse der Probeladung ab. :: $\frac{F}{q}$ ist für jede Probeladung gleich.
+F Auf ein Elektron wirkt die Kraft in Feldrichtung. :: Negative Ladungen spüren sie entgegengesetzt.
+C Eine kleine Ladung, mit der man ein Feld ausmisst, heisst ___. :: Probeladung :: Man «probiert» das Feld aus.
+Z Wie ist die elektrische Feldstärke definiert?
++ Kraft pro Ladung
+- Ladung pro Kraft
+- Kraft mal Ladung
+! $E=\frac{F}{q}$.
+X Auf eine Ladung von $5$ mC ($5\cdot 10^{-3}$ C) wirken $2$ N. Wie gross ist $E$?
++ $400\ \frac{\mathrm{N}}{\mathrm{C}}$
+- $0{,}01\ \frac{\mathrm{N}}{\mathrm{C}}$
+- $2500\ \frac{\mathrm{N}}{\mathrm{C}}$
+! $\frac{2}{0{,}005}=400$.
+X Im doppelten Abstand von einer Punktladung ist das Feld …
++ ein Viertel so stark
+- halb so stark
+- gleich stark
+! $E=k\cdot\frac{|Q|}{r^2}$, wie beim Coulombgesetz.
+X Wie gross ist das elektrische Feld genau in der Mitte zwischen zwei gleichen positiven Ladungen?
++ null
+- doppelt so gross wie das einer Ladung
+- gleich gross wie das einer Ladung
+! Die beiden Feldpfeile zeigen gegeneinander und heben sich auf.
+X Genau in der Mitte zwischen $+Q$ (links) und $-Q$ (rechts): Wohin zeigt das Feld?
++ nach rechts, zur negativen Ladung
+- nach links, zur positiven Ladung
+- Dort ist das Feld null
+! Beide Felder zeigen nach rechts und verstärken sich.
+FIG 1.0 intro
+FIG 1.3 0
+
+== Feldlinien zeichnen und lesen
+FROM 1
+HOOK Ein unsichtbares Feld auf Papier bringen: Michael Faraday zeichnete dafür einfach Linien.
+GOAL Du zeichnest und deutest die Feldlinien wichtiger Ladungsanordnungen.
+T **Feldlinien** sind eine Karte des Felds. Ihre Richtung zeigt an jedem Punkt die Richtung der Kraft auf eine positive Ladung. Wo sie **dicht** liegen, ist das Feld **stark**.
+T Regeln: Feldlinien beginnen bei positiven und enden bei negativen Ladungen. Sie stehen senkrecht auf Metalloberflächen. Sie **kreuzen sich nie**, denn an einem Ort hat die Kraft nur eine Richtung.
+T Um eine einzelne Ladung laufen sie strahlenförmig (**radiales Feld**). Zwischen zwei entgegengesetzt geladenen parallelen Platten laufen sie parallel und gleich dicht: ein **homogenes Feld**. Dort ist $E$ überall gleich gross und gleich gerichtet.
+K Von Plus nach Minus, nie gekreuzt.
+K Dicht heisst stark.
+K Homogen: parallel und gleich dicht.
+E Käfig :: Im Innern eines geschlossenen Metallkäfigs ist kein Feld von aussen. Darum bist du im Auto bei Blitz gut geschützt.
+D Feldlinie :: gedachte Linie, die überall in Richtung der Feldstärke läuft
+D homogenes Feld :: Feld, das überall gleich stark und gleich gerichtet ist
+D radiales Feld :: Feld, dessen Linien strahlenförmig von einem Punkt weg- oder zu ihm hinlaufen
+D Faradayscher Käfig :: geschlossene Metallhülle, in deren Innerem kein äusseres Feld wirkt
+S Einzelne Ladung und Paare
+N Bei $+Q$ und $-Q$ laufen die Linien im **Bogen** von Plus zu Minus. Bei zwei gleichen positiven Ladungen weichen sie einander aus, und genau in der Mitte ist das Feld null.
+Q Wo ist das Feld einer einzelnen geladenen Kugel am stärksten?
++ nahe bei der Kugel, wo die Linien dicht liegen
+- weit weg, wo die Linien weit auseinander liegen
+- Es ist überall um die Kugel gleich stark
+! Die Linien laufen auseinander, das Feld wird schwächer.
+P In einer Zeichnung kreuzen sich zwei elektrische Feldlinien. Was ist daran falsch?
++ Die Kraft hätte dort zwei Richtungen zugleich
+- Die Ladungen wären dort zu stark
+- Nichts, das kommt zwischen zwei Ladungen vor
+! An jedem Ort hat die Feldstärke genau eine Richtung.
+P Aus zwei Kugeln treten überall Linien aus, keine verbindet die Kugeln. Wie sind sie geladen?
++ beide positiv
+- beide negativ
+- die eine positiv, die andere negativ
+! Linien beginnen bei positiven Ladungen. Bei Plus und Minus gäbe es Verbindungslinien.
+S Zwischen zwei Platten
+N Zwei parallele Platten, die eine positiv, die andere negativ, bilden einen **Plattenkondensator**. Abgesehen vom Rand ist das Feld dazwischen homogen.
+Q Zwischen zwei entgegengesetzt geladenen Platten sitzt ein Elektron einmal nahe bei der positiven, einmal nahe bei der negativen Platte. Wo ist die Kraft grösser?
++ an beiden Orten gleich gross
+- nahe bei der positiven Platte
+- nahe bei der negativen Platte
+! Im homogenen Feld ist $E$ überall gleich, also auch $F=q\cdot E$.
+P Wie laufen die Feldlinien zwischen zwei parallelen, entgegengesetzt geladenen Platten?
++ gerade von der positiven zur negativen Platte
+- gerade von der negativen zur positiven Platte
+- in Kreisen parallel zu den Platten
+! Immer von Plus nach Minus.
+W Feldlinien kreuzen sich nie. :: Sonst gäbe es an einem Ort zwei Feldrichtungen.
+W Im homogenen Feld liegen die Linien überall gleich dicht. :: Die Feldstärke ist überall gleich.
+F Feldlinien beginnen bei negativen Ladungen. :: Sie beginnen bei positiven und enden bei negativen.
+F Zwischen zwei gezeichneten Feldlinien ist kein Feld. :: Das Feld ist überall. Man zeichnet nur einige Linien.
+C Ein Feld, das überall gleich stark und gleich gerichtet ist, heisst ___. :: homogen :: Das Gegenteil ist inhomogen.
+Z Was zeigt die Dichte der Feldlinien?
++ wie stark das Feld ist
+- wie schnell sich eine Ladung bewegt
+- wie viele Ladungen im leeren Raum sind
+! Dicht heisst stark.
+X Welche Zeichnung passt zu einer einzelnen negativen Ladung?
++ strahlenförmige Linien zur Ladung hin
+- strahlenförmige Linien von der Ladung weg
+- Kreise um die Ladung herum
+! Eine positive Probeladung würde angezogen.
+X Wo findest du ein homogenes Feld?
++ zwischen zwei parallelen, entgegengesetzt geladenen Platten
+- rund um eine einzelne geladene Kugel
+- in der Nähe einer geladenen Metallspitze
+! Am Rand der Platten ist es nicht mehr ganz homogen.
+X Wie treffen Feldlinien auf eine ruhende, geladene Metalloberfläche?
++ senkrecht
+- in einem flachen Winkel
+- parallel
+! Ein Feldanteil entlang der Oberfläche würde die Ladungen verschieben.
+X Warum bist du im geschlossenen Auto bei einem Gewitter geschützt?
++ Die Metallhülle hält das Feld vom Innern fern
+- Die Reifen leiten den Strom in den Boden
+- Im Auto ist die Luft kein Leiter
+! Das ist ein Faradayscher Käfig.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.3 1
+TPL ~1:t1 1:t2 ~1:t3 1:h1

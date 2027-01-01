@@ -1,0 +1,145 @@
+# Spannung, Arbeit und Energie | 🔌
+SUM Spannung sagt, wie viel Energie jede Ladung mitbringt. Daraus folgen $W=q\cdot U$ und $W=U\cdot I\cdot t$.
+SRC Grund-Wissen – Elektrische Arbeit, Energie und Leistung | https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/elektrische-arbeit-energie-leistung.html
+SRC Grund-Wissen – Elektrische Felder | https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/elektrische-felder.html
+LIC CC BY-NC-SA 3.0
+
+== Energie pro Ladung
+FROM 1 2
+HOOK Ein Coulomb aus der Steckdose bringt rund fünfzigmal so viel Energie mit wie ein Coulomb aus einer Taschenlampe.
+GOAL Du verknüpfst Spannung, Arbeit und Energie einer Ladung.
+T Die Spannung ist Arbeit pro Ladung: $U=\frac{W}{q}$. Umgestellt ist die **elektrische Arbeit** $W=q\cdot U$. Bei $230$ V bringt jedes Coulomb $230$ J mit.
+T Eine Ladung in einem Feld hat **potentielle Energie**, ähnlich wie ein Stein auf einem Berg. Die Spannung zwischen zwei Punkten sagt, um wie viel sich diese Energie pro Coulomb unterscheidet.
+T Lässt man die Ladung los, wird potentielle zu **kinetischer Energie**. Im Vakuum gilt ohne Verluste: $q\cdot U=\frac{1}{2}\cdot m\cdot v^2$. In einem Draht stösst die Ladung dauernd an Atome, und die Energie wird zu Wärme.
+T Für einzelne Elektronen ist das Joule unpraktisch gross. Man nimmt das **Elektronenvolt**: $1\ \mathrm{eV}=1{,}602\cdot 10^{-19}\ \mathrm{J}$.
+K $W=q\cdot U$
+K Im Vakuum: $q\cdot U=\frac{1}{2}mv^2$
+K Nur Anfang und Ende zählen, nicht der Weg dazwischen.
+E Elektronenvolt :: Ein Elektron, das $500$ V durchläuft, gewinnt $500$ eV.
+D elektrische Arbeit :: Arbeit, die beim Verschieben von Ladung verrichtet wird; $W=q\cdot U$, Einheit Joule
+D Elektronenvolt :: Energie, die ein Elektron beim Durchlaufen von $1$ V gewinnt; $1{,}602\cdot 10^{-19}\ \mathrm{J}$
+D Beschleunigungsspannung :: Spannung, die geladene Teilchen im Vakuum schneller macht
+M Arbeit und Spannung :: W=q\cdot U :: $q$ in C, $U$ in V, $W$ in J.
+M Beschleunigung im Vakuum :: q\cdot U=\frac{1}{2}\cdot m\cdot v^2 :: Start aus der Ruhe, keine Verluste.
+B Wie schnell wird das Elektron? :: Ein Elektron ($q=1{,}6\cdot 10^{-19}$ C, $m=9{,}1\cdot 10^{-31}$ kg) durchläuft aus der Ruhe $100$ V. Wie gross ist $v$? :: $v\approx 5{,}9\cdot 10^{6}\ \frac{\mathrm{m}}{\mathrm{s}}$
+B> Energiesatz nach $v$ auflösen. :: v=\sqrt{\frac{2\cdot q\cdot U}{m}}
+B> Einsetzen. :: v=\sqrt{\frac{2\cdot 1{,}6\cdot 10^{-19}\cdot 100}{9{,}1\cdot 10^{-31}}}
+B> Ausrechnen: rund $2$ Prozent der Lichtgeschwindigkeit. :: v\approx 5{,}9\cdot 10^{6}\ \frac{\mathrm{m}}{\mathrm{s}}
+S Joule pro Coulomb
+N Eine Autobatterie mit $12$ V schiebt $50$ C durch den Anlasser. Das sind $W=50\cdot 12=600$ J. **Spannung** ist nicht Energie, sondern Energie **pro Ladung**.
+Q# Eine Ladung von $3$ C durchläuft $9$ V. Wie viele Joule Arbeit werden verrichtet? :: 27 ! $3\cdot 9=27$.
+P# Beim Verschieben von $0{,}2$ C werden $46$ J verrichtet. Wie viele Volt sind es? :: 230 ! $\frac{46}{0{,}2}=230$.
+P Wie viel Energie gewinnt ein Elektron, das $2000$ V durchläuft?
++ $2000$ eV
+- $2000$ J
+- $1{,}6\cdot 10^{-19}$ eV
+! $1$ V gibt dem Elektron $1$ eV.
+S Der Weg spielt keine Rolle
+N Zwischen A und B liegt eine feste Spannung. Ob die Ladung gerade oder in einer Kurve wandert: Die Arbeit des Felds ist **dieselbe**. So ist es auch beim Berg, dort zählt für die Hubarbeit nur der Höhenunterschied.
+Q Eine Ladung geht von A nach B einmal auf geradem Weg und einmal auf einem Umweg. Was gilt für die Arbeit des elektrischen Felds?
++ Sie ist auf beiden Wegen gleich
+- Sie ist auf dem Umweg grösser
+- Sie ist auf dem Umweg kleiner
+! $W=q\cdot U$ enthält keinen Weg.
+P Ein Elektron wird mit der vierfachen Spannung beschleunigt. Wie ändert sich seine Endgeschwindigkeit?
++ Sie verdoppelt sich
+- Sie vervierfacht sich
+- Sie wird sechzehnmal so gross
+! $v=\sqrt{\frac{2qU}{m}}$: $v$ wächst mit der Wurzel aus $U$.
+W Spannung ist Energie pro Ladung. :: $1\ \mathrm{V}=1\ \frac{\mathrm{J}}{\mathrm{C}}$.
+W Ein Elektronenvolt ist eine Energie. :: $1{,}602\cdot 10^{-19}$ J.
+F Ein Elektronenvolt ist eine Spannung. :: Das Volt ist die Spannung, das Elektronenvolt eine Energie.
+F Auf einem längeren Weg von A nach B verrichtet ein elektrisches Feld an einer Ladung mehr Arbeit. :: Es zählt nur die Spannung zwischen A und B.
+C Die Energieeinheit für einzelne Teilchen heisst ___. :: Elektronenvolt | eV :: Zeichen $\mathrm{eV}$.
+Z Was sagt «Die Batterie hat $1{,}5$ V»?
++ Jedes Coulomb bekommt $1{,}5$ J Energie mit
+- In der Batterie stecken $1{,}5$ J Energie
+- In jeder Sekunde fliessen $1{,}5$ C
+! Wie viel Energie insgesamt drin ist, sagt die Spannung nicht.
+X $4$ C durchlaufen $230$ V. Wie gross ist $W$?
++ $920$ J
+- $57{,}5$ J
+- $234$ J
+! $4\cdot 230=920$.
+X Ein Proton und ein Elektron durchlaufen aus der Ruhe dieselbe Spannung im Vakuum. Was ist gleich?
++ der Betrag der gewonnenen Energie
+- die Geschwindigkeit am Ende
+- die Beschleunigung unterwegs
+! Beide tragen den Betrag $e$. Das leichtere Elektron wird viel schneller.
+X Wohin geht die Energie der Ladungen in einem heissen Heizdraht?
++ durch Stösse in die innere Energie des Drahts
+- ganz in die Geschwindigkeit der Elektronen
+- Sie wird im Draht verbraucht und verschwindet
+! Anders als im Vakuum werden die Elektronen nicht immer schneller.
+X Wie viele Joule sind $10$ eV?
++ $1{,}602\cdot 10^{-18}$ J
+- $1{,}602\cdot 10^{-20}$ J
+- $10$ J
+! $10\cdot 1{,}602\cdot 10^{-19}$.
+FIG 1.0 intro
+TPL 1:t1 ~1:t2
+
+== Elektrische Energie im Alltag
+FROM 1
+HOOK Auf deiner Stromrechnung stehen keine Joule und keine Volt, sondern Kilowattstunden.
+GOAL Du berechnest die umgesetzte Energie aus Spannung, Strom und Zeit und rechnest Kosten aus.
+T Die **Stromstärke** $I$ sagt, wie viel Ladung pro Sekunde fliesst (mehr dazu im nächsten Lernziel). In der Zeit $t$ kommt die Ladung $q=I\cdot t$ durch. Eingesetzt in $W=q\cdot U$: $W=U\cdot I\cdot t$.
+T Energie pro Zeit heisst **Leistung**: $P=\frac{W}{t}=U\cdot I$, in Watt. Also ist $W=P\cdot t$.
+T Im Haushalt zählt man in **Kilowattstunden**: $1\ \mathrm{kWh}$ ist die Energie, die ein Gerät mit $1000$ W in einer Stunde umsetzt. Das sind $1000\cdot 3600=3{,}6\cdot 10^{6}$ J, also $3{,}6$ MJ.
+K $W=U\cdot I\cdot t$ und $W=P\cdot t$
+K $1\ \mathrm{kWh}=3{,}6\ \mathrm{MJ}$
+E Lampe :: Eine Lampe mit $10$ W braucht in $100$ Stunden $1000$ Wh, also $1$ kWh.
+D Stromstärke :: Ladung, die pro Sekunde durch einen Leiter fliesst; Zeichen $I$, Einheit Ampere
+D Leistung :: Energie pro Zeit; Zeichen $P$, Einheit Watt
+D Kilowattstunde :: Energie von $1000$ W während einer Stunde, $3{,}6\cdot 10^6$ J
+M Elektrische Arbeit :: W=U\cdot I\cdot t :: $U$ in V, $I$ in A, $t$ in s gibt J.
+M Mit der Leistung :: W=P\cdot t :: $P$ in kW und $t$ in h gibt kWh.
+B Was kostet das Kochen? :: Eine Herdplatte mit $1500$ W läuft $40$ Minuten. Was kostet das bei $0{,}30$ Franken pro kWh? :: $0{,}30$ Franken
+B> Leistung in kW, Zeit in h. :: P=1{,}5\ \mathrm{kW},\quad t=\frac{40}{60}=\frac{2}{3}\ \mathrm{h}
+B> Energie berechnen. :: W=1{,}5\cdot\frac{2}{3}=1\ \mathrm{kWh}
+B> Mit dem Preis malnehmen. :: 1\cdot 0{,}30=0{,}30
+S Joule aus Volt, Ampere, Sekunden
+N Ein Handyladegerät: $5$ V, $2$ A, $1$ Stunde. $W=5\cdot 2\cdot 3600=36\,000$ J. Zeiten gehören in **Sekunden**, wenn das Ergebnis Joule sein soll.
+Q# Durch eine Lampe fliesst bei $12$ V ein Strom von $0{,}5$ A während $2$ Minuten. Wie viele Joule werden umgesetzt? :: 720 ! $12\cdot 0{,}5\cdot 120=720$.
+P# Ein Gerät setzt bei $230$ V in $10$ s $4600$ J um. Wie gross ist der Strom in Ampere? :: 2 ! $\frac{4600}{230\cdot 10}=2$.
+S Kilowattstunden
+N Beim Rechnen in kWh bleiben Kilowatt und Stunden stehen. Aus $500$ W werden **$0{,}5$ kW**.
+Q# Ein Kühlschrank braucht im Mittel $50$ W. Wie viele kWh sind das in $30$ Tagen zu $24$ Stunden? :: 36 ! $0{,}05\cdot 720=36$.
+P# Ein Föhn mit $2000$ W läuft $15$ Minuten. Wie viele Rappen kostet das bei $30$ Rappen pro kWh? :: 15 ! $2\cdot 0{,}25=0{,}5$ kWh.
+P Was ist eine Kilowattstunde?
++ eine Energie
+- eine Leistung
+- eine Leistung pro Stunde
+! Leistung mal Zeit ist Energie.
+W $1$ kWh sind $3{,}6$ Millionen Joule. :: $1000\ \mathrm{W}\cdot 3600\ \mathrm{s}$.
+W Ein schwaches Gerät kann mehr Energie brauchen als ein starkes. :: Wenn es lange genug läuft.
+F Eine Kilowattstunde ist ein Kilowatt geteilt durch eine Stunde. :: Es ist Kilowatt mal Stunde.
+F Doppelte Spannung bei gleichem Strom und gleicher Zeit gibt gleich viel Energie. :: $W=U\cdot I\cdot t$ verdoppelt sich.
+C Auf der Stromrechnung steht die Energie in der Einheit ___. :: Kilowattstunde | Kilowattstunden | kWh :: $1000$ W während einer Stunde.
+Z Welche Rechnung gibt die elektrische Energie in Joule?
++ Volt mal Ampere mal Sekunden
+- Volt mal Ampere mal Stunden
+- Volt mal Ampere
+! Volt mal Ampere ist die Leistung in Watt, mal Sekunden gibt Joule.
+X Ein Fernseher mit $100$ W läuft $5$ Stunden. Wie viel Energie setzt er um?
++ $0{,}5$ kWh
+- $500$ kWh
+- $20$ kWh
+! $0{,}1\cdot 5=0{,}5$.
+X Was braucht mehr Energie: ein Wasserkocher mit $2000$ W während $3$ Minuten oder eine Lampe mit $10$ W während $20$ Stunden?
++ die Lampe
+- der Wasserkocher
+- beide gleich viel
+! Lampe: $200$ Wh. Wasserkocher: $2000\cdot\frac{1}{20}=100$ Wh.
+X Ein Akku liefert bei $4$ V insgesamt $7200$ C. Wie viel Energie ist das?
++ $28\,800$ J
+- $1800$ J
+- $7204$ J
+! $W=q\cdot U=7200\cdot 4$.
+X Woraus folgt $W=U\cdot I\cdot t$?
++ aus $W=q\cdot U$ und $q=I\cdot t$
+- aus $W=\frac{q}{U}$ und $q=I\cdot t$
+- aus $W=q\cdot U$ und $q=\frac{I}{t}$
+! Die Ladung ist Strom mal Zeit.
+FIG 1.4 0
+TPL ~1:t3 1:t4 1:t6 1:h4

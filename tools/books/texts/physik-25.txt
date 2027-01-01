@@ -1,0 +1,155 @@
+# Temperatur und Wärme unterscheiden | ♨️
+SUM Temperatur beschreibt einen Zustand, Wärme ist Energie, die übergeht. Wie viel Wärme es braucht, hängt von Masse, Stoff und Temperaturänderung ab.
+SRC Grund-Wissen – Temperatur und Wärme | https://www.grund-wissen.de/physik/waermelehre/temperatur-und-waerme.html
+SRC Grund-Wissen – Wärmekapazität und Phasenübergänge | https://www.grund-wissen.de/physik/waermelehre/waermekapazitaet-und-phasenuebergaenge.html
+SRC Grund-Wissen – Ausbreitung von Wärme | https://www.grund-wissen.de/physik/waermelehre/ausbreitung-von-waerme.html
+LIC CC BY-NC-SA 3.0
+
+== Zustand oder Energie, die übergeht
+FROM 1 3
+HOOK Ein Funken der Wunderkerze ist über tausend Grad heiss und verbrennt dich kaum. Ein Topf mit 90 Grad schon.
+GOAL Du erklärst den Unterschied zwischen Temperatur, Wärme und innerer Energie.
+T Die **Temperatur** sagt, in welchem Zustand ein Körper ist. Sie gehört zum Körper und wird in $\mathrm{K}$ oder $^\circ\mathrm{C}$ gemessen.
+T Die **Wärme** $Q$ ist Energie, die von einem Körper auf einen anderen übergeht, weil sie verschiedene Temperaturen haben. Sie wird in Joule ($\mathrm{J}$) gemessen. Von selbst fliesst sie immer vom heisseren zum kälteren Körper.
+T Was im Körper steckt, heisst **innere Energie** $U$. Ein Körper «hat» darum keine Wärme. Er hat eine Temperatur und innere Energie, und er nimmt Wärme auf oder gibt sie ab.
+K Temperatur: Zustand, in $\mathrm{K}$ oder $^\circ\mathrm{C}$.
+K Wärme: übertragene Energie, in $\mathrm{J}$.
+K Wärme fliesst von selbst vom heisseren zum kälteren Körper, bis beide gleich warm sind.
+E Tasse und See :: Der See mit $15\,^\circ\mathrm{C}$ enthält viel mehr innere Energie als eine Tasse Tee mit $80\,^\circ\mathrm{C}$. Trotzdem fliesst die Wärme vom Tee zum See.
+D Wärme :: Energie, die wegen eines Temperaturunterschieds übergeht; Zeichen $Q$, Einheit $\mathrm{J}$
+D innere Energie :: gesamte Energie der Teilchen in einem Körper; Zeichen $U$
+D Zustandsgrösse :: Grösse, die beschreibt, wie ein Körper gerade ist, zum Beispiel Temperatur oder Volumen
+D Prozessgrösse :: Grösse, die einen Vorgang beschreibt, zum Beispiel Wärme oder Arbeit
+S Tasse und See
+N Die Temperatur gibt den **Durchschnitt pro Teilchen** an. Die innere Energie zählt **alle Teilchen zusammen**. Darum kann ein kühler, grosser Körper mehr innere Energie haben als ein heisser, kleiner.
+N In welche Richtung die Wärme fliesst, entscheidet aber **nur die Temperatur**.
+Q Eine Schraube mit $200\,^\circ\mathrm{C}$ fällt in einen Eimer Wasser mit $20\,^\circ\mathrm{C}$. In welche Richtung fliesst Wärme?
++ von der Schraube zum Wasser
+- vom Wasser zur Schraube
+- in keine, denn das Wasser hat mehr innere Energie
+! Massgebend ist die höhere Temperatur, nicht die grössere innere Energie.
+P Zwei Flaschen Wasser haben beide $20\,^\circ\mathrm{C}$, die eine ist zehnmal so gross. Was stimmt?
++ gleiche Temperatur, aber verschieden viel innere Energie
+- gleiche innere Energie, aber verschiedene Temperatur
+- Temperatur und innere Energie sind gleich
+! Zehnmal so viele Teilchen mit demselben Durchschnitt haben zusammen zehnmal so viel Energie.
+P Wann fliesst zwischen zwei Körpern keine Wärme mehr?
++ wenn sie gleiche Temperatur haben
+- wenn sie gleiche innere Energie haben
+- wenn sie gleiche Masse haben
+! Das ist das thermische Gleichgewicht.
+S Richtig reden
+N Im Alltag sagt man «Der Ofen hat viel Wärme». Genauer: Er hat eine hohe Temperatur, und er **gibt Wärme ab**.
+N Temperatur und innere Energie sind **Zustandsgrössen**. Wärme und Arbeit sind **Prozessgrössen**: Es gibt sie nur, während Energie übergeht.
+Q Welcher Satz ist physikalisch richtig?
++ Der Tee gibt Wärme an die Luft ab
+- Der Tee enthält viel Wärme
+- Der Tee hat $80\,^\circ\mathrm{C}$ Wärme
+! Wärme ist Energie beim Übergang. Im Tee steckt innere Energie.
+P Welche Einheit gehört zur Wärme?
++ Joule
+- Grad Celsius
+- Kelvin
+! Wärme ist Energie.
+G Wärme und Arbeit beschreiben einen Vorgang. Man nennt sie ___. :: Prozessgrössen | Prozessgrösse | Prozessgroessen :: Das Gegenstück zu den Zustandsgrössen. ! Temperatur und innere Energie sind dagegen Zustandsgrössen.
+W Wärme wird in Joule gemessen. :: Sie ist eine Form von Energieübertragung.
+W Ein kalter See kann mehr innere Energie haben als ein heisser Löffel. :: Er hat viel mehr Teilchen.
+F Wärme fliesst immer zum Körper mit weniger innerer Energie. :: Entscheidend ist die tiefere Temperatur.
+F Temperatur und Wärme sind zwei Wörter für dasselbe. :: Temperatur ist ein Zustand, Wärme ist übertragene Energie.
+C Die Energie aller Teilchen eines Körpers heisst ___ Energie. :: innere :: Sie steckt im Körper drin.
+Z Was ist Wärme?
++ Energie, die wegen verschiedener Temperaturen übergeht
+- die mittlere Bewegungsenergie der Teilchen eines Körpers
+- die Zahl, die das Thermometer anzeigt
+! Die mittlere Bewegungsenergie gehört zur Temperatur.
+X Ein Eisberg mit $-5\,^\circ\mathrm{C}$ und eine Tasse Kaffee mit $70\,^\circ\mathrm{C}$: Was stimmt?
++ Der Eisberg hat mehr innere Energie
+- Der Kaffee hat mehr innere Energie
+- Der Eisberg hat keine innere Energie
+! Auch unter $0\,^\circ\mathrm{C}$ bewegen sich die Teilchen, und der Eisberg hat ungeheuer viele davon.
+X Ein Kind sagt: «Mach die Tür zu, die Kälte kommt herein.» Was fliesst wirklich?
++ Wärme von innen nach aussen
+- Kälte von aussen nach innen
+- Temperatur von innen nach aussen
+! Kälte ist nichts, was fliesst. Energie geht vom Warmen zum Kalten.
+X Was ist eine Zustandsgrösse?
++ Temperatur
+- Wärme
+- Arbeit
+! Sie beschreibt, wie ein Körper gerade ist.
+X Warum verbrennt ein winziger, über $1000\,^\circ\mathrm{C}$ heisser Funke die Haut kaum?
++ Er kann wegen der kleinen Masse nur wenig Wärme abgeben
+- Er hat eine tiefere Temperatur als die Haut
+- Bei kleinen Körpern fliesst die Wärme vom kalten zum heissen
+! Hohe Temperatur heisst nicht viel Energie.
+FIG 1.0 intro
+FIG 1.2 0
+
+== Wie viel Wärme braucht es?
+FROM 2
+HOOK Doppelt so viel Wasser, doppelt so lange warten: Jeder Wasserkocher kennt diese Formel.
+GOAL Du berechnest die Wärme, die für eine Temperaturänderung nötig ist.
+T Willst du einen Körper erwärmen, musst du ihm Wärme zuführen. Wie viel, hängt von drei Dingen ab: von der Masse $m$, von der Temperaturänderung $\Delta T$ und vom Stoff.
+T Den Stoff beschreibt die **spezifische Wärmekapazität** $c$. Sie sagt, wie viel Wärme $1$ kg des Stoffs für $1$ K braucht. Für Wasser ist $c=4180\ \frac{\mathrm{J}}{\mathrm{kg\cdot K}}$, also $4{,}18\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$.
+T Zusammen: $Q=c\cdot m\cdot\Delta T$. Die Formel gilt, solange der Stoff nicht schmilzt, erstarrt, siedet oder kondensiert.
+T Gleiche Wärme heisst also nicht gleiche Temperaturänderung. Kleine Masse: grosser Anstieg. Grosse Masse: kleiner Anstieg.
+K $Q=c\cdot m\cdot\Delta T$
+K Gleich viel Wärme erwärmt die doppelte Masse nur halb so stark.
+E Ein Liter Wasser :: $1$ kg um $1$ K zu erwärmen braucht $4{,}18$ kJ. So viel Arbeit brauchst du, um $1$ kg rund $426$ m hochzuheben.
+D spezifische Wärmekapazität :: Wärme, die $1$ kg eines Stoffs für $1$ K Erwärmung braucht; Zeichen $c$
+D Temperaturänderung :: Endtemperatur minus Anfangstemperatur, Zeichen $\Delta T$
+D spezifisch :: auf ein Kilogramm des Stoffs bezogen
+M Wärme beim Erwärmen :: Q=c\cdot m\cdot\Delta T :: $Q$ in J, $m$ in kg, $\Delta T$ in K, $c$ in $\frac{\mathrm{J}}{\mathrm{kg\cdot K}}$.
+B Wasser für Pasta :: Wie viel Wärme brauchen $3$ kg Wasser von $15\,^\circ\mathrm{C}$ bis $95\,^\circ\mathrm{C}$? :: $Q\approx 1003$ kJ
+B> Temperaturänderung bestimmen. :: \Delta T=95-15=80\ \mathrm{K}
+B> In die Formel einsetzen. :: Q=4{,}18\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}\cdot 3\ \mathrm{kg}\cdot 80\ \mathrm{K}
+B> Ausrechnen. :: Q=1003{,}2\ \mathrm{kJ}
+S Einsetzen
+N $2$ kg Wasser um $10$ K erwärmen: $Q=4{,}18\cdot 2\cdot 10=83{,}6$ kJ. Achte darauf, dass du die **Änderung** einsetzt, nicht die Endtemperatur.
+Q# Wie viel Wärme in kJ brauchen $0{,}5$ kg Wasser für $20$ K Erwärmung? Rechne mit $c=4{,}18\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$. :: 4.18*0.5*20 ! $4{,}18\cdot 0{,}5\cdot 20=41{,}8$.
+P# $1{,}5$ kg Wasser werden von $20\,^\circ\mathrm{C}$ auf $60\,^\circ\mathrm{C}$ erwärmt ($c=4{,}18\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$). Wie gross ist $Q$ in kJ? :: 4.18*1.5*40 ! $\Delta T=40$ K, also $Q=250{,}8$ kJ.
+P Jemand rechnet für Wasser von $20\,^\circ\mathrm{C}$ auf $50\,^\circ\mathrm{C}$ mit $\Delta T=303$ K. Was ist falsch?
++ Bei Unterschieden zählt man kein $273$ dazu
+- Man müsste mit der Endtemperatur $50$ rechnen
+- Man müsste mit dem Mittelwert $35\,^\circ\mathrm{C}$ rechnen
+! $\Delta T=50-20=30$ K.
+S Umstellen und vergleichen
+N Nach $\Delta T$ aufgelöst: $\Delta T=\frac{Q}{c\cdot m}$. Die Masse steht im Nenner: **doppelte Masse, halber Anstieg**.
+Q# $2$ kg Wasser erhalten $167{,}2$ kJ Wärme ($c=4{,}18\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$). Um wie viele Kelvin steigt die Temperatur? :: 20 ! $\frac{167{,}2}{4{,}18\cdot 2}=20$.
+P Eine bestimmte Wärme erwärmt $1$ kg Wasser um $12$ K. Um wie viel erwärmt sie $4$ kg Wasser?
++ um $3$ K
+- um $12$ K
+- um $48$ K
+! Viermal so viel Masse, ein Viertel des Anstiegs.
+W Für die doppelte Temperaturänderung braucht es doppelt so viel Wärme. :: $Q$ ist proportional zu $\Delta T$.
+W $c$ gibt an, wie viel Wärme $1$ kg für $1$ K braucht. :: Das ist die spezifische Wärmekapazität.
+F Gleich viel Wärme erwärmt jede Wassermenge gleich stark. :: Eine grössere Masse erwärmt sich weniger.
+F In $Q=c\cdot m\cdot\Delta T$ setzt man die Endtemperatur ein. :: Man setzt die Änderung ein.
+C Beim Erwärmen ist die Wärme das Produkt aus Masse, Temperaturänderung und spezifischer ___. :: Wärmekapazität :: Zeichen $c$.
+Z Wovon hängt die nötige Wärme beim Erwärmen nicht ab?
++ vom Ort, an dem man erwärmt
+- von der Masse des Körpers
+- vom Stoff des Körpers
+! In $Q=c\cdot m\cdot\Delta T$ stehen nur Stoff, Masse und Temperaturänderung.
+X Wie viel Wärme brauchen $2$ kg Wasser für $50$ K ($c=4{,}18\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$)?
++ $418$ kJ
+- $104{,}5$ kJ
+- $209$ kJ
+! $4{,}18\cdot 2\cdot 50=418$.
+X Zwei Töpfe Wasser stehen gleich lang auf gleichen Platten. Im einen ist dreimal so viel Wasser. Was gilt für seinen Temperaturanstieg?
++ Er ist ein Drittel so gross
+- Er ist dreimal so gross
+- Er ist gleich gross
+! Gleiche Wärme, dreifache Masse.
+X Was passt zu «spezifisch» in «spezifische Wärmekapazität»?
++ pro Kilogramm des Stoffs
+- pro Sekunde Heizzeit
+- pro Joule Wärme
+! Darum kann man Stoffe miteinander vergleichen.
+X Ein Körper nimmt Wärme auf. Was stimmt, wenn er dabei weder schmilzt noch siedet?
++ Seine Temperatur steigt
+- Seine Temperatur bleibt gleich
+- Seine spezifische Wärmekapazität steigt
+! $\Delta T=\frac{Q}{c\cdot m}$ ist dann positiv.
+FIG 1.4 1
+TPL 1:t1 1:t2 ~1:t3 1:t4 1:t5 1:h1 1:h2

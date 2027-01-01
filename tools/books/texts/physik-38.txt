@@ -1,0 +1,227 @@
+# Ohmsches Gesetz und Schaltungen | 💡
+SUM $U=R\cdot I$ an einem Widerstand, in Reihenschaltung, Parallelschaltung und in gemischten Schaltungen, mit richtig gezeichneten Schaltplänen.
+SRC Grund-Wissen – Stromstärke, Spannung und Widerstand | https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/stromstaerke-spannung-widerstand.html
+LIC CC BY-NC-SA 3.0
+
+== Das Ohmsche Gesetz und der Schaltplan
+FROM 1
+HOOK Drei Buchstaben reichen, um fast jede einfache Schaltung zu verstehen: U, R und I.
+GOAL Du wendest das Ohmsche Gesetz an und zeichnest einen einfachen Stromkreis mit den richtigen Symbolen.
+T Der **elektrische Widerstand** sagt, wie viel Spannung es pro Ampere braucht: $R=\frac{U}{I}$. Die Einheit ist das **Ohm** ($\Omega$), $1\ \Omega=1\ \frac{\mathrm{V}}{\mathrm{A}}$.
+T Bei vielen Leitern ist $R$ bei fester Temperatur konstant. Dann ist der Strom **proportional** zur Spannung. Das ist das **Ohmsche Gesetz**: $U=R\cdot I$. Im $U$-$I$-Diagramm gibt es eine Gerade durch den Nullpunkt.
+T Eine Glühlampe ist kein solcher Leiter: Sie wird heiss, und ihr Widerstand steigt.
+T Im **Schaltplan** zeichnet man Symbole statt Bilder. Leitung: gerade Linie. Widerstand: schmales Rechteck. Lampe: Kreis mit Kreuz. Batterie: langer Strich (Plus) neben kurzem Strich (Minus). Schalter: Linie mit schräg geöffnetem Stück. Messgerät: Kreis mit $\mathrm{A}$ oder $\mathrm{V}$.
+K $U=R\cdot I$, $I=\frac{U}{R}$, $R=\frac{U}{I}$
+K Langer Strich der Batterie: Pluspol.
+K Amperemeter in Reihe, Voltmeter parallel.
+E Zahlen :: $12$ V an $60\ \Omega$ geben $I=0{,}2$ A.
+D Widerstand :: Spannung geteilt durch Strom, $R=\frac{U}{I}$; Einheit Ohm ($\Omega$); auch Name des Bauteils
+D Ohmsches Gesetz :: Bei konstanter Temperatur ist der Strom proportional zur Spannung
+D Schaltplan :: Zeichnung eines Stromkreises mit genormten Symbolen
+D Voltmeter :: Messgerät für die Spannung; parallel zum Bauteil, mit grossem Widerstand
+M Ohmsches Gesetz :: U=R\cdot I :: $U$ in V, $R$ in $\Omega$, $I$ in A.
+S Mit U, R und I rechnen
+N Milliampere zuerst umrechnen: $20\ \mathrm{mA}=0{,}02\ \mathrm{A}$. Durch $150\ \Omega$ fliessen dann $0{,}02$ A, wenn $U=150\cdot 0{,}02=3$ V anliegen.
+Q# An einem Widerstand von $40\ \Omega$ liegen $6$ V. Wie gross ist der Strom in Ampere? :: 0.15 ! $\frac{6}{40}=0{,}15$.
+P# Durch ein Bauteil fliessen bei $9$ V genau $30$ mA. Wie gross ist sein Widerstand in Ohm? :: 300 ! $\frac{9}{0{,}03}=300$.
+P Bei einem Bauteil gibt doppelte Spannung nur den $1{,}4$-fachen Strom. Was heisst das?
++ Sein Widerstand ist bei höherer Spannung grösser
+- Sein Widerstand ist bei höherer Spannung kleiner
+- Es gehorcht dem Ohmschen Gesetz
+! $R=\frac{U}{I}$ wächst. So verhält sich eine Glühlampe.
+S Symbole zeichnen
+N Zeichne den Kreis als **Rechteck** mit geraden Linien. Oben die Batterie, unten das Bauteil. Das Amperemeter sitzt in der Leitung. Das Voltmeter hängt mit zwei eigenen Leitungen **neben** dem Bauteil.
+Q Was bedeutet im Schaltplan ein Kreis mit einem Kreuz darin?
++ eine Lampe
+- ein Messgerät
+- eine Batterie
+! Messgeräte sind Kreise mit einem Buchstaben.
+P Wie zeichnest du die Spannungsmessung an einer Lampe?
++ Kreis mit V, parallel zur Lampe
+- Kreis mit V, in Reihe mit der Lampe
+- Kreis mit A, parallel zur Lampe
+! Das Voltmeter misst zwischen den beiden Enden der Lampe.
+P Das Symbol der Batterie hat einen langen und einen kurzen Strich. Welcher ist der Pluspol?
++ der lange
+- der kurze
+- Das ist nicht festgelegt
+! Merkhilfe: Aus dem langen Strich könnte man ein Plus machen.
+W Im Ohmschen Gesetz gibt dreifache Spannung den dreifachen Strom. :: Strom und Spannung sind proportional.
+W Ein Widerstand wird im Schaltplan als Rechteck gezeichnet. :: So ist das Symbol genormt.
+F Das Ohmsche Gesetz gilt für eine Glühlampe genau. :: Sie erwärmt sich stark, $R$ ändert sich.
+F Ein Voltmeter wird in Reihe geschaltet. :: Es liegt parallel zum Bauteil.
+C Die Einheit des elektrischen Widerstands heisst ___. :: Ohm :: Das Zeichen ist $\Omega$.
+Z Welche Umstellung von $U=R\cdot I$ ist richtig?
++ $I=\frac{U}{R}$
+- $I=\frac{R}{U}$
+- $I=R\cdot U$
+! Beide Seiten durch $R$ teilen.
+X Durch $200\ \Omega$ fliessen $0{,}05$ A. Wie gross ist die Spannung?
++ $10$ V
+- $4000$ V
+- $1$ V
+! $200\cdot 0{,}05=10$.
+X Du siehst im Schaltplan ein schmales Rechteck in der Leitung. Was ist es?
++ ein Widerstand
+- ein Schalter
+- eine Lampe
+! Lampe: Kreis mit Kreuz. Schalter: schräges Stück.
+X An demselben Widerstand wird die Spannung halbiert. Was geschieht?
++ Der Strom halbiert sich
+- Der Strom verdoppelt sich
+- Der Widerstand halbiert sich
+! $R$ bleibt gleich, $I=\frac{U}{R}$.
+X Zwei Geraden im Diagramm mit $I$ nach oben und $U$ nach rechts: Welche gehört zum grösseren Widerstand?
++ die flachere
+- die steilere
+- Das sieht man nicht
+! Bei gleicher Spannung fliesst weniger Strom.
+FIG 1.1 1 :: Ein einfacher Schaltplan: Die Batterie liefert die Spannung, der Widerstand bestimmt, wie viel Strom fliesst.
+TPL 1:t1 1:t2 1:t3 1:t4 1:h1
+
+== Reihenschaltung
+FROM 1
+HOOK Eine alte Lichterkette geht ganz aus, wenn ein einziges Lämpchen kaputt ist.
+GOAL Du berechnest Strom und Teilspannungen in einer Reihenschaltung.
+T In der **Reihenschaltung** liegen die Bauteile hintereinander. Es gibt nur **einen Weg**. Darum fliesst überall **derselbe Strom** $I$.
+T Die Energie pro Ladung verteilt sich auf die Widerstände: Die **Teilspannungen** addieren sich zur Gesamtspannung, $U=U_1+U_2$. Das ist die **Maschenregel**. Mit $U_1=R_1\cdot I$ und $U_2=R_2\cdot I$ folgt $U=(R_1+R_2)\cdot I$.
+T Zwei Widerstände in Reihe wirken also wie ein einziger: $R_{ges}=R_1+R_2$. Man nennt ihn **Ersatzwiderstand** (auch $R_{res}$ geschrieben).
+K Reihe: Strom überall gleich, Spannungen addieren sich.
+K $R_{ges}=R_1+R_2$
+K Am grösseren Widerstand liegt die grössere Spannung.
+E Zwei gleiche Lampen :: An $12$ V bekommt jede $6$ V. Sie leuchten schwächer als allein.
+D Reihenschaltung :: Bauteile liegen hintereinander auf einem einzigen Weg
+D Ersatzwiderstand :: Widerstand, der allein dieselbe Wirkung hat wie die ganze Schaltung; auch Gesamtwiderstand
+D Teilspannung :: Spannung, die an einem einzelnen Bauteil liegt
+M Widerstände in Reihe :: R_{ges}=R_1+R_2+\dots :: Gilt für beliebig viele Widerstände.
+M Teilspannungen :: U=U_1+U_2 :: Jede Teilspannung ist $U_n=R_n\cdot I$.
+B Strom und Teilspannungen :: $R_1=20\ \Omega$ und $R_2=40\ \Omega$ liegen in Reihe an $12$ V. Gesucht sind $I$, $U_1$ und $U_2$. :: $I=0{,}2$ A, $U_1=4$ V, $U_2=8$ V
+B> Ersatzwiderstand. :: R_{ges}=20+40=60\ \Omega
+B> Strom mit der ganzen Spannung. :: I=\frac{12}{60}=0{,}2\ \mathrm{A}
+B> Teilspannungen. :: U_1=20\cdot 0{,}2=4\ \mathrm{V},\quad U_2=40\cdot 0{,}2=8\ \mathrm{V}
+B> Kontrolle: Die Summe muss stimmen. :: 4+8=12\ \mathrm{V}
+S Ein Weg, ein Strom
+N Der häufigste Fehler ist, die **ganze** Spannung durch nur **einen** Widerstand zu teilen. Zuerst $R_{ges}$, dann $I$.
+Q# $R_1=30\ \Omega$ und $R_2=70\ \Omega$ liegen in Reihe an $20$ V. Wie viele Ampere fliessen? :: 0.2 ! $\frac{20}{100}=0{,}2$.
+P# $30\ \Omega$ und $70\ \Omega$ liegen in Reihe an $20$ V. Wie viele Volt liegen am Widerstand von $70\ \Omega$? :: 14 ! $70\cdot 0{,}2=14$.
+P Drei gleiche Lampen liegen in Reihe. Eine brennt durch. Was geschieht?
++ Alle gehen aus
+- Nur die kaputte geht aus
+- Die anderen zwei leuchten heller
+! Der einzige Weg ist unterbrochen.
+S Spannung aufteilen
+N Die Spannungen verhalten sich wie die Widerstände: $\frac{U_1}{U_2}=\frac{R_1}{R_2}$. So schützt man eine LED: Ein **Vorwiderstand** nimmt ihr die überflüssige Spannung ab.
+Q# Eine LED braucht $2$ V und $0{,}02$ A. Die Batterie hat $9$ V. Wie gross muss der Vorwiderstand in Ohm sein? :: 350 ! Am Widerstand liegen $7$ V: $\frac{7}{0{,}02}=350$.
+P Zu einer Lampe an fester Spannung schaltet man einen Widerstand in Reihe. Was geschieht mit dem Strom?
++ Er wird kleiner
+- Er wird grösser
+- Er bleibt gleich
+! Der Gesamtwiderstand wächst.
+W In der Reihenschaltung fliesst überall derselbe Strom. :: Es gibt nur einen Weg.
+W Der Ersatzwiderstand in Reihe ist grösser als jeder einzelne. :: Alle werden addiert.
+F In der Reihenschaltung liegt an jedem Widerstand die volle Spannung. :: Sie teilt sich auf.
+F In einer Reihenschaltung fliesst hinter dem ersten Widerstand weniger Strom. :: Ladung geht nicht verloren.
+C Ein Widerstand, der allein wie die ganze Schaltung wirkt, heisst ___. :: Ersatzwiderstand | Gesamtwiderstand :: Er «ersetzt» die Schaltung.
+Z Was ist in der Reihenschaltung an allen Bauteilen gleich?
++ der Strom
+- die Spannung
+- der Widerstand
+! Nur ein Weg, also überall derselbe Strom.
+X $R_1=5\ \Omega$, $R_2=10\ \Omega$, $R_3=15\ \Omega$ liegen in Reihe. Wie gross ist $R_{ges}$?
++ $30\ \Omega$
+- $10\ \Omega$
+- $2{,}7\ \Omega$
+! $5+10+15$.
+X $10\ \Omega$ und $30\ \Omega$ liegen in Reihe an $8$ V. Wie gross ist die Spannung an $10\ \Omega$?
++ $2$ V
+- $4$ V
+- $8$ V
+! $I=\frac{8}{40}=0{,}2$ A, $U_1=2$ V.
+X Zehn gleiche Lämpchen hängen in Reihe an $230$ V. Wie viel Spannung bekommt jedes?
++ $23$ V
+- $230$ V
+- $2300$ V
+! Gleiche Widerstände teilen gleichmässig.
+X In einer Reihenschaltung liegt an $R_1$ dreimal so viel Spannung wie an $R_2$. Was folgt?
++ $R_1$ ist dreimal so gross wie $R_2$
+- $R_2$ ist dreimal so gross wie $R_1$
+- Durch $R_1$ fliesst der dreifache Strom
+! Gleicher Strom, also $\frac{U_1}{U_2}=\frac{R_1}{R_2}$.
+FIG 2.1 0 :: Nur ein Weg: Derselbe Strom $I$ fliesst zuerst durch $R_1$, dann durch $R_2$. Hier sind es $\frac{10}{50}=0{,}2$ A.
+TPL 2:t1 2:t2 1:h2
+
+== Parallelschaltung und gemischte Schaltung
+FROM 1
+HOOK Steckst du zu Hause noch ein Gerät ein, sinkt der Gesamtwiderstand. Obwohl du einen Widerstand dazugegeben hast.
+GOAL Du berechnest Ströme und Ersatzwiderstände in verzweigten Stromkreisen.
+T In der **Parallelschaltung** liegen die Bauteile nebeneinander zwischen denselben zwei Punkten. An jedem liegt darum **dieselbe Spannung**.
+T Der Strom teilt sich am Knoten auf: $I=I_1+I_2=\frac{U}{R_1}+\frac{U}{R_2}$. Teilst du durch $U$, erhältst du $\frac{1}{R_{ges}}=\frac{1}{R_1}+\frac{1}{R_2}$. Für genau zwei Widerstände ist das $R_{ges}=\frac{R_1\cdot R_2}{R_1+R_2}$.
+T Jeder zusätzliche Weg macht es dem Strom leichter. $R_{ges}$ ist darum **kleiner als der kleinste** Einzelwiderstand.
+T Eine **gemischte Schaltung** rechnest du von innen nach aussen: zuerst die Parallelschaltung durch ihren Ersatzwiderstand ersetzen, dann den Rest in Reihe addieren.
+K Parallel: Spannung überall gleich, Ströme addieren sich.
+K $\frac{1}{R_{ges}}=\frac{1}{R_1}+\frac{1}{R_2}$
+K Gemischt: von innen nach aussen vereinfachen.
+E Steckdosen :: Alle Geräte im Haus sind parallel geschaltet. Jedes bekommt $230$ V und lässt sich einzeln ausschalten.
+D Parallelschaltung :: Bauteile liegen nebeneinander zwischen denselben beiden Punkten
+D Knoten :: Punkt, an dem sich eine Leitung verzweigt; im Plan als dicker Punkt gezeichnet
+D gemischte Schaltung :: Schaltung mit Teilen in Reihe und Teilen parallel
+M Widerstände parallel :: \frac{1}{R_{ges}}=\frac{1}{R_1}+\frac{1}{R_2} :: Am Schluss den Kehrwert nehmen.
+M Genau zwei parallel :: R_{ges}=\frac{R_1\cdot R_2}{R_1+R_2} :: Produkt durch Summe, nur für zwei.
+B Gemischte Schaltung :: $R_1=4\ \Omega$ liegt in Reihe mit der Parallelschaltung aus $R_2=12\ \Omega$ und $R_3=6\ \Omega$. An allem liegen $24$ V. Wie gross ist der Gesamtstrom und wie teilt er sich auf? :: $I=3$ A, $I_2=1$ A, $I_3=2$ A
+B> Zuerst die Parallelschaltung. :: R_{23}=\frac{12\cdot 6}{12+6}=4\ \Omega
+B> In Reihe mit $R_1$. :: R_{ges}=4+4=8\ \Omega
+B> Gesamtstrom. :: I=\frac{24}{8}=3\ \mathrm{A}
+B> Spannung an der Parallelschaltung. :: U_{23}=4\cdot 3=12\ \mathrm{V}
+B> Zweigströme. :: I_2=\frac{12}{12}=1\ \mathrm{A},\quad I_3=\frac{12}{6}=2\ \mathrm{A}
+S Ströme teilen sich
+N An $12$ V liegen $6\ \Omega$ und $12\ \Omega$ parallel: $I_1=2$ A, $I_2=1$ A, zusammen $3$ A. Also ist $R_{ges}=\frac{12}{3}=4\ \Omega$. Durch den **kleineren** Widerstand fliesst **mehr** Strom.
+Q# $20\ \Omega$ und $30\ \Omega$ liegen parallel an $6$ V. Wie gross ist der Gesamtstrom in Ampere? :: 0.5 ! $\frac{6}{20}+\frac{6}{30}=0{,}3+0{,}2$.
+P# Wie gross ist der Ersatzwiderstand von $20\ \Omega$ und $30\ \Omega$ parallel, in Ohm? :: 12 ! $\frac{600}{50}=12$.
+P Zwei gleiche Widerstände von je $10\ \Omega$ werden parallel geschaltet. Wie gross ist $R_{ges}$?
++ $5\ \Omega$
+- $20\ \Omega$
+- $10\ \Omega$
+! Zwei gleiche Wege: halber Widerstand.
+S Gemischt: von innen nach aussen
+N Suche zuerst die Widerstände, die **zwischen denselben zwei Knoten** liegen. Fasse sie zusammen und zeichne die Schaltung neu. Wiederhole, bis nur noch einer übrig ist.
+Q# $R_1=5\ \Omega$ in Reihe mit der Parallelschaltung aus $R_2=10\ \Omega$ und $R_3=10\ \Omega$. Wie gross ist $R_{ges}$ in Ohm? :: 10 ! Parallel: $5\ \Omega$. Dazu $5\ \Omega$ in Reihe.
+P# $R_1=5\ \Omega$ liegt in Reihe mit der Parallelschaltung aus $R_2=10\ \Omega$ und $R_3=10\ \Omega$. Die Spannung ist $20$ V. Wie viele Ampere fliessen durch $R_2$? :: 1 ! $R_{ges}=10\ \Omega$, Gesamtstrom $2$ A, auf zwei gleiche Zweige verteilt.
+P Zu zwei parallelen Lampen schaltet man eine dritte parallel, die Spannung bleibt. Was geschieht mit dem Gesamtstrom?
++ Er wird grösser
+- Er wird kleiner
+- Er bleibt gleich
+! Ein Weg mehr, und die anderen Zweigströme ändern sich nicht.
+W In der Parallelschaltung liegt an allen Zweigen dieselbe Spannung. :: Sie hängen an denselben zwei Punkten.
+W Der Ersatzwiderstand parallel ist kleiner als jeder einzelne. :: Jeder Zweig ist ein zusätzlicher Weg.
+F Parallele Widerstände werden einfach addiert. :: Man addiert die Kehrwerte.
+F Der Strom teilt sich am Knoten immer in gleiche Hälften. :: Durch den kleineren Widerstand fliesst mehr.
+C Ein Punkt, an dem sich eine Leitung verzweigt, heisst ___. :: Knoten :: Wie bei einer Schnur.
+O Bringe in Ordnung: $R_1$ in Reihe mit $R_2$ parallel zu $R_3$ :: Ersatzwiderstand von $R_2$ und $R_3$ berechnen :: $R_1$ dazuzählen :: Gesamtstrom berechnen :: Spannung an der Parallelschaltung berechnen :: Zweigströme berechnen
+Z Warum sind Geräte im Haushalt parallel geschaltet?
++ Jedes bekommt die volle Spannung und ist einzeln schaltbar
+- Der Gesamtstrom wird dadurch kleiner als bei einem Gerät
+- Jedes Gerät bekommt einen gleichen Teil der Spannung
+! In Reihe gingen alle zusammen aus.
+X $6\ \Omega$ und $3\ \Omega$ sind parallel. Wie gross ist $R_{ges}$?
++ $2\ \Omega$
+- $9\ \Omega$
+- $4{,}5\ \Omega$
+! $\frac{18}{9}=2$.
+X Ein Ergebnis für zwei parallele Widerstände von $8\ \Omega$ und $24\ \Omega$ lautet $16\ \Omega$. Was sagst du?
++ Falsch, es muss kleiner als $8\ \Omega$ sein
+- Falsch, es muss grösser als $24\ \Omega$ sein
+- Richtig, es liegt zwischen den beiden Werten
+! Richtig wären $\frac{192}{32}=6\ \Omega$.
+X Durch $R_1=5\ \Omega$ fliessen $2$ A. Parallel dazu liegt $R_2=10\ \Omega$. Wie viel Strom fliesst durch $R_2$?
++ $1$ A
+- $4$ A
+- $2$ A
+! $U=10$ V an beiden, also $\frac{10}{10}$.
+X Zwei Lampen sind parallel. Eine brennt durch, die Spannung bleibt. Was macht die andere?
++ Sie leuchtet gleich hell weiter
+- Sie geht ebenfalls aus
+- Sie leuchtet doppelt so hell
+! An ihr liegt noch dieselbe Spannung.
+FIG 2.2 0 :: Am Knoten teilt sich der Strom auf. An beiden Widerständen liegen $12$ V, darum fliessen durch $3\ \Omega$ genau $4$ A, zusammen $6$ A.
+FIG 2.5 intro
+TPL 2:t3 2:t4 2:t5 2:h4

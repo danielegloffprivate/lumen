@@ -1,0 +1,164 @@
+# Das Magnetfeld des Stroms und der Elektromagnet | 🧲
+SUM Jeder Strom erzeugt ein Magnetfeld. Wie es um einen geraden Leiter aussieht und wie daraus ein Elektromagnet wird.
+SRC Grund-Wissen – Magnetismus | https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/magnetismus.html
+LIC CC BY-NC-SA 3.0
+
+== Das Feld um einen geraden Draht
+FROM 1
+HOOK 1820 sah Hans Christian Ørsted, wie eine Kompassnadel neben einem Draht ausschlug. Bis dahin hielt man Strom und Magnetismus für getrennte Dinge.
+GOAL Du beschreibst das Magnetfeld eines geraden Leiters mit Form, Richtung und Stärke.
+T Ein Magnet hat einen **Nordpol** und einen **Südpol**. Gleiche Pole stossen sich ab, verschiedene ziehen sich an. Auch sein Feld zeichnet man mit Linien: aussen vom Nord- zum Südpol. Eine Kompassnadel stellt sich in Richtung der Linien.
+T Fliesst Strom durch einen geraden Draht, entsteht um ihn ein Magnetfeld. Die Feldlinien sind **Kreise um den Draht**, in Ebenen senkrecht zu ihm. Sie haben keinen Anfang und kein Ende.
+T Die Richtung gibt die **Rechte-Hand-Regel**: Umfasse den Draht mit der rechten Hand, Daumen in technische Stromrichtung (Plus nach Minus). Die gekrümmten Finger zeigen die Feldrichtung.
+T Die Stärke heisst **magnetische Flussdichte** $B$, Einheit **Tesla** ($\mathrm{T}$). Im Abstand $r$ gilt $B=\frac{\mu_0\cdot I}{2\pi\cdot r}$ mit $\mu_0=4\pi\cdot 10^{-7}\ \frac{\mathrm{T\cdot m}}{\mathrm{A}}$.
+K Feldlinien: Kreise um den Draht.
+K Daumen Strom, Finger Feld (rechte Hand).
+K Doppelter Strom: doppeltes $B$. Doppelter Abstand: halbes $B$.
+E Grössenordnung :: $10$ A in $2$ cm Abstand geben $100\ \mathrm{\mu T}$. Das ist etwa doppelt so viel wie das Magnetfeld der Erde.
+D Magnetfeld :: Raum um Magnete und Ströme, in dem auf Magnete und bewegte Ladungen Kräfte wirken
+D magnetische Flussdichte :: Mass für die Stärke des Magnetfelds; Zeichen $B$, Einheit Tesla ($\mathrm{T}$)
+D Rechte-Hand-Regel :: Daumen in Stromrichtung, gekrümmte Finger zeigen die Richtung der Feldlinien
+D Tesla :: Einheit der magnetischen Flussdichte, $1\ \mathrm{T}=1\ \frac{\mathrm{N}}{\mathrm{A\cdot m}}$
+M Gerader Leiter :: B=\frac{\mu_0\cdot I}{2\pi\cdot r} :: $I$ in A, $r$ in m, $\mu_0=4\pi\cdot 10^{-7}\ \frac{\mathrm{T\cdot m}}{\mathrm{A}}$. Gilt für lange Drähte in Luft. Statt $\frac{\mathrm{T\cdot m}}{\mathrm{A}}$ schreibt man auch $\frac{\mathrm{V\cdot s}}{\mathrm{A\cdot m}}$, das ist dieselbe Einheit.
+B Feld eines Kabels :: Durch einen langen Draht fliessen $5$ A. Wie gross ist $B$ in $4$ cm Abstand? :: $B=25\ \mathrm{\mu T}$
+B> Kürzen: Aus Mü null durch zwei Pi wird eine einfache Zahl. :: \frac{\mu_0}{2\pi}=2\cdot 10^{-7}\ \frac{\mathrm{T\cdot m}}{\mathrm{A}}
+B> Einsetzen, Abstand in Meter. :: B=2\cdot 10^{-7}\cdot\frac{5}{0{,}04}
+B> Ausrechnen. :: B=2{,}5\cdot 10^{-5}\ \mathrm{T}=25\ \mathrm{\mu T}
+S Kreise und rechte Hand
+N In Zeichnungen schaut man oft von vorne auf den Draht. Ein **Punkt** heisst: Der Strom kommt auf dich zu. Ein **Kreuz** heisst: Er fliesst von dir weg. Denk an einen Pfeil: vorne die Spitze, hinten die Federn.
+N Kommt der Strom auf dich zu, laufen die Feldlinien **gegen den Uhrzeigersinn**.
+Q In einem Draht fliesst der Strom von dir weg ins Blatt hinein. Wie laufen die magnetischen Feldlinien?
++ im Uhrzeigersinn um den Draht
+- gegen den Uhrzeigersinn um den Draht
+- strahlenförmig vom Draht weg
+! Rechter Daumen ins Blatt: Die Finger drehen im Uhrzeigersinn.
+P Neben einem Draht mit Strom steht eine Kompassnadel. Du polst die Batterie um. Was geschieht mit der Nadel (Erdfeld vernachlässigt)?
++ Sie zeigt in die Gegenrichtung
+- Sie zeigt weiter in dieselbe Richtung
+- Sie zeigt zum Draht hin
+! Das Feld kehrt seine Richtung um.
+S Wie stark?
+N $B$ nimmt mit dem Abstand ab, aber weniger schnell als die Coulombkraft: **doppelter Abstand, halbes Feld**. Ein Quadrat gibt es hier nicht.
+Q# In $3$ cm Abstand von einem langen Draht misst man $60\ \mathrm{\mu T}$. Wie viele $\mathrm{\mu T}$ sind es in $9$ cm Abstand? :: 20 ! Dreifacher Abstand, ein Drittel.
+P# Ein langer Draht führt $8$ A. Wie viele $\mathrm{\mu T}$ sind es in $10$ cm Abstand? Rechne mit $B=2\cdot 10^{-7}\cdot\frac{I}{r}$ (in T, mit $I$ in A und $r$ in m). :: 16 ! $2\cdot 10^{-7}\cdot 80=1{,}6\cdot 10^{-5}$ T.
+P Bei einem langen Draht wird der Strom verdoppelt und der Abstand halbiert. Was geschieht mit $B$?
++ Es wird viermal so gross
+- Es bleibt gleich
+- Es wird doppelt so gross
+! Beide Änderungen verdoppeln $B$.
+W Ein stromführender Draht lenkt eine Kompassnadel ab. :: Das war Ørsteds Entdeckung.
+W Magnetische Feldlinien um einen geraden Draht sind geschlossene Kreise. :: Sie haben keinen Anfang und kein Ende.
+F Die magnetischen Feldlinien eines Drahts zeigen vom Draht weg wie bei einer geladenen Kugel. :: Sie laufen im Kreis um den Draht.
+F In doppeltem Abstand ist das Magnetfeld eines langen Drahts nur noch ein Viertel. :: Es ist die Hälfte: $B$ ist proportional zu $\frac{1}{r}$.
+C Die Einheit der magnetischen Flussdichte heisst ___. :: Tesla :: Auch ein Autohersteller heisst so.
+Z Wie sehen die magnetischen Feldlinien eines langen geraden Drahts aus?
++ Kreise um den Draht
+- Geraden parallel zum Draht
+- Strahlen vom Draht weg
+! In jeder Ebene senkrecht zum Draht.
+X Ein Strom fliesst senkrecht nach oben. Du schaust von oben auf den Draht. Wie laufen die magnetischen Feldlinien?
++ gegen den Uhrzeigersinn
+- im Uhrzeigersinn
+- nach aussen
+! Der Strom kommt auf dich zu.
+X Was geschieht mit dem Magnetfeld eines Kupferdrahts, wenn du den Strom ausschaltest?
++ Es verschwindet
+- Es bleibt bestehen
+- Es kehrt sich um
+! Es braucht fliessende Ladung.
+X Neben einem langen Draht misst man $B_1$ in $1$ cm und $B_2$ in $5$ cm Abstand. Was gilt?
++ $B_1$ ist fünfmal so gross wie $B_2$
+- $B_1$ ist fünfundzwanzigmal so gross wie $B_2$
+- $B_1$ ist ein Fünftel von $B_2$
+! $B$ ist umgekehrt proportional zu $r$.
+X Was zeigt der Daumen bei der Rechte-Hand-Regel für den geraden Draht?
++ die technische Stromrichtung
+- die Bewegung der Elektronen
+- die Richtung des Magnetfelds
+! Die Finger zeigen das Feld.
+FIG 1.1 0
+FIG 1.2 1 :: $B$ gegen den Abstand: Doppelter Abstand, halbe Flussdichte. Die Kurve ist eine Hyperbel.
+TPL ~1:t1
+TPL {"id": "t2", "title": "Proportionalität I und r", "skill": "B bei geändertem Strom und Abstand", "difficulty": 2, "text": "Ein Leiter erzeugt im Abstand $r$ die Flussdichte $B_1 = {B1}\\,\\mathrm{\\mu T}$. Der Strom wird mit ${a}$ multipliziert, der Abstand mit ${b}$. Berechne $B_2$ in $\\mu\\mathrm{ T}$.", "params": [{"name": "B1", "min": 10, "max": 120, "step": 10}, {"name": "a", "min": 2, "max": 4, "step": 1}, {"name": "b", "min": 2, "max": 5, "step": 1}], "derived": [{"name": "B2", "expr": "B1*a/b"}], "constraints": ["isint(B2)", "a != b"], "answers": [{"label": "B2 in µT", "kind": "number", "exprs": ["B1*a/b"], "vars": [], "display": "{B2}"}], "hint": "$B \\sim \\frac{I}{r}$: Der Faktor ist $\\frac{a}{b}$.", "steps": ["$B \\sim \\frac{I}{r}$, also Faktor $\\frac{{a}}{{b}}$", "$B_2 = {B1}\\cdot\\frac{{a}}{{b}}\\,\\mathrm{\\mu T} = {B2}\\,\\mathrm{\\mu T}$"]}
+TPL ~1:t3 1:h1
+
+== Spule und Elektromagnet
+FROM 1
+HOOK Ein Kran hebt ein Auto mit einem Magneten und lässt es auf Knopfdruck fallen.
+GOAL Du erklärst, wie ein Elektromagnet funktioniert und wofür man ihn braucht.
+T Wickelst du den Draht zu einer **Spule**, addieren sich die Felder aller Windungen. Innen laufen die Feldlinien parallel und gleich dicht: Das Feld ist **homogen**. Aussen sieht es aus wie das Feld eines Stabmagneten, mit Nord- und Südpol.
+T Für eine lange Spule in Luft ist $B=\mu_0\cdot\frac{n\cdot I}{l}$. Dabei ist $n$ die Zahl der Windungen und $l$ die Länge der Spule.
+T Mit einem **Eisenkern** wird das Feld viele hundert Mal stärker. Im Eisen gibt es kleine magnetische Bereiche, die sich im Feld der Spule ausrichten. Spule mit Eisenkern: Das ist ein **Elektromagnet**.
+T Sein Vorteil gegenüber einem Dauermagneten: Du kannst ihn **ein- und ausschalten**, seine Stärke mit dem Strom **einstellen** und die Pole **vertauschen**.
+K Mehr Strom, dichtere Windungen, Eisenkern: stärkeres Feld.
+K Elektromagnet: schaltbar, regelbar, umpolbar.
+E Anwendungen :: Schrottkran, Türöffner, Relais, Klingel, Kernspintomograph im Spital.
+D Spule :: aufgewickelter Draht mit vielen Windungen
+D Elektromagnet :: stromdurchflossene Spule, meist mit Eisenkern, die wie ein Magnet wirkt
+D Relais :: Schalter, den ein Elektromagnet bewegt; ein kleiner Strom schaltet einen grossen
+M Lange Spule in Luft :: B=\mu_0\cdot\frac{n\cdot I}{l} :: $n$ Windungen, $l$ Länge der Spule in m.
+M Spule mit Kern :: B=\mu_0\cdot\mu_r\cdot\frac{n\cdot I}{l} :: $\mu_r$ sagt, wievielmal stärker das Feld durch den Kern wird. Bei sehr starkem Feld wächst $B$ im Eisen kaum mehr (Sättigung).
+S Feld einer Spule
+N Entscheidend ist, wie **dicht** die Windungen liegen: $\frac{n}{l}$. Doppelt so viele Windungen auf der doppelten Länge ändern $B$ nicht.
+Q Eine lange Spule wird auf die doppelte Länge auseinandergezogen. Windungszahl und Strom bleiben. Was geschieht mit $B$ im Innern?
++ Es halbiert sich
+- Es verdoppelt sich
+- Es bleibt gleich
+! $l$ steht im Nenner.
+P# Eine lange Spule ohne Kern hat $500$ Windungen auf $25$ cm und führt $2$ A. Wie viele Millitesla sind es innen? Rechne mit $\mu_0=4\pi\cdot 10^{-7}\ \frac{\mathrm{T\cdot m}}{\mathrm{A}}$ und runde auf zwei Nachkommastellen. :: 4*pi*10^(-7)*500*2/0.25*1000 ! $4\pi\cdot 10^{-7}\cdot 4000\approx 5{,}03\cdot 10^{-3}$ T.
+P Warum steckt man Eisen in die Spule eines Elektromagneten?
++ Es richtet sich magnetisch aus und verstärkt das Feld
+- Es leitet den Strom besser als der Kupferdraht
+- Es verhindert, dass die Spule warm wird
+! Der Strom fliesst nur im isolierten Draht, nicht im Kern.
+S Der Elektromagnet im Einsatz
+N **Relais**: Ein kleiner Strom in der Spule zieht ein Eisenstück an, das den Kontakt eines anderen, grossen Stromkreises schliesst. **Klingel**: Der Magnet zieht den Klöppel an und unterbricht dabei selbst den Strom. Der Klöppel federt zurück, und alles beginnt neu.
+Q Warum hängt am Schrottkran kein Dauermagnet?
++ Er könnte den Schrott nicht wieder loslassen
+- Er könnte kein Eisen anziehen
+- Er bräuchte mehr Strom
+! Der Elektromagnet lässt sich abschalten.
+P Wie vertauschst du Nord- und Südpol eines Elektromagneten?
++ Ich kehre die Stromrichtung um
+- Ich verdopple die Stromstärke
+- Ich nehme den Eisenkern heraus
+! Mit dem Strom dreht auch das Feld um.
+P Welche Änderung macht einen Elektromagneten schwächer?
++ weniger Strom
+- mehr Windungen auf gleicher Länge
+- ein Eisenkern statt Luft
+! $B$ ist proportional zu $I$.
+W Im Innern einer langen Spule mit Strom ist das Magnetfeld fast homogen. :: Die Linien laufen parallel und gleich dicht.
+W Ein Elektromagnet hat wie ein Stabmagnet zwei Pole. :: Aussen sehen die Felder gleich aus.
+F Ein Elektromagnet wirkt auch ohne Strom gleich stark weiter. :: Ohne Strom verschwindet das Feld fast ganz.
+F Der Strom eines Elektromagneten fliesst durch den Eisenkern. :: Er fliesst im isolierten Draht um den Kern.
+C Ein Schalter, den ein Elektromagnet bewegt, heisst ___. :: Relais :: Ein französisches Wort.
+O Bringe in Ordnung, was in einem Relais geschieht :: ein kleiner Strom fliesst durch die Spule :: die Spule wird magnetisch :: ein Eisenstück wird angezogen :: der Kontakt schliesst sich :: im zweiten Kreis fliesst ein grosser Strom
+Z Was macht das Feld einer Spule stärker?
++ mehr Strom und ein Eisenkern
+- weniger Strom und ein Eisenkern
+- gleich viele Windungen auf mehr Länge
+! Strom und Kern vergrössern $B$ beide.
+X Eine lange Luftspule hat $200$ Windungen auf $10$ cm. Welche Luftspule hat bei gleichem Strom dasselbe Feld im Innern?
++ $400$ Windungen auf $20$ cm
+- $400$ Windungen auf $10$ cm
+- $200$ Windungen auf $20$ cm
+! $\frac{n}{l}$ ist gleich.
+X Welche Aussage über Elektromagnete ist falsch?
++ Sie brauchen keine Energiezufuhr
+- Ihre Stärke lässt sich einstellen
+- Ihre Pole lassen sich vertauschen
+! Ohne Strom sind sie keine Magnete.
+X Wo wird ein Elektromagnet gebraucht?
++ im elektrischen Türöffner
+- in der Nadel des Kompasses
+- im Flüssigkeitsthermometer
+! Die Kompassnadel ist ein Dauermagnet.
+X Der Strom in einer Luftspule wird verdreifacht. Was gilt für $B$ im Innern?
++ Es verdreifacht sich
+- Es wird neunmal so gross
+- Es bleibt gleich
+! $B$ ist proportional zu $I$.
+FIG 1.0 intro
+FIG 1.3 0
+TPL ~1:t4 ~1:t5 1:h2

@@ -1,0 +1,145 @@
+# Elektrische Leistung | 🔦
+SUM Wie viel Energie pro Sekunde ein Bauteil umsetzt: $P=U\cdot I=R\cdot I^2=\frac{U^2}{R}$, auch in Reihen- und Parallelschaltungen.
+SRC Grund-Wissen – Elektrische Arbeit, Energie und Leistung | https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/elektrische-arbeit-energie-leistung.html
+LIC CC BY-NC-SA 3.0
+
+== Leistung an einem Widerstand
+FROM 1
+HOOK Auf jedem Gerät steht eine Zahl mit W. Sie verrät dir auch den Strom im Kabel.
+GOAL Du berechnest die umgesetzte Leistung mit der passenden Formel.
+T Du kennst $W=U\cdot I\cdot t$. Teilst du durch die Zeit, erhältst du die **elektrische Leistung** $P=U\cdot I$. Sie sagt, wie viel Energie pro Sekunde umgesetzt wird. Einheit: **Watt**, $1\ \mathrm{W}=1\ \mathrm{V\cdot A}=1\ \frac{\mathrm{J}}{\mathrm{s}}$.
+T Für einen Widerstand gilt $U=R\cdot I$. Eingesetzt entstehen zwei weitere Formen: $P=R\cdot I^2$ und $P=\frac{U^2}{R}$.
+T Nimm die Form, in der du alles kennst. Bei **festem Strom** heizt ein grosser Widerstand mehr. Bei **fester Spannung** heizt ein kleiner Widerstand mehr.
+T Doppelte Spannung am selben Widerstand gibt doppelten Strom und darum **vierfache** Leistung.
+K $P=U\cdot I=R\cdot I^2=\frac{U^2}{R}$
+K Gleicher Widerstand, doppelte Spannung: vierfache Leistung.
+E Wasserkocher :: $2300$ W an $230$ V: $I=\frac{2300}{230}=10$ A.
+D elektrische Leistung :: umgesetzte elektrische Energie pro Zeit; Zeichen $P$
+D Watt :: Einheit der Leistung, $1\ \mathrm{W}=1\ \frac{\mathrm{J}}{\mathrm{s}}$
+D Nennleistung :: Leistung, für die ein Gerät bei seiner vorgesehenen Spannung gebaut ist
+M Leistung :: P=U\cdot I :: Gilt für jedes Bauteil.
+M Bei bekanntem Strom :: P=R\cdot I^2 :: Für Widerstände.
+M Bei bekannter Spannung :: P=\frac{U^2}{R} :: Für Widerstände.
+B Lampe am Auto :: Auf einer Lampe steht «$12$ V, $48$ W». Welcher Strom fliesst, und wie gross ist ihr Widerstand im Betrieb? :: $I=4$ A, $R=3\ \Omega$
+B> Strom aus Leistung und Spannung. :: I=\frac{P}{U}=\frac{48}{12}=4\ \mathrm{A}
+B> Widerstand. :: R=\frac{U}{I}=\frac{12}{4}=3\ \Omega
+B> Kontrolle. :: P=R\cdot I^2=3\cdot 16=48\ \mathrm{W}
+S Die passende Formel
+N Sind Spannung und Strom bekannt: $P=U\cdot I$. Sind $R$ und $I$ bekannt: $P=R\cdot I^2$. Vergiss das **Quadrat** nicht.
+Q# Durch $50\ \Omega$ fliessen $0{,}2$ A. Wie viele Watt werden umgesetzt? :: 2 ! $50\cdot 0{,}2^2=50\cdot 0{,}04=2$.
+P# Ein Heizdraht mit $R=20\ \Omega$ liegt an $100$ V. Wie gross ist seine Leistung in Watt? :: 500 ! $\frac{100^2}{20}=500$.
+P# Ein Gerät nimmt an $230$ V eine Leistung von $1150$ W auf. Wie viele Ampere fliessen? :: 5 ! $\frac{1150}{230}=5$.
+S Was geschieht, wenn …
+N Ein Gerät für $230$ V mit $2000$ W wird an $115$ V angeschlossen. Bleibt $R$ gleich, sinkt die Leistung auf **ein Viertel**: $500$ W.
+Q An einem festen Widerstand wird die Spannung verdreifacht. Was geschieht mit der Leistung?
++ Sie wird neunmal so gross
+- Sie wird dreimal so gross
+- Sie wird sechsmal so gross
+! $P=\frac{U^2}{R}$.
+P Zwei Heizdrähte mit $10\ \Omega$ und $20\ \Omega$ werden einzeln an dieselbe Spannung gelegt. Welcher heizt stärker?
++ der mit $10\ \Omega$
+- der mit $20\ \Omega$
+- beide gleich stark
+! Bei fester Spannung fliesst durch den kleineren Widerstand mehr Strom.
+W Ein Watt ist ein Joule pro Sekunde. :: Leistung ist Energie pro Zeit.
+W Halber Strom im selben Widerstand gibt ein Viertel der Leistung. :: $P=R\cdot I^2$.
+F Ein Gerät mit mehr Watt braucht immer mehr Energie. :: Es kommt auch auf die Zeit an.
+F Bei fester Spannung setzt der grössere Widerstand mehr Leistung um. :: $P=\frac{U^2}{R}$ wird kleiner.
+C Die Einheit der Leistung heisst ___. :: Watt :: Zeichen $\mathrm{W}$.
+Z Welche Formel passt, wenn du nur $R$ und $I$ kennst?
++ $P=R\cdot I^2$
+- $P=R\cdot I$
+- $P=\frac{I^2}{R}$
+! $R\cdot I$ allein ist die Spannung.
+X Ein Gerät arbeitet mit $5$ V und $3$ A. Wie gross ist $P$?
++ $15$ W
+- $45$ W
+- $1{,}7$ W
+! $5\cdot 3$.
+X Auf einer Lampe steht «$230$ V, $11{,}5$ W». Wie gross ist der Strom im Betrieb?
++ $0{,}05$ A
+- $20$ A
+- $2645$ A
+! $\frac{11{,}5}{230}=0{,}05$.
+X Eine Leitung führt den doppelten Strom. Wie ändert sich die Wärme, die pro Sekunde in ihr entsteht?
++ Sie vervierfacht sich
+- Sie verdoppelt sich
+- Sie halbiert sich
+! $P=R\cdot I^2$. Darum überlastet man Kabel schnell.
+X Warum überträgt man elektrische Energie über weite Strecken mit Hochspannung?
++ Bei gleicher Leistung ist der Strom klein, und es geht wenig verloren
+- Bei gleicher Leistung ist der Strom gross, und es geht schneller
+- Hochspannung macht den Widerstand der Leitung grösser
+! Der Verlust in der Leitung ist $R\cdot I^2$.
+FIG 1.0 intro
+TPL 1:t1 1:t2 ~1:t3 1:t4 1:t5 1:h1
+
+== Leistung in einem Abschnitt der Schaltung
+FROM 1
+HOOK In Reihe leuchtet die «schwächere» Lampe plötzlich heller. Das ist kein Trick.
+GOAL Du berechnest, welche Leistung jeder Teil einer Schaltung umsetzt.
+T Für jeden Abschnitt gilt: seine Spannung mal **sein** Strom, $P_n=U_n\cdot I_n$. Der häufigste Fehler ist, die Gesamtspannung für ein einzelnes Bauteil zu nehmen.
+T **In Reihe** ist der Strom gleich. Rechne mit $P_n=R_n\cdot I^2$: Der **grössere** Widerstand setzt mehr um. **Parallel** ist die Spannung gleich. Rechne mit $P_n=\frac{U^2}{R_n}$: Der **kleinere** setzt mehr um.
+T Alle Leistungen zusammen geben die Leistung der Quelle: $P_{ges}=P_1+P_2+\dots=U\cdot I$. Das ist der Energieerhaltungssatz und eine gute Kontrolle.
+K Reihe: $P_n=R_n\cdot I^2$. Parallel: $P_n=\frac{U^2}{R_n}$.
+K $P_{ges}=P_1+P_2$, egal wie geschaltet ist.
+E Kabel und Heizofen :: Beide führen denselben Strom. Der Ofen hat den viel grösseren Widerstand, darum wird er heiss und das Kabel nicht.
+D Abschnitt :: Teil eines Stromkreises mit eigener Spannung und eigenem Strom
+D Gesamtleistung :: Summe aller umgesetzten Leistungen, gleich der Leistung der Quelle
+D Verlustleistung :: Leistung, die ungewollt als Wärme umgesetzt wird, zum Beispiel in Kabeln
+M Leistung eines Abschnitts :: P_n=U_n\cdot I_n :: Eigene Spannung, eigener Strom.
+M Gesamtleistung :: P_{ges}=P_1+P_2+\dots :: Gilt für Reihe und parallel.
+B Zwei Widerstände in Reihe :: $R_1=10\ \Omega$ und $R_2=30\ \Omega$ liegen in Reihe an $20$ V. Welche Leistung setzt jeder um? :: $P_1=2{,}5$ W, $P_2=7{,}5$ W
+B> Strom im ganzen Kreis. :: I=\frac{20}{10+30}=0{,}5\ \mathrm{A}
+B> Leistungen mit dem gemeinsamen Strom. :: P_1=10\cdot 0{,}5^2=2{,}5\ \mathrm{W},\quad P_2=30\cdot 0{,}5^2=7{,}5\ \mathrm{W}
+B> Kontrolle mit der Quelle. :: 20\cdot 0{,}5=10\ \mathrm{W}=2{,}5+7{,}5
+S In Reihe
+N Im Beispiel ist $R_2$ dreimal so gross wie $R_1$ und setzt **dreimal so viel** um. In Reihe verhalten sich die Leistungen wie die Widerstände.
+Q# $R_1=4\ \Omega$ und $R_2=8\ \Omega$ liegen in Reihe an $24$ V. Wie viele Watt setzt $R_2$ um? :: 32 ! $I=\frac{24}{12}=2$ A, $P_2=8\cdot 4=32$.
+P Zwei verschiedene Widerstände liegen in Reihe. Welcher wird wärmer (bei gleicher Bauform)?
++ der grössere
+- der kleinere
+- beide gleich
+! Gleicher Strom, $P=R\cdot I^2$.
+S Parallel
+N An $12$ V liegen $6\ \Omega$ und $12\ \Omega$ parallel: $P_1=\frac{144}{6}=24$ W und $P_2=\frac{144}{12}=12$ W. Der **kleinere** setzt mehr um.
+Q# $5\ \Omega$ und $20\ \Omega$ liegen parallel an $10$ V. Wie gross ist die Gesamtleistung in Watt? :: 25 ! $\frac{100}{5}+\frac{100}{20}=20+5$.
+P# Zwei gleiche Widerstände von je $10\ \Omega$ liegen an $20$ V, zuerst in Reihe, dann parallel. Wievielmal so gross ist die Gesamtleistung parallel? :: 4 ! In Reihe $\frac{400}{20}=20$ W, parallel $\frac{400}{5}=80$ W.
+P Warum darf man nicht beliebig viele Geräte an dieselbe Steckdosenleiste hängen?
++ Die Ströme addieren sich, und das Kabel wird heiss
+- Die Spannung addiert sich, und die Geräte gehen kaputt
+- Der Widerstand wächst, und es fliesst kein Strom mehr
+! Die Geräte sind parallel. Im Kabel ist $P=R\cdot I^2$.
+W Die Leistungen aller Widerstände ergeben zusammen die Leistung der Quelle. :: Energie bleibt erhalten.
+W In Reihe setzt der grössere Widerstand mehr Leistung um. :: Der Strom ist gleich.
+F Parallel setzt der grössere Widerstand mehr Leistung um. :: Bei gleicher Spannung ist es der kleinere.
+F In einer Reihenschaltung berechnet man die Leistung jedes Widerstands mit der ganzen Spannung. :: Jeder hat nur seine Teilspannung.
+C Leistung, die ungewollt als Wärme im Kabel entsteht, heisst ___. :: Verlustleistung :: Sie geht «verloren».
+Z Was ist für die Leistung eines einzelnen Bauteils entscheidend?
++ seine eigene Spannung und sein eigener Strom
+- die Gesamtspannung und der Gesamtstrom
+- die Gesamtspannung und sein eigener Strom
+! $P_n=U_n\cdot I_n$.
+X Durch $2\ \Omega$ und $6\ \Omega$ in Reihe fliessen $3$ A. Welche Leistung setzt der Widerstand mit $6\ \Omega$ um?
++ $54$ W
+- $18$ W
+- $72$ W
+! $6\cdot 3^2=54$.
+X Zwei Widerstände setzen $3$ W und $9$ W um, sie liegen in Reihe an $12$ V. Wie gross ist der Strom?
++ $1$ A
+- $0{,}75$ A
+- $0{,}25$ A
+! $P_{ges}=12$ W, geteilt durch $12$ V.
+X Zwei gleiche Lampen sind für $12$ V gebaut. Man schaltet sie in Reihe an $12$ V ($R$ konstant). Welchen Teil ihrer Nennleistung setzt jede um?
++ ein Viertel
+- die Hälfte
+- die ganze
+! Jede hat nur die halbe Spannung: $\left(\frac{1}{2}\right)^2$.
+X An einer Steckdosenleiste ($230$ V) laufen Geräte mit $1000$ W, $800$ W und $500$ W. Wie gross ist der Gesamtstrom?
++ $10$ A
+- $4{,}3$ A
+- $100$ A
+! $\frac{2300}{230}=10$.
+FIG 2.0 intro
+FIG 2.1 0
+TPL 2:t6 2:t7 2:t8 2:t9 2:t10 2:h3

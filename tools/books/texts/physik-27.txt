@@ -1,0 +1,152 @@
+# Energieerhaltung mit Wärme | 🔥
+SUM Wärme gehört zur Energiebilanz: Sie kann die Temperatur erhöhen oder den Aggregatzustand ändern.
+SRC Grund-Wissen – Die Hauptsätze der Wärmelehre | https://www.grund-wissen.de/physik/waermelehre/hauptsaetze-der-waermelehre.html
+SRC Grund-Wissen – Wärmekapazität und Phasenübergänge | https://www.grund-wissen.de/physik/waermelehre/waermekapazitaet-und-phasenuebergaenge.html
+LIC CC BY-NC-SA 3.0
+
+== Bremsen werden heiss: Energie geht nicht verloren
+FROM 1 2
+HOOK Ein Velo bremst und steht. Wo ist seine Bewegungsenergie geblieben?
+GOAL Du nimmst die Wärme in die Energiebilanz auf und berechnest Temperaturänderungen.
+T In der Mechanik hast du gelernt: Ohne Reibung bleibt die Summe aus kinetischer und potentieller Energie gleich. Mit Reibung scheint Energie zu verschwinden. Sie verschwindet aber nicht, sie wird zu **innerer Energie**: Die Körper werden wärmer.
+T Der **erweiterte Energieerhaltungssatz** zählt alles mit: In einem abgeschlossenen System bleibt die Summe aus mechanischer und innerer Energie gleich.
+T Die innere Energie eines Körpers kannst du auf zwei Wegen erhöhen: durch zugeführte **Wärme** $Q$ oder durch **Arbeit** $W$, zum Beispiel Reibungsarbeit. Beide werden in Joule gemessen und zählen gleich.
+T Für die Temperaturänderung gilt wieder $Q=c\cdot m\cdot\Delta T$. Kommt die Energie aus Arbeit, setzt du die Arbeit statt $Q$ ein.
+K Nichts geht verloren: Mechanische Energie wird durch Reibung zu innerer Energie.
+K Wärme und Arbeit erhöhen die innere Energie gleichwertig.
+E Hände reiben :: Deine Hände werden warm, obwohl ihnen niemand Wärme zuführt. Die Reibungsarbeit macht es.
+D abgeschlossenes System :: Bereich, der mit seiner Umgebung keine Energie und keine Materie austauscht
+D Reibungsarbeit :: Arbeit gegen die Reibungskraft; sie erwärmt die Körper, die aneinander reiben
+D Energiebilanz :: Rechnung, die zugeführte, abgegebene und gespeicherte Energie gegenüberstellt
+M Innere Energie ändern :: \Delta U=Q+W :: $Q$ zugeführte Wärme, $W$ am Körper verrichtete Arbeit.
+M Erwärmen :: Q=c\cdot m\cdot\Delta T :: Gilt, solange sich der Aggregatzustand nicht ändert.
+B Wasser unter dem Wasserfall :: Wasser fällt $100$ m tief. Um wie viel wird es höchstens wärmer? ($g=9{,}81\ \frac{\mathrm{m}}{\mathrm{s^2}}$, $c=4180\ \frac{\mathrm{J}}{\mathrm{kg\cdot K}}$) :: $\Delta T\approx 0{,}23$ K
+B> Die potentielle Energie wird ganz zu innerer Energie. :: m\cdot g\cdot h=c\cdot m\cdot\Delta T
+B> Die Masse kürzt sich weg. :: \Delta T=\frac{g\cdot h}{c}
+B> Einsetzen. :: \Delta T=\frac{9{,}81\cdot 100}{4180}\approx 0{,}23\ \mathrm{K}
+S Aus Bewegung wird Wärme
+N Ein Auto mit $1000$ kg bremst aus $20\ \frac{\mathrm{m}}{\mathrm{s}}$. Seine kinetische Energie war $\frac{1}{2}\cdot 1000\cdot 20^2=200\,000$ J. Genau so viel Energie nehmen **Bremsen, Reifen, Strasse und Luft** zusammen auf.
+Q# Eine Kiste mit $2$ kg rutscht mit $3\ \frac{\mathrm{m}}{\mathrm{s}}$ und kommt durch Reibung zum Stillstand. Wie viele Joule werden zu innerer Energie? :: 9 ! $\frac{1}{2}\cdot 2\cdot 3^2=9$.
+P Ein Ball springt jedes Mal weniger hoch. Was stimmt?
++ Ein Teil der Energie ist jetzt innere Energie
+- Ein Teil der Energie ist bei jedem Aufprall verschwunden
+- Die Masse des Balls nimmt bei jedem Aufprall ab
+! Der Energieerhaltungssatz gilt, wenn man die innere Energie mitzählt.
+P# Beim Bohren nimmt ein Stahlstück von $0{,}5$ kg $4600$ J auf ($c=460\ \frac{\mathrm{J}}{\mathrm{kg\cdot K}}$). Um wie viele Kelvin wird es wärmer? :: 20 ! $\frac{4600}{460\cdot 0{,}5}=20$.
+S Heizen mit Leistung
+N Eine Heizung mit der Leistung $P$ gibt in der Zeit $t$ die Energie $P\cdot t$ ab. Ohne Verluste ist $P\cdot t=c\cdot m\cdot\Delta T$.
+N Ein Tauchsieder mit $1000$ W gibt in $209$ s $209\,000$ J ab. Das erwärmt $1$ kg Wasser um $\frac{209\,000}{4180}=50$ K. In Wirklichkeit geht ein Teil an Topf und Luft.
+Q# Wie viele Sekunden braucht ein Wasserkocher mit $2090$ W ohne Verluste, um $1$ kg Wasser um $80$ K zu erwärmen ($c=4180\ \frac{\mathrm{J}}{\mathrm{kg\cdot K}}$)? :: 160 ! $\frac{4180\cdot 1\cdot 80}{2090}=160$.
+P Ein Wasserkocher braucht in Wirklichkeit länger, als $c\cdot m\cdot\Delta T=P\cdot t$ vorhersagt. Warum?
++ Ein Teil der Energie erwärmt Gefäss und Luft
+- Ein Teil der Energie verschwindet
+- Die spezifische Wärmekapazität von Wasser wird beim Heizen kleiner
+! Die Energie ist noch da, aber nicht im Wasser.
+W Reibungsarbeit kann die Temperatur eines Körpers erhöhen. :: Die Arbeit wird zu innerer Energie.
+W Mit der inneren Energie mitgezählt bleibt die gesamte Energie erhalten. :: Das ist der erweiterte Energieerhaltungssatz.
+F Die innere Energie lässt sich nur durch Wärme erhöhen. :: Auch Arbeit erhöht sie.
+F Beim Bremsen wird Energie vernichtet. :: Sie wird zu innerer Energie.
+C Bei Reibung wird mechanische Energie zu ___ Energie. :: innerer | innere :: Sie steckt in den Teilchen.
+Z Wie kannst du die innere Energie eines Körpers erhöhen?
++ mit Wärme oder mit Arbeit
+- nur mit Wärme
+- nur mit Arbeit
+! Beides ist Energie, die in den Körper kommt.
+X Ein Stein mit $2$ kg fällt $10$ m tief in Sand ($g=9{,}81\ \frac{\mathrm{m}}{\mathrm{s^2}}$). Wie viel Energie wird zu innerer Energie?
++ $196{,}2$ J
+- $19{,}6$ J
+- $98{,}1$ J
+! $2\cdot 9{,}81\cdot 10=196{,}2$.
+X Wasser erwärmt sich beim Aufprall unter einem Wasserfall. Warum spielt die Masse für $\Delta T$ keine Rolle?
++ Sie steht auf beiden Seiten und kürzt sich
+- Sie ist bei Wasser immer genau $1$ kg
+- Die Energie hängt nie von der Masse ab
+! $m\cdot g\cdot h=c\cdot m\cdot\Delta T$.
+X Du schüttelst Wasser in einer Thermosflasche lange und kräftig. Was geschieht?
++ Es wird etwas wärmer, weil du Arbeit verrichtest
+- Es wird kälter, weil sich die Teilchen bewegen
+- Nichts, weil keine Wärme zugeführt wird
+! Deine Arbeit erhöht die innere Energie.
+X Ein Heizstab mit $500$ W läuft $60$ s ohne Verluste. Wie viel Energie nimmt das Wasser auf?
++ $30\,000$ J
+- $8{,}3$ J
+- $500$ J
+! $500\cdot 60=30\,000$.
+FIG 1.1 intro
+TPL ~1:t3 1:h3 1:h4
+
+== Schmelzen und Verdampfen in der Bilanz
+FROM 2
+HOOK Du heizt und heizt, und das Thermometer bleibt bei 100 Grad stehen.
+GOAL Du stellst Energiebilanzen auf, in denen ein Stoff schmilzt oder verdampft.
+T Während Eis schmilzt oder Wasser siedet, bleibt die Temperatur **konstant**, obwohl ständig Wärme zufliesst. Die Energie braucht es, um die Bindungen zwischen den Teilchen zu lösen. Sie steckt danach als innere Energie im Stoff.
+T Wie viel Wärme $1$ kg braucht, sagt die **spezifische Schmelzwärme** $q_S$ und die **spezifische Verdampfungswärme** $q_V$. Für Wasser: $q_S=334\ \frac{\mathrm{kJ}}{\mathrm{kg}}$ und $q_V=2257\ \frac{\mathrm{kJ}}{\mathrm{kg}}$. Viele Formelsammlungen schreiben dafür $L_s$ und $L_v$.
+T Die Wärme ist dann $Q=m\cdot q_S$ oder $Q=m\cdot q_V$. Beim Erstarren und Kondensieren wird **gleich viel** Wärme wieder frei.
+T Kommen mehrere Abschnitte vor, rechnest du jeden einzeln und zählst zusammen: erwärmen, schmelzen, erwärmen, verdampfen.
+K Beim Schmelzen und Sieden bleibt die Temperatur gleich.
+K $Q=m\cdot q_S$ oder $Q=m\cdot q_V$, ohne $\Delta T$.
+K Jeden Abschnitt einzeln rechnen, dann addieren.
+E Erstarren heizt :: Gefriert $1$ kg Wasser, gibt es $334$ kJ an die Umgebung ab.
+D spezifische Schmelzwärme :: Wärme, die $1$ kg eines Stoffs bei der Schmelztemperatur zum Schmelzen braucht
+D spezifische Verdampfungswärme :: Wärme, die $1$ kg einer Flüssigkeit bei der Siedetemperatur zum Verdampfen braucht
+D latente Wärme :: Wärme, die den Aggregatzustand ändert, ohne dass die Temperatur steigt
+M Schmelzen :: Q=m\cdot q_S :: Gilt bei der Schmelztemperatur, auch rückwärts beim Erstarren.
+M Verdampfen :: Q=m\cdot q_V :: Gilt bei der Siedetemperatur, auch rückwärts beim Kondensieren.
+B Von Eis zu warmem Wasser :: Wie viel Wärme braucht es, um $2$ kg Eis von $-10\,^\circ\mathrm{C}$ in Wasser von $30\,^\circ\mathrm{C}$ zu verwandeln? ($c_{Eis}=2{,}1$, $c_{Wasser}=4{,}18\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$, $q_S=334\ \frac{\mathrm{kJ}}{\mathrm{kg}}$) :: $Q=960{,}8$ kJ
+B> Eis bis $0\,^\circ\mathrm{C}$ erwärmen. :: Q_1=2{,}1\cdot 2\cdot 10=42\ \mathrm{kJ}
+B> Eis schmelzen, die Temperatur bleibt. :: Q_2=2\cdot 334=668\ \mathrm{kJ}
+B> Wasser auf $30\,^\circ\mathrm{C}$ erwärmen. :: Q_3=4{,}18\cdot 2\cdot 30=250{,}8\ \mathrm{kJ}
+B> Alles zusammenzählen. :: Q=42+668+250{,}8=960{,}8\ \mathrm{kJ}
+S Schmelzen braucht viel
+N Die $334$ kJ, die $1$ kg Eis schmelzen, könnten dasselbe Kilogramm Wasser danach um **$80$ K** erwärmen: $\frac{334}{4{,}18}\approx 80$.
+Q# Wie viel Wärme in kJ braucht es, um $3$ kg Eis von $0\,^\circ\mathrm{C}$ zu schmelzen ($q_S=334\ \frac{\mathrm{kJ}}{\mathrm{kg}}$)? :: 1002 ! $3\cdot 334=1002$.
+P# $0{,}5$ kg Eis von $0\,^\circ\mathrm{C}$ sollen zu Wasser von $20\,^\circ\mathrm{C}$ werden. Wie viele kJ braucht es? ($q_S=334\ \frac{\mathrm{kJ}}{\mathrm{kg}}$, $c=4{,}18\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$) :: 0.5*334+4.18*0.5*20 ! $167+41{,}8=208{,}8$.
+P In einem Glas schwimmen Eiswürfel in Wasser. Beide haben $0\,^\circ\mathrm{C}$, und langsam fliesst Wärme hinein. Was geschieht zuerst?
++ Eis schmilzt, die Temperatur bleibt bei $0\,^\circ\mathrm{C}$
+- Das Wasser wird wärmer, das Eis bleibt, wie es ist
+- Eis und Wasser werden gleichmässig wärmer
+! Solange Eis und Wasser gut gemischt sind, geht die Wärme ins Schmelzen.
+S Dampf trägt viel Energie
+N Wasserdampf mit $100\,^\circ\mathrm{C}$ verbrennt die Haut schlimmer als Wasser mit $100\,^\circ\mathrm{C}$. Beim **Kondensieren** gibt er zuerst $2257$ kJ pro Kilogramm ab und kühlt erst danach ab.
+Q# $0{,}2$ kg Dampf von $100\,^\circ\mathrm{C}$ kondensieren zu Wasser von $100\,^\circ\mathrm{C}$. Wie viele kJ werden frei ($q_V=2257\ \frac{\mathrm{kJ}}{\mathrm{kg}}$)? :: 451.4 ! $0{,}2\cdot 2257=451{,}4$.
+P Welche Rechnung gibt die Wärme, um $1$ kg Wasser von $60\,^\circ\mathrm{C}$ ganz zu verdampfen (in kJ)?
++ $4{,}18\cdot 40+2257$
+- $4{,}18\cdot 60+2257$
+- $2257\cdot 40$
+! Zuerst um $40$ K bis $100\,^\circ\mathrm{C}$ erwärmen, dann verdampfen.
+W Beim Sieden bleibt die Temperatur des Wassers gleich. :: Die Wärme geht ins Verdampfen.
+W Beim Erstarren wird Wärme frei. :: Gleich viel, wie beim Schmelzen nötig ist.
+F Zum Schmelzen rechnet man $Q=c\cdot m\cdot\Delta T$. :: $\Delta T$ ist dabei null. Man rechnet $Q=m\cdot q_S$.
+F Verdampfen braucht pro Kilogramm Wasser weniger Wärme als Schmelzen. :: $2257$ gegen $334$ kJ.
+C Die Wärme, die einen Stoff schmilzt, ohne ihn zu erwärmen, heisst auch ___ Wärme. :: latente :: Das Wort bedeutet «verborgen».
+O Bringe die Abschnitte in Ordnung: Eis von $-20\,^\circ\mathrm{C}$ wird zu Dampf :: Eis bis $0\,^\circ\mathrm{C}$ erwärmen :: Eis schmelzen :: Wasser bis $100\,^\circ\mathrm{C}$ erwärmen :: Wasser verdampfen
+Z Wohin geht die Energie beim Schmelzen?
++ ins Lösen der Bindungen zwischen den Teilchen
+- in eine höhere Temperatur des Eises
+- in eine grössere Masse des Wassers
+! Darum steigt die Temperatur nicht.
+X Was braucht bei $1$ kg Wasser am meisten Wärme?
++ bei $100\,^\circ\mathrm{C}$ verdampfen
+- von $0\,^\circ\mathrm{C}$ auf $100\,^\circ\mathrm{C}$ erwärmen
+- bei $0\,^\circ\mathrm{C}$ schmelzen
+! $2257$ kJ gegen $418$ kJ und $334$ kJ.
+X Wie viele Kilogramm Eis von $0\,^\circ\mathrm{C}$ schmelzen mit $668$ kJ ($q_S=334\ \frac{\mathrm{kJ}}{\mathrm{kg}}$)?
++ $2$ kg
+- $0{,}5$ kg
+- $334$ kg
+! $m=\frac{668}{334}=2$.
+X Auf einer starken Platte kocht Wasser heftiger als auf einer schwachen. Was gilt für seine Temperatur beim Sieden?
++ Sie ist gleich
+- Sie ist auf der starken Platte höher
+- Sie ist auf der schwachen Platte höher
+! Mehr Wärme pro Sekunde gibt nur mehr Dampf pro Sekunde.
+X Obstbauern besprühen Blüten in Frostnächten mit Wasser. Warum hilft das?
++ Beim Gefrieren gibt das Wasser Wärme ab
+- Beim Gefrieren nimmt das Wasser Wärme auf
+- Gefrierendes Wasser wird wärmer als $4\,^\circ\mathrm{C}$
+! Die Erstarrungswärme hält die Blüten bei etwa $0\,^\circ\mathrm{C}$.
+FIG 2.0 intro
+FIG 2.1 0
+TPL 2:t1 2:t2
+TPL {"id": "t3", "title": "Eis zu warmem Wasser", "skill": "Teilschritte addieren", "difficulty": 2, "text": "${m}$ kg Eis von $-{a}\\ \\text{°C}$ sollen Wasser von ${b}\\ \\text{°C}$ werden. Gesamtenergie in kJ? (Eis: $c = 2.1\\ \\mathrm{kJ/(kg\\cdot K)}$, Wasser: $c = 4.18\\ \\mathrm{kJ/(kg\\cdot K)}$, $L_s = 334\\ \\mathrm{kJ/kg}$)", "params": [{"name": "m", "min": 1, "max": 4, "step": 1}, {"name": "a", "min": 5, "max": 20, "step": 5}, {"name": "b", "min": 10, "max": 50, "step": 10}], "derived": [{"name": "Q1", "expr": "2.1*m*a"}, {"name": "Q2", "expr": "334*m"}, {"name": "Q3", "expr": "4.18*m*b"}, {"name": "Q", "expr": "2.1*m*a+334*m+4.18*m*b"}], "constraints": [], "answers": [{"label": "Q (kJ)", "kind": "number", "exprs": ["m*(2.1*a+334+4.18*b)"], "vars": [], "display": "{Q}"}], "hint": "Drei Teilschritte: Eis erwärmen, schmelzen, Wasser erwärmen.", "steps": ["$Q_1 = 2.1 \\cdot {m} \\cdot {a} = {Q1}\\ \\mathrm{kJ}$", "$Q_2 = {m} \\cdot 334 = {Q2}\\ \\mathrm{kJ}$", "$Q_3 = 4.18 \\cdot {m} \\cdot {b} = {Q3}\\ \\mathrm{kJ}$", "$Q = Q_1 + Q_2 + Q_3 = {Q}\\ \\mathrm{kJ}$"]}
+TPL 2:t4 2:h3

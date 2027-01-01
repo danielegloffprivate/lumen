@@ -287,7 +287,7 @@
         ],
         "hint": "Teile die Gewichtskraft durch $g$.",
         "steps": [
-         "$m = \\frac{F_G}{g}$.",
+         "$m = \\frac{F_G}{g\\,}$.",
          "$m = \\frac{{F}\\,{\\rm N}}{9.81\\,{\\rm N/kg}} = {m}\\,{\\rm kg}$."
         ]
        },

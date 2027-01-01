@@ -1,0 +1,94 @@
+# Quer- und Längswellen | 〰️
+SUM Schwingen die Teilchen quer oder längs zur Ausbreitung? Das unterscheidet transversale und longitudinale Wellen.
+SRC Grund-Wissen – Mechanische Wellen | https://www.grund-wissen.de/physik/mechanik/schwingungen-und-wellen/wellen.html
+SRC Grund-Wissen – Eigenschaften von Schall | https://www.grund-wissen.de/physik/akustik/eigenschaften-von-schall.html
+LIC CC BY-NC-SA 3.0
+
+== Transversal und longitudinal
+FROM 1 2
+HOOK Bei einer Stadionwelle stehst du auf und setzt dich wieder. Die Welle rast trotzdem quer durch die Ränge.
+GOAL Du unterscheidest die beiden Wellenarten und ordnest Beispiele zu.
+T Bei jeder Welle gibt es zwei Richtungen: die, in der die **Teilchen schwingen**, und die, in der sich die **Welle ausbreitet**. Ihr Verhältnis bestimmt die Wellenart.
+T **Transversalwelle** (Querwelle): Die Teilchen schwingen **senkrecht** zur Ausbreitung. Man sieht Berge und Täler. Beispiele sind Wellen auf einem Seil und auf einer Saite. Auch Licht ist eine Transversalwelle. Bei ihm schwingen keine Teilchen, sondern elektrische und magnetische Felder.
+T **Longitudinalwelle** (Längswelle): Die Teilchen schwingen **parallel** zur Ausbreitung, vor und zurück. Statt Bergen und Tälern gibt es **Verdichtungen** und **Verdünnungen**. Das wichtigste Beispiel ist der Schall in Luft.
+T In Gasen und im Innern von Flüssigkeiten gibt es nur Longitudinalwellen als Schall. Ihre Teilchen sind seitlich nicht fest gekoppelt und ziehen sich quer nicht mit.
+K Transversal: quer zur Ausbreitung, Berge und Täler.
+K Longitudinal: längs zur Ausbreitung, Verdichtungen und Verdünnungen.
+E Erdbeben :: Zuerst kommen die schnellen P-Wellen (longitudinal), danach die langsameren S-Wellen (transversal). Der Abstand verrät, wie weit weg das Beben war.
+D Transversalwelle :: Welle, deren Schwingung senkrecht zur Ausbreitungsrichtung verläuft; auch Querwelle
+D Longitudinalwelle :: Welle, deren Schwingung parallel zur Ausbreitungsrichtung verläuft; auch Längswelle
+D Verdichtung :: Stelle einer Longitudinalwelle, an der die Teilchen dicht gedrängt sind
+D Verdünnung :: Stelle einer Longitudinalwelle, an der die Teilchen weit auseinander sind
+D Schraubenfeder-Versuch :: lange Feder, mit der man beide Wellenarten zeigen kann
+S Querwellen
+N Halte ein Seil am Ende und bewege die Hand auf und ab. Ein Berg wandert das Seil entlang. Jedes Seilstück geht dabei nur **auf und ab**, während die Welle waagrecht läuft.
+Q Eine Welle läuft ein waagrechtes Seil entlang nach rechts. Ein Punkt des Seils schwingt auf und ab. Welche Wellenart ist das?
++ transversal
+- longitudinal
+- beides zugleich
+! Auf und ab steht senkrecht auf «nach rechts».
+P Was gehört zu einer Transversalwelle?
++ Berge und Täler
+- Verdichtungen und Verdünnungen
+- Teilchen, die mit der Welle mitwandern
+! Die Auslenkung ist quer, darum sieht man Berge und Täler.
+S Längswellen
+N Eine Lautsprechermembran drückt Luft zusammen und lässt sie wieder los. Die **Verdichtung** wandert zu deinem Ohr. Jedes Luftteilchen pendelt nur ein winziges Stück vor und zurück.
+N Der Abstand von einer Verdichtung zur nächsten ist die **Wellenlänge**.
+Q Wie schwingen die Luftteilchen, wenn sich Schall nach rechts ausbreitet?
++ nach rechts und links
+- nach oben und unten
+- Sie fliegen mit dem Schall nach rechts weg
+! Schall in Luft ist longitudinal: parallel zur Ausbreitung.
+P Eine lange Schraubenfeder liegt auf dem Tisch. Wie erzeugst du eine Longitudinalwelle?
++ Ich stosse ein Ende in Längsrichtung an
+- Ich schüttle ein Ende seitlich hin und her
+- Ich hebe ein Ende auf und senke es ab
+! Seitliches Schütteln und Heben gäben Transversalwellen.
+P# In einer Schallwelle liegen zwei benachbarte Verdichtungen $0{,}85$ m auseinander. Der Schall läuft mit $340\ \frac{\mathrm{m}}{\mathrm{s}}$. Wie gross ist die Frequenz in Hz? :: 400 ! $f=\frac{v}{\lambda}=\frac{340}{0{,}85}=400$.
+S Beispiele zuordnen
+N Frage dich immer: Wohin läuft die Welle? Wohin schwingt es? **Senkrecht: transversal. Parallel: longitudinal.**
+N Wasserwellen an der Oberfläche sind ein Mischfall: Die Wasserteilchen bewegen sich ungefähr auf Kreisen.
+Q Welche Welle ist longitudinal?
++ Schall in Luft
+- Licht im Vakuum
+- eine Welle auf einer Gitarrensaite
+! Licht und Saitenwellen sind transversal.
+P Warum hörst du auf dem Mond keine Explosion, siehst sie aber?
++ Schall braucht ein Medium, Licht nicht
+- Licht braucht ein Medium, Schall nicht
+- Schall ist auf dem Mond zu langsam
+! Auf dem Mond gibt es keine Luft. Licht geht durchs Vakuum.
+W Schall in Luft ist eine Longitudinalwelle. :: Die Teilchen schwingen in Ausbreitungsrichtung.
+W Licht ist eine Transversalwelle. :: Die Felder schwingen quer zur Ausbreitung.
+F Bei einer Longitudinalwelle wandern die Teilchen mit der Welle mit. :: Sie schwingen nur um ihren Platz.
+F Bei einer Transversalwelle schwingen die Teilchen parallel zur Ausbreitung. :: Das gilt für Longitudinalwellen.
+C Eine Welle, die quer zur Ausbreitung schwingt, heisst ___. :: Transversalwelle | transversal | Querwelle :: «trans» heisst quer hindurch.
+Z Was unterscheidet die beiden Wellenarten?
++ die Schwingungsrichtung im Vergleich zur Ausbreitung
+- die Geschwindigkeit im Vergleich zum Licht
+- die Grösse der Amplitude im Vergleich zur Wellenlänge
+! Senkrecht oder parallel: Darauf kommt es an.
+X In einer Luftsäule wechseln sich dichte und dünne Stellen ab, die wandern. Was ist das?
++ eine Longitudinalwelle
+- eine Transversalwelle
+- keine Welle, nur Wind
+! Verdichtungen und Verdünnungen gehören zur Längswelle.
+X Eine Stadionwelle: Die Leute stehen auf und setzen sich, die Welle läuft durch die Ränge. Welcher Art entspricht das?
++ transversal
+- longitudinal
+- Das ist ein Mischfall wie bei Wasserwellen
+! Die Bewegung auf und ab steht senkrecht zur Ausbreitung.
+X Warum gibt es in Luft keine transversalen Schallwellen?
++ Luftteilchen ziehen ihre Nachbarn seitlich nicht mit
+- Luftteilchen können sich nur nach oben bewegen
+- Luftteilchen haben keine Masse
+! Dafür bräuchte es eine feste Kopplung quer zur Ausbreitung.
+X Was haben Transversal- und Longitudinalwellen gemeinsam?
++ Beide transportieren Energie, aber keinen Stoff
+- Beide haben Verdichtungen und Verdünnungen
+- Beide brauchen immer ein Medium
+! Licht ist transversal und braucht keines.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1

@@ -1,0 +1,159 @@
+# Mischen: das thermische Gleichgewicht berechnen | 🥛
+SUM Aus «abgegeben = aufgenommen» die Mischtemperatur berechnen, auch wenn Eis schmilzt oder Dampf kondensiert.
+SRC Grund-Wissen – Wärmekapazität und Phasenübergänge | https://www.grund-wissen.de/physik/waermelehre/waermekapazitaet-und-phasenuebergaenge.html
+LIC CC BY-NC-SA 3.0
+
+== Mischen ohne Zustandsänderung
+FROM 1
+HOOK Heisses und kaltes Wasser in der Badewanne: Wie warm wird es? Das lässt sich vorher ausrechnen.
+GOAL Du berechnest die Endtemperatur, wenn sich zwei Körper ausgleichen.
+T Kommen ein heisser und ein kalter Körper zusammen, fliesst Wärme, bis beide dieselbe Temperatur $T_m$ haben. Ist alles gut isoliert, geht nichts verloren. Dann gilt: **Abgegebene Wärme = aufgenommene Wärme**.
+T Als Formel: $c_1\cdot m_1\cdot(T_1-T_m)=c_2\cdot m_2\cdot(T_m-T_2)$. Der Körper $1$ ist der heisse. So geschrieben sind beide Klammern **positiv**.
+T Nach $T_m$ aufgelöst: $T_m=\frac{c_1 m_1 T_1+c_2 m_2 T_2}{c_1 m_1+c_2 m_2}$. Sind beide Körper aus demselben Stoff, kürzt sich $c$ weg. In Grad Celsius schreibt man für die Mischtemperatur auch $\vartheta_M$.
+T Oft rechnet man mit Gramm. Die Zahl bleibt dann gleich: $4{,}18\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}=4{,}18\ \frac{\mathrm{J}}{\mathrm{g\cdot K}}$.
+T Hier darfst du mit Grad Celsius rechnen, denn in der Bilanz stehen nur Unterschiede.
+K Abgegebene Wärme gleich aufgenommene Wärme.
+K $T_m$ liegt immer zwischen den beiden Anfangstemperaturen.
+E Gleich viel Wasser :: Je $1$ kg mit $20\,^\circ\mathrm{C}$ und $60\,^\circ\mathrm{C}$ geben $40\,^\circ\mathrm{C}$. Nur bei gleichen Massen desselben Stoffs ist es die Mitte.
+D Mischtemperatur :: gemeinsame Endtemperatur nach dem Ausgleich; Zeichen $T_m$
+D Wärmebilanz :: Gleichung «abgegebene Wärme gleich aufgenommene Wärme»
+D isoliert :: so verpackt, dass keine Wärme mit der Umgebung ausgetauscht wird
+M Wärmebilanz :: c_1 m_1 (T_1-T_m)=c_2 m_2 (T_m-T_2) :: $1$ ist der heisse, $2$ der kalte Körper.
+M Mischtemperatur :: T_m=\frac{c_1 m_1 T_1+c_2 m_2 T_2}{c_1 m_1+c_2 m_2} :: Gleicher Stoff: $c$ weglassen.
+B Badewasser :: $30$ kg Wasser mit $70\,^\circ\mathrm{C}$ und $50$ kg mit $14\,^\circ\mathrm{C}$ werden gemischt. Wie warm wird es? :: $T_m=35\,^\circ\mathrm{C}$
+B> Bilanz aufstellen, $c$ kürzt sich. :: 30\cdot(70-T_m)=50\cdot(T_m-14)
+B> Klammern auflösen. :: 2100-30\,T_m=50\,T_m-700
+B> Nach $T_m$ ordnen und teilen. :: T_m=\frac{2800}{80}=35\ ^\circ\mathrm{C}
+S Wasser mit Wasser
+N Die Mischtemperatur liegt näher bei der **grösseren Masse**. Das ist eine gute Kontrolle: $3$ kg kalt und $1$ kg heiss muss unter der Mitte liegen.
+Q# $1$ kg Wasser mit $80\,^\circ\mathrm{C}$ und $3$ kg Wasser mit $20\,^\circ\mathrm{C}$ werden gemischt. Wie viele $^\circ\mathrm{C}$ hat die Mischung? :: 35 ! $\frac{1\cdot 80+3\cdot 20}{4}=35$.
+P# $0{,}2$ kg Tee mit $90\,^\circ\mathrm{C}$ und $0{,}05$ kg kaltes Wasser mit $10\,^\circ\mathrm{C}$ (gleiches $c$). Wie viele $^\circ\mathrm{C}$ hat der Tee dann? :: 74 ! $\frac{18+0{,}5}{0{,}25}=74$.
+P Du mischst $2$ kg Wasser von $10\,^\circ\mathrm{C}$ mit $1$ kg Wasser von $50\,^\circ\mathrm{C}$. Welches Ergebnis ist ohne Rechnung unmöglich?
++ $60\,^\circ\mathrm{C}$
+- $23\,^\circ\mathrm{C}$
+- $30\,^\circ\mathrm{C}$
+! Die Mischung kann nie heisser sein als der heisseste Teil. Richtig sind rund $23\,^\circ\mathrm{C}$.
+S Verschiedene Stoffe
+N Ein heisses Metallstück im Wasser ändert wenig, weil Metalle ein **kleines** $c$ haben. Hier musst du beide $c$ einsetzen.
+N So misst man auch ein unbekanntes $c$: heisses Metall ins Wasser, $T_m$ ablesen, Bilanz nach $c$ auflösen.
+Q# $1$ kg Metall ($c=0{,}5\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$) mit $100\,^\circ\mathrm{C}$ kommt in $2$ kg Öl ($c=2\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$) mit $19\,^\circ\mathrm{C}$. Wie viele $^\circ\mathrm{C}$ stellen sich ein? :: 28 ! $\frac{0{,}5\cdot 100+4\cdot 19}{4{,}5}=\frac{126}{4{,}5}=28$.
+P# $0{,}5$ kg Metall mit $100\,^\circ\mathrm{C}$ erwärmt $1$ kg Wasser ($c=4{,}18\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$) von $20\,^\circ\mathrm{C}$ auf $25\,^\circ\mathrm{C}$. Wie gross ist $c$ des Metalls in $\frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$? Runde auf zwei Nachkommastellen. :: 4.18*1*5/(0.5*75) ! Das Metall kühlt um $75$ K ab: $\frac{20{,}9}{37{,}5}\approx 0{,}56$.
+P Ein heisser Stahlwürfel von $1$ kg kommt in $1$ kg kaltes Wasser. Wo liegt $T_m$?
++ näher bei der Temperatur des Wassers
+- näher bei der Temperatur des Stahls
+- genau in der Mitte
+! Wasser hat ein rund neunmal so grosses $c$.
+W Ohne Verluste ist die abgegebene Wärme gleich der aufgenommenen. :: Das ist der Energieerhaltungssatz.
+W Die Mischtemperatur liegt zwischen den Anfangstemperaturen. :: Der eine Körper kühlt ab, der andere erwärmt sich.
+F Die Mischtemperatur ist immer der Mittelwert der beiden Temperaturen. :: Nur bei gleichem $c\cdot m$.
+F Beide Körper ändern ihre Temperatur immer gleich stark. :: Sie tauschen gleich viel Wärme, nicht gleich viele Kelvin.
+C Die Gleichung «abgegebene Wärme gleich aufgenommene Wärme» heisst ___. :: Wärmebilanz :: Wie eine Bilanz beim Geld.
+Z Wann kürzt sich $c$ in der Bilanz weg?
++ wenn beide Körper aus demselben Stoff sind
+- wenn beide Körper gleich schwer sind
+- wenn beide Körper gleich warm sind
+! Dann steht auf beiden Seiten derselbe Faktor.
+X $2$ kg Wasser mit $60\,^\circ\mathrm{C}$ und $2$ kg Wasser mit $10\,^\circ\mathrm{C}$: Wie gross ist $T_m$?
++ $35\,^\circ\mathrm{C}$
+- $70\,^\circ\mathrm{C}$
+- $25\,^\circ\mathrm{C}$
+! Bei gleichen Massen die Mitte: $\frac{60+10}{2}$.
+X Ein heisser Körper kühlt um $30$ K ab, ein kalter erwärmt sich dabei um $10$ K. Was gilt ohne Verluste?
++ Der kalte Körper hat das dreifache $c\cdot m$
+- Der heisse Körper hat das dreifache $c\cdot m$
+- Der heisse Körper gab dreimal so viel Wärme ab, wie der kalte aufnahm
+! Gleiche Wärme: $30\cdot c_1m_1=10\cdot c_2m_2$.
+X Im Versuch ist die Mischung etwas kühler als berechnet. Was ist der wahrscheinlichste Grund?
++ Gefäss und Luft haben Wärme aufgenommen
+- Beim Mischen wurde Energie vernichtet
+- Das kalte Wasser hat Wärme abgegeben
+! Die Rechnung nimmt ein perfekt isoliertes System an.
+X Welche Bilanz stimmt für $1$ kg heisses Wasser ($80\,^\circ\mathrm{C}$) und $4$ kg kaltes ($20\,^\circ\mathrm{C}$)?
++ $1\cdot(80-T_m)=4\cdot(T_m-20)$
+- $4\cdot(80-T_m)=1\cdot(T_m-20)$
+- $1\cdot(80-T_m)=4\cdot(20-T_m)$
+! Jede Masse gehört zu ihrer Temperatur, und beide Klammern müssen positiv sein.
+FIG 1.1 intro
+TPL 1:t1
+TPL {"id": "t2", "title": "Metallstück in Wasser", "skill": "Mischungstemperatur, verschiedene Stoffe", "difficulty": 2, "text": "Ein Metallstück ($m = {mk}$ g, $c = {ck}$ J/(g K), ${tk}$ °C) wird in ${mw}$ g Wasser von ${tw}$ °C gelegt ($c_W = 4.18$ J/(g K)). Berechne die Mischungstemperatur in °C.", "params": [{"name": "mk", "min": 100, "max": 500, "step": 50, "exclude": []}, {"name": "ck", "min": 0.3, "max": 0.9, "step": 0.05, "exclude": []}, {"name": "tk", "min": 80, "max": 200, "step": 10, "exclude": []}, {"name": "mw", "min": 100, "max": 500, "step": 50, "exclude": []}, {"name": "tw", "min": 10, "max": 25, "step": 1, "exclude": []}], "derived": [{"name": "Ck", "expr": "ck*mk"}, {"name": "Cw", "expr": "4.18*mw"}, {"name": "tm", "expr": "(Ck*tk+Cw*tw)/(Ck+Cw)"}], "constraints": [], "answers": [{"label": "\\vartheta_M", "kind": "number", "exprs": ["tm"], "vars": [], "display": "{=round(tm, 2)}"}], "hint": "Wärmebilanz: $\\vartheta_M = (c_1 m_1 \\vartheta_1 + c_2 m_2 \\vartheta_2)/(c_1 m_1 + c_2 m_2)$.", "steps": ["$c_k m_k = {ck} \\cdot {mk} = {=round(Ck, 2)}$ J/K.", "$c_W m_W = 4.18 \\cdot {mw} = {=round(Cw, 2)}$ J/K.", "$\\vartheta_M = ({=round(Ck, 2)} \\cdot {tk} + {=round(Cw, 2)} \\cdot {tw}) / ({=round(Ck, 2)} + {=round(Cw, 2)})$.", "$\\vartheta_M \\approx {=round(tm, 2)}$ °C."]}
+TPL 1:t3
+TPL {"id": "t4", "title": "Anfangstemperatur eines Metalls", "skill": "Bilanz nach einer Anfangstemperatur auflösen", "difficulty": 3, "text": "Ein Metallstück ($m = {mk}$ g, $c = {ck}$ J/(g K)) wird heiss in ${mw}$ g Wasser getaucht ($c_W = 4.18$ J/(g K)). Das Wasser erwärmt sich von ${tw}$ °C auf ${tm}$ °C. Wie heiss war das Metall zu Beginn (in °C)?", "params": [{"name": "mk", "min": 100, "max": 400, "step": 50, "exclude": []}, {"name": "ck", "min": 0.3, "max": 0.9, "step": 0.05, "exclude": []}, {"name": "mw", "min": 100, "max": 400, "step": 50, "exclude": []}, {"name": "tw", "min": 10, "max": 25, "step": 1, "exclude": []}, {"name": "d", "min": 5, "max": 40, "step": 1, "exclude": []}], "derived": [{"name": "tm", "expr": "tw+d"}, {"name": "Qz", "expr": "4.18*mw*d"}, {"name": "Ck", "expr": "ck*mk"}, {"name": "tk", "expr": "tm+Qz/Ck"}], "constraints": ["tk <= 400"], "answers": [{"label": "\\vartheta_k", "kind": "number", "exprs": ["tk"], "vars": [], "display": "{=round(tk, 2)}"}], "hint": "Berechne zuerst die vom Wasser aufgenommene Wärme.", "steps": ["$Q_{zu} = 4.18 \\cdot {mw} \\cdot {d} = {=round(Qz, 2)}$ J.", "Das Metall gibt dieselbe Wärme ab: ${ck} \\cdot {mk} \\cdot (\\vartheta_k - {tm}) = {=round(Qz, 2)}$.", "$\\vartheta_k - {tm} = {=round(Qz, 2)} / {=round(Ck, 2)} \\approx {=round(Qz/Ck, 2)}$ K.", "$\\vartheta_k \\approx {=round(tk, 2)}$ °C (Endtemperatur addieren!)."]}
+TPL 1:h1
+
+== Mischen mit Schmelzen oder Kondensieren
+FROM 1
+HOOK Ein Eiswürfel kühlt deinen Drink viel stärker als gleich viel Wasser von null Grad.
+GOAL Du berechnest Gleichgewichte, bei denen Eis schmilzt oder Dampf kondensiert.
+T Die Idee bleibt gleich: abgegebene Wärme = aufgenommene Wärme. Es kommen nur Stücke dazu. Eis von $0\,^\circ\mathrm{C}$ nimmt **zuerst** $m\cdot q_S$ zum Schmelzen auf, und erst danach erwärmt sich das Schmelzwasser.
+T Mit warmem Wasser ($m_1$, $T_1$) und Eis von $0\,^\circ\mathrm{C}$ ($m_2$) lautet die Bilanz: $c\cdot m_1\cdot(T_1-T_m)=m_2\cdot q_S+c\cdot m_2\cdot T_m$. Hier ist $T_m$ in Grad Celsius gemeint.
+T **Zuerst prüfen**, ob die Wärme überhaupt reicht: Vergleiche $c\cdot m_1\cdot T_1$ mit $m_2\cdot q_S$. Reicht sie nicht, schmilzt nur ein Teil, und die Endtemperatur ist $0\,^\circ\mathrm{C}$.
+T Bei Dampf ist es umgekehrt: Er gibt zuerst $m\cdot q_V$ ab und kühlt dann als Wasser weiter ab.
+K Zuerst prüfen: Reicht die Wärme zum Schmelzen?
+K Reicht sie nicht, ist die Endtemperatur $0\,^\circ\mathrm{C}$, mit Eis und Wasser nebeneinander.
+E Eis im Glas :: Solange noch Eis im gut gerührten Wasser schwimmt, bleibt es bei $0\,^\circ\mathrm{C}$.
+D Schmelzwasser :: Wasser, das aus geschmolzenem Eis entsteht; es beginnt bei $0\,^\circ\mathrm{C}$
+D Gleichgewicht mit Resteis :: Endzustand bei $0\,^\circ\mathrm{C}$, in dem Eis und Wasser nebeneinander bestehen
+D Kondensationswärme :: Wärme $m\cdot q_V$, die Dampf beim Flüssigwerden abgibt
+M Eis von 0 °C in warmem Wasser :: c\,m_1(T_1-T_m)=m_2\,q_S+c\,m_2\,T_m :: Alle Temperaturen in $^\circ\mathrm{C}$. Gilt nur, wenn alles Eis schmilzt.
+M Geschmolzene Masse :: m=\frac{c\,m_1\,T_1}{q_S} :: Wenn die Wärme nicht für alles Eis reicht ($T_1$ in $^\circ\mathrm{C}$).
+B Eistee :: $0{,}5$ kg Tee mit $60\,^\circ\mathrm{C}$ und $0{,}1$ kg Eis mit $0\,^\circ\mathrm{C}$. Wie kalt wird er? ($c=4{,}18\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$, $q_S=334\ \frac{\mathrm{kJ}}{\mathrm{kg}}$) :: $T_m\approx 36{,}7\,^\circ\mathrm{C}$
+B> Prüfen: Der Tee könnte bis $0\,^\circ\mathrm{C}$ genug abgeben. :: 4{,}18\cdot 0{,}5\cdot 60=125{,}4\ \mathrm{kJ}>0{,}1\cdot 334=33{,}4\ \mathrm{kJ}
+B> Was nach dem Schmelzen übrig bleibt, erwärmt alles Wasser von $0\,^\circ\mathrm{C}$ aus. :: 125{,}4-33{,}4=92\ \mathrm{kJ}
+B> Durch die Wärmekapazität der ganzen Mischung teilen. :: T_m=\frac{92}{4{,}18\cdot 0{,}6}\approx 36{,}7\ ^\circ\mathrm{C}
+S Reicht die Wärme?
+N Der Trick aus dem Beispiel: Rechne, wie viel Wärme frei wird, wenn alles auf $0\,^\circ\mathrm{C}$ kommt. Ziehe das Schmelzen ab. Der **Rest** wärmt alles zusammen auf.
+Q $1$ kg Wasser mit $20\,^\circ\mathrm{C}$ ($c=4{,}18\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$) trifft auf $1$ kg Eis mit $0\,^\circ\mathrm{C}$ ($q_S=334\ \frac{\mathrm{kJ}}{\mathrm{kg}}$). Was ist der Endzustand?
++ Wasser und Resteis bei $0\,^\circ\mathrm{C}$
+- nur Wasser bei $10\,^\circ\mathrm{C}$
+- nur Eis bei $0\,^\circ\mathrm{C}$
+! Das Wasser kann nur $83{,}6$ kJ abgeben, zum Schmelzen bräuchte es $334$ kJ.
+P# Warmes Wasser gibt $83{,}6$ kJ an Eis von $0\,^\circ\mathrm{C}$ ab. Wie viele Kilogramm Eis schmelzen ($q_S=334\ \frac{\mathrm{kJ}}{\mathrm{kg}}$)? Runde auf zwei Nachkommastellen. :: 83.6/334 ! $\frac{83{,}6}{334}\approx 0{,}25$.
+P# $1$ kg Wasser mit $80\,^\circ\mathrm{C}$ und $0{,}5$ kg Eis mit $0\,^\circ\mathrm{C}$ ($c=4{,}18\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$, $q_S=334\ \frac{\mathrm{kJ}}{\mathrm{kg}}$). Wie viele $^\circ\mathrm{C}$ hat die Mischung? Runde auf eine Nachkommastelle. :: (4.18*80-0.5*334)/(4.18*1.5) ! $\frac{334{,}4-167}{6{,}27}\approx 26{,}7$.
+S Mit Dampf heizen
+N An der Kaffeemaschine wird Milch mit Dampf heiss. $10$ g Dampf geben beim Kondensieren $0{,}01\cdot 2257\approx 22{,}6$ kJ ab. Das erwärmt $0{,}2$ kg Milch (gerechnet wie Wasser) um rund **$27$ K**.
+Q Dampf mit $100\,^\circ\mathrm{C}$ strömt in kaltes Wasser. Welche Wärme gibt er ab, bis $T_m$ erreicht ist?
++ $m\cdot q_V+c\cdot m\cdot(100-T_m)$
+- $m\cdot q_V-c\cdot m\cdot(100-T_m)$
+- nur $c\cdot m\cdot(100-T_m)$
+! Zuerst kondensiert er, dann kühlt das entstandene Wasser ab.
+P# $0{,}02$ kg Dampf mit $100\,^\circ\mathrm{C}$ kondensieren und kühlen auf $40\,^\circ\mathrm{C}$ ab. Wie viele kJ geben sie ab ($q_V=2257\ \frac{\mathrm{kJ}}{\mathrm{kg}}$, $c=4{,}18\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$)? Runde auf eine Nachkommastelle. :: 0.02*2257+4.18*0.02*60 ! $45{,}14+5{,}016\approx 50{,}2$.
+P Man legt Eis in warmes Wasser. Das Eis hat $-10\,^\circ\mathrm{C}$ statt $0\,^\circ\mathrm{C}$. Was ändert sich an der Wärmebilanz?
++ Es kommt das Erwärmen des Eises bis $0\,^\circ\mathrm{C}$ dazu
+- Das Schmelzen fällt weg, das Eis wird nur noch erwärmt
+- Nichts, denn die Anfangstemperatur des Eises spielt keine Rolle
+! Dafür nimmst du $c$ von Eis, nicht von Wasser.
+W Gleich viel Eis von $0\,^\circ\mathrm{C}$ kühlt stärker als Wasser von $0\,^\circ\mathrm{C}$. :: Das Eis nimmt zusätzlich die Schmelzwärme auf.
+W Bleibt Eis übrig, ist die Endtemperatur $0\,^\circ\mathrm{C}$. :: Eis und Wasser sind nur dort im Gleichgewicht (bei Normaldruck).
+F Die Mischung aus Wasser und schmelzendem Eis kann bei $10\,^\circ\mathrm{C}$ im Gleichgewicht sein. :: Dann würde das Eis weiter schmelzen.
+F Dampf gibt beim Kondensieren keine Wärme ab, weil seine Temperatur gleich bleibt. :: Er gibt $m\cdot q_V$ ab.
+C Schmilzt nicht alles Eis, ist die Endtemperatur ___ Grad Celsius. :: 0 | null :: Die Schmelztemperatur von Eis.
+O Bringe die Schritte in Ordnung: Eis von $0\,^\circ\mathrm{C}$ in warmem Wasser :: Wärme berechnen, die das Wasser bis $0\,^\circ\mathrm{C}$ abgeben kann :: mit der Schmelzwärme vergleichen :: den Rest der Wärme bestimmen :: durch $c$ mal gesamte Masse teilen
+Z Was prüfst du bei Eis in warmem Wasser zuerst?
++ ob die Wärme zum Schmelzen reicht
+- ob das Eis schwerer ist als das Wasser
+- ob das Wasser heisser ist als $50\,^\circ\mathrm{C}$
+! Davon hängt ab, welche Rechnung gilt.
+X $0{,}2$ kg Eis von $0\,^\circ\mathrm{C}$ kommen in viel warmes Wasser. Wie viel Wärme braucht allein das Schmelzen ($q_S=334\ \frac{\mathrm{kJ}}{\mathrm{kg}}$)?
++ $66{,}8$ kJ
+- $1670$ kJ
+- $334$ kJ
+! $0{,}2\cdot 334=66{,}8$.
+X $1$ kg Wasser kann bis $0\,^\circ\mathrm{C}$ noch $100$ kJ abgeben. Im Wasser liegen $0{,}2$ kg Eis von $0\,^\circ\mathrm{C}$ ($66{,}8$ kJ zum Schmelzen). Was geschieht?
++ Alles schmilzt, die Mischung ist wärmer als $0\,^\circ\mathrm{C}$
+- Alles schmilzt, die Mischung hat danach genau $0\,^\circ\mathrm{C}$
+- Nur ein Teil schmilzt, der Rest des Eises bleibt übrig
+! Es bleiben $33{,}2$ kJ zum Erwärmen.
+X Warum gilt die Mischformel $T_m=\frac{c_1m_1T_1+c_2m_2T_2}{c_1m_1+c_2m_2}$ nicht für schmelzendes Eis in Wasser?
++ Sie enthält die Schmelzwärme nicht
+- Sie gilt nur für Stoffe mit gleicher Masse
+- Sie gilt nur für heisses Wasser
+! Das Schmelzen nimmt Wärme auf, ohne die Temperatur zu ändern.
+X In $1$ kg Wasser von $0\,^\circ\mathrm{C}$ legt man $0{,}1$ kg Eis von $0\,^\circ\mathrm{C}$. Alles ist isoliert. Was geschieht?
++ Nichts, es herrscht schon Gleichgewicht
+- Das Eis schmilzt langsam, bis nichts bleibt
+- Das Wasser gefriert langsam, bis alles fest ist
+! Ohne Temperaturunterschied fliesst keine Wärme.
+TPL 2:t5 2:t6
+TPL {"id": "t7", "title": "Eis unter 0 °C in Wasser", "skill": "Bilanz mit drei Etappen", "difficulty": 3, "text": "${mE}$ g Eis von $-{tE}$ °C werden in ${mW}$ g Wasser von ${tW}$ °C gegeben. Berechne die Mischungstemperatur in °C. ($c_E = 2.1$ J/(g K), $q_S = 334$ J/g, $c_W = 4.18$ J/(g K))", "params": [{"name": "mE", "min": 20, "max": 300, "step": 10, "exclude": []}, {"name": "tE", "min": 5, "max": 30, "step": 5, "exclude": []}, {"name": "mW", "min": 300, "max": 1500, "step": 100, "exclude": []}, {"name": "tW", "min": 30, "max": 90, "step": 5, "exclude": []}], "derived": [{"name": "Q1", "expr": "mE*2.1*tE"}, {"name": "Q2", "expr": "mE*334"}, {"name": "Qab", "expr": "mW*4.18*tW"}, {"name": "tm", "expr": "(Qab-Q1-Q2)/((mE+mW)*4.18)"}], "constraints": ["tm >= 1"], "answers": [{"label": "\\vartheta_M", "kind": "number", "exprs": ["tm"], "vars": [], "display": "{=round(tm, 2)}"}], "hint": "Etappen: Eis auf 0 °C erwärmen, schmelzen, Schmelzwasser erwärmen.", "steps": ["Etappe 1: $Q_1 = {mE} \\cdot 2.1 \\cdot {tE} = {=round(Q1, 2)}$ J.", "Etappe 2: $Q_2 = {mE} \\cdot 334 = {Q2}$ J.", "Wasser bis 0 °C: ${=round(Qab, 2)}$ J, das reicht, also schmilzt alles.", "$\\vartheta_M = ({=round(Qab, 2)} - {=round(Q1, 2)} - {Q2}) / ({=mE+mW} \\cdot 4.18) \\approx {=round(tm, 2)}$ °C."]}
+TPL 2:t8
+TPL {"id": "h3", "title": "Milch schäumen mit Dampf", "skill": "Kondensationswärme mit trockenem und nassem Dampf", "difficulty": 3, "text": "Eine Kaffeemaschine erwärmt ${mm}\\,\\mathrm{g}$ Milch ($c_M = 3{,}9\\,\\mathrm{J/(g\\,K)}$) von ${ta}\\,°\\mathrm{C}$ auf ${tb}\\,°\\mathrm{C}$. Dazu leitet sie Wasserdampf von $100\\,°\\mathrm{C}$ ein, der ganz kondensiert. ($q_V = 2257\\,\\mathrm{J/g}$, $c_W = 4{,}18\\,\\mathrm{J/(g\\,K)}$, keine Verluste) a) Wie viele Gramm trockener Dampf sind nötig? b) In Wirklichkeit ist der Dampf nass: ${pn}\\,\\%$ seiner Masse sind schon Wassertröpfchen von $100\\,°\\mathrm{C}$. Wie viele Gramm nasser Dampf sind nötig? c) Wie viele Gramm Wasser von $100\\,°\\mathrm{C}$ bräuchte es, wenn man statt Dampf nur heisses Wasser nähme? Runde auf 2 Dezimalen.", "params": [{"name": "mm", "min": 120, "max": 300, "step": 10}, {"name": "ta", "min": 4, "max": 9, "step": 1}, {"name": "tb", "min": 58, "max": 68, "step": 1}, {"name": "pn", "min": 5, "max": 25, "step": 1}], "derived": [{"name": "qm", "expr": "mm*3.9*(tb-ta)"}, {"name": "wa", "expr": "4.18*(100-tb)"}, {"name": "ed", "expr": "2257+wa"}, {"name": "en", "expr": "2257*(1-pn/100)+wa"}], "constraints": [], "answers": [{"label": "a) m (trocken) in g", "kind": "number", "exprs": ["qm/ed"], "vars": [], "display": ""}, {"label": "b) m (nass) in g", "kind": "number", "exprs": ["qm/en"], "vars": [], "display": ""}, {"label": "c) m (Wasser) in g", "kind": "number", "exprs": ["qm/wa"], "vars": [], "display": ""}], "hint": "Berechne die Wärme für die Milch. Überlege dann, wie viel Wärme ein Gramm Dampf abgibt, bis es Wasser von der Endtemperatur ist.", "steps": ["Die Milch nimmt auf: $Q_{zu} = {mm}\\cdot 3{,}9\\cdot({tb} - {ta}) = {=round(qm,2)}\\,\\mathrm{J}$.", "Ein Gramm Dampf gibt beim Kondensieren $2257\\,\\mathrm{J}$ ab. Danach kühlt das Wasser auf ${tb}\\,°\\mathrm{C}$ ab: $4{,}18\\cdot {=100-tb} = {=round(wa,2)}\\,\\mathrm{J}$.", "a) $m = \\frac{ {=round(qm,2)}}{2257 + {=round(wa,2)}} \\approx {=round(qm/ed,2)}\\,\\mathrm{g}$.", "Bei nassem Dampf kondensieren nur ${=100-pn}\\,\\%$. Das gibt pro Gramm ${=round(1-pn/100,2)}\\cdot 2257 = {=round(2257*(1-pn/100),2)}\\,\\mathrm{J}$. Danach kühlt aber das ganze Gramm ab.", "b) $m = \\frac{ {=round(qm,2)}}{ {=round(2257*(1-pn/100),2)} + {=round(wa,2)}} \\approx {=round(qm/en,2)}\\,\\mathrm{g}$.", "c) Heisses Wasser gibt pro Gramm nur ${=round(wa,2)}\\,\\mathrm{J}$ ab: $m = \\frac{ {=round(qm,2)}}{ {=round(wa,2)}} \\approx {=round(qm/wa,2)}\\,\\mathrm{g}$. Die Milch wäre stark verdünnt."]}

@@ -1,0 +1,222 @@
+# Temperatur und Thermometer | 🌡️
+SUM Was die Temperatur über die Teilchen sagt, wie Celsius- und Kelvinskala festgelegt sind und wie man Temperatur misst.
+SRC Grund-Wissen – Temperatur und Wärme | https://www.grund-wissen.de/physik/waermelehre/temperatur-und-waerme.html
+SRC Grund-Wissen – Ausdehnung bei Erwärmung | https://www.grund-wissen.de/physik/waermelehre/ausdehnung-bei-erwaermung.html
+SRC Grund-Wissen – Experimente zur Wärmelehre | https://www.grund-wissen.de/physik/waermelehre/experimente.html
+LIC CC BY-NC-SA 3.0
+
+== Was die Temperatur misst
+FROM 1 3
+HOOK Der Löffel in der Schublade liegt still. Seine Teilchen tun das nie.
+GOAL Du erklärst, was Temperatur im Innern eines Körpers bedeutet.
+T Jeder Körper besteht aus Teilchen, also aus Atomen oder Molekülen. Sie sind ständig in Bewegung: In einem festen Körper zittern sie um ihren Platz, in einem Gas fliegen sie umher.
+T Die **Temperatur** ist ein Mass für die **mittlere Bewegungsenergie** dieser Teilchen. Je höher die Temperatur, desto heftiger bewegen sie sich im Durchschnitt.
+T Nach unten gibt es eine Grenze. Beim **absoluten Nullpunkt** ist die Bewegung so klein wie überhaupt möglich. Kälter geht es nicht. Nach oben gibt es keine solche Grenze.
+K Temperatur misst die mittlere Bewegungsenergie der Teilchen.
+K Es gibt eine tiefste Temperatur: den absoluten Nullpunkt.
+K Die Temperatur hängt nicht davon ab, wie viele Teilchen es sind.
+E Durchschnitt :: Auch in kaltem Wasser sind einzelne Teilchen sehr schnell. Entscheidend ist der Mittelwert über alle.
+D Temperatur :: Grösse, die den Wärmezustand eines Körpers beschreibt; Mass für die mittlere Bewegungsenergie der Teilchen
+D Teilchen :: Atome oder Moleküle, aus denen ein Körper besteht
+D absoluter Nullpunkt :: tiefste mögliche Temperatur, $-273{,}15\,^\circ\mathrm{C}$
+S Teilchen in Bewegung
+N Die Teilchen eines Körpers sind nicht alle gleich schnell. Die Temperatur beschreibt den **Durchschnitt**.
+N Schüttest du aus einer vollen Kanne eine Tasse Tee, haben beide gleich viel Grad. Weniger Teilchen ändern nichts am Durchschnitt.
+Q Was geschieht im Innern, wenn die Temperatur eines Körpers steigt?
++ Seine Teilchen bewegen sich im Mittel heftiger
+- Seine Teilchen werden grösser und schwerer
+- Alle seine Teilchen werden genau gleich schnell
+! Die mittlere Bewegungsenergie nimmt zu. Die Teilchen selbst bleiben gleich.
+P Du giesst $2$ dl von $1$ l Wasser mit $20\,^\circ\mathrm{C}$ in ein Glas. Welche Temperatur hat das Wasser im Glas?
++ $20\,^\circ\mathrm{C}$
+- $4\,^\circ\mathrm{C}$
+- $10\,^\circ\mathrm{C}$
+! Der Durchschnitt über die Teilchen bleibt beim Umgiessen gleich.
+S Der Hand nicht trauen
+N Ein Versuch: eine Hand in warmes Wasser, die andere in kaltes. Danach beide in lauwarmes. Die eine Hand meldet «kalt», die andere «warm», obwohl es **dasselbe Wasser** ist.
+N Auch Metall fühlt sich bei Zimmertemperatur kälter an als Holz. Es führt die Wärme deiner Hand schneller ab. Die Temperatur der beiden ist gleich.
+Q Warum taugt die Hand nicht als Messgerät für die Temperatur?
++ Sie vergleicht nur mit dem, was sie vorher gespürt hat
+- Sie ist immer wärmer als alles andere
+- Sie spürt nur Temperaturen unter null Grad
+! Dasselbe lauwarme Wasser wirkt auf die beiden Hände verschieden.
+P Ein Metallstuhl und ein Holzstuhl stehen seit gestern im selben Zimmer. Was zeigt ein Thermometer?
++ beim Metall und beim Holz gleich viel
+- beim Metall weniger
+- beim Holz weniger
+! Nach langer Zeit haben beide Zimmertemperatur. Nur das Gefühl täuscht.
+W Die Temperatur ist ein Mass für die mittlere Bewegungsenergie der Teilchen. :: So ist sie im Teilchenbild beschrieben.
+W Es gibt eine tiefste mögliche Temperatur. :: Sie heisst absoluter Nullpunkt.
+F In einem festen Körper stehen die Teilchen still. :: Sie zittern um ihren Platz.
+F Ein grosser Körper hat immer eine höhere Temperatur als ein kleiner. :: Es zählt der Durchschnitt pro Teilchen, nicht die Anzahl.
+C Die tiefste mögliche Temperatur heisst absoluter ___. :: Nullpunkt :: Darunter gibt es nichts.
+Z Was beschreibt die Temperatur?
++ die mittlere Bewegungsenergie der Teilchen
+- die Anzahl der Teilchen im Körper
+- die Masse der schnellsten Teilchen
+! Einzelne Teilchen können viel schneller oder langsamer sein.
+X Zwei Töpfe Wasser haben gleich viel Grad, einer ist doppelt so voll. Was gilt für die Teilchen?
++ Ihre mittlere Bewegungsenergie ist gleich
+- Im vollen Topf ist sie doppelt so gross
+- Im vollen Topf ist sie halb so gross
+! Gleiche Temperatur heisst gleicher Durchschnitt pro Teilchen.
+X Warum gibt es keine Temperatur von $-300\,^\circ\mathrm{C}$?
++ Sie läge unter dem absoluten Nullpunkt
+- Kein Thermometer hat eine so lange Skala
+- Alle Stoffe wären dann schon flüssig
+! Die tiefste mögliche Temperatur ist $-273{,}15\,^\circ\mathrm{C}$.
+X Ein Gas wird abgekühlt. Was geschieht mit seinen Teilchen?
++ Sie fliegen im Mittel langsamer
+- Sie werden im Mittel leichter
+- Ihre Anzahl nimmt ab
+! Tiefere Temperatur heisst kleinere mittlere Bewegungsenergie.
+X Eine Fliese fühlt sich kälter an als der Teppich daneben. Was ist richtig?
++ Die Fliese leitet die Wärme der Füsse schneller weg
+- Die Fliese hat eine tiefere Temperatur als der Teppich
+- Der Teppich erzeugt selbst Wärme
+! Im selben Raum gleichen sich die Temperaturen an.
+FIG 2.0 1
+
+== Celsius und Kelvin
+FROM 1
+HOOK $20\,^\circ\mathrm{C}$ sind nicht doppelt so warm wie $10\,^\circ\mathrm{C}$. Die Kelvinskala zeigt, warum.
+GOAL Du erklärst, wie Celsius- und Kelvinskala festgelegt sind, und rechnest um.
+T Eine Skala braucht feste Punkte. Die **Celsiusskala** hat zwei **Fixpunkte**: Bei normalem Luftdruck schmilzt Eis bei $0\,^\circ\mathrm{C}$ und siedet Wasser bei $100\,^\circ\mathrm{C}$. Der Abstand ist in $100$ gleiche Teile geteilt.
+T Die **Kelvinskala** beginnt beim absoluten Nullpunkt: $0\,\mathrm{K}=-273{,}15\,^\circ\mathrm{C}$. Ihre Schritte sind gleich gross wie bei Celsius. Man sagt «Kelvin», nicht «Grad Kelvin».
+T Das Formelzeichen für Temperaturen in Kelvin ist $T$, für Temperaturen in Grad Celsius $\vartheta$ (sprich: Theta). Es gilt $T=\vartheta+273{,}15$. Oft genügt $273$.
+T Weil die Schritte gleich gross sind, ist ein **Unterschied** in $^\circ\mathrm{C}$ und in $\mathrm{K}$ dieselbe Zahl.
+K $T=\vartheta+273{,}15$
+K Für Temperaturunterschiede gilt: $1\,^\circ\mathrm{C}$ Unterschied ist $1\,\mathrm{K}$ Unterschied.
+K Verhältnisse wie «doppelt so warm» haben nur in Kelvin einen Sinn.
+E Zimmertemperatur :: $20\,^\circ\mathrm{C}$ sind $293{,}15\,\mathrm{K}$.
+D Fixpunkt :: fest vereinbarter Punkt, an dem eine Temperaturskala festgemacht wird
+D Celsiusskala :: Skala mit $0\,^\circ\mathrm{C}$ beim Schmelzen von Eis und $100\,^\circ\mathrm{C}$ beim Sieden von Wasser
+D Kelvinskala :: Skala, die beim absoluten Nullpunkt mit $0\,\mathrm{K}$ beginnt
+D absolute Temperatur :: Temperatur in Kelvin, Zeichen $T$
+M Umrechnung :: T=\vartheta+273{,}15 :: $T$ in Kelvin, $\vartheta$ in Grad Celsius.
+M Unterschied :: \Delta T=T_2-T_1=\vartheta_2-\vartheta_1 :: $\Delta$ (Delta) heisst: Endwert minus Anfangswert.
+S Umrechnen
+N Von Celsius zu Kelvin zählst du $273{,}15$ dazu, zurück ziehst du es ab. Körpertemperatur: $37+273{,}15=310{,}15\,\mathrm{K}$.
+N Kelvinwerte sind **nie negativ**. Kommt etwas Negatives heraus, hast du in die falsche Richtung gerechnet.
+Q# Wie viel Kelvin sind $-20\,^\circ\mathrm{C}$? Rechne mit $273{,}15$. :: 253.15 ! $-20+273{,}15=253{,}15$.
+P# Stickstoff siedet bei $77{,}15\,\mathrm{K}$. Wie viel Grad Celsius sind das? Rechne mit $273{,}15$. :: -196 ! $77{,}15-273{,}15=-196$.
+P Welche Temperaturangabe kann nicht stimmen?
++ $-5\,\mathrm{K}$
+- $-5\,^\circ\mathrm{C}$
+- $5\,\mathrm{K}$
+! Unter $0\,\mathrm{K}$ gibt es keine Temperatur.
+S Unterschiede und Verhältnisse
+N Von $15\,^\circ\mathrm{C}$ auf $40\,^\circ\mathrm{C}$ sind es $25\,\mathrm{K}$. Bei Unterschieden kommt **kein** $273{,}15$ dazu, denn es würde sich wegkürzen.
+N «Doppelt so warm» heisst: doppelte absolute Temperatur. $10\,^\circ\mathrm{C}$ sind $283{,}15\,\mathrm{K}$. Das Doppelte ist $566{,}3\,\mathrm{K}$, also rund $293\,^\circ\mathrm{C}$.
+Q# Wasser wird von $18\,^\circ\mathrm{C}$ auf $75\,^\circ\mathrm{C}$ erwärmt. Wie gross ist $\Delta T$ in Kelvin? :: 57 ! $75-18=57$. Der Unterschied ist in beiden Skalen gleich.
+P Die absolute Temperatur eines Gases mit $27\,^\circ\mathrm{C}$ (rund $300\,\mathrm{K}$) wird verdoppelt. Wie warm ist es dann?
++ rund $327\,^\circ\mathrm{C}$
+- rund $54\,^\circ\mathrm{C}$
+- rund $600\,^\circ\mathrm{C}$
+! Das Doppelte von $300\,\mathrm{K}$ ist $600\,\mathrm{K}$, und $600-273=327$.
+W $0\,^\circ\mathrm{C}$ sind $273{,}15\,\mathrm{K}$. :: Man zählt $273{,}15$ dazu.
+W Ein Anstieg um $8\,^\circ\mathrm{C}$ ist ein Anstieg um $8\,\mathrm{K}$. :: Die Schritte sind gleich gross.
+F Ein Unterschied von $10\,^\circ\mathrm{C}$ sind $283{,}15\,\mathrm{K}$ Unterschied. :: Bei Unterschieden bleibt die Zahl gleich: $10\,\mathrm{K}$.
+F Die Kelvinskala hat ihren Nullpunkt beim Schmelzen von Eis. :: Dort liegt der Nullpunkt der Celsiusskala.
+C Der Nullpunkt der Celsiusskala ist die Schmelztemperatur von ___. :: Eis :: Gefrorenes Wasser.
+O Bringe die Temperaturen in Ordnung, die tiefste zuerst :: $0\,\mathrm{K}$ :: $-100\,^\circ\mathrm{C}$ :: $200\,\mathrm{K}$ :: $0\,^\circ\mathrm{C}$ :: $300\,\mathrm{K}$
+Z Wo liegt der Nullpunkt der Kelvinskala?
++ bei der tiefsten möglichen Temperatur
+- bei der Schmelztemperatur von Eis
+- bei der Siedetemperatur von Wasser
+! Darum sind Kelvinwerte nie negativ.
+X Wie viel Kelvin sind $50\,^\circ\mathrm{C}$?
++ $323{,}15\,\mathrm{K}$
+- $223{,}15\,\mathrm{K}$
+- $50\,\mathrm{K}$
+! $50+273{,}15=323{,}15$.
+X Ein Körper kühlt von $80\,^\circ\mathrm{C}$ auf $30\,^\circ\mathrm{C}$ ab. Um wie viel Kelvin?
++ um $50\,\mathrm{K}$
+- um $323\,\mathrm{K}$
+- um $223\,\mathrm{K}$
+! Temperaturunterschiede sind in beiden Skalen gleich gross.
+X Welche Fixpunkte hat die Celsiusskala?
++ Schmelzen von Eis und Sieden von Wasser
+- absoluter Nullpunkt und Schmelzen von Eis
+- Körpertemperatur und Sieden von Wasser
+! Beide gelten bei normalem Luftdruck.
+X Warum ist es bei $20\,^\circ\mathrm{C}$ nicht doppelt so warm wie bei $10\,^\circ\mathrm{C}$?
++ Der Nullpunkt der Celsiusskala ist willkürlich gewählt
+- Die Schritte der Celsiusskala sind verschieden gross
+- Die Celsiusskala gilt nur für Wasser
+! Erst ab dem absoluten Nullpunkt gezählt haben Verhältnisse einen Sinn.
+FIG 1.0 1 :: $30\,^\circ\mathrm{C}$ und $60\,^\circ\mathrm{C}$, vom absoluten Nullpunkt aus gezeichnet: Die Säulen sind fast gleich hoch.
+FIG 1.3 0
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:h3
+
+== Temperatur messen
+FROM 1 2
+HOOK Fast jedes Thermometer misst in Wahrheit etwas anderes: eine Länge, einen Winkel oder einen Strom.
+GOAL Du beschreibst, wie verschiedene Thermometer funktionieren.
+T Temperatur kannst du nicht direkt ablesen. Du brauchst eine Eigenschaft, die sich **mit der Temperatur ändert**. Am häufigsten nutzt man, dass sich Stoffe beim Erwärmen ausdehnen.
+T Im **Flüssigkeitsthermometer** dehnt sich die Flüssigkeit aus und steigt in einem dünnen Röhrchen, der Kapillare. Im **Bimetallthermometer** biegt sich ein Streifen aus zwei Metallen und bewegt einen Zeiger.
+T Andere Geräte nutzen elektronische Sensoren oder die **Wärmestrahlung** des Körpers. Mit Strahlung misst du, ohne den Körper zu berühren.
+T Ein Thermometer, das den Körper berührt, zeigt zuerst nur seine eigene Temperatur. Warte, bis beide gleich warm sind. Dann ist das **thermische Gleichgewicht** erreicht.
+K Ein Thermometer nutzt eine Eigenschaft, die von der Temperatur abhängt.
+K Vor dem Ablesen warten, bis Thermometer und Körper gleich warm sind.
+E Wenig Flüssigkeit :: Ein Thermometer enthält nur wenig Flüssigkeit. So ist es rasch gleich warm wie der Körper.
+D Kapillare :: sehr dünnes Röhrchen, in dem die Flüssigkeit des Thermometers steigt
+D Bimetall :: Streifen aus zwei verschiedenen, fest verbundenen Metallen
+D thermisches Gleichgewicht :: Zustand, in dem zwei Körper die gleiche Temperatur haben und keine Wärme mehr fliesst
+D kalibrieren :: ein Messgerät an bekannten Werten ausrichten, hier an Fixpunkten
+S Flüssigkeit und Bimetall
+N Im Flüssigkeitsthermometer sitzt fast alle Flüssigkeit unten in einer Kugel. Dehnt sie sich nur wenig aus, steigt sie im **engen Röhrchen** schon sichtbar.
+N Im **Bimetall** dehnt sich das eine Metall stärker aus als das andere. Weil beide fest verbunden sind, krümmt sich der Streifen. Die Seite mit der stärkeren Ausdehnung liegt beim Erwärmen aussen.
+Q Warum ist das Röhrchen in einem Flüssigkeitsthermometer so eng?
++ Damit eine kleine Ausdehnung einen grossen Anstieg gibt
+- Damit sich die Flüssigkeit weniger stark ausdehnt
+- Damit das Thermometer seine eigene Temperatur behält
+! Dasselbe zusätzliche Volumen gibt in einem engen Rohr eine höhere Säule.
+P Ein gerader Streifen aus Messing und Stahl wird erwärmt. Messing dehnt sich stärker aus. Was geschieht?
++ Er krümmt sich, das Messing liegt aussen
+- Er krümmt sich, der Stahl liegt aussen
+- Er wird länger und bleibt gerade
+! Aussen ist der Weg länger. Dort liegt das Metall, das länger geworden ist.
+G Ein Thermometer, das die Wärmestrahlung nutzt, misst ohne ___. :: Berührung | Beruehrung | Kontakt | Berühren :: Du musst dem heissen Körper nicht nahe kommen. ! Darum eignet es sich für sehr heisse oder bewegte Körper.
+S Eine Skala anbringen und richtig messen
+N Ein neues Thermometer wird **kalibriert**: Du stellst es in Eiswasser und machst den Strich für $0\,^\circ\mathrm{C}$, dann in siedendes Wasser für $100\,^\circ\mathrm{C}$. Dazwischen teilst du gleichmässig ein.
+N Stehen die Marken $20$ cm auseinander, entsprechen $0{,}2$ cm einem Grad.
+Q# Bei einem Thermometer liegen die Marken $0\,^\circ\mathrm{C}$ und $100\,^\circ\mathrm{C}$ $25$ cm auseinander. Um wie viele Zentimeter steigt die Säule bei $30\,\mathrm{K}$ Erwärmung? :: 7.5 ! Pro Kelvin $0{,}25$ cm, also $30\cdot 0{,}25=7{,}5$.
+P# Bei einem Thermometer liegen die Marken $0\,^\circ\mathrm{C}$ und $100\,^\circ\mathrm{C}$ $25$ cm auseinander. Die Säule steht $11$ cm über der Nullmarke. Welche Temperatur in $^\circ\mathrm{C}$ zeigt sie? :: 44 ! $11:0{,}25=44$.
+P Du steckst ein Thermometer ins Badewasser und liest sofort ab. Was ist das Problem?
++ Es hat noch nicht die Temperatur des Wassers
+- Es hat das Wasser schon stark abgekühlt
+- Es misst nur die Luft über dem Wasser
+! Erst im thermischen Gleichgewicht stimmt die Anzeige.
+W Ein Flüssigkeitsthermometer nutzt die Ausdehnung beim Erwärmen. :: Die Flüssigkeit braucht mehr Platz und steigt.
+W Ein Bimetallstreifen besteht aus zwei Metallen, die sich verschieden stark ausdehnen. :: Nur darum krümmt er sich.
+F Ein Thermometer zeigt sofort nach dem Eintauchen den richtigen Wert. :: Es muss zuerst gleich warm werden wie der Körper.
+F Temperatur lässt sich nur durch Berühren messen. :: Mit der Wärmestrahlung geht es auch aus der Ferne.
+C Ein Streifen aus zwei fest verbundenen Metallen heisst ___. :: Bimetall :: «Bi» heisst zwei.
+O Bringe die Schritte in Ordnung: ein Thermometer kalibrieren und brauchen :: in Eiswasser stellen und $0\,^\circ\mathrm{C}$ markieren :: in siedendes Wasser stellen und $100\,^\circ\mathrm{C}$ markieren :: den Abstand gleichmässig einteilen :: in den Körper stecken und warten :: ablesen
+Z Was haben Flüssigkeits- und Bimetallthermometer gemeinsam?
++ Sie nutzen die Ausdehnung beim Erwärmen
+- Sie nutzen die Strahlung des Körpers
+- Sie nutzen einen elektrischen Strom
+! Die Flüssigkeit steigt, das Bimetall krümmt sich.
+X Womit misst man am besten die Temperatur von flüssigem Stahl aus sicherem Abstand?
++ mit einem Strahlungsthermometer
+- mit einem Flüssigkeitsthermometer
+- mit einem Bimetallthermometer
+! Nur die Wärmestrahlung erreicht dich ohne Berührung.
+X Warum enthält ein Thermometer nur wenig Flüssigkeit?
++ Damit es schnell so warm wird wie der Körper
+- Damit die Skala bis zu $0\,\mathrm{K}$ reicht
+- Damit sich die Flüssigkeit nicht ausdehnt
+! Viel Flüssigkeit müsste zuerst lange erwärmt oder abgekühlt werden.
+X Was bedeutet thermisches Gleichgewicht?
++ Beide Körper haben die gleiche Temperatur
+- Beide Körper haben die gleiche Masse
+- Beide Körper enthalten gleich viel Energie
+! Dann fliesst zwischen ihnen keine Wärme mehr.
+X Ein Bimetallstreifen ist bei $20\,^\circ\mathrm{C}$ gerade. Was geschieht beim Abkühlen?
++ Er krümmt sich auf die andere Seite als beim Erwärmen
+- Er krümmt sich auf dieselbe Seite wie beim Erwärmen
+- Er bleibt gerade und wird nur kürzer
+! Das Metall, das sich stärker ausdehnt, zieht sich auch stärker zusammen.
+FIG 2.1 0 :: Zwei lose Streifen, gleich stark erwärmt (übertrieben). Sind sie fest verbunden, muss sich der Streifen krümmen.

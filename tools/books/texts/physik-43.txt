@@ -1,0 +1,149 @@
+# Wellen beschreiben | 🌊
+SUM Amplitude, Frequenz, Wellenlänge und Geschwindigkeit: was sie bedeuten und warum $v=\lambda\cdot f$ gilt.
+SRC Grund-Wissen – Mechanische Wellen | https://www.grund-wissen.de/physik/mechanik/schwingungen-und-wellen/wellen.html
+SRC Grund-Wissen – Eigenschaften von Schall | https://www.grund-wissen.de/physik/akustik/eigenschaften-von-schall.html
+LIC CC BY-NC-SA 3.0
+
+== Die Grössen einer Welle
+FROM 1 2
+HOOK Eine Welle rollt auf dich zu, aber das Wasser kommt nicht mit. Was wandert dann?
+GOAL Du erklärst Amplitude, Schwingungsdauer, Frequenz und Wellenlänge.
+T Eine **Schwingung** ist eine Bewegung, die sich regelmässig wiederholt, wie bei einer Schaukel. Stösst ein schwingendes Teilchen seinen Nachbarn an und dieser den nächsten, entsteht eine **Welle**. Sie transportiert **Energie, aber keinen Stoff**: Eine Boje auf dem See geht auf und ab, sie wandert nicht mit.
+T Schau auf **einen Ort**: Die **Amplitude** $A$ ist der grösste Ausschlag aus der Ruhelage. Die **Schwingungsdauer** $T$ ist die Zeit für eine ganze Schwingung. Die **Frequenz** $f$ zählt die Schwingungen pro Sekunde, Einheit **Hertz** ($\mathrm{Hz}$). Es gilt $f=\frac{1}{T}$.
+T Halte nun **die Zeit** an, wie auf einem Foto: Die **Wellenlänge** $\lambda$ (Lambda) ist der Abstand von einem Wellenberg zum nächsten.
+K $f=\frac{1}{T}$ und $T=\frac{1}{f}$
+K Im Diagramm über der Zeit liest du $T$ ab, über dem Ort $\lambda$.
+K Wellen transportieren Energie, keinen Stoff.
+E Stimmgabel :: Der Ton a hat $440$ Hz. Die Gabel schwingt $440$-mal pro Sekunde, $T=\frac{1}{440}\approx 0{,}0023$ s.
+D Welle :: Schwingung, die sich im Raum ausbreitet und Energie transportiert
+D Amplitude :: grösster Ausschlag aus der Ruhelage; Zeichen $A$
+D Schwingungsdauer :: Zeit für eine ganze Schwingung; Zeichen $T$, Einheit s; auch Periode
+D Frequenz :: Anzahl Schwingungen pro Sekunde; Zeichen $f$, Einheit Hertz ($1\ \mathrm{Hz}=\frac{1}{\mathrm{s}}$)
+D Wellenlänge :: Abstand zweier benachbarter Wellenberge; Zeichen $\lambda$
+M Frequenz und Schwingungsdauer :: f=\frac{1}{T} :: $T$ in s gibt $f$ in Hz.
+S Zeitbild oder Ortsbild?
+N Beide Bilder sehen gleich aus, eine Schlangenlinie. Entscheidend ist die **waagrechte Achse**: Steht dort die Zeit $t$, ist der Abstand der Berge $T$. Steht dort der Ort $x$, ist er $\lambda$.
+N Die Amplitude misst du immer von der **Mittellinie** aus, nicht vom Tal zum Berg.
+Q In einem Diagramm ist waagrecht die Zeit aufgetragen. Was ist der Abstand zweier Wellenberge?
++ die Schwingungsdauer
+- die Wellenlänge
+- die Amplitude
+! Über der Zeit liest man eine Zeit ab.
+P# Bei einer Wasserwelle liegt der höchste Punkt $30$ cm über dem tiefsten. Wie gross ist die Amplitude in cm? :: 15 ! Von der Mittellinie aus gemessen, also die Hälfte.
+P Ein Korken schwimmt auf dem See, und Wellen laufen unter ihm durch. Wie bewegt er sich vor allem?
++ auf und ab
+- mit den Wellen zum Ufer
+- gar nicht
+! Die Welle transportiert Energie, nicht das Wasser.
+S Frequenz und Schwingungsdauer
+N Schwingt etwas $5$-mal pro Sekunde, dauert eine Schwingung $\frac{1}{5}=0{,}2$ s. Zählst du $12$ Schwingungen in $4$ s, ist $f=\frac{12}{4}=3$ Hz. **Kurze Dauer heisst hohe Frequenz.**
+Q# Eine Boje braucht für eine ganze Schwingung $2{,}5$ s. Wie gross ist die Frequenz in Hz? :: 0.4 ! $\frac{1}{2{,}5}=0{,}4$.
+P# Eine Saite schwingt mit $200$ Hz. Wie viele Millisekunden dauert eine Schwingung? :: 5 ! $\frac{1}{200}=0{,}005$ s.
+P# Ein Pendel macht $30$ Schwingungen in $60$ s. Wie gross ist seine Frequenz in Hz? :: 0.5 ! $\frac{30}{60}=0{,}5$.
+W Eine Welle transportiert Energie. :: Eine Meereswelle kann Felsen abtragen.
+W Hohe Frequenz heisst kurze Schwingungsdauer. :: $T=\frac{1}{f}$.
+F Die Amplitude ist der Abstand vom Wellental zum Wellenberg. :: Das ist das Doppelte der Amplitude.
+F Bei einer Wasserwelle fliesst das Wasser mit der Welle zum Ufer. :: Es bewegt sich am Ort, nur die Energie wandert.
+C Die Einheit der Frequenz heisst ___. :: Hertz | Hz :: Zeichen $\mathrm{Hz}$.
+Z Was ist die Wellenlänge?
++ der Abstand zweier benachbarter Wellenberge
+- die Höhe eines Wellenbergs über der Mittellinie
+- die Zeit, die eine ganze Schwingung dauert
+! Sie wird in Metern gemessen.
+X Ein Flügel einer Mücke schlägt $600$-mal pro Sekunde. Wie gross ist die Frequenz?
++ $600$ Hz
+- $0{,}0017$ Hz
+- $10$ Hz
+! Hertz heisst Schwingungen pro Sekunde.
+X Was ändert sich, wenn ein Ton lauter wird, aber gleich hoch bleibt?
++ die Amplitude
+- die Frequenz
+- die Schwingungsdauer
+! Der grösste Ausschlag der Luftteilchen wird grösser.
+X Die Frequenz einer Schwingung verdoppelt sich. Was gilt für die Schwingungsdauer?
++ Sie halbiert sich
+- Sie verdoppelt sich
+- Sie bleibt gleich
+! $T=\frac{1}{f}$.
+X Auf einem Foto einer Seilwelle misst du den Abstand von Berg zu Berg. Was hast du bestimmt?
++ die Wellenlänge
+- die Schwingungsdauer
+- die Frequenz
+! Ein Foto zeigt die Welle über dem Ort.
+FIG 1.1 0 :: Eine Boje über der Zeit: Von einem Berg zum nächsten vergeht eine Schwingungsdauer $T$.
+FIG 1.3 1
+
+== Wie schnell ist eine Welle?
+FROM 1 2
+HOOK Drei Sekunden zwischen Blitz und Donner: Das Gewitter ist einen Kilometer entfernt.
+GOAL Du verknüpfst Geschwindigkeit, Wellenlänge und Frequenz mit $v=\lambda\cdot f$.
+T In einer Schwingungsdauer $T$ rückt jeder Wellenberg um genau **eine Wellenlänge** $\lambda$ vor. Geschwindigkeit ist Weg durch Zeit, also $v=\frac{\lambda}{T}$. Mit $f=\frac{1}{T}$ wird daraus $v=\lambda\cdot f$.
+T Die Geschwindigkeit bestimmt das **Medium**, also der Stoff. Schall läuft in Luft mit rund $340\ \frac{\mathrm{m}}{\mathrm{s}}$, in Wasser mit etwa $1480\ \frac{\mathrm{m}}{\mathrm{s}}$. Licht läuft im Vakuum mit $c=3{,}0\cdot 10^{8}\ \frac{\mathrm{m}}{\mathrm{s}}$.
+T Die Frequenz bestimmt die **Quelle**. Sie bleibt gleich, wenn die Welle in einen anderen Stoff übergeht. Ändert sich dabei die Geschwindigkeit, muss sich die Wellenlänge anpassen.
+K $v=\lambda\cdot f=\frac{\lambda}{T}$
+K Medium legt $v$ fest, Quelle legt $f$ fest.
+K Die Amplitude kommt in der Formel nicht vor.
+E Hoch und tief :: In Luft hat ein Ton mit $34$ Hz eine Wellenlänge von $10$ m, einer mit $3400$ Hz nur $10$ cm.
+D Ausbreitungsgeschwindigkeit :: Geschwindigkeit, mit der sich ein Wellenberg bewegt; Zeichen $v$ oder $c$
+D Medium :: Stoff, in dem sich eine Welle ausbreitet
+D Lichtgeschwindigkeit :: $c=3{,}0\cdot 10^{8}\ \frac{\mathrm{m}}{\mathrm{s}}$ im Vakuum
+M Grundgleichung der Wellen :: v=\lambda\cdot f :: $\lambda$ in m, $f$ in Hz, $v$ in $\frac{\mathrm{m}}{\mathrm{s}}$.
+M Mit der Schwingungsdauer :: v=\frac{\lambda}{T} :: Weg durch Zeit für eine Schwingung.
+B Ein Ton geht ins Wasser :: Ein Ton hat in Luft ($v=340\ \frac{\mathrm{m}}{\mathrm{s}}$) die Wellenlänge $0{,}5$ m. Wie gross ist sie in Wasser ($v=1480\ \frac{\mathrm{m}}{\mathrm{s}}$)? :: $\lambda\approx 2{,}18$ m
+B> Frequenz aus den Werten in Luft. :: f=\frac{340}{0{,}5}=680\ \mathrm{Hz}
+B> Im Wasser bleibt die Frequenz gleich. :: \lambda=\frac{v}{f}=\frac{1480}{680}
+B> Ausrechnen. :: \lambda\approx 2{,}18\ \mathrm{m}
+S Mit der Formel rechnen
+N Umgestellt: $\lambda=\frac{v}{f}$ und $f=\frac{v}{\lambda}$. Achte auf die Einheiten: $1\ \mathrm{kHz}=1000\ \mathrm{Hz}$, $1\ \mathrm{MHz}=10^6\ \mathrm{Hz}$.
+Q# Eine Wasserwelle hat $\lambda=6$ m und $f=0{,}5$ Hz. Wie schnell läuft sie in $\frac{\mathrm{m}}{\mathrm{s}}$? :: 3 ! $6\cdot 0{,}5=3$.
+P# Ein Radiosender sendet mit $100$ MHz ($10^8$ Hz). Die Welle läuft mit $3\cdot 10^8\ \frac{\mathrm{m}}{\mathrm{s}}$. Wie viele Meter beträgt die Wellenlänge? :: 3 ! $\frac{3\cdot 10^8}{10^8}=3$.
+P# Ein Ton hat in Luft ($340\ \frac{\mathrm{m}}{\mathrm{s}}$) die Wellenlänge $0{,}8$ m. Wie gross ist seine Frequenz in Hz? :: 425 ! $\frac{340}{0{,}8}=425$.
+S Was sich ändert und was nicht
+N Im selben Medium: **Hohe Frequenz heisst kurze Wellenlänge**, denn $v$ ist fest. Darum kommen hohe und tiefe Töne eines Konzerts gleichzeitig bei dir an.
+Q In derselben Luft wird die Frequenz eines Tons verdoppelt. Was geschieht mit der Wellenlänge?
++ Sie halbiert sich
+- Sie verdoppelt sich
+- Sie bleibt gleich
+! $v$ ist fest, also ist $\lambda=\frac{v}{f}$ halb so gross.
+P Eine Welle geht von einem Stoff in einen anderen über. Was bleibt gleich?
++ die Frequenz
+- die Wellenlänge
+- die Geschwindigkeit
+! Die Frequenz ist durch die Quelle festgelegt.
+P Eine Seilwelle wird mit doppelter Amplitude, aber gleicher Frequenz angeregt. Was geschieht mit ihrer Geschwindigkeit?
++ Sie bleibt gleich
+- Sie verdoppelt sich
+- Sie halbiert sich
+! Die Amplitude kommt in $v=\lambda\cdot f$ nicht vor.
+W Schall ist in Wasser schneller als in Luft. :: Rund $1480$ gegen $340\ \frac{\mathrm{m}}{\mathrm{s}}$.
+W In einer Schwingungsdauer rückt die Welle um eine Wellenlänge vor. :: Darum ist $v=\frac{\lambda}{T}$.
+F Hohe Töne laufen in Luft viel schneller als tiefe. :: Alle Töne sind praktisch gleich schnell.
+F Beim Übergang in ein anderes Medium ändert sich die Frequenz. :: Es ändern sich Geschwindigkeit und Wellenlänge.
+C Der Stoff, in dem sich eine Welle ausbreitet, heisst ___. :: Medium :: Mehrzahl: Medien.
+Z Was legt die Geschwindigkeit einer Schallwelle fest?
++ das Medium
+- die Lautstärke
+- die Frequenz der Quelle
+! In Luft, Wasser und Stahl ist sie verschieden.
+X Eine Welle hat $\lambda=2$ m und $T=4$ s. Wie gross ist $v$?
++ $0{,}5\ \frac{\mathrm{m}}{\mathrm{s}}$
+- $8\ \frac{\mathrm{m}}{\mathrm{s}}$
+- $2\ \frac{\mathrm{m}}{\mathrm{s}}$
+! $v=\frac{\lambda}{T}=\frac{2}{4}$.
+X Welche Umstellung von $v=\lambda\cdot f$ ist richtig?
++ $\lambda=\frac{v}{f}$
+- $\lambda=\frac{f}{v}$
+- $\lambda=v\cdot f$
+! Beide Seiten durch $f$ teilen.
+X Zwischen Blitz und Donner vergehen $6$ s. Wie weit weg ist das Gewitter ($v=340\ \frac{\mathrm{m}}{\mathrm{s}}$)?
++ rund $2$ km
+- rund $6$ km
+- rund $57$ m
+! $340\cdot 6=2040$ m. Das Licht braucht praktisch keine Zeit.
+X Schall tritt von Luft in Wasser über und wird dabei schneller. Was geschieht mit der Wellenlänge?
++ Sie wird grösser
+- Sie wird kleiner
+- Sie bleibt gleich
+! $f$ bleibt, und $\lambda=\frac{v}{f}$ wächst mit $v$.
+FIG 1.4 0
+TPL 1:t1 ~1:t2 ~1:t3 ~1:t4 1:t5 ~1:t6 1:h3

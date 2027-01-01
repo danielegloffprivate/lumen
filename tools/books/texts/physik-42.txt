@@ -1,0 +1,163 @@
+# Kraft auf einen stromdurchflossenen Leiter | 🔊
+SUM Ein Magnetfeld stösst einen Draht mit Strom zur Seite. Daraus werden Motor, Lautsprecher und Messgerät.
+SRC Grund-Wissen – Magnetismus | https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/magnetismus.html
+LIC CC BY-NC-SA 3.0
+
+== Richtung und Grösse der Kraft
+FROM 1
+HOOK Häng ein Stück Draht zwischen die Pole eines Hufeisenmagneten und schalte ein. Es springt zur Seite.
+GOAL Du bestimmst Richtung und Betrag der Kraft auf einen Leiter im Magnetfeld.
+T Ein Draht mit Strom hat selbst ein Magnetfeld. In einem äusseren Magnetfeld wirkt darum eine Kraft auf ihn. Sie steht **senkrecht auf dem Draht und senkrecht auf dem Feld**.
+T Die Richtung findest du mit der **Drei-Finger-Regel der rechten Hand**: Daumen in technische Stromrichtung, Zeigefinger in Feldrichtung (Nord nach Süd), Mittelfinger senkrecht dazu. Er zeigt die Kraft.
+T Liegt der Draht senkrecht zum Feld, gilt $F=I\cdot l\cdot B$. Dabei ist $l$ nur das Drahtstück, das **im Feld** liegt.
+T Liegt er schräg, zählt nur der Anteil quer zum Feld: $F=I\cdot l\cdot B\cdot\sin\alpha$. Liegt er parallel zum Feld, ist die Kraft null.
+K $F=I\cdot l\cdot B\cdot\sin\alpha$
+K Rechte Hand: Daumen Strom, Zeigefinger Feld, Mittelfinger Kraft.
+K Strom **oder** Feld umkehren: Die Kraft kehrt sich um. Beides umkehren: Sie bleibt.
+E Zahlen :: $5$ A, $10$ cm im Feld, $0{,}2$ T: $F=5\cdot 0{,}1\cdot 0{,}2=0{,}1$ N.
+D Drei-Finger-Regel :: Daumen Strom, Zeigefinger Magnetfeld, Mittelfinger Kraft, mit der rechten Hand
+D Lorentzkraft :: Kraft auf bewegte Ladungen im Magnetfeld; sie bewirkt auch die Kraft auf den Draht
+D Flussdichte :: Stärke des Magnetfelds, hier messbar als $B=\frac{F}{I\cdot l}$
+M Kraft auf den Leiter :: F=I\cdot l\cdot B\cdot\sin\alpha :: $\alpha$ ist der Winkel zwischen Draht und Feldlinien. Bei $90$ Grad ist $\sin\alpha=1$.
+M Mit n Windungen :: F=n\cdot I\cdot l\cdot B :: Jede Windung trägt gleich viel bei.
+B Kraft auf einen Draht :: $3$ A fliessen durch einen Draht, $8$ cm davon liegen senkrecht in einem Feld von $50$ mT. Wie gross ist die Kraft? :: $F=12$ mN
+B> Umrechnen. :: l=0{,}08\ \mathrm{m},\quad B=0{,}05\ \mathrm{T}
+B> Einsetzen. :: F=3\cdot 0{,}08\cdot 0{,}05
+B> Ausrechnen. :: F=0{,}012\ \mathrm{N}=12\ \mathrm{mN}
+S Die Richtung finden
+N Beispiel: Strom nach rechts, Feld von dir weg ins Blatt. Rechte Hand: Daumen rechts, Zeigefinger ins Blatt. Der Mittelfinger zeigt **nach oben**.
+Q Der Strom fliesst nach rechts, das Magnetfeld zeigt aus dem Blatt auf dich zu. Wohin zeigt die Kraft auf den Draht?
++ nach unten
+- nach oben
+- nach rechts
+! Daumen rechts, Zeigefinger zu dir: Der Mittelfinger der rechten Hand zeigt nach unten.
+P Ein Draht zwischen den Polen eines Magneten schlägt nach links aus. Du vertauschst die Batteriepole und auch Nord- und Südpol. Was geschieht?
++ Er schlägt wieder nach links aus
+- Er schlägt jetzt nach rechts aus
+- Er bewegt sich nicht mehr
+! Zwei Umkehrungen heben sich auf.
+P Ein Draht mit Strom liegt genau parallel zu den magnetischen Feldlinien. Wie gross ist die Kraft auf ihn?
++ null
+- am grössten
+- halb so gross wie senkrecht
+! Der Sinus von $0$ Grad ist $0$.
+S Den Betrag berechnen
+N Typische Fehler: $l$ ist nicht die ganze Drahtlänge, und **mT** und **cm** müssen umgerechnet werden.
+Q# Ein Draht mit $4$ A liegt auf $50$ cm senkrecht in einem Feld von $0{,}3$ T. Wie gross ist die Kraft in Newton? :: 0.6 ! $4\cdot 0{,}5\cdot 0{,}3=0{,}6$.
+P# Auf einen Draht mit $5$ A wirken $0{,}1$ N. Davon liegen $20$ cm senkrecht im Magnetfeld. Wie gross ist $B$ in Tesla? :: 0.1 ! $\frac{0{,}1}{5\cdot 0{,}2}=0{,}1$.
+P# Ein Draht mit $2$ A liegt auf $0{,}5$ m in einem Feld von $0{,}4$ T. Der Winkel zwischen Draht und Feld ist $30$ Grad (Sinus: $0{,}5$). Wie viele Newton wirken? :: 0.2 ! $2\cdot 0{,}5\cdot 0{,}4\cdot 0{,}5=0{,}2$.
+W Die Kraft auf einen Draht mit Strom steht senkrecht auf Draht und Magnetfeld. :: Das zeigt die Drei-Finger-Regel.
+W Doppelter Strom gibt im selben Magnetfeld die doppelte Kraft auf den Draht. :: $F$ ist proportional zu $I$.
+F Ein Magnetfeld zieht einen Draht mit Strom immer zum Nordpol. :: Die Kraft zeigt quer zum Feld, zu keinem Pol.
+F Ein Draht parallel zum Magnetfeld spürt die grösste Kraft. :: Er spürt gar keine.
+C Bei der Drei-Finger-Regel zeigt der Mittelfinger die ___. :: Kraft :: Zeichen $F$.
+Z In welche Richtung zeigt die Kraft auf einen Draht, der quer im Magnetfeld liegt?
++ senkrecht zum Strom und senkrecht zum Feld
+- in Richtung des Stroms entlang des Drahts
+- in Richtung des Magnetfelds zum Südpol
+! Strom, Feld und Kraft stehen dann alle senkrecht aufeinander.
+X Ein Draht mit $6$ A liegt auf $10$ cm senkrecht in einem Feld von $0{,}5$ T. Wie gross ist die Kraft?
++ $0{,}3$ N
+- $30$ N
+- $3$ N
+! $6\cdot 0{,}1\cdot 0{,}5=0{,}3$.
+X Von einem $1$ m langen Draht liegen $5$ cm senkrecht im Magnetfeld. Welche Länge setzt du in $F=I\cdot l\cdot B$ ein?
++ $0{,}05$ m
+- $1$ m
+- $0{,}95$ m
+! Nur das Stück im Feld spürt die Kraft.
+X Ein Draht mit Strom liegt in einem Magnetfeld. Nur die Stromrichtung wird umgekehrt. Was geschieht mit der Kraft?
++ Sie kehrt ihre Richtung um
+- Sie wird null
+- Sie wird doppelt so gross
+! Der Betrag bleibt gleich.
+X Statt eines einzelnen Drahts liegen $50$ Windungen im selben Magnetfeld, mit gleichem Strom und gleichem $l$ pro Windung. Was gilt für die Kraft?
++ Sie ist $50$-mal so gross
+- Sie ist $2500$-mal so gross
+- Sie ist gleich gross
+! $F=n\cdot I\cdot l\cdot B$.
+FIG 1.0 intro
+FIG 1.1 0
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:h1
+
+== Motor, Lautsprecher und Co.
+FROM 1
+HOOK Im Lautsprecher, im Staubsauger und im E-Bike steckt derselbe Effekt.
+GOAL Du erklärst die wichtigsten Anwendungen der Kraft auf stromdurchflossene Leiter.
+T **Elektromotor**: Eine drehbare Leiterschleife liegt im Magnetfeld. Auf der einen Seite fliesst der Strom hinein, auf der anderen heraus. Die Kräfte zeigen darum in entgegengesetzte Richtungen und **drehen** die Schleife.
+T Nach einer halben Drehung würden die Kräfte zurückdrehen. Ein **Kommutator** polt den Strom im richtigen Moment um. So dreht der Motor immer weiter.
+T **Lautsprecher**: Eine Spule an der Membran sitzt in einem ringförmigen Magneten. Wechselt der Strom die Richtung, wechselt die Kraft. Die Membran schwingt und erzeugt Schall. **Drehspulinstrument**: Je grösser der Strom, desto weiter dreht sich die Spule mit dem Zeiger gegen eine Feder.
+T Auch **zwei parallele Drähte** wirken aufeinander, denn jeder liegt im Feld des anderen. Gleiche Stromrichtung: Anziehung. Entgegengesetzte: Abstossung.
+K Motor: elektrische Energie wird zu Bewegungsenergie.
+K Der Kommutator polt nach jeder halben Drehung um.
+K Parallele Drähte, gleiche Richtung: Anziehung.
+E Im Alltag :: Mixer, Lift, E-Bike, Ventilator, Kopfhörer, alte Zeigermessgeräte.
+D Elektromotor :: Maschine, die mit Strom im Magnetfeld eine Drehung erzeugt
+D Kommutator :: Umschalter am Motor, der die Stromrichtung nach jeder halben Drehung umkehrt
+D Lautsprecher :: Gerät, in dem eine Spule im Magnetfeld eine Membran bewegt
+D Drehspulinstrument :: Zeigermessgerät, in dem sich eine Spule im Magnetfeld dreht
+M Kraft zwischen zwei Drähten :: \frac{F}{l}=\frac{\mu_0\cdot I_1\cdot I_2}{2\pi\cdot r} :: Kraft pro Meter Draht, $r$ ist der Abstand. $\mu_0=4\pi\cdot 10^{-7}\ \frac{\mathrm{T\cdot m}}{\mathrm{A}}$.
+S Warum der Motor weiterdreht
+N Ohne Kommutator bliebe die Schleife bald stehen. In einer bestimmten Lage drehen die Kräfte nicht mehr, sie **ziehen nur noch auseinander**. Mit Schwung kommt sie darüber hinweg, und der umgepolte Strom dreht sie weiter.
+Q Wozu dient der Kommutator im Gleichstrommotor?
++ Er polt den Strom in der Schleife rechtzeitig um
+- Er macht das Magnetfeld des Dauermagneten stärker
+- Er bremst den Motor vor dem Überhitzen
+! Sonst würde sich die Schleife nur hin und her bewegen.
+P Wie läuft ein Gleichstrommotor mit Dauermagnet in die andere Richtung?
++ Man vertauscht die Anschlüsse
+- Man erhöht die Spannung
+- Man wickelt mehr Windungen
+! Umgekehrter Strom, umgekehrte Kräfte.
+P Welche Änderung macht die Drehkraft eines Elektromotors kleiner?
++ ein schwächeres Magnetfeld
+- mehr Windungen
+- mehr Strom
+! $F=n\cdot I\cdot l\cdot B$.
+S Lautsprecher und parallele Drähte
+N Ein Ton mit $440$ Schwingungen pro Sekunde entsteht, wenn der Strom $440$-mal pro Sekunde hin und her wechselt. Die Membran **folgt dem Strom**.
+Q Durch zwei parallele Kabel fliesst Strom in entgegengesetzter Richtung. Was geschieht?
++ Sie stossen sich ab
+- Sie ziehen sich an
+- Es wirkt keine Kraft
+! Bei gleicher Richtung ziehen sie sich an.
+P# Zwei parallele Drähte stossen sich mit $6$ mN pro Meter ab. Beide Ströme werden verdoppelt. Wie viele mN pro Meter sind es dann? :: 24 ! $\frac{F}{l}$ ist proportional zu $I_1\cdot I_2$.
+P Der Strom in einem Lautsprecher wird grösser, wechselt aber gleich schnell hin und her. Was geschieht mit dem Ton?
++ Er wird lauter
+- Er wird höher
+- Er bleibt genau gleich
+! Die Kraft und damit der Ausschlag der Membran werden grösser.
+W Ein Elektromotor wandelt elektrische Energie in Bewegungsenergie um. :: Ein Teil wird zu Wärme.
+W Zwei parallele Drähte mit gleicher Stromrichtung ziehen sich an. :: Jeder liegt im Magnetfeld des anderen.
+F Die Leiterschleife im Gleichstrommotor dreht immer weiter, auch wenn man den Strom in ihr nie umpolt. :: Ohne Umpolen würde sie nach höchstens einer halben Drehung zurückgedreht.
+F Im Lautsprecher bewegt warme Luft die Membran. :: Die magnetische Kraft auf die Spule bewegt sie.
+C Der Umschalter für die Stromrichtung am Motor heisst ___. :: Kommutator | Stromwender | Kollektor :: Beginnt mit K.
+Z Was haben Motor und Lautsprecher gemeinsam?
++ Auf einen Leiter mit Strom wirkt im Magnetfeld eine Kraft
+- Beide erzeugen mit einem Magneten elektrische Energie
+- In beiden dreht sich eine Spule immer weiter im Kreis
+! Beim Lautsprecher schwingt die Spule hin und her.
+X Welches Gerät nutzt die Kraft auf einen stromdurchflossenen Leiter?
++ der Ventilator
+- der Toaster
+- die Kerze
+! Im Ventilator steckt ein Motor. Der Toaster nutzt nur die Wärme des Stroms.
+X Warum dreht sich eine Leiterschleife mit Strom im Magnetfeld?
++ Auf zwei Seiten wirken entgegengesetzte Kräfte
+- Auf zwei Seiten wirken gleich gerichtete Kräfte
+- Beide Kräfte zeigen zur Drehachse hin
+! Der Strom fliesst auf den beiden Seiten in entgegengesetzter Richtung.
+X Was zeigt ein Drehspulinstrument an, wenn mehr Strom fliesst?
++ einen grösseren Ausschlag
+- einen kleineren Ausschlag
+- immer denselben Ausschlag
+! Die Kraft wächst mit dem Strom und spannt die Feder stärker.
+X Der Abstand zweier langer paralleler Drähte mit Strom wird verdoppelt. Was geschieht mit der Kraft zwischen ihnen?
++ Sie halbiert sich
+- Sie verdoppelt sich
+- Sie sinkt auf ein Viertel
+! $r$ steht ohne Quadrat im Nenner.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.2 1
+TPL 2:t1 2:t2 2:t4 2:h1

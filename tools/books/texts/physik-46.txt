@@ -1,0 +1,158 @@
+# Interferenz | 🌈
+SUM Treffen sich Wellen, verstärken sie sich oder löschen sich aus. Der Wegunterschied entscheidet.
+SRC Grund-Wissen – Mechanische Wellen | https://www.grund-wissen.de/physik/mechanik/schwingungen-und-wellen/wellen.html
+SRC Grund-Wissen – Wellenoptik | https://www.grund-wissen.de/physik/optik/wellenoptik.html
+LIC CC BY-NC-SA 3.0
+
+== Verstärken und auslöschen
+FROM 1
+HOOK Lärm plus Lärm kann Stille geben. Genau das macht ein Kopfhörer mit Geräuschunterdrückung.
+GOAL Du erklärst konstruktive und destruktive Interferenz mit dem Gangunterschied.
+T Treffen sich zwei Wellen, addieren sich an jedem Ort ihre Auslenkungen. Danach laufen sie ungestört weiter. Diese Überlagerung heisst **Interferenz**.
+T Trifft Berg auf Berg, verstärken sie sich: **konstruktive Interferenz**. Trifft Berg auf Tal, schwächen sie sich: **destruktive Interferenz**. Bei gleicher Amplitude löschen sie sich ganz aus.
+T Starten zwei gleiche Wellen im Gleichtakt, entscheidet der **Gangunterschied** $\Delta s$: der Unterschied ihrer Wege. Ganze Wellenlängen geben ein Maximum: $\Delta s=k\cdot\lambda$. Halbzahlige geben ein Minimum: $\Delta s=\left(k+\frac{1}{2}\right)\cdot\lambda$, mit $k=0,1,2,\dots$
+T Damit das Muster stehen bleibt, müssen die Wellen gleiche Frequenz und einen festen Takt zueinander haben. Man nennt sie **kohärent**.
+K $\Delta s=k\cdot\lambda$: Verstärkung.
+K $\Delta s=\left(k+\frac{1}{2}\right)\lambda$: Auslöschung.
+E Kopfhörer :: Er misst den Lärm und erzeugt dieselbe Welle mit umgekehrtem Vorzeichen. Berg trifft auf Tal.
+D Interferenz :: Überlagerung von Wellen, bei der sich die Auslenkungen addieren
+D Gangunterschied :: Unterschied der Weglängen zweier Wellen bis zu einem Punkt; Zeichen $\Delta s$
+D konstruktive Interferenz :: Überlagerung mit Verstärkung, Berg auf Berg
+D destruktive Interferenz :: Überlagerung mit Abschwächung, Berg auf Tal
+D kohärent :: mit gleicher Frequenz und festem Takt zueinander
+M Maximum :: \Delta s=k\cdot\lambda :: $k=0,1,2,\dots$; Quellen im Gleichtakt.
+M Minimum :: \Delta s=\left(k+\frac{1}{2}\right)\cdot\lambda :: $k=0,1,2,\dots$; also $0{,}5\lambda$, $1{,}5\lambda$, …
+B Laut oder leise? :: Zwei Lautsprecher spielen im Gleichtakt einen Ton mit $\lambda=0{,}8$ m. Du stehst $5{,}0$ m vom einen und $6{,}2$ m vom anderen entfernt. Was hörst du? :: fast nichts (Minimum)
+B> Gangunterschied. :: \Delta s=6{,}2-5{,}0=1{,}2\ \mathrm{m}
+B> Durch die Wellenlänge teilen. :: \frac{\Delta s}{\lambda}=\frac{1{,}2}{0{,}8}=1{,}5
+B> Halbzahlig: Berg trifft Tal. :: 1{,}5=1+\frac{1}{2}
+S Auslenkungen addieren
+N Zwei Berge mit $3$ mm und $4$ mm geben zusammen $7$ mm. Ein Berg mit $3$ mm und ein Tal mit $4$ mm geben $-1$ mm. Nur bei **gleichen Amplituden** bleibt genau null übrig.
+Q# Zwei gleichartige Wellen mit den Amplituden $5$ mm und $2$ mm treffen sich Berg auf Tal. Wie gross ist die gemeinsame Amplitude in mm? :: 3 ! $5-2=3$.
+P Zwei Wasserwellen laufen durcheinander hindurch. Was ist danach mit ihnen?
++ Sie laufen unverändert weiter
+- Sie sind beide verschwunden
+- Sie laufen beide zurück
+! Sie addieren sich nur dort, wo sie sich gerade überlagern.
+S Der Gangunterschied entscheidet
+N Rechne $\frac{\Delta s}{\lambda}$. **Ganze Zahl: Maximum. Ganze Zahl plus ein halb: Minimum.** Alles dazwischen gibt eine mittlere Stärke.
+Q Zwei Quellen senden im Gleichtakt Wellen mit $\lambda=4$ cm. Ein Punkt hat den Gangunterschied $12$ cm. Was geschieht dort?
++ Die Wellen verstärken sich
+- Die Wellen löschen sich aus
+- Die Wellen stören sich nicht
+! $\frac{12}{4}=3$, eine ganze Zahl.
+P# Zwei Quellen senden im Gleichtakt Wellen mit $\lambda=6$ cm. Wie gross ist der kleinste Gangunterschied in cm, bei dem sie sich auslöschen? :: 3 ! Eine halbe Wellenlänge.
+P Zwei Lautsprecher spielen im Gleichtakt denselben Ton. Du stehst genau gleich weit von beiden. Was hörst du?
++ den Ton verstärkt
+- fast nichts
+- zwei verschieden hohe Töne
+! $\Delta s=0$, also Maximum mit $k=0$.
+W Bei der Interferenz addieren sich die Auslenkungen. :: Mit ihrem Vorzeichen.
+W Ein Gangunterschied von $2{,}5\lambda$ gibt ein Minimum, wenn die Quellen im Gleichtakt schwingen. :: $2{,}5$ ist halbzahlig.
+F Bei destruktiver Interferenz wird Energie vernichtet. :: Sie ist anders verteilt: An den Maxima kommt dafür mehr an.
+F Zwei beliebige Lampen geben ein festes Interferenzmuster. :: Ihr Licht ist nicht kohärent.
+C Der Unterschied der Wege zweier Wellen heisst ___. :: Gangunterschied | Wegunterschied :: Zeichen $\Delta s$.
+Z Wann verstärken sich zwei Wellen aus Quellen im Gleichtakt?
++ bei einem Gangunterschied von ganzen Wellenlängen
+- bei einem Gangunterschied von einer halben Wellenlänge
+- bei jedem Gangunterschied grösser als null
+! Dann trifft Berg auf Berg.
+X Zwei gleich starke Wellen treffen sich genau Berg auf Tal. Was ist die Summe?
++ null
+- die doppelte Amplitude
+- die halbe Amplitude
+! Das ist vollständige Auslöschung.
+X Ein Gangunterschied beträgt $9$ cm, die Wellenlänge $6$ cm, die Quellen schwingen im Gleichtakt. Was entsteht?
++ ein Minimum
+- ein Maximum
+- weder noch, denn $9$ ist grösser als $6$
+! $\frac{9}{6}=1{,}5$.
+X Was heisst kohärent?
++ gleiche Frequenz und fester Takt zueinander
+- gleiche Amplitude und gleicher Ort
+- gleiche Richtung und gleiche Farbe
+! Nur so bleibt das Muster an seinem Platz.
+X Welcher Gangunterschied gibt bei $\lambda=500$ nm und Quellen im Gleichtakt ein Maximum?
++ $1500$ nm
+- $750$ nm
+- $1250$ nm
+! $1500=3\cdot 500$.
+FIG 1.0 intro
+FIG 1.1 0
+TPL 1:t1 1:t2 1:t3 1:h1
+
+== Beispiele: Doppelspalt, Seifenhaut, stehende Welle
+FROM 1 2
+HOOK Licht durch zwei Spalte: Statt zwei Streifen siehst du viele. Damit bewies Thomas Young, dass Licht eine Welle ist.
+GOAL Du erklärst Interferenz an Beispielen und rechnest mit dem Doppelspalt.
+T Beim **Doppelspalt** fällt Licht eines Lasers auf zwei enge Spalte. Von jedem geht eine Welle aus. Auf dem Schirm entstehen helle Streifen, wo $\Delta s=k\cdot\lambda$ ist, und dunkle dazwischen.
+T Für kleine Winkel liegen die hellen Streifen in gleichen Abständen: $x_k=\frac{k\cdot\lambda\cdot L}{d}$. Dabei ist $d$ der Abstand der Spalte, $L$ der Abstand zum Schirm und $x_k$ der Abstand des Maximums $k$ von der Mitte.
+T **Dünne Schichten**: Bei einer Seifenhaut oder einem Ölfilm wird Licht an der Vorder- und an der Rückseite reflektiert. Der Umweg hängt von der Dicke ab. Je nach Dicke werden andere Farben verstärkt, darum schillert sie bunt.
+T **Stehende Welle**: Läuft eine Welle in eine reflektierte Welle hinein, kann ein Muster entstehen, das nicht wandert. Es hat **Knoten**, die immer ruhen, und **Bäuche** mit grösstem Ausschlag. Benachbarte Knoten sind $\frac{\lambda}{2}$ auseinander. So schwingt eine Gitarrensaite.
+K Doppelspalt: $x_k=\frac{k\cdot\lambda\cdot L}{d}$
+K Engere Spalte oder längere Wellen: Streifen weiter auseinander.
+K Abstand zweier Knoten: $\frac{\lambda}{2}$.
+E Rotes Laserlicht :: $\lambda=650$ nm, $d=0{,}1$ mm, $L=2$ m: Die Streifen liegen $13$ mm auseinander.
+D Doppelspalt :: zwei enge, parallele Spalte nahe beieinander, mit denen man Interferenz zeigt
+D Knoten (Welle) :: Stelle einer stehenden Welle, die immer in Ruhe ist
+D Bauch :: Stelle einer stehenden Welle mit dem grössten Ausschlag
+D stehende Welle :: Überlagerung zweier gegenläufiger gleicher Wellen; ihr Muster wandert nicht
+M Helle Streifen :: x_k=\frac{k\cdot\lambda\cdot L}{d} :: $d$ Spaltabstand, $L$ Schirmabstand, alles in m. Gilt für kleine Winkel.
+M Wellenlänge messen :: \lambda=\frac{x_1\cdot d}{L} :: Aus dem Abstand des ersten Maximums.
+B Wellenlänge bestimmen :: Ein Doppelspalt hat $d=0{,}2$ mm, der Schirm steht $3$ m entfernt. Das $1$. Maximum liegt $7{,}5$ mm neben der Mitte. Wie gross ist $\lambda$? :: $\lambda=500$ nm (grün)
+B> Alles in Meter. :: d=2\cdot 10^{-4}\ \mathrm{m},\quad x_1=7{,}5\cdot 10^{-3}\ \mathrm{m}
+B> Einsetzen. :: \lambda=\frac{7{,}5\cdot 10^{-3}\cdot 2\cdot 10^{-4}}{3}
+B> Ausrechnen. :: \lambda=5\cdot 10^{-7}\ \mathrm{m}=500\ \mathrm{nm}
+S Der Doppelspalt
+N In der Mitte sind beide Wege gleich lang, darum ist es dort **hell**. Zum ersten hellen Streifen daneben ist der eine Weg genau um **eine Wellenlänge** länger.
+Q# Licht mit $\lambda=600$ nm fällt auf einen Doppelspalt. Wie viele Nanometer beträgt der Gangunterschied beim $2$. hellen Streifen neben der Mitte? :: 1200 ! $2\cdot 600=1200$.
+P# Am Doppelspalt ist $\lambda=5\cdot 10^{-7}$ m, $d=10^{-4}$ m und $L=2$ m. Wie viele Millimeter neben der Mitte liegt das $1$. Maximum? :: 10 ! $\frac{5\cdot 10^{-7}\cdot 2}{10^{-4}}=0{,}01$ m.
+P Bei einem Doppelspalt werden die beiden Spalte näher zusammengerückt. Was geschieht mit den Streifen?
++ Sie rücken weiter auseinander
+- Sie rücken näher zusammen
+- Sie bleiben, wo sie sind
+! $d$ steht im Nenner.
+S Farben und stehende Wellen
+N Eine senkrechte Seifenhaut ist unten dicker als oben. Darum sieht man **waagrechte farbige Streifen**. Jede Farbe gehört zu einer bestimmten Dicke.
+N Eine Saite ist an beiden Enden fest: Dort sind Knoten. In der einfachsten Schwingung passt genau **eine halbe Wellenlänge** auf die Saite.
+Q Warum schillert ein Ölfilm auf einer Pfütze bunt?
++ Je nach Dicke werden andere Wellenlängen verstärkt
+- Je nach Dicke enthält das Öl andere Farbstoffe
+- Das Öl sendet selbst farbiges Licht aus
+! Licht von Vorder- und Rückseite der Schicht interferiert.
+P# Auf einer stehenden Seilwelle sind benachbarte Knoten $0{,}4$ m auseinander. Wie viele Meter beträgt die Wellenlänge? :: 0.8 ! Der Knotenabstand ist $\frac{\lambda}{2}$.
+P# Eine Gitarrensaite ist $0{,}65$ m lang und schwingt mit nur einem Bauch. Wie viele Meter beträgt die Wellenlänge auf der Saite? :: 1.3 ! Auf die Saite passt eine halbe Wellenlänge.
+W In der Mitte des Doppelspaltmusters ist ein heller Streifen. :: Dort ist der Gangunterschied null.
+W An einem Knoten einer stehenden Welle ruht das Seil. :: Die beiden Wellen löschen sich dort immer aus.
+F Auf dem Schirm hinter einem beleuchteten Doppelspalt entstehen genau zwei helle Streifen. :: Es entstehen viele, in gleichen Abständen.
+F Rotes Licht gibt am Doppelspalt engere Streifen als blaues. :: Rot hat die grössere Wellenlänge, also weitere Streifen.
+C Die Stelle einer stehenden Welle, die immer ruht, heisst ___. :: Knoten :: Das Gegenteil ist der Bauch.
+Z Was zeigt das Streifenmuster am Doppelspalt?
++ Licht verhält sich wie eine Welle
+- Licht besteht aus geladenen Teilchen
+- Licht läuft immer genau geradeaus
+! Nur Wellen können sich auslöschen.
+X Der Schirm eines Doppelspaltversuchs wird doppelt so weit weggestellt. Was gilt für die Abstände der hellen Streifen?
++ Sie verdoppeln sich
+- Sie halbieren sich
+- Sie bleiben gleich
+! $x_k$ ist proportional zu $L$.
+X Wie gross ist der Gangunterschied am ersten dunklen Streifen neben der Mitte eines Doppelspaltmusters?
++ $\frac{\lambda}{2}$
+- $\lambda$
+- $0$
+! Berg trifft auf Tal.
+X Wodurch entsteht eine stehende Welle auf einem Seil mit festem Ende?
++ Die Welle überlagert sich mit ihrer Reflexion
+- Die Welle bleibt am festen Ende des Seils stecken
+- Die Welle gibt ihre ganze Energie ans Seil ab
+! Zwei gleiche Wellen laufen gegeneinander.
+X Was ist kein Beispiel für Interferenz?
++ der Schatten eines Baums
+- die Farben einer Seifenblase
+- die Streifen hinter einem Doppelspalt
+! Ein Schatten entsteht, weil Licht geradeaus läuft und blockiert wird.
+FIG 2.0 intro
+FIG 2.2 0 :: Vom unteren Spalt ist der Weg um $\Delta s$ länger. Beim $1$. Maximum ist das genau $\lambda$. Winkel und Abstände sind stark übertrieben.
+TPL 2:t1 2:t2 2:t4
+TPL {"id": "h4", "title": "Ein Muster auswerten", "skill": "Aus dem Streifenmuster rückwärts rechnen", "difficulty": 3, "text": "Laserlicht trifft auf einen Doppelspalt mit Spaltabstand $d = {dd}$ µm. Auf dem Schirm im Abstand $L = {sl}$ m misst du die Strecke vom Maximum ${kk}$. Ordnung links bis zum Maximum ${kk}$. Ordnung rechts: ${ww}$ mm. Rechne mit der Formel für kleine Winkel. a) Bestimme die Wellenlänge in nm. b) Wie weit ist der ${jj}$. dunkle Streifen (von der Mitte aus gezählt) von der Mitte entfernt (in mm, auf 2 Dezimalen)? c) Der Schirm ist ${bb}$ cm breit und symmetrisch zur Mitte aufgestellt. Wie viele Maxima liegen insgesamt auf ihm? Nimm an, dass alle hell genug sind.", "params": [{"name": "la", "min": 400, "max": 700, "step": 10}, {"name": "dd", "min": 100, "max": 400, "step": 50}, {"name": "sl", "min": 1, "max": 4, "step": 0.5}, {"name": "kk", "min": 2, "max": 5, "step": 1}, {"name": "jj", "min": 2, "max": 6, "step": 1}, {"name": "bb", "min": 4, "max": 12, "step": 1}], "derived": [{"name": "dx", "expr": "la*sl/dd"}, {"name": "ww", "expr": "2*kk*dx"}, {"name": "hh", "expr": "bb*5"}, {"name": "nr", "expr": "hh/dx"}, {"name": "fl", "expr": "floor(nr)"}], "constraints": ["isint(ww*10)", "nr - fl > 0.08", "nr - fl < 0.92", "fl >= kk + 1", "hh > (jj-0.5)*dx"], "answers": [{"label": "a) λ in nm", "kind": "number", "exprs": ["la"], "vars": [], "display": ""}, {"label": "b) x in mm", "kind": "number", "exprs": ["(jj-0.5)*dx"], "vars": [], "display": ""}, {"label": "c) Anzahl Maxima", "kind": "number", "exprs": ["2*fl+1"], "vars": [], "display": ""}], "hint": "Die gemessene Strecke geht über die Mitte hinweg. Wie weit ist ein einzelnes Maximum von der Mitte entfernt?", "steps": ["Das Maximum ${kk}$. Ordnung liegt $x = \\frac{ {ww}}{2} = {=ww/2}$ mm neben der Mitte.", "Aus $x = \\frac{k\\lambda L}{d}$ folgt $\\lambda = \\frac{x\\,d}{k\\,L} = \\frac{ {=ww/2}\\cdot 10^{-3}\\cdot {dd}\\cdot 10^{-6}}{ {kk}\\cdot {sl}}$ m $= {la}$ nm.", "Abstand benachbarter Maxima: $\\Delta x = \\frac{\\lambda L}{d} = \\frac{ {=ww/2}}{ {kk}} \\approx {dx:.3}$ mm.", "Der erste dunkle Streifen gehört zu $k = 0$, der ${jj}$. also zu $k = {=jj-1}$: $x = {=jj-0.5}\\cdot\\Delta x \\approx {=(jj-0.5)*dx:.2}$ mm.", "Auf jeder Seite hat der Schirm ${hh}$ mm Platz. $\\frac{ {hh}}{\\Delta x} \\approx {nr:.2}$, also passen ${fl}$ Maxima auf jede Seite.", "Mit dem Maximum in der Mitte sind es $2\\cdot {fl} + 1 = {=2*fl+1}$ Maxima."]}

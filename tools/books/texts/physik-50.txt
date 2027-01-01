@@ -1,0 +1,235 @@
+# Graphen physikalischer Gesetze lesen | 📈
+SUM Lineare, proportionale, exponentielle und Potenz-Verläufe erkennen und Zahlenwerte mit Einheit daraus ablesen.
+SRC Grund-Wissen – Stromstärke, Spannung und Widerstand | https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/stromstaerke-spannung-widerstand.html
+SRC Grund-Wissen – Ausdehnung bei Erwärmung | https://www.grund-wissen.de/physik/waermelehre/ausdehnung-bei-erwaermung.html
+SRC Grund-Wissen – Radioaktivität | https://www.grund-wissen.de/physik/atomphysik/radioaktivitaet.html
+LIC CC BY-NC-SA 3.0
+
+== Geraden: proportional und linear
+FROM 1 2
+HOOK Ein Graph ist eine gespeicherte Messreihe. Die Steigung verrät oft eine ganze Naturkonstante.
+GOAL Du liest Steigung und Achsenabschnitt mit Einheit ab und unterscheidest proportional und linear.
+T Lies zuerst die **Achsen**: Welche Grösse, welche Einheit, wo beginnt die Skala? Erst danach schaust du auf die Form.
+T **Proportional**: Die Gerade geht durch den Nullpunkt. $y=m\cdot x$. Doppeltes $x$ gibt doppeltes $y$, und $\frac{y}{x}$ ist überall gleich. Beispiel: $U=R\cdot I$.
+T **Linear**: Auch eine Gerade, aber mit Startwert $b$: $y=m\cdot x+b$. Doppeltes $x$ gibt hier **nicht** doppeltes $y$. Beispiel: die Länge eines Stabs, der erwärmt wird.
+T Die **Steigung** ist $m=\frac{\Delta y}{\Delta x}$. Nimm zwei Punkte, die weit auseinander auf der Geraden liegen. Die Einheit der Steigung ist die Einheit von $y$ geteilt durch die von $x$. Sie sagt dir oft, welche Grösse du gefunden hast.
+K Proportional: Gerade durch den Nullpunkt.
+K Linear: Gerade mit Startwert.
+K Die Steigung hat eine Einheit und eine Bedeutung.
+E Dichte ablesen :: Trägt man die Masse (in g) gegen das Volumen (in $\mathrm{cm^3}$) auf, ist die Steigung die Dichte in $\frac{\mathrm{g}}{\mathrm{cm^3}}$.
+D proportional :: $y=m\cdot x$; der Quotient $\frac{y}{x}$ ist überall gleich
+D linear :: $y=m\cdot x+b$; der Graph ist eine Gerade
+D Steigung :: Zunahme von $y$ pro Einheit von $x$, $m=\frac{\Delta y}{\Delta x}$
+D Achsenabschnitt :: Wert von $y$ bei $x=0$; Zeichen $b$
+M Proportional :: y=m\cdot x :: Gerade durch den Nullpunkt.
+M Linear :: y=m\cdot x+b :: $b$ ist der Wert bei $x=0$.
+M Steigung :: m=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1} :: Zwei Punkte auf der Geraden genügen.
+B Widerstand aus dem Graphen :: Im Diagramm ist $U$ (in V) gegen $I$ (in A) aufgetragen. Eine Gerade durch den Nullpunkt geht durch den Punkt $I=0{,}4$ A, $U=10$ V. Was lässt sich ablesen? :: $R=25\ \Omega$
+B> Die Gerade geht durch den Nullpunkt, also sind $U$ und $I$ proportional. :: U=m\cdot I
+B> Steigung mit Einheit. :: m=\frac{10\ \mathrm{V}}{0{,}4\ \mathrm{A}}=25\ \frac{\mathrm{V}}{\mathrm{A}}
+B> Volt pro Ampere sind Ohm. :: m=R=25\ \Omega
+S Steigung mit Einheit
+N Ein Weg-Zeit-Graph steigt von $20$ m auf $80$ m, während die Zeit von $5$ s auf $20$ s läuft. Steigung: $\frac{60\ \mathrm{m}}{15\ \mathrm{s}}=4\ \frac{\mathrm{m}}{\mathrm{s}}$. Das ist die **Geschwindigkeit**.
+Q# In einem Diagramm ist die Masse in g gegen das Volumen in $\mathrm{cm^3}$ aufgetragen. Die Gerade geht durch $(0|0)$ und $(20|54)$. Wie gross ist die Dichte in $\frac{\mathrm{g}}{\mathrm{cm^3}}$? :: 2.7 ! $\frac{54}{20}=2{,}7$, das passt zu Aluminium.
+P# In einem Diagramm ist die zugeführte Energie in J gegen die Zeit in s aufgetragen. Die Gerade geht durch $(10|3000)$ und $(50|11000)$. Wie gross ist die Leistung in Watt? :: 200 ! $\frac{8000\ \mathrm{J}}{40\ \mathrm{s}}=200\ \mathrm{W}$.
+P Ein Graph zeigt die Kraft in N gegen die Verlängerung einer Feder in m. Welche Einheit hat die Steigung?
++ $\frac{\mathrm{N}}{\mathrm{m}}$
+- $\mathrm{N\cdot m}$
+- $\frac{\mathrm{m}}{\mathrm{N}}$
+! Einheit der senkrechten durch Einheit der waagrechten Achse.
+S Proportional oder nur linear?
+N Der Test: Bilde für mehrere Punkte $\frac{y}{x}$. Ist es **immer gleich**, sind die Grössen proportional. Eine Federlänge von $10$ cm ohne Last und $12$ cm bei $1$ N ist linear, aber nicht proportional. Die **Verlängerung** dagegen ist proportional.
+Q Ein Wasserbecken enthält $50$ Liter, und pro Minute kommen $10$ Liter dazu. Wie hängt das Volumen von der Zeit ab?
++ linear, aber nicht proportional
+- proportional zur Zeit
+- exponentiell
+! Die Gerade beginnt bei $50$ Litern, nicht bei null.
+P Welche Wertetabelle gehört zu einer proportionalen Beziehung?
++ $x$: $2, 4, 6$ und $y$: $5, 10, 15$
+- $x$: $2, 4, 6$ und $y$: $5, 7, 9$
+- $x$: $2, 4, 6$ und $y$: $4, 16, 36$
+! $\frac{y}{x}=2{,}5$ für alle drei Paare.
+P# Für die Länge eines Gummibands gilt ein linearer Graph: $20$ cm bei $0$ N und $26$ cm bei $3$ N. Wie viele Zentimeter sind es bei $5$ N? :: 30 ! Steigung $2$ cm pro N: $20+5\cdot 2=30$.
+W Jede proportionale Beziehung ist auch linear. :: Es ist der Sonderfall mit $b=0$.
+W Die Steigung im $U$-$I$-Diagramm mit $U$ senkrecht ist der Widerstand. :: $\frac{\mathrm{V}}{\mathrm{A}}=\Omega$.
+F Jede Gerade in einem Diagramm bedeutet Proportionalität. :: Sie muss durch den Nullpunkt gehen.
+F Die Steigung in einem physikalischen Diagramm hat nie eine Einheit. :: Sie hat die Einheit der senkrechten durch die der waagrechten Achse.
+C Eine Gerade durch den Nullpunkt zeigt, dass zwei Grössen ___ sind. :: proportional :: Das Verhältnis ist immer gleich.
+Z Woran erkennst du Proportionalität im Graphen?
++ an einer Geraden durch den Nullpunkt
+- an irgendeiner steigenden Linie
+- an einer Geraden mit Startwert über null
+! Nur dann ist $\frac{y}{x}$ konstant.
+X Ein Weg-Zeit-Graph ist eine waagrechte Gerade. Was bedeutet das?
++ Der Körper steht still
+- Der Körper fährt mit fester Geschwindigkeit
+- Der Körper wird langsamer
+! Der Ort ändert sich nicht, die Steigung ist null.
+X Zwei Stoffe A und B: Im Diagramm Masse (senkrecht) gegen Volumen ist die Gerade von A steiler. Was folgt?
++ A hat die grössere Dichte
+- B hat die grössere Dichte
+- A hat das grössere Volumen
+! Die Steigung ist Masse pro Volumen.
+X Eine Gerade geht durch $(1|7)$ und $(3|13)$. Wie gross ist ihr Achsenabschnitt?
++ $4$
+- $3$
+- $7$
+! Steigung $3$, und $7-3\cdot 1=4$.
+X $y$ ist proportional zu $x$. Bei $x=4$ ist $y=10$. Wie gross ist $y$ bei $x=6$?
++ $15$
+- $12$
+- $16$
+! $\frac{10}{4}=2{,}5$, mal $6$.
+FIG 1.1 0
+FIG 1.4 1
+TPL 1:t1 1:t2 1:h3
+
+== Potenz-Verläufe
+FROM 2
+HOOK Doppeltes Tempo, vierfacher Bremsweg. Kurven sagen so etwas deutlicher als Worte.
+GOAL Du erkennst Potenzgesetze im Graphen und liest ihre Wirkung in Faktoren ab.
+T Viele Gesetze haben die Form $y=a\cdot x^r$. Der **Exponent** $r$ bestimmt die Form der Kurve. Bei $r=1$ ist es eine Gerade durch den Nullpunkt.
+T **$r=2$**: eine Parabel, die immer steiler wird. Beispiel: $P=R\cdot I^2$. **$r=\frac{1}{2}$**: eine Wurzelkurve, die immer flacher wird. Beispiel: Fallzeit gegen Fallhöhe.
+T **$r=-1$**: umgekehrt proportional, eine fallende Hyperbel. Dann ist $x\cdot y$ überall gleich. Beispiel: Fahrzeit gegen Geschwindigkeit. **$r=-2$**: fällt noch steiler. Beispiel: die Coulombkraft gegen den Abstand.
+T Der beste Test ist der **Faktortest**: Verdopple $x$ und schau, womit sich $y$ malnimmt. Faktor $4$ heisst $r=2$, Faktor $\frac{1}{2}$ heisst $r=-1$.
+K $x$ mal $k$ gibt $y$ mal $k^r$.
+K $r=-1$: Das Produkt $x\cdot y$ ist konstant.
+E Messreihe :: $x$: $1, 2, 4$ und $y$: $3, 12, 48$. Jede Verdopplung gibt Faktor $4$, also $y=3\cdot x^2$.
+D Potenzgesetz :: Zusammenhang der Form $y=a\cdot x^r$ mit festem Exponenten $r$
+D umgekehrt proportional :: $y=\frac{a}{x}$; das Produkt $x\cdot y$ ist konstant
+D Hyperbel :: Kurve einer umgekehrten Proportionalität; sie kommt den Achsen immer näher
+D Parabel :: Kurve eines quadratischen Zusammenhangs, $r=2$
+M Potenzgesetz :: y=a\cdot x^r :: $a$ streckt die Kurve, $r$ bestimmt die Form.
+M Faktortest :: \frac{y_2}{y_1}=\left(\frac{x_2}{x_1}\right)^r :: Damit findest du $r$ aus zwei Punkten.
+B Welcher Exponent? :: Aus einem Graphen liest du ab: Bei $v=10\ \frac{\mathrm{m}}{\mathrm{s}}$ ist der Bremsweg $8$ m, bei $v=30\ \frac{\mathrm{m}}{\mathrm{s}}$ ist er $72$ m. Welches Potenzgesetz passt? :: $s=0{,}08\cdot v^2$
+B> Faktor für $v$. :: \frac{30}{10}=3
+B> Faktor für $s$. :: \frac{72}{8}=9=3^2\ \Rightarrow\ r=2
+B> Vorfaktor bestimmen ($s$ in m, $v$ in $\frac{\mathrm{m}}{\mathrm{s}}$). :: a=\frac{8}{10^2}=0{,}08
+S Der Faktortest
+N Nimm Punkte, bei denen sich $x$ **verdoppelt** oder verdreifacht. Dann siehst du den Exponenten sofort.
+Q# Die kinetische Energie wächst mit dem Quadrat der Geschwindigkeit. Bei $5\ \frac{\mathrm{m}}{\mathrm{s}}$ liest man $40$ J ab. Wie viele Joule sind es bei $15\ \frac{\mathrm{m}}{\mathrm{s}}$? :: 360 ! Faktor $3$ gibt Faktor $9$: $40\cdot 9$.
+P Eine Messreihe: $x$ ist $1, 2, 3$ und $y$ ist $12, 6, 4$. Welcher Zusammenhang passt?
++ umgekehrt proportional
+- linear mit negativer Steigung
+- quadratisch
+! $x\cdot y=12$ überall.
+P# Ein Potenzgesetz $y=a\cdot x^r$ liefert $y=5$ bei $x=2$ und $y=40$ bei $x=4$. Wie gross ist $r$? :: 3 ! Faktor $2$ gibt Faktor $8=2^3$.
+S Kurvenformen zuordnen
+N Schau auf drei Dinge: Geht die Kurve durch den **Nullpunkt**? **Steigt** oder **fällt** sie? Wird sie **steiler oder flacher**?
+Q Eine Kurve beginnt im Nullpunkt, steigt und wird dabei immer flacher. Welcher Exponent passt zu $y=a\cdot x^r$ mit $a>0$?
++ $r=\frac{1}{2}$
+- $r=2$
+- $r=-1$
+! Die Wurzelkurve steigt immer langsamer.
+P# Eine Strecke dauert bei $60\ \frac{\mathrm{km}}{\mathrm{h}}$ genau $3$ Stunden. Wie viele Stunden dauert sie bei $90\ \frac{\mathrm{km}}{\mathrm{h}}$? :: 2 ! $60\cdot 3=180$ km, und $180:90=2$.
+P Im Graphen Kraft gegen Abstand sinkt die Kraft bei doppeltem Abstand auf ein Viertel. Welcher Exponent passt?
++ $r=-2$
+- $r=-1$
+- $r=\frac{1}{4}$
+! $2^{-2}=\frac{1}{4}$.
+W Bei $y=a\cdot x^2$ gibt dreifaches $x$ das Neunfache von $y$. :: $3^2=9$.
+W Bei umgekehrter Proportionalität ist das Produkt der beiden Grössen konstant. :: $x\cdot y=a$.
+F Jede fallende Kurve zeigt eine umgekehrte Proportionalität. :: Es könnte auch $r=-2$ oder ein exponentieller Abfall sein.
+F Der Graph von $y=a\cdot x^2$ ist eine Gerade. :: Er ist eine Parabel.
+C Ist das Produkt zweier Grössen immer gleich, heissen sie ___ proportional. :: umgekehrt | indirekt | antiproportional :: Die eine steigt, die andere sinkt.
+Z Was bestimmt bei $y=a\cdot x^r$ die Form der Kurve?
++ der Exponent $r$
+- der Vorfaktor $a$
+- der grösste Wert von $x$
+! $a$ streckt die Kurve nur.
+X $P=\frac{U^2}{R}$ mit festem $R$: Wie sieht der Graph von $P$ gegen $U$ aus?
++ eine Parabel durch den Nullpunkt
+- eine Gerade durch den Nullpunkt
+- eine fallende Hyperbel
+! $P$ wächst mit dem Quadrat von $U$.
+X Verdoppelt sich $x$, wird $y$ achtmal so gross. Welches Gesetz passt?
++ $y=a\cdot x^3$
+- $y=a\cdot x^8$
+- $y=8\cdot x$
+! $2^3=8$. Bei $y=8\cdot x$ würde sich $y$ nur verdoppeln.
+X $y$ ist umgekehrt proportional zu $x$. Bei $x=5$ ist $y=8$. Wie gross ist $y$ bei $x=10$?
++ $4$
+- $16$
+- $3$
+! Das Produkt bleibt $40$.
+X Eine Kurve fällt und kommt den beiden Achsen immer näher, ohne sie zu berühren. Was passt?
++ $y=\frac{a}{x}$
+- $y=a\cdot x^2$
+- $y=b-m\cdot x$
+! Das ist die Hyperbel. Die Gerade schneidet beide Achsen.
+FIG 1.2 0
+FIG 1.6 1
+TPL 1:t3 1:t4 1:t5 1:h2
+
+== Exponentielle Verläufe
+FROM 3
+HOOK Ein Seerosenteppich verdoppelt sich jeden Tag. Am 30. Tag ist der See voll. Halb voll war er am 29.
+GOAL Du erkennst exponentielles Wachsen und Abnehmen und liest Verdopplungs- und Halbwertszeit ab.
+T **Exponentiell** heisst: In gleichen Zeitschritten wird mit demselben **Faktor** malgenommen. Zum Vergleich: Linear heisst, dass immer derselbe Betrag **dazukommt**.
+T Als Formel: $y=y_0\cdot b^{t}$. $y_0$ ist der Startwert, $b$ der Faktor pro Zeiteinheit. $b>1$ heisst Wachstum, $0<b<1$ Abnahme. Der radioaktive Zerfall ist ein Beispiel.
+T Im Graphen liest du die **Halbwertszeit** so ab: Startwert halbieren, waagrecht zur Kurve, senkrecht hinunter zur Zeitachse. Dieser Schritt ist **überall auf der Kurve gleich lang**. Genauso geht es mit der Verdopplungszeit.
+T Die Kurve einer Abnahme kommt der Zeitachse immer näher, erreicht sie aber nie.
+K Gleicher Zeitschritt, gleicher Faktor.
+K Halbwertszeit und Verdopplungszeit sind überall auf der Kurve gleich.
+E Faktor aus Prozent :: $5$ Prozent Zunahme pro Jahr heisst Faktor $1{,}05$. $20$ Prozent Abnahme heisst Faktor $0{,}8$.
+D exponentiell :: mit gleichem Faktor pro gleichem Zeitschritt
+D Wachstumsfaktor :: Zahl $b$, mit der pro Zeiteinheit malgenommen wird
+D Verdopplungszeit :: Zeit, in der sich eine exponentiell wachsende Grösse verdoppelt
+D Anfangswert :: Wert zur Zeit $t=0$; im Graphen der Schnittpunkt mit der senkrechten Achse
+M Exponentielles Gesetz :: y=y_0\cdot b^{t} :: $b$ Faktor pro Zeiteinheit, $t$ Anzahl Zeiteinheiten.
+M Mit der Halbwertszeit :: y=y_0\cdot\left(\frac{1}{2}\right)^{\frac{t}{T_{1/2}}} :: Der Exponent zählt die Halbierungen.
+B Aus dem Graphen lesen :: Eine Kurve beginnt bei $80$ Bq. Bei $t=6$ h zeigt sie $40$ Bq, bei $t=12$ h $20$ Bq. Wie viel zeigt sie bei $t=24$ h? :: $5$ Bq
+B> Gleiche Zeitschritte, gleicher Faktor? :: \frac{40}{80}=\frac{20}{40}=\frac{1}{2}
+B> Also exponentiell mit dieser Halbwertszeit. :: T_{1/2}=6\ \mathrm{h}
+B> In $24$ h wird viermal halbiert. :: 80\cdot\left(\frac{1}{2}\right)^4=5\ \mathrm{Bq}
+S Differenz oder Quotient?
+N Nimm Werte in gleichen Abständen. Sind die **Differenzen** gleich, ist es linear: $5, 8, 11, 14$. Sind die **Quotienten** gleich, ist es exponentiell: $5, 10, 20, 40$.
+Q In gleichen Zeitabständen misst man $100$, $80$, $64$, $51{,}2$. Welcher Verlauf passt?
++ exponentielle Abnahme
+- lineare Abnahme
+- umgekehrte Proportionalität zur Zeit
+! Jeder Wert ist das $0{,}8$-fache des vorherigen.
+P# Eine Bakterienkultur verdoppelt sich alle $2$ h. Am Anfang sind es $300$ Bakterien. Wie viele sind es nach $8$ h? :: 4800 ! Vier Verdopplungen: $300\cdot 16$.
+P# Eine Grösse wächst pro Jahr um $10$ Prozent und beginnt bei $200$. Wie gross ist sie nach $2$ Jahren? :: 242 ! $200\cdot 1{,}1^2=200\cdot 1{,}21$.
+S Zeiten ablesen
+N Fange nicht nur beim Startwert an. Von **jedem** Punkt der Kurve bis zur Hälfte seines Werts dauert es gleich lang. So kannst du dein Ablesen prüfen.
+Q# Eine exponentielle Abnahme zeigt $600$ bei $t=2$ s und $150$ bei $t=10$ s. Wie viele Sekunden beträgt die Halbwertszeit? :: 4 ! Zwei Halbierungen in $8$ s.
+P Eine Kurve fällt exponentiell. Nach einer Halbwertszeit ist die Hälfte da. Wie viel ist nach der nächsten da?
++ ein Viertel
+- nichts
+- ein Drittel
+! Die Hälfte vom Rest bleibt.
+W Bei exponentiellem Verlauf ist die Halbwertszeit überall auf der Kurve gleich. :: Der Faktor pro Zeitschritt ändert sich nicht.
+W Eine Zunahme um $3$ Prozent pro Jahr ist exponentiell. :: Jedes Jahr wird mit $1{,}03$ malgenommen.
+F Exponentiell heisst, dass pro Zeitschritt immer gleich viel dazukommt. :: Das wäre linear.
+F Eine exponentiell fallende Kurve erreicht nach zwei Halbwertszeiten die Null. :: Sie ist dann bei einem Viertel.
+C Wird in gleichen Zeitschritten immer mit demselben Faktor malgenommen, ist der Verlauf ___. :: exponentiell :: Die Zeit steht im Exponenten.
+Z Was ist typisch für einen exponentiellen Verlauf?
++ gleicher Faktor in gleichen Zeitschritten
+- gleiche Differenz in gleichen Zeitschritten
+- gleiches Produkt aus Wert und Zeit
+! Gleiche Differenz heisst linear, gleiches Produkt umgekehrt proportional.
+X Welche Zahlenfolge (gleiche Zeitschritte) wächst exponentiell?
++ $3, 6, 12, 24$
+- $3, 6, 9, 12$
+- $3, 12, 27, 48$
+! Der Faktor ist immer $2$. $3, 12, 27, 48$ wächst quadratisch.
+X Ein Kapital verdoppelt sich alle $15$ Jahre. Auf das Wievielfache wächst es in $45$ Jahren?
++ auf das $8$-fache
+- auf das $6$-fache
+- auf das $3$-fache
+! $2^3=8$.
+X Eine Grösse nimmt pro Stunde um $30$ Prozent ab. Wie gross ist der Faktor pro Stunde?
++ $0{,}7$
+- $0{,}3$
+- $1{,}3$
+! Es bleiben $70$ Prozent.
+X Zwei Graphen beginnen bei $100$. A verliert pro Tag $10$, B verliert pro Tag $10$ Prozent. Wer ist nach $10$ Tagen bei null?
++ nur A
+- nur B
+- beide
+! B ist bei $100\cdot 0{,}9^{10}\approx 35$.
+FIG 2.1 0 :: Exponentiell und linear im Vergleich: Ein Sparkonto mit $8$ Prozent Zins und gestrichelt jedes Jahr fix $8$ Euro mehr. Am Anfang sind beide fast gleich.
+FIG 2.2 1
+TPL 2:t1 2:t2 2:t3 2:t5
+TPL {"id": "h2", "title": "Bakterien im Labor", "skill": "Wachstum aus zwei Messungen rekonstruieren", "difficulty": 3, "text": "Eine Bakterienkultur wächst exponentiell. ${t1}$ h nach dem Start zählst du ${b1}$ Tausend Bakterien, ${t2}$ h nach dem Start sind es ${b2}$ Tausend. a) Bestimme die Verdopplungszeit in h. b) Wie viele Tausend Bakterien waren es beim Start? c) Wie viele Stunden nach dem Start sind es ${bz}$ Tausend? Gib alle Ergebnisse auf 2 Dezimalen an und runde erst am Schluss.", "params": [{"name": "t1", "min": 1, "max": 4, "step": 0.5}, {"name": "t2", "min": 4, "max": 10, "step": 0.5}, {"name": "b1", "min": 10, "max": 60, "step": 2}, {"name": "b2", "min": 40, "max": 400, "step": 10}, {"name": "bz", "min": 500, "max": 3000, "step": 100}], "derived": [{"name": "dt", "expr": "t2-t1"}, {"name": "la", "expr": "ln(b2/b1)/dt"}, {"name": "td", "expr": "ln(2)/la"}, {"name": "b0", "expr": "b1*exp(-la*t1)"}, {"name": "tz", "expr": "ln(bz/b0)/la"}], "constraints": ["dt >= 2", "b2 > 1.8*b1", "b2 < 15*b1", "td > 0.7", "td < 5", "b0 > 2", "bz > 1.5*b2"], "answers": [{"label": "a) Verdopplungszeit in h", "kind": "number", "exprs": ["td"], "vars": [], "display": ""}, {"label": "b) Start in Tausend", "kind": "number", "exprs": ["b0"], "vars": [], "display": ""}, {"label": "c) Zeit in h", "kind": "number", "exprs": ["tz"], "vars": [], "display": ""}], "hint": "Zwischen den beiden Messungen kennst du den Wachstumsfaktor und die Zeit. Wie oft hat sich die Zahl in dieser Zeit verdoppelt?", "steps": ["In ${t2} - {t1} = {dt}$ h wächst die Zahl um den Faktor $\\frac{ {b2}}{ {b1}} \\approx {=b2/b1:.4}$.", "Anzahl Verdopplungen $n$: $2^n = {=b2/b1:.4}$, also $n = \\frac{\\ln {=b2/b1:.4}}{\\ln 2} \\approx {=dt/td:.4}$.", "Verdopplungszeit: $T_2 = \\frac{ {dt}}{ {=dt/td:.4}} \\approx {td:.2}$ h.", "Zurück zum Start: ${b1} = y_0\\cdot 2^{ {t1}/T_2}$, also $y_0 = {b1}\\cdot 2^{ -{t1}/T_2} \\approx {b0:.2}$ Tausend.", "Für ${bz}$ Tausend: $2^{t/T_2} = \\frac{ {bz}}{ {b0:.2}}$, also $t = T_2\\cdot\\frac{\\ln({bz}/{b0:.2})}{\\ln 2} \\approx {tz:.2}$ h (mit ungerundeten Werten)."]}

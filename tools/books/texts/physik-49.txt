@@ -1,0 +1,155 @@
+# Halbwertszeit und Abschirmung | 🛡️
+SUM Wie radioaktive Stoffe mit der Zeit abnehmen und womit man sich vor ihrer Strahlung schützt.
+SRC Grund-Wissen – Radioaktivität | https://www.grund-wissen.de/physik/atomphysik/radioaktivitaet.html
+LIC CC BY-NC-SA 3.0
+
+== Die Halbwertszeit
+FROM 1
+HOOK Wann ein einzelner Kern zerfällt, weiss niemand. Wie viele von einer Milliarde Kernen morgen noch da sind, weiss man sehr genau.
+GOAL Du rechnest mit der Halbwertszeit und bestimmst Alter und Restmengen.
+T Radioaktiver Zerfall ist **Zufall**. Jeder Kern hat in jeder Sekunde dieselbe Chance zu zerfallen, egal wie alt er ist. Bei sehr vielen Kernen entsteht daraus eine genaue Regel.
+T Die **Halbwertszeit** $T_{1/2}$ ist die Zeit, nach der die Hälfte der Kerne zerfallen ist. Nach einer weiteren Halbwertszeit ist die Hälfte **vom Rest** zerfallen, nicht alles. Es bleiben also $\frac{1}{2}$, $\frac{1}{4}$, $\frac{1}{8}$ …
+T Als Formel: $N=N_0\cdot\left(\frac{1}{2}\right)^{\frac{t}{T_{1/2}}}$. Der Exponent zählt, wie oft halbiert wurde.
+T Die **Aktivität** sagt, wie viele Kerne pro Sekunde zerfallen. Einheit: **Becquerel**, $1\ \mathrm{Bq}=1\ \frac{1}{\mathrm{s}}$. Sie ist proportional zur Zahl der Kerne und halbiert sich darum im selben Takt.
+K Nach $n$ Halbwertszeiten bleibt $\left(\frac{1}{2}\right)^n$.
+K Die Halbwertszeit gehört zum Nuklid. Temperatur und Druck ändern sie nicht.
+E Werte :: Radon-222: $3{,}8$ Tage. Kohlenstoff-14: $5730$ Jahre. Uran-238: $4{,}5$ Milliarden Jahre.
+D Halbwertszeit :: Zeit, in der die Hälfte der Kerne zerfällt; Zeichen $T_{1/2}$
+D Aktivität :: Anzahl Zerfälle pro Sekunde; Zeichen $A$, Einheit Becquerel
+D Becquerel :: Einheit der Aktivität, $1\ \mathrm{Bq}$ ist ein Zerfall pro Sekunde
+D Nuklid :: Kernsorte mit bestimmter Protonen- und Neutronenzahl
+M Zerfallsgesetz :: N=N_0\cdot\left(\frac{1}{2}\right)^{\frac{t}{T_{1/2}}} :: $N_0$ Anzahl am Anfang, $t$ vergangene Zeit.
+M Zeit aus dem Restanteil :: t=T_{1/2}\cdot\frac{\ln\left(\frac{N_0}{N}\right)}{\ln 2} :: Für Anteile, die keine glatten Halbierungen sind.
+B Wie alt ist das Holz? :: Ein Holzstück enthält noch $25$ Prozent des ursprünglichen Kohlenstoff-14 ($T_{1/2}=5730$ Jahre). Wie alt ist es? :: $11\,460$ Jahre
+B> Wie oft wurde halbiert? :: 0{,}25=\left(\frac{1}{2}\right)^2
+B> Also zwei Halbwertszeiten. :: t=2\cdot 5730
+B> Ausrechnen. :: t=11\,460\ \text{Jahre}
+S Halbieren, halbieren, halbieren
+N Starte mit $800$ Kernen und $T_{1/2}=3$ Tage: nach $3$ Tagen $400$, nach $6$ Tagen $200$, nach $9$ Tagen $100$. Der häufigste Fehler: Nach zwei Halbwertszeiten ist **nicht** alles weg.
+Q# Ein Präparat hat die Halbwertszeit $6$ h und am Anfang $960$ Bq. Wie viele Bq sind es nach $24$ h? :: 60 ! Vier Halbierungen: $960$, $480$, $240$, $120$, $60$.
+P# Von einem Stoff ist nach $40$ Tagen noch $\frac{1}{16}$ da. Wie viele Tage beträgt die Halbwertszeit? :: 10 ! $\frac{1}{16}=\left(\frac{1}{2}\right)^4$, also $40:4=10$.
+P Ein einzelner Kern hat die Halbwertszeit $1$ Stunde. Was weisst du über ihn?
++ Er zerfällt in der nächsten Stunde mit $50$ Prozent Wahrscheinlichkeit
+- Er zerfällt genau nach einer Stunde
+- Er ist in einer halben Stunde halb zerfallen
+! Der Zerfall eines einzelnen Kerns ist Zufall.
+S Mit der Formel
+N Ist die Zeit kein Vielfaches der Halbwertszeit, brauchst du den **Exponenten**. Nach $5$ Tagen bei $T_{1/2}=8$ Tage bleiben $\left(\frac{1}{2}\right)^{5/8}\approx 0{,}65$, also $65$ Prozent.
+Q# Radon-222 hat die Halbwertszeit $3{,}8$ Tage. Wie viel Prozent sind nach $10$ Tagen noch da? Runde auf eine Nachkommastelle. :: 100*(1/2)^(10/3.8) ! $\left(\frac{1}{2}\right)^{2{,}63}\approx 0{,}161$.
+P# Eine Quelle hat heute $400$ Bq und $T_{1/2}=30$ Jahre. Wie viele Bq hatte sie vor $60$ Jahren? :: 1600 ! Rückwärts wird verdoppelt: $400$, $800$, $1600$.
+W Nach drei Halbwertszeiten ist noch ein Achtel der Kerne da. :: $\left(\frac{1}{2}\right)^3=\frac{1}{8}$.
+W Die Aktivität einer Quelle halbiert sich in jeder Halbwertszeit. :: Sie ist proportional zur Zahl der Kerne.
+F Nach zwei Halbwertszeiten ist alles zerfallen. :: Es bleibt ein Viertel.
+F Erhitzt man einen radioaktiven Stoff, zerfällt er schneller. :: Die Halbwertszeit ändert sich dadurch nicht.
+C Ein Zerfall pro Sekunde ist ein ___. :: Becquerel | Bq :: Nach einem französischen Physiker.
+O Bringe in Ordnung: das Alter eines Fundes mit C-14 bestimmen :: Restanteil des C-14 messen :: Anzahl Halbierungen bestimmen :: mit der Halbwertszeit malnehmen
+Z Was ist die Halbwertszeit?
++ die Zeit, in der die Hälfte der Kerne zerfällt
+- die halbe Zeit, bis alle Kerne zerfallen sind
+- die Zeit, in der ein Kern halb zerfällt
+! Ein Zeitpunkt, an dem sicher alles zerfallen ist, lässt sich nicht angeben.
+X Ein Nuklid hat $T_{1/2}=5$ Jahre. Welcher Anteil ist nach $15$ Jahren zerfallen?
++ $\frac{7}{8}$
+- $\frac{1}{8}$
+- $\frac{2}{3}$
+! Übrig ist $\frac{1}{8}$, zerfallen also $\frac{7}{8}$.
+X Eine Quelle hat $2000$ Bq. Nach welcher Zeit sind es $500$ Bq, wenn $T_{1/2}=12$ Jahre ist?
++ nach $24$ Jahren
+- nach $48$ Jahren
+- nach $18$ Jahren
+! Zweimal halbieren.
+X Zwei Quellen haben gleich viele Kerne. Quelle P hat eine kurze, Quelle Q eine lange Halbwertszeit. Was gilt zu Beginn?
++ P hat die grössere Aktivität
+- Q hat die grössere Aktivität
+- Beide haben dieselbe Aktivität
+! Bei P zerfallen pro Sekunde mehr Kerne.
+X Warum eignet sich Kohlenstoff-14 ($T_{1/2}=5730$ Jahre) nicht für Dinosaurierknochen ($65$ Millionen Jahre und älter)?
++ Es ist praktisch nichts mehr davon übrig
+- Es ist noch fast alles davon übrig
+- Dinosaurier enthielten keinen Kohlenstoff
+! Das wären über zehntausend Halbierungen.
+FIG 1.0 intro :: Gelb sind die Kerne, die noch da sind. In jeder Halbwertszeit zerfällt die Hälfte vom Rest, nicht jedes Mal gleich viele.
+FIG 1.3 1
+TPL 1:t1 1:t2 1:t3 1:t5
+TPL {"id": "h1", "title": "Wie alt ist das Holz?", "skill": "Altersbestimmung mit C-14", "difficulty": 3, "text": "In einer Höhle findet man ein altes Holzstück. Es enthält ${mc}$ g Kohlenstoff und hat heute eine C-14-Aktivität von ${ak}$ Bq. Lebendes Holz hat $0{,}23$ Bq pro Gramm Kohlenstoff. Die Halbwertszeit von C-14 beträgt $5730$ Jahre. a) Welche Aktivität hatte das Stück, als der Baum starb (in Bq)? b) Wie alt ist es (auf ganze Jahre gerundet)? c) Welche Aktivität in Bq hat es in ${tz}$ Jahren (auf 2 Dezimalen)?", "params": [{"name": "mc", "min": 4, "max": 20, "step": 1}, {"name": "ak", "min": 0.4, "max": 4, "step": 0.05}, {"name": "tz", "min": 1000, "max": 6000, "step": 500}], "derived": [{"name": "a0", "expr": "0.23*mc"}, {"name": "tt", "expr": "5730*log(a0/ak,2)"}, {"name": "az", "expr": "ak*0.5^(tz/5730)"}], "constraints": ["ak < 0.85*a0", "ak > 0.15*a0"], "answers": [{"label": "a) Aktivität in Bq", "kind": "number", "exprs": ["a0"], "vars": [], "display": ""}, {"label": "b) Alter in Jahren", "kind": "number", "exprs": ["round(tt,0)"], "vars": [], "display": ""}, {"label": "c) Aktivität in Bq", "kind": "number", "exprs": ["az"], "vars": [], "display": ""}], "hint": "Bestimme zuerst die Aktivität am Anfang. Die Zeit bekommst du aus dem Verhältnis von Anfangs- und heutiger Aktivität.", "steps": ["Anfang: $A_0 = {mc}\\cdot 0{,}23 = {a0}$ Bq.", "Die Aktivität nimmt wie die Zahl der Kerne ab, weil die Aktivität proportional zur Zahl der Kerne ist: ${ak} = {a0}\\cdot\\left(\\frac12\\right)^{t/5730}$.", "Auflösen nach $t$: $t = 5730\\cdot\\log_2\\left(\\frac{ {a0}}{ {ak}}\\right)$.", "$\\frac{ {a0}}{ {ak}} \\approx {=a0/ak:.4}$ und $\\log_2({=a0/ak:.4}) = \\frac{\\ln {=a0/ak:.4}}{\\ln 2} \\approx {=log(a0/ak,2):.4}$.", "$t \\approx {=round(tt,0)}$ Jahre.", "In ${tz}$ Jahren: $A = {ak}\\cdot\\left(\\frac12\\right)^{ {tz}/5730} \\approx {az:.2}$ Bq. Du darfst von heute aus rechnen, weil jeder Zeitpunkt als Start dienen kann."]}
+
+== Strahlung abschirmen
+FROM 1
+HOOK Gegen Alphastrahlung schützt ein Blatt Papier. Gammastrahlung kommt sogar durch eine Betonwand zum Teil hindurch.
+GOAL Du ordnest jeder Strahlungsart eine passende Abschirmung zu und rechnest mit der Halbwertsdicke.
+T Strahlung schlägt Elektronen aus Atomen heraus, sie **ionisiert**. Das schädigt Zellen. Je stärker eine Strahlung ionisiert, desto schneller verliert sie ihre Energie, und desto **weniger weit** kommt sie.
+T **Alpha** ionisiert sehr stark. Einige Zentimeter Luft, ein Blatt Papier oder die äusserste Hautschicht halten sie auf. Gefährlich ist sie, wenn man den Stoff **einatmet oder isst**. **Beta** kommt in Luft bis einige Meter weit. Ein paar Millimeter Aluminium genügen.
+T **Gamma** dringt tief ein und wird nie ganz gestoppt, nur **abgeschwächt**: durch dicke Schichten aus Blei oder Beton. Die **Halbwertsdicke** ist die Schichtdicke, die die Hälfte durchlässt. Jede weitere Halbwertsdicke halbiert den Rest.
+T Wie stark die Strahlung einen Menschen belastet, misst die **Dosis**. Ihre Einheit ist das Sievert ($\mathrm{Sv}$), kleine Werte gibt man in Mikrosievert ($\mathrm{\mu Sv}$) an. Die **Dosisleistung** ist die Dosis pro Stunde.
+T Vier Regeln schützen: **Abstand** halten, kurz **aufhalten**, **abschirmen** und nichts davon in den Körper **aufnehmen**.
+K $\alpha$: Papier. $\beta$: einige mm Aluminium. $\gamma$: dickes Blei oder Beton.
+K Nach $n$ Halbwertsdicken kommt $\left(\frac{1}{2}\right)^n$ durch.
+E Beim Röntgen :: Auch Röntgenstrahlen sind elektromagnetisch. Darum gehen die Fachleute hinter eine Schutzwand und halten so auch Abstand.
+D Abschirmung :: Material, das Strahlung aufhält oder abschwächt
+D ionisieren :: Elektronen aus Atomen herausschlagen
+D Halbwertsdicke :: Schichtdicke, die die Hälfte der Gammastrahlung durchlässt; Zeichen $d_{1/2}$
+D Reichweite von Strahlung :: Strecke, die geladene Teilchen in einem Stoff zurücklegen, bevor sie stoppen
+M Abschwächung von Gammastrahlung :: I=I_0\cdot\left(\frac{1}{2}\right)^{\frac{d}{d_{1/2}}} :: $I_0$ Intensität vorher, $d$ Schichtdicke.
+B Wie dick muss das Blei sein? :: Die Halbwertsdicke von Blei ist für eine Gammaquelle $1{,}3$ cm. Es soll nur noch $\frac{1}{8}$ durchkommen. :: $d=3{,}9$ cm
+B> Anzahl Halbierungen. :: \frac{1}{8}=\left(\frac{1}{2}\right)^3
+B> Dreimal die Halbwertsdicke. :: d=3\cdot 1{,}3=3{,}9\ \mathrm{cm}
+S Welches Material genügt?
+N Alphateilchen sind gross und doppelt geladen, sie stossen dauernd an. Gammastrahlen haben keine Ladung und treffen selten. Darum ist die Reihenfolge der **Durchdringung** $\alpha<\beta<\gamma$.
+Q Welche Abschirmung genügt für reine Betastrahlung?
++ einige Millimeter Aluminium
+- ein einzelnes Blatt Papier
+- eine dünne Schicht Luft von einem Zentimeter
+! Papier hält nur Alphastrahlung sicher auf.
+P Warum ist ein Alphastrahler in der Lunge besonders gefährlich?
++ Er gibt seine ganze Energie auf kurzer Strecke an das Gewebe ab
+- Seine Strahlung dringt durch den ganzen Körper nach aussen
+- Alphastrahlung wird in der Lunge zu Gammastrahlung
+! Von aussen hält schon die Haut die Alphastrahlung auf.
+P Hinter einem Blatt Papier misst man nichts mehr, davor viel. Welche Strahlung sendet die Quelle aus?
++ Alphastrahlung
+- Betastrahlung
+- Gammastrahlung
+! Nur sie wird vom Papier ganz gestoppt.
+S Mit der Halbwertsdicke rechnen
+N Das geht genau wie bei der Halbwertszeit. Bei $4$ Halbwertsdicken bleiben $\frac{1}{16}$, also gut **$6$ Prozent**.
+Q# Ein Beton hat für eine Gammaquelle die Halbwertsdicke $6$ cm. Wie viel Prozent der Strahlung kommen durch $18$ cm? :: 12.5 ! Drei Halbierungen: $\frac{1}{8}$.
+P# Blei hat für eine Gammaquelle die Halbwertsdicke $1{,}3$ cm. Wie dick in cm muss es sein, damit nur $\frac{1}{32}$ durchkommt? :: 6.5 ! $\frac{1}{32}=\left(\frac{1}{2}\right)^5$, also $5\cdot 1{,}3$.
+P Kann man Gammastrahlung mit genug Blei vollständig aufhalten?
++ Nein, sie wird immer nur weiter abgeschwächt
+- Ja, ab zwei Halbwertsdicken kommt nichts mehr durch
+- Ja, schon ein dünnes Bleiblech hält alles auf
+! Nach jeder Halbwertsdicke bleibt die Hälfte vom Rest.
+W Gammastrahlung dringt tiefer ein als Betastrahlung. :: Sie ist ungeladen und ionisiert schwächer.
+W Abstand von der Quelle verringert die Strahlenbelastung. :: Die Strahlung verteilt sich auf eine grössere Fläche.
+F Alphastrahlung ist harmlos, auch wenn man den Stoff einatmet. :: Im Körper richtet sie besonders viel Schaden an.
+F Zwei Halbwertsdicken halten Gammastrahlung ganz auf. :: Ein Viertel kommt durch.
+C Schlägt Strahlung Elektronen aus Atomen heraus, nennt man das ___. :: ionisieren | Ionisieren | Ionisation :: Das Atom ist danach elektrisch geladen.
+Z Welche Strahlung braucht die dickste Abschirmung?
++ Gammastrahlung
+- Alphastrahlung
+- Betastrahlung
+! Für sie nimmt man dickes Blei oder Beton.
+X Welche Zuordnung stimmt?
++ Alpha: Papier, Beta: Aluminium, Gamma: Blei
+- Alpha: Blei, Beta: Papier, Gamma: Aluminium
+- Alpha: Aluminium, Beta: Blei, Gamma: Papier
+! Je durchdringender, desto dichter und dicker.
+X Hinter $2$ cm eines Materials bleibt die Hälfte einer Gammastrahlung. Wie viel bleibt hinter $6$ cm?
++ $\frac{1}{8}$
+- $\frac{1}{6}$
+- $\frac{1}{3}$
+! Drei Halbwertsdicken.
+X Eine Quelle sendet Beta- und Gammastrahlung aus und steckt hinter $5$ mm Aluminium. Was kommt vor allem noch durch?
++ die Gammastrahlung
+- die Betastrahlung
+- beide unverändert
+! Das Aluminium hält die Betateilchen auf.
+X Welche Massnahme schützt nicht vor äusserer Gammastrahlung?
++ ein Blatt Papier davorhalten
+- den Abstand vergrössern
+- die Zeit in der Nähe verkürzen
+! Papier schwächt Gammastrahlung praktisch nicht.
+FIG 2.1 0
+FIG 2.3 1
+TPL 2:t6 2:t7
+TPL {"id": "h1", "title": "Arbeiten hinter der Bleiwand", "skill": "Dosisleistung, Aufenthaltszeit und zusätzliche Abschirmung", "difficulty": 3, "text": "Eine Gammaquelle erzeugt an einem Arbeitsplatz ohne Schutz ${i0}$ µSv pro Stunde. Davor steht eine ${xb}$ cm dicke Bleiwand. Die Halbwertsdicke beträgt für Blei $1{,}3$ cm und für Beton $6{,}6$ cm. a) Wie gross ist die Dosisleistung hinter der Bleiwand (in µSv/h)? b) Wie viele Stunden darf man dort arbeiten, bis die Dosis ${dm}$ µSv erreicht ist? c) Die Dosisleistung soll auf ${li}$ µSv/h sinken. Wie dick muss eine zusätzliche Betonwand sein (in cm)? Gib alle Ergebnisse auf 2 Dezimalen an.", "params": [{"name": "i0", "min": 300, "max": 2000, "step": 50}, {"name": "xb", "min": 2, "max": 6, "step": 0.5}, {"name": "dm", "min": 50, "max": 300, "step": 50}, {"name": "li", "min": 2, "max": 10, "step": 1}], "derived": [{"name": "i1", "expr": "i0*0.5^(xb/1.3)"}, {"name": "tt", "expr": "dm/i1"}, {"name": "xc", "expr": "6.6*log(i1/li,2)"}], "constraints": ["i1 > 2.5*li"], "answers": [{"label": "a) Dosisleistung in µSv/h", "kind": "number", "exprs": ["i1"], "vars": [], "display": ""}, {"label": "b) Zeit in h", "kind": "number", "exprs": ["tt"], "vars": [], "display": ""}, {"label": "c) Beton in cm", "kind": "number", "exprs": ["xc"], "vars": [], "display": ""}], "hint": "Rechne zuerst aus, wie viele Halbwertsdicken die Bleiwand hat.", "steps": ["Das Blei hat $\\frac{ {xb}}{1{,}3} \\approx {=xb/1.3:.3}$ Halbwertsdicken.", "Dosisleistung dahinter: ${i0}\\cdot\\left(\\frac12\\right)^{ {xb}/1{,}3} \\approx {i1:.2}$ µSv/h.", "Dosis = Dosisleistung mal Zeit, also $t = \\frac{ {dm}}{ {i1:.2}} \\approx {tt:.2}$ h.", "Der Beton muss die Strahlung von ${i1:.2}$ auf ${li}$ µSv/h schwächen: $\\left(\\frac12\\right)^{d/6{,}6} = \\frac{ {li}}{ {i1:.2}}$.", "Nötige Halbwertsdicken: $\\log_2\\left(\\frac{ {i1:.2}}{ {li}}\\right) \\approx {=log(i1/li,2):.3}$.", "Dicke: $d = 6{,}6\\cdot {=log(i1/li,2):.3} \\approx {xc:.2}$ cm."]}

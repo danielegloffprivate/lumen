@@ -1,0 +1,162 @@
+# Aufbau des Atoms und Kernkraft | ⚛️
+SUM Protonen, Neutronen und Elektronen, die Schreibweise der Kerne und warum der Kern nicht auseinanderfliegt.
+SRC Grund-Wissen – Aufbau der Materie | https://www.grund-wissen.de/physik/atomphysik/aufbau-der-materie.html
+LIC CC BY-NC-SA 3.0
+
+== Kern und Hülle
+FROM 1
+HOOK Wäre der Atomkern so gross wie eine Kirsche, hätte das ganze Atom einen Kilometer Durchmesser.
+GOAL Du nennst die Bausteine des Atoms und liest die Schreibweise eines Kerns.
+T Ein Atom besteht aus einem winzigen, schweren **Atomkern** und einer grossen, fast leeren **Hülle**. In der Hülle sind die **Elektronen**, sie sind negativ. Im Kern sitzen die **Protonen** (positiv) und die **Neutronen** (ungeladen). Protonen und Neutronen heissen zusammen **Nukleonen**.
+T Ein Atom ist etwa $10^{-10}$ m gross, der Kern nur rund $10^{-15}$ bis $10^{-14}$ m. Trotzdem steckt über $99{,}9$ Prozent der Masse im Kern, denn ein Proton ist rund $1836$-mal so schwer wie ein Elektron.
+T Die Zahl der Protonen heisst **Kernladungszahl** $Z$ (auch Ordnungszahl). Sie legt das **Element** fest. Ein neutrales Atom hat gleich viele Elektronen wie Protonen. Die **Massenzahl** $A$ zählt alle Nukleonen: $A=Z+N$, mit der Neutronenzahl $N$.
+T Man schreibt $^{A}_{Z}\mathrm{X}$, zum Beispiel $^{12}_{6}\mathrm{C}$. Atome desselben Elements mit verschieden vielen Neutronen heissen **Isotope**, etwa $^{12}_{6}\mathrm{C}$ und $^{14}_{6}\mathrm{C}$.
+K $A=Z+N$: oben steht $A$, unten $Z$.
+K $Z$ bestimmt das Element.
+K Isotope: gleiches $Z$, verschiedenes $N$.
+E Uran :: $^{238}_{92}\mathrm{U}$ hat $92$ Protonen und $238-92=146$ Neutronen.
+D Atomkern :: winziges, positives Zentrum des Atoms aus Protonen und Neutronen
+D Nukleon :: Kernbaustein, also Proton oder Neutron
+D Kernladungszahl :: Anzahl Protonen im Kern; Zeichen $Z$; gleich der Ordnungszahl im Periodensystem
+D Massenzahl :: Anzahl Protonen plus Neutronen; Zeichen $A$
+D Isotope :: Atome desselben Elements mit verschiedener Neutronenzahl
+M Massenzahl :: A=Z+N :: $Z$ Protonen, $N$ Neutronen.
+S Die drei Bausteine
+N **Proton**: Ladung $+e$, Masse $1{,}673\cdot 10^{-27}$ kg. **Neutron**: Ladung $0$, fast gleich schwer. **Elektron**: Ladung $-e$, Masse $9{,}1\cdot 10^{-31}$ kg.
+N Nimmt man einem Atom Elektronen weg oder gibt welche dazu, entsteht ein **Ion**. Der Kern bleibt dabei gleich.
+Q Wo steckt fast die ganze Masse eines Atoms?
++ im Kern
+- in der Hülle
+- gleichmässig im ganzen Atom
+! Die Nukleonen sind rund $1800$-mal so schwer wie die Elektronen.
+P Ein Atom verliert ein Elektron. Was ist es danach?
++ ein positives Ion desselben Elements
+- ein negatives Ion desselben Elements
+- ein Atom eines anderen Elements
+! Die Protonenzahl ändert sich nicht, es überwiegt jetzt die positive Ladung.
+S Kerne lesen
+N Bei $^{27}_{13}\mathrm{Al}$ steht oben **$A=27$**, unten **$Z=13$**. Also $13$ Protonen und $27-13=14$ Neutronen.
+Q# Wie viele Neutronen hat der Kern $^{56}_{26}\mathrm{Fe}$? :: 30 ! $56-26=30$.
+P# Ein neutrales Atom hat $17$ Elektronen und $18$ Neutronen. Wie gross ist seine Massenzahl? :: 35 ! $17$ Protonen plus $18$ Neutronen.
+P Welche zwei Kerne sind Isotope desselben Elements?
++ $^{35}_{17}\mathrm{X}$ und $^{37}_{17}\mathrm{Y}$
+- $^{14}_{6}\mathrm{X}$ und $^{14}_{7}\mathrm{Y}$
+- $^{40}_{18}\mathrm{X}$ und $^{40}_{20}\mathrm{Y}$
+! Gleiches $Z$, verschiedenes $A$.
+W Der Kern ist rund zehntausend- bis hunderttausendmal kleiner als das Atom. :: $10^{-15}$ bis $10^{-14}$ m gegen $10^{-10}$ m.
+W Isotope eines Elements haben gleich viele Protonen. :: Sonst wäre es ein anderes Element.
+F Die Massenzahl zählt Protonen und Elektronen. :: Sie zählt Protonen und Neutronen.
+F Ein Neutron hat die Ladung $-e$. :: Es ist ungeladen.
+C Protonen und Neutronen heissen zusammen ___. :: Nukleonen :: Von «nucleus», Kern.
+Z Was legt fest, zu welchem Element ein Atom gehört?
++ die Zahl der Protonen
+- die Zahl der Neutronen
+- die Massenzahl
+! Das ist die Kernladungszahl $Z$.
+X Wie viele Protonen, Neutronen und Elektronen hat ein neutrales Atom $^{23}_{11}\mathrm{Na}$?
++ $11$ Protonen, $12$ Neutronen, $11$ Elektronen
+- $11$ Protonen, $23$ Neutronen, $11$ Elektronen
+- $12$ Protonen, $11$ Neutronen, $12$ Elektronen
+! $23-11=12$.
+X Warum sind $^{1}_{1}\mathrm{H}$ und $^{2}_{1}\mathrm{H}$ beide Wasserstoff?
++ Beide haben ein Proton
+- Beide haben ein Neutron
+- Beide haben dieselbe Masse
+! Das zweite Isotop hat ein Neutron mehr.
+X Was füllt den grössten Teil eines Atoms?
++ die fast leere Hülle
+- der dichte Kern
+- die Protonen
+! Der Kern ist winzig im Vergleich zum Atom.
+X Ein Kern hat $A=40$ und $N=22$. Welches $Z$ hat er?
++ $18$
+- $62$
+- $22$
+! $Z=A-N=40-22$.
+FIG 1.0 intro
+FIG 1.1 1
+TPL {"id": "t1", "title": "Neutronenzahl", "skill": "N = A − Z", "difficulty": 1, "text": "Ein Kern hat die Massenzahl $A = {A}$ und die Kernladungszahl $Z = {Z}$. Wie viele Neutronen hat er?", "params": [{"name": "Z", "min": 2, "max": 90, "step": 1, "exclude": []}, {"name": "k", "min": 0, "max": 50, "step": 1, "exclude": []}], "derived": [{"name": "N", "expr": "Z+k"}, {"name": "A", "expr": "Z+N"}], "constraints": ["k <= 0.55*Z"], "answers": [{"label": "N", "kind": "number", "exprs": ["A-Z"], "vars": [], "display": "{N}"}], "hint": "Massenzahl minus Protonenzahl.", "steps": ["$N = A - Z = {A} - {Z} = {N}$"]}
+TPL {"id": "t2", "title": "Massenzahl", "skill": "A = Z + N", "difficulty": 1, "text": "Ein neutrales Atom hat ${Z}$ Elektronen und ${N}$ Neutronen. Wie gross ist die Massenzahl?", "params": [{"name": "Z", "min": 2, "max": 90, "step": 1, "exclude": []}, {"name": "k", "min": 0, "max": 50, "step": 1, "exclude": []}], "derived": [{"name": "N", "expr": "Z+k"}], "constraints": ["k <= 0.55*Z"], "answers": [{"label": "A", "kind": "number", "exprs": ["Z+N"], "vars": [], "display": "{=Z+N}"}], "hint": "Im neutralen Atom gilt: Elektronenzahl = Protonenzahl.", "steps": ["$Z = {Z}$ (gleich der Elektronenzahl)", "$A = Z + N = {Z} + {N} = {=Z+N}$"]}
+TPL 1:t3
+TPL {"id": "t6", "title": "Massstab Kern–Atom", "skill": "Verhältnis 1 : 100 000", "difficulty": 1, "text": "Ein Modellkern hat ${d}\\,{\\rm mm}$ Durchmesser. Ein Atom ist etwa 100 000-mal so gross wie sein Kern. Wie viele Meter gross ist das ganze Modellatom?", "params": [{"name": "d", "min": 1, "max": 20, "step": 1, "exclude": []}], "derived": [], "constraints": [], "answers": [{"label": "Atom (m)", "kind": "number", "exprs": ["d*100"], "vars": [], "display": "{=d*100}"}], "hint": "Mit 100 000 multiplizieren, dann mm in m umrechnen.", "steps": ["${d}\\,{\\rm mm}\\cdot 100\\,000 = {=d*100000}\\,{\\rm mm}$", "$= {=d*100}\\,{\\rm m}$"]}
+TPL 1:h3
+
+== Warum der Kern zusammenhält
+FROM 1
+HOOK Im Kern sitzen positive Protonen dicht gedrängt. Eigentlich müsste er sofort auseinanderfliegen.
+GOAL Du begründest, warum es eine Kernkraft geben muss, und beschreibst ihre Eigenschaften.
+T Gleichartige Ladungen stossen sich ab. Im Kern sind Protonen nur etwa $2\cdot 10^{-15}$ m voneinander entfernt. Nach Coulomb gibt das rund **$58$ N** zwischen zwei Protonen. Für ein so leichtes Teilchen ist das eine gewaltige Kraft.
+T Die Gravitation kann sie nicht ausgleichen: Sie ist zwischen Protonen rund $10^{36}$-mal kleiner. Weil Kerne trotzdem bestehen, muss es eine weitere, anziehende Kraft geben: die **Kernkraft** (starke Wechselwirkung).
+T Sie wirkt zwischen **allen Nukleonen**, also auch zwischen Neutronen, unabhängig von der Ladung. Auf kurze Distanz ist sie viel stärker als die Abstossung. Ihre **Reichweite** ist aber winzig: nur etwa bis zum nächsten Nachbarn.
+T Neutronen wirken wie Klebstoff: Sie ziehen an, ohne abzustossen. Grosse Kerne brauchen darum **mehr Neutronen als Protonen**. Denn die Abstossung reicht durch den ganzen Kern, die Kernkraft nur zu den Nachbarn. Kerne mit mehr als $82$ Protonen sind nicht mehr stabil.
+K Ohne Kernkraft würde die Abstossung der Protonen den Kern sprengen.
+K Kernkraft: sehr stark, sehr kurze Reichweite, für Protonen und Neutronen gleich.
+K Zu grosse Kerne sind instabil.
+E Helium :: Zwei Protonen allein halten nicht zusammen. Mit zwei Neutronen dazu entsteht der sehr stabile Kern $^{4}_{2}\mathrm{He}$.
+D Kernkraft :: anziehende Kraft zwischen Nukleonen mit sehr kurzer Reichweite
+D starke Wechselwirkung :: Grundkraft der Natur, von der die Kernkraft stammt
+D Reichweite :: Abstand, bis zu dem eine Kraft spürbar wirkt
+D stabiler Kern :: Kern, der nicht von selbst zerfällt
+M Abstossung zweier Protonen :: F=k\cdot\frac{e^2}{r^2} :: $k=8{,}99\cdot 10^{9}\ \frac{\mathrm{N\cdot m^2}}{\mathrm{C^2}}$, $e=1{,}602\cdot 10^{-19}$ C.
+B Wie stark stossen sich zwei Protonen ab? :: Zwei Protonen im Kern sind $2\cdot 10^{-15}$ m voneinander entfernt. Wie gross ist die Coulombkraft? :: $F\approx 58$ N
+B> Gesetz von Coulomb. :: F=8{,}99\cdot 10^{9}\cdot\frac{(1{,}602\cdot 10^{-19})^2}{(2\cdot 10^{-15})^2}
+B> Zähler und Nenner quadrieren. :: F=8{,}99\cdot 10^{9}\cdot\frac{2{,}566\cdot 10^{-38}}{4\cdot 10^{-30}}
+B> Ausrechnen. :: F\approx 58\ \mathrm{N}
+S Zwei Kräfte im Wettstreit
+N Die elektrische Abstossung nimmt mit dem Abstand langsam ab und wirkt zwischen **allen** Protonen. Die Kernkraft ist auf kurze Distanz stärker, fällt aber nach wenigen $10^{-15}$ m **fast auf null**.
+Q Warum muss es neben der elektrischen Kraft noch eine Kernkraft geben?
++ Die Protonen stossen sich ab, der Kern hält aber zusammen
+- Die Neutronen stossen sich ab, der Kern hält aber zusammen
+- Die Elektronen würden sonst in den Kern hineinstürzen
+! Neutronen sind ungeladen und stossen sich elektrisch nicht ab.
+P Zwischen welchen Teilchen wirkt die Kernkraft?
++ zwischen allen Protonen und Neutronen, die sich nahe sind
+- nur zwischen Protonen und Neutronen, nicht zwischen gleichen
+- nur zwischen Protonen und Elektronen
+! Sie fragt nicht nach der Ladung.
+P# Der Abstand zweier Protonen wird von $2\cdot 10^{-15}$ m auf $4\cdot 10^{-15}$ m verdoppelt. Auf den wievielten Teil sinkt die Coulombkraft? Gib die Zahl an, durch die man teilt. :: 4 ! Doppelter Abstand, ein Viertel der Kraft.
+S Neutronen als Klebstoff
+N Leichte Kerne haben etwa gleich viele Neutronen wie Protonen, zum Beispiel $^{16}_{8}\mathrm{O}$. Blei-208 hat $82$ Protonen und **$126$ Neutronen**.
+Q Warum brauchen schwere Kerne einen Überschuss an Neutronen?
++ Neutronen ziehen mit der Kernkraft an, ohne abzustossen
+- Neutronen machen mit ihrer Ladung die Protonen neutral
+- Neutronen halten die Elektronen in der Hülle fest
+! So überwiegt die Anziehung trotz vieler Protonen.
+P Warum gibt es keine beliebig grossen stabilen Kerne?
++ Die Abstossung reicht durch den ganzen Kern, die Kernkraft nur zu den Nachbarn
+- Die Kernkraft reicht durch den ganzen Kern, die Abstossung nur zu den Nachbarn
+- Die Neutronen werden in grossen Kernen negativ geladen und stossen sich ab
+! Jedes weitere Proton wird von allen anderen abgestossen, aber nur von wenigen angezogen.
+W Die Kernkraft wirkt auch zwischen zwei Neutronen. :: Sie ist unabhängig von der Ladung.
+W Schwere stabile Kerne haben mehr Neutronen als Protonen. :: Blei-208 hat $126$ Neutronen und $82$ Protonen.
+F Die Gravitation hält den Atomkern zusammen. :: Sie ist viel zu schwach.
+F Die Kernkraft ist auch im Abstand von einem Meter noch stark. :: Sie reicht nur wenige $10^{-15}$ m weit.
+C Die Kraft, die Protonen und Neutronen zusammenhält, heisst ___. :: Kernkraft | starke Kraft | starke Wechselwirkung :: Sehr stark, aber nur zwischen direkten Nachbarn.
+Z Welche Kraft drückt den Kern auseinander?
++ die elektrische Abstossung der Protonen
+- die elektrische Abstossung der Neutronen
+- die starke Wechselwirkung
+! Neutronen sind ungeladen, und die starke Wechselwirkung zieht an.
+X Welche Eigenschaft hat die Kernkraft?
++ sehr stark, aber nur über winzige Abstände
+- sehr schwach, aber über beliebig grosse Abstände
+- gleich stark wie die Gravitation im Kern
+! Bei wenigen $10^{-15}$ m ist Schluss.
+X Zwei Protonen nähern sich langsam aus grosser Entfernung. Was spüren sie zuerst?
++ die elektrische Abstossung
+- die Anziehung der Kernkraft
+- gar keine Kraft
+! Die Kernkraft wirkt erst bei winzigem Abstand.
+X Was geschähe mit einem Heliumkern ohne Kernkraft?
++ Die beiden Protonen würden auseinanderfliegen
+- Die beiden Neutronen würden die Protonen festhalten
+- Die Elektronen der Hülle würden ihn zusammendrücken
+! Nur die Kernkraft gleicht die Abstossung aus.
+X Warum hat ein Kern wie $^{238}_{92}\mathrm{U}$ so viele Neutronen?
++ um die Abstossung seiner Protonen auszugleichen
+- um seine Elektronen elektrisch auszugleichen
+- um chemisch ein anderes Element zu sein
+! Neutronen bringen zusätzliche Anziehung.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.2 1 :: Gelb ist ein Proton am Rand. Der gestrichelte Kreis zeigt, wie weit die Kernkraft reicht. Die elektrische Kraft reicht durch den ganzen Kern.

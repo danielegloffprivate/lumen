@@ -1,0 +1,83 @@
+# Der spezifische Widerstand | 🧵
+SUM Wie der Widerstand eines Drahts von Material, Länge und Querschnitt abhängt.
+SRC Grund-Wissen – Stromstärke, Spannung und Widerstand | https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/stromstaerke-spannung-widerstand.html
+LIC CC BY-NC-SA 3.0
+
+== Länge, Querschnitt, Material
+FROM 1
+HOOK Warum wird der Toaster rot, sein Kabel aber nicht? Beide führen denselben Strom.
+GOAL Du erklärst den spezifischen Widerstand und berechnest den Widerstand eines Drahts.
+T Der Widerstand eines Drahts hängt von drei Dingen ab. **Länge** $l$: Doppelt so lang heisst doppelt so viel Widerstand, wie zwei Drähte in Reihe. **Querschnitt** $A$: Doppelt so dick in der Fläche heisst halber Widerstand, wie zwei Drähte parallel.
+T Das dritte ist das **Material**. Es wird durch den **spezifischen Widerstand** $\rho$ (Rho) beschrieben. Zusammen: $R=\rho\cdot\frac{l}{A}$.
+T Praktisch ist die Einheit $\frac{\Omega\cdot\mathrm{mm^2}}{\mathrm{m}}$: $\rho$ ist dann der Widerstand eines Drahts von $1$ m Länge und $1\ \mathrm{mm^2}$ Querschnitt. Du setzt $l$ in m und $A$ in $\mathrm{mm^2}$ ein.
+T Werte in dieser Einheit: Kupfer $0{,}017$; Aluminium $0{,}027$; Konstantan $0{,}5$. Gute Leiter haben ein kleines $\rho$. Isolatoren wie Glas haben ein riesiges.
+K $R=\rho\cdot\frac{l}{A}$
+K $\rho$ gehört zum Material, $R$ zum einzelnen Draht.
+E Toaster :: Das Kabel ist dick und aus Kupfer. Der Heizdraht ist dünn und aus einer Legierung mit grossem $\rho$. Fast die ganze Wärme entsteht darum im Heizdraht.
+D spezifischer Widerstand :: Materialwert für den Widerstand; Zeichen $\rho$, Einheit $\frac{\Omega\cdot\mathrm{mm^2}}{\mathrm{m}}$ oder $\Omega\cdot\mathrm{m}$
+D Querschnittsfläche :: Fläche, die man beim geraden Durchschneiden des Drahts sieht; Zeichen $A$
+D Konstantan :: Legierung, deren Widerstand sich mit der Temperatur kaum ändert
+M Widerstand eines Drahts :: R=\rho\cdot\frac{l}{A} :: $l$ in m, $A$ in $\mathrm{mm^2}$, $\rho$ in $\frac{\Omega\cdot\mathrm{mm^2}}{\mathrm{m}}$.
+M Runder Draht :: A=\pi\cdot\left(\frac{d}{2}\right)^2 :: $d$ ist der Durchmesser.
+B Verlängerungskabel :: Ein Kupferkabel ($\rho=0{,}017\ \frac{\Omega\cdot\mathrm{mm^2}}{\mathrm{m}}$) ist $30$ m lang, $A=1{,}5\ \mathrm{mm^2}$. Welchen Widerstand haben Hin- und Rückleiter zusammen? :: $R=0{,}68\ \Omega$
+B> Der Strom läuft hin und zurück. :: l=2\cdot 30=60\ \mathrm{m}
+B> Einsetzen. :: R=0{,}017\cdot\frac{60}{1{,}5}
+B> Ausrechnen. :: R=0{,}68\ \Omega
+S Zuerst vergleichen
+N Viele Fragen gehen ohne Werte: Wird der Draht dreimal so lang und der Querschnitt dreimal so gross, bleibt $R$ gleich. Achtung beim **Durchmesser**: Doppelter Durchmesser heisst **vierfache** Fläche, also ein Viertel des Widerstands.
+Q Ein Draht wird durch einen gleich langen aus demselben Material ersetzt, aber mit doppeltem Durchmesser. Was geschieht mit $R$?
++ $R$ sinkt auf ein Viertel
+- $R$ sinkt auf die Hälfte
+- $R$ verdoppelt sich
+! $A$ wächst mit dem Quadrat des Durchmessers.
+P Ein Draht wird in der Mitte durchgeschnitten, und man nimmt nur eine Hälfte. Was geschieht mit dem spezifischen Widerstand $\rho$?
++ Er bleibt gleich
+- Er halbiert sich
+- Er verdoppelt sich
+! $\rho$ gehört zum Material. Nur $R$ halbiert sich.
+S Einsetzen und umstellen
+N Nach der Länge aufgelöst: $l=\frac{R\cdot A}{\rho}$. Nach dem Querschnitt: $A=\frac{\rho\cdot l}{R}$.
+Q# Ein Konstantandraht ($\rho=0{,}5\ \frac{\Omega\cdot\mathrm{mm^2}}{\mathrm{m}}$) ist $8$ m lang, $A=0{,}2\ \mathrm{mm^2}$. Wie gross ist $R$ in Ohm? :: 20 ! $0{,}5\cdot\frac{8}{0{,}2}=20$.
+P# Wie viele Meter Konstantandraht ($\rho=0{,}5\ \frac{\Omega\cdot\mathrm{mm^2}}{\mathrm{m}}$, $A=0{,}1\ \mathrm{mm^2}$) braucht es für $30\ \Omega$? :: 6 ! $\frac{30\cdot 0{,}1}{0{,}5}=6$.
+P# Ein Draht von $4$ m Länge und $2\ \mathrm{mm^2}$ Querschnitt hat $0{,}2\ \Omega$. Wie gross ist $\rho$ in $\frac{\Omega\cdot\mathrm{mm^2}}{\mathrm{m}}$? :: 0.1 ! $\rho=\frac{R\cdot A}{l}=\frac{0{,}2\cdot 2}{4}=0{,}1$.
+S Temperatur
+N Wird ein Metall wärmer, zittern seine Atome stärker und stören die Elektronen mehr: $\rho$ **steigt**. Für Kupfer sind es rund $0{,}4$ Prozent pro Kelvin. Als Formel: $R=R_0\cdot(1+\alpha\cdot\Delta T)$ mit dem Temperaturkoeffizienten $\alpha$.
+Q# Eine Kupferspule hat bei $20\,^\circ\mathrm{C}$ einen Widerstand von $10\ \Omega$. Wie viele Ohm sind es bei $70\,^\circ\mathrm{C}$ ($\alpha=0{,}004\ \mathrm{K^{-1}}$)? :: 12 ! $10\cdot(1+0{,}004\cdot 50)=12$.
+P Warum fliesst beim Einschalten einer Glühlampe kurz besonders viel Strom?
++ Der kalte Draht hat einen kleineren Widerstand
+- Der kalte Draht hat einen grösseren Widerstand
+- Die Spannung ist beim Einschalten höher
+! Mit der Erwärmung steigt $R$, und der Strom sinkt.
+W Ein längerer Draht hat mehr Widerstand als ein kürzerer derselben Art. :: $R$ ist proportional zu $l$.
+W Gute Leiter haben einen kleinen spezifischen Widerstand. :: Kupfer zum Beispiel $0{,}017\ \frac{\Omega\cdot\mathrm{mm^2}}{\mathrm{m}}$.
+F Ein dicker Draht hat mehr Widerstand als ein dünner aus demselben Material und gleicher Länge. :: Mehr Querschnitt gibt dem Strom mehr Platz.
+F Der spezifische Widerstand hängt von der Länge des Drahts ab. :: Er hängt vom Material und von der Temperatur ab.
+C Der spezifische Widerstand ist eine Eigenschaft des ___. :: Materials | Material | Stoffs | Stoffes :: Nicht des einzelnen Drahts.
+Z Was muss man tun, damit ein Kabel weniger Widerstand hat?
++ den Querschnitt vergrössern
+- die Länge vergrössern
+- ein Material mit grösserem $\rho$ nehmen
+! $A$ steht im Nenner.
+X Ein Kupferdraht hat $2\ \Omega$. Wie viel hat ein Kupferdraht mit dreifacher Länge und gleichem Querschnitt?
++ $6\ \Omega$
+- $18\ \Omega$
+- $0{,}67\ \Omega$
+! $R$ ist proportional zur Länge.
+X Draht X und Draht Y sind gleich lang und gleich dick. X hat den dreissigfachen Widerstand. Was folgt?
++ X besteht aus einem Material mit grösserem $\rho$
+- X hat eine grössere Querschnittsfläche als Y
+- Durch X fliesst bei gleicher Spannung mehr Strom
+! Länge und Querschnitt sind gleich, also muss es am Material liegen.
+X Ein Draht wird auf die doppelte Länge gezogen. Sein Volumen bleibt gleich, also halbiert sich der Querschnitt. Was gilt für $R$?
++ Es wird viermal so gross
+- Es wird doppelt so gross
+- Es bleibt gleich
+! Doppelte Länge und halber Querschnitt: $2\cdot 2=4$.
+X Warum sind Zuleitungen für starke Geräte dick?
++ Damit ihr Widerstand klein ist und sie kühl bleiben
+- Damit ihr Widerstand gross ist und sie Strom sparen
+- Damit die Spannung im Kabel grösser wird
+! Kleiner Widerstand heisst wenig Wärme im Kabel.
+FIG 1.1 intro
+FIG 1.2 0
+TPL ~1:t1 ~1:t2 ~1:t3 ~1:t4 ~1:t5 1:h1

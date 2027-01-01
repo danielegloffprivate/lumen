@@ -1,0 +1,224 @@
+# Thermische Ausdehnung | 🌉
+SUM Warum sich Körper beim Erwärmen ausdehnen, wie stark das bei Festkörpern, Flüssigkeiten und Gasen ist und wo es im Alltag wichtig wird.
+SRC Grund-Wissen – Ausdehnung bei Erwärmung | https://www.grund-wissen.de/physik/waermelehre/ausdehnung-bei-erwaermung.html
+LIC CC BY-NC-SA 3.0
+
+== Feste Körper werden länger
+FROM 1
+HOOK Eine Brücke ist im Sommer länger als im Winter. Wer das vergisst, bekommt Risse.
+GOAL Du erklärst die Ausdehnung fester Körper und berechnest Längenänderungen.
+T Wird ein fester Körper wärmer, schwingen seine Teilchen stärker um ihre Plätze. Ihre Abstände werden im Mittel etwas grösser, und der ganze Körper **dehnt sich aus**. Beim Abkühlen zieht er sich zusammen.
+T Wie viel ein Stab länger wird, hängt von seiner Länge $l_0$, von der Temperaturänderung $\Delta T$ und vom Material ab: $\Delta l=\alpha\cdot l_0\cdot\Delta T$. Die Zahl $\alpha$ heisst **Längenausdehnungskoeffizient**.
+T Auch das Volumen wächst, und zwar in drei Richtungen. Darum gilt für feste Körper fast genau $\Delta V=\gamma\cdot V_0\cdot\Delta T$ mit $\gamma\approx 3\alpha$.
+T Die Änderung ist klein, aber die Kräfte sind gross. Brücken haben darum **Dehnungsfugen**: Lücken, in denen das Material Platz zum Wachsen hat.
+K $\Delta l=\alpha\cdot l_0\cdot\Delta T$
+K Ein Loch in einer Platte wird beim Erwärmen grösser, nicht kleiner.
+E Eisenstange :: $10$ m Eisen ($\alpha=11{,}8\cdot 10^{-6}\ \mathrm{K^{-1}}$) werden bei $50$ K Erwärmung rund $6$ mm länger.
+D Längenausdehnungskoeffizient :: sagt, um welchen Bruchteil ein Material pro Kelvin länger wird; Zeichen $\alpha$, Einheit $\mathrm{K^{-1}}$
+D Dehnungsfuge :: Lücke in einem Bauwerk, die Platz für die Ausdehnung lässt
+D Volumenausdehnungskoeffizient :: sagt, um welchen Bruchteil das Volumen pro Kelvin wächst; Zeichen $\gamma$ (Gamma)
+M Längenausdehnung :: \Delta l=\alpha\cdot l_0\cdot\Delta T :: $l_0$ ist die Länge vorher, $\Delta l$ die Änderung.
+M Volumenausdehnung :: \Delta V=\gamma\cdot V_0\cdot\Delta T :: Für feste Körper ist $\gamma\approx 3\alpha$.
+B Wie breit muss die Fuge sein? :: Eine Betonplatte ($\alpha=12\cdot 10^{-6}\ \mathrm{K^{-1}}$) ist $25$ m lang und wird um $40$ K wärmer. Um wie viel wächst sie? :: $\Delta l=12$ mm
+B> Formel hinschreiben. :: \Delta l=\alpha\cdot l_0\cdot\Delta T
+B> Einsetzen, Länge in Meter. :: \Delta l=12\cdot 10^{-6}\cdot 25\cdot 40\ \mathrm{m}
+B> Ausrechnen und in Millimeter umwandeln. :: \Delta l=0{,}012\ \mathrm{m}=12\ \mathrm{mm}
+S Rechnen mit Alpha
+N Die Werte sind winzig: Aluminium $23{,}1\cdot 10^{-6}$, Kupfer $16{,}5\cdot 10^{-6}$, Beton und Stahl rund $12\cdot 10^{-6}\ \mathrm{K^{-1}}$. Aluminium dehnt sich also etwa **doppelt so stark** aus wie Stahl.
+N Praktisch: Ein Stab von $1$ m mit $\alpha=12\cdot 10^{-6}$ wächst pro Kelvin um $0{,}012$ mm.
+Q# Ein Stahlträger ($\alpha=12\cdot 10^{-6}\ \mathrm{K^{-1}}$) ist $50$ m lang und wird um $30$ K wärmer. Um wie viele Millimeter wird er länger? :: 18 ! $12\cdot 10^{-6}\cdot 50\cdot 30=0{,}018$ m.
+P# Eine Kupferleitung ($\alpha=16{,}5\cdot 10^{-6}\ \mathrm{K^{-1}}$) ist $20$ m lang und kühlt um $10$ K ab. Um wie viele Millimeter wird sie kürzer? :: 3.3 ! $16{,}5\cdot 10^{-6}\cdot 20\cdot 10=0{,}0033$ m.
+P Warum lassen sich Beton und Stahl gut zusammen verbauen?
++ Sie dehnen sich fast gleich stark aus
+- Sie dehnen sich beide gar nicht aus
+- Der Stahl hält den Beton immer gleich warm
+! Mit sehr verschiedenem $\alpha$ würde sich der Stahl beim Erwärmen vom Beton lösen.
+S Ringe, Löcher, Volumen
+N Ein erwärmter Ring wird in **allen Abmessungen** grösser, auch im Innendurchmesser. Darum geht ein festsitzender Metalldeckel unter heissem Wasser leichter auf.
+N Ein Würfel wächst nach drei Seiten. Darum ist der Koeffizient für das Volumen rund dreimal so gross: $\gamma\approx 3\alpha$.
+Q Eine Metallplatte mit einem Loch wird erwärmt. Was geschieht mit dem Loch?
++ Es wird grösser
+- Es wird kleiner
+- Es bleibt gleich gross
+! Das Loch wächst so, als wäre es mit demselben Metall gefüllt.
+P# Ein Stahlstück ($\alpha=12\cdot 10^{-6}\ \mathrm{K^{-1}}$) hat $500\ \mathrm{cm^3}$ und wird um $100$ K wärmer. Um wie viele $\mathrm{cm^3}$ wächst es? Rechne mit $\gamma=3\alpha$. :: 1.8 ! $3\cdot 12\cdot 10^{-6}\cdot 500\cdot 100=1{,}8$.
+W Ein doppelt so langer Stab wird beim Erwärmen um das Doppelte länger. :: $\Delta l$ ist proportional zu $l_0$.
+W Beim Abkühlen wird ein Metallstab kürzer. :: $\Delta T$ und damit $\Delta l$ sind dann negativ.
+F Beim Erwärmen werden die Atome selbst grösser. :: Ihre Abstände wachsen, nicht die Atome.
+F Beim Erwärmen wird das Loch in einem Ring enger. :: Alle Abmessungen des Rings wachsen, auch das Loch.
+C Eine Lücke in der Brücke, die Platz für die Ausdehnung lässt, heisst ___. :: Dehnungsfuge :: Ein Wort mit «Fuge» am Schluss.
+Z Warum dehnt sich ein fester Körper beim Erwärmen aus?
++ Seine Teilchen schwingen stärker und brauchen mehr Abstand
+- Es kommen von aussen neue Teilchen dazu
+- Seine Teilchen bestehen dann aus mehr Masse
+! Die Masse bleibt gleich, nur der Platzbedarf wächst.
+X Ein $2$ m langer Aluminiumstab ($\alpha=23\cdot 10^{-6}\ \mathrm{K^{-1}}$) wird um $50$ K wärmer. Um wie viel wird er länger?
++ $2{,}3$ mm
+- $23$ mm
+- $0{,}23$ mm
+! $23\cdot 10^{-6}\cdot 2\cdot 50=0{,}0023$ m.
+X Ein Aluminiumring und ein Stahlring sitzen auf gleich dicken Stahlwellen fest. Alles wird gleich stark erwärmt. Was geschieht?
++ Nur der Aluminiumring wird lockerer
+- Nur der Stahlring wird lockerer
+- Beide Ringe sitzen danach enger
+! Aluminium dehnt sich stärker aus als Stahl. Stahl auf Stahl wächst im gleichen Mass.
+X Warum hängt man Stromleitungen im Sommer nicht straff auf?
++ Im Winter ziehen sie sich zusammen und könnten reissen
+- Im Winter dehnen sie sich aus und hängen am Boden
+- Im Sommer leiten straffe Kabel keinen Strom
+! Beim Abkühlen wird das Metall kürzer.
+X Wie gross ist ungefähr $\gamma$ für einen festen Stoff mit $\alpha=9\cdot 10^{-6}\ \mathrm{K^{-1}}$?
++ $27\cdot 10^{-6}\ \mathrm{K^{-1}}$
+- $3\cdot 10^{-6}\ \mathrm{K^{-1}}$
+- $729\cdot 10^{-6}\ \mathrm{K^{-1}}$
+! $\gamma\approx 3\alpha$, nicht $\alpha^3$.
+FIG 1.0 intro
+FIG 1.2 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:h1
+
+== Flüssigkeiten und die Ausnahme Wasser
+FROM 1
+HOOK Im Winter liegt das wärmste Wasser eines Sees unten. Darum überleben die Fische.
+GOAL Du berechnest die Ausdehnung von Flüssigkeiten und erklärst die Anomalie des Wassers.
+T Flüssigkeiten haben keine feste Form. Darum betrachtet man nur das **Volumen**: $\Delta V=\gamma\cdot V_0\cdot\Delta T$. Sie dehnen sich viel stärker aus als feste Körper. Für Benzin ist $\gamma=1{,}06\cdot 10^{-3}\ \mathrm{K^{-1}}$.
+T Die Masse bleibt beim Erwärmen gleich, das Volumen wächst. Also nimmt die **Dichte** ab. Warme Flüssigkeit steigt darum in kalter auf.
+T Wasser macht eine Ausnahme, die **Anomalie des Wassers**: Es hat bei $4\,^\circ\mathrm{C}$ die grösste Dichte. Kühlt es weiter ab, dehnt es sich wieder aus.
+T Beim Gefrieren dehnt es sich nochmals kräftig aus. Eis hat eine kleinere Dichte als Wasser und schwimmt. Gefrierendes Wasser kann Flaschen, Rohre und Felsen sprengen.
+K $\Delta V=\gamma\cdot V_0\cdot\Delta T$
+K Wärmer heisst meistens: kleinere Dichte.
+K Wasser hat bei $4\,^\circ\mathrm{C}$ die grösste Dichte.
+E Voller Tank :: $50$ l Benzin werden bei $20$ K Erwärmung um rund $1{,}06$ l grösser.
+D Anomalie des Wassers :: Wasser dehnt sich unter $4\,^\circ\mathrm{C}$ beim Abkühlen wieder aus
+D Dichte :: Masse geteilt durch Volumen
+D Sprengwirkung des Eises :: Wasser braucht beim Gefrieren mehr Platz und kann dabei Gefässe und Gestein sprengen
+M Volumenausdehnung :: \Delta V=\gamma\cdot V_0\cdot\Delta T :: $\gamma$ hängt von der Flüssigkeit ab.
+S Volumen ausrechnen
+N $\gamma$ ist bei Flüssigkeiten rund **zehn- bis hundertmal grösser** als bei festen Stoffen. Ein Behälter wächst beim Erwärmen auch, aber viel weniger als sein Inhalt.
+N Alkohol ($\gamma=1{,}1\cdot 10^{-3}\ \mathrm{K^{-1}}$), $2$ l, $30$ K wärmer: $\Delta V=1{,}1\cdot 10^{-3}\cdot 2\cdot 30=0{,}066$ l.
+Q# $40$ l Benzin ($\gamma=1{,}06\cdot 10^{-3}\ \mathrm{K^{-1}}$) werden um $25$ K wärmer. Um wie viele Liter wächst das Volumen? :: 1.06 ! $1{,}06\cdot 10^{-3}\cdot 40\cdot 25=1{,}06$.
+P Warum soll man einen Benzinkanister nicht bis zum Rand füllen?
++ Das Benzin dehnt sich stärker aus als der Kanister
+- Der Kanister zieht sich beim Erwärmen zusammen
+- Das Benzin wird beim Erwärmen schwerer
+! Ohne Luftraum läuft es aus oder der Kanister platzt.
+P Was geschieht mit der Dichte von Öl beim Erwärmen?
++ Sie nimmt ab
+- Sie nimmt zu
+- Sie bleibt gleich
+! Gleiche Masse, grösseres Volumen.
+S Warum Seen von oben zufrieren
+N Im Herbst kühlt das Wasser an der Oberfläche ab und sinkt, bis der ganze See $4\,^\circ\mathrm{C}$ hat. Wird es oben noch kälter, ist es **leichter** und bleibt oben.
+N Dort gefriert es. Das Eis schwimmt und schützt das Wasser darunter vor der Kälte. Am Grund bleiben $4\,^\circ\mathrm{C}$.
+Q Welche Temperatur hat im Winter das Wasser am Grund eines tiefen, zugefrorenen Sees?
++ $4\,^\circ\mathrm{C}$
+- $0\,^\circ\mathrm{C}$
+- $-4\,^\circ\mathrm{C}$
+! Das Wasser mit der grössten Dichte liegt unten.
+P Wasser kühlt von $3\,^\circ\mathrm{C}$ auf $1\,^\circ\mathrm{C}$ ab. Was geschieht mit dem Volumen?
++ Es nimmt zu
+- Es nimmt ab
+- Es bleibt gleich
+! Unter $4\,^\circ\mathrm{C}$ dehnt sich Wasser beim Abkühlen aus.
+W Flüssigkeiten dehnen sich stärker aus als feste Körper. :: $\gamma$ ist viel grösser.
+W Eis hat eine kleinere Dichte als flüssiges Wasser. :: Darum schwimmt es.
+F Wasser hat bei $0\,^\circ\mathrm{C}$ die grösste Dichte. :: Sie ist bei $4\,^\circ\mathrm{C}$ am grössten.
+F Beim Erwärmen wird eine abgeschlossene Flüssigkeit schwerer. :: Die Masse bleibt gleich, nur das Volumen ändert sich.
+C Das ungewöhnliche Verhalten von Wasser unter $4\,^\circ\mathrm{C}$ heisst ___. :: Anomalie :: Das Wort bedeutet «Abweichung von der Regel».
+O Bringe in Ordnung, wie ein See zufriert :: das Wasser an der Oberfläche kühlt ab und sinkt :: der ganze See hat $4\,^\circ\mathrm{C}$ :: kälteres Wasser bleibt oben :: an der Oberfläche bildet sich Eis
+Z Warum platzt eine volle Wasserflasche im Gefrierfach?
++ Wasser dehnt sich beim Gefrieren aus
+- Wasser wird beim Gefrieren schwerer
+- Glas dehnt sich in der Kälte stark aus
+! Das ist die Sprengwirkung des Eises.
+X Um wie viel wachsen $10$ l Öl ($\gamma=0{,}7\cdot 10^{-3}\ \mathrm{K^{-1}}$) bei $50$ K Erwärmung?
++ um $0{,}35$ l
+- um $0{,}035$ l
+- um $3{,}5$ l
+! $0{,}7\cdot 10^{-3}\cdot 10\cdot 50=0{,}35$.
+X Warum mischt man Frostschutzmittel ins Kühlwasser?
++ Damit es nicht gefriert und den Motor sprengt
+- Damit es sich beim Erwärmen zusammenzieht
+- Damit es bei $4\,^\circ\mathrm{C}$ siedet
+! Das Mittel senkt die Erstarrungstemperatur.
+X Was wäre, wenn Wasser keine Anomalie hätte und Eis schwerer als Wasser wäre?
++ Seen würden von unten her zufrieren
+- Seen würden nie zufrieren
+- Seen würden im Winter wärmer
+! Das kälteste Wasser und das Eis würden absinken.
+X Ein warmer Wasserstrom trifft auf kaltes Wasser von $10\,^\circ\mathrm{C}$. Wohin bewegt sich das warme Wasser?
++ nach oben
+- nach unten
+- Es bleibt auf derselben Höhe
+! Es hat die kleinere Dichte.
+FIG 2.0 intro
+TPL 2:t6 2:h3
+
+== Gase: am stärksten von allen
+FROM 1
+HOOK Kein Gas der Welt ist hier besonders: Alle dehnen sich fast genau gleich stark aus.
+GOAL Du berechnest, wie sich ein Gas bei gleichem Druck ausdehnt.
+T Gase dehnen sich bei Erwärmung am stärksten aus. Dabei kommt es kaum auf die Gasart an, aber auf die Bedingung: Der **Druck** muss gleich bleiben, zum Beispiel unter einem frei beweglichen Kolben.
+T Dann ist das Volumen proportional zur **absoluten Temperatur**: $\frac{V_1}{T_1}=\frac{V_2}{T_2}$. Diese Regel heisst Gesetz von Gay-Lussac. Die Temperaturen musst du in Kelvin einsetzen.
+T Ist das Gas in einer festen Flasche eingesperrt, kann es nicht wachsen. Dann steigt stattdessen der **Druck**: $\frac{p_1}{T_1}=\frac{p_2}{T_2}$.
+K Gase, Flüssigkeiten, feste Körper: in dieser Reihenfolge nimmt die Ausdehnung ab.
+K Bei gleichem Druck: $\frac{V_1}{T_1}=\frac{V_2}{T_2}$, Temperaturen in Kelvin.
+K Bei gleichem Volumen steigt der Druck.
+E Heissluftballon :: Warme Luft braucht mehr Platz, ein Teil strömt unten hinaus. Die Luft im Ballon hat dann eine kleinere Dichte als die Luft draussen, und der Ballon steigt.
+D isobar :: bei gleich bleibendem Druck
+D isochor :: bei gleich bleibendem Volumen
+D Gesetz von Gay-Lussac :: Bei festem Druck ist das Volumen eines Gases proportional zu seiner absoluten Temperatur
+M Gas bei festem Druck :: \frac{V_1}{T_1}=\frac{V_2}{T_2} :: $T$ in Kelvin. Die Gasmenge bleibt gleich.
+M Gas bei festem Volumen :: \frac{p_1}{T_1}=\frac{p_2}{T_2} :: Auch hier $T$ in Kelvin.
+B Luft unter dem Kolben :: $3$ l Luft mit $27\,^\circ\mathrm{C}$ werden bei festem Druck auf $127\,^\circ\mathrm{C}$ erwärmt. Wie gross wird das Volumen? Rechne mit $273$. :: $V_2=4$ l
+B> Temperaturen in Kelvin umrechnen. :: T_1=300\ \mathrm{K},\quad T_2=400\ \mathrm{K}
+B> Nach $V_2$ auflösen. :: V_2=V_1\cdot\frac{T_2}{T_1}
+B> Einsetzen. :: V_2=3\ \mathrm{l}\cdot\frac{400}{300}=4\ \mathrm{l}
+S Volumen bei festem Druck
+N Steigt die absolute Temperatur auf das Doppelte, verdoppelt sich das Volumen. Mit Celsiuswerten geht das **schief**: Von $20\,^\circ\mathrm{C}$ auf $40\,^\circ\mathrm{C}$ wächst das Volumen nur um etwa $7$ Prozent.
+Q# $6$ l Gas mit $300\,\mathrm{K}$ werden bei festem Druck auf $350\,\mathrm{K}$ erwärmt. Wie gross wird das Volumen in Litern? :: 7 ! $6\cdot\frac{350}{300}=7$.
+P# $5$ l Luft mit $7\,^\circ\mathrm{C}$ werden bei festem Druck auf $77\,^\circ\mathrm{C}$ erwärmt. Rechne mit $273$. Wie viele Liter sind es dann? :: 6.25 ! $T_1=280$ K, $T_2=350$ K, also $5\cdot 1{,}25=6{,}25$.
+P Bei festem Druck ist das Volumen eines Gases proportional zu $T$. Bei welcher Temperatur wäre es nach dieser Regel null?
++ bei $0\,\mathrm{K}$
+- bei $0\,^\circ\mathrm{C}$
+- bei $-100\,^\circ\mathrm{C}$
+! So fand man den absoluten Nullpunkt. Wirkliche Gase werden vorher flüssig.
+S Eingesperrtes Gas
+N Eine Spraydose hat ein festes Volumen. Wird sie heiss, prallen die Teilchen heftiger gegen die Wand. Der **Druck steigt** und die Dose kann platzen.
+Q Ein Gas in einer festen Stahlflasche wird von $300\,\mathrm{K}$ auf $600\,\mathrm{K}$ erwärmt. Was geschieht?
++ Der Druck verdoppelt sich
+- Das Volumen verdoppelt sich
+- Druck und Volumen bleiben gleich
+! Das Volumen ist fest. Der Druck ist proportional zur absoluten Temperatur.
+P# In einem Autoreifen herrscht bei $270\,\mathrm{K}$ der Gesamtdruck $2{,}7$ bar (Luftdruck eingerechnet). Das Volumen bleibt gleich. Wie gross ist der Gesamtdruck bei $310\,\mathrm{K}$ in bar? :: 3.1 ! $2{,}7\cdot\frac{310}{270}=3{,}1$.
+W Gase dehnen sich stärker aus als Flüssigkeiten. :: Ihre Teilchen sind kaum aneinander gebunden.
+W In $\frac{V_1}{T_1}=\frac{V_2}{T_2}$ gehören Kelvinwerte. :: Proportional ist das Volumen nur zur absoluten Temperatur.
+F Steigt die Temperatur von $10\,^\circ\mathrm{C}$ auf $20\,^\circ\mathrm{C}$, verdoppelt sich das Volumen eines Gases. :: In Kelvin sind es nur $283$ auf $293$, das gibt rund $3{,}5$ Prozent.
+F Ein Gas in einer festen Flasche dehnt sich beim Erwärmen aus. :: Es kann nicht. Dafür steigt der Druck.
+C Bleibt der Druck gleich, nennt man den Vorgang ___. :: isobar :: «iso» heisst gleich, «bar» kennst du vom Druck.
+Z Wer dehnt sich bei gleicher Erwärmung und festem Druck am stärksten aus?
++ $1$ l Luft
+- $1$ l Benzin
+- $1$ l Eisen
+! Gase vor Flüssigkeiten vor festen Körpern.
+X $4$ l Gas bei $200\,\mathrm{K}$ kommen bei festem Druck auf $500\,\mathrm{K}$. Wie gross ist das Volumen?
++ $10$ l
+- $1{,}6$ l
+- $304$ l
+! $4\cdot\frac{500}{200}=10$.
+X Ein verschlossener Ballon kommt vom warmen Zimmer in die Winterkälte. Was geschieht?
++ Er wird kleiner
+- Er wird grösser
+- Er wird schwerer
+! Bei fast gleichem Druck schrumpft das Volumen mit der absoluten Temperatur.
+X Warum steigt ein Heissluftballon?
++ Die heisse Luft darin hat eine kleinere Dichte als die Luft aussen
+- Die heisse Luft darin hat einen viel grösseren Druck als die Luft aussen
+- Die heisse Luft zieht die Hülle mit ihren Teilchen nach oben
+! Der Ballon ist unten offen. Ein Teil der Luft ist beim Erwärmen entwichen.
+X Warum muss man bei Gasen in Kelvin rechnen?
++ Nur dann ist das Volumen proportional zur Temperatur
+- Nur dann bleibt der Druck beim Erwärmen gleich
+- Nur dann ist der Temperaturunterschied positiv
+! Die Gerade im $V$-$T$-Diagramm geht durch den absoluten Nullpunkt.
+FIG 2.1 0
+TPL 2:t7 2:t8 2:h4

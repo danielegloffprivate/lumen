@@ -1,0 +1,219 @@
+# Die Hauptsätze der Wärmelehre | ⚙️
+SUM Energie bleibt erhalten, aber Wärme fliesst von selbst nur vom Heissen zum Kalten. Darum gibt es keine Maschine ohne Abwärme.
+SRC Grund-Wissen – Die Hauptsätze der Wärmelehre | https://www.grund-wissen.de/physik/waermelehre/hauptsaetze-der-waermelehre.html
+LIC CC BY-NC-SA 3.0
+
+== Erster Hauptsatz: die Energiebilanz
+FROM 1
+HOOK Seit Jahrhunderten suchen Erfinder eine Maschine, die ohne Energie läuft. Ein einziger Satz sagt ihnen ab.
+GOAL Du formulierst den ersten Hauptsatz und rechnest mit den richtigen Vorzeichen.
+T **Erster Hauptsatz**: Die innere Energie $U$ eines Systems ändert sich um die Wärme und die Arbeit, die es mit der Umgebung austauscht: $\Delta U=Q+W$. Das ist der Energieerhaltungssatz der Wärmelehre.
+T Die Vorzeichen sind wie bei einem Bankkonto. Was das System **bekommt**, zählt positiv. Was es **abgibt**, zählt negativ. Das gilt für die Wärme $Q$ und für die Arbeit $W$.
+T Die Folge: Eine Maschine, die dauernd Arbeit liefert, ohne dass Energie zufliesst, ist unmöglich. Man nennt sie **Perpetuum mobile erster Art**.
+K $\Delta U=Q+W$
+K Zugeführt: plus. Abgegeben: minus.
+K Energie entsteht nicht und verschwindet nicht.
+E Gas im Zylinder :: Ein Gas nimmt $500$ J Wärme auf und schiebt einen Kolben, wobei es $200$ J Arbeit abgibt. $\Delta U=500-200=300$ J.
+D erster Hauptsatz :: Die Änderung der inneren Energie ist die Summe aus zugeführter Wärme und zugeführter Arbeit
+D System :: Teil der Welt, den man betrachtet; alles andere ist die Umgebung
+D Perpetuum mobile erster Art :: gedachte Maschine, die Arbeit liefert, ohne Energie aufzunehmen
+M Erster Hauptsatz :: \Delta U=Q+W :: $Q$ und $W$ sind positiv, wenn sie dem System zugeführt werden.
+S Vorzeichen wie beim Konto
+N Drückst du eine Velopumpe zusammen, verrichtest du Arbeit **an** der Luft: $W>0$. Geht es schnell, fliesst kaum Wärme ab. Also steigt $U$, und die Luft wird warm.
+N Dehnt sich ein Gas aus und schiebt einen Kolben weg, gibt es Arbeit ab: $W<0$.
+Q# Ein Gas nimmt $800$ J Wärme auf und gibt $300$ J Arbeit ab. Wie gross ist $\Delta U$ in Joule? :: 500 ! $800+(-300)=500$.
+P# An einem Gas werden $400$ J Arbeit verrichtet, dabei gibt es $150$ J Wärme ab. Wie gross ist $\Delta U$ in Joule? :: 250 ! $Q=-150$ und $W=400$.
+P Ein Gas dehnt sich ohne Wärmeaustausch aus und verrichtet Arbeit. Was geschieht mit seiner inneren Energie?
++ Sie nimmt ab
+- Sie nimmt zu
+- Sie bleibt gleich
+! $Q=0$ und $W<0$. Die Arbeit kommt aus dem eigenen Vorrat.
+S Maschinen ohne Energiezufuhr
+N Eine Maschine, die im Kreis läuft, ist nach jedem Umlauf wieder im gleichen Zustand. Dann ist $\Delta U=0$. Was sie an Arbeit abgibt, muss vorher **als Energie hineingekommen** sein.
+Q Eine Maschine nimmt pro Umlauf $900$ J Wärme auf und gibt $650$ J Wärme ab. Wie viel Arbeit kann sie pro Umlauf abgeben?
++ $250$ J
+- $900$ J
+- $1550$ J
+! $\Delta U=0$, also $900-650=250$.
+P Eine Firma verspricht einen Motor, der ohne Treibstoff und ohne Strom dauernd Arbeit liefert. Was sagt der erste Hauptsatz?
++ Das geht nicht, denn Arbeit braucht zugeführte Energie
+- Das geht, wenn der Motor gut genug geschmiert ist
+- Das geht, wenn der Motor sehr langsam läuft
+! Auch ganz ohne Reibung gäbe er nur ab, was er bekommen hat.
+W Zugeführte Wärme zählt positiv. :: Sie vergrössert die innere Energie.
+W Bei einem abgeschlossenen System bleibt die innere Energie gleich. :: Dann sind $Q=0$ und $W=0$.
+F Verrichtet ein Gas Arbeit, ist $W$ positiv. :: Es gibt Energie ab, also ist $W$ negativ.
+F Nach dem ersten Hauptsatz kann Energie vernichtet werden. :: Sie wird nur übertragen oder umgewandelt.
+C Was ein System abgibt, bekommt in $\Delta U=Q+W$ ein ___ Vorzeichen. :: negatives | negativ :: Wie eine Ausgabe auf dem Konto.
+Z Was sagt der erste Hauptsatz?
++ $\Delta U=Q+W$: Energie bleibt erhalten
+- $\Delta U=Q-W$: Energie geht verloren
+- $\Delta U=Q\cdot W$: Energie vervielfacht sich
+! Alles, was hineinkommt, zählt zusammen.
+X Ein Gas gibt $200$ J Wärme ab, und an ihm werden $200$ J Arbeit verrichtet. Was gilt?
++ $\Delta U=0$
+- $\Delta U=400$ J
+- $\Delta U=-400$ J
+! $-200+200=0$.
+X Eine Spraydose wird beim Sprühen kalt. Warum?
++ Der Inhalt gibt Energie ab, seine innere Energie sinkt
+- Der Inhalt nimmt Energie auf, seine innere Energie steigt
+- Die Dose saugt Kälte aus der Luft an
+! Beim Ausdehnen und Verdampfen wird innere Energie gebraucht.
+X Ein Gas in einer festen Flasche erhält $700$ J Wärme. Wie gross ist $\Delta U$?
++ $700$ J
+- $0$ J
+- $-700$ J
+! Die Flasche ändert ihr Volumen nicht, darum ist $W=0$.
+X Was wäre ein Perpetuum mobile erster Art?
++ eine Maschine, die Arbeit ohne Energiezufuhr liefert
+- eine Maschine, die mehr Wärme als Arbeit abgibt
+- eine Maschine, die ohne jede Reibung stillsteht
+! Der erste Hauptsatz schliesst sie aus.
+FIG 1.1 0
+FIG 1.2 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:h1 1:h3
+
+== Zweiter Hauptsatz: die Richtung
+FROM 1
+HOOK Kaffee wird von selbst kalt, aber nie von selbst wieder heiss. Der erste Hauptsatz hätte nichts dagegen.
+GOAL Du formulierst den zweiten Hauptsatz und erklärst, welche Vorgänge er verbietet.
+T Der erste Hauptsatz sagt nichts über die **Richtung**. Das tut der **zweite Hauptsatz**: Wärme fliesst von selbst immer vom wärmeren zum kälteren Körper, nie umgekehrt.
+T Gleichwertig ist die Aussage mit der **Entropie** $S$. Sie ist ein Mass für die Unordnung. In einem abgeschlossenen System nimmt die Entropie nie ab. Vorgänge mit Reibung oder Wärmefluss laufen darum nur in eine Richtung. Sie sind **irreversibel**.
+T Ein Kühlschrank verletzt das nicht. Er bringt Wärme vom Kalten zum Warmen, aber nicht von selbst: Er braucht dafür Arbeit, also Strom.
+K Wärme fliesst von selbst nur vom Warmen zum Kalten.
+K Die Entropie eines abgeschlossenen Systems nimmt nie ab.
+K Gegen die natürliche Richtung geht es nur mit Arbeit.
+E Scherben :: Ein Glas fällt und zerbricht. Dass sich die Scherben von selbst zusammensetzen, wurde nie beobachtet, obwohl die Energie dafür da wäre.
+D zweiter Hauptsatz :: Wärme fliesst von selbst nur vom wärmeren zum kälteren Körper
+D Entropie :: Mass für die Unordnung eines Systems; Zeichen $S$
+D irreversibel :: nicht von selbst umkehrbar
+D Wärmepumpe :: Maschine, die mit Arbeit Wärme aus einem kalten in einen warmen Bereich bringt
+M Entropieänderung :: \Delta S=\frac{Q}{T} :: Für Wärme $Q$, die bei der festen absoluten Temperatur $T$ zugeführt wird. Einheit $\frac{\mathrm{J}}{\mathrm{K}}$.
+S Nur in eine Richtung
+N Ein Schiff könnte nach dem ersten Hauptsatz dem Meer Wärme entziehen und damit fahren. Energie wäre genug da. Der zweite Hauptsatz verbietet es: Es gibt **keinen kälteren Ort**, in den die Wärme fliessen könnte.
+Q Welcher Vorgang verletzt nur den zweiten, nicht den ersten Hauptsatz?
++ Lauwarmes Wasser trennt sich von selbst in heisses und kaltes
+- Eine Lampe leuchtet ewig ohne Energiezufuhr
+- Ein Motor gibt mehr Energie ab, als er aufnimmt
+! Die Energie bliebe beim Trennen gleich. Nur die Richtung ist unmöglich.
+P Warum darf ein Kühlschrank Wärme vom Kalten ins Warme bringen?
++ Es geschieht nicht von selbst, er braucht Arbeit
+- Im Kühlschrank gilt der zweite Hauptsatz nicht
+- Die Wärme geht im Kühlschrank verloren
+! Die Wärme wird hinten an die Küche abgegeben, zusammen mit der Energie aus dem Strom.
+S Entropie
+N Fliessen $600$ J von einem Körper mit $400$ K zu einem mit $300$ K, verliert der heisse $\frac{600}{400}=1{,}5\ \frac{\mathrm{J}}{\mathrm{K}}$ Entropie. Der kalte gewinnt $\frac{600}{300}=2\ \frac{\mathrm{J}}{\mathrm{K}}$. Zusammen sind es **$+0{,}5\ \frac{\mathrm{J}}{\mathrm{K}}$**.
+N Umgekehrt käme ein Minus heraus. Darum kommt es von selbst nie vor.
+Q# $900$ J Wärme gehen bei $300$ K in einen Körper, ohne dass sich seine Temperatur ändert. Um wie viele $\frac{\mathrm{J}}{\mathrm{K}}$ wächst seine Entropie? :: 3 ! $\frac{900}{300}=3$.
+P# $1200$ J fliessen von einem Körper mit $600$ K zu einem mit $300$ K. Um wie viele $\frac{\mathrm{J}}{\mathrm{K}}$ ändert sich die gesamte Entropie? :: 2 ! $\frac{1200}{300}-\frac{1200}{600}=4-2=2$.
+P Was gilt, wenn Tee im Zimmer abkühlt?
++ Die Entropie von Tee und Zimmer zusammen nimmt zu
+- Die Entropie von Tee und Zimmer zusammen nimmt ab
+- Die Entropie des Tees nimmt zu
+! Der Tee verliert Entropie, das kältere Zimmer gewinnt aber mehr.
+W Der zweite Hauptsatz sagt, in welche Richtung Wärme von selbst fliesst. :: Vom Warmen zum Kalten.
+W Eine Wärmepumpe braucht Arbeit. :: Nur so fliesst Wärme vom Kalten zum Warmen.
+F Die Entropie eines einzelnen Körpers kann nie abnehmen. :: Doch, wenn er Wärme abgibt. Nur im abgeschlossenen System nimmt sie nie ab.
+F Der zweite Hauptsatz folgt aus dem ersten. :: Der erste sagt nichts über die Richtung.
+C Ein Vorgang, der nicht von selbst rückwärts läuft, heisst ___. :: irreversibel :: Das Gegenteil ist reversibel.
+Z Was sagt der zweite Hauptsatz?
++ Wärme fliesst von selbst nur vom Warmen zum Kalten
+- Wärme und Arbeit sind zusammen immer gleich gross
+- Wärme fliesst von selbst nur vom Kalten zum Warmen
+! In Worten so von Rudolf Clausius formuliert.
+X Ein Löffel liegt in heisser Suppe. Was wird nie von selbst geschehen?
++ Der Löffel wird kälter und die Suppe heisser
+- Der Löffel wird heisser und die Suppe kälter
+- Löffel und Suppe werden gleich warm
+! Wärme flösse sonst vom Kalten zum Warmen.
+X Du öffnest in einer gut isolierten Küche die Kühlschranktür und lässt ihn laufen. Was geschieht auf Dauer?
++ Die Küche wird wärmer
+- Die Küche wird kälter
+- Die Temperatur bleibt gleich
+! Der Strom bringt Energie in den Raum. Der Kühlschrank gibt hinten mehr Wärme ab, als er vorne aufnimmt.
+X Was nimmt in einem abgeschlossenen System nie ab?
++ die Entropie
+- die Temperatur des heissesten Körpers
+- die geordnete Bewegung
+! Das ist der zweite Hauptsatz mit der Entropie.
+X Welcher Vorgang ist irreversibel?
++ Reibung erwärmt ein Bremsklötzchen
+- Ein Pendel schwingt ganz ohne Reibung
+- Ein Planet läuft um die Sonne
+! Die Wärme wird nicht von selbst wieder zu Bewegung.
+FIG 2.0 intro
+FIG 2.2 1
+TPL 2:t5 2:t6
+
+== Was Wärmekraftmaschinen leisten können
+FROM 1
+HOOK Im besten Kraftwerk geht ein grosser Teil der Wärme ungenutzt weg. Daran ist nicht die Technik schuld.
+GOAL Du berechnest Wirkungsgrade und begründest, warum sie unter $100$ Prozent bleiben.
+T Eine **Wärmekraftmaschine** nimmt aus etwas Heissem die Wärme $Q_H$ auf, gibt Arbeit $W$ ab und den Rest $Q_K$ als **Abwärme** an etwas Kaltes. Hier sind alle drei Beträge positiv, und es gilt $Q_H=W+Q_K$.
+T Der **Wirkungsgrad** ist der genutzte Anteil: $\eta=\frac{W}{Q_H}$. ($\eta$ spricht man «Eta».)
+T Aus dem zweiten Hauptsatz folgt eine Obergrenze, der **Carnot-Wirkungsgrad**: $\eta_{max}=1-\frac{T_K}{T_H}$. $T_H$ und $T_K$ sind die absoluten Temperaturen der heissen und der kalten Seite.
+T Andere Zeichen für dasselbe: $Q_{zu}$ für $Q_H$, $Q_{ab}$ für $Q_K$, $W_N$ (Nutzarbeit) für $W$, $\eta_C$ für $\eta_{max}$. Die heisse Seite heisst auch heisses Reservoir, die kalte kaltes Reservoir.
+T $100$ Prozent gäbe es nur bei $T_K=0\,\mathrm{K}$. Der **dritte Hauptsatz** sagt aber: Den absoluten Nullpunkt kann man nie erreichen.
+K $\eta=\frac{W}{Q_H}$ und $\eta_{max}=1-\frac{T_K}{T_H}$
+K Ohne Abwärme läuft keine Wärmekraftmaschine.
+K Temperaturen immer in Kelvin einsetzen.
+E Automotor :: Von $100$ J aus dem Benzin werden etwa $30$ bis $40$ J zu Arbeit. Der Rest geht durch Kühler und Auspuff weg.
+D Wärmekraftmaschine :: Maschine, die einen Teil der zugeführten Wärme in Arbeit umwandelt
+D Abwärme :: Wärme, die eine Maschine ungenutzt an die Umgebung abgibt
+D Carnot-Wirkungsgrad :: grösster möglicher Wirkungsgrad zwischen zwei Temperaturen
+D dritter Hauptsatz :: Der absolute Nullpunkt ist nicht erreichbar
+M Wirkungsgrad :: \eta=\frac{W}{Q_H}=1-\frac{Q_K}{Q_H} :: Genutzte Arbeit geteilt durch zugeführte Wärme.
+M Obergrenze nach Carnot :: \eta_{max}=1-\frac{T_K}{T_H} :: Temperaturen in Kelvin.
+B Dampfturbine :: Der Dampf hat $527\,^\circ\mathrm{C}$, das Kühlwasser $27\,^\circ\mathrm{C}$. Wie gross kann der Wirkungsgrad höchstens sein? Rechne mit $273$. :: $\eta_{max}=0{,}625$
+B> In Kelvin umrechnen. :: T_H=800\ \mathrm{K},\quad T_K=300\ \mathrm{K}
+B> In die Formel einsetzen. :: \eta_{max}=1-\frac{300}{800}
+B> Ausrechnen. :: \eta_{max}=0{,}625=62{,}5\,\%
+S Wirkungsgrad aus der Bilanz
+N Eine Maschine nimmt $2000$ J auf und gibt $500$ J Arbeit ab. $\eta=\frac{500}{2000}=0{,}25$, also **$25$ Prozent**. Die Abwärme ist $1500$ J.
+Q# Ein Motor nimmt $5000$ J Wärme auf und verrichtet $1500$ J Arbeit. Wie gross ist der Wirkungsgrad in Prozent? :: 30 ! $\frac{1500}{5000}=0{,}3$.
+P# Eine Maschine mit $\eta=0{,}4$ nimmt $3000$ J auf. Wie viele Joule Abwärme gibt sie ab? :: 1800 ! $W=1200$ J, der Rest ist $1800$ J.
+S Die Obergrenze
+N Je heisser die heisse und je kälter die kalte Seite, desto besser. Wirkliche Maschinen bleiben **unter** dem Carnot-Wert, weil sie Reibung haben.
+Q Wie steigt der höchste mögliche Wirkungsgrad?
++ wenn die heisse Seite heisser wird
+- wenn die kalte Seite wärmer wird
+- wenn beide Seiten gleich warm werden
+! Dann wird $\frac{T_K}{T_H}$ kleiner.
+P# Eine Maschine arbeitet zwischen $600$ K und $300$ K. Wie gross ist ihr höchster möglicher Wirkungsgrad in Prozent? :: 50 ! $1-\frac{300}{600}=0{,}5$.
+P Jemand verspricht $80$ Prozent zwischen $400$ K und $300$ K. Was sagst du?
++ Unmöglich, es sind höchstens $25$ Prozent
+- Möglich, denn es sind weniger als $100$ Prozent
+- Möglich, wenn die Maschine keine Reibung hat
+! $1-\frac{300}{400}=0{,}25$. Auch ohne Reibung geht nicht mehr.
+W Eine Wärmekraftmaschine gibt immer Abwärme ab. :: Sonst wäre der Wirkungsgrad $100$ Prozent, und das verbietet der zweite Hauptsatz.
+W Sind beide Seiten gleich warm, ist $\eta_{max}=0$. :: $1-\frac{T}{T}=0$.
+F Mit genug Technik erreicht ein Automotor $100$ Prozent. :: Die Obergrenze kommt aus den Temperaturen, nicht aus der Technik.
+F In die Carnot-Formel darf man Grad Celsius einsetzen. :: Nur absolute Temperaturen geben das richtige Verhältnis.
+C Der grösste mögliche Wirkungsgrad zwischen zwei Temperaturen ist nach ___ benannt. :: Carnot :: Französischer Physiker mit C.
+Z Was bedeutet $\eta=0{,}35$?
++ $35$ Prozent der Wärme werden zu Arbeit
+- $35$ Prozent der Wärme werden zu Abwärme
+- Die Maschine liefert $0{,}35$ J pro Sekunde
+! Die übrigen $65$ Prozent sind Abwärme.
+X Ein Kraftwerk nimmt $1000$ MJ auf und gibt $620$ MJ Abwärme ab. Wie gross ist $\eta$?
++ $0{,}38$
+- $0{,}62$
+- $1{,}61$
+! $W=380$ MJ, also $\frac{380}{1000}$.
+X Warum stehen Kraftwerke oft an Flüssen oder haben Kühltürme?
++ Sie müssen ihre Abwärme an etwas Kaltes abgeben
+- Sie gewinnen die Wärme aus dem Flusswasser
+- Sie brauchen das Wasser, um Energie zu erzeugen
+! Ohne kalte Seite gibt es keine Arbeit.
+X Was verhindert $100$ Prozent selbst bei einer idealen Maschine?
++ Die kalte Seite kann nie $0\,\mathrm{K}$ haben
+- Die heisse Seite kann nie $100\,^\circ\mathrm{C}$ haben
+- Die Energie ist nicht ganz erhalten
+! Das sagt der dritte Hauptsatz.
+X Wie gross ist $\eta_{max}$ zwischen $127\,^\circ\mathrm{C}$ und $27\,^\circ\mathrm{C}$ (mit $273$)?
++ $25\,\%$
+- $79\,\%$
+- $75\,\%$
+! $T_H=400$ K und $T_K=300$ K. Mit Celsiuswerten käme fälschlich $79\,\%$ heraus.
+TPL 3:t3 3:t4 3:t5 2:t1 2:t2 2:t3 2:h1

@@ -1,0 +1,151 @@
+# Spezifische Wärmekapazität, Schmelz- und Verdampfungswärme | 🧮
+SUM Drei Stoffwerte genau definieren, messen und anwenden.
+SRC Grund-Wissen – Wärmekapazität und Phasenübergänge | https://www.grund-wissen.de/physik/waermelehre/waermekapazitaet-und-phasenuebergaenge.html
+SRC Grund-Wissen – Tabellen | https://www.grund-wissen.de/physik/tabellen.html
+LIC CC BY-NC-SA 3.0
+
+== Die spezifische Wärmekapazität
+FROM 2
+HOOK Der Pizzarand ist schon essbar, die Tomatensauce verbrennt dir den Mund. Schuld ist das Wasser.
+GOAL Du definierst $c$ und bestimmst den Wert aus einer Messung.
+T Du kennst $Q=c\cdot m\cdot\Delta T$. Nach $c$ aufgelöst wird daraus die Definition: $c=\frac{Q}{m\cdot\Delta T}$. In Worten: Die **spezifische Wärmekapazität** ist die Wärme, die man **pro Kilogramm und pro Kelvin** zuführen muss.
+T Daraus folgt die Einheit: $\frac{\mathrm{J}}{\mathrm{kg\cdot K}}$. Oft sind $\frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$ praktischer.
+T Einige Werte in $\frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$: Wasser $4{,}18$; Ethanol $2{,}43$; Eis $2{,}10$; Aluminium $0{,}90$; Eisen $0{,}45$; Kupfer $0{,}38$. Wasser hat also einen sehr hohen Wert. Es erwärmt sich langsam und speichert viel.
+T Die **Wärmekapazität** $C=c\cdot m$ gehört zu einem ganzen Körper, zum Beispiel zu einem Topf. Sie sagt, wie viel Wärme er für $1$ K braucht.
+K $c=\frac{Q}{m\cdot\Delta T}$, Einheit $\frac{\mathrm{J}}{\mathrm{kg\cdot K}}$
+K Grosses $c$: träge beim Erwärmen und beim Abkühlen.
+E Meer und Strand :: Mittags glüht der Sand, das Meer bleibt kühl. Wasser hat ein viel grösseres $c$ und wird ausserdem durchmischt.
+D spezifische Wärmekapazität :: zugeführte Wärme pro Kilogramm und pro Kelvin; Zeichen $c$
+D Wärmekapazität :: zugeführte Wärme pro Kelvin für einen ganzen Körper; $C=c\cdot m$, Einheit $\frac{\mathrm{J}}{\mathrm{K}}$
+D Kalorimeter :: gut isoliertes Gefäss für Wärmemessungen
+M Definition :: c=\frac{Q}{m\cdot\Delta T} :: $Q$ in J, $m$ in kg, $\Delta T$ in K.
+M Wärmekapazität eines Körpers :: C=c\cdot m :: Mit ihr ist $Q=C\cdot\Delta T$.
+B $c$ messen :: Ein Tauchsieder mit $300$ W heizt $2$ kg Öl $5$ Minuten lang. Die Temperatur steigt um $25$ K. Wie gross ist $c$? :: $c=1800\ \frac{\mathrm{J}}{\mathrm{kg\cdot K}}$
+B> Wärme aus Leistung und Zeit. :: Q=300\ \mathrm{W}\cdot 300\ \mathrm{s}=90\,000\ \mathrm{J}
+B> In die Definition einsetzen. :: c=\frac{90\,000}{2\cdot 25}
+B> Ausrechnen. :: c=1800\ \frac{\mathrm{J}}{\mathrm{kg\cdot K}}
+S Aus der Messung zum Wert
+N Du misst die Masse, die Temperatur vorher und nachher und die zugeführte Wärme. In einem isolierten Gefäss geht wenig verloren. Ohne Isolation wäre das berechnete $c$ **zu gross**, denn ein Teil von $Q$ landet in der Umgebung.
+Q# $0{,}5$ kg eines Metalls nehmen $4500$ J auf und werden um $20$ K wärmer. Wie gross ist $c$ in $\frac{\mathrm{J}}{\mathrm{kg\cdot K}}$? :: 450 ! $\frac{4500}{0{,}5\cdot 20}=450$. Das passt zu Eisen.
+P# Ein Heizer mit $210$ W läuft $100$ s und erwärmt $0{,}5$ kg Eis von $-30\,^\circ\mathrm{C}$ auf $-10\,^\circ\mathrm{C}$. Wie gross ist $c$ in $\frac{\mathrm{J}}{\mathrm{kg\cdot K}}$? :: 2100 ! $Q=21\,000$ J, also $\frac{21\,000}{0{,}5\cdot 20}=2100$.
+P Welche Einheit hat die spezifische Wärmekapazität $c$?
++ $\frac{\mathrm{J}}{\mathrm{kg\cdot K}}$
+- $\frac{\mathrm{J}}{\mathrm{kg}}$
+- $\mathrm{J\cdot kg\cdot K}$
+! Joule pro Kilogramm und pro Kelvin.
+S Stoffe vergleichen
+N Gleiche Masse, gleiche Wärme: Der Stoff mit dem **kleineren** $c$ wird wärmer. $1$ kg Wasser und $1$ kg Kupfer erhalten je $10$ kJ. Wasser: $\frac{10}{4{,}18}\approx 2{,}4$ K. Kupfer: $\frac{10}{0{,}38}\approx 26$ K.
+Q Je $1$ kg Aluminium ($c=0{,}90$), Eisen ($0{,}45$) und Wasser ($4{,}18\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$) erhalten gleich viel Wärme. Was wird am wärmsten, wenn alle gleich kalt beginnen?
++ das Eisen
+- das Wasser
+- das Aluminium
+! Kleinstes $c$, grösster Temperaturanstieg.
+P# Ein Aluminiumtopf ($c=900\ \frac{\mathrm{J}}{\mathrm{kg\cdot K}}$) wiegt $1{,}5$ kg. Wie gross ist seine Wärmekapazität $C$ in $\frac{\mathrm{J}}{\mathrm{K}}$? :: 1350 ! $900\cdot 1{,}5=1350$.
+P Warum füllt man eine Bettflasche mit Wasser und nicht mit Öl?
++ Wasser gibt pro Kilogramm und Kelvin mehr Wärme ab
+- Wasser kühlt bei gleicher Masse viel rascher ab
+- Wasser leitet die Wärme gar nicht
+! Grosses $c$ heisst grosser Wärmespeicher.
+W Wasser hat eine besonders grosse spezifische Wärmekapazität. :: $4{,}18\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$, rund neunmal so viel wie Eisen.
+W $c$ hängt vom Stoff ab, nicht von der Masse des Körpers. :: Es ist auf ein Kilogramm bezogen.
+F Ein Stoff mit grossem $c$ erwärmt sich besonders schnell. :: Er braucht mehr Wärme pro Kelvin, also langsamer.
+F $C$ und $c$ haben dieselbe Einheit. :: $C$ hat $\frac{\mathrm{J}}{\mathrm{K}}$, $c$ hat $\frac{\mathrm{J}}{\mathrm{kg\cdot K}}$.
+C Ein isoliertes Gefäss für Wärmemessungen heisst ___. :: Kalorimeter :: Im Wort steckt «Kalorie».
+Z Was bedeutet $c=0{,}45\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$?
++ $1$ kg braucht für $1$ K eine Wärme von $0{,}45$ kJ
+- $0{,}45$ kg brauchen für $1$ K eine Wärme von $1$ kJ
+- $1$ kg wird mit $1$ kJ um $0{,}45$ K wärmer
+! So liest man die Einheit: kJ pro kg und K.
+X $2$ kg eines Stoffs nehmen $48$ kJ auf und werden um $10$ K wärmer. Wie gross ist $c$?
++ $2{,}4\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$
+- $960\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$
+- $240\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$
+! $\frac{48}{2\cdot 10}=2{,}4$.
+X Warum ist das Klima an der Küste milder als im Landesinnern?
++ Das Meer speichert viel Wärme und gibt sie langsam ab
+- Das Meer erzeugt im Winter aus dem Salz dauernd neue Wärme
+- Das Meer hat eine besonders kleine spezifische Wärmekapazität
+! Im Sommer nimmt es Wärme auf, im Winter gibt es sie ab.
+X Ein Kalorimeter ist schlecht isoliert, und man merkt es nicht. Wie wird das gemessene $c$ beim Heizen?
++ zu gross
+- zu klein
+- genau richtig
+! Für denselben Anstieg musste mehr Wärme zugeführt werden.
+X $1$ kg Kupfer und $2$ kg Kupfer: Was ist gleich?
++ die spezifische Wärmekapazität $c$
+- die Wärmekapazität $C$
+- die Wärme für $10$ K
+! $c$ ist eine Eigenschaft des Stoffs.
+FIG 1.2 1
+TPL 1:t1 1:t2 1:t4 1:h1 1:h2
+
+== Spezifische Schmelz- und Verdampfungswärme
+FROM 2
+HOOK Zehn Gramm Dampf verbrennen dich schlimmer als zehn Gramm kochendes Wasser. Der Unterschied ist eine einzige Zahl.
+GOAL Du definierst $q_S$ und $q_V$ und rechnest damit.
+T Die **spezifische Schmelzwärme** ist $q_S=\frac{Q}{m}$: die Wärme, die **pro Kilogramm** nötig ist, um einen Stoff bei seiner Schmelztemperatur zu schmelzen.
+T Die **spezifische Verdampfungswärme** ist $q_V=\frac{Q}{m}$: die Wärme pro Kilogramm, um ihn bei seiner Siedetemperatur zu verdampfen. Beide haben die Einheit $\frac{\mathrm{J}}{\mathrm{kg}}$, **ohne Kelvin**, denn die Temperatur ändert sich nicht.
+T Werte für $q_S$ in $\frac{\mathrm{kJ}}{\mathrm{kg}}$: Eis $334$; Aluminium $397$; Kupfer $205$; Blei $23$. Für $q_V$: Wasser $2257$; Ethanol $840$.
+T $q_V$ ist viel grösser als $q_S$. Beim Schmelzen lockern sich die Teilchen nur, beim Verdampfen trennen sie sich ganz.
+K $q_S=\frac{Q}{m}$ und $q_V=\frac{Q}{m}$, Einheit $\frac{\mathrm{J}}{\mathrm{kg}}$
+K Rückwärts (Erstarren, Kondensieren) wird gleich viel frei.
+E Blei giessen :: Blei schmilzt leicht: Es hat nur $q_S=23\ \frac{\mathrm{kJ}}{\mathrm{kg}}$ und schmilzt schon bei $327\,^\circ\mathrm{C}$.
+D spezifische Schmelzwärme :: Wärme pro Kilogramm zum Schmelzen bei der Schmelztemperatur; Zeichen $q_S$ (auch $L_s$)
+D spezifische Verdampfungswärme :: Wärme pro Kilogramm zum Verdampfen bei der Siedetemperatur; Zeichen $q_V$ (auch $L_v$)
+D Kondensationswärme :: Wärme, die beim Kondensieren frei wird; gleich gross wie die Verdampfungswärme
+M Schmelzwärme :: q_S=\frac{Q}{m} :: Also $Q=m\cdot q_S$.
+M Verdampfungswärme :: q_V=\frac{Q}{m} :: Also $Q=m\cdot q_V$.
+B $q_V$ messen :: Ein Kocher mit $2000$ W lässt Wasser sieden. In $226$ s zeigt die Waage $0{,}2$ kg weniger an. Wie gross ist $q_V$? :: $q_V=2260\ \frac{\mathrm{kJ}}{\mathrm{kg}}$
+B> Zugeführte Wärme. :: Q=2000\cdot 226=452\,000\ \mathrm{J}=452\ \mathrm{kJ}
+B> Durch die verdampfte Masse teilen. :: q_V=\frac{452}{0{,}2}
+B> Ausrechnen und vergleichen: nahe am Tabellenwert $2257$. :: q_V=2260\ \frac{\mathrm{kJ}}{\mathrm{kg}}
+S Mit den Definitionen rechnen
+N Die Formel gilt nur **bei** der Schmelz- oder Siedetemperatur. Ist der Stoff kälter, kommt zuerst das Erwärmen mit $c$ dazu.
+Q# Zum Schmelzen von $4$ kg eines Metalls bei seiner Schmelztemperatur braucht es $820$ kJ. Wie gross ist $q_S$ in $\frac{\mathrm{kJ}}{\mathrm{kg}}$? :: 205 ! $\frac{820}{4}=205$. Das ist Kupfer.
+P# Wie viele kJ braucht es, um $2$ kg Blei von $27\,^\circ\mathrm{C}$ zu schmelzen? Blei: $c=0{,}13\ \frac{\mathrm{kJ}}{\mathrm{kg\cdot K}}$, Schmelztemperatur $327\,^\circ\mathrm{C}$, $q_S=23\ \frac{\mathrm{kJ}}{\mathrm{kg}}$. :: 0.13*2*300+2*23 ! Erwärmen: $78$ kJ. Schmelzen: $46$ kJ. Zusammen $124$ kJ.
+P Welche Grösse hat die Einheit $\frac{\mathrm{J}}{\mathrm{kg}}$?
++ die spezifische Schmelzwärme
+- die spezifische Wärmekapazität
+- die Wärmekapazität eines Körpers
+! Beim Schmelzen kommt keine Temperaturänderung vor.
+S Im Diagramm erkennen
+N Heizt man einen Stoff gleichmässig und zeichnet die Temperatur gegen die Zeit, sieht man **schräge** und **waagrechte** Stücke. Schräg: Er wird wärmer, $c$ zählt. Waagrecht: Er schmilzt oder siedet, $q_S$ oder $q_V$ zählt.
+N Je länger das waagrechte Stück, desto grösser ist die nötige Wärme.
+Q Beim Heizen von Wasser mit fester Leistung ist das waagrechte Stück bei $100\,^\circ\mathrm{C}$ viel länger als das bei $0\,^\circ\mathrm{C}$. Warum?
++ $q_V$ ist viel grösser als $q_S$
+- $q_S$ ist viel grösser als $q_V$
+- Bei $100\,^\circ\mathrm{C}$ heizt der Kocher schwächer
+! $2257$ gegen $334\ \frac{\mathrm{kJ}}{\mathrm{kg}}$, also fast siebenmal so lang.
+P# Ein Heizer mit $334$ W schmilzt $0{,}1$ kg Eis von $0\,^\circ\mathrm{C}$ ($q_S=334\ \frac{\mathrm{kJ}}{\mathrm{kg}}$). Wie viele Sekunden dauert das ohne Verluste? :: 100 ! $Q=33\,400$ J, geteilt durch $334$ W.
+W Die Schmelzwärme hängt vom Stoff ab. :: Blei hat $23$, Aluminium $397\ \frac{\mathrm{kJ}}{\mathrm{kg}}$.
+W Beim Kondensieren wird gleich viel Wärme frei, wie das Verdampfen braucht. :: Der Vorgang läuft nur rückwärts.
+F $q_S$ hat die Einheit $\frac{\mathrm{J}}{\mathrm{kg\cdot K}}$. :: Kelvin kommt nicht vor.
+F Doppelt so viel Eis hat ein doppelt so grosses $q_S$. :: $q_S$ gilt pro Kilogramm. Nur $Q$ verdoppelt sich.
+C Die Wärme, die beim Kondensieren frei wird, ist gleich gross wie die ___. :: Verdampfungswärme :: Der umgekehrte Vorgang.
+O Bringe in Ordnung, wie man $q_V$ misst :: Wasser zum Sieden bringen :: Masse ablesen und Zeit starten :: mit bekannter Leistung weiterheizen :: Masse nochmals ablesen :: zugeführte Wärme durch die verdampfte Masse teilen
+Z Was gibt $q_S$ an?
++ die Wärme, um $1$ kg bei der Schmelztemperatur zu schmelzen
+- die Wärme, um $1$ kg um $1$ K zu erwärmen
+- die Temperatur, bei der $1$ kg schmilzt
+! Die Wärme für $1$ kg und $1$ K wäre dagegen $c$.
+X Wie viel Wärme braucht es, um $0{,}1$ kg Ethanol bei der Siedetemperatur zu verdampfen ($q_V=840\ \frac{\mathrm{kJ}}{\mathrm{kg}}$)?
++ $84$ kJ
+- $8400$ kJ
+- $840$ kJ
+! $0{,}1\cdot 840=84$.
+X Was braucht man nicht, um $q_S$ von Eis bei $0\,^\circ\mathrm{C}$ zu bestimmen?
++ eine Temperaturänderung
+- die geschmolzene Masse
+- die zugeführte Wärme
+! $q_S=\frac{Q}{m}$.
+X Welche Aussage passt zu einem waagrechten Stück im Temperatur-Zeit-Diagramm?
++ Der Stoff ändert gerade seinen Aggregatzustand
+- Der Stoff nimmt gerade keine Wärme auf
+- Der Stoff hat gerade keine innere Energie
+! Die Wärme ändert die Anordnung der Teilchen, nicht die Temperatur.
+X Warum ist Dampf von $100\,^\circ\mathrm{C}$ gefährlicher als gleich viel Wasser von $100\,^\circ\mathrm{C}$?
++ Er gibt beim Kondensieren zusätzlich viel Wärme ab
+- Er hat eine höhere Temperatur als das Wasser
+- Er nimmt beim Kondensieren Wärme aus der Haut auf
+! $2257$ kJ pro Kilogramm kommen dazu.
+TPL 2:t1 2:t2 2:t3 2:t4 2:h1 2:h3

@@ -1,0 +1,154 @@
+# Alpha-, Beta- und Gammastrahlung | ☢️
+SUM Was ein instabiler Kern aussendet und welcher Kern danach übrig bleibt.
+SRC Grund-Wissen – Radioaktivität | https://www.grund-wissen.de/physik/atomphysik/radioaktivitaet.html
+LIC CC BY-NC-SA 3.0
+
+== Die drei Strahlungsarten
+FROM 1
+HOOK Aus Uran wird von selbst Thorium. Was Alchemisten nie gelang, macht die Natur dauernd.
+GOAL Du beschreibst, was beim Alpha-, Beta- und Gammazerfall ausgesandt wird.
+T Instabile Kerne wandeln sich von selbst um und senden dabei **Strahlung** aus. Das heisst **Radioaktivität**. Der ursprüngliche Kern ist der **Mutterkern**, der neue der **Tochterkern**.
+T **Alphastrahlung** ($\alpha$): Der Kern stösst einen Heliumkern $^{4}_{2}\mathrm{He}$ aus, also zwei Protonen und zwei Neutronen. Das geschieht vor allem bei schweren Kernen.
+T **Betastrahlung** ($\beta$): Beim **Beta-minus-Zerfall** wird im Kern ein Neutron zu einem Proton. Dabei fliegt ein **Elektron** aus dem Kern, dazu ein fast unsichtbares Antineutrino. Beim **Beta-plus-Zerfall** wird ein Proton zu einem Neutron, und ein **Positron** fliegt weg: ein Teilchen wie das Elektron, aber positiv. Dazu kommt ein Neutrino.
+T **Gammastrahlung** ($\gamma$): Der Kern hat zu viel Energie und gibt sie als **elektromagnetische Welle** ab. Gammastrahlen sind wie Licht, aber viel energiereicher. Oft folgen sie auf einen Alpha- oder Betazerfall.
+K $\alpha$: Heliumkern. $\beta^-$: Elektron. $\beta^+$: Positron. $\gamma$: Welle.
+K Das Elektron der Betastrahlung kommt aus dem Kern, nicht aus der Hülle.
+E Rauchmelder :: Ältere Rauchmelder enthielten Americium-241, einen Alphastrahler.
+D Radioaktivität :: Eigenschaft instabiler Kerne, sich von selbst umzuwandeln und Strahlung auszusenden
+D Alphateilchen :: Heliumkern aus zwei Protonen und zwei Neutronen, $^{4}_{2}\mathrm{He}$
+D Positron :: Teilchen mit der Masse des Elektrons, aber Ladung $+e$
+D Gammastrahlung :: energiereiche elektromagnetische Strahlung aus dem Atomkern
+D Tochterkern :: Kern, der nach dem Zerfall übrig bleibt
+S Was fliegt hinaus?
+N Alphateilchen sind doppelt positiv geladen und schwer. Betateilchen sind rund $7300$-mal leichter. Gammastrahlen haben **weder Ladung noch Masse**. In einem Magnetfeld werden darum Alpha- und Betastrahlen abgelenkt, Gammastrahlen nicht.
+Q Woraus besteht ein Alphateilchen?
++ aus zwei Protonen und zwei Neutronen
+- aus vier Protonen
+- aus zwei Protonen und zwei Elektronen
+! Es ist ein Heliumkern, ohne Hülle.
+P Eine Strahlung wird im Magnetfeld nicht abgelenkt. Welche ist es?
++ Gammastrahlung
+- Alphastrahlung
+- Beta-minus-Strahlung
+! Nur geladene Teilchen werden abgelenkt.
+S Woher kommt das Elektron?
+N Im Kern gibt es keine Elektronen auf Vorrat. Das Elektron **entsteht erst beim Zerfall**: Aus einem Neutron werden ein Proton, ein Elektron und ein Antineutrino. Die Ladung stimmt: $0=+1-1$.
+Q Was geschieht im Kern beim Beta-minus-Zerfall?
++ Ein Neutron wird zu einem Proton
+- Ein Proton wird zu einem Neutron
+- Ein Elektron der Hülle fällt in den Kern
+! Dabei entsteht das Elektron, das wegfliegt.
+P Was fliegt beim Beta-plus-Zerfall weg (neben einem Neutrino)?
++ ein Positron
+- ein Proton
+- ein Elektron
+! Ein Proton wird zum Neutron, die positive Ladung nimmt das Positron mit.
+G Der Kern, der nach einem Zerfall übrig bleibt, heisst ___. :: Tochterkern | Tochterkerne :: Das Gegenstück zum Mutterkern. ! Er gehört bei Alpha- und Betazerfall zu einem anderen Element.
+W Gammastrahlung ist eine elektromagnetische Welle. :: Wie Licht, nur energiereicher.
+W Das Elektron der Betastrahlung entsteht im Kern. :: Ein Neutron wandelt sich in ein Proton um.
+F Ein Alphateilchen ist ein einzelnes Proton. :: Es besteht aus zwei Protonen und zwei Neutronen.
+F Betastrahlung sind Elektronen, die aus der Hülle geschleudert werden. :: Sie kommen aus dem Kern.
+C Ein Teilchen wie das Elektron, aber mit positiver Ladung, heisst ___. :: Positron :: Der Name beginnt mit dem Vorzeichen seiner Ladung.
+Z Welche Strahlung besteht nicht aus Materieteilchen?
++ Gammastrahlung
+- Alphastrahlung
+- Betastrahlung
+! Sie ist elektromagnetische Strahlung.
+X Welche Ladung hat ein Alphateilchen?
++ $+2e$
+- $+4e$
+- $0$
+! Zwei Protonen, die Neutronen zählen nicht.
+X Was wird beim Beta-minus-Zerfall ausgesandt?
++ ein Elektron und ein Antineutrino
+- ein Positron und ein Neutrino
+- ein Neutron und ein Elektron
+! Das Neutron verwandelt sich, es fliegt nicht weg.
+X Welche Strahlung hat die schwersten Teilchen?
++ Alphastrahlung
+- Beta-minus-Strahlung
+- Beta-plus-Strahlung
+! Ein Heliumkern ist rund $7300$-mal so schwer wie ein Elektron.
+X Warum sendet ein Kern nach einem Betazerfall oft noch Gammastrahlung aus?
++ Er hat noch zu viel Energie und gibt sie ab
+- Er hat noch zu viele Elektronen und gibt sie ab
+- Er muss noch ein Proton loswerden
+! Man nennt ihn vor dem Aussenden «angeregt».
+FIG 1.2 1
+
+== Der Tochterkern im Periodensystem
+FROM 1
+HOOK Zwei einfache Zählregeln genügen, und du kannst jeden Zerfall vorhersagen.
+GOAL Du bestimmst den Tochterkern und seinen Platz im Periodensystem.
+T Bei jedem Zerfall bleiben zwei Summen gleich: die **Massenzahl** (oben) und die **Ladungszahl** (unten). Mit diesen Regeln findest du den Tochterkern.
+T **Alpha**: $^{A}_{Z}\mathrm{X}\rightarrow{}^{A-4}_{Z-2}\mathrm{Y}+{}^{4}_{2}\mathrm{He}$. Das Element rückt im Periodensystem **zwei Plätze nach links** (zurück).
+T **Beta-minus**: $^{A}_{Z}\mathrm{X}\rightarrow{}^{A}_{Z+1}\mathrm{Y}+{}^{0}_{-1}\mathrm{e}$. Die Massenzahl bleibt. Das Element rückt **einen Platz nach rechts** (vor). **Beta-plus**: $Z$ sinkt um $1$, also **einen Platz nach links**.
+T **Gamma**: $A$ und $Z$ bleiben gleich. Es ist immer noch derselbe Kern, nur mit weniger Energie.
+K $\alpha$: $A-4$, $Z-2$.
+K $\beta^-$: $A$ bleibt, $Z+1$. $\beta^+$: $A$ bleibt, $Z-1$.
+K $\gamma$: $A$ und $Z$ bleiben.
+E Altersbestimmung :: Kohlenstoff-14 zerfällt mit Beta-minus: $^{14}_{6}\mathrm{C}\rightarrow{}^{14}_{7}\mathrm{N}+{}^{0}_{-1}\mathrm{e}$. Aus Kohlenstoff wird Stickstoff.
+D Ordnungszahl :: Platznummer im Periodensystem, gleich der Protonenzahl $Z$
+D Zerfallsreihe :: Folge von Zerfällen, bis ein stabiler Kern erreicht ist
+D Zerfallsgleichung :: Schreibweise, die Mutterkern, Tochterkern und ausgesandtes Teilchen zeigt
+M Alphazerfall :: {}^{A}_{Z}\mathrm{X}\rightarrow{}^{A-4}_{Z-2}\mathrm{Y}+{}^{4}_{2}\mathrm{He} :: Zwei Plätze zurück.
+M Beta-minus-Zerfall :: {}^{A}_{Z}\mathrm{X}\rightarrow{}^{A}_{Z+1}\mathrm{Y}+{}^{0}_{-1}\mathrm{e} :: Einen Platz vor. (Das Antineutrino ist weggelassen.)
+M Beta-plus-Zerfall :: {}^{A}_{Z}\mathrm{X}\rightarrow{}^{A}_{Z-1}\mathrm{Y}+{}^{0}_{+1}\mathrm{e} :: Einen Platz zurück. (Das Neutrino ist weggelassen.)
+B Radium zerfällt :: $^{226}_{88}\mathrm{Ra}$ ist ein Alphastrahler. Welcher Kern entsteht? :: Radon, $^{222}_{86}\mathrm{Rn}$
+B> Massenzahl. :: 226-4=222
+B> Kernladungszahl. :: 88-2=86
+B> Im Periodensystem steht auf Platz $86$ das Edelgas Radon. :: {}^{226}_{88}\mathrm{Ra}\rightarrow{}^{222}_{86}\mathrm{Rn}+{}^{4}_{2}\mathrm{He}
+S Oben und unten abzählen
+N Kontrolliere immer **beide Zeilen**. Bei $^{238}_{92}\mathrm{U}\rightarrow{}^{234}_{90}\mathrm{Th}+{}^{4}_{2}\mathrm{He}$ stimmt es: $234+4=238$ und $90+2=92$.
+Q# Polonium $^{210}_{84}\mathrm{Po}$ zerfällt mit einem Alphazerfall. Welche Kernladungszahl hat der Tochterkern? :: 82 ! $84-2=82$, das ist Blei.
+P# Iod $^{131}_{53}\mathrm{I}$ zerfällt mit Beta-minus. Welche Kernladungszahl hat der Tochterkern? :: 54 ! $53+1=54$, das ist Xenon. Die Massenzahl bleibt $131$.
+P $^{22}_{11}\mathrm{Na}$ zerfällt mit Beta-plus. Welcher Kern entsteht?
++ $^{22}_{10}\mathrm{Ne}$
+- $^{22}_{12}\mathrm{Mg}$
+- $^{18}_{9}\mathrm{F}$
+! $A$ bleibt, $Z$ sinkt um $1$.
+S Mehrere Zerfälle hintereinander
+N Die Massenzahl ändert sich **nur beim Alphazerfall**. Sinkt $A$ insgesamt um $8$, waren es also zwei Alphazerfälle. Die Betazerfälle findest du danach über $Z$.
+Q# Ein Kern zerfällt zuerst mit Alpha, dann zweimal mit Beta-minus. Um wie viel hat sich $Z$ am Ende geändert? :: 0 ! $-2+1+1=0$. Es ist wieder dasselbe Element, aber mit $A-4$.
+P# In einer Zerfallsreihe sinkt die Massenzahl von $238$ auf $206$. Wie viele Alphazerfälle waren es? :: 8 ! $\frac{238-206}{4}=8$.
+P Ein Kern sendet nur Gammastrahlung aus. Was ändert sich?
++ nur seine Energie
+- seine Massenzahl
+- sein Element
+! $A$ und $Z$ bleiben gleich.
+W Beim Alphazerfall sinkt die Massenzahl um $4$. :: Zwei Protonen und zwei Neutronen gehen weg.
+W Nach einem Beta-minus-Zerfall steht das Element einen Platz weiter rechts im Periodensystem. :: $Z$ steigt um $1$.
+F Beim Beta-minus-Zerfall sinkt die Massenzahl um $1$. :: Ein Neutron wird zum Proton, die Summe bleibt.
+F Beim Gammazerfall entsteht ein neues Element. :: $Z$ ändert sich nicht.
+C Eine Folge von Zerfällen bis zu einem stabilen Kern heisst ___. :: Zerfallsreihe :: Jeder Tochterkern ist der nächste Mutterkern, einer nach dem andern.
+Z Was geschieht mit $Z$ beim Alphazerfall?
++ Es sinkt um $2$
+- Es sinkt um $4$
+- Es steigt um $1$
+! $A$ sinkt um $4$, $Z$ um $2$.
+X $^{60}_{27}\mathrm{Co}$ zerfällt mit Beta-minus. Welcher Kern entsteht?
++ $^{60}_{28}\mathrm{Ni}$
+- $^{60}_{26}\mathrm{Fe}$
+- $^{59}_{27}\mathrm{Co}$
+! $Z$ steigt um $1$, $A$ bleibt.
+X $^{222}_{86}\mathrm{Rn}$ wird zu $^{218}_{84}\mathrm{Po}$. Welcher Zerfall war das?
++ Alphazerfall
+- Beta-minus-Zerfall
+- Gammazerfall
+! $A$ sinkt um $4$ und $Z$ um $2$.
+X Welcher Zerfall verschiebt ein Element um einen Platz nach links im Periodensystem?
++ Beta-plus
+- Beta-minus
+- Alpha
+! $Z$ sinkt um $1$. Alpha wären zwei Plätze.
+X Ein Kern mit $Z=90$ und $A=232$ zerfällt mit Alpha und dann mit Beta-minus. Was entsteht?
++ $Z=89$, $A=228$
+- $Z=87$, $A=228$
+- $Z=89$, $A=227$
+! $90-2+1=89$ und $232-4=228$.
+FIG 1.0 intro
+FIG 1.1 1 :: Alphazerfall von Samarium-146 im Diagramm: zwei Schritte nach links bei $Z$, vier nach unten bei $A$.
+TPL 1:t1
+TPL {"id": "t2", "title": "Beta-minus-Zerfall: Tochterkern", "skill": "Beta-minus-Zerfall", "difficulty": 1, "text": "Ein Kern mit $Z = {Z}$ und $A = {A}$ zerfällt per Beta-minus. Bestimme $Z$ und $A$ des Tochterkerns.", "params": [{"name": "Z", "min": 6, "max": 90, "step": 1, "exclude": []}, {"name": "n", "min": 2, "max": 50, "step": 1, "exclude": []}], "derived": [{"name": "A", "expr": "2*Z+n"}, {"name": "Z2", "expr": "Z+1"}], "constraints": ["n <= 0.55*Z"], "answers": [{"label": "Z", "kind": "number", "exprs": ["Z+1"], "vars": [], "display": "{Z2}"}, {"label": "A", "kind": "number", "exprs": ["A"], "vars": [], "display": "{A}"}], "hint": "Ein Neutron wird zu einem Proton.", "steps": ["Ein Proton mehr: $Z = {Z} + 1 = {Z2}$.", "Die Zahl der Nukleonen bleibt: $A = {A}$.", "Der Tochterkern steht einen Platz weiter rechts; ausgesandt werden ein Elektron und ein Elektron-Antineutrino."]}
+TPL {"id": "t3", "title": "Beta-plus-Zerfall: Tochterkern", "skill": "Beta-plus-Zerfall", "difficulty": 1, "text": "Ein Kern mit $Z = {Z}$ und $A = {A}$ zerfällt per Beta-plus. Bestimme $Z$ und $A$ des Tochterkerns.", "params": [{"name": "Z", "min": 6, "max": 60, "step": 1, "exclude": []}, {"name": "n", "min": -2, "max": 10, "step": 1, "exclude": []}], "derived": [{"name": "A", "expr": "2*Z+n"}, {"name": "Z2", "expr": "Z-1"}], "constraints": ["n <= 0.12*Z"], "answers": [{"label": "Z", "kind": "number", "exprs": ["Z-1"], "vars": [], "display": "{Z2}"}, {"label": "A", "kind": "number", "exprs": ["A"], "vars": [], "display": "{A}"}], "hint": "Ein Proton wird zu einem Neutron.", "steps": ["Ein Proton weniger: $Z = {Z} - 1 = {Z2}$.", "Die Zahl der Nukleonen bleibt: $A = {A}$.", "Der Tochterkern steht einen Platz weiter links; ausgesandt werden ein Positron und ein Elektron-Neutrino."]}
+TPL 1:t4 1:t5 1:t6 1:h1

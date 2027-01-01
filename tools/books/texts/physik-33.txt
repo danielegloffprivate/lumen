@@ -1,0 +1,143 @@
+# Das Coulombsche Gesetz | ⚡
+SUM Wie stark sich zwei Ladungen anziehen oder abstossen und wie die Kraft von Ladung und Abstand abhängt.
+SRC Grund-Wissen – Elektrische Ladung | https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/ladung.html
+SRC Grund-Wissen – Elektrische Felder | https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/elektrische-felder.html
+LIC CC BY-NC-SA 3.0
+
+== Ladung und Kraft
+FROM 1 2
+HOOK Ein geriebener Ballon hält die Haare hoch. Zwei Ladungen ziehen sich durch die Luft an.
+GOAL Du beschreibst, wie Ladungen aufeinander wirken, und formulierst das Gesetz von Coulomb.
+T Es gibt zwei Arten von **elektrischer Ladung**: positive und negative. Gleichartige stossen sich ab, verschiedenartige ziehen sich an. Die Einheit ist das **Coulomb** ($\mathrm{C}$), das Zeichen $Q$ oder $q$.
+T Ein Elektron trägt die kleinste freie Ladung, $-e$, ein Proton $+e$, mit der **Elementarladung** $e=1{,}602\cdot 10^{-19}\ \mathrm{C}$. Ein Körper ist positiv geladen, wenn ihm Elektronen fehlen, und negativ, wenn er zu viele hat.
+T Das **Gesetz von Coulomb** sagt, wie gross die Kraft zwischen zwei Punktladungen ist: $F=k\cdot\frac{|q_1|\cdot|q_2|}{r^2}$. Dabei ist $r$ der Abstand der Mittelpunkte und $k=8{,}99\cdot 10^{9}\ \frac{\mathrm{N\cdot m^2}}{\mathrm{C^2}}$.
+T Die Kraft liegt auf der Verbindungslinie. Beide Ladungen spüren **gleich grosse**, entgegengesetzte Kräfte, auch wenn die eine Ladung viel grösser ist.
+K Gleiche Vorzeichen: Abstossung. Verschiedene: Anziehung.
+K $F=k\cdot\frac{|q_1|\cdot|q_2|}{r^2}$
+E Zwei Kugeln :: Je $1\ \mathrm{\mu C}$ in $10$ cm Abstand: $F\approx 0{,}9$ N. So schwer ist fast eine Tafel Schokolade.
+D elektrische Ladung :: Eigenschaft von Körpern, die elektrische Kräfte bewirkt; Einheit Coulomb ($\mathrm{C}$)
+D Elementarladung :: kleinste frei vorkommende Ladung, $e=1{,}602\cdot 10^{-19}\ \mathrm{C}$
+D Punktladung :: Ladung, deren Ausdehnung gegenüber dem Abstand keine Rolle spielt
+D Coulombkraft :: Kraft zwischen zwei elektrischen Ladungen
+M Gesetz von Coulomb :: F=k\cdot\frac{|q_1|\cdot|q_2|}{r^2} :: $q$ in C, $r$ in m, $F$ in N, $k=8{,}99\cdot 10^{9}\ \frac{\mathrm{N\cdot m^2}}{\mathrm{C^2}}$.
+M Konstante :: k=\frac{1}{4\pi\varepsilon_0} :: $\varepsilon_0=8{,}85\cdot 10^{-12}\ \frac{\mathrm{C^2}}{\mathrm{N\cdot m^2}}$ heisst elektrische Feldkonstante.
+S Plus und Minus
+N Reibst du einen Ballon am Haar, wandern **Elektronen** vom Haar auf den Ballon. Der Ballon wird negativ, das Haar positiv. Es entsteht keine Ladung, sie wird nur getrennt.
+N Die **Ladungserhaltung** gilt immer: Die Summe aller Ladungen bleibt gleich.
+Q Ein Körper ist positiv geladen. Was ist geschehen?
++ Ihm fehlen Elektronen
+- Ihm fehlen Protonen
+- Er hat zu viele Elektronen
+! Beim Aufladen durch Reiben wandern nur Elektronen.
+P Zwei geladene Kugeln ziehen sich an. Was weisst du sicher?
++ Sie tragen verschiedene Vorzeichen
+- Sie tragen beide positive Ladung
+- Sie tragen gleich viel Ladung
+! Über die Grösse der Ladungen sagt die Anziehung nichts.
+S Zwei gleich grosse Kräfte
+N Eine Kugel mit $+1\ \mathrm{\mu C}$ und eine mit $+5\ \mathrm{\mu C}$ stossen sich ab. Beide spüren dieselbe Kraft. Das verlangt das Wechselwirkungsgesetz von Newton, und in der Formel steht das **Produkt** der Ladungen.
+Q Die Ladung A ist dreimal so gross wie B. Wie gross ist die Kraft auf A im Vergleich zur Kraft auf B?
++ gleich gross
+- dreimal so gross
+- ein Drittel so gross
+! Kraft und Gegenkraft sind immer gleich gross.
+P Ein Proton und ein Elektron liegen nebeneinander. In welche Richtung zeigt die Kraft auf das Elektron?
++ zum Proton hin
+- vom Proton weg
+- quer zur Verbindungslinie
+! Verschiedene Vorzeichen ziehen sich an.
+W Gleichartige Ladungen stossen sich ab. :: Zum Beispiel zwei Elektronen.
+W Beim Reiben wird Ladung getrennt, nicht erzeugt. :: Die Gesamtladung bleibt gleich.
+F Die grössere Ladung spürt die grössere Kraft. :: Beide Kräfte sind gleich gross.
+F Ein neutraler Körper enthält keine Ladungen. :: Er enthält gleich viel positive wie negative.
+C Die kleinste frei vorkommende Ladung heisst ___. :: Elementarladung :: Zeichen $e$.
+Z Was steht im Gesetz von Coulomb im Nenner?
++ der Abstand im Quadrat
+- der Abstand
+- das Produkt der Ladungen
+! $F=k\cdot\frac{|q_1|\cdot|q_2|}{r^2}$.
+X Ein Kunststoffstab nimmt beim Reiben Elektronen auf. Wie ist er danach geladen?
++ negativ
+- positiv
+- neutral
+! Elektronen sind negativ.
+X In welche Richtung wirkt die Kraft zwischen zwei Punktladungen?
++ entlang der Verbindungslinie der Ladungen
+- senkrecht zur Verbindungslinie der Ladungen
+- immer senkrecht nach unten wie die Gewichtskraft
+! Entweder aufeinander zu oder voneinander weg.
+X Zwei Kugeln tragen $+2\ \mathrm{\mu C}$ und $-3\ \mathrm{\mu C}$. Was gilt?
++ Sie ziehen sich an, beide mit gleich grosser Kraft
+- Sie ziehen sich an, die zweite mit grösserer Kraft
+- Sie stossen sich ab, beide mit gleich grosser Kraft
+! Verschiedene Vorzeichen, Kraft gleich Gegenkraft.
+X Was bedeutet $r$ im Gesetz von Coulomb?
++ den Abstand der beiden Ladungsmittelpunkte
+- den Radius der grösseren der beiden Kugeln
+- den Widerstand der Luft dazwischen
+! Man misst von Mitte zu Mitte.
+FIG 1.1 1
+
+== Mit dem Gesetz rechnen
+FROM 2
+HOOK Doppelter Abstand, und die Kraft fällt nicht auf die Hälfte, sondern auf ein Viertel.
+GOAL Du berechnest Coulombkräfte und schätzt ab, was eine Änderung bewirkt.
+T Setze alles in den Grundeinheiten ein: Ladungen in $\mathrm{C}$, Abstände in $\mathrm{m}$. Meist sind Ladungen winzig: $1\ \mathrm{\mu C}=10^{-6}\ \mathrm{C}$ (Mikrocoulomb), $1\ \mathrm{nC}=10^{-9}\ \mathrm{C}$ (Nanocoulomb).
+T Oft reicht ein **Vergleich**. Die Kraft ist proportional zu jeder Ladung: doppelte Ladung, doppelte Kraft. Zum Abstand ist sie **umgekehrt proportional im Quadrat**: doppelter Abstand, ein Viertel der Kraft.
+T Wirken mehrere Ladungen auf eine, berechnest du jede Kraft einzeln und addierst sie als Pfeile (Vektoren).
+K Einheiten zuerst umrechnen: $\mathrm{\mu C}$ in $\mathrm{C}$, cm in m.
+K Abstand mal $n$: Kraft geteilt durch $n^2$.
+E Umrechnen :: $3\ \mathrm{\mu C}=3\cdot 10^{-6}\ \mathrm{C}$ und $5$ cm $=0{,}05$ m.
+D Mikrocoulomb :: ein Millionstel Coulomb, $1\ \mathrm{\mu C}=10^{-6}\ \mathrm{C}$
+D Nanocoulomb :: ein Milliardstel Coulomb, $1\ \mathrm{nC}=10^{-9}\ \mathrm{C}$
+D resultierende Kraft :: Vektorsumme aller Kräfte, die auf einen Körper wirken
+M Abstand aus der Kraft :: r=\sqrt{\frac{k\cdot|q_1|\cdot|q_2|}{F}} :: Das Gesetz nach $r$ aufgelöst.
+B Kraft zwischen zwei Kugeln :: $q_1=2\ \mathrm{\mu C}$ und $q_2=5\ \mathrm{\mu C}$ sind $30$ cm voneinander entfernt. Wie gross ist die Kraft? :: $F\approx 1{,}0$ N
+B> Umrechnen. :: q_1=2\cdot 10^{-6}\ \mathrm{C},\ q_2=5\cdot 10^{-6}\ \mathrm{C},\ r=0{,}3\ \mathrm{m}
+B> Einsetzen. :: F=8{,}99\cdot 10^{9}\cdot\frac{2\cdot 10^{-6}\cdot 5\cdot 10^{-6}}{0{,}3^2}
+B> Zehnerpotenzen zusammenfassen und ausrechnen. :: F=\frac{8{,}99\cdot 10\cdot 10^{-3}}{0{,}09}\approx 1{,}0\ \mathrm{N}
+S Einsetzen
+N Rechne zuerst mit den **Zehnerpotenzen**: $10^9\cdot 10^{-6}\cdot 10^{-6}=10^{-3}$. Vergiss nicht, $r$ zu quadrieren.
+Q# Zwei Ladungen von je $1\ \mathrm{\mu C}$ sind $1$ m voneinander entfernt. Wie gross ist die Kraft in Millinewton (mN)? Rechne mit $k=8{,}99\cdot 10^9\ \frac{\mathrm{N\cdot m^2}}{\mathrm{C^2}}$. :: 8.99 ! $8{,}99\cdot 10^9\cdot 10^{-12}=8{,}99\cdot 10^{-3}$ N.
+P# $q_1=4\ \mathrm{\mu C}$, $q_2=3\ \mathrm{\mu C}$, Abstand $20$ cm, $k=8{,}99\cdot 10^9\ \frac{\mathrm{N\cdot m^2}}{\mathrm{C^2}}$. Wie viele Newton sind es? Runde auf eine Nachkommastelle. :: 8.99*10^9*4*10^(-6)*3*10^(-6)/0.2^2 ! $\frac{8{,}99\cdot 12\cdot 10^{-3}}{0{,}04}\approx 2{,}7$.
+S Vergleichen statt rechnen
+N Kraft $12$ N. Verdoppelst du beide Ladungen, wird sie viermal so gross: $48$ N. Verdoppelst du dazu den Abstand, teilst du durch $4$. Es sind wieder **$12$ N**.
+Q# Zwei Ladungen stossen sich mit $18$ N ab. Der Abstand wird verdreifacht. Wie viele Newton bleiben? :: 2 ! $18:3^2=2$.
+P# Zwei Ladungen ziehen sich mit $5$ N an. Eine Ladung wird vervierfacht, der Abstand halbiert. Wie viele Newton sind es jetzt? :: 80 ! $5\cdot 4\cdot 2^2=80$.
+P Die Kraft zwischen zwei Ladungen soll viermal so gross werden, ohne dass du die Ladungen änderst. Was tust du?
++ den Abstand halbieren
+- den Abstand vierteln
+- den Abstand verdoppeln
+! $\frac{1}{(1/2)^2}=4$.
+W Halber Abstand gibt die vierfache Kraft. :: Der Abstand steht im Quadrat im Nenner.
+W Verdoppelt man eine der beiden Ladungen, verdoppelt sich die Kraft. :: $F$ ist proportional zu jeder Ladung.
+F Verdoppelt man beide Ladungen, verdoppelt sich die Kraft. :: Sie wird viermal so gross.
+F Bei grossem Abstand wird die Kraft genau null. :: Sie wird immer kleiner, aber nie null.
+C Ein Millionstel Coulomb heisst ein ___. :: Mikrocoulomb :: Das Zeichen ist $\mathrm{\mu C}$.
+Z Der Abstand zweier Ladungen wird fünfmal so gross. Was geschieht mit der Kraft?
++ Sie sinkt auf ein Fünfundzwanzigstel
+- Sie sinkt auf ein Fünftel
+- Sie sinkt auf ein Zehntel
+! $5^2=25$.
+X Zwei Ladungen stossen sich mit $36$ N ab. Der Abstand wird verdoppelt. Wie gross ist die Kraft jetzt?
++ $9$ N
+- $18$ N
+- $144$ N
+! $36:4=9$.
+X Wie viel sind $7\ \mathrm{nC}$ in Coulomb?
++ $7\cdot 10^{-9}\ \mathrm{C}$
+- $7\cdot 10^{-6}\ \mathrm{C}$
+- $7\cdot 10^{9}\ \mathrm{C}$
+! «Nano» heisst ein Milliardstel.
+X Eine positive Ladung liegt genau in der Mitte zwischen zwei gleich grossen positiven Ladungen. Wie gross ist die resultierende Kraft auf sie?
++ null
+- doppelt so gross wie die Kraft einer einzelnen
+- gleich gross wie die Kraft einer einzelnen
+! Die beiden Kräfte sind gleich gross und entgegengesetzt.
+X Zwei Ladungen werden beide verdreifacht, ihr Abstand auch. Was gilt für die Kraft zwischen ihnen?
++ Sie bleibt gleich
+- Sie wird dreimal so gross
+- Sie wird neunmal so gross
+! $\frac{3\cdot 3}{3^2}=1$.
+FIG 1.2 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:h1

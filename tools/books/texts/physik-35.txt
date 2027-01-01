@@ -1,0 +1,146 @@
+# Spannung und Kraft im homogenen Feld | 🔋
+SUM Im homogenen Feld gilt $U=E\cdot d$. Damit berechnest du Spannung, Feldstärke und die Kraft auf eine Ladung.
+SRC Grund-Wissen – Elektrische Felder | https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/elektrische-felder.html
+LIC CC BY-NC-SA 3.0
+
+== Die Spannung im homogenen Feld
+FROM 1
+HOOK Ein Funke springt erst, wenn das Feld in der Luft rund drei Millionen Volt pro Meter erreicht.
+GOAL Du definierst die Spannung im homogenen Feld und berechnest $U$, $E$ und $d$.
+T Zwischen zwei geladenen Platten ist das Feld homogen. Bewegt sich eine Ladung $q$ von einer Platte zur anderen, verrichtet das Feld die Arbeit $W=F\cdot d=q\cdot E\cdot d$. Dabei ist $d$ der Plattenabstand.
+T Die **Spannung** ist diese Arbeit pro Ladung: $U=\frac{W}{q}$. Die Ladung kürzt sich, und es bleibt $U=E\cdot d$. Die Einheit ist das **Volt**: $1\ \mathrm{V}=1\ \frac{\mathrm{J}}{\mathrm{C}}$.
+T Umgestellt ist $E=\frac{U}{d}$. Darum gibt man die Feldstärke meist in **Volt pro Meter** an. $1\ \frac{\mathrm{V}}{\mathrm{m}}$ ist dasselbe wie $1\ \frac{\mathrm{N}}{\mathrm{C}}$.
+T Gleiche Spannung auf kleinerem Abstand heisst stärkeres Feld.
+K $U=E\cdot d$ und $E=\frac{U}{d}$
+K Abstand in Meter einsetzen.
+K Gilt nur im homogenen Feld und entlang der Feldlinien.
+E Batterie an zwei Platten :: $9$ V auf $3$ mm geben $E=\frac{9}{0{,}003}=3000\ \frac{\mathrm{V}}{\mathrm{m}}$.
+D Spannung :: Arbeit pro Ladung zwischen zwei Punkten; Zeichen $U$, Einheit Volt ($\mathrm{V}$)
+D Volt :: $1\ \mathrm{V}=1\ \frac{\mathrm{J}}{\mathrm{C}}$
+D Plattenkondensator :: zwei parallele, entgegengesetzt geladene Platten mit fast homogenem Feld dazwischen
+M Spannung im homogenen Feld :: U=E\cdot d :: $E$ in $\frac{\mathrm{V}}{\mathrm{m}}$, $d$ in m, $U$ in V.
+M Feldstärke :: E=\frac{U}{d} :: Umgestellt aus $U=E\cdot d$.
+S Feldstärke und Spannung
+N Zwischen den Platten nimmt die Spannung **gleichmässig** ab. In der Mitte zwischen zwei Platten mit $100$ V sind es gegenüber der negativen Platte noch $50$ V. Die Feldstärke ist dagegen überall gleich.
+Q# An zwei Platten im Abstand $4$ mm liegen $200$ V. Wie gross ist $E$ in $\frac{\mathrm{V}}{\mathrm{m}}$? :: 50000 ! $\frac{200}{0{,}004}=50\,000$.
+P# Zwischen zwei Platten im Abstand $2$ cm ist $E=6000\ \frac{\mathrm{V}}{\mathrm{m}}$. Wie viele Volt liegen an? :: 120 ! $6000\cdot 0{,}02=120$.
+P# Luft wird bei etwa $3\cdot 10^{6}\ \frac{\mathrm{V}}{\mathrm{m}}$ leitend. Wie viele Millimeter weit kann ein Funke bei $6000$ V höchstens springen? :: 2 ! $d=\frac{6000}{3\cdot 10^6}=0{,}002$ m.
+S Was ändert was?
+N Bleiben die Platten an der Batterie, ist $U$ **fest**. Rückst du sie auf den halben Abstand zusammen, verdoppelt sich $E$.
+Q Zwei Platten bleiben an einer Batterie angeschlossen, ihr Abstand wird verdoppelt. Was geschieht mit $E$?
++ $E$ halbiert sich
+- $E$ verdoppelt sich
+- $E$ bleibt gleich
+! $E=\frac{U}{d}$ mit festem $U$.
+P Welche Einheit ist gleichwertig mit $\frac{\mathrm{N}}{\mathrm{C}}$?
++ $\frac{\mathrm{V}}{\mathrm{m}}$
+- $\mathrm{V\cdot m}$
+- $\frac{\mathrm{J}}{\mathrm{C}}$
+! $\frac{\mathrm{V}}{\mathrm{m}}=\frac{\mathrm{J}}{\mathrm{C\cdot m}}=\frac{\mathrm{N\cdot m}}{\mathrm{C\cdot m}}=\frac{\mathrm{N}}{\mathrm{C}}$.
+W Im homogenen Feld ist die Spannung Feldstärke mal Abstand. :: $U=E\cdot d$.
+W Ein Volt ist ein Joule pro Coulomb. :: Spannung ist Arbeit pro Ladung.
+F Im Plattenkondensator ist die Feldstärke nahe bei der positiven Platte am grössten. :: Im homogenen Feld ist sie überall gleich.
+F Bei fester Spannung wird das Feld eines Plattenkondensators schwächer, wenn die Platten näher zusammenkommen. :: Es wird stärker: $E=\frac{U}{d}$.
+C Die Einheit der Spannung heisst ___. :: Volt :: Zeichen $\mathrm{V}$.
+Z Was bedeutet $U=12$ V zwischen zwei Platten?
++ Pro Coulomb verrichtet das Feld $12$ J Arbeit
+- Pro Sekunde fliessen $12$ C Ladung
+- Auf jedes Coulomb wirken $12$ N
+! $1\ \mathrm{V}=1\ \frac{\mathrm{J}}{\mathrm{C}}$.
+X Zwei Platten, $d=5$ cm, $U=1000$ V. Wie gross ist $E$?
++ $20\,000\ \frac{\mathrm{V}}{\mathrm{m}}$
+- $200\ \frac{\mathrm{V}}{\mathrm{m}}$
+- $50\ \frac{\mathrm{V}}{\mathrm{m}}$
+! $\frac{1000}{0{,}05}=20\,000$. Mit $5$ statt $0{,}05$ käme fälschlich $200$ heraus.
+X Zwischen zwei Plattenpaaren ist $E$ gleich gross. Beim zweiten Paar ist der Plattenabstand dreimal so gross. Was gilt für die Spannung am zweiten Paar?
++ Sie ist dreimal so gross
+- Sie ist ein Drittel so gross
+- Sie ist gleich gross
+! $U=E\cdot d$.
+X Wofür gilt $U=E\cdot d$ nicht?
++ für das Feld um eine einzelne geladene Kugel
+- für das Feld zwischen zwei parallelen Platten
+- für jedes homogene Feld entlang der Linien
+! Dort ist $E$ nicht überall gleich.
+X Eine Ladung bewegt sich im homogenen Feld quer zu den Feldlinien. Wie gross ist die Spannung zwischen Start und Ziel?
++ null
+- $E$ mal zurückgelegter Weg
+- $E$ geteilt durch den Weg
+! Die Kraft steht senkrecht zum Weg, das Feld verrichtet keine Arbeit.
+FIG 1.0 intro
+FIG 1.1 0
+TPL 1:t1 1:t2
+
+== Die Kraft auf eine Ladung
+FROM 1
+HOOK Im Feld zwischen zwei Platten kann ein geladenes Öltröpfchen schweben. So mass man die Ladung des Elektrons.
+GOAL Du berechnest Kraft und Beschleunigung einer Ladung zwischen zwei Platten.
+T Auf eine Ladung wirkt $F=q\cdot E$. Zwischen zwei Platten setzt du $E=\frac{U}{d}$ ein: $F=\frac{q\cdot U}{d}$.
+T Die Kraft ist überall zwischen den Platten gleich gross. Eine frei bewegliche Ladung wird darum **gleichmässig beschleunigt**, mit $a=\frac{F}{m}$. Eine positive fliegt zur negativen Platte, eine negative zur positiven.
+T Wirkt dazu die Gewichtskraft $m\cdot g$, kann ein Teilchen **schweben**: Dann sind beide Kräfte gleich gross und entgegengesetzt, $q\cdot E=m\cdot g$.
+K $F=q\cdot E=\frac{q\cdot U}{d}$
+K Schweben: $q\cdot E=m\cdot g$.
+E Elektron :: In $E=10\,000\ \frac{\mathrm{V}}{\mathrm{m}}$ wirkt auf ein Elektron $1{,}6\cdot 10^{-15}$ N. Das ist winzig, aber für seine kleine Masse riesig.
+D Gewichtskraft :: Kraft $m\cdot g$, mit der die Erde einen Körper anzieht
+D Gleichgewicht der Kräfte :: Zustand, in dem sich alle Kräfte auf einen Körper aufheben
+D gleichmässig beschleunigt :: mit gleich bleibender Beschleunigung bewegt
+M Kraft zwischen Platten :: F=q\cdot\frac{U}{d} :: $q$ in C, $U$ in V, $d$ in m.
+M Schwebebedingung :: q\cdot\frac{U}{d}=m\cdot g :: Die elektrische Kraft muss nach oben zeigen.
+B Schwebendes Tröpfchen :: Ein Tröpfchen mit $m=4{,}0\cdot 10^{-15}$ kg schwebt zwischen waagrechten Platten ($d=5$ mm, $U=613$ V). Wie gross ist seine Ladung? ($g=9{,}81\ \frac{\mathrm{m}}{\mathrm{s^2}}$) :: $q\approx 3{,}2\cdot 10^{-19}$ C, also zwei Elementarladungen
+B> Schwebebedingung nach $q$ auflösen. :: q=\frac{m\cdot g\cdot d}{U}
+B> Einsetzen. :: q=\frac{4{,}0\cdot 10^{-15}\cdot 9{,}81\cdot 0{,}005}{613}
+B> Ausrechnen und durch $e$ teilen. :: q\approx 3{,}2\cdot 10^{-19}\ \mathrm{C}\approx 2e
+S Kraft berechnen
+N Ein Kügelchen mit $q=5\cdot 10^{-9}$ C zwischen Platten mit $U=2000$ V und $d=10$ cm: $E=20\,000\ \frac{\mathrm{V}}{\mathrm{m}}$, also $F=10^{-4}$ N. **Das Vorzeichen** der Ladung gibt dir die Richtung.
+Q# Eine Ladung $q=2\cdot 10^{-6}$ C ist zwischen zwei Platten mit $U=500$ V und $d=0{,}01$ m. Wie gross ist die Kraft in N? :: 0.1 ! $E=50\,000\ \frac{\mathrm{V}}{\mathrm{m}}$, mal $2\cdot 10^{-6}$ gibt $0{,}1$.
+P Ein positives Kügelchen hängt zwischen der positiven Platte links und der negativen rechts. Wohin schlägt es aus?
++ nach rechts
+- nach links
+- Es bleibt in der Mitte
+! Die Kraft zeigt in Richtung der Feldlinien, von Plus nach Minus.
+P Bei einem Plattenkondensator werden Spannung und Abstand verdoppelt. Was geschieht mit der Kraft auf eine Ladung dazwischen?
++ Sie bleibt gleich
+- Sie verdoppelt sich
+- Sie wird viermal so gross
+! $\frac{2U}{2d}=\frac{U}{d}$.
+S Schweben und beschleunigen
+N Beim Schweben ist die Summe der Kräfte null. Ist die elektrische Kraft grösser als das Gewicht, wird das Teilchen **nach oben beschleunigt**.
+Q# Ein Kügelchen wiegt $m=2\cdot 10^{-6}$ kg und trägt $q=10^{-9}$ C. Wie gross muss $E$ in $\frac{\mathrm{V}}{\mathrm{m}}$ sein, damit es schwebt ($g=9{,}81\ \frac{\mathrm{m}}{\mathrm{s^2}}$)? :: 2*10^(-6)*9.81/10^(-9) ! $E=\frac{m\cdot g}{q}=\frac{1{,}962\cdot 10^{-5}}{10^{-9}}=19\,620$.
+P# Auf ein Ion mit $m=2\cdot 10^{-26}$ kg wirkt im Feld $F=8\cdot 10^{-16}$ N. Wie gross ist die Beschleunigung in $10^{10}\ \frac{\mathrm{m}}{\mathrm{s^2}}$? Gib nur die Zahl davor an. :: 4 ! $a=\frac{8\cdot 10^{-16}}{2\cdot 10^{-26}}=4\cdot 10^{10}$.
+P Von zwei waagrechten Platten ist die obere positiv, die untere negativ. Welches Tröpfchen kann dazwischen schweben?
++ ein negativ geladenes
+- ein positiv geladenes
+- ein neutrales
+! Die Kraft muss nach oben zeigen, also zur positiven Platte.
+W Die Kraft auf eine Ladung ist überall zwischen den Platten eines Kondensators gleich gross. :: Das Feld ist homogen.
+W Zwischen zwei geladenen Platten fliegt ein Elektron zur positiven Platte. :: Es ist negativ geladen.
+F Ein schwebendes Tröpfchen spürt gar keine Kraft. :: Es wirken zwei Kräfte, die sich aufheben.
+F Halbiert man bei fester Spannung den Plattenabstand, halbiert sich die Kraft auf eine Ladung dazwischen. :: Sie verdoppelt sich, weil $E$ sich verdoppelt.
+C Schwebt ein geladenes Tröpfchen, ist die elektrische Kraft gleich gross wie die ___. :: Gewichtskraft | Gewicht | Schwerkraft :: $m\cdot g$.
+Z Wie berechnest du die Kraft auf $q$ zwischen zwei Platten?
++ $F=q\cdot\frac{U}{d}$
+- $F=q\cdot U\cdot d$
+- $F=\frac{U}{q\cdot d}$
+! Zuerst $E=\frac{U}{d}$, dann mal $q$.
+X $q=3\cdot 10^{-6}$ C im Feld $E=4000\ \frac{\mathrm{V}}{\mathrm{m}}$. Wie gross ist $F$?
++ $0{,}012$ N
+- $0{,}12$ N
+- $1{,}3\cdot 10^{9}$ N
+! $3\cdot 10^{-6}\cdot 4000=0{,}012$.
+X Ein Proton und ein Elektron sind im selben homogenen Feld. Was gilt?
++ Die Kräfte sind gleich gross, aber entgegengesetzt
+- Die Kraft auf das Proton ist viel grösser
+- Die Kräfte sind gleich gross und gleich gerichtet
+! Beide tragen den Betrag $e$. Die Beschleunigung ist wegen der Massen sehr verschieden.
+X Ein Tröpfchen schwebt. Die Spannung wird etwas erhöht. Was geschieht?
++ Es wird nach oben beschleunigt
+- Es wird nach unten beschleunigt
+- Es schwebt unverändert weiter
+! Die elektrische Kraft ist jetzt grösser als das Gewicht.
+X Wie bewegt sich ein Elektron, das im homogenen Feld losgelassen wird?
++ Es wird gleichmässig schneller
+- Es fliegt mit fester Geschwindigkeit
+- Es wird zuerst schneller, dann langsamer
+! Konstante Kraft heisst konstante Beschleunigung.
+FIG 1.2 0 :: Das Kügelchen ist positiv. Die Kraft $\vec F$ zeigt darum in Richtung der Feldlinien.
+TPL 1:t3 1:t4 1:t5 1:h2
