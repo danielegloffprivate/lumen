@@ -22,13 +22,20 @@ const V = {
   keys: (t, e) => { str(t.goal) || e('goal'); const ok = (n) => Number.isInteger(n) && n >= 36 && n <= 96; if (t.type === 'play') list(t.notes, 1, 8, ok) || e('notes'); else if (t.type === 'hear') { list(t.notes, 1, 16, (b) => list(b, 1, 5, ok)) || e('notes'); list(t.o, 2, 4, (s) => str(s, 60)) || e('o'); } else if (t.type === 'rhythm') list(t.beats, 3, 12, (b) => b > 0) || e('beats'); else e('type'); },
 };
 const cache = {}, figs = (o) => (cache[o] ??= JSON.parse(fs.readFileSync(`${FIG}/${o}.json`)));
+const packs = {};
+/** biologie-biologie-21-3: does the lesson biologie-21 have a third block? */
+const hasBlock = (opt, key) => {
+  const [, lz, b] = key.slice(opt.length + 1).match(/^(.+)-(\d+)$/) || [], f = `${FIG}/../found/${opt}/${lz}.json`;
+  packs[f] ??= fs.existsSync(f) ? JSON.parse(fs.readFileSync(f)).groups.flatMap((g) => g.blocks).length : 0;
+  return +b >= 1 && +b <= packs[f];
+};
 let bad = 0, n = 0; const say = (...a) => { if (++bad < 1e9) console.log('PROBLEM', ...a); };
 let long = 0, multi = 0;
 for (const f of process.argv.slice(2)) {
   const all = JSON.parse(fs.readFileSync(f)), opt0 = path.basename(f);
   for (const [key, games] of Object.entries(all)) {
     const opt = key.startsWith('ef-pp') ? 'ef-pp' : key.split('-')[0];
-    if (!figs(opt)[`rm-${key}`]) say(opt0, key, 'no such block');
+    if (!hasBlock(opt, key)) say(opt0, key, 'no such block');
     if (Object.keys(games).length < 3) say(opt0, key, 'fewer than 3 exercises');
     for (const [id, tasks] of Object.entries(games)) {
       if (!V[id]) { say(key, 'unknown exercise', id); continue; }
