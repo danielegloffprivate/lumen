@@ -86,6 +86,7 @@ X Welche Funktion ist linear?
 - $z=7x^2+2y$
 - $z=7xy$
 ! Nur Vielfache der Variablen, zusammengezählt.
+FIG {"scene": "intro", "cap": "Jeder Punkt im blauen Bereich ist ein machbarer Plan für die Werkstatt. Auf der gestrichelten Geraden ist der Gewinn überall $700$ Fr. Weiter aussen gäbe es mehr, aber dort reicht der Vorrat nicht.", "alt": "Koordinatensystem mit Tischen x und Regalen y. Die Geraden 2x + y = 40 und x + y = 30 begrenzen mit den Achsen einen viereckigen Bereich. Die gestrichelte Zielgerade berührt ihn nur in der Ecke (10, 20).", "view": [0, 39, 0, 43], "h": 330, "axes": {"x": "$x$ (Tische)", "y": "$y$ (Regale)", "xs": 10, "ys": 10}, "items": [{"k": "poly", "pts": [[0, 0], [20, 0], [10, 20], [0, 30]], "c": "b", "w": 0.01}, {"k": "line", "pts": [[0, 40], [20, 0]], "c": "b", "w": 2.5}, {"k": "line", "pts": [[0, 30], [30, 0]], "c": "b", "w": 2.5}, {"k": "line", "pts": [[0, 35], [23.3333, 0]], "c": "a", "dash": true, "w": 2.5}, {"k": "dot", "at": [10, 20], "c": "a", "r": 6}, {"k": "text", "at": [1.2, 39], "s": "Holz: $2x+y=40$", "pos": "e"}, {"k": "text", "at": [23.5, 7], "s": "Zeit: $x+y=30$", "pos": "e"}, {"k": "text", "at": [10.8, 21], "s": "$(10 \\mid 20)$: $z=700$", "pos": "e"}, {"k": "text", "at": [6.6, 10.5], "s": ["zulässiger", "Bereich"], "pos": "c"}, {"k": "text", "at": [13.6, 31], "s": ["Zielgerade", "$30x+20y=700$"], "pos": "e"}, {"k": "line", "pts": [[13.4, 30.6], [4.2, 29.2]], "c": "m", "w": 1.1}]}
 
 == Graphisch lösen
 FROM 1
