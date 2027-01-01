@@ -809,6 +809,7 @@ X Was ist richtig?
 - Je t’en n’ai pas parlé.
 - Je n’en t’ai pas parlé.
 ! Ne steht vor allen Pronomen, te steht vor en.
+FIG {"scene": "intro", "cap": "Zwei Pronomen vor dem Verb stehen in der Reihenfolge der Kästen, von links nach rechts.", "alt": "Sechs Kästen nebeneinander: me, te, se, nous, vous; dann le, la, les; dann lui, leur; dann y; dann en; dann das Verb. Darunter drei Beispiele: Il me le donne. Je le lui donne. Il y en a.", "view": [0, 10, -0.05, 6.2], "items": [{"k": "rect", "at": [1.05, 3.0], "wh": [1.55, 2.6], "c": "a", "lw": 1.5}, {"k": "text", "at": [1.825, 4.3], "s": ["me", "te", "se", "nous", "vous"], "pos": "c"}, {"k": "text", "at": [1.825, 5.7], "s": "1", "pos": "n", "c": "m", "size": 12}, {"k": "rect", "at": [2.75, 3.0], "wh": [1.15, 2.6], "c": "b", "lw": 1.5}, {"k": "text", "at": [3.325, 4.3], "s": ["le", "la", "les"], "pos": "c"}, {"k": "text", "at": [3.325, 5.7], "s": "2", "pos": "n", "c": "m", "size": 12}, {"k": "rect", "at": [4.05, 3.0], "wh": [1.25, 2.6], "c": "c", "lw": 1.5}, {"k": "text", "at": [4.675, 4.3], "s": ["lui", "leur"], "pos": "c"}, {"k": "text", "at": [4.675, 5.7], "s": "3", "pos": "n", "c": "m", "size": 12}, {"k": "rect", "at": [5.45, 3.0], "wh": [0.9, 2.6], "c": "a", "lw": 1.5}, {"k": "text", "at": [5.9, 4.3], "s": "y", "pos": "c"}, {"k": "text", "at": [5.9, 5.7], "s": "4", "pos": "n", "c": "m", "size": 12}, {"k": "rect", "at": [6.5, 3.0], "wh": [0.9, 2.6], "c": "b", "lw": 1.5}, {"k": "text", "at": [6.95, 4.3], "s": "en", "pos": "c"}, {"k": "text", "at": [6.95, 5.7], "s": "5", "pos": "n", "c": "m", "size": 12}, {"k": "rect", "at": [7.55, 3.0], "wh": [2.25, 2.6], "c": "m", "lw": 1.5}, {"k": "text", "at": [8.675, 4.3], "s": "Verb", "pos": "c"}, {"k": "text", "at": [0.5, 2.2], "s": "Il", "pos": "c"}, {"k": "text", "at": [1.825, 2.2], "s": "me", "pos": "c"}, {"k": "text", "at": [3.325, 2.2], "s": "le", "pos": "c"}, {"k": "text", "at": [8.675, 2.2], "s": "donne.", "pos": "c"}, {"k": "line", "pts": [[0.15, 1.78], [9.8, 1.78]], "c": "m", "w": 0.8}, {"k": "text", "at": [0.5, 1.35], "s": "Je", "pos": "c"}, {"k": "text", "at": [3.325, 1.35], "s": "le", "pos": "c"}, {"k": "text", "at": [4.675, 1.35], "s": "lui", "pos": "c"}, {"k": "text", "at": [8.675, 1.35], "s": "donne.", "pos": "c"}, {"k": "line", "pts": [[0.15, 0.93], [9.8, 0.93]], "c": "m", "w": 0.8}, {"k": "text", "at": [0.5, 0.5], "s": "Il", "pos": "c"}, {"k": "text", "at": [5.9, 0.5], "s": "y", "pos": "c"}, {"k": "text", "at": [6.95, 0.5], "s": "en", "pos": "c"}, {"k": "text", "at": [8.675, 0.5], "s": "a.", "pos": "c"}, {"k": "line", "pts": [[0.15, 0.08], [9.8, 0.08]], "c": "m", "w": 0.8}]}
 
 == Passé composé: avoir oder être?
 FROM 5 7 1
@@ -1041,6 +1042,7 @@ X Welcher Satz erzählt eine Folge von Handlungen?
 - Il entrait souvent dans ce café et il commandait un thé.
 - Il était assis, il buvait un thé et il regardait la rue.
 ! Drei abgeschlossene Handlungen nacheinander stehen im Passé composé.
+FIG {"scene": "intro", "cap": "Je dormais quand le téléphone a sonné. Der Schlaf war schon da und dauerte an (blau). Der Anruf geschah in einem Moment (gelb).", "alt": "Zeitachse: Ein langer blauer Balken «je dormais» steht für den Hintergrund im Imparfait. Ein gelber Pfeil trifft ihn an einer Stelle: «le téléphone a sonné» im Passé composé.", "view": [0, 10, 0.5, 5.3], "items": [{"k": "arrow", "from": [0.3, 1.4], "to": [9.8, 1.4], "c": "m", "w": 2}, {"k": "text", "at": [9.75, 1.25], "s": "Zeit", "pos": "sw", "c": "m", "size": 12}, {"k": "rect", "at": [0.9, 1.95], "wh": [7.6, 0.85], "c": "b", "lw": 1.5}, {"k": "arrow", "from": [6.3, 4.0], "to": [6.3, 2.95], "c": "a", "w": 3.5}, {"k": "line", "pts": [[6.3, 2.95], [6.3, 1.4]], "c": "a", "w": 2}, {"k": "dot", "at": [6.3, 1.4], "c": "a", "r": 6}, {"k": "text", "at": [6.3, 4.1], "s": ["Passé composé: Ereignis", "le téléphone a sonné"], "pos": "n"}, {"k": "text", "at": [0.9, 2.95], "s": ["Imparfait:", "Hintergrund"], "pos": "ne"}, {"k": "text", "at": [3.2, 2.37], "s": "je dormais", "pos": "c"}]}
 
 == Plus-que-parfait: was vorher geschah
 FROM 8 1
@@ -1114,6 +1116,7 @@ X Was heisst «Wir hatten gerade angefangen»?
 - Nous venons de commencer.
 - Nous sommes venus commencer.
 ! «Hatten gerade»: venir im Imparfait, dazu de + Infinitiv.
+FIG {"scene": "intro", "cap": "Quand je suis arrivé, le film avait déjà commencé. Beides ist vergangen, aber der Film begann vorher. Das Frühere steht im Plus-que-parfait.", "alt": "Zeitachse mit drei Punkten: links «le film avait déjà commencé» im Plus-que-parfait, in der Mitte «je suis arrivé» im Passé composé, rechts jetzt.", "view": [0, 10, 0.3, 3.7], "items": [{"k": "arrow", "from": [0.3, 2], "to": [9.8, 2], "c": "m", "w": 2}, {"k": "dot", "at": [1.9, 2], "c": "b", "r": 8}, {"k": "text", "at": [1.9, 2.35], "s": "Plus-que-parfait", "pos": "n"}, {"k": "text", "at": [1.9, 1.65], "s": ["le film avait", "déjà commencé"], "pos": "s"}, {"k": "dot", "at": [5.4, 2], "c": "a", "r": 8}, {"k": "text", "at": [5.4, 2.35], "s": "Passé composé", "pos": "n"}, {"k": "text", "at": [5.4, 1.65], "s": ["je suis", "arrivé"], "pos": "s"}, {"k": "dot", "at": [8.6, 2], "c": "t", "r": 5}, {"k": "text", "at": [8.6, 2.35], "s": "jetzt", "pos": "n"}, {"k": "text", "at": [1.9, 3.0], "s": "zuerst", "pos": "n", "c": "m", "size": 12}, {"k": "text", "at": [5.4, 3.0], "s": "danach", "pos": "n", "c": "m", "size": 12}]}
 
 == Futur: je vais partir, je partirai
 FROM 9 10 1
@@ -1267,6 +1270,7 @@ X Was heisst «S’il avait pris le train, il serait arrivé à l’heure»?
 - Er nimmt vielleicht den Zug und kommt pünktlich.
 - Er nahm den Zug und kam pünktlich an.
 ! Si + Plus-que-parfait: Es ist nicht so geschehen.
+FIG {"scene": "intro", "cap": "Die drei Muster mit si. Der Satz mit si bestimmt, welche Zeit im anderen Satz steht.", "alt": "Tabelle mit drei Zeilen. Möglich: si und Präsens, dann Futur. Unwirklich, jetzt: si und Imparfait, dann Conditionnel présent. Unwirklich, früher: si und Plus-que-parfait, dann Conditionnel passé.", "view": [0, 10.1, 0.05, 8.4], "items": [{"k": "text", "at": [2.4, 8.05], "s": "Satz mit si", "pos": "c"}, {"k": "text", "at": [7.55, 8.05], "s": "anderer Satz", "pos": "c"}, {"k": "text", "at": [0.2, 7.35], "s": "möglich", "pos": "e", "c": "m", "size": 12}, {"k": "rect", "at": [0.2, 5.4], "wh": [4.4, 1.6], "c": "b", "lw": 1.5}, {"k": "text", "at": [2.4, 6.488], "s": "Präsens", "pos": "c"}, {"k": "text", "at": [2.4, 5.864], "s": "Si tu viens,", "pos": "c", "size": 12}, {"k": "rect", "at": [5.2, 5.4], "wh": [4.7, 1.6], "c": "b", "lw": 1.5}, {"k": "text", "at": [7.55, 6.488], "s": "Futur", "pos": "c"}, {"k": "text", "at": [7.55, 5.864], "s": "je serai content.", "pos": "c", "size": 12}, {"k": "text", "at": [0.2, 4.75], "s": "unwirklich, jetzt", "pos": "e", "c": "m", "size": 12}, {"k": "rect", "at": [0.2, 2.8], "wh": [4.4, 1.6], "c": "a", "lw": 1.5}, {"k": "text", "at": [2.4, 3.888], "s": "Imparfait", "pos": "c"}, {"k": "text", "at": [2.4, 3.264], "s": "Si tu venais,", "pos": "c", "size": 12}, {"k": "rect", "at": [5.2, 2.8], "wh": [4.7, 1.6], "c": "a", "lw": 1.5}, {"k": "text", "at": [7.55, 3.888], "s": "Conditionnel présent", "pos": "c"}, {"k": "text", "at": [7.55, 3.264], "s": "je serais content.", "pos": "c", "size": 12}, {"k": "text", "at": [0.2, 2.15], "s": "unwirklich, früher", "pos": "e", "c": "m", "size": 12}, {"k": "rect", "at": [0.2, 0.2], "wh": [4.4, 1.6], "c": "c", "lw": 1.5}, {"k": "text", "at": [2.4, 1.288], "s": "Plus-que-parfait", "pos": "c"}, {"k": "text", "at": [2.4, 0.664], "s": "Si tu étais venu,", "pos": "c", "size": 12}, {"k": "rect", "at": [5.2, 0.2], "wh": [4.7, 1.6], "c": "c", "lw": 1.5}, {"k": "text", "at": [7.55, 1.288], "s": "Conditionnel passé", "pos": "c"}, {"k": "text", "at": [7.55, 0.664], "s": "j’aurais été content.", "pos": "c", "size": 12}]}
 
 == Subjonctif: die Formen
 FROM 13 12
@@ -1432,6 +1436,7 @@ X Was passt? «Mes parents veulent que je ___ un métier.»
 - apprendrai
 - apprendre
 ! Zwei Subjekte und ein Wille: Subjonctif. Ils apprennent, que j’apprenne.
+FIG {"scene": "intro", "cap": "Was vor «que» steht, entscheidet: links folgt der Subjonctif, rechts der Indikativ.", "alt": "Zwei Spalten. Subjonctif nach Wille, Gefühl, Bewertung, Zweifel und nach pour que, bien que. Indikativ nach Tatsache, Aussage, Meinung, Hoffnung und nach parce que, après que.", "view": [0, 10.1, 0.5, 9], "items": [{"k": "rect", "at": [0.1, 1.55], "wh": [4.8, 7.3], "c": "a", "lw": 1.5}, {"k": "rect", "at": [5.2, 1.55], "wh": [4.8, 7.3], "c": "b", "lw": 1.5}, {"k": "text", "at": [2.5, 8.35], "s": "Subjonctif", "pos": "c", "size": 15}, {"k": "text", "at": [7.6, 8.35], "s": "Indikativ", "pos": "c", "size": 15}, {"k": "text", "at": [2.5, 7.55], "s": "Wille", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [2.5, 7.1], "s": "vouloir que", "pos": "c"}, {"k": "text", "at": [2.5, 6.3], "s": "Gefühl", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [2.5, 5.85], "s": "avoir peur que", "pos": "c"}, {"k": "text", "at": [2.5, 5.05], "s": "Bewertung", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [2.5, 4.6], "s": "il est important que", "pos": "c"}, {"k": "text", "at": [2.5, 3.8], "s": "Zweifel", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [2.5, 3.35], "s": "douter que", "pos": "c"}, {"k": "text", "at": [2.5, 2.55], "s": "Konjunktion", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [2.5, 2.1], "s": "pour que, bien que", "pos": "c"}, {"k": "text", "at": [7.6, 7.55], "s": "Tatsache", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [7.6, 7.1], "s": "savoir que", "pos": "c"}, {"k": "text", "at": [7.6, 6.3], "s": "Aussage", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [7.6, 5.85], "s": "dire que", "pos": "c"}, {"k": "text", "at": [7.6, 5.05], "s": "Meinung", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [7.6, 4.6], "s": "penser que", "pos": "c"}, {"k": "text", "at": [7.6, 3.8], "s": "Hoffnung", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [7.6, 3.35], "s": "espérer que", "pos": "c"}, {"k": "text", "at": [7.6, 2.55], "s": "Konjunktion", "pos": "c", "c": "m", "size": 11}, {"k": "text", "at": [7.6, 2.1], "s": "parce que, après que", "pos": "c"}, {"k": "text", "at": [2.5, 0.95], "s": "Je veux qu’il vienne.", "pos": "c"}, {"k": "text", "at": [7.6, 0.95], "s": "Je sais qu’il vient.", "pos": "c"}]}
 
 == Imperativ: bitten und befehlen
 FROM 14 1
@@ -1905,6 +1910,7 @@ X Mache die Rede indirekt: «Il pleut.» → Elle dit …
 - qu’il pleuvait
 - il pleut que
 ! Elle dit steht in der Gegenwart, die Zeit bleibt.
+FIG {"scene": "intro", "cap": "Steht das Einleitungsverb in der Vergangenheit (il a dit), verschiebt sich die Zeit. Nach «il dit» bleibt sie gleich.", "alt": "Drei Zeilen mit Pfeilen: Präsens wird Imparfait, Passé composé wird Plus-que-parfait, Futur wird Conditionnel, je mit einem Beispielsatz.", "view": [0, 10.1, 0.5, 8.1], "items": [{"k": "text", "at": [2.2, 7.75], "s": "direkt", "pos": "c"}, {"k": "text", "at": [7.6, 7.75], "s": "Il a dit …", "pos": "c"}, {"k": "rect", "at": [0.05, 5.55], "wh": [4.3, 1.6], "c": "b", "lw": 1.5}, {"k": "text", "at": [2.2, 6.638], "s": "Präsens", "pos": "c"}, {"k": "text", "at": [2.2, 6.014], "s": "«Je suis malade.»", "pos": "c", "size": 12}, {"k": "rect", "at": [5.15, 5.55], "wh": [4.9, 1.6], "c": "b", "lw": 1.5}, {"k": "text", "at": [7.6, 6.638], "s": "Imparfait", "pos": "c"}, {"k": "text", "at": [7.6, 6.014], "s": "qu’il était malade.", "pos": "c", "size": 12}, {"k": "arrow", "from": [4.38, 6.35], "to": [5.12, 6.35], "c": "t"}, {"k": "rect", "at": [0.05, 3.6], "wh": [4.3, 1.6], "c": "a", "lw": 1.5}, {"k": "text", "at": [2.2, 4.688], "s": "Passé composé", "pos": "c"}, {"k": "text", "at": [2.2, 4.064], "s": "«J’ai perdu mes clés.»", "pos": "c", "size": 12}, {"k": "rect", "at": [5.15, 3.6], "wh": [4.9, 1.6], "c": "a", "lw": 1.5}, {"k": "text", "at": [7.6, 4.688], "s": "Plus-que-parfait", "pos": "c"}, {"k": "text", "at": [7.6, 4.064], "s": "qu’il avait perdu ses clés.", "pos": "c", "size": 12}, {"k": "arrow", "from": [4.38, 4.4], "to": [5.12, 4.4], "c": "t"}, {"k": "rect", "at": [0.05, 1.65], "wh": [4.3, 1.6], "c": "c", "lw": 1.5}, {"k": "text", "at": [2.2, 2.738], "s": "Futur", "pos": "c"}, {"k": "text", "at": [2.2, 2.114], "s": "«Je viendrai.»", "pos": "c", "size": 12}, {"k": "rect", "at": [5.15, 1.65], "wh": [4.9, 1.6], "c": "c", "lw": 1.5}, {"k": "text", "at": [7.6, 2.738], "s": "Conditionnel", "pos": "c"}, {"k": "text", "at": [7.6, 2.114], "s": "qu’il viendrait.", "pos": "c", "size": 12}, {"k": "arrow", "from": [4.38, 2.45], "to": [5.12, 2.45], "c": "t"}, {"k": "text", "at": [5, 0.9], "s": "Imparfait bleibt Imparfait.", "pos": "c", "size": 12}]}
 
 == Passé simple erkennen und verstehen
 FROM 17 1 7
@@ -2060,3 +2066,101 @@ X Was passt? «Je continue ___ apprendre le vocabulaire.»
 - pour
 - en
 ! Continuer steht mit à (auch de ist möglich: continuer d’apprendre).
+
+== C’est, il est oder il y a?
+FROM 1 2
+HOOK Dreimal «es ist» oder «es gibt», und jedes Mal ein anderer Anfang.
+GOAL Du wählst sicher zwischen c’est, il est und il y a.
+T **Il y a** heisst «es gibt» oder «es hat». Es bleibt immer gleich, auch im Plural: Il y a **un** problème. Il y a **des** problèmes.
+T **C’est** steht vor einem Nomen mit Artikel oder Begleiter und vor einem Namen: C’est **une** amie. C’est **mon** frère. C’est Paul. Im Plural schreibst du **ce sont**: Ce sont des amis.
+T **Il est, elle est** steht vor einem Beruf **ohne Artikel** und vor einem Adjektiv, das eine Person beschreibt: Il est médecin. Elle est suisse. Mit Artikel sagst du: C’est **un** médecin. Das brauchst du auch, wenn ein Adjektiv dazukommt: C’est un **bon** médecin.
+T Bei der **Nationalität** gilt dasselbe: Elle est **suisse** (Adjektiv, klein). C’est une **Suisse** (Nomen, gross).
+T **Uhrzeit**: il est. Il est huit heures. Il est tard. **Wetter**: il fait mit Adjektiv (il fait froid), il y a mit Nomen (il y a du vent), dazu il pleut und il neige. **Tag und Datum**: C’est lundi. C’est le 3 mai.
+T **Urteil über etwas Gesagtes**: **c’est + Adjektiv**. Das Adjektiv bleibt männlich: La montagne, c’est beau. Kommt das, was du beurteilst, erst **danach**, steht **il est + Adjektiv + de** mit Infinitiv oder **+ que** mit Satz: Il est important **de** dormir. Il est clair **que** tu as raison. Im Gespräch hört man auch hier oft c’est.
+K c’est + Artikel + Nomen, il est + Beruf ohne Artikel
+K il y a = es gibt, immer gleich
+K il est huit heures, il fait froid, c’est lundi
+K c’est beau; il est important de … oder que …
+E Eine Person vorstellen :: Voici Anne. Elle est professeure. C’est une professeure patiente. Elle est belge.
+D il y a :: es gibt, es hat
+D ce sont :: das sind
+D il fait beau :: es ist schönes Wetter
+D il est tard :: es ist spät
+D il est interdit de :: es ist verboten zu
+S Personen vorstellen
+N Schau, was nach der Lücke kommt. Ein Artikel? Dann **c’est**. Ein Beruf ohne Artikel oder ein Adjektiv? Dann **il est** oder **elle est**.
+Q Was heisst «Er ist Koch»?
++ Il est cuisinier.
+- C’est cuisinier.
+- Il est un cuisinier.
+! Ein Beruf ohne Artikel steht nach il est. Mit Artikel heisst es: C’est un cuisinier.
+P Was passt? «Tu connais Marie? ___ une excellente musicienne.»
++ C’est
+- Elle est
+- Il y a
+! Vor dem Nomen steht ein Artikel (une): c’est.
+G Setze «das sind» ein: Regarde ces photos. ___ mes cousins. :: Ce sont :: Zwei Wörter, das Nomen steht im Plural. ! Vor einem Nomen im Plural schreibst du ce sont.
+S Zeit, Wetter und «es gibt»
+N Il **est** midi. Il **fait** chaud. Il **y a** du soleil. Das deutsche «es» hat also drei verschiedene Verben.
+Q Was heisst «Es ist kalt» (das Wetter)?
++ Il fait froid.
+- Il est froid.
+- Il y a froid.
+! Beim Wetter steht faire mit dem Adjektiv. Il est froid beschreibt eine Sache, zum Beispiel den Kaffee.
+P Was heisst «Es gibt zwei Bahnhöfe»?
++ Il y a deux gares.
+- Ils ont deux gares.
+- Il est deux gares.
+! Il y a bleibt auch vor einem Plural gleich.
+G Setze «es ist» ein (Uhrzeit): ___ neuf heures. :: Il est :: Zwei Wörter ! Die Uhrzeit steht mit il est, immer in der Einzahl.
+S Etwas beurteilen
+N Schon gesagt: Dormir, **c’est** important. Kommt erst noch: **Il est** important **de** dormir.
+Q Was passt? «Les vacances à la mer, ___.»
++ c’est génial
+- il est génial
+- c’est géniales
+! C’est fasst zusammen, was vorher steht. Das Adjektiv bleibt männlich und in der Einzahl.
+P Was passt? «Il est interdit ___ dans cette salle.»
++ de fumer
+- fumer
+- que fumer
+! Nach il est + Adjektiv steht de vor dem Infinitiv.
+G Setze «dass» ein: Il est évident ___ tu as travaillé. :: que :: Danach folgt ein ganzer Satz. ! Il est + Adjektiv + que leitet einen Satz mit eigenem Subjekt ein.
+W «C’est un avocat» und «Il est avocat» sind beide richtig. :: Mit Artikel steht c’est, ohne Artikel il est.
+W In «Elle est italienne» schreibt man italienne klein. :: Hier ist es ein Adjektiv. Gross schreibt man das Nomen: une Italienne.
+F «Il y a» wird im Plural zu «ils y ont». :: Die Form bleibt immer gleich: il y a des fleurs.
+F «La neige, c’est belle» ist richtig. :: Nach c’est bleibt das Adjektiv hier männlich: La neige, c’est beau.
+F «Il est un bon acteur» ist die normale Form für «Er ist ein guter Schauspieler». :: Mit Artikel und Adjektiv heisst es: C’est un bon acteur.
+C Setze das Verb faire ein (Wetter heute): Aujourd’hui, il ___ beau. :: fait :: Präsens, dritte Person
+C Setze «zu» ein: Il est difficile ___ choisir. :: de :: Il est + Adjektiv + … + Infinitiv
+C Setze «es gibt» ein: Dans ce village, ___ une seule école. :: il y a :: Drei Wörter, klein geschrieben
+Z Mit welchem Anfang sagst du die Uhrzeit?
++ Il est
+- Il fait
+- Il y a
+! Il est trois heures.
+X Was heisst «Sie ist eine gute Künstlerin»?
++ C’est une bonne artiste.
+- Elle est bonne artiste.
+- Il y a une bonne artiste.
+! Mit Artikel und Adjektiv vor dem Beruf steht c’est.
+X Was passt? «___ du vent ce matin.»
++ Il y a
+- Il est
+- C’est
+! Vor einem Nomen mit Teilungsartikel sagt man beim Wetter il y a.
+X Was heisst «Es ist nötig, zu warten»?
++ Il est nécessaire d’attendre.
+- Il est nécessaire attendre.
+- Il y a nécessaire d’attendre.
+! Il est + Adjektiv + de, vor Vokal d’.
+X Welcher Satz ist richtig?
++ Mon voisin est journaliste.
+- Mon voisin, c’est journaliste.
+- Mon voisin, il y a journaliste.
+! Ein Beruf steht ohne Artikel direkt nach être.
+X Was passt? «Tu as gagné? ___ formidable!»
++ C’est
+- Il fait
+- Il y a
+! C’est + Adjektiv beurteilt, was gerade gesagt wurde.

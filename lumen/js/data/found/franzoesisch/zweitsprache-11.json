@@ -7042,6 +7042,313 @@
       "templates": [],
       "hard": []
      }
+    },
+    {
+     "title": "C’est, il est oder il y a?",
+     "lernziele": [
+      "zweitsprache-11"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Französische Grammatik, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikibooks – Französisch: Les articles, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Il y a** heisst «es gibt» oder «es hat». Es bleibt immer gleich, auch im Plural: Il y a **un** problème. Il y a **des** problèmes.",
+      "**C’est** steht vor einem Nomen mit Artikel oder Begleiter und vor einem Namen: C’est **une** amie. C’est **mon** frère. C’est Paul. Im Plural schreibst du **ce sont**: Ce sont des amis.",
+      "**Il est, elle est** steht vor einem Beruf **ohne Artikel** und vor einem Adjektiv, das eine Person beschreibt: Il est médecin. Elle est suisse. Mit Artikel sagst du: C’est **un** médecin. Das brauchst du auch, wenn ein Adjektiv dazukommt: C’est un **bon** médecin.",
+      "Bei der **Nationalität** gilt dasselbe: Elle est **suisse** (Adjektiv, klein). C’est une **Suisse** (Nomen, gross).",
+      "**Uhrzeit**: il est. Il est huit heures. Il est tard. **Wetter**: il fait mit Adjektiv (il fait froid), il y a mit Nomen (il y a du vent), dazu il pleut und il neige. **Tag und Datum**: C’est lundi. C’est le 3 mai.",
+      "**Urteil über etwas Gesagtes**: **c’est + Adjektiv**. Das Adjektiv bleibt männlich: La montagne, c’est beau. Kommt das, was du beurteilst, erst **danach**, steht **il est + Adjektiv + de** mit Infinitiv oder **+ que** mit Satz: Il est important **de** dormir. Il est clair **que** tu as raison. Im Gespräch hört man auch hier oft c’est."
+     ],
+     "intro": {
+      "hook": "Dreimal «es ist» oder «es gibt», und jedes Mal ein anderer Anfang.",
+      "why": "",
+      "goals": [
+       "Du wählst sicher zwischen c’est, il est und il y a."
+      ]
+     },
+     "keyPoints": [
+      "c’est + Artikel + Nomen, il est + Beruf ohne Artikel",
+      "il y a = es gibt, immer gleich",
+      "il est huit heures, il fait froid, c’est lundi",
+      "c’est beau; il est important de … oder que …"
+     ],
+     "examples": [
+      {
+       "concept": "Eine Person vorstellen",
+       "example": "Voici Anne. Elle est professeure. C’est une professeure patiente. Elle est belge."
+      }
+     ],
+     "story": {
+      "title": "C’est, il est oder il y a?",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Personen vorstellen",
+        "narration": [
+         "Schau, was nach der Lücke kommt. Ein Artikel? Dann **c’est**. Ein Beruf ohne Artikel oder ein Adjektiv? Dann **il est** oder **elle est**."
+        ],
+        "challenge": {
+         "prompt": "Was heisst «Er ist Koch»?",
+         "options": [
+          "Il est cuisinier.",
+          "C’est cuisinier.",
+          "Il est un cuisinier."
+         ],
+         "answer": 0,
+         "explain": "Ein Beruf ohne Artikel steht nach il est. Mit Artikel heisst es: C’est un cuisinier."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was passt? «Tu connais Marie? ___ une excellente musicienne.»",
+          "options": [
+           "Elle est",
+           "C’est",
+           "Il y a"
+          ],
+          "answer": 1,
+          "explain": "Vor dem Nomen steht ein Artikel (une): c’est."
+         },
+         {
+          "type": "gap",
+          "prompt": "Setze «das sind» ein: Regarde ces photos. ___ mes cousins.",
+          "answers": [
+           "Ce sont"
+          ],
+          "hint": "Zwei Wörter, das Nomen steht im Plural.",
+          "explain": "Vor einem Nomen im Plural schreibst du ce sont.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Zeit, Wetter und «es gibt»",
+        "narration": [
+         "Il **est** midi. Il **fait** chaud. Il **y a** du soleil. Das deutsche «es» hat also drei verschiedene Verben."
+        ],
+        "challenge": {
+         "prompt": "Was heisst «Es ist kalt» (das Wetter)?",
+         "options": [
+          "Il est froid.",
+          "Il y a froid.",
+          "Il fait froid."
+         ],
+         "answer": 2,
+         "explain": "Beim Wetter steht faire mit dem Adjektiv. Il est froid beschreibt eine Sache, zum Beispiel den Kaffee."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was heisst «Es gibt zwei Bahnhöfe»?",
+          "options": [
+           "Ils ont deux gares.",
+           "Il est deux gares.",
+           "Il y a deux gares."
+          ],
+          "answer": 2,
+          "explain": "Il y a bleibt auch vor einem Plural gleich."
+         },
+         {
+          "type": "gap",
+          "prompt": "Setze «es ist» ein (Uhrzeit): ___ neuf heures.",
+          "answers": [
+           "Il est"
+          ],
+          "hint": "Zwei Wörter",
+          "explain": "Die Uhrzeit steht mit il est, immer in der Einzahl.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Etwas beurteilen",
+        "narration": [
+         "Schon gesagt: Dormir, **c’est** important. Kommt erst noch: **Il est** important **de** dormir."
+        ],
+        "challenge": {
+         "prompt": "Was passt? «Les vacances à la mer, ___.»",
+         "options": [
+          "il est génial",
+          "c’est géniales",
+          "c’est génial"
+         ],
+         "answer": 2,
+         "explain": "C’est fasst zusammen, was vorher steht. Das Adjektiv bleibt männlich und in der Einzahl."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was passt? «Il est interdit ___ dans cette salle.»",
+          "options": [
+           "fumer",
+           "que fumer",
+           "de fumer"
+          ],
+          "answer": 2,
+          "explain": "Nach il est + Adjektiv steht de vor dem Infinitiv."
+         },
+         {
+          "type": "gap",
+          "prompt": "Setze «dass» ein: Il est évident ___ tu as travaillé.",
+          "answers": [
+           "que"
+          ],
+          "hint": "Danach folgt ein ganzer Satz.",
+          "explain": "Il est + Adjektiv + que leitet einen Satz mit eigenem Subjekt ein.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "il y a",
+       "definition": "es gibt, es hat"
+      },
+      {
+       "term": "ce sont",
+       "definition": "das sind"
+      },
+      {
+       "term": "il fait beau",
+       "definition": "es ist schönes Wetter"
+      },
+      {
+       "term": "il est tard",
+       "definition": "es ist spät"
+      },
+      {
+       "term": "il est interdit de",
+       "definition": "es ist verboten zu"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«C’est un avocat» und «Il est avocat» sind beide richtig.",
+       "isTrue": true,
+       "explain": "Mit Artikel steht c’est, ohne Artikel il est."
+      },
+      {
+       "statement": "In «Elle est italienne» schreibt man italienne klein.",
+       "isTrue": true,
+       "explain": "Hier ist es ein Adjektiv. Gross schreibt man das Nomen: une Italienne."
+      },
+      {
+       "statement": "«Il y a» wird im Plural zu «ils y ont».",
+       "isTrue": false,
+       "explain": "Die Form bleibt immer gleich: il y a des fleurs."
+      },
+      {
+       "statement": "«La neige, c’est belle» ist richtig.",
+       "isTrue": false,
+       "explain": "Nach c’est bleibt das Adjektiv hier männlich: La neige, c’est beau."
+      },
+      {
+       "statement": "«Il est un bon acteur» ist die normale Form für «Er ist ein guter Schauspieler».",
+       "isTrue": false,
+       "explain": "Mit Artikel und Adjektiv heisst es: C’est un bon acteur."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Mit welchem Anfang sagst du die Uhrzeit?",
+       "options": [
+        "Il fait",
+        "Il est",
+        "Il y a"
+       ],
+       "answer": 1,
+       "explain": "Il est trois heures."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Setze das Verb faire ein (Wetter heute): Aujourd’hui, il ___ beau.",
+       "answer": "fait",
+       "hint": "Präsens, dritte Person",
+       "exact": true
+      },
+      {
+       "sentence": "Setze «zu» ein: Il est difficile ___ choisir.",
+       "answer": "de",
+       "hint": "Il est + Adjektiv + … + Infinitiv",
+       "exact": true
+      },
+      {
+       "sentence": "Setze «es gibt» ein: Dans ce village, ___ une seule école.",
+       "answer": "il y a",
+       "hint": "Drei Wörter, klein geschrieben",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Was heisst «Sie ist eine gute Künstlerin»?",
+       "options": [
+        "Elle est bonne artiste.",
+        "C’est une bonne artiste.",
+        "Il y a une bonne artiste."
+       ],
+       "answer": 1,
+       "explain": "Mit Artikel und Adjektiv vor dem Beruf steht c’est."
+      },
+      {
+       "question": "Was passt? «___ du vent ce matin.»",
+       "options": [
+        "Il y a",
+        "Il est",
+        "C’est"
+       ],
+       "answer": 0,
+       "explain": "Vor einem Nomen mit Teilungsartikel sagt man beim Wetter il y a."
+      },
+      {
+       "question": "Was heisst «Es ist nötig, zu warten»?",
+       "options": [
+        "Il est nécessaire attendre.",
+        "Il y a nécessaire d’attendre.",
+        "Il est nécessaire d’attendre."
+       ],
+       "answer": 2,
+       "explain": "Il est + Adjektiv + de, vor Vokal d’."
+      },
+      {
+       "question": "Welcher Satz ist richtig?",
+       "options": [
+        "Mon voisin, c’est journaliste.",
+        "Mon voisin, il y a journaliste.",
+        "Mon voisin est journaliste."
+       ],
+       "answer": 2,
+       "explain": "Ein Beruf steht ohne Artikel direkt nach être."
+      },
+      {
+       "question": "Was passt? «Tu as gagné? ___ formidable!»",
+       "options": [
+        "Il fait",
+        "Il y a",
+        "C’est"
+       ],
+       "answer": 2,
+       "explain": "C’est + Adjektiv beurteilt, was gerade gesagt wurde."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
     }
    ]
   }
