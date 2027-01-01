@@ -1,0 +1,163 @@
+# Die Gleichung einer Tangente | 📏
+SUM Die Tangente an einer gegebenen Stelle, mit gegebener Steigung, im Wendepunkt und durch einen Punkt ausserhalb des Graphen bestimmen.
+SRC Serlo – Tangente an Graph | https://de.serlo.org/mathe/2213/tangente-an-graph
+LIC CC BY-SA 4.0
+
+== Die Tangente an einer gegebenen Stelle
+FROM 1
+HOOK Für eine Gerade brauchst du einen Punkt und eine Steigung. Beides liefert dir die Funktion.
+GOAL Du bestimmst die Gleichung der Tangente an einen Graphen an der Stelle $x_0$.
+T Die **Tangente** berührt den Graphen von $f$ bei $x_0$ und hat dort dieselbe Steigung. Daraus folgen zwei Dinge. Ihre Steigung ist $m=f'(x_0)$. Und sie geht durch den **Berührpunkt** $P(x_0 \mid f(x_0))$.
+T **Weg 1, mit $y=mx+b$:** Berechne $m=f'(x_0)$. Setze den Berührpunkt ein und löse nach $b$ auf.
+T **Weg 2, mit der Tangentenformel:** $y=f'(x_0)\cdot(x-x_0)+f(x_0)$. Du startest auf der Höhe $f(x_0)$. Für jeden Schritt nach rechts kommt die Steigung dazu. Beide Wege geben dasselbe.
+K Steigung aus $f'$, Höhe aus $f$. Nicht verwechseln.
+K $y=f'(x_0)(x-x_0)+f(x_0)$
+K $f'(x)=0$ an der Stelle $x_0$: Die Tangente ist waagrecht, $y=f(x_0)$.
+E Mit der Formel :: $f(x)=x^2$ bei $x_0=1$: $y=2(x-1)+1=2x-1$
+D Tangente :: Gerade, die den Graphen in einem Punkt berührt und dort dieselbe Steigung hat
+D Berührpunkt :: gemeinsamer Punkt $P(x_0 \mid f(x_0))$ von Tangente und Graph
+D Achsenabschnitt :: $y$-Wert $b$, bei dem die Gerade $y=mx+b$ die $y$-Achse schneidet
+M Tangentenformel :: y=f'(x_0)\cdot(x-x_0)+f(x_0) :: Steigung mal Abstand von $x_0$, plus Höhe im Berührpunkt.
+M Steigung :: m=f'(x_0) :: Die Ableitung an der Berührstelle.
+B Beide Wege :: Bestimme die Tangente an $f(x)=x^2-4x+1$ bei $x_0=3$. :: $y=2x-8$
+B> Höhe des Berührpunkts. :: f(3)=9-12+1=-2
+B> Steigung. :: f'(x)=2x-4,\quad f'(3)=2
+B> Weg 1: $P(3 \mid -2)$ in $y=2x+b$ einsetzen. :: -2=2\cdot 3+b \Rightarrow b=-8
+B> Weg 2: in die Formel einsetzen. :: y=2(x-3)-2=2x-8
+S Punkt und Steigung
+N Gesucht ist die Tangente an $f(x)=x^3$ bei $x_0=2$. Der **Punkt** kommt aus $f$: $f(2)=8$, also $P(2 \mid 8)$. Die **Steigung** kommt aus $f'$: $f'(x)=3x^2$, also $m=12$.
+N Einsetzen in $y=12x+b$: $8=24+b$, also $b=-16$. Die Tangente heisst $y=12x-16$.
+Q# Welche Steigung hat die Tangente an $f(x)=x^2+3x$ bei $x_0=1$? :: 5 ! $f'(x)=2x+3$, also $f'(1)=5$.
+P# Wie heisst diese Tangente an $f(x)=x^2+3x$ bei $x_0=1$? Gib die rechte Seite von $y=\dots$ an. :: 5*x-1 ! $f(1)=4$, also $4=5+b$ und $b=-1$.
+P Jemand setzt für die Steigung $f(1)=4$ ein. Was ist falsch?
++ $f(1)$ ist die Höhe, nicht die Steigung
+- $f(1)$ ist der Achsenabschnitt
+- Man muss $f(0)$ nehmen
+! Die Steigung liefert nur die Ableitung.
+S Mit der Formel
+N Für $f(x)=-2x^2+3x-1$ bei $x_0=2$ ist $f(2)=-3$ und $f'(2)=-4\cdot 2+3=-5$. Die Formel gibt $y=-5(x-2)-3=-5x+7$.
+N Achte auf die **Klammer**. Bei negativem $x_0$ wird aus $x-x_0$ ein Plus: Für $x_0=-3$ steht da $x+3$.
+Q Welche Gleichung hat die Tangente an $f(x)=e^x$ bei $x_0=0$?
++ $y=x+1$
+- $y=x$
+- $y=e^x\cdot x+1$
+! $f(0)=1$ und $f'(0)=1$, also $y=1\cdot(x-0)+1$. Die Steigung ist eine feste Zahl.
+P# Bestimme die Tangente an $f(x)=x^2$ bei $x_0=-3$. Gib die rechte Seite von $y=\dots$ an. :: -6*x-9 ! $y=-6(x+3)+9=-6x-9$.
+P# Bestimme die Tangente an $f(x)=\frac{1}{x}$ bei $x_0=1$. Gib die rechte Seite von $y=\dots$ an. :: -x+2 ! $f(1)=1$, $f'(1)=-1$, also $y=-(x-1)+1$.
+W Die Tangente und der Graph haben im Berührpunkt dieselbe Steigung. :: So ist die Tangente festgelegt.
+W Eine Tangente kann den Graphen an einer anderen Stelle schneiden. :: Die Tangente an $x^3$ bei $1$ trifft den Graphen nochmals bei $-2$.
+F In der Tangentengleichung darf die Steigung $2x$ stehen. :: Zuerst $x_0$ in $f'$ einsetzen. Die Steigung einer Geraden ist eine Zahl.
+F Die Tangente bei $x_0$ geht immer durch den Ursprung. :: Sie geht durch $P(x_0 \mid f(x_0))$.
+C Die Steigung der Tangente erhältst du, wenn du $x_0$ in die ___ einsetzt. :: Ableitung | Ableitungsfunktion :: Nicht in $f$ selbst.
+O Bringe die Schritte in Ordnung: Tangente mit $y=mx+b$ :: $f(x_0)$ berechnen :: $f'(x)$ bestimmen :: $m=f'(x_0)$ berechnen :: Berührpunkt in $y=mx+b$ einsetzen :: nach $b$ auflösen
+Z Was brauchst du für die Gleichung der Tangente bei $x_0$?
++ $f(x_0)$ und $f'(x_0)$
+- $f(x_0)$ und $f(0)$
+- $f'(x_0)$ und $f''(x_0)$
+! Punkt und Steigung legen die Gerade fest.
+X Wie heisst die Tangente an $f(x)=x^2+2$ bei $x_0=3$?
++ $y=6x-7$
+- $y=6x+11$
+- $y=6x+2$
+! $f(3)=11$ und $m=6$: $y=6(x-3)+11$.
+X Wie heisst die Tangente an $f(x)=\ln x$ bei $x_0=1$?
++ $y=x-1$
+- $y=x+1$
+- $y=x$
+! $f(1)=0$ und $f'(1)=1$.
+X Wie heisst die Tangente an $f(x)=\sqrt{x}$ bei $x_0=4$?
++ $y=\frac{1}{4}x+1$
+- $y=\frac{1}{4}x+2$
+- $y=\frac{1}{2}x$
+! $f(4)=2$, $f'(4)=\frac{1}{4}$: $2=1+b$.
+X Wie heisst die Tangente an $f(x)=\sin x$ im Ursprung?
++ $y=x$
+- $y=0$
+- $y=x+1$
+! $f(0)=0$ und $f'(0)=\cos 0=1$.
+FIG 1.1 intro :: Graph und Tangente haben in $P(3 \mid 9)$ denselben Punkt und dieselbe Steigung $6$. Die Tangente trifft die $y$-Achse bei $-9$.
+FIG 1.6 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:t6
+
+== Wenn die Berührstelle nicht gegeben ist
+FROM 1
+HOOK Manchmal kennst du nur die Steigung oder einen Punkt ausserhalb. Dann suchst du zuerst die Berührstelle.
+GOAL Du bestimmst Tangenten mit gegebener Steigung, Wendetangenten und Tangenten durch einen Punkt ausserhalb des Graphen.
+T Ist die **Steigung $m$** gegeben, löst du zuerst $f'(x)=m$. Jede Lösung ist eine Berührstelle. Danach geht es weiter wie gewohnt. Parallel zu einer Geraden heisst: gleiche Steigung wie diese Gerade. Waagrecht heisst $m=0$.
+T Die **Wendetangente** ist die Tangente im Wendepunkt. Die Berührstelle findest du mit $f''(x)=0$.
+T Liegt ein Punkt $Q$ **nicht auf dem Graphen**, nennst du die unbekannte Berührstelle $u$. Schreibe die Tangente mit $u$ auf und setze $Q$ ein. Das gibt eine Gleichung für $u$.
+K Gegebene Steigung: $f'(x)=m$ lösen.
+K Wendetangente: zuerst $f''(x)=0$ lösen.
+K Punkt ausserhalb: Berührstelle $u$ nennen, Punkt in die Tangentenformel einsetzen.
+E Waagrecht :: $f(x)=x^2-6x$: $2x-6=0$ gibt $x=3$, die Tangente ist $y=f(3)=-9$.
+D parallel :: gleiche Steigung
+D waagrechte Tangente :: Tangente mit der Steigung $0$, Gleichung $y=f(x_0)$
+D Wendetangente :: Tangente im Wendepunkt
+M Gegebene Steigung :: f'(x_0)=m :: Gleichung für die Berührstelle.
+M Tangente durch Q :: y_Q=f'(u)\cdot(x_Q-u)+f(u) :: Gleichung für die Berührstelle $u$, wenn $Q(x_Q \mid y_Q)$ gegeben ist.
+B Wendetangente :: Bestimme die Wendetangente von $f(x)=x^3-3x^2+5$. :: $y=-3x+6$
+B> Wendestelle suchen. :: f'(x)=3x^2-6x,\ f''(x)=6x-6=0 \Rightarrow x=1
+B> Prüfen. :: f'''(x)=6 \neq 0
+B> Höhe und Steigung. :: f(1)=3,\quad f'(1)=-3
+B> Einsetzen. :: y=-3(x-1)+3=-3x+6
+B Von einem Punkt ausserhalb :: Welche Tangenten an $f(x)=x^2$ gehen durch $Q(1 \mid -3)$? :: $y=6x-9$ und $y=-2x-1$
+B> Tangente in der Berührstelle $u$. :: y=2u(x-u)+u^2=2ux-u^2
+B> $Q$ einsetzen. :: -3=2u-u^2
+B> Quadratische Gleichung lösen. :: u^2-2u-3=0 \Rightarrow u=3\ \text{oder}\ u=-1
+B> Beide Werte in $2ux-u^2$ einsetzen. :: y=6x-9,\quad y=-2x-1
+S Die Steigung ist gegeben
+N Gesucht ist die Tangente an $f(x)=x^2$ mit Steigung $-1$. Aus $2x=-1$ folgt $x=-\frac{1}{2}$. Die Höhe ist $f\left(-\frac{1}{2}\right)=\frac{1}{4}$.
+N Einsetzen: $y=-\left(x+\frac{1}{2}\right)+\frac{1}{4}=-x-\frac{1}{4}$. Hat $f'(x)=m$ **mehrere Lösungen**, gibt es mehrere Tangenten.
+Q# An welcher Stelle hat $f(x)=x^2-4x$ eine Tangente parallel zu $y=2x+7$? :: 3 ! $2x-4=2$ gibt $x=3$. Die $7$ spielt keine Rolle.
+P# Wie heisst diese Tangente an $f(x)=x^2-4x$ bei $x=3$? Gib die rechte Seite von $y=\dots$ an. :: 2*x-9 ! $f(3)=-3$, also $y=2(x-3)-3$.
+P Wie viele Tangenten mit Steigung $12$ hat $f(x)=x^3$?
++ zwei
+- eine
+- keine
+! $3x^2=12$ gibt $x=2$ und $x=-2$.
+S Wendetangente und Punkt ausserhalb
+N Bei der **Wendetangente** ist die Stelle nicht direkt gegeben. Du findest sie mit $f''(x)=0$ und rechnest dann mit $f$ und $f'$ weiter.
+N Bei einem Punkt ausserhalb prüfst du zuerst, ob er wirklich nicht auf dem Graphen liegt. Für $f(x)=x^2$ und $Q(1 \mid -3)$: $f(1)=1 \neq -3$. Also ist $1$ **nicht** die Berührstelle.
+Q Was ist die Steigung der Wendetangente von $f(x)=x^3-6x^2$?
++ $-12$
+- $0$
+- $-16$
+! $f''(x)=6x-12=0$ gibt $x=2$. $f'(2)=12-24=-12$. Die Höhe ist $f(2)=-16$.
+P# Die Tangenten an $f(x)=x^2$ durch $Q(0 \mid -4)$: Gib beide Berührstellen an. :: 2;-2 ! $-4=2u(0-u)+u^2=-u^2$, also $u=\pm 2$.
+P Was ist der erste Schritt bei einem Punkt $Q$ ausserhalb des Graphen?
++ die Tangente mit unbekannter Berührstelle $u$ aufschreiben
+- die $x$-Koordinate von $Q$ in $f'$ einsetzen und damit weiterrechnen
+- die Gerade durch $Q$ und den Ursprung bestimmen
+! Die Steigung bei $x_Q$ gehört zu einem anderen Punkt, denn $Q$ liegt nicht auf dem Graphen.
+W Eine Funktion kann mehrere Wendetangenten haben. :: Zu jedem Wendepunkt gehört eine.
+W In einem Hochpunkt mit Ableitung ist die Tangente waagrecht. :: Dort ist $f'(x_0)=0$.
+F Parallele Geraden haben denselben Achsenabschnitt. :: Sie haben dieselbe Steigung.
+F Durch $Q(0 \mid 5)$ geht eine Tangente an $f(x)=x^2$. :: $5=-u^2$ hat keine Lösung. Der Punkt liegt im Innern der Parabel.
+C Für eine Tangente mit Steigung $4$ löst du die Gleichung $f'(x)=$ ___. :: 4 :: Die Ableitung ist die Steigung.
+Z Wo berührt die Wendetangente den Graphen?
++ dort, wo $f''$ das Vorzeichen wechselt
+- dort, wo $f'$ das Vorzeichen wechselt
+- dort, wo $f$ das Vorzeichen wechselt
+! Vorzeichenwechsel von $f'$ gibt Extrempunkte, von $f$ Nullstellen.
+X Welche waagrechten Tangenten hat $f(x)=x^3-3x$?
++ $y=2$ und $y=-2$
+- $y=1$ und $y=-1$
+- nur $y=0$
+! $3x^2-3=0$ bei $x=\pm 1$, mit den Höhen $f(-1)=2$ und $f(1)=-2$.
+X Wo hat $f(x)=e^{2x}$ die Steigung $2$?
++ bei $x=0$
+- bei $x=1$
+- bei $x=\ln 2$
+! $2e^{2x}=2$ gibt $e^{2x}=1$.
+X Was ist die Wendetangente von $f(x)=x^3+2x$?
++ $y=2x$
+- $y=0$
+- $y=3x$
+! Wendestelle $0$, $f(0)=0$, $f'(0)=2$.
+X Welche Tangente an $f(x)=x^2+1$ geht durch den Ursprung?
++ $y=2x$
+- $y=x$
+- $y=4x$
+! $0=2u(0-u)+u^2+1=1-u^2$ gibt $u=\pm 1$, also $y=2x$ oder $y=-2x$.
+FIG 1.7 0 :: Ist die Steigung $0$, liegt die Tangente waagrecht. Ihre Höhe ist überall $f(x_0)$.
+TPL 1:t5 1:h1 1:h2 1:h4

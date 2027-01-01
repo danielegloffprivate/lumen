@@ -1,0 +1,242 @@
+# Was das Integral bedeutet | 🧱
+SUM Das Integral als Flächenbilanz verstehen, mit Unter- und Obersummen annähern und als Grenzwert von Summen bestimmen.
+SRC Serlo – Das Integral | https://de.serlo.org/mathe/1595/das-integral
+SRC Serlo – Ober- und Untersumme | https://de.serlo.org/mathe/2059/ober-und-untersumme
+LIC CC BY-SA 4.0
+
+== Das Integral als Flächenbilanz
+FROM 1
+HOOK Eine Fläche mit krummem Rand hat keine einfache Formel. Das Integral gibt ihr einen Namen und ein Vorzeichen.
+GOAL Du liest die Schreibweise $\int_a^b f(x)\,dx$ und bestimmst einfache Integrale mit Flächen.
+T $\int_a^b f(x)\,dx$ liest du als «Integral von $f$ von $a$ bis $b$». Es misst die Fläche zwischen dem Graphen und der $x$-Achse im Bereich von $a$ bis $b$. Die Zahlen $a$ und $b$ heissen **Integrationsgrenzen**. Das $dx$ zeigt, dass $x$ die Variable ist.
+T Flächen **über** der $x$-Achse zählen positiv, Flächen **darunter** negativ. Das Integral ist also eine **Flächenbilanz**. Nur wenn $f$ nirgends negativ ist, ist es der Flächeninhalt selbst.
+T Die Fläche kann auch etwas anderes bedeuten. Ist $v(t)$ eine Geschwindigkeit, dann ist $\int_a^b v(t)\,dt$ die Änderung des Ortes: Geschwindigkeit mal Zeit gibt Weg.
+K Integral = Fläche über der Achse minus Fläche unter der Achse.
+K Bei geraden Graphen genügen Rechteck, Dreieck und Trapez.
+K Das Ergebnis ist eine Zahl, sie kann auch negativ oder null sein.
+E Dreieck :: $\int_0^4 x\,dx$ ist die Fläche eines Dreiecks mit Grundseite $4$ und Höhe $4$, also $8$.
+D Integrationsgrenzen :: die Zahlen $a$ und $b$, zwischen denen die Fläche liegt
+D Integrand :: die Funktion $f$ im Integral
+D Flächenbilanz :: Flächen über der $x$-Achse minus Flächen darunter
+D bestimmtes Integral :: Integral mit Grenzen; das Ergebnis ist eine Zahl
+M Konstante Funktion :: \int_a^b c\,dx=c\cdot(b-a) :: Rechteck mit Breite $b-a$ und Höhe $c$, mit Vorzeichen.
+B Fläche über und unter der Achse :: Bestimme $\int_0^6(x-2)\,dx$ mit Dreiecken. :: $6$
+B> Nullstelle suchen: Dort wechselt die Seite. :: x-2=0 \Rightarrow x=2
+B> Dreieck unter der Achse, von $0$ bis $2$, mit der Höhe $2$. :: \frac{2\cdot 2}{2}=2
+B> Dreieck über der Achse, von $2$ bis $6$, mit der Höhe $4$. :: \frac{4\cdot 4}{2}=8
+B> Bilanz bilden. :: 8-2=6
+S Flächen mit bekannter Form
+N Für $f(x)=3$ von $1$ bis $5$ ist die Fläche ein Rechteck: Breite $4$, Höhe $3$. Also ist $\int_1^5 3\,dx=12$.
+N Für $f(x)=x$ von $2$ bis $6$ ist sie ein **Trapez** mit den parallelen Seiten $2$ und $6$ und der Breite $4$. Die Fläche ist $\frac{2+6}{2}\cdot 4=16$.
+Q# Bestimme $\int_0^5 2x\,dx$ mit einem Dreieck. :: 25 ! Grundseite $5$, Höhe $2\cdot 5=10$, also $\frac{5\cdot 10}{2}$.
+P# Bestimme $\int_2^9 4\,dx$. :: 28 ! Breite $7$ mal Höhe $4$.
+P Ein Velo fährt $10$ Minuten lang mit $v(t)$ km/min. Was gibt $\int_0^{10}v(t)\,dt$ an?
++ den zurückgelegten Weg
+- die Geschwindigkeit nach $10$ Minuten
+- die mittlere Geschwindigkeit
+! Jeder schmale Streifen ist Geschwindigkeit mal Zeit, also ein Stück Weg.
+S Unter der Achse zählt es negativ
+N Für $f(x)=-x$ von $1$ bis $5$ hat das Trapez den Inhalt $\frac{1+5}{2}\cdot 4=12$. Es liegt unter der $x$-Achse. Darum ist $\int_1^5(-x)\,dx=$ **$-12$**.
+N Bei $\sin x$ hat jeder Bogen den Inhalt $2$. Von $0$ bis $2\pi$ liegt ein Bogen oben und einer unten: Das Integral ist $2-2=0$.
+Q Der Graph schliesst über der Achse $7$ und unter der Achse $10$ Flächeneinheiten ein. Wie gross ist das Integral?
++ $-3$
+- $17$
+- $3$
+! Bilanz: $7-10=-3$. Der gesamte Flächeninhalt wäre $17$.
+P# Bestimme $\int_0^4(x-4)\,dx$. :: -8 ! Ein Dreieck unter der Achse mit Grundseite $4$ und Höhe $4$.
+P Wie gross ist $\int_0^{3\pi}\sin x\,dx$, wenn jeder Bogen den Inhalt $2$ hat?
++ $2$
+- $6$
+- $0$
+! Zwei Bögen oben, einer unten: $2-2+2=2$.
+W Ein Integral kann null sein, obwohl der Graph nicht auf der $x$-Achse liegt. :: Flächen oben und unten können sich aufheben.
+W $\int_a^b f(x)\,dx$ und $\int_a^b f(t)\,dt$ sind gleich. :: Der Name der Variablen spielt keine Rolle.
+F $\int_a^b f(x)\,dx$ ist immer der Flächeninhalt zwischen Graph und $x$-Achse. :: Nur wenn $f$ im ganzen Bereich nicht negativ ist.
+F Das Ergebnis von $\int_1^4 f(x)\,dx$ ist eine Funktion. :: Mit Grenzen ist es eine Zahl.
+C Flächen unter der $x$-Achse zählen beim Integral ___. :: negativ :: Das Integral ist eine Bilanz.
+Z Was bedeuten $2$ und $7$ in $\int_2^7 f(x)\,dx$?
++ die Grenzen auf der $x$-Achse
+- die kleinste und grösste Höhe
+- die Nullstellen von $f$
+! Zwischen diesen $x$-Werten liegt die Fläche.
+X Wie gross ist $\int_{-3}^3 x\,dx$?
++ $0$
+- $9$
+- $4{,}5$
+! Links ein Dreieck unten, rechts ein gleich grosses oben.
+X Wie gross ist $\int_{-1}^4(-2)\,dx$?
++ $-10$
+- $10$
+- $-6$
+! Breite $5$, Höhe $2$, unter der Achse.
+X Wie gross ist $\int_0^3(x+1)\,dx$?
++ $7{,}5$
+- $4{,}5$
+- $12$
+! Trapez: $\frac{1+4}{2}\cdot 3$.
+X Der Zufluss in einen Tank ist $r(t)$ Liter pro Minute, negativ heisst Abfluss. Was bedeutet $\int_0^5 r(t)\,dt=-20$?
++ Nach $5$ Minuten sind $20$ Liter weniger im Tank
+- Nach $5$ Minuten sind noch $20$ Liter im Tank
+- In jeder Minute fliessen $20$ Liter ab
+! Das Integral gibt die Änderung der Wassermenge an.
+FIG 1.5 0
+TPL 1:t2
+
+== Unter- und Obersumme
+FROM 2 1
+HOOK Ein krummer Rand und lauter Rechtecke: Das passt nicht genau, aber immer besser.
+GOAL Du berechnest Unter- und Obersummen und schätzt damit ein Integral ab.
+T Teile das Intervall $[a;b]$ in $n$ gleich breite Streifen. Jeder ist $\Delta x=\frac{b-a}{n}$ breit. In jeden Streifen kommt ein Rechteck.
+T Bei der **Untersumme** $U_n$ nimmst du als Höhe den kleinsten Funktionswert im Streifen. Bei der **Obersumme** $O_n$ den grössten. Ist $f$ positiv, ist $U_n$ höchstens so gross wie die Fläche und $O_n$ mindestens so gross. Auch sonst liegt das Integral immer dazwischen: $U_n \le \int_a^b f(x)\,dx \le O_n$.
+T **Steigt** $f$ im ganzen Intervall, liegt der kleinste Wert am linken Rand jedes Streifens, der grösste am rechten. Fällt $f$, ist es umgekehrt.
+T Je schmaler die Streifen, desto kleiner ist der Fehler.
+K Streifenbreite: $\Delta x=\frac{b-a}{n}$.
+K Untersumme: kleinste Höhe. Obersumme: grösste Höhe.
+K Das Integral liegt zwischen $U_n$ und $O_n$.
+E Zwei Streifen :: $f(x)=x$ auf $[0;2]$, $n=2$: $U_2=1\cdot(0+1)=1$, $O_2=1\cdot(1+2)=3$. Das Integral ist $2$.
+D Untersumme $U_n$ :: Summe der Rechtecke mit dem kleinsten Funktionswert als Höhe
+D Obersumme $O_n$ :: Summe der Rechtecke mit dem grössten Funktionswert als Höhe
+D Streifenbreite $\Delta x$ :: Länge eines Teilintervalls, $\frac{b-a}{n}$
+M Streifenbreite :: \Delta x=\frac{b-a}{n} :: $n$ ist die Anzahl Streifen.
+M Abschätzung :: U_n \le \int_a^b f(x)\,dx \le O_n :: Das Integral liegt dazwischen.
+B Vier Streifen unter der Parabel :: Berechne $U_4$ und $O_4$ für $f(x)=x^2$ auf $[0;1]$. :: $U_4=\frac{7}{32}$, $O_4=\frac{15}{32}$
+B> Streifenbreite und Ränder. :: \Delta x=\frac{1}{4},\quad 0,\ \tfrac{1}{4},\ \tfrac{1}{2},\ \tfrac{3}{4},\ 1
+B> $f$ steigt: Für $U_4$ gelten die linken Ränder. :: U_4=\frac{1}{4}\left(0+\frac{1}{16}+\frac{4}{16}+\frac{9}{16}\right)=\frac{14}{64}=\frac{7}{32}
+B> Für $O_4$ gelten die rechten Ränder. :: O_4=\frac{1}{4}\left(\frac{1}{16}+\frac{4}{16}+\frac{9}{16}+\frac{16}{16}\right)=\frac{30}{64}=\frac{15}{32}
+B> Die Fläche liegt dazwischen. :: 0{,}219 \le \int_0^1 x^2\,dx \le 0{,}469
+S Rechtecke bauen
+N Es sei $f(x)=x^2$ auf $[0;3]$ mit $n=3$. Die Streifen sind $1$ breit, die Ränder sind $0$, $1$, $2$ und $3$.
+N Linke Ränder: $U_3=1\cdot(0+1+4)=5$. Rechte Ränder: $O_3=1\cdot(1+4+9)=14$. Die Fläche liegt **dazwischen**.
+Q# Berechne $O_2$ für $f(x)=x^2$ auf $[0;4]$ mit $2$ Streifen. :: 40 ! $\Delta x=2$, rechte Ränder $2$ und $4$: $2\cdot(4+16)=40$.
+P# Berechne $U_2$ für dieselbe Funktion $f(x)=x^2$ auf $[0;4]$. :: 8 ! Linke Ränder $0$ und $2$: $2\cdot(0+4)=8$.
+P# Das Intervall $[1;7]$ wird in $12$ gleiche Streifen geteilt. Wie breit ist ein Streifen? :: 1/2 ! $\frac{7-1}{12}=\frac{1}{2}$.
+S Fallende Funktionen und der Fehler
+N **Fällt** $f$, liegt der grösste Wert am linken Rand. Für $f(x)=\frac{1}{x}$ auf $[1;3]$ mit $n=2$ ist $O_2=1\cdot\left(1+\frac{1}{2}\right)=\frac{3}{2}$ und $U_2=1\cdot\left(\frac{1}{2}+\frac{1}{3}\right)=\frac{5}{6}$.
+N Für steigende oder fallende Funktionen ist der Unterschied einfach: $O_n-U_n=|f(b)-f(a)|\cdot\Delta x$. Halbierst du die Breite, halbiert sich der Unterschied.
+Q $f$ fällt auf $[0;4]$. Welche Höhe gilt für die Obersumme im Streifen von $1$ bis $2$?
++ $f(1)$
+- $f(2)$
+- $f(1{,}5)$
+! Bei einer fallenden Funktion liegt der grösste Wert links.
+P# $f(x)=x^2$ auf $[0;2]$ mit $n=8$. Wie gross ist $O_8-U_8$? :: 1 ! $|4-0|\cdot\frac{2}{8}=1$. Alle mittleren Rechtecke heben sich auf.
+P Was passiert, wenn du die Streifen eines steigenden $f$ halbierst?
++ $U_n$ wächst und $O_n$ sinkt
+- beide Summen wachsen
+- beide Summen sinken
+! Die Treppe schmiegt sich von beiden Seiten näher an den Graphen.
+W Bei einer konstanten Funktion sind $U_n$ und $O_n$ gleich. :: Kleinster und grösster Wert stimmen überein, der Fehler ist null.
+W Die Obersumme kann nie kleiner sein als die Untersumme. :: In jedem Streifen ist die grösste Höhe mindestens so gross wie die kleinste.
+F Für die Obersumme nimmt man immer den rechten Rand. :: Nur bei steigenden Funktionen. Gemeint ist der grösste Wert im Streifen.
+F Für $n=10$ auf $[2;7]$ ist $\Delta x=0{,}7$. :: $\frac{7-2}{10}=0{,}5$.
+C Die Summe der Rechtecke mit den kleinsten Höhen heisst ___. :: Untersumme :: Bei positivem $f$ liegen die Rechtecke unter dem Graphen.
+O Bringe die Schritte in Ordnung: Obersumme berechnen :: Streifenbreite $\Delta x$ berechnen :: Ränder der Streifen aufschreiben :: in jedem Streifen den grössten Funktionswert nehmen :: alle Höhen addieren und mit $\Delta x$ multiplizieren
+Z Wie wird die Annäherung genauer?
++ mit mehr und schmaleren Streifen
+- mit weniger und breiteren Streifen
+- mit grösseren Höhen in jedem Streifen
+! Dann bleibt zwischen Treppe und Graph weniger übrig.
+X $f(x)=x+1$ auf $[0;2]$, $n=2$. Wie gross ist $U_2$?
++ $3$
+- $5$
+- $4$
+! Linke Ränder: $1\cdot(1+2)=3$. $O_2=5$, und das Integral ist $4$.
+X $U_5=12$ und $O_5=15$. Was weisst du über das Integral?
++ Es liegt zwischen $12$ und $15$
+- Es ist genau $13{,}5$
+- Es ist $27$
+! Die Mitte ist nur ein Schätzwert.
+X Warum zieht man Streifen gleicher Breite vor?
++ Man kann $\Delta x$ ausklammern
+- Sonst gibt es keine Obersumme
+- Sonst ist der Fehler immer null
+! Dann addierst du nur die Höhen und multiplizierst einmal.
+X $f$ steigt von $f(1)=2$ auf $f(5)=10$. Wie gross ist $O_4-U_4$ auf $[1;5]$?
++ $8$
+- $32$
+- $2$
+! $(10-2)\cdot 1=8$, denn $\Delta x=\frac{5-1}{4}=1$.
+FIG 1.0 intro :: Dieselbe Fläche, zweimal mit Rechtecken ausgelegt. Je schmaler die Rechtecke, desto weniger bleibt am krummen Rand frei.
+FIG 1.3 0
+TPL 1:t1 1:t4 1:t5 1:t6 1:h1 1:h2
+
+== Das Integral als Grenzwert von Summen
+FROM 2 1
+HOOK Lass die Streifen unendlich schmal werden, und aus der Annäherung wird ein genauer Wert.
+GOAL Du erklärst das Integral als Grenzwert von Unter- und Obersummen und berechnest einen solchen Grenzwert.
+T Nimmst du immer mehr Streifen, geht ihre Breite gegen $0$. Bei einer **stetigen** Funktion nähern sich Untersumme und Obersumme dann derselben Zahl. Diese Zahl heisst **bestimmtes Integral** von $f$ von $a$ bis $b$.
+T Mit dem Summenzeichen schreibt man $\int_a^b f(x)\,dx=\lim_{n \to \infty}\sum_{i=1}^n f(x_i)\cdot\Delta x$. Jeder Summand ist ein Rechteck: Höhe $f(x_i)$ mal Breite $\Delta x$. Das Zeichen $\int$ ist ein langes S für Summe. Aus $\Delta x$ wird $dx$.
+T Um den Grenzwert zu berechnen, brauchst du eine Formel für $O_n$. Dafür helfen $1+2+\dots+n=\frac{n(n+1)}{2}$ und $1^2+2^2+\dots+n^2=\frac{n(n+1)(2n+1)}{6}$.
+K Integral = gemeinsamer Grenzwert von $U_n$ und $O_n$ für $n \to \infty$.
+K $f(x_i)\cdot\Delta x$ ist ein Rechteck, $\sum$ zählt alle zusammen.
+K Zuerst die Summe als Term in $n$ schreiben, dann den Grenzwert bilden.
+E Grenzwert :: $f(x)=x$ auf $[0;1]$: $O_n=\frac{n+1}{2n}=\frac{1}{2}+\frac{1}{2n} \to \frac{1}{2}$
+D bestimmtes Integral :: gemeinsamer Grenzwert von Unter- und Obersumme für $n \to \infty$
+D Summenzeichen $\sum$ :: kurze Schreibweise für eine Summe mit vielen Summanden
+D Zerlegung :: Aufteilung des Intervalls in Streifen
+M Integral als Grenzwert :: \int_a^b f(x)\,dx=\lim_{n \to \infty}\sum_{i=1}^n f(x_i)\cdot\Delta x :: $x_i$ ist eine Stelle im $i$-ten Streifen, zum Beispiel der rechte Rand.
+M Summe der ersten n Zahlen :: 1+2+\dots+n=\frac{n(n+1)}{2} :: Brauchst du für $f(x)=x$.
+M Summe der Quadratzahlen :: 1^2+2^2+\dots+n^2=\frac{n(n+1)(2n+1)}{6} :: Brauchst du für $f(x)=x^2$.
+B Die Fläche unter der Parabel :: Berechne $\int_0^1 x^2\,dx$ als Grenzwert der Obersummen. :: $\frac{1}{3}$
+B> Streifenbreite $\frac{1}{n}$, rechte Ränder $\frac{i}{n}$. :: O_n=\frac{1}{n}\left(\left(\frac{1}{n}\right)^2+\left(\frac{2}{n}\right)^2+\dots+\left(\frac{n}{n}\right)^2\right)
+B> $\frac{1}{n^2}$ ausklammern. :: O_n=\frac{1}{n^3}\left(1^2+2^2+\dots+n^2\right)
+B> Summenformel einsetzen und kürzen. :: O_n=\frac{1}{n^3}\cdot\frac{n(n+1)(2n+1)}{6}=\frac{(n+1)(2n+1)}{6n^2}
+B> Zähler ausmultiplizieren und aufteilen. :: O_n=\frac{2n^2+3n+1}{6n^2}=\frac{1}{3}+\frac{1}{2n}+\frac{1}{6n^2}
+B> $n$ gegen unendlich. :: \lim_{n \to \infty}O_n=\frac{1}{3}
+S Immer schmalere Streifen
+N Für $f(x)=x$ auf $[0;1]$ sind die Höhen der Obersumme $\frac{1}{n},\frac{2}{n},\dots,\frac{n}{n}$ und die Breite ist $\frac{1}{n}$. Also ist $O_n=\frac{1+2+\dots+n}{n^2}=\frac{n(n+1)}{2n^2}=\frac{n+1}{2n}$.
+N Für $n=10$ ist das $0{,}55$, für $n=100$ ist es $0{,}505$. Der **Grenzwert** ist $\frac{1}{2}$, genau die Dreiecksfläche.
+Q# Berechne $O_{50}$ für $f(x)=x$ auf $[0;1]$ mit $O_n=\frac{n+1}{2n}$. :: 0.51 ! $\frac{51}{100}=0{,}51$.
+P# Wie gross ist $\lim_{n \to \infty}\left(4+\frac{3}{n}\right)$? :: 4 ! $\frac{3}{n}$ geht gegen $0$.
+P Für dasselbe $f$ ist $U_n=\frac{n-1}{2n}$. Wogegen geht $U_n$?
++ gegen $\frac{1}{2}$
+- gegen $0$
+- gegen $-\frac{1}{2}$
+! $\frac{n-1}{2n}=\frac{1}{2}-\frac{1}{2n}$. Unter- und Obersumme treffen sich.
+S Die Schreibweise lesen
+N Im Ausdruck $\sum_{i=1}^n f(x_i)\cdot\Delta x$ läuft $i$ von $1$ bis $n$. Für jeden Streifen kommt ein **Rechteck** dazu.
+N Liegt $f(x_i)$ unter null, ist der Summand negativ. So entsteht die Flächenbilanz von selbst.
+Q Was ist ein einzelner Summand $f(x_i)\cdot\Delta x$?
++ die Fläche eines Rechtecks, mit Vorzeichen
+- die Länge der Kurve im $i$-ten Streifen
+- die Steigung im $i$-ten Streifen
+! Höhe mal Breite.
+P# Eine Obersumme hat den Term $O_n=\frac{6n^2+5n}{2n^2}$. Wie gross ist das Integral? :: 3 ! $O_n=3+\frac{5}{2n} \to 3$.
+P Warum genügt es nicht, einfach $n=1000$ zu nehmen?
++ Das gibt nur einen Näherungswert
+- Ab $n=1000$ wird der Fehler wieder grösser
+- Dann passt das letzte Rechteck nicht mehr
+! Genau wird es erst mit dem Grenzwert.
+W Bei stetigen Funktionen haben $U_n$ und $O_n$ denselben Grenzwert. :: Diesen gemeinsamen Wert nennt man Integral.
+W Das Zeichen $\int$ erinnert an das Wort Summe. :: Es ist ein lang gezogenes S.
+F Werden die Streifen unendlich schmal, wird die Fläche null. :: Es werden zugleich unendlich viele. Der Grenzwert ist die Fläche.
+F Das Integral ist die Obersumme mit sehr vielen Streifen. :: Es ist der Grenzwert der Obersummen, nicht eine einzelne Summe.
+C Das Integral ist der ___ der Ober- und Untersummen. :: Grenzwert :: Dafür lässt du $n$ gegen unendlich gehen.
+O Bringe die Schritte in Ordnung: Integral als Grenzwert :: $\Delta x$ und die Ränder mit $n$ ausdrücken :: $O_n$ als Summe aufschreiben :: die Summenformel einsetzen :: vereinfachen :: $n$ gegen unendlich gehen lassen
+Z Was wird in $\int f(x)\,dx$ aus der Streifenbreite $\Delta x$?
++ $dx$
+- $f(x)$
+- $n$
+! Das $dx$ steht für die immer schmaleren Streifen.
+X $U_n=2-\frac{3}{n}$ und $O_n=2+\frac{3}{n}$. Wie gross ist das Integral?
++ $2$
+- $6$
+- $0$
+! Beide gehen gegen $2$. Der Unterschied $\frac{6}{n}$ geht gegen $0$.
+X Was ist $1+2+\dots+100$?
++ $5050$
+- $10100$
+- $5000$
+! $\frac{100\cdot 101}{2}$.
+X Ab welchem $n$ ist $O_n=\frac{1}{2}+\frac{1}{2n}$ höchstens um $0{,}01$ zu gross?
++ ab $50$
+- ab $100$
+- ab $200$
+! $\frac{1}{2n} \le 0{,}01$ gibt $n \ge 50$.
+X Was bedeutet $\sum_{i=1}^3 i^2$?
++ $1+4+9$
+- $(1+2+3)^2$
+- $3\cdot 3^2$
+! Für $i$ setzt du nacheinander $1$, $2$ und $3$ ein und addierst.
+FIG 2.0 intro :: Im blauen Bereich liegt die wahre Fläche. Mit mehr Streifen wird er enger, am Ende bleibt ein einziger Punkt.
+FIG 2.2 0
+TPL 2:t1 2:t2 2:t3 2:t5 2:h1 2:h2

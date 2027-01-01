@@ -1,0 +1,247 @@
+# Was «ableitbar» bedeutet | 📐
+SUM Von der Sekante zur Tangente, die Ableitung als Grenzwert, ableitbar an einer Stelle und in einem Intervall, Knick und senkrechte Tangente.
+SRC Serlo – Differenzierbarkeit | https://de.serlo.org/mathe/1651/differenzierbarkeit
+SRC Serlo – Differentialquotient | https://de.serlo.org/mathe/18529/differentialquotient
+SRC Serlo – Differenzenquotient | https://de.serlo.org/mathe/1669/differenzenquotient
+LIC CC BY-SA 4.0
+
+== Von der Sekante zur Tangente
+FROM 3 2
+HOOK Wie steil ist eine Kurve in einem einzigen Punkt? Mit zwei Punkten fängt es an.
+GOAL Du berechnest einen Differenzenquotienten und daraus mit einem Grenzwert die Ableitung an einer Stelle.
+T Eine Gerade durch zwei Punkte eines Graphen heisst **Sekante**. Ihre Steigung ist der Höhenunterschied geteilt durch den waagrechten Abstand: $\frac{f(x)-f(x_0)}{x-x_0}$. Dieser Bruch heisst **Differenzenquotient**. Er gibt die mittlere Änderungsrate zwischen den beiden Stellen an.
+T Nun rückt der zweite Punkt immer näher an den ersten. Die Sekante dreht sich und nähert sich der **Tangente**. Die Steigung der Tangente ist der Grenzwert der Sekantensteigungen.
+T Dieser Grenzwert heisst **Ableitung** von $f$ an der Stelle $x_0$, geschrieben $f'(x_0)$. Er gibt die momentane Änderungsrate an.
+K Differenzenquotient: Steigung der Sekante, mittlere Änderungsrate.
+K Ableitung $f'(x_0)$: Steigung der Tangente, momentane Änderungsrate.
+K $x=x_0$ direkt einsetzen gibt $\frac{0}{0}$. Zuerst kürzen, dann den Grenzwert bilden.
+E Sekante :: $f(x)=x^2$ zwischen $2$ und $5$: $\frac{25-4}{5-2}=7$
+E Tangente :: $f(x)=x^2$ an der Stelle $2$: $\lim_{x \to 2}\frac{x^2-4}{x-2}=\lim_{x \to 2}(x+2)=4$
+D Sekante :: Gerade durch zwei Punkte eines Graphen
+D Tangente :: Gerade, die den Graphen in einem Punkt berührt und dort gleich steil ist
+D Differenzenquotient :: Steigung der Sekante, also $\frac{f(x)-f(x_0)}{x-x_0}$
+D Differentialquotient :: Grenzwert des Differenzenquotienten für $x \to x_0$
+M Differenzenquotient :: \frac{f(x)-f(x_0)}{x-x_0} :: Höhenunterschied geteilt durch waagrechten Abstand.
+M Ableitung an der Stelle x₀ :: f'(x_0)=\lim_{x \to x_0}\frac{f(x)-f(x_0)}{x-x_0} :: Steigung der Tangente bei $x_0$.
+B Ableitung als Grenzwert :: Bestimme $f'(3)$ für $f(x)=2x^2$. :: $f'(3)=12$
+B> Differenzenquotient mit $x_0=3$ aufschreiben. :: \frac{2x^2-18}{x-3}
+B> Zähler faktorisieren, mit der dritten binomischen Formel. :: \frac{2(x-3)(x+3)}{x-3}
+B> Den Faktor $x-3$ kürzen. :: 2(x+3)
+B> Nun $x$ gegen $3$ gehen lassen. :: f'(3)=2\cdot(3+3)=12
+S Mit zwei Punkten
+N Für $f(x)=x^2$ zwischen $x_0=1$ und $x=3$: Der Graph steigt von $1$ auf $9$, also um $8$. Der waagrechte Abstand ist $2$.
+N Die Steigung der **Sekante** ist $\frac{8}{2}=4$. Im Durchschnitt steigt der Graph dort um $4$ pro Einheit.
+Q# Berechne den Differenzenquotienten von $f(x)=x^2$ zwischen $x_0=2$ und $x=6$. :: 8 ! $\frac{36-4}{6-2}=\frac{32}{4}=8$.
+P# Ein Graph geht durch $A(1 \mid 7)$ und $B(4 \mid 1)$. Wie gross ist die Steigung der Sekante? :: -2 ! $\frac{1-7}{4-1}=\frac{-6}{3}=-2$. Der Graph fällt im Durchschnitt.
+P Was sagt ein Differenzenquotient von $0$?
++ Beide Punkte liegen gleich hoch
+- Der Graph ist dazwischen überall waagrecht
+- Beide Punkte fallen zusammen
+! Nur Anfang und Ende zählen. Dazwischen kann der Graph steigen und wieder fallen.
+S Der zweite Punkt rückt heran
+N Setzt du beim Differenzenquotienten direkt $x=x_0$ ein, steht da $\frac{0}{0}$. Das hat keinen Wert. Darum brauchst du einen **Grenzwert**.
+N Bei $f(x)=x^2$ und $x_0=3$ ist $\frac{x^2-9}{x-3}=\frac{(x-3)(x+3)}{x-3}=x+3$. Für $x \to 3$ wird daraus $6$. Also ist $f'(3)=6$.
+Q# Bestimme $f'(5)$ für $f(x)=x^2$ mit dem Grenzwert. :: 10 ! $\frac{x^2-25}{x-5}=x+5$, und für $x \to 5$ gibt das $10$.
+P# Bestimme $f'(1)$ für $f(x)=4x^2$ mit dem Grenzwert. :: 8 ! $\frac{4x^2-4}{x-1}=4(x+1)$, und für $x \to 1$ gibt das $8$.
+P Ein Wasserstand ist $h(t)$. Was gibt $h'(2)$ an?
++ Wie schnell er bei $t=2$ gerade steigt
+- Wie hoch das Wasser bei $t=2$ steht
+- Wie stark er in den ersten $2$ Stunden insgesamt steigt
+! Die Ableitung ist die momentane Änderungsrate. Die Höhe selbst wäre $h(2)$.
+W Der Differenzenquotient ist die Steigung einer Sekante. :: Er teilt den Höhenunterschied durch den waagrechten Abstand zweier Punkte.
+W Die Ableitung kann negativ sein. :: Dann fällt die Tangente von links nach rechts.
+F Für $f'(x_0)$ setzt man im Differenzenquotienten sofort $x=x_0$ ein. :: Das gäbe $\frac{0}{0}$. Man kürzt zuerst und bildet dann den Grenzwert.
+F $f'(x_0)$ ist die Höhe des Graphen an der Stelle $x_0$. :: Die Höhe ist $f(x_0)$. $f'(x_0)$ ist die Steigung.
+C Die Ableitung an der Stelle $x_0$ ist die Steigung der ___. :: Tangente :: Diese Gerade berührt den Graphen an der Stelle $x_0$.
+O Bringe die Schritte in Ordnung: $f'(x_0)$ als Grenzwert berechnen :: Differenzenquotient aufschreiben :: Zähler faktorisieren :: den Faktor $x-x_0$ kürzen :: $x$ gegen $x_0$ gehen lassen
+Z Was passiert mit der Sekante, wenn der zweite Punkt zum ersten rückt?
++ Sie nähert sich der Tangente
+- Sie wird immer waagrechter
+- Sie wird am Schluss senkrecht
+! Die Steigungen der Sekanten nähern sich der Steigung der Tangente.
+X Wie gross ist der Differenzenquotient von $f(x)=x^2+1$ zwischen $0$ und $4$?
++ $4$
+- $\frac{17}{4}$
+- $16$
+! $\frac{17-1}{4-0}=4$.
+X Wozu lässt sich $\frac{x^2-49}{x-7}$ für $x \neq 7$ kürzen?
++ $x+7$
+- $x-7$
+- $x$
+! $x^2-49=(x-7)(x+7)$.
+X Welcher Ausdruck ist $f'(2)$?
++ $\lim_{x \to 2}\frac{f(x)-f(2)}{x-2}$
+- $\lim_{x \to 0}\frac{f(x)-f(2)}{x-2}$
+- $\lim_{x \to 2}\frac{f(x)-2}{x-f(2)}$
+! $x$ läuft gegen die Stelle $2$, im Nenner steht der Abstand der Stellen.
+X Ein Auto fährt $s(t)$ Meter in $t$ Sekunden. Was ist $\frac{s(10)-s(0)}{10}$?
++ seine mittlere Geschwindigkeit
+- seine Geschwindigkeit bei $t=10$
+- seine höchste Geschwindigkeit
+! Der Differenzenquotient mittelt über die ganzen $10$ Sekunden.
+FIG 1.1 0
+FIG 2.2 1 :: Der zweite Punkt rückt von $x=3$ über $2$ nach $1{,}5$. Die Sekante dreht sich um $P$ und wird flacher.
+TPL 2:t1 1:t2 2:t2 2:t3
+
+== Ableitbar an einer Stelle
+FROM 1
+HOOK Nicht jeder Graph hat überall eine Tangente. An einer Spitze streiten sich zwei Geraden.
+GOAL Du entscheidest mit dem linksseitigen und dem rechtsseitigen Grenzwert, ob $f$ an einer Stelle ableitbar ist.
+T Eine Funktion $f$ heisst **ableitbar an der Stelle $x_0$**, wenn der Grenzwert $\lim_{x \to x_0}\frac{f(x)-f(x_0)}{x-x_0}$ existiert und eine reelle Zahl ist. Man sagt auch **differenzierbar**. Am Graphen heisst das: Bei $x_0$ gibt es genau eine Tangente, und sie ist nicht senkrecht.
+T Du kannst dich von links oder von rechts nähern. Der Grenzwert existiert nur, wenn beide Seiten **dieselbe Zahl** geben.
+T Zwei Dinge gehen oft schief: Am **Knick** sind die beiden Zahlen verschieden. Bei einer **senkrechten Tangente** wächst der Differenzenquotient über jede Grenze.
+K Ableitbar bei $x_0$: Der Grenzwert des Differenzenquotienten existiert und ist eine reelle Zahl.
+K Links und rechts muss dieselbe Zahl herauskommen.
+K Knick oder senkrechte Tangente: dort nicht ableitbar.
+E Ableitbar :: $f(x)=x^2$ bei $x_0=0$: $\frac{x^2-0}{x-0}=x \to 0$ von beiden Seiten
+E Nicht ableitbar :: $f(x)=|x|$ bei $x_0=0$: links $-1$, rechts $1$
+D ableitbar bei $x_0$ :: der Grenzwert des Differenzenquotienten für $x \to x_0$ existiert und ist eine reelle Zahl
+D linksseitige Ableitung :: Grenzwert des Differenzenquotienten, wenn $x$ von links gegen $x_0$ geht
+D rechtsseitige Ableitung :: Grenzwert des Differenzenquotienten, wenn $x$ von rechts gegen $x_0$ geht
+D Knickstelle :: Stelle, an der linksseitige und rechtsseitige Ableitung verschieden sind
+M Ableitbar bei x₀ :: \lim_{x \to x_0^-}\frac{f(x)-f(x_0)}{x-x_0}=\lim_{x \to x_0^+}\frac{f(x)-f(x_0)}{x-x_0} :: Beide Grenzwerte existieren als reelle Zahlen und sind gleich.
+B Der Betrag an der Spitze :: Ist $f(x)=|x-2|$ bei $x_0=2$ ableitbar? :: Nein, denn links ist es $-1$, rechts $1$.
+B> Es ist $f(2)=0$. Differenzenquotient aufschreiben. :: \frac{|x-2|}{x-2}
+B> Rechts von $2$ ist $x-2$ positiv. :: \frac{x-2}{x-2}=1
+B> Links von $2$ ist $x-2$ negativ, der Betrag dreht das Vorzeichen. :: \frac{-(x-2)}{x-2}=-1
+B> Beide Werte vergleichen. :: -1 \neq 1
+S Zwei Seiten, eine Zahl
+N Für $x>0$ ist $|x|=x$, für $x<0$ ist $|x|=-x$. Der Differenzenquotient von $f(x)=|x|$ bei $0$ ist also rechts $\frac{x}{x}=1$ und links $\frac{-x}{x}=-1$.
+N Die beiden Seiten sind verschieden. Der Grenzwert existiert nicht, der Graph hat eine **Spitze**. $f$ ist bei $0$ nicht ableitbar.
+Q Wie heissen die einseitigen Ableitungen von $f(x)=3|x|$ bei $0$?
++ links $-3$, rechts $3$
+- links $3$, rechts $3$
+- links $0$, rechts $3$
+! Links ist $f(x)=-3x$, rechts ist $f(x)=3x$.
+P# Wie gross ist die linksseitige Ableitung von $f(x)=|x-5|$ an der Stelle $5$? :: -1 ! Links von $5$ ist $f(x)=-(x-5)$, eine Gerade mit Steigung $-1$.
+P Links gibt der Grenzwert $2$, rechts auch $2$. Was folgt?
++ $f$ ist dort ableitbar mit Ableitung $2$
+- $f$ ist dort ableitbar mit Ableitung $4$
+- $f$ hat dort einen Knick
+! Gleiche Zahlen auf beiden Seiten: Das ist die Ableitung. Man zählt sie nicht zusammen.
+S Die senkrechte Tangente
+N Auch ohne Spitze kann es schiefgehen. Bei $f(x)=\sqrt[3]{x}$ und $x_0=0$ ist der Differenzenquotient $\frac{\sqrt[3]{x}}{x}=\frac{1}{\sqrt[3]{x^2}}$.
+N Für $x \to 0$ wächst er über jede Grenze. $\infty$ ist **keine Zahl**, also ist $f$ bei $0$ nicht ableitbar. Die Tangente steht senkrecht.
+Q Warum ist $f(x)=\sqrt[3]{x}$ bei $0$ nicht ableitbar?
++ Die Tangente ist dort senkrecht
+- Der Graph hat dort eine Spitze
+- Die Funktion ist dort nicht definiert
+! $\sqrt[3]{0}=0$ ist definiert, und eine Spitze gibt es nicht. Die Steigung ist aber keine reelle Zahl.
+P Welche Funktion ist bei $0$ ableitbar?
++ $f(x)=5$
+- $f(x)=|x|+5$
+- $f(x)=-|x|$
+! Eine waagrechte Gerade hat überall die Steigung $0$. Die anderen haben bei $0$ eine Spitze.
+W Eine waagrechte Tangente ist erlaubt, die Ableitung ist dann $0$. :: $0$ ist eine reelle Zahl.
+W An einer Spitze gibt es keine eindeutige Tangente. :: Links und rechts sind die Steigungen verschieden.
+F Ist $f$ bei $x_0$ definiert, ist $f$ dort auch ableitbar. :: $|x|$ ist bei $0$ definiert, aber nicht ableitbar.
+F $f(x)=|x|$ ist nirgends ableitbar. :: Nur an der Stelle $0$ klappt es nicht.
+C Sind linksseitige und rechtsseitige Ableitung verschieden, hat der Graph dort einen ___. :: Knick :: Der Graph macht dort eine Ecke.
+Z Wann ist $f$ bei $x_0$ ableitbar?
++ wenn beide einseitigen Grenzwerte gleich sind, als reelle Zahl
+- wenn beide einseitigen Grenzwerte existieren, egal wie gross sie sind
+- wenn $f(x_0)$ existiert und der Graph dort nicht unterbrochen ist
+! Bei $|x|$ existieren beide einseitigen Grenzwerte, sind aber verschieden.
+X Wie gross ist die rechtsseitige Ableitung von $f(x)=-2|x|$ bei $0$?
++ $-2$
+- $2$
+- $0$
+! Rechts von $0$ ist $f(x)=-2x$.
+X An welcher Stelle ist $f(x)=|x+3|$ nicht ableitbar?
++ $x=-3$
+- $x=3$
+- $x=0$
+! Die Spitze liegt dort, wo der Betrag null wird.
+X Der Differenzenquotient geht für $x \to x_0$ gegen $\infty$. Was heisst das?
++ $f$ ist bei $x_0$ nicht ableitbar
+- $f$ ist bei $x_0$ ableitbar, und sehr steil
+- $f$ hat bei $x_0$ die Ableitung $0$
+! Die Ableitung muss eine reelle Zahl sein.
+X $f(x)=x$ für $x \le 0$ und $f(x)=4x$ für $x>0$. Was gilt bei $0$?
++ Knick: links $1$, rechts $4$
+- ableitbar mit $f'(0)=4$
+- ableitbar mit $f'(0)=2{,}5$
+! Die Steigungen sind verschieden. Ein Mittelwert hilft nicht.
+FIG 1.0 intro
+FIG 1.2 0
+TPL 1:t6
+
+== Ableitbar in einem Intervall
+FROM 1
+HOOK Eine Stelle ist geprüft. Wie prüfst du unendlich viele auf einmal?
+GOAL Du zeigst, dass eine Funktion in einem Intervall ableitbar ist, und prüfst Nahtstellen von zusammengesetzten Funktionen.
+T Eine Funktion heisst **ableitbar in einem offenen Intervall**, wenn sie an jeder Stelle des Intervalls ableitbar ist. Ist sie an jeder Stelle ihres Definitionsbereichs ableitbar, heisst sie einfach ableitbar. Bei einem abgeschlossenen Intervall $[a;b]$ genügt am Rand die Ableitung von innen her.
+T Statt jede Stelle einzeln zu prüfen, rechnest du mit dem Buchstaben $x_0$. Existiert der Grenzwert für jedes $x_0$, bist du fertig. Die Funktion, die jedem $x$ die Steigung $f'(x)$ zuordnet, heisst **Ableitungsfunktion** $f'$.
+T Ist $f$ bei $x_0$ ableitbar, so ist $f$ dort auch stetig. Umgekehrt gilt das nicht: $|x|$ ist bei $0$ stetig, aber nicht ableitbar.
+T Besteht $f$ aus zwei Stücken, prüfst du die **Nahtstelle** einzeln: Passen die Höhen? Passen die Steigungen?
+K Ableitbar im Intervall heisst: ableitbar an jeder Stelle des Intervalls.
+K Aus ableitbar folgt stetig, aber nicht umgekehrt.
+K An der Nahtstelle: zuerst gleiche Höhe, dann gleiche Steigung.
+E Überall ableitbar :: $f(x)=x^2$: $\frac{x^2-x_0^2}{x-x_0}=x+x_0 \to 2x_0$ für jedes $x_0$
+E Nicht überall :: $f(x)=|x|$ ist in $]0;5[$ ableitbar, in $]-1;5[$ nicht.
+D ableitbar in einem Intervall :: ableitbar an jeder Stelle des Intervalls
+D Ableitungsfunktion :: Funktion $f'$, die jeder Stelle $x$ die Steigung $f'(x)$ zuordnet
+D Nahtstelle :: Stelle, an der zwei Teile einer zusammengesetzten Funktion aneinanderstossen
+D stetig bei $x_0$ :: $\lim_{x \to x_0}f(x)=f(x_0)$, der Graph hat dort keinen Sprung
+M Ableitung einer Parabel :: f(x)=ax^2+bx+c \ \Rightarrow\ f'(x)=2ax+b :: Folgt aus der Definition und gilt an jeder Stelle $x$.
+B Parabel an jeder Stelle :: Zeige, dass $f(x)=ax^2+bx+c$ überall ableitbar ist. :: $f'(x_0)=2ax_0+b$ für jedes $x_0$
+B> Differenzenquotient aufschreiben, $c$ fällt weg. :: \frac{a(x^2-x_0^2)+b(x-x_0)}{x-x_0}
+B> Zähler faktorisieren. :: \frac{(x-x_0)\left(a(x+x_0)+b\right)}{x-x_0}
+B> Kürzen. :: a(x+x_0)+b
+B> Grenzwert für $x \to x_0$. Er existiert immer. :: f'(x_0)=2ax_0+b
+S Mit einem Buchstaben alle Stellen prüfen
+N Für $f(x)=x^2$ ist $\frac{x^2-x_0^2}{x-x_0}=x+x_0$. Für $x \to x_0$ gibt das $2x_0$, egal welche Zahl $x_0$ ist. Also ist $f$ auf **ganz $\mathbb{R}$** ableitbar, und $f'(x)=2x$.
+N Genauso gibt $f(x)=ax^2+bx+c$ die Ableitung $f'(x)=2ax+b$.
+Q# Bestimme $f'(x)$ für $f(x)=3x^2-5x+1$. :: 6*x-5 ! $a=3$ und $b=-5$, also $2\cdot 3x-5$. Die $1$ fällt weg.
+P# Berechne $f'(-2)$ für $f(x)=x^2+7x$. :: 3 ! $f'(x)=2x+7$, also $2\cdot(-2)+7=3$.
+P In welchem Intervall ist $f(x)=|x-1|$ ableitbar?
++ $]1;4[$
+- $]0;4[$
+- $]-3;3[$
+! Die Spitze liegt bei $x=1$. Sie darf nicht im Intervall liegen.
+S Die Nahtstelle prüfen
+N Es sei $f(x)=x^2$ für $x \le 1$ und $f(x)=2x-1$ für $x>1$. Die **Höhen** bei $1$: links $1^2=1$, rechts $2\cdot 1-1=1$. Sie passen.
+N Die **Steigungen** bei $1$: links $2\cdot 1=2$, rechts $2$. Auch sie passen. Also ist $f$ bei $1$ ableitbar mit $f'(1)=2$.
+Q $f(x)=x^2$ für $x \le 2$ und $f(x)=3x-2$ für $x>2$. Was gilt bei $x=2$?
++ stetig, aber nicht ableitbar
+- ableitbar, aber nicht stetig
+- stetig und ableitbar
+! Höhen: $4$ und $4$. Steigungen: $4$ und $3$. Es gibt einen Knick.
+P# $f(x)=x^2$ für $x \le 3$ und $f(x)=mx-9$ für $x>3$. Für welches $m$ ist $f$ bei $3$ ableitbar? :: 6 ! Steigung links: $6$. Mit $m=6$ passen auch die Höhen: $9$ und $18-9=9$.
+P Links und rechts ist die Steigung bei $x_0$ gleich, aber der Graph macht dort einen Sprung. Ist $f$ bei $x_0$ ableitbar?
++ Nein, denn $f$ ist dort nicht stetig
+- Ja, denn die Steigungen sind gleich
+- Ja, aber nur von links und rechts zusammen
+! Ableitbar heisst immer auch stetig. Darum prüfst du zuerst die Höhen.
+W Ist $f$ bei $x_0$ nicht stetig, ist $f$ dort nicht ableitbar. :: Aus ableitbar folgt stetig.
+W $f(x)=x^2+4x-1$ ist in jedem Intervall ableitbar. :: Der Grenzwert $2x_0+4$ existiert für jedes $x_0$.
+F Jede stetige Funktion ist ableitbar. :: $|x|$ ist bei $0$ stetig, hat dort aber eine Spitze.
+F Ist $f$ an zwei Stellen ableitbar, dann auch im ganzen Intervall dazwischen. :: Jede Stelle dazwischen muss ableitbar sein. Dort kann ein Knick liegen.
+C Ist eine Funktion bei $x_0$ ableitbar, so ist sie dort auch ___. :: stetig :: Der Graph darf dort keinen Sprung haben.
+O Prüfe eine Nahtstelle in der richtigen Reihenfolge :: Höhe links und rechts vergleichen :: Steigung links berechnen :: Steigung rechts berechnen :: die Steigungen vergleichen und entscheiden
+Z Was bedeutet «$f$ ist in $]a;b[$ ableitbar»?
++ $f'(x_0)$ existiert für jedes $x_0$ in $]a;b[$
+- $f'(x_0)$ existiert für mindestens ein $x_0$ in $]a;b[$
+- $f'(a)$ und $f'(b)$ existieren
+! Keine einzige Stelle im Intervall darf fehlen.
+X Was ist $f'(x)$ für $f(x)=-x^2+6x$?
++ $-2x+6$
+- $2x+6$
+- $-2x+6x$
+! $a=-1$ und $b=6$ in $2ax+b$.
+X Welche Aussage ist richtig?
++ Aus ableitbar folgt stetig
+- Aus stetig folgt ableitbar
+- Stetig und ableitbar bedeuten dasselbe
+! Das Gegenbeispiel zu den anderen ist $|x|$ bei $0$.
+X $f(x)=x^2$ für $x \le 0$ und $f(x)=x^2+1$ für $x>0$. Was gilt bei $0$?
++ weder stetig noch ableitbar
+- stetig, aber nicht ableitbar
+- ableitbar mit $f'(0)=0$
+! Rechts nähert sich der Graph der Höhe $1$, links ist die Höhe $0$: ein Sprung.
+X Wo ist $f(x)=x^2+|x-4|$ ableitbar?
++ überall ausser bei $4$
+- überall
+- nur für $x>4$
+! Bei $4$ sind die Steigungen $8-1=7$ und $8+1=9$ verschieden. Sonst ist der Graph glatt.
+TPL 1:h1 1:h3 2:h1

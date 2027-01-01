@@ -1,0 +1,185 @@
+# Stammfunktionen der elementaren Funktionen | 🧩
+SUM Die Grundintegrale kennen und anwenden, Terme vorher umformen und Stammfunktionen von f(ax+b) bilden.
+SRC Serlo – Stammfunktion finden | https://de.serlo.org/mathe/1571/stammfunktion-finden
+SRC Serlo – Integration durch Substitution | https://de.serlo.org/mathe/1813/integration-durch-substitution
+LIC CC BY-SA 4.0
+
+== Die Grundintegrale
+FROM 1
+HOOK Du kennst die Ableitungen der elementaren Funktionen. Lies die Tabelle von rechts nach links.
+GOAL Du bildest Stammfunktionen von Potenzen, Wurzeln, Kehrwerten, $e^x$, $\sin x$ und $\cos x$.
+T Jede bekannte Ableitung liefert eine Stammfunktion. Weil $(\sin x)'=\cos x$ ist, gilt $\int\cos x\,dx=\sin x+C$. Weil $(\cos x)'=-\sin x$ ist, gilt $\int\sin x\,dx=-\cos x+C$. Hier kommt das **Minus** beim Sinus.
+T Die Potenzregel $\int x^n\,dx=\frac{x^{n+1}}{n+1}+C$ gilt auch für Wurzeln und Kehrwerte. Du schreibst sie zuerst als Potenz. Nur bei $n=-1$ versagt sie. Dafür gilt $\int\frac{1}{x}\,dx=\ln|x|+C$.
+T Die **Betragsstriche** sind nötig, weil $\frac{1}{x}$ auch für negative $x$ definiert ist, $\ln x$ aber nicht. Für $x>0$ kannst du sie weglassen.
+T Vor dem Integrieren formst du um: Klammern ausmultiplizieren, Brüche aufteilen, Wurzeln als Potenz schreiben.
+K $\int e^x\,dx=e^x+C$, $\int\frac{1}{x}\,dx=\ln|x|+C$
+K $\int\sin x\,dx=-\cos x+C$, $\int\cos x\,dx=\sin x+C$
+K Zuerst umformen, dann integrieren, dann ableiten als Probe.
+E Wurzel :: $\int\sqrt{x}\,dx=\int x^{\frac{1}{2}}\,dx=\frac{2}{3}x^{\frac{3}{2}}+C$
+E Kehrwert :: $\int\frac{1}{x^2}\,dx=\int x^{-2}\,dx=-x^{-1}+C=-\frac{1}{x}+C$
+D Grundintegral :: Stammfunktion einer elementaren Funktion, die man auswendig kennt
+D elementare Funktion :: zum Beispiel Potenz, Wurzel, $e^x$, $\ln x$, $\sin x$ oder $\cos x$
+D Betrag :: $|x|$, der Abstand von $x$ zur Null
+M Kehrwert :: \int\frac{1}{x}\,dx=\ln|x|+C :: Der Ausnahmefall $n=-1$.
+M Exponentialfunktionen :: \int e^x\,dx=e^x+C,\quad \int a^x\,dx=\frac{a^x}{\ln a}+C :: Mit $a>0$ und $a \neq 1$.
+M Sinus und Kosinus :: \int\sin x\,dx=-\cos x+C,\quad \int\cos x\,dx=\sin x+C :: Das Minus gehört zum Integral von $\sin x$.
+M Tangens :: \int\frac{1}{\cos^2 x}\,dx=\tan x+C :: Auf einem Intervall, in dem $\cos x \neq 0$ ist.
+M Logarithmus :: \int\ln x\,dx=x\ln x-x+C :: Für $x>0$. Probe mit der Produktregel.
+B Zuerst umformen :: Bestimme eine Stammfunktion von $f(x)=\frac{x^3-4x+6}{x^2}$ für $x>0$. :: $F(x)=\frac{x^2}{2}-4\ln x-\frac{6}{x}$
+B> Den Bruch aufteilen. :: f(x)=x-\frac{4}{x}+6x^{-2}
+B> Glied für Glied integrieren. :: F(x)=\frac{x^2}{2}-4\ln x+6\cdot\frac{x^{-1}}{-1}
+B> Aufräumen. :: F(x)=\frac{x^2}{2}-4\ln x-\frac{6}{x}
+S Potenzen, Wurzeln und Kehrwerte
+N Bei $x^{-3}$ ist der neue Exponent $-3+1=-2$. Du teilst durch $-2$: $\int x^{-3}\,dx=-\frac{1}{2}x^{-2}+C=-\frac{1}{2x^2}+C$.
+N Bei $\sqrt{x}=x^{\frac{1}{2}}$ ist der **neue Exponent** $\frac{3}{2}$. Teilen durch $\frac{3}{2}$ heisst mal $\frac{2}{3}$.
+Q Was ist eine Stammfunktion von $f(x)=\frac{1}{x^4}$?
++ $-\frac{1}{3x^3}$
+- $-\frac{1}{5x^5}$
+- $\ln(x^4)$
+! $x^{-4}$ gibt $\frac{x^{-3}}{-3}$. Der Logarithmus kommt nur bei $\frac{1}{x}$.
+P# Bestimme eine Stammfunktion von $f(x)=\frac{5}{x}$ für $x>0$ (ohne $+C$). :: 5*ln(x) ! Der Faktor $5$ bleibt stehen.
+P Was ist eine Stammfunktion von $f(x)=6\sqrt{x}$?
++ $4x^{\frac{3}{2}}$
+- $9x^{\frac{3}{2}}$
+- $\frac{3}{\sqrt{x}}$
+! $6\cdot\frac{2}{3}=4$. Die dritte Antwort ist die Ableitung.
+S $e^x$, Sinus und Kosinus
+N $e^x$ ist seine eigene Stammfunktion, denn $(e^x)'=e^x$. Bei **Sinus** und Kosinus hilft die Probe: $(-\cos x)'=\sin x$ stimmt.
+N Beispiel: $\int(3e^x-2\sin x)\,dx=3e^x+2\cos x+C$.
+Q Was ist eine Stammfunktion von $f(x)=4\sin x$?
++ $-4\cos x$
+- $4\cos x$
+- $-4\sin x$
+! $(-4\cos x)'=4\sin x$.
+P# Bestimme eine Stammfunktion von $f(x)=e^x+5\cos x$ (ohne $+C$). :: exp(x)+5*sin(x) ! Jedes Glied einzeln. Probe: $(5\sin x)'=5\cos x$.
+P Warum ist $\frac{e^{x+1}}{x+1}$ keine Stammfunktion von $e^x$?
++ Die Potenzregel gilt nicht, wenn $x$ im Exponenten steht
+- Man müsste durch $x$ statt durch $x+1$ teilen
+- Es fehlt nur die Konstante $C$
+! Die Potenzregel gilt für $x^n$. Bei $e^x$ ist die Stammfunktion $e^x$ selbst.
+S Zuerst umformen
+N Ein Produkt oder ein Bruch lässt sich oft **vorher** in eine Summe verwandeln: $(x+1)^2=x^2+2x+1$ und $\frac{x+3}{x}=1+\frac{3}{x}$.
+N Danach gehst du Glied für Glied vor.
+Q Was ist eine Stammfunktion von $f(x)=\frac{x+3}{x}$ für $x>0$?
++ $x+3\ln x$
+- $\frac{x^2}{2}+3x$
+- $1+3\ln x$
+! $f(x)=1+\frac{3}{x}$, und aus $1$ wird $x$.
+P# Bestimme eine Stammfunktion von $f(x)=x(3x-4)$ (ohne $+C$). :: x^3-2*x^2 ! $f(x)=3x^2-4x$.
+W $\int\frac{1}{x}\,dx=\ln|x|+C$ gilt auch für negative $x$ (auf $]-\infty;0[$). :: Für $x<0$ ist $(\ln(-x))'=\frac{-1}{-x}=\frac{1}{x}$.
+W $x\ln x-x$ ist eine Stammfunktion von $\ln x$. :: Die Ableitung ist $\ln x+1-1=\ln x$.
+F $\int\ln x\,dx=\frac{1}{x}+C$ :: $\frac{1}{x}$ ist die Ableitung von $\ln x$.
+F $\int\frac{1}{x}\,dx=\frac{x^0}{0}+C$ :: Durch $0$ darf man nicht teilen. Hier gilt $\ln|x|$.
+C Die Stammfunktionen von $\frac{1}{x}$ für $x>0$ sind ___ $+\,C$. :: ln x | ln(x) | ln|x| :: Welche Funktion hat die Ableitung $\frac{1}{x}$?
+Z Welche Umformung ist richtig?
++ $\frac{1}{\sqrt{x}}=x^{-\frac{1}{2}}$
+- $\frac{1}{\sqrt{x}}=x^{\frac{1}{2}}$
+- $\frac{1}{\sqrt{x}}=x^{-2}$
+! Die Wurzel gibt $\frac{1}{2}$, der Nenner das Minus.
+X Was ist $\int\frac{1}{\sqrt{x}}\,dx$?
++ $2\sqrt{x}+C$
+- $\frac{1}{2}\sqrt{x}+C$
+- $\ln\sqrt{x}+C$
+! $\frac{x^{\frac{1}{2}}}{\frac{1}{2}}=2\sqrt{x}$.
+X Was ist $\int(\cos x-\sin x)\,dx$?
++ $\sin x+\cos x+C$
+- $\sin x-\cos x+C$
+- $-\sin x-\cos x+C$
+! $-\sin x$ hat die Stammfunktion $+\cos x$.
+X Was ist $\int\frac{2x^2+1}{x}\,dx$ für $x>0$?
++ $x^2+\ln x+C$
+- $2x^2+\ln x+C$
+- $x^2+1+C$
+! Aufgeteilt: $2x+\frac{1}{x}$.
+X Was ist $\int 2^x\,dx$?
++ $\frac{2^x}{\ln 2}+C$
+- $\ln 2\cdot 2^x+C$
+- $\frac{2^{x+1}}{x+1}+C$
+! Beim Ableiten kommt $\ln 2$ dazu, beim Integrieren teilst du dadurch.
+FIG 1.1 1
+TPL 1:t1 1:t3 1:t4 1:t5 1:h1 1:h3
+
+== Stammfunktionen von $f(ax+b)$
+FROM 2 1
+HOOK Steht innen $3x+1$ statt $x$, fehlt dir nur ein einziger Faktor.
+GOAL Du bildest Stammfunktionen von Funktionen der Form $f(ax+b)$.
+T Leitest du $F(ax+b)$ ab, kommt nach der Kettenregel der Faktor $a$ dazu: $(F(ax+b))'=a\cdot f(ax+b)$. Beim Integrieren musst du diesen Faktor wieder ausgleichen. Du teilst durch $a$.
+T Die Regel heisst: $\int f(ax+b)\,dx=\frac{1}{a}\cdot F(ax+b)+C$. Dabei ist $F$ eine Stammfunktion von $f$. Man nennt das **lineare Substitution**.
+T Sie gilt nur, wenn innen ein **linearer** Term $ax+b$ steht. Bei $(x^2+1)^3$ oder $e^{x^2}$ ist die innere Ableitung keine Zahl. Dann darfst du nicht einfach teilen.
+K Innen linear: normal integrieren, dann durch $a$ teilen.
+K Nur der Faktor $a$ zählt, nicht $b$.
+K Immer mit der Kettenregel prüfen.
+E Exponent :: $\int e^{4x-1}\,dx=\frac{1}{4}e^{4x-1}+C$
+E Klammer :: $\int(2x+5)^3\,dx=\frac{1}{2}\cdot\frac{(2x+5)^4}{4}+C=\frac{(2x+5)^4}{8}+C$
+D linearer Term :: Term der Form $ax+b$
+D lineare Substitution :: Integrationsregel für $f(ax+b)$
+D innere Ableitung :: Ableitung der inneren Funktion, bei $ax+b$ die Zahl $a$
+M Lineare Substitution :: \int f(ax+b)\,dx=\frac{1}{a}\cdot F(ax+b)+C :: $F$ ist eine Stammfunktion von $f$, und $a \neq 0$.
+M Kehrwert eines linearen Terms :: \int\frac{1}{ax+b}\,dx=\frac{1}{a}\ln|ax+b|+C :: Mit Betrag, weil $ax+b$ negativ sein kann.
+B Eine Wurzel :: Bestimme $\int\sqrt{6x+1}\,dx$. :: $\frac{1}{9}(6x+1)^{\frac{3}{2}}+C$
+B> Als Potenz schreiben, innen steht $6x+1$ mit $a=6$. :: \int(6x+1)^{\frac{1}{2}}\,dx
+B> Aussen integrieren. :: \frac{2}{3}(6x+1)^{\frac{3}{2}}
+B> Durch $6$ teilen. :: \frac{1}{6}\cdot\frac{2}{3}(6x+1)^{\frac{3}{2}}=\frac{1}{9}(6x+1)^{\frac{3}{2}}
+B> Probe mit der Kettenregel. :: \frac{1}{9}\cdot\frac{3}{2}(6x+1)^{\frac{1}{2}}\cdot 6=\sqrt{6x+1}
+S Durch die innere Ableitung teilen
+N Rate zuerst: Ist $\sin(5x)$ eine Stammfunktion von $\cos(5x)$? Die Ableitung ist $5\cos(5x)$, also fünfmal zu gross. Mit dem Faktor $\frac{1}{5}$ stimmt es: $\frac{1}{5}\sin(5x)$.
+N Das $b$ ändert nichts: $\int\cos(5x+2)\,dx=\frac{1}{5}\sin(5x+2)+C$. Das Innere bleibt **unverändert** stehen.
+Q Was ist eine Stammfunktion von $f(x)=e^{2x}$?
++ $\frac{1}{2}e^{2x}$
+- $2e^{2x}$
+- $\frac{e^{2x+1}}{2x+1}$
+! $\left(\frac{1}{2}e^{2x}\right)'=\frac{1}{2}\cdot 2e^{2x}=e^{2x}$.
+P# Bestimme eine Stammfunktion von $f(x)=\sin(3x)$ (ohne $+C$). :: -cos(3*x)/3 ! $-\cos(3x)$ abgeleitet gibt $3\sin(3x)$. Darum teilst du durch $3$.
+P# Bestimme eine Stammfunktion von $f(x)=6e^{-3x}$ (ohne $+C$). :: -2*exp(-3*x) ! $6\cdot\frac{1}{-3}=-2$.
+P Was ist eine Stammfunktion von $f(x)=(3x-2)^4$?
++ $\frac{(3x-2)^5}{15}$
+- $\frac{(3x-2)^5}{5}$
+- $12(3x-2)^3$
+! Durch $5$ für die Potenz und durch $3$ für das Innere.
+S Kehrwert und Grenzen der Regel
+N Bei $\frac{1}{2x+7}$ ist die äussere Funktion $\frac{1}{z}$ mit der Stammfunktion $\ln|z|$. Also $\int\frac{1}{2x+7}\,dx=\frac{1}{2}\ln|2x+7|+C$.
+N Bei $(x^2+1)^2$ ist das Innere **nicht linear**. Hier hilft Ausmultiplizieren: $x^4+2x^2+1$ gibt $\frac{x^5}{5}+\frac{2x^3}{3}+x+C$.
+Q Bei welcher Funktion darfst du die Regel für $f(ax+b)$ anwenden?
++ $\cos(7-2x)$
+- $\cos(x^2)$
+- $\cos(x)\cdot x$
+! Innen steht $-2x+7$, ein linearer Term mit $a=-2$.
+P Was ist $\int\frac{1}{4x+1}\,dx$?
++ $\frac{1}{4}\ln|4x+1|+C$
+- $4\ln|4x+1|+C$
+- $\ln|4x+1|+C$
+! Die innere Ableitung ist $4$, also durch $4$ teilen.
+P# Bestimme eine Stammfunktion von $f(x)=\frac{1}{(x+2)^2}$ (ohne $+C$). :: -1/(x+2) ! $(x+2)^{-2}$ gibt $\frac{(x+2)^{-1}}{-1}$, und $a=1$.
+W $\int(x+5)^3\,dx=\frac{(x+5)^4}{4}+C$ :: Hier ist $a=1$, es braucht keinen weiteren Faktor.
+W $\int e^{-x}\,dx=-e^{-x}+C$ :: $a=-1$, und $\frac{1}{-1}=-1$.
+F $\int e^{x^2}\,dx=\frac{1}{2x}e^{x^2}+C$ :: Teilen darf man nur durch eine Zahl. Abgeleitet gibt das nicht $e^{x^2}$.
+F $\int\cos(2x)\,dx=2\sin(2x)+C$ :: Man teilt durch $2$: $\frac{1}{2}\sin(2x)+C$.
+C Bei $\int f(8x+3)\,dx$ teilst du am Schluss durch ___. :: 8 :: Es zählt die innere Ableitung.
+O Bringe die Schritte in Ordnung: $f(ax+b)$ integrieren :: prüfen, ob das Innere linear ist :: die äussere Funktion integrieren, das Innere stehen lassen :: durch $a$ teilen :: mit der Kettenregel prüfen
+Z Woher kommt der Faktor $\frac{1}{a}$?
++ Er gleicht die innere Ableitung aus
+- Er ersetzt die Konstante $C$
+- Er kommt von der Potenzregel
+! Die Kettenregel bringt beim Ableiten den Faktor $a$.
+X Was ist $\int\sin(4x-1)\,dx$?
++ $-\frac{1}{4}\cos(4x-1)+C$
+- $\frac{1}{4}\cos(4x-1)+C$
+- $-4\cos(4x-1)+C$
+! Minus vom Sinus, $\frac{1}{4}$ vom Inneren.
+X Was ist $\int\frac{6}{3x+2}\,dx$?
++ $2\ln|3x+2|+C$
+- $6\ln|3x+2|+C$
+- $18\ln|3x+2|+C$
+! $6\cdot\frac{1}{3}=2$.
+X Was ist $\int(1-x)^2\,dx$?
++ $-\frac{(1-x)^3}{3}+C$
+- $\frac{(1-x)^3}{3}+C$
+- $-2(1-x)+C$
+! Die innere Ableitung ist $-1$.
+X Was ist $\int\sqrt{2x}\,dx$ für $x>0$?
++ $\frac{1}{3}(2x)^{\frac{3}{2}}+C$
+- $\frac{2}{3}(2x)^{\frac{3}{2}}+C$
+- $\frac{1}{\sqrt{2x}}+C$
+! $\frac{2}{3}\cdot\frac{1}{2}=\frac{1}{3}$.
+FIG 2.1 0
+TPL 2:t1 2:t2 2:t3 2:t4 2:t5 2:h3

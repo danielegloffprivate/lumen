@@ -1,0 +1,240 @@
+# Die Stammfunktion und ihre Eigenschaften | 🔄
+SUM Was eine Stammfunktion ist, warum es immer unendlich viele gibt, wie man sie gliedweise bildet, und wie die Graphen von F und f zusammenhängen.
+SRC Serlo – Stammfunktion finden | https://de.serlo.org/mathe/1571/stammfunktion-finden
+SRC Serlo – Bestimmtes und unbestimmtes Integral | https://de.serlo.org/mathe/1829/bestimmtes-und-unbestimmtes-integral
+LIC CC BY-SA 4.0
+
+== Was ist eine Stammfunktion?
+FROM 1 2
+HOOK Ableiten kannst du. Jetzt läuft die Rechnung rückwärts.
+GOAL Du erklärst, was eine Stammfunktion ist, und prüfst durch Ableiten, ob $F$ zu $f$ passt.
+T $F$ heisst **Stammfunktion** von $f$, wenn $F'(x)=f(x)$ für alle $x$ im betrachteten Intervall gilt. Leitest du $F$ ab, erhältst du also $f$. Zum Beispiel ist $F(x)=x^2$ eine Stammfunktion von $f(x)=2x$.
+T Ob eine Funktion Stammfunktion ist, prüfst du immer gleich: **ableiten und vergleichen**.
+T Auch $x^2+5$ und $x^2-3$ haben die Ableitung $2x$. Konstanten fallen beim Ableiten weg. Darum hat $f$ **unendlich viele** Stammfunktionen. Alle zusammen schreibst du als $F(x)+C$. Auf einem Intervall unterscheiden sich zwei Stammfunktionen von $f$ nur um eine Konstante.
+T Für alle Stammfunktionen schreibt man auch $\int f(x)\,dx=F(x)+C$. Das heisst **unbestimmtes Integral**.
+K $F$ ist Stammfunktion von $f$, wenn $F'=f$.
+K Probe: $F$ ableiten.
+K Alle Stammfunktionen: $F(x)+C$.
+E Probe :: $F(x)=x^3+2x$ ist Stammfunktion von $f(x)=3x^2+2$, denn $F'(x)=3x^2+2$.
+D Stammfunktion :: Funktion $F$ mit $F'(x)=f(x)$
+D unbestimmtes Integral :: alle Stammfunktionen von $f$, geschrieben $\int f(x)\,dx=F(x)+C$
+D Integrationskonstante :: die beliebige Zahl $C$ in $F(x)+C$
+D Integrand :: die Funktion $f$, die im Integral steht
+M Definition :: F'(x)=f(x) :: Dann ist $F$ eine Stammfunktion von $f$.
+M Unbestimmtes Integral :: \int f(x)\,dx=F(x)+C :: $C$ ist eine beliebige reelle Zahl.
+B Prüfen statt raten :: Ist $F(x)=x\cdot e^x$ eine Stammfunktion von $f(x)=(x+1)\,e^x$? :: Ja.
+B> $F$ mit der Produktregel ableiten. :: F'(x)=1\cdot e^x+x\cdot e^x
+B> Ausklammern und mit $f$ vergleichen. :: F'(x)=(x+1)\,e^x=f(x)
+S Die Richtung umkehren
+N Zu $F(x)=x^4$ gehört $f(x)=4x^3$. Ableiten führt von $F$ zu $f$. Der Weg zurück von $f$ zu $F$ heisst **integrieren**.
+N Grosses $F$ und kleines $f$ bedeuten verschiedene Funktionen. $f$ gibt an, wie steil $F$ ist.
+Q Welche Funktion ist eine Stammfunktion von $f(x)=6x$?
++ $3x^2$
+- $6$
+- $6x^2$
+! $(3x^2)'=6x$. Die $6$ ist die Ableitung von $f$, nicht die Stammfunktion.
+P# $F(x)=2x^3-x$ ist Stammfunktion von $f$. Gib $f(x)$ an. :: 6*x^2-1 ! $f=F'$, also $6x^2-1$.
+P Wie prüfst du, ob $F$ eine Stammfunktion von $f$ ist?
++ $F$ ableiten und mit $f$ vergleichen
+- $f$ ableiten und mit $F$ vergleichen
+- $F$ und $f$ an der Stelle $0$ vergleichen
+! Die Bedingung heisst $F'=f$, nicht $f'=F$.
+S Unendlich viele auf einmal
+N $x^2$, $x^2+5$ und $x^2-3$ haben dieselbe Ableitung $2x$. Ihre Graphen sind nur nach oben oder unten **verschoben**.
+N Der Abstand zwischen zwei Stammfunktionen von $f$ ist auf einem Intervall überall gleich gross.
+Q Welche zwei Funktionen sind Stammfunktionen derselben Funktion?
++ $x^3+1$ und $x^3-8$
+- $x^3$ und $2x^3$
+- $x^3$ und $x^3+x$
+! Nur eine Konstante als Unterschied ändert die Ableitung nicht.
+P# $F$ und $G$ sind Stammfunktionen von $f$ auf $\mathbb{R}$. Es ist $F(0)=2$ und $G(0)=9$. Wie gross ist $G(5)-F(5)$? :: 7 ! Der Abstand ist überall gleich, also $9-2=7$.
+P Warum schreibt man $+C$?
++ weil eine Konstante beim Ableiten wegfällt
+- weil jede Stammfunktion durch $(0 \mid C)$ geht
+- weil man die Konstante nicht kennen darf
+! Darum passt jede Zahl $C$.
+W $F(x)=\sin x+3$ ist eine Stammfunktion von $f(x)=\cos x$. :: $(\sin x+3)'=\cos x$.
+W Die Ableitung von $\int f(x)\,dx$ ist wieder $f(x)$. :: So ist die Stammfunktion definiert.
+F Zu $f(x)=2x$ gibt es genau eine Stammfunktion. :: $x^2+C$ passt für jede Zahl $C$.
+F $F(x)=\cos x$ ist eine Stammfunktion von $f(x)=\sin x$. :: $(\cos x)'=-\sin x$. Richtig ist $-\cos x$.
+C $F$ ist Stammfunktion von $f$, wenn die ___ von $F$ gleich $f$ ist. :: Ableitung :: Damit machst du auch die Probe.
+Z Wie viele Stammfunktionen hat $f(x)=3x^2$?
++ unendlich viele
+- genau eine
+- genau drei
+! $x^3+C$ mit jeder Zahl $C$.
+X Welche Funktion ist keine Stammfunktion von $f(x)=4x^3$?
++ $4x^4$
+- $x^4$
+- $x^4-10$
+! $(4x^4)'=16x^3$.
+X Was bedeutet $\int 2x\,dx$?
++ alle Funktionen mit der Ableitung $2x$
+- die Ableitung der Funktion $2x$
+- die Funktion $2x$ mal einer Zahl $dx$
+! Das Ergebnis ist $x^2+C$.
+X Für welches $f$ ist $F(x)=\ln x+x$ eine Stammfunktion ($x>0$)?
++ $\frac{1}{x}+1$
+- $\frac{1}{x}+x$
+- $x\ln x+\frac{x^2}{2}$
+! $f=F'$.
+X $F$ ist Stammfunktion von $f$. Welche Funktion ist auch eine?
++ $F(x)-4$
+- $4\cdot F(x)$
+- $F(x)+4x$
+! Die Ableitungen der anderen sind $4f(x)$ und $f(x)+4$.
+FIG 1.4 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:h1 1:h2
+
+== Stammfunktionen gliedweise bilden und $C$ bestimmen
+FROM 1
+HOOK Exponent plus eins, durch den neuen Exponenten. Und dann fehlt nur noch die richtige Höhe.
+GOAL Du bildest Stammfunktionen von Polynomen und bestimmst die Konstante aus einem Punkt.
+T Beim Ableiten von $x^n$ wird der Exponent um $1$ kleiner. Rückwärts wird er um $1$ **grösser**, und du teilst durch den **neuen** Exponenten: $\int x^n\,dx=\frac{x^{n+1}}{n+1}+C$ für $n \neq -1$. Eine Zahl $k$ wird zu $kx$.
+T Zwei Eigenschaften kommen direkt von den Ableitungsregeln. **Faktorregel:** Ein konstanter Faktor bleibt stehen. **Summenregel:** Eine Summe integrierst du Glied für Glied. Ein einziges $C$ genügt.
+T Für **Produkte** gilt das nicht. $\int x\cdot\cos x\,dx$ ist nicht das Produkt der einzelnen Stammfunktionen.
+T Kennst du einen Punkt des Graphen von $F$, kannst du $C$ berechnen. Setze ihn in $F(x)+C$ ein.
+K Exponent plus $1$, dann durch den neuen Exponenten teilen.
+K Summen und konstante Faktoren: gliedweise. Produkte: nicht.
+K Ein Punkt legt $C$ fest.
+E Polynom :: $\int(6x^2-4x+5)\,dx=2x^3-2x^2+5x+C$
+D Potenzregel rückwärts :: $x^n$ hat die Stammfunktion $\frac{x^{n+1}}{n+1}$, für $n \neq -1$
+D Linearität :: Faktorregel und Summenregel zusammen
+D Anfangsbedingung :: bekannter Punkt von $F$, mit dem man $C$ bestimmt
+M Potenzregel :: \int x^n\,dx=\frac{x^{n+1}}{n+1}+C \quad (n \neq -1) :: Probe: Ableiten gibt wieder $x^n$.
+M Faktorregel :: \int k\cdot f(x)\,dx=k\cdot\int f(x)\,dx :: $k$ ist eine feste Zahl.
+M Summenregel :: \int(f(x)+g(x))\,dx=\int f(x)\,dx+\int g(x)\,dx :: Gilt genauso mit Minus.
+B Die Stammfunktion durch einen Punkt :: Bestimme $F$ zu $f(x)=3x^2-4x$ so, dass der Graph durch $P(2 \mid 5)$ geht. :: $F(x)=x^3-2x^2+5$
+B> Glied für Glied integrieren. :: F(x)=3\cdot\frac{x^3}{3}-4\cdot\frac{x^2}{2}+C=x^3-2x^2+C
+B> Den Punkt einsetzen. :: 5=8-8+C
+B> Nach $C$ auflösen. :: C=5
+B> Probe mit der Ableitung. :: F'(x)=3x^2-4x
+S Glied für Glied
+N Aus $x^4$ wird $\frac{x^5}{5}$. Aus $10x^4$ wird $10\cdot\frac{x^5}{5}=2x^5$. Die **Probe**: $(2x^5)'=10x^4$.
+N Aus der Zahl $7$ wird $7x$, denn $(7x)'=7$.
+Q# Bestimme eine Stammfunktion von $f(x)=8x^3$ (ohne $+C$). :: 2*x^4 ! $8\cdot\frac{x^4}{4}=2x^4$.
+P# Bestimme eine Stammfunktion von $f(x)=9x^2-2x+4$ (ohne $+C$). :: 3*x^3-x^2+4*x ! $9\cdot\frac{x^3}{3}-2\cdot\frac{x^2}{2}+4x$.
+P Jemand schreibt $\int x^3\,dx=3x^2+C$. Was ist passiert?
++ Er hat abgeleitet statt integriert
+- Er hat durch den alten Exponenten geteilt
+- Er hat das $C$ falsch gesetzt
+! Richtig ist $\frac{x^4}{4}+C$.
+S Die Konstante aus einem Punkt
+N Gesucht ist $F$ zu $f(x)=2x+3$ mit $F(1)=0$. Allgemein ist $F(x)=x^2+3x+C$. **Einsetzen**: $0=1+3+C$, also $C=-4$.
+N Genau eine der vielen Stammfunktionen geht durch den gegebenen Punkt: $F(x)=x^2+3x-4$.
+Q# $F(x)=x^3+C$ soll durch $(2 \mid 3)$ gehen. Wie gross ist $C$? :: -5 ! $3=8+C$.
+P# Bestimme $F(x)$ zu $f(x)=4x-1$ mit $F(0)=6$. :: 2*x^2-x+6 ! $F(x)=2x^2-x+C$ und $F(0)=C=6$.
+P Ein Zug fährt mit $v(t)=3t$ (in m/s). Was brauchst du, um seinen Ort $s(t)$ genau zu kennen?
++ den Ort zu einem Zeitpunkt
+- die Geschwindigkeit bei $t=0$
+- die Beschleunigung
+! $s(t)=\frac{3}{2}t^2+C$. Das $C$ folgt aus einem bekannten Ort.
+W $\int(f(x)-g(x))\,dx$ darf man in zwei Integrale aufteilen. :: Die Summenregel gilt auch mit Minus.
+W Die Potenzregel versagt bei $n=-1$. :: Man müsste durch $0$ teilen.
+F $\int x\cdot x^2\,dx=\frac{x^2}{2}\cdot\frac{x^3}{3}+C$ :: Produkte darf man nicht faktorweise integrieren. $x\cdot x^2=x^3$ gibt $\frac{x^4}{4}+C$.
+F $\int 5\,dx=C$ :: Gesucht ist eine Funktion mit Ableitung $5$: $5x+C$.
+C Beim Integrieren einer Potenz wird der Exponent um eins ___. :: grösser :: Beim Ableiten ist es umgekehrt.
+O Bringe die Schritte in Ordnung: $F$ durch einen Punkt :: Stammfunktion Glied für Glied bilden :: $+C$ anfügen :: den Punkt einsetzen :: nach $C$ auflösen :: $F(x)$ vollständig aufschreiben
+Z Wodurch teilst du bei $\int x^6\,dx$?
++ durch $7$
+- durch $6$
+- durch $5$
+! Durch den neuen Exponenten: $\frac{x^7}{7}$.
+X Was ist $\int(6x^2+2)\,dx$?
++ $2x^3+2x+C$
+- $12x+C$
+- $2x^3+2+C$
+! Aus $2$ wird $2x$.
+X $F'(x)=2x-4$ und $F(3)=1$. Was ist $F(x)$?
++ $x^2-4x+4$
+- $x^2-4x+1$
+- $x^2-4x-2$
+! $1=9-12+C$ gibt $C=4$.
+X Was ist $\int\frac{1}{2}x^3\,dx$?
++ $\frac{1}{8}x^4+C$
+- $\frac{1}{2}x^4+C$
+- $\frac{3}{2}x^2+C$
+! $\frac{1}{2}\cdot\frac{x^4}{4}$.
+X Welches Integral darfst du direkt aufteilen?
++ $\int(x^2+e^x)\,dx$
+- $\int x^2\cdot e^x\,dx$
+- $\int\frac{x^2}{e^x}\,dx$
+! Nur Summen und Differenzen lassen sich aufteilen.
+FIG 2.1 1 :: Alle Kurven $x^2+3x+C$ haben dieselbe Ableitung. Nur eine geht durch den Punkt $(1 \mid 0)$.
+TPL 2:t1 2:t2 2:t3 2:t4 2:h1 2:h3
+
+== Was der Graph von $f$ über $F$ verrät
+FROM 1
+HOOK Ohne eine einzige Formel kannst du eine Stammfunktion skizzieren.
+GOAL Du liest aus dem Graphen von $f$ ab, wo $F$ steigt, fällt, Extrempunkte und Wendepunkte hat.
+T $f$ ist die Ableitung von $F$. Alles, was du über $f'$ und $f$ weisst, gilt darum eine Stufe höher für $f$ und $F$. Die **Höhe von $f$** ist die **Steigung von $F$**.
+T Liegt $f$ über der $x$-Achse, steigt $F$. Liegt $f$ darunter, fällt $F$. An einer Nullstelle von $f$ hat $F$ eine waagrechte Tangente. Wechselt $f$ dort von $-$ zu $+$, hat $F$ einen Tiefpunkt, von $+$ zu $-$ einen Hochpunkt. Ohne Wechsel ist es ein Terrassenpunkt.
+T Steigt $f$, ist $F$ linksgekrümmt. Fällt $f$, ist $F$ rechtsgekrümmt. Wo $f$ einen Extrempunkt hat, hat $F$ einen **Wendepunkt**.
+T Die Höhe von $F$ bleibt offen: Jede Verschiebung nach oben oder unten ist auch richtig.
+K Höhe von $f$ = Steigung von $F$.
+K Nullstelle von $f$ mit Vorzeichenwechsel: Extremstelle von $F$.
+K Extrempunkt von $f$: Wendepunkt von $F$.
+E Gerade und Parabel :: $f(x)=2x-4$ ist links von $2$ negativ und rechts positiv. $F(x)=x^2-4x$ hat bei $2$ einen Tiefpunkt.
+D graphisch integrieren :: aus dem Graphen von $f$ einen Graphen von $F$ skizzieren
+D Vorzeichenwechsel :: $f$ geht von positiv zu negativ oder umgekehrt
+D Extremstelle von $F$ :: Stelle, an der $f$ null ist und das Vorzeichen wechselt
+M Zusammenhang :: F'(x)=f(x),\quad F''(x)=f'(x) :: Steigung und Krümmung von $F$ stehen in $f$ und $f'$.
+S Steigen, Fallen, Extrempunkte
+N Es sei $f(x)=x^2-9$. Zwischen $-3$ und $3$ liegt $f$ unter der $x$-Achse, aussen darüber. Also **fällt** $F$ zwischen $-3$ und $3$ und steigt aussen.
+N Bei $-3$ wechselt $f$ von $+$ zu $-$: $F$ hat dort einen Hochpunkt. Bei $3$ ist es umgekehrt: Tiefpunkt.
+Q $f$ liegt auf dem ganzen Intervall $]1;5[$ über der $x$-Achse. Was macht $F$ dort?
++ Es steigt
+- Es liegt über der $x$-Achse
+- Es ist linksgekrümmt
+! Die Höhe von $f$ ist die Steigung von $F$. Über die Höhe von $F$ weisst du nichts.
+P# An welcher Stelle hat eine Stammfunktion von $f(x)=10-2x$ ihren Hochpunkt? :: 5 ! $f(5)=0$, und $f$ wechselt dort von $+$ zu $-$.
+P $f(x)=(x-1)^2$ hat bei $1$ eine Nullstelle. Was hat $F$ dort?
++ einen Terrassenpunkt
+- einen Tiefpunkt
+- einen Hochpunkt
+! $f$ ist links und rechts von $1$ positiv. Es gibt keinen Vorzeichenwechsel.
+S Die Krümmung von $F$
+N Wo $f$ steigt, wird die Steigung von $F$ immer grösser. $F$ ist dort **linksgekrümmt**. Bei $f(x)=x^2-9$ ist das rechts von $0$ der Fall.
+N Bei $0$ hat $f$ einen Tiefpunkt. Dort wechselt $F$ von rechts- zu linksgekrümmt: ein Wendepunkt.
+Q $f$ hat bei $x=4$ einen Hochpunkt. Was hat $F$ bei $4$?
++ einen Wendepunkt
+- einen Hochpunkt
+- eine Nullstelle
+! Bei $4$ wechselt $f$ von steigend zu fallend, also wechselt die Krümmung von $F$.
+P# An welcher Stelle hat eine Stammfunktion von $f(x)=x^2-6x$ ihren Wendepunkt? :: 3 ! $f'(x)=2x-6=0$ bei $x=3$, dort hat $f$ einen Tiefpunkt.
+P Zwei Personen skizzieren $F$ zum selben $f$. Ihre Kurven sind gleich geformt, aber verschieden hoch. Wer hat recht?
++ beide
+- die mit der höheren Kurve
+- nur wer durch den Ursprung zeichnet
+! Stammfunktionen unterscheiden sich um eine Konstante.
+W Liegt $f$ unter der $x$-Achse, fällt $F$. :: Die Steigung von $F$ ist dort negativ.
+W Eine Nullstelle von $f$ gibt bei $F$ eine waagrechte Tangente. :: Dort ist $F'(x)=f(x)=0$.
+F Fällt $f$, dann fällt auch $F$. :: $F$ ist dort rechtsgekrümmt. Ob $F$ fällt, sagt das Vorzeichen von $f$.
+F Wo $f$ einen Hochpunkt hat, hat auch $F$ einen Hochpunkt. :: $F$ hat dort einen Wendepunkt.
+C Liegt $f$ über der $x$-Achse, dann ___ $F$. :: steigt :: Die Steigung von $F$ ist positiv.
+Z Woran erkennst du am Graphen von $f$ einen Tiefpunkt von $F$?
++ $f$ wechselt von $-$ zu $+$
+- $f$ wechselt von $+$ zu $-$
+- $f$ hat selbst einen Tiefpunkt
+! Zuerst fällt $F$, dann steigt es.
+X $f(x)=x(x-4)$. Wo hat $F$ einen Hochpunkt?
++ bei $x=0$
+- bei $x=4$
+- bei $x=2$
+! $f$ ist links von $0$ positiv und danach negativ. Bei $4$ liegt der Tiefpunkt, bei $2$ der Wendepunkt.
+X $f$ ist eine fallende Gerade mit Nullstelle $3$. Was ist $F$?
++ eine nach unten offene Parabel mit Scheitel bei $3$
+- eine nach oben offene Parabel mit Scheitel bei $3$
+- eine fallende Gerade mit Nullstelle $3$
+! $f$ wechselt bei $3$ von $+$ zu $-$: Hochpunkt.
+X $f$ ist konstant $-2$. Wie sieht $F$ aus?
++ Gerade mit Steigung $-2$
+- waagrechte Gerade
+- Parabel nach unten
+! $F(x)=-2x+C$.
+X Auf $]0;3[$ ist $f$ positiv und fallend. Was macht $F$ dort?
++ Es steigt und ist rechtsgekrümmt
+- Es fällt und ist rechtsgekrümmt
+- Es steigt und ist linksgekrümmt
+! Positiv heisst $F$ steigt, fallend heisst rechtsgekrümmt.
+FIG 1.3 0

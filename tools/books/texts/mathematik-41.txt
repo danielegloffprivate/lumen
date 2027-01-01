@@ -1,0 +1,371 @@
+# Die vollständige Kurvendiskussion | 🗺️
+SUM Definitionsbereich, Achsen, Symmetrie, Grenzwerte, Monotonie, Extrempunkte, Krümmung und Wendepunkte bestimmen und daraus den Graphen zeichnen.
+SRC Serlo – Kurvendiskussion | https://de.serlo.org/mathe/1577/kurvendiskussion
+SRC Serlo – Symmetrie von Graphen | https://de.serlo.org/mathe/1745/symmetrie-von-graphen
+SRC Serlo – Monotonieverhalten berechnen | https://de.serlo.org/mathe/1701/monotonieverhalten-berechnen
+SRC Serlo – Extrema berechnen | https://de.serlo.org/mathe/1845/extrema-berechnen
+SRC Serlo – Wendepunkte und Terrassenpunkte | https://de.serlo.org/mathe/1653/wendepunkte-und-terrassenpunkte
+SRC Serlo – Krümmungsverhalten eines Funktionsgraphen | https://de.serlo.org/mathe/1649/kruemmungsverhalten-eines-funktionsgraphen
+LIC CC BY-SA 4.0
+
+== Erster Teil ohne Ableitung: Bereich, Achsen, Symmetrie, Ränder
+FROM 1 2
+HOOK Bevor du ableitest, weisst du schon viel: wo der Graph fehlt, wo er die Achsen trifft und wohin er läuft.
+GOAL Du bestimmst Definitionsbereich, Achsenschnittpunkte, Symmetrie und das Verhalten an den Rändern.
+T Eine **Kurvendiskussion** untersucht eine Funktion Punkt für Punkt nach einer festen Liste. Am Schluss zeichnest du den Graphen. Der erste Teil braucht noch keine Ableitung.
+T **Definitionsbereich:** Der Nenner darf nicht null sein. Unter einer Quadratwurzel darf nichts Negatives stehen. Beim Logarithmus muss das Innere positiv sein.
+T **Achsen:** Die Nullstellen erhältst du aus $f(x)=0$. Den Schnittpunkt mit der $y$-Achse gibt $f(0)$, falls $0$ im Definitionsbereich liegt.
+T **Symmetrie:** Ist $f(-x)=f(x)$, ist der Graph symmetrisch zur $y$-Achse. Die Funktion heisst dann **gerade**. Ist $f(-x)=-f(x)$, ist er punktsymmetrisch zum Ursprung. Die Funktion heisst dann **ungerade**.
+T **Ränder:** Bestimme die Grenzwerte für $x \to \pm\infty$ und an den Lücken. Daraus liest du die Asymptoten ab.
+K Liste Teil 1: Definitionsbereich, Achsen, Symmetrie, Grenzwerte und Asymptoten.
+K Ein Bruch ist null, wenn der Zähler null ist und der Nenner nicht.
+K Gerade: $f(-x)=f(x)$. Ungerade: $f(-x)=-f(x)$.
+E Symmetrie :: $f(x)=\frac{1}{1+x^2}$ ist gerade, denn $(-x)^2=x^2$.
+D Kurvendiskussion :: systematische Untersuchung einer Funktion und ihres Graphen
+D gerade Funktion :: es gilt $f(-x)=f(x)$, der Graph ist symmetrisch zur $y$-Achse
+D ungerade Funktion :: es gilt $f(-x)=-f(x)$, der Graph ist punktsymmetrisch zum Ursprung
+D Definitionslücke :: Stelle, an der die Funktion nicht definiert ist
+M Gerade Funktion :: f(-x)=f(x) :: Symmetrisch zur $y$-Achse.
+M Ungerade Funktion :: f(-x)=-f(x) :: Punktsymmetrisch zum Ursprung.
+B Ein Bruch, erster Teil :: Untersuche $f(x)=\frac{4x}{x^2+1}$ ohne Ableitung. :: $\mathbb{D}=\mathbb{R}$, Nullstelle $0$, ungerade, Asymptote $y=0$
+B> Der Nenner $x^2+1$ ist nie null. :: \mathbb{D}=\mathbb{R}
+B> Zähler null setzen. Das ist auch der Schnittpunkt mit der $y$-Achse. :: 4x=0 \Rightarrow x=0,\quad f(0)=0
+B> $-x$ einsetzen. :: f(-x)=\frac{-4x}{x^2+1}=-f(x)
+B> Der Nenner wächst schneller als der Zähler. :: \lim_{x \to \pm\infty}f(x)=0
+S Wo ist die Funktion definiert, wo trifft sie die Achsen?
+N Bei $f(x)=\frac{x-3}{x^2-4}$ ist der Nenner null für $x=2$ und $x=-2$. Diese Stellen sind **Definitionslücken**.
+N Die Nullstelle liefert der Zähler: $x=3$. Der Schnittpunkt mit der $y$-Achse: $f(0)=\frac{-3}{-4}=\frac{3}{4}$.
+Q Was ist der Definitionsbereich von $f(x)=\ln(x-5)$?
++ $x>5$
+- $x \ge 5$
+- $x>0$
+! Das Innere $x-5$ muss positiv sein. $\ln 0$ gibt es nicht.
+P# Bestimme die Nullstelle von $f(x)=(x+6)\,e^x$. :: -6 ! $e^x$ ist nie null. Also muss $x+6=0$ sein.
+P# Wo schneidet der Graph von $f(x)=\frac{x-8}{x+2}$ die $y$-Achse? Gib den $y$-Wert an. :: -4 ! $f(0)=\frac{-8}{2}=-4$.
+S Symmetrie prüfen
+N Setze überall $-x$ statt $x$ ein und vereinfache. Gerade Potenzen schlucken das Minus: $(-x)^4=x^4$. Ungerade behalten es: $(-x)^3=-x^3$.
+N Kommen bei einem Polynom nur gerade Exponenten vor, ist die Funktion **gerade**. Eine Zahl ohne $x$ zählt als gerade. Sind alle Exponenten ungerade, ist sie **ungerade**. Gemischt: keines von beiden.
+Q Welche Funktion hat einen Graphen symmetrisch zur $y$-Achse?
++ $x^4-3x^2+1$
+- $x^3-3x^2+1$
+- $x^2+2x$
+! Nur gerade Exponenten: $4$, $2$ und die Zahl $1$.
+P Was gilt für $f(x)=x^3+2$?
++ weder gerade noch ungerade
+- ungerade
+- gerade
+! $f(-x)=-x^3+2$. Das ist weder $f(x)$ noch $-f(x)=-x^3-2$.
+P Was gilt für $f(x)=x\cdot\cos x$?
++ punktsymmetrisch zum Ursprung
+- symmetrisch zur $y$-Achse
+- keine dieser Symmetrien
+! $f(-x)=-x\cdot\cos(-x)=-x\cos x=-f(x)$.
+S Was passiert an den Rändern?
+N Bei $f(x)=\frac{x-3}{x^2-4}$ wächst der Nenner schneller als der Zähler. Für $x \to \pm\infty$ geht $f(x)$ gegen $0$: **waagrechte Asymptote** $y=0$.
+N An den Lücken $\pm 2$ wird der Nenner null, der Zähler nicht. Dort liegen **senkrechte Asymptoten**.
+Q Was macht $f(x)=x^4+2x^2$ für $x \to -\infty$?
++ Es geht gegen $+\infty$
+- Es geht gegen $-\infty$
+- Es geht gegen $0$
+! Gerade Potenzen sind auch für negative $x$ positiv.
+P Was macht $f(x)=x\cdot e^x$ für $x \to -\infty$?
++ Es geht gegen $0$
+- Es geht gegen $-\infty$
+- Es geht gegen $+\infty$
+! $e^x$ geht schneller gegen $0$, als $x$ gegen $-\infty$ geht. Die Exponentialfunktion gewinnt.
+P# Welche waagrechte Asymptote $y=c$ hat $f(x)=\frac{3x^2+1}{x^2-9}$? Gib $c$ an. :: 3 ! Grad oben und unten sind gleich, also zählt das Verhältnis $\frac{3}{1}$.
+W Es gibt Funktionen ohne Nullstelle. :: Zum Beispiel $f(x)=x^2+1$.
+W Ist $f$ gerade, genügt es, den Graphen für $x \ge 0$ zu untersuchen. :: Die linke Seite ist das Spiegelbild.
+F Die Nullstellen eines Bruchs liegen dort, wo der Nenner null ist. :: Dort ist der Bruch nicht definiert. Der Zähler muss null sein.
+F Jede Funktion ist entweder gerade oder ungerade. :: Die meisten sind keines von beidem, zum Beispiel $x^2+x$.
+C Gilt $f(-x)=f(x)$, heisst die Funktion ___. :: gerade :: Ihr Graph ist symmetrisch zur $y$-Achse.
+Z Was berechnest du mit $f(0)$?
++ den Schnittpunkt mit der $y$-Achse
+- die Nullstellen der Funktion
+- die Steigung im Ursprung
+! Auf der $y$-Achse ist $x=0$.
+X Für welche $x$ ist $f(x)=\frac{1}{x^2-5x}$ nicht definiert?
++ $0$ und $5$
+- nur $5$
+- $-5$ und $0$
+! $x(x-5)=0$.
+X Welche Aussage über $f(x)=\frac{x^2-1}{x^2+1}$ stimmt?
++ gerade, mit Asymptote $y=1$
+- ungerade, mit Asymptote $y=1$
+- gerade, mit Asymptote $y=0$
+! Nur gerade Potenzen, und das Verhältnis der höchsten Potenzen ist $1$.
+X Was ist der Definitionsbereich von $f(x)=\sqrt{2x-6}$?
++ $x \ge 3$
+- $x>3$
+- $x \ge 0$
+! $2x-6 \ge 0$. Die Wurzel aus $0$ ist erlaubt.
+X Welche Nullstellen hat $f(x)=(x^2-9)\,e^{-x}$?
++ $3$ und $-3$
+- $0$, $3$ und $-3$
+- nur $3$
+! $e^{-x}$ ist nie null.
+FIG 1.0 intro
+FIG 1.2 1
+FIG 1.1 2
+TPL 1:t1 1:t2 1:t3 1:t4 1:h1 1:h2 1:h4
+
+== Monotonie und Extrempunkte
+FROM 3 4 1
+HOOK Das Vorzeichen von $f'$ erzählt die ganze Geschichte von Auf und Ab.
+GOAL Du bestimmst mit einer Vorzeichentabelle, wo $f$ steigt und fällt, und findest so Hoch-, Tief- und Terrassenpunkte.
+T Ist $f'(x)>0$ in einem Bereich, **steigt** $f$ dort. Ist $f'(x)<0$, **fällt** $f$. Dieses Steigen und Fallen heisst **Monotonie**.
+T Das Vorzeichen von $f'$ kann nur an zwei Arten von Stellen wechseln: an den Nullstellen von $f'$ und an den Definitionslücken. Dazwischen genügt **ein Testwert** pro Bereich. Die Ergebnisse schreibst du in eine Vorzeichentabelle.
+T Wechselt $f'$ von $+$ zu $-$, liegt ein Hochpunkt vor. Von $-$ zu $+$ ist es ein Tiefpunkt. Wechselt das Vorzeichen nicht, obwohl $f'(x_0)=0$ ist, hat der Graph dort einen **Terrassenpunkt** (Sattelpunkt).
+K $f'>0$: steigend. $f'<0$: fallend.
+K Tabelle: Nullstellen von $f'$ und Definitionslücken eintragen, dazwischen testen.
+K $+$ zu $-$: Hochpunkt. $-$ zu $+$: Tiefpunkt. Kein Wechsel: Terrassenpunkt.
+E Terrassenpunkt :: $f(x)=x^3+1$: $f'(x)=3x^2$ ist vor und nach $0$ positiv, also Terrassenpunkt $(0 \mid 1)$.
+D Monotonie :: Steigen und Fallen einer Funktion
+D Vorzeichentabelle :: Tabelle mit den Vorzeichen von $f'$ zwischen den wichtigen Stellen
+D Terrassenpunkt :: Punkt mit waagrechter Tangente, an dem $f'$ das Vorzeichen nicht wechselt; auch Sattelpunkt
+M Monotonie :: f'(x)>0:\ \text{steigend},\quad f'(x)<0:\ \text{fallend} :: Gilt jeweils auf einem ganzen Intervall.
+B Mit der Vorzeichentabelle :: Bestimme Monotonie und Extrempunkte von $f(x)=x^3-3x^2-9x+5$. :: Hochpunkt $(-1 \mid 10)$, Tiefpunkt $(3 \mid -22)$
+B> Ableiten und faktorisieren. :: f'(x)=3x^2-6x-9=3(x+1)(x-3)
+B> Nullstellen von $f'$. :: x=-1,\quad x=3
+B> Testwerte $-2$, $0$ und $4$ einsetzen. :: f'(-2)=15>0,\ f'(0)=-9<0,\ f'(4)=15>0
+B> Also steigend, fallend, steigend. Höhen berechnen. :: f(-1)=-1-3+9+5=10,\ f(3)=27-27-27+5=-22
+S Die Vorzeichentabelle
+N Für $f'(x)=3(x+1)(x-3)$ gibt es drei Bereiche: links von $-1$, zwischen $-1$ und $3$, rechts von $3$. Setze aus jedem Bereich **eine** einfache Zahl in $f'$ ein.
+N Die Vorzeichen sind $+$, $-$, $+$. Der Graph steigt bis $-1$, fällt bis $3$ und steigt danach wieder.
+Q Es ist $f'(x)=(x-2)(x-6)$. Was macht $f$ zwischen $2$ und $6$?
++ Es fällt
+- Es steigt
+- Es ist konstant
+! Testwert $4$: $2\cdot(-2)=-4<0$.
+P# Es ist $f'(x)=x^2-10x+21$. Bei welchem $x$ hat $f$ einen Hochpunkt? :: 3 ! $f'(x)=(x-3)(x-7)$ wechselt bei $3$ von $+$ zu $-$.
+P Worin setzt du den Testwert ein?
++ in $f'$
+- in $f$
+- in $f''$
+! Gefragt ist das Vorzeichen der Steigung.
+S Hochpunkt, Tiefpunkt oder Terrasse?
+N Der Vorzeichenwechsel entscheidet immer, auch wenn $f''(x_0)=0$ ist und das Kriterium mit $f''$ versagt.
+N Bei einer **Definitionslücke** musst du aufpassen: $f(x)=\frac{1}{x}$ fällt links und rechts von $0$, hat aber bei $0$ gar keinen Punkt. Trage die Lücke in die Tabelle ein.
+Q $f'$ hat die Vorzeichen $-$, $0$, $-$ um die Stelle $x_0$. Was liegt dort?
++ ein Terrassenpunkt
+- ein Tiefpunkt
+- ein Hochpunkt
+! Der Graph fällt, ist kurz flach und fällt weiter.
+P# Bestimme die Extremstelle von $f(x)=(x-1)\,e^x$. :: 0 ! $f'(x)=e^x+(x-1)e^x=x\,e^x$, null nur bei $x=0$.
+P Was liegt bei $f(x)=(x-1)\,e^x$ an dieser Stelle vor?
++ ein Tiefpunkt
+- ein Hochpunkt
+- ein Terrassenpunkt
+! $f'(x)=x\,e^x$ ist links von $0$ negativ und rechts positiv.
+W Zwischen zwei benachbarten Nullstellen von $f'$ genügt ein Testwert, wenn dort keine Lücke liegt. :: Ohne Nullstelle und Lücke wechselt $f'$ das Vorzeichen nicht.
+W $f(x)=e^x$ hat keine Extrempunkte. :: $f'(x)=e^x$ ist nie null, der Graph steigt überall.
+F Ist $f(x)>0$, dann steigt $f$. :: Entscheidend ist das Vorzeichen von $f'$, nicht von $f$.
+F Wechselt $f'$ von $-$ zu $+$, liegt ein Hochpunkt vor. :: Zuerst hinunter, dann hinauf: Das ist ein Tiefpunkt.
+C Ein Punkt mit waagrechter Tangente ohne Vorzeichenwechsel von $f'$ heisst ___. :: Terrassenpunkt | Sattelpunkt :: Der Graph macht eine kurze Stufe.
+O Bringe die Schritte in Ordnung: Monotonie bestimmen :: $f'$ berechnen :: Nullstellen von $f'$ und Lücken eintragen :: in jedem Bereich einen Testwert in $f'$ einsetzen :: steigend oder fallend ablesen
+Z Welche Stellen gehören in die Vorzeichentabelle von $f'$?
++ Nullstellen von $f'$ und Definitionslücken
+- Nullstellen von $f$ und Definitionslücken
+- nur die Nullstellen von $f$
+! Nur dort kann die Steigung das Vorzeichen wechseln.
+X Wo steigt $f(x)=x^2-8x$?
++ für $x>4$
+- für $x>0$
+- für $x<4$
+! $f'(x)=2x-8>0$.
+X Wo fällt $f(x)=x^3-12x$?
++ zwischen $-2$ und $2$
+- für $x<-2$
+- für $x>0$
+! $3x^2-12<0$ gilt für $x^2<4$.
+X Was hat $f(x)=x^3-3x^2+3x$ bei $x=1$?
++ einen Terrassenpunkt
+- einen Hochpunkt
+- einen Tiefpunkt
+! $f'(x)=3(x-1)^2$ ist auf beiden Seiten positiv.
+X Wo liegt der Hochpunkt von $f(x)=x\,e^{-x}$?
++ bei $x=1$
+- bei $x=0$
+- bei $x=-1$
+! $f'(x)=(1-x)e^{-x}$ wechselt bei $1$ von $+$ zu $-$.
+FIG 2.3 1
+TPL 2:t1 2:t2 2:t4 2:t5
+
+== Krümmung und Wendepunkte
+FROM 6 5
+HOOK Fahr den Graphen mit dem Velo ab: Wo lenkst du nach links, wo nach rechts?
+GOAL Du bestimmst mit $f''$ die Krümmung und findest die Wendepunkte.
+T Ist $f''(x)>0$, wird die Steigung immer grösser. Der Graph ist **linksgekrümmt**, wie eine Mulde. Ist $f''(x)<0$, ist er **rechtsgekrümmt**, wie ein Hügel. Mit dem Velo von links nach rechts lenkst du in genau diese Richtung.
+T Ein **Wendepunkt** ist ein Punkt, an dem die Krümmung wechselt. Dort ist $f''(x)=0$, wenn $f''$ existiert. Das liefert wieder nur Kandidaten.
+T Sicher ist es, wenn $f''$ das Vorzeichen wechselt. Schneller geht es oft mit der dritten Ableitung: Ist $f''(x_W)=0$ und $f'''(x_W) \neq 0$, liegt ein Wendepunkt vor. Ist auch $f'''(x_W)=0$, prüfst du den Vorzeichenwechsel.
+T Ist im Wendepunkt zusätzlich $f'(x_W)=0$, ist es ein Terrassenpunkt.
+K $f''>0$: linksgekrümmt. $f''<0$: rechtsgekrümmt.
+K Wendepunkt: $f''=0$ und Vorzeichenwechsel (oder $f''' \neq 0$).
+K Merkhilfe: pos**i**tiv – l**i**nks, n**e**gativ – r**e**chts.
+E Kein Wendepunkt :: $f(x)=x^4$: $f''(x)=12x^2$ ist bei $0$ null, wechselt aber das Vorzeichen nicht.
+D linksgekrümmt :: $f''(x)>0$, die Steigung nimmt zu
+D rechtsgekrümmt :: $f''(x)<0$, die Steigung nimmt ab
+D Wendepunkt :: Punkt, an dem die Krümmung des Graphen wechselt
+D Wendetangente :: Tangente im Wendepunkt
+M Krümmung :: f''(x)>0:\ \text{links},\quad f''(x)<0:\ \text{rechts} :: Gilt jeweils auf einem ganzen Intervall.
+M Wendepunkt :: f''(x_W)=0\ \text{und}\ f'''(x_W) \neq 0 :: Genügt für einen Wendepunkt, ist aber nicht nötig.
+B Einen Wendepunkt berechnen :: Bestimme den Wendepunkt von $f(x)=x^3-3x^2-9x+5$. :: $W(1 \mid -6)$
+B> Zweimal ableiten. :: f'(x)=3x^2-6x-9,\quad f''(x)=6x-6
+B> Zweite Ableitung null setzen. :: 6x-6=0 \Rightarrow x=1
+B> Mit der dritten Ableitung prüfen. :: f'''(x)=6 \neq 0
+B> Höhe mit $f$ berechnen. :: f(1)=1-3-9+5=-6
+S Links oder rechts?
+N Bei $f(x)=x^3$ ist $f''(x)=6x$. Für $x<0$ ist das negativ: **rechtsgekrümmt**. Für $x>0$ ist es positiv: **linksgekrümmt**. Der Wechsel liegt bei $x=0$.
+N Die Krümmung sagt nichts darüber, ob der Graph steigt. $x^3$ steigt überall.
+Q Wie ist $f(x)=-2x^2+7x$ gekrümmt?
++ überall rechtsgekrümmt
+- überall linksgekrümmt
+- zuerst links-, dann rechtsgekrümmt
+! $f''(x)=-4$ ist überall negativ: eine nach unten offene Parabel.
+P Was bedeutet $f''(x)>0$ für die Steigung?
++ Sie nimmt zu
+- Sie ist positiv
+- Sie ist null
+! $f''$ ist die Ableitung von $f'$. Ist sie positiv, wächst $f'$.
+P Wie ist $f(x)=\ln x$ gekrümmt?
++ rechtsgekrümmt
+- linksgekrümmt
+- gar nicht gekrümmt
+! $f'(x)=\frac{1}{x}$ und $f''(x)=-\frac{1}{x^2}<0$.
+S Wendepunkte berechnen
+N Bei $f(x)=x^3-6x^2+2$ ist $f''(x)=6x-12$, null bei $x=2$. Es ist $f'''(x)=6 \neq 0$, also ein **Wendepunkt**. Die Höhe ist $f(2)=8-24+2=-14$.
+N Bei $f(x)=x^5$ ist $f''(0)=0$ und auch $f'''(0)=0$. Trotzdem ist es ein Wendepunkt, denn $f''(x)=20x^3$ wechselt das Vorzeichen.
+Q# Bestimme die Wendestelle von $f(x)=x^3+9x^2-x$. :: -3 ! $f''(x)=6x+18=0$ gibt $x=-3$.
+P# Bestimme die Wendestelle von $f(x)=x\,e^x$. :: -2 ! $f'(x)=(x+1)e^x$, $f''(x)=(x+2)e^x$.
+P Es ist $f''(4)=0$ und $f'''(4)=0$. Was folgt?
++ noch nichts, der Vorzeichenwechsel entscheidet
+- bei $4$ liegt sicher kein Wendepunkt
+- bei $4$ liegt sicher ein Terrassenpunkt
+! $x^5$ und $x^4$ bei $0$ zeigen: Beides ist möglich.
+W An einem Wendepunkt ist der Graph lokal am steilsten oder am flachsten. :: Dort hat $f'$ einen Extremwert, denn $f''$ wechselt das Vorzeichen.
+W Eine quadratische Funktion hat keinen Wendepunkt. :: $f''(x)=2a$ ist konstant und nicht null.
+F Ist $f''(x_0)=0$, liegt bei $x_0$ immer ein Wendepunkt. :: Bei $x^4$ und $x_0=0$ wechselt die Krümmung nicht.
+F Linksgekrümmt bedeutet, dass der Graph fällt. :: Die Krümmung ist unabhängig vom Steigen oder Fallen.
+C Am Wendepunkt wechselt die ___ des Graphen. :: Krümmung | Krümmungsrichtung :: Davor lenkst du zum Beispiel links, danach rechts.
+Z Mit welcher Gleichung suchst du Kandidaten für Wendepunkte?
++ $f''(x)=0$
+- $f'(x)=0$
+- $f'''(x)=0$
+! $f'(x)=0$ liefert Kandidaten für Extrempunkte.
+X Wie viele Wendepunkte hat $f(x)=x^4-6x^2$?
++ zwei
+- einen
+- keinen
+! $f''(x)=12x^2-12=0$ gibt $x=\pm 1$, beide mit Vorzeichenwechsel.
+X Was ist der Wendepunkt von $f(x)=x^3+4$?
++ ein Terrassenpunkt bei $(0 \mid 4)$
+- ein Tiefpunkt bei $(0 \mid 4)$
+- ein Hochpunkt bei $(4 \mid 0)$
+! $f'(0)=0$, $f''(0)=0$ und $f'''(0)=6$.
+X Wo ist $f(x)=x^3-3x^2$ rechtsgekrümmt?
++ für $x<1$
+- für $x>1$
+- zwischen $0$ und $2$
+! $f''(x)=6x-6<0$. Zwischen $0$ und $2$ fällt der Graph.
+X Wo hat $f(x)=\sin x$ Wendepunkte?
++ bei den Nullstellen
+- bei den Hoch- und Tiefpunkten
+- nirgends
+! $f''(x)=-\sin x$ ist null und wechselt das Vorzeichen, wo $\sin x=0$ ist.
+FIG 2.0 intro :: Zuerst lenkst du nach rechts (blau), dann nach links (rot). Gelb ist der Wendepunkt.
+TPL 2:t3 2:t6 2:h1
+
+== Die ganze Kurvendiskussion und der Graph
+FROM 1
+HOOK Alle Teile liegen bereit. Jetzt setzt du sie zu einem Bild zusammen.
+GOAL Du führst eine vollständige Kurvendiskussion durch und zeichnest den Graphen.
+T Arbeite immer in der **gleichen Reihenfolge**: Definitionsbereich, Achsenschnittpunkte, Symmetrie, Grenzwerte mit Asymptoten, Ableitungen, Extrempunkte mit Monotonie, Wendepunkte mit Krümmung, Graph.
+T Zum **Zeichnen** wählst du die Skala so, dass alle berechneten Punkte Platz haben. Trage zuerst Asymptoten gestrichelt und alle Punkte ein. Zeichne in Hoch- und Tiefpunkten eine kleine waagrechte Tangente. Verbinde dann und achte auf die Krümmung.
+T Der Graph ist auch eine **Kontrolle**. Passen zwei Ergebnisse nicht zusammen, steckt ein Rechenfehler darin. Zwischen zwei Hochpunkten muss zum Beispiel ein Tiefpunkt liegen, wenn dort keine Lücke ist.
+K Feste Reihenfolge, nichts auslassen. «Keine Wendepunkte» ist auch ein Ergebnis.
+K Zuerst Asymptoten und Punkte, dann die Kurve.
+K Der Graph muss zu allen Ergebnissen passen.
+E Kurz und vollständig :: $f(x)=x^4+2x^2$: $\mathbb{D}=\mathbb{R}$, gerade, Nullstelle $0$, Tiefpunkt $(0 \mid 0)$, überall linksgekrümmt, keine Wendepunkte
+D Skala :: Einteilung der Achsen
+D Asymptote :: Gerade, der sich der Graph immer mehr nähert
+D charakteristische Punkte :: Achsenschnittpunkte, Extrempunkte und Wendepunkte
+M Der Fahrplan mit Ableitungen :: f(x)=0,\quad f'(x)=0,\quad f''(x)=0 :: Nullstellen, Kandidaten für Extremstellen, Kandidaten für Wendestellen.
+B Polynom vollständig :: Diskutiere $f(x)=x^3-3x$ und zeichne den Graphen. :: Nullstellen $0,\pm\sqrt{3}$; Hochpunkt $(-1 \mid 2)$; Tiefpunkt $(1 \mid -2)$; Wendepunkt $(0 \mid 0)$
+B> Definitionsbereich und Symmetrie. :: \mathbb{D}=\mathbb{R},\quad f(-x)=-x^3+3x=-f(x)
+B> Nullstellen. :: x(x^2-3)=0 \Rightarrow x=0,\ x=\pm\sqrt{3}
+B> Ränder. :: x \to \infty:\ f(x) \to \infty,\quad x \to -\infty:\ f(x) \to -\infty
+B> Extrempunkte. :: f'(x)=3x^2-3=0 \Rightarrow x=\pm 1,\quad f''(-1)=-6,\ f''(1)=6
+B> Wendepunkt. :: f''(x)=6x=0 \Rightarrow x=0,\quad f'''(x)=6 \neq 0
+B> Zeichnen: von unten links durch $(-\sqrt{3} \mid 0)$ hinauf zu $(-1 \mid 2)$, durch $(0 \mid 0)$ hinunter zu $(1 \mid -2)$, dann hinauf. :: f(-1)=2,\quad f(1)=-2
+B Funktion mit e hoch x :: Diskutiere $f(x)=(x-2)\,e^x$. :: Nullstelle $2$; Tiefpunkt $(1 \mid -e)$; Wendepunkt $(0 \mid -2)$; Asymptote $y=0$ links
+B> Definitionsbereich, Achsen. :: \mathbb{D}=\mathbb{R},\quad f(2)=0,\quad f(0)=-2
+B> Ränder. :: x \to -\infty:\ f(x) \to 0,\quad x \to \infty:\ f(x) \to \infty
+B> Ableitungen. :: f'(x)=(x-1)e^x,\quad f''(x)=x\,e^x
+B> Tiefpunkt, denn $f'$ wechselt bei $1$ von $-$ zu $+$. :: f(1)=-e \approx -2{,}72
+B> Wendepunkt, denn $f''$ wechselt bei $0$ das Vorzeichen. :: f(0)=-2
+S Vom Ergebnis zum Graphen
+N Für $f(x)=(x-2)\,e^x$ zeichnest du die Nullstelle $(2 \mid 0)$, den Tiefpunkt $(1 \mid -2{,}72)$ und den Wendepunkt $(0 \mid -2)$ ein. Links ist die $x$-Achse **Asymptote**.
+N Von links kommt der Graph knapp unter der $x$-Achse, fällt bis zum Tiefpunkt und steigt dann steil durch die Nullstelle.
+Q Warum verläuft dieser Graph links unterhalb der $x$-Achse?
++ Für $x<2$ ist $(x-2)\,e^x$ negativ
+- Für $x<2$ ist $e^x$ negativ
+- Weil die Asymptote $y=-2$ ist
+! $e^x$ ist immer positiv, $x-2$ ist links von $2$ negativ.
+P Was trägst du vor der Kurve ins Koordinatensystem ein?
++ Asymptoten und berechnete Punkte
+- die Graphen von $f'$ und $f''$
+- möglichst viele zufällige Punkte
+! Diese Angaben legen die Form fest.
+P Ein Polynom hat Hochpunkte bei $-3$ und $3$ und sonst nur noch eine Extremstelle. Was liegt dazwischen?
++ ein Tiefpunkt
+- ein dritter Hochpunkt
+- ein Terrassenpunkt
+! Nach dem ersten Hochpunkt fällt der Graph. Um wieder hinaufzukommen, muss er unten wenden.
+S Ein Bruch von Anfang bis Ende
+N $f(x)=\frac{4x}{x^2+1}$ ist ungerade, hat die Nullstelle $0$ und die Asymptote $y=0$. Die Quotientenregel gibt $f'(x)=\frac{4(x^2+1)-4x\cdot 2x}{(x^2+1)^2}=\frac{4-4x^2}{(x^2+1)^2}$.
+N Ein Bruch ist null, wenn der **Zähler** null ist: $4-4x^2=0$, also $x=\pm 1$. Mit Testwerten: Tiefpunkt $(-1 \mid -2)$ und Hochpunkt $(1 \mid 2)$.
+N Die zweite Ableitung ist $f''(x)=\frac{8x(x^2-3)}{(x^2+1)^3}$. Wendestellen sind $0$ und $\pm\sqrt{3}$.
+Q Wie verläuft dieser Graph rechts vom Hochpunkt $(1 \mid 2)$?
++ Er fällt und nähert sich der $x$-Achse
+- Er fällt und schneidet die $x$-Achse
+- Er steigt gegen unendlich
+! Einzige Nullstelle ist $0$, und für $x \to \infty$ geht $f(x)$ gegen $0$.
+P# Wie hoch liegt der Wendepunkt bei $x=\sqrt{3}$? :: sqrt(3) ! $f(\sqrt{3})=\frac{4\sqrt{3}}{3+1}=\sqrt{3} \approx 1{,}73$.
+P Du kennst den Hochpunkt $(1 \mid 2)$. Woher weisst du sofort, dass $(-1 \mid -2)$ ein Tiefpunkt ist?
++ Der Graph ist punktsymmetrisch zum Ursprung
+- Der Graph ist symmetrisch zur $y$-Achse
+- Auf jeden Hochpunkt folgt links ein Tiefpunkt
+! Eine halbe Drehung um den Ursprung macht aus dem Hochpunkt einen Tiefpunkt.
+W Die Symmetrie erspart dir Rechenarbeit. :: Kennst du eine Hälfte des Graphen, folgt die andere.
+W Der Graph kann eine waagrechte Asymptote schneiden. :: $\frac{4x}{x^2+1}$ schneidet $y=0$ im Ursprung.
+F Hat $f$ keine Nullstellen, hat $f$ auch keine Extrempunkte. :: $x^2+1$ hat keine Nullstelle, aber einen Tiefpunkt.
+F In einer Kurvendiskussion lässt du weg, was es nicht gibt. :: Auch «keine Wendepunkte» gehört als Ergebnis dazu.
+C Nach dem Nullsetzen von $f'$ kennst du die Kandidaten für die ___. :: Extremstellen | Extrempunkte :: Dort ist die Tangente waagrecht.
+O Bringe die Kurvendiskussion in Ordnung :: Definitionsbereich bestimmen :: Achsenschnittpunkte und Symmetrie :: Grenzwerte und Asymptoten :: Extrempunkte mit $f'$ :: Wendepunkte mit $f''$ :: Graph zeichnen
+Z Dein Graph zeigt zwischen zwei Nullstellen eines Polynoms keinen Extrempunkt. Was heisst das?
++ Es gibt einen Fehler, mindestens einer muss dort liegen
+- Alles ist in Ordnung, denn Extrempunkte sind selten
+- Dort muss stattdessen ein Wendepunkt liegen
+! Der Graph verlässt die $x$-Achse und kehrt zurück. Dazwischen muss er umkehren.
+X Was gilt für $f(x)=x^4-2x^2$?
++ Tiefpunkte bei $\pm 1$, Hochpunkt bei $0$
+- Hochpunkte bei $\pm 1$, Tiefpunkt bei $0$
+- Tiefpunkt bei $0$, sonst keine Extrempunkte
+! $f'(x)=4x(x^2-1)$, $f''(0)=-4$, $f''(\pm 1)=8$.
+X Welche Nullstellen hat $f(x)=x^4-2x^2$?
++ $0$, $\sqrt{2}$ und $-\sqrt{2}$
+- $0$ und $2$
+- $0$, $1$ und $-1$
+! $x^2(x^2-2)=0$. Bei $\pm 1$ liegen die Tiefpunkte.
+X $f(x)=\frac{\ln x}{x}$: Wo liegt der Extrempunkt?
++ bei $x=e$
+- bei $x=1$
+- bei $x=0$
+! $f'(x)=\frac{1-\ln x}{x^2}=0$ gibt $\ln x=1$. Bei $1$ liegt die Nullstelle.
+X Ein Graph hat die senkrechte Asymptote $x=2$ und die waagrechte $y=1$. Welche Funktion passt?
++ $\frac{x+3}{x-2}$
+- $\frac{x+3}{x+2}$
+- $\frac{3}{x-2}$
+! Nenner null bei $2$, und gleicher Grad mit Verhältnis $1$.
+FIG 2.1 0 :: Der Graph von $f(x)=(x-2)\,e^x$ mit Nullstelle $N$, Tiefpunkt $T$ und Wendepunkt $W$. Links nähert er sich der $x$-Achse.
+TPL 2:h3 2:h4

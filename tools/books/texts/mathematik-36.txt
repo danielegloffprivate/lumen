@@ -1,0 +1,258 @@
+# Ableitungen berechnen | ⛓️
+SUM Ableitungen mit der h-Methode aus der Definition berechnen, die Kettenregel anwenden und bei gemischten Termen die passenden Regeln wählen.
+SRC Serlo – h-Methode | https://de.serlo.org/mathe/1725/h-methode
+SRC Serlo – Kettenregel | https://de.serlo.org/mathe/1797/kettenregel
+SRC Serlo – Ableitung berechnen | https://de.serlo.org/mathe/2215/ableitung-berechnen
+LIC CC BY-SA 4.0
+
+== Mit der Definition: die h-Methode
+FROM 1
+HOOK Steht in der Aufgabe «mit der Definition», helfen die Regeln nicht. Dann brauchst du diesen Weg.
+GOAL Du berechnest eine Ableitung mit der h-Methode, an einer Stelle und allgemein.
+T Bisher lief $x$ gegen $x_0$. Nun nennst du den Abstand $h=x-x_0$. Die zweite Stelle ist dann $x_0+h$. Geht $x$ gegen $x_0$, geht $h$ gegen $0$.
+T So wird aus der Definition $f'(x_0)=\lim_{h \to 0}\frac{f(x_0+h)-f(x_0)}{h}$. Das ist **dieselbe Ableitung**, nur anders geschrieben. Man nennt diesen Weg die **h-Methode**.
+T Der Ablauf ist immer gleich: einsetzen, Zähler vereinfachen, $h$ ausklammern, kürzen, dann $h$ gegen $0$ gehen lassen. Im Zähler müssen am Schluss alle Glieder ohne $h$ wegfallen.
+K Die zweite Stelle heisst $x_0+h$, der Abstand $h$.
+K Erst $h$ kürzen, dann $h \to 0$.
+K Bleibt im Zähler ein Glied ohne $h$ stehen, hast du dich verrechnet.
+E An einer Stelle :: $f(x)=x^2$ bei $4$: $\frac{(4+h)^2-16}{h}=\frac{8h+h^2}{h}=8+h \to 8$
+D h-Methode :: Ableitung mit dem Grenzwert $h \to 0$ berechnen
+D $h$ :: Abstand zwischen den beiden Stellen, $h=x-x_0$
+D ausklammern :: einen gemeinsamen Faktor vor eine Klammer schreiben
+M h-Methode :: f'(x_0)=\lim_{h \to 0}\frac{f(x_0+h)-f(x_0)}{h} :: Dieselbe Definition mit $h=x-x_0$.
+M Dritte Potenz :: (x+h)^3=x^3+3x^2h+3xh^2+h^3 :: Brauchst du bei $x^3$.
+B Eine Parabel :: Bestimme $f'(x)$ für $f(x)=x^2-3x$ mit der h-Methode. :: $f'(x)=2x-3$
+B> $f(x+h)$ und $f(x)$ einsetzen, $f(x)$ in Klammern. :: \frac{(x+h)^2-3(x+h)-(x^2-3x)}{h}
+B> Ausmultiplizieren. $x^2$ und $3x$ fallen weg. :: \frac{2xh+h^2-3h}{h}
+B> $h$ ausklammern und kürzen. :: \frac{h(2x+h-3)}{h}=2x+h-3
+B> $h$ gegen $0$. :: f'(x)=2x-3
+B Ein Kehrwert :: Bestimme $f'(x)$ für $f(x)=\frac{1}{x}$ mit der h-Methode. :: $f'(x)=-\frac{1}{x^2}$
+B> Einsetzen. :: \frac{1}{h}\left(\frac{1}{x+h}-\frac{1}{x}\right)
+B> Auf einen gemeinsamen Nenner bringen. :: \frac{1}{h}\cdot\frac{x-(x+h)}{x(x+h)}=\frac{1}{h}\cdot\frac{-h}{x(x+h)}
+B> $h$ kürzen. :: \frac{-1}{x(x+h)}
+B> $h$ gegen $0$. :: f'(x)=-\frac{1}{x^2}
+S An einer bestimmten Stelle
+N Für $f(x)=x^2$ bei $x_0=5$ ist $f(5+h)=(5+h)^2=25+10h+h^2$. Davon ziehst du $f(5)=25$ ab. Es bleibt $10h+h^2$.
+N Geteilt durch $h$ gibt das $10+h$. Für $h \to 0$ ist $f'(5)=10$. Vergiss das **gemischte Glied** $10h$ nicht.
+Q Was ist $(3+h)^2-9$?
++ $6h+h^2$
+- $h^2$
+- $3h+h^2$
+! $(3+h)^2=9+6h+h^2$. Das mittlere Glied ist $2\cdot 3\cdot h$.
+P# Bei der Stelle $7$ bleibt nach dem Kürzen $14+h$ stehen. Wie gross ist die Ableitung dort? :: 14 ! Für $h \to 0$ bleibt $14$.
+P# Bestimme mit der h-Methode $f'(2)$ für $f(x)=3x^2$. :: 12 ! $\frac{3(4+4h+h^2)-12}{h}=12+3h \to 12$.
+S Mit einem beliebigen $x$
+N Rechnest du mit $x$ statt mit einer Zahl, erhältst du die **ganze Ableitungsfunktion** auf einmal.
+N Für $f(x)=x^3$ ist $(x+h)^3-x^3=3x^2h+3xh^2+h^3$. Geteilt durch $h$: $3x^2+3xh+h^2$. Für $h \to 0$ bleibt $3x^2$.
+Q Für $f(x)=x^2+5x$: Was steht nach dem Kürzen da?
++ $2x+h+5$
+- $2x+5h$
+- $x^2+h+5$
+! $\frac{2xh+h^2+5h}{h}$, jedes Glied durch $h$ geteilt.
+P# Bestimme $f'(x)$ für $f(x)=4x^2-x$ mit der h-Methode. :: 8*x-1 ! $\frac{8xh+4h^2-h}{h}=8x+4h-1 \to 8x-1$.
+P Warum darf man $h$ kürzen, obwohl $h$ gegen $0$ geht?
++ Beim Grenzwert kommt $h$ der $0$ nahe, ist aber nie $0$
+- $h$ ist hier eine sehr kleine, aber feste Zahl
+- Weil $\frac{0}{0}=1$ ist
+! Erst wenn $h$ gekürzt ist, kannst du den Grenzwert einfach ablesen.
+W $h$ darf auch negativ sein. :: Dann liegt die zweite Stelle links von $x_0$.
+W Bei $f(x)=5x+1$ ist der Differenzenquotient für jedes $h \neq 0$ gleich $5$. :: $\frac{5(x+h)+1-(5x+1)}{h}=\frac{5h}{h}=5$.
+F $(x+h)^2=x^2+h^2$ :: Es fehlt $2xh$. Genau dieses Glied gibt die Ableitung.
+F Für $f(x)=x^2+1$ ist $f(x+h)=x^2+1+h$. :: Man ersetzt jedes $x$ durch $x+h$: $(x+h)^2+1$.
+C Nach dem Kürzen lässt du $h$ gegen ___ gehen. :: 0 | null :: Der Abstand der beiden Stellen verschwindet.
+O Bringe die h-Methode in Ordnung :: $f(x+h)$ und $f(x)$ einsetzen :: Zähler ausmultiplizieren und zusammenfassen :: $h$ ausklammern :: $h$ kürzen :: $h$ gegen $0$ gehen lassen
+Z Was gibt $h$ am Graphen an?
++ den waagrechten Abstand der zwei Punkte
+- den Höhenunterschied der zwei Punkte
+- die Steigung der Sekante
+! Der Höhenunterschied ist $f(x_0+h)-f(x_0)$.
+X Welcher Ausdruck ist $f'(2)$ für $f(x)=x^3$?
++ $\lim_{h \to 0}\frac{(2+h)^3-8}{h}$
+- $\lim_{h \to 0}\frac{(2+h)^3-8}{2+h}$
+- $\lim_{h \to 2}\frac{(2+h)^3-8}{h}$
+! $f(2)=8$, und geteilt wird durch den Abstand $h$.
+X Was wird aus $\frac{6h+2h^2}{h}$ für $h \to 0$?
++ $6$
+- $8$
+- $0$
+! Gekürzt: $6+2h$.
+X Für $f(x)=2x^2$: Was ist $f(x+h)-f(x)$?
++ $4xh+2h^2$
+- $2h^2$
+- $4xh+h^2$
+! $2(x^2+2xh+h^2)-2x^2$.
+X Im Zähler steht nach dem Vereinfachen $4h+h^2+3$. Was folgt daraus?
++ Beim Vereinfachen ist ein Fehler passiert
+- Die Ableitung ist $4$
+- Die Ableitung ist $7$
+! Alle Glieder ohne $h$ müssen wegfallen, sonst lässt sich $h$ nicht kürzen.
+FIG 1.0 intro
+FIG 1.1 1
+TPL 1:t2 1:t3 1:t4 1:t5 1:h1 1:h2
+
+== Die Kettenregel
+FROM 2 3
+HOOK Steckt eine Funktion in einer anderen, leitest du von aussen nach innen ab.
+GOAL Du zerlegst eine verkettete Funktion in aussen und innen und leitest sie mit der Kettenregel ab.
+T Bei $f(x)=(2x-1)^3$ rechnest du zuerst $2x-1$ und nimmst dann das Ergebnis hoch $3$. Zwei Funktionen hintereinander heissen **verkettet**: $f(x)=u(v(x))$. Hier ist $v(x)=2x-1$ die **innere** und $u(v)=v^3$ die **äussere** Funktion.
+T Die Kettenregel heisst $f'(x)=u'(v(x))\cdot v'(x)$. In Worten: **äussere Ableitung mal innere Ableitung**. Beim Ableiten der äusseren Funktion bleibt das Innere unverändert stehen.
+T Das Multiplizieren mit $v'(x)$ heisst **Nachdifferenzieren**. Es geht am häufigsten vergessen.
+K Äussere Ableitung mal innere Ableitung.
+K Das Innere bleibt in der äusseren Ableitung unverändert stehen.
+K Die Reihenfolge zählt: $(x+1)^2$ ist nicht $x^2+1$.
+E Klammer :: $\left((2x-1)^3\right)'=3(2x-1)^2\cdot 2=6(2x-1)^2$
+E Sinus :: $(\sin(x^2))'=\cos(x^2)\cdot 2x$
+D Verkettung :: zwei Funktionen hintereinander, $f(x)=u(v(x))$
+D innere Funktion :: die Funktion $v$, die zuerst ausgerechnet wird
+D äussere Funktion :: die Funktion $u$, in die das Ergebnis eingesetzt wird
+D nachdifferenzieren :: mit der inneren Ableitung multiplizieren
+M Kettenregel :: \left(u(v(x))\right)'=u'(v(x))\cdot v'(x) :: Äussere Ableitung mal innere Ableitung.
+M Lineare Innenfunktion :: \left(u(ax+b)\right)'=a\cdot u'(ax+b) :: Die innere Ableitung ist die Zahl $a$.
+B Kettenregel Schritt für Schritt :: Leite $f(x)=e^{x^2-4x}$ ab. :: $f'(x)=(2x-4)\,e^{x^2-4x}$
+B> Innen und aussen benennen. :: v(x)=x^2-4x,\quad u(v)=e^v
+B> Beide ableiten. :: v'(x)=2x-4,\quad u'(v)=e^v
+B> In $u'$ wieder das Innere einsetzen. :: u'(v(x))=e^{x^2-4x}
+B> Mit der inneren Ableitung multiplizieren. :: f'(x)=e^{x^2-4x}\cdot(2x-4)
+S Innen und aussen finden
+N Frage dich: Was würde der Taschenrechner **zuletzt** rechnen? Das ist die äussere Funktion. Bei $\ln(x^2+1)$ ist es der Logarithmus. Innen steht $x^2+1$.
+N Vertauschen ändert alles: Zuerst $+1$, dann quadrieren gibt $(x+1)^2$. Zuerst quadrieren, dann $+1$ gibt $x^2+1$.
+Q Was ist bei $f(x)=\sqrt{3x+1}$ die innere Funktion?
++ $3x+1$
+- $\sqrt{x}$
+- $3x$
+! Zuerst rechnest du $3x+1$, zuletzt ziehst du die Wurzel.
+P Welche Funktion ist verkettet?
++ $\cos(x^2)$
+- $x^2\cdot\cos x$
+- $x^2+\cos x$
+! Hier steckt $x^2$ im Kosinus. Die anderen sind ein Produkt und eine Summe.
+P Aussen steht $u(v)=v^2$, innen $v(x)=\sin x$. Wie heisst $u(v(x))$?
++ $(\sin x)^2$
+- $\sin(x^2)$
+- $x^2\cdot\sin x$
+! Der Sinus wird zuerst gerechnet und dann quadriert.
+S Ableiten und nachdifferenzieren
+N Bei $f(x)=(5x+2)^4$ ist die äussere Ableitung $4(5x+2)^3$. Die **innere Ableitung** ist $5$. Zusammen: $f'(x)=20(5x+2)^3$.
+N Bei $f(x)=\ln(x^2+1)$ ist die äussere Ableitung $\frac{1}{x^2+1}$, die innere $2x$. Also $f'(x)=\frac{2x}{x^2+1}$.
+Q Was ist die Ableitung von $f(x)=\sin(3x)$?
++ $3\cos(3x)$
+- $\cos(3x)$
+- $3\cos x$
+! Aussen: $\cos(3x)$, das Innere bleibt stehen. Innen: $3$.
+P# Leite $f(x)=e^{-2x}$ ab. :: -2*exp(-2*x) ! Die innere Ableitung ist $-2$.
+P# Berechne $f'(0)$ für $f(x)=(4x+1)^5$. :: 20 ! $f'(x)=5(4x+1)^4\cdot 4$, bei $0$ also $20$.
+P Jemand leitet $\cos(x^3)$ ab und schreibt $-\sin(3x^2)$. Was ist richtig?
++ $-3x^2\sin(x^3)$
+- $-\sin(x^3)$
+- $3x^2\sin(x^3)$
+! Innen bleibt $x^3$ stehen, und $3x^2$ kommt als Faktor dazu.
+W $(e^x)'=e^x$ passt zur Kettenregel. :: Innen steht $x$ mit der Ableitung $1$.
+W Bei $f(x)=(x+7)^3$ ist die innere Ableitung $1$. :: $(x+7)'=1$.
+F $\left((3x+1)^2\right)'=2(3x+1)$ :: Die innere Ableitung $3$ fehlt: $6(3x+1)$.
+F $(\ln(5x))'=\frac{1}{5x}$ :: Es kommt $\cdot 5$ dazu. Gekürzt ist das $\frac{1}{x}$.
+C Die Kettenregel heisst: äussere Ableitung ___ innere Ableitung. :: mal :: Es ist keine Summe.
+O Bringe die Kettenregel in Ordnung :: innere und äussere Funktion bestimmen :: äussere Funktion ableiten und das Innere stehen lassen :: innere Funktion ableiten :: beide Ergebnisse multiplizieren
+Z Was geht bei der Kettenregel oft vergessen?
++ mit der inneren Ableitung zu multiplizieren
+- die äussere Funktion ganz wegzulassen
+- den Nenner zu quadrieren
+! Das Nachdifferenzieren ist der letzte Schritt.
+X Was ist $f'(x)$ für $f(x)=(x^2+3)^4$?
++ $8x(x^2+3)^3$
+- $4(x^2+3)^3$
+- $4(2x)^3$
+! $4(x^2+3)^3\cdot 2x$.
+X Was ist $f'(x)$ für $f(x)=\sqrt{6x+1}$?
++ $\frac{3}{\sqrt{6x+1}}$
+- $\frac{1}{2\sqrt{6x+1}}$
+- $\frac{6}{\sqrt{6x+1}}$
+! $\frac{1}{2\sqrt{6x+1}}\cdot 6$.
+X Was ist $f'(x)$ für $f(x)=\sin^2 x$?
++ $2\sin x\cos x$
+- $2\cos x$
+- $\cos^2 x$
+! Aussen: $2\sin x$. Innen: $\cos x$.
+X Wie gross ist $f'(1)$ für $f(x)=\ln(x^3+1)$?
++ $\frac{3}{2}$
+- $\frac{1}{2}$
+- $3$
+! $f'(x)=\frac{3x^2}{x^3+1}$.
+FIG 2.1 0
+TPL 2:t7 2:t8 2:t9 2:t10 2:t11
+
+== Die passenden Regeln wählen
+FROM 3 2
+HOOK In der Prüfung steht nicht dabei, welche Regel du brauchst. Schau, was zuletzt gerechnet wird.
+GOAL Du erkennst den Aufbau eines Terms und verbindest mehrere Ableitungsregeln.
+T Frage zuerst: Welche Rechnung kommt **zuletzt**? Eine Summe: Summenregel. Ein Produkt: Produktregel. Ein Bruch: Quotientenregel. Eine Verkettung: Kettenregel. Danach behandelst du jeden Teil für sich.
+T Oft lohnt es sich, den Term vorher **umzuformen**. Ausmultiplizieren, Brüche aufteilen oder als Potenz schreiben spart eine Regel.
+T Auch $a^x$ und $\log_a x$ führst du auf Bekanntes zurück. Es ist $a^x=e^{x\ln a}$. Mit der Kettenregel ist $(a^x)'=\ln a\cdot a^x$. Und $\log_a x=\frac{\ln x}{\ln a}$ gibt $(\log_a x)'=\frac{1}{x\ln a}$.
+K Die letzte Rechnung bestimmt die erste Regel.
+K Zuerst vereinfachen, dann ableiten.
+K $(a^x)'=\ln a\cdot a^x$
+E Umformen :: $\frac{x^3+2x}{x}=x^2+2$ für $x \neq 0$, die Ableitung ist $2x$.
+D Ableitungsregeln :: Faktor-, Summen-, Produkt-, Quotienten- und Kettenregel
+D äusserste Rechnung :: die Rechnung, die beim Einsetzen zuletzt kommt
+D zweite Ableitung :: Ableitung der Ableitung, geschrieben $f''$
+M Exponentialfunktion mit Basis a :: (a^x)'=\ln a\cdot a^x :: Für $a>0$.
+M Logarithmus mit Basis a :: (\log_a x)'=\frac{1}{x\ln a} :: Für $a>0$ und $a \neq 1$.
+B Produkt und Kette :: Leite $f(x)=x^2\cdot e^{-3x}$ ab. :: $f'(x)=(2x-3x^2)\,e^{-3x}$
+B> Zuletzt wird multipliziert: Produktregel. :: u=x^2,\quad v=e^{-3x}
+B> Für $v'$ brauchst du die Kettenregel. :: u'=2x,\quad v'=-3e^{-3x}
+B> Einsetzen. :: f'(x)=2x\,e^{-3x}+x^2\cdot(-3)e^{-3x}
+B> Ausklammern. :: f'(x)=(2x-3x^2)\,e^{-3x}
+S Die letzte Rechnung zuerst
+N $x\cdot\sin(2x)$ ist ein Produkt. Beim zweiten Faktor hilft die Kettenregel: $1\cdot\sin(2x)+x\cdot 2\cos(2x)$.
+N $(x\cdot\sin x)^2$ ist dagegen ein **Quadrat**. Hier beginnst du mit der Kettenregel und brauchst innen die Produktregel.
+Q Mit welcher Regel beginnst du bei $f(x)=e^{x\cdot\sin x}$?
++ Kettenregel
+- Produktregel
+- Quotientenregel
+! Zuletzt wird $e$ hoch etwas gerechnet. Das Produkt steckt innen.
+P# Berechne $f'(0)$ für $f(x)=x\cdot e^{5x}$. :: 1 ! $f'(x)=e^{5x}+5x\,e^{5x}$, bei $0$ also $1$.
+P Was ist die Ableitung von $f(x)=x\cdot\ln(2x)$?
++ $\ln(2x)+1$
+- $\ln(2x)+\frac{1}{2}$
+- $\frac{1}{2x}$
+! $1\cdot\ln(2x)+x\cdot\frac{2}{2x}$.
+S Zuerst vereinfachen, dann ableiten
+N $f(x)=\frac{x^2+5}{x}$ teilst du auf: $x+\frac{5}{x}$. Dann ist $f'(x)=1-\frac{5}{x^2}$, **ohne Quotientenregel**.
+N Auch $2^x$ formst du um: $2^x=e^{x\ln 2}$. Die innere Ableitung ist die Zahl $\ln 2$. Also $(2^x)'=\ln 2\cdot 2^x$.
+Q Was ist die Ableitung von $f(x)=3^x$?
++ $\ln 3\cdot 3^x$
+- $x\cdot 3^{x-1}$
+- $3^x$
+! $3^x=e^{x\ln 3}$, mit der inneren Ableitung $\ln 3$.
+P# Berechne $f'(2)$ für $f(x)=\frac{x^3+8}{x}$. :: 2 ! $f(x)=x^2+\frac{8}{x}$, $f'(x)=2x-\frac{8}{x^2}$, also $4-2$.
+P# Berechne $f''(x)$ für $f(x)=x^4-6x^2$. :: 12*x^2-12 ! $f'(x)=4x^3-12x$, nochmals abgeleitet $12x^2-12$.
+W Manchmal führen zwei verschiedene Regeln zum selben Ergebnis. :: $x^2\cdot x^3$ geht mit der Produktregel oder als $x^5$.
+W $(10^x)'$ ist an der Stelle $0$ gleich $\ln 10$. :: $\ln 10\cdot 10^0=\ln 10$.
+F $f(x)=x\cdot e^x$ leitet man mit der Kettenregel ab. :: Zuletzt wird multipliziert. Es braucht die Produktregel.
+F $(\log_2 x)'=\frac{1}{x}$ :: Nur beim natürlichen Logarithmus. Hier ist es $\frac{1}{x\ln 2}$.
+C Bei $(x^2+1)\cdot\sin x$ beginnst du mit der ___. :: Produktregel :: Zuletzt wird multipliziert.
+Z Welche Umformung erspart dir bei $\frac{x^2-3x}{x^2}$ die Quotientenregel?
++ aufteilen in $1-\frac{3}{x}$
+- kürzen zu $-3x$
+- aufteilen in $x^2-\frac{3}{x}$
+! Jeder Summand im Zähler wird durch $x^2$ geteilt.
+X Was ist $f'(x)$ für $f(x)=x\cdot\cos(4x)$?
++ $\cos(4x)-4x\sin(4x)$
+- $\cos(4x)-x\sin(4x)$
+- $-4\sin(4x)$
+! Produktregel, und beim Kosinus die innere Ableitung $4$.
+X Was ist $f'(x)$ für $f(x)=(2x+1)\,e^{-x}$?
++ $(1-2x)\,e^{-x}$
+- $(2x+3)\,e^{-x}$
+- $-2\,e^{-x}$
+! $2e^{-x}-(2x+1)e^{-x}=(1-2x)e^{-x}$.
+X Wie gross ist $f'(0)$ für $f(x)=\frac{e^{2x}}{x+1}$?
++ $1$
+- $2$
+- $3$
+! $\frac{2e^{2x}(x+1)-e^{2x}}{(x+1)^2}$, bei $0$ also $2-1$.
+X Was ist $f'(x)$ für $f(x)=\sqrt{x}\cdot\sqrt{x}$ mit $x>0$?
++ $1$
+- $\frac{1}{4x}$
+- $\frac{1}{\sqrt{x}}$
+! Zuerst vereinfachen: $\sqrt{x}\cdot\sqrt{x}=x$.
+TPL 2:t6 2:t12 2:h1 2:h3 2:h4

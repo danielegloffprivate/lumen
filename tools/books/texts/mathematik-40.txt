@@ -1,0 +1,248 @@
+# Extremwertaufgaben | 🎯
+SUM Hoch- und Tiefpunkte mit der Ableitung finden, Zielfunktion und Nebenbedingung aufstellen und Optimierungsprobleme vollständig lösen.
+SRC Serlo – Extremwertaufgabe | https://de.serlo.org/mathe/1817/extremwertaufgabe
+SRC Serlo – Extrema berechnen | https://de.serlo.org/mathe/1845/extrema-berechnen
+LIC CC BY-SA 4.0
+
+== Hoch- und Tiefpunkte mit der Ableitung finden
+FROM 2
+HOOK Ganz oben und ganz unten ist ein Graph für einen Moment flach. Genau danach suchst du.
+GOAL Du findest Hoch- und Tiefpunkte mit $f'(x)=0$ und prüfst sie mit der zweiten Ableitung.
+T In einem **Hochpunkt** geht es weder hinauf noch hinunter. Ist $f$ dort ableitbar, ist die Tangente waagrecht. Im **Tiefpunkt** ist es gleich. Du suchst also die Stellen mit $f'(x)=0$.
+T Diese Stellen sind erst **Kandidaten**. Ob es ein Hoch- oder ein Tiefpunkt ist, sagt oft die zweite Ableitung $f''$, also die Ableitung von $f'$. Ist $f''(x_E)<0$, liegt ein Hochpunkt vor. Ist $f''(x_E)>0$, liegt ein Tiefpunkt vor.
+T Ist $f''(x_E)=0$, weisst du noch nichts. Dann schaust du, ob $f'$ bei $x_E$ das Vorzeichen wechselt. Bei $x^3$ bleibt $f'$ auf beiden Seiten von $0$ positiv: Es gibt keinen Extrempunkt.
+K Kandidaten: Stellen mit $f'(x)=0$.
+K $f''<0$: Hochpunkt. $f''>0$: Tiefpunkt.
+K Die Höhe erhältst du, wenn du in $f$ einsetzt, nicht in $f'$.
+E Tiefpunkt :: $f(x)=x^2-1$: $f'(x)=2x=0$ bei $x=0$, $f''(0)=2>0$, also Tiefpunkt $(0 \mid -1)$
+D Hochpunkt :: Punkt, der höher liegt als alle Punkte des Graphen in seiner Nähe
+D Tiefpunkt :: Punkt, der tiefer liegt als alle Punkte des Graphen in seiner Nähe
+D Extremstelle :: $x$-Wert eines Hoch- oder Tiefpunkts
+D absolutes Maximum :: grösster Funktionswert im ganzen Definitionsbereich
+M Notwendige Bedingung :: f'(x_E)=0 :: Gilt an jeder Extremstelle im Innern, an der $f$ ableitbar ist.
+M Art des Extrempunkts :: f''(x_E)<0:\ \text{Hochpunkt},\quad f''(x_E)>0:\ \text{Tiefpunkt} :: Zusammen mit $f'(x_E)=0$.
+B Beide Extrempunkte finden :: Bestimme Hoch- und Tiefpunkt von $f(x)=x^3-12x$. :: Hochpunkt $(-2 \mid 16)$, Tiefpunkt $(2 \mid -16)$
+B> Ableiten und null setzen. :: f'(x)=3x^2-12=0
+B> Lösen. :: x^2=4,\ x=-2\ \text{oder}\ x=2
+B> Zweite Ableitung an beiden Stellen. :: f''(x)=6x,\ f''(-2)=-12<0,\ f''(2)=12>0
+B> Höhen mit $f$ berechnen. :: f(-2)=-8+24=16,\ f(2)=8-24=-16
+S Flache Stellen suchen
+N Bei $f(x)=x^2-6x+10$ ist $f'(x)=2x-6$. **Null** wird das bei $x=3$. Die Höhe ist $f(3)=9-18+10=1$.
+N Die zweite Ableitung $f''(x)=2$ ist positiv. Also ist $(3 \mid 1)$ ein Tiefpunkt.
+Q# An welcher Stelle hat $f(x)=-x^2+8x$ eine waagrechte Tangente? :: 4 ! $-2x+8=0$ gibt $x=4$.
+P# Wie hoch liegt dieser Punkt, also wie gross ist $f(4)$ für $f(x)=-x^2+8x$? :: 16 ! $-16+32=16$.
+P Worin setzt du $x_E$ ein, um die Höhe des Extrempunkts zu erhalten?
++ in $f$
+- in $f'$
+- in $f''$
+! $f'(x_E)$ ist $0$, und $f''(x_E)$ sagt nur die Art.
+S Hoch oder tief?
+N Um einen Hochpunkt wird die Steigung immer **kleiner**: zuerst positiv, dann null, dann negativ. Darum ist $f''$ dort negativ (oder höchstens null). Beim Tiefpunkt ist es umgekehrt.
+N Liegt der Definitionsbereich fest, zum Beispiel $[0;5]$, kann der grösste Wert auch am **Rand** liegen. Dort muss $f'$ nicht null sein. Vergleiche darum auch die Randwerte.
+Q Es ist $f'(3)=0$ und $f''(3)=-4$. Was liegt bei $x=3$?
++ ein Hochpunkt
+- ein Tiefpunkt
+- kein Extrempunkt
+! Negative zweite Ableitung: Die Steigung nimmt ab, wie auf einem Gipfel.
+P# $f(x)=x^2-2x$ auf dem Intervall $[0;4]$. Wie gross ist der grösste Funktionswert? :: 8 ! Bei $x=1$ liegt ein Tiefpunkt. Die Randwerte sind $f(0)=0$ und $f(4)=8$.
+P Was gilt für $f(x)=x^3$ bei $x=0$?
++ waagrechte Tangente, aber kein Extrempunkt
+- Tiefpunkt, weil $f'(0)=0$ ist
+- Hochpunkt, weil $f''(0)=0$ ist
+! $f'(x)=3x^2$ ist links und rechts von $0$ positiv. Der Graph steigt weiter.
+W Ein Tiefpunkt kann oberhalb der $x$-Achse liegen. :: Er muss nur tiefer liegen als die Punkte in seiner Nähe.
+W Bei $f(x)=x^4$ ist $f''(0)=0$, und trotzdem liegt dort ein Tiefpunkt. :: $f'(x)=4x^3$ wechselt von minus zu plus.
+F Ist $f'(x_0)=0$, liegt dort sicher ein Hoch- oder Tiefpunkt. :: Bei $x^3$ und $x_0=0$ stimmt das nicht.
+F Ist $f''(x_E)>0$, ist es ein Hochpunkt. :: Positiv bedeutet Tiefpunkt.
+C Ist $f'(x_E)=0$ und $f''(x_E)>0$, liegt ein ___ vor. :: Tiefpunkt :: Die Steigung nimmt zu, wie in einer Mulde.
+O Bringe die Schritte in Ordnung: Extrempunkte bestimmen :: $f'$ berechnen :: $f'(x)=0$ lösen :: mit $f''$ die Art prüfen :: die Höhe mit $f$ berechnen
+Z Warum sucht man die Stellen mit $f'(x)=0$?
++ Dort ist die Tangente waagrecht
+- Dort schneidet der Graph die $x$-Achse
+- Dort ist der Graph am steilsten
+! $f(x)=0$ wären die Nullstellen.
+X An welchen Stellen ist $f'(x)=0$ bei $f(x)=2x^3-24x$?
++ $x=2$ und $x=-2$
+- $x=0$ und $x=12$
+- nur $x=2$
+! $6x^2-24=0$ gibt $x^2=4$.
+X Welcher Punkt ist der Hochpunkt von $f(x)=-x^2+4x+1$?
++ $(2 \mid 5)$
+- $(2 \mid 0)$
+- $(5 \mid 2)$
+! $-2x+4=0$ gibt $x=2$, und $f(2)=-4+8+1=5$.
+X $f$ ist nur auf $[0;3]$ definiert. Wo kann das absolute Maximum liegen?
++ bei einem Hochpunkt oder am Rand
+- nur dort, wo $f'(x)=0$ ist
+- nur am Rand
+! Am Rand kann ein Wert am grössten sein, ohne dass die Tangente waagrecht ist.
+X Was ist bei $x=0$, wenn $f(x)=x^4-2x^2$?
++ ein Hochpunkt
+- ein Tiefpunkt
+- kein Extrempunkt
+! $f'(x)=4x^3-4x$, $f''(x)=12x^2-4$, also $f''(0)=-4<0$.
+FIG 1.4 0
+FIG 1.5 1
+TPL 1:t2
+
+== Zielfunktion und Nebenbedingung aufstellen
+FROM 1
+HOOK Die Rechnung ist selten das Schwierige. Der Text muss zuerst eine Funktion mit nur einer Variablen werden.
+GOAL Du machst aus einem Text eine Funktion mit einer Variablen und gibst ihren Definitionsbereich an.
+T In einer **Extremwertaufgabe** soll etwas möglichst gross oder möglichst klein werden. Die Formel dafür heisst **Zielfunktion**. Sie hat am Anfang meist zwei Variablen, zum Beispiel $A=x\cdot y$.
+T Der Text gibt noch eine feste Bedingung, etwa die Länge eines Zauns. Das ist die **Nebenbedingung**. Du löst sie nach einer Variablen auf und setzt in die Zielfunktion ein. So bleibt **eine Variable** übrig.
+T Dann fragst du: Welche Werte sind möglich? Längen sind zum Beispiel nicht negativ. Das gibt den **Definitionsbereich**.
+K Zielfunktion: Was soll extrem werden?
+K Nebenbedingung: Was ist fest vorgegeben?
+K Einsetzen, bis nur eine Variable bleibt. Dann den Definitionsbereich angeben.
+E Zaun :: Rechteck mit $40$ m Umfang: $y=20-x$, also $A(x)=x(20-x)$ mit $0<x<20$
+D Zielfunktion :: Formel für die Grösse, die am grössten oder kleinsten werden soll; am Anfang, mit zwei Variablen, heisst sie auch Hauptbedingung
+D Nebenbedingung :: Gleichung, die im Text fest vorgegeben ist
+D Extremalfunktion :: Zielfunktion mit nur noch einer Variablen
+D Definitionsbereich :: alle Werte, die für die Variable möglich und sinnvoll sind
+M Umfang des Rechtecks :: U=2(x+y) :: Häufige Nebenbedingung.
+M Zylinder :: V=\pi r^2h,\quad O=2\pi r^2+2\pi rh :: Volumen und Oberfläche einer geschlossenen Dose.
+B Eine Dose mit wenig Blech :: Eine geschlossene Dose soll $500\ \mathrm{cm^3}$ fassen. Gib die Oberfläche als Funktion des Radius an. :: $O(r)=2\pi r^2+\frac{1000}{r}$ mit $r>0$
+B> Zielfunktion: Die Oberfläche soll klein sein. :: O=2\pi r^2+2\pi rh
+B> Nebenbedingung: Das Volumen ist fest. :: \pi r^2h=500
+B> Nach $h$ auflösen. :: h=\frac{500}{\pi r^2}
+B> Einsetzen und kürzen. :: O(r)=2\pi r^2+2\pi r\cdot\frac{500}{\pi r^2}=2\pi r^2+\frac{1000}{r}
+S Ziel und Bedingung trennen
+N «Mit $50$ m Zaun soll ein Rechteck mit möglichst grosser Fläche entstehen.» Das Wort «möglichst» zeigt auf das **Ziel**: die Fläche $A=x\cdot y$.
+N Die feste Zahl $50$ gehört zur **Nebenbedingung**: $2(x+y)=50$, also $y=25-x$.
+Q Ein Rechteck mit $36\ \mathrm{cm^2}$ Fläche soll einen möglichst kleinen Umfang haben. Was ist die Nebenbedingung?
++ $x\cdot y=36$
+- $2(x+y)=36$
+- $U=2(x+y)$
+! Die feste Zahl ist die Fläche. Der Umfang ist das Ziel.
+P# Zwei Zahlen $x$ und $y$ haben die Summe $14$. Schreibe ihr Produkt nur mit $x$. :: x*(14-x) ! $y=14-x$, also $x(14-x)$.
+P Löse $2x+2y=30$ nach $y$ auf.
++ $y=15-x$
+- $y=30-x$
+- $y=15-2x$
+! Zuerst alles durch $2$ teilen: $x+y=15$.
+S Eine Variable und ihre Grenzen
+N Ein Rechteck liegt an einer langen Mauer. Nur drei Seiten brauchen Zaun, zusammen $60$ m. Mit $x$ für die zwei Seiten senkrecht zur Mauer ist die dritte Seite $60-2x$ und $A(x)=x(60-2x)$.
+N Beide Seiten müssen **positiv** sein: $x>0$ und $60-2x>0$. Also ist $0<x<30$.
+Q Aus einem Quadrat mit $12$ cm Seite schneidest du an jeder Ecke ein Quadrat der Seite $x$ weg und faltest eine offene Schachtel. Wie gross ist ihr Volumen?
++ $V(x)=x(12-2x)^2$
+- $V(x)=x(12-x)^2$
+- $V(x)=x^2(12-2x)$
+! Die Höhe ist $x$. Vom Boden geht an beiden Enden $x$ weg.
+P Welche Werte von $x$ sind bei dieser Schachtel möglich?
++ $0<x<6$
+- $0<x<12$
+- $x>0$
+! $12-2x$ muss positiv sein.
+P# Ein Rechteck hat die Fläche $36$, eine Seite ist $x$. Schreibe den Umfang nur mit $x$. :: 2*x+72/x ! $y=\frac{36}{x}$, also $U=2x+\frac{72}{x}$.
+W Die Zielfunktion erkennst du an Wörtern wie «möglichst gross» oder «minimal». :: Sie beschreibt die Grösse, die extrem werden soll.
+W Man darf die Nebenbedingung nach $x$ oder nach $y$ auflösen. :: Beides führt zur gleichen Lösung. Nimm den einfacheren Weg.
+F Die Zielfunktion leitet man ab, solange noch zwei Variablen darin stehen. :: Zuerst die Nebenbedingung einsetzen, bis eine Variable bleibt.
+F Der Definitionsbereich ist bei diesen Aufgaben immer $x>0$. :: Oft gibt es auch eine obere Grenze, weil die andere Seite positiv bleiben muss.
+C Die Gleichung mit der festen Vorgabe aus dem Text heisst ___. :: Nebenbedingung :: Sie verbindet die beiden Variablen.
+Z Wozu dient die Nebenbedingung?
++ um eine Variable zu ersetzen
+- um die Ableitung null zu setzen
+- um die Lösung am Schluss zu runden
+! Mit ihr bleibt nur eine Variable in der Zielfunktion.
+X Ein Draht von $20$ cm wird zu einem Rechteck gebogen. Was ist $A(x)$?
++ $x(10-x)$
+- $x(20-x)$
+- $x(20-2x)$
+! $2(x+y)=20$ gibt $y=10-x$.
+X Ein offenes Becken mit quadratischem Boden (Seite $x$) fasst $32\ \mathrm{m^3}$. Was ist die Höhe?
++ $\frac{32}{x^2}$
+- $\frac{32}{x}$
+- $32-x^2$
+! $x^2\cdot h=32$.
+X Wie viel Material braucht dieses offene Becken (Boden und vier Wände)?
++ $x^2+\frac{128}{x}$
+- $2x^2+\frac{128}{x}$
+- $x^2+\frac{32}{x}$
+! Vier Wände mit je $x\cdot\frac{32}{x^2}=\frac{32}{x}$, ein Boden, kein Deckel.
+X «Das Produkt zweier positiver Zahlen ist $9$. Ihre Summe soll minimal sein.» Was ist die Zielfunktion?
++ $S=x+y$
+- $x\cdot y=9$
+- $P=x\cdot y$
+! Die Summe soll minimal sein. Das Produkt ist fest.
+FIG 1.1 0 :: Beide Rechtecke brauchen $50$ m Zaun, aber die Flächen sind verschieden: $100\ \mathrm{m^2}$ und $150\ \mathrm{m^2}$.
+
+== Ein Optimierungsproblem vollständig lösen
+FROM 1 2
+HOOK Von der ersten Formel bis zur Antwort: Fünf Schritte tragen dich durch jede dieser Aufgaben.
+GOAL Du löst eine Extremwertaufgabe von der Zielfunktion bis zur Antwort im Satz.
+T Der ganze Weg hat **fünf Schritte**: Zielfunktion aufschreiben, Nebenbedingung aufschreiben, einsetzen und Definitionsbereich angeben, Extremum mit der Ableitung bestimmen, Lösung vollständig angeben.
+T Nach $f'(x)=0$ bist du noch nicht fertig. Prüfe, ob die Stelle im **Definitionsbereich** liegt. Prüfe mit $f''$, ob es wirklich ein Maximum oder ein Minimum ist. Schau auch auf die Ränder.
+T Am Schluss berechnest du die zweite Grösse mit der Nebenbedingung und beantwortest die gestellte Frage, mit Einheit.
+K Fünf Schritte: Ziel, Bedingung, einsetzen, Extremum, Antwort.
+K Liegt die Stelle im Definitionsbereich? Ist es die richtige Art von Extremum?
+K Lies am Schluss die Frage nochmals: Ist $x$, $y$ oder der extreme Wert gesucht?
+E Zaun an der Mauer :: $A(x)=x(60-2x)$: $A'(x)=60-4x=0$ gibt $x=15$, die andere Seite ist $30$, die Fläche $450\ \mathrm{m^2}$.
+D Extremwertaufgabe :: Aufgabe, in der eine Grösse unter einer Bedingung möglichst gross oder klein werden soll
+D Randextremum :: grösster oder kleinster Wert am Rand des Definitionsbereichs
+D optimal :: bestmöglich, also maximal oder minimal, je nach Ziel
+M Bedingung für das Optimum :: A'(x)=0 :: Liefert die Kandidaten im Innern des Definitionsbereichs.
+B Die offene Schachtel :: Aus Karton von $12$ cm mal $12$ cm schneidet man Eckquadrate der Seite $x$ weg und faltet. Wann ist das Volumen am grössten? :: $x=2$ cm, $V=128\ \mathrm{cm^3}$
+B> Extremalfunktion mit Definitionsbereich $0<x<6$. :: V(x)=x(12-2x)^2=4x^3-48x^2+144x
+B> Ableiten und null setzen. :: V'(x)=12x^2-96x+144=0
+B> Durch $12$ teilen und lösen. :: x^2-8x+12=0,\quad x=2\ \text{oder}\ x=6
+B> $x=6$ liegt nicht im Definitionsbereich. $x=2$ prüfen. :: V''(x)=24x-96,\quad V''(2)=-48<0
+B> Maximales Volumen berechnen. :: V(2)=2\cdot 8^2=128
+S Der ganze Weg
+N Zwei positive Zahlen haben das Produkt $36$. Ihre Summe soll **möglichst klein** sein. Ziel: $S=x+y$. Bedingung: $y=\frac{36}{x}$. Also $S(x)=x+\frac{36}{x}$ mit $x>0$.
+N $S'(x)=1-\frac{36}{x^2}=0$ gibt $x^2=36$, also $x=6$. $S''(x)=\frac{72}{x^3}$ ist bei $6$ positiv: ein Minimum. Auch $y=6$, und die Summe ist $12$.
+Q# Zwei Zahlen haben die Summe $14$. Wie gross ist ihr Produkt höchstens? :: 49 ! $P(x)=x(14-x)$, $P'(x)=14-2x=0$ gibt $x=7$ und $P=49$.
+P# Mit $80$ m Zaun wird ein Rechteck an einer Mauer eingezäunt (drei Seiten). Wie gross ist die grösste Fläche in $\mathrm{m^2}$? :: 800 ! $A(x)=x(80-2x)$, $80-4x=0$ gibt $x=20$. Die andere Seite ist $40$.
+P Warum lässt man bei $x+\frac{36}{x}$ die Lösung $x=-6$ weg?
++ Die Zahlen müssen positiv sein
+- Dort ist die Ableitung nicht null
+- Dort teilt man durch null
+! Die Ableitung ist dort null, aber $-6$ liegt nicht im Definitionsbereich.
+S Prüfen und antworten
+N Ein Rechteck hat $20$ m Umfang, eine Seite darf aber höchstens $4$ m lang sein. $A(x)=x(10-x)$ hätte das Maximum bei $x=5$. Das ist **nicht erlaubt**.
+N Auf $0<x \le 4$ steigt $A$ immer. Darum liegt das Maximum am Rand: $x=4$ mit $A=24\ \mathrm{m^2}$.
+Q Gefragt ist die grösste Fläche. Du hast $x=15$ m berechnet. Was fehlt noch?
++ $x$ in die Fläche $A$ einsetzen
+- $x$ in die Ableitung einsetzen
+- nichts, $15$ ist die Antwort
+! $x$ ist eine Seitenlänge. Die Fläche erhältst du mit $A(15)$.
+P# Ein offenes Becken mit quadratischem Boden fasst $32\ \mathrm{m^3}$. Der Materialbedarf ist $M(x)=x^2+\frac{128}{x}$. Für welches $x$ in m ist er minimal? :: 4 ! $2x-\frac{128}{x^2}=0$ gibt $x^3=64$, also $x=4$.
+P Die berechnete Stelle liegt ausserhalb des Definitionsbereichs. Was tust du?
++ die Werte an den Rändern vergleichen
+- die Stelle trotzdem als Antwort nehmen
+- antworten, dass es nie ein Maximum gibt
+! Wechselt die Steigung im Innern ihr Vorzeichen nicht, liegt der beste Wert an einem Rand.
+W Von allen Rechtecken mit gleichem Umfang hat das Quadrat die grösste Fläche. :: Aus $A(x)=x(s-x)$ folgt $x=\frac{s}{2}$, also sind beide Seiten gleich lang.
+W Die zweite gesuchte Grösse findest du mit der Nebenbedingung. :: Dort setzt du die berechnete Variable ein.
+F Ist $V''(x)>0$, ist das Volumen an dieser Stelle maximal. :: Dann wäre es minimal. Für ein Maximum muss $V''$ negativ sein.
+F $V'(x)=0$ hat bei der Schachtel zwei Lösungen, also gibt es zwei beste Schachteln. :: Nur $x=2$ liegt im Definitionsbereich. Bei $x=6$ bleibt kein Boden übrig.
+C Am Schluss prüfst du, ob die Lösung im ___ liegt. :: Definitionsbereich :: Er enthält alle sinnvollen Werte.
+O Bringe die fünf Schritte in Ordnung :: Zielfunktion aufschreiben :: Nebenbedingung aufschreiben :: einsetzen und Definitionsbereich angeben :: Extremum mit der Ableitung bestimmen und prüfen :: fehlende Grössen berechnen und antworten
+Z Wann ist das Optimum ein Randwert?
++ wenn im Innern keine Stelle mit $A'(x)=0$ liegt
+- wenn $A''(x)$ an der gefundenen Stelle negativ ist
+- wenn die Zielfunktion zuerst zwei Variablen hat
+! Dann steigt oder fällt die Funktion im ganzen Bereich.
+X $A(x)=x(30-2x)$ soll maximal werden. Welches $x$ ist richtig?
++ $7{,}5$
+- $15$
+- $10$
+! $A'(x)=30-4x=0$.
+X Ein Rechteck hat $64\ \mathrm{cm^2}$ Fläche und möglichst kleinen Umfang. Wie gross ist der Umfang?
++ $32$ cm
+- $16$ cm
+- $64$ cm
+! $U(x)=2x+\frac{128}{x}$, $x^2=64$, also $x=y=8$.
+X Der Gewinn ist $G(p)=-2p^2+80p-300$ beim Preis $p$. Welcher Preis ist optimal?
++ $20$
+- $40$
+- $500$
+! $-4p+80=0$ gibt $p=20$. $500$ ist der Gewinn bei diesem Preis.
+X Wie begründest du, dass $x=7$ bei $P(x)=14x-x^2$ ein Maximum gibt?
++ $P''(x)=-2<0$
+- $P(7)>0$
+- $P'(7)=0$
+! $P'(7)=0$ gilt auch bei einem Minimum. Erst $P''$ entscheidet.
+FIG 1.0 intro :: Alle Rechtecke haben den gleichen Umfang. Ganz schmal oder ganz flach gibt wenig Fläche, dazwischen liegt das Maximum.
+FIG 1.3 1 :: Eine Laufbahn aus zwei Geraden $x$ und zwei Halbkreisen mit Durchmesser $y$. Nebenbedingung: $2x+\pi y=$ Länge. Zielfunktion: $A=x\cdot y$.
+TPL 1:t1 1:t3 1:t4 1:t5 1:h1 1:h2 1:h3 1:h4

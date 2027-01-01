@@ -1,0 +1,235 @@
+# Flächen mit dem Integral berechnen | 🎨
+SUM Die Fläche zwischen Graph und x-Achse und die Fläche zwischen zwei Graphen bestimmen, auch mit mehreren Schnittstellen.
+SRC Serlo – Flächenberechnung mit Integralen | https://de.serlo.org/mathe/1827/flaechenberechnung-mit-integralen
+LIC CC BY-SA 4.0
+
+== Die Fläche zwischen Graph und $x$-Achse
+FROM 1
+HOOK Das Integral zieht ab, was unter der Achse liegt. Eine Fläche will aber alles zusammenzählen.
+GOAL Du berechnest den Flächeninhalt zwischen einem Graphen und der $x$-Achse, auch wenn der Graph die Achse schneidet.
+T Liegt der Graph im ganzen Bereich über der $x$-Achse, ist der **Flächeninhalt** gleich dem Integral. Liegt er ganz darunter, ist das Integral negativ. Dann nimmst du den Betrag.
+T Schneidet der Graph die Achse, heben sich im Integral Teile auf. Das Integral gibt dann nur die **Flächenbilanz**. Für den Flächeninhalt teilst du den Bereich an den Nullstellen auf und rechnest jedes Stück einzeln.
+T Danach zählst du die **Beträge** zusammen. Ein Flächeninhalt ist nie negativ.
+K Zuerst die Nullstellen im Bereich suchen.
+K Jedes Stück einzeln integrieren, Beträge addieren.
+K Eine Skizze zeigt, wo der Graph über und wo er unter der Achse liegt.
+E Unter der Achse :: $\int_0^2(x^2-4)\,dx=\frac{8}{3}-8=-\frac{16}{3}$, der Flächeninhalt ist $\frac{16}{3}$.
+D Flächeninhalt :: Grösse einer Fläche, nie negativ
+D Flächenbilanz :: Flächen über der Achse minus Flächen darunter, der Wert des Integrals
+D Nullstelle :: Stelle mit $f(x)=0$, dort trifft der Graph die $x$-Achse
+M Zwei Stücke :: A=\left|\int_a^{x_1}f(x)\,dx\right|+\left|\int_{x_1}^b f(x)\,dx\right| :: $x_1$ ist die einzige Nullstelle zwischen $a$ und $b$.
+B Mit einer Nullstelle dazwischen :: Berechne den Flächeninhalt zwischen $f(x)=x^2-1$ und der $x$-Achse von $0$ bis $2$. :: $A=2$
+B> Nullstellen im Bereich suchen. :: x^2-1=0 \Rightarrow x=1\quad(-1\ \text{liegt ausserhalb})
+B> Erstes Stück. :: \int_0^1(x^2-1)\,dx=\left[\frac{x^3}{3}-x\right]_0^1=-\frac{2}{3}
+B> Zweites Stück. :: \int_1^2(x^2-1)\,dx=\left(\frac{8}{3}-2\right)-\left(\frac{1}{3}-1\right)=\frac{2}{3}+\frac{2}{3}=\frac{4}{3}
+B> Beträge addieren. :: A=\frac{2}{3}+\frac{4}{3}=2
+S Ganz über oder ganz unter der Achse
+N Der Bogen von $f(x)=4x-x^2$ liegt zwischen den Nullstellen $0$ und $4$ über der Achse. Die Fläche ist $\left[2x^2-\frac{x^3}{3}\right]_0^4=32-\frac{64}{3}=\frac{32}{3}$.
+N Bei $f(x)=x^2-4x$ liegt derselbe Bogen gespiegelt unter der Achse. Das Integral ist $-\frac{32}{3}$, der **Flächeninhalt** bleibt $\frac{32}{3}$.
+Q# Berechne den Flächeninhalt zwischen $f(x)=x^3$ und der $x$-Achse von $0$ bis $2$. :: 4 ! $\left[\frac{x^4}{4}\right]_0^2=4$. Der Graph liegt über der Achse.
+P# Der Graph von $f(x)=x^2-9$ schliesst mit der $x$-Achse eine Fläche ein. Wie gross ist sie? :: 36 ! Grenzen $-3$ und $3$: $2\cdot\left(\frac{27}{3}-27\right)=-36$, Betrag $36$.
+P Woher kommen die Grenzen, wenn nur «die Fläche, die der Graph mit der $x$-Achse einschliesst» gesucht ist?
++ von den Nullstellen von $f$
+- von den Extremstellen von $f$
+- immer $0$ und die nächste ganze Zahl
+! Dort trifft der Graph die Achse.
+S Nullstellen im Innern
+N Bei $f(x)=x^3-4x$ von $-2$ bis $2$ ist das Integral $0$, denn $f$ ist ungerade. Der Flächeninhalt ist aber **nicht null**.
+N Ein Stück ist $\left|\int_0^2(x^3-4x)\,dx\right|=|4-8|=4$. Das andere ist gleich gross. Zusammen $8$.
+Q Ein Graph liegt auf $[0;3]$ unter und auf $[3;5]$ über der Achse. Die Integrale sind $-6$ und $2$. Wie gross ist der Flächeninhalt?
++ $8$
+- $-4$
+- $4$
+! Beträge addieren: $6+2$. $-4$ wäre die Bilanz.
+P# Berechne den Flächeninhalt zwischen $f(x)=x-2$ und der $x$-Achse von $0$ bis $5$. :: 13/2 ! Nullstelle $2$: Dreiecke mit $2$ und $\frac{9}{2}$.
+P# Wie gross ist der Flächeninhalt zwischen $\sin x$ und der $x$-Achse von $0$ bis $2\pi$? :: 4 ! Zwei Bögen mit je $2$.
+W Der Flächeninhalt ist nie kleiner als das Integral über denselben Bereich. :: Beim Integral werden Teile abgezogen, beim Flächeninhalt nicht.
+W Ohne Nullstelle im Innern des Bereichs genügt ein einziges Integral. :: Bei einer stetigen Funktion bleibt der Graph dann auf einer Seite der Achse.
+F Ist das Integral null, ist auch der Flächeninhalt null. :: Bei $x^3$ von $-1$ bis $1$ ist das Integral $0$, der Flächeninhalt $\frac{1}{2}$.
+F Man nimmt am Schluss einfach den Betrag des ganzen Integrals. :: Bei einem Vorzeichenwechsel haben sich dann schon Teile aufgehoben.
+C Den Bereich teilst du an den ___ von $f$ auf. :: Nullstellen :: Dort kann der Graph die Seite der Achse wechseln.
+O Bringe die Schritte in Ordnung: Flächeninhalt zur $x$-Achse :: Nullstellen im Bereich bestimmen :: Bereich an den Nullstellen aufteilen :: jedes Stück integrieren :: die Beträge addieren
+Z $\int_1^4 f(x)\,dx=-5$, und $f$ ist dort überall negativ. Wie gross ist der Flächeninhalt?
++ $5$
+- $-5$
+- $0$
+! Der Graph liegt ganz unter der Achse, also genügt der Betrag.
+X Wie gross ist die Fläche, die $f(x)=1-x^2$ mit der $x$-Achse einschliesst?
++ $\frac{4}{3}$
+- $\frac{2}{3}$
+- $0$
+! $\left[x-\frac{x^3}{3}\right]_{-1}^1=\frac{2}{3}+\frac{2}{3}$.
+X Wie gross ist der Flächeninhalt zwischen $f(x)=x$ und der $x$-Achse von $-1$ bis $3$?
++ $5$
+- $4$
+- $8$
+! Dreiecke $\frac{1}{2}$ und $\frac{9}{2}$. Die Bilanz wäre $4$.
+X Was ist der erste Schritt bei der Fläche zwischen $x^2-5x+4$ und der $x$-Achse von $0$ bis $4$?
++ die Nullstellen $1$ und $4$ bestimmen
+- das Integral von $0$ bis $4$ berechnen
+- die Ableitung $2x-5$ null setzen
+! Bei $1$ wechselt der Graph die Seite.
+X Wie gross ist der Flächeninhalt zwischen $f(x)=e^x$ und der $x$-Achse von $0$ bis $1$?
++ $e-1$
+- $e$
+- $1$
+! $e^1-e^0$. Der Graph liegt über der Achse.
+
+== Die Fläche zwischen zwei Graphen
+FROM 1
+HOOK In jedem schmalen Streifen zählt nur eines: wie weit der obere Graph über dem unteren liegt.
+GOAL Du berechnest die Fläche, die zwei Graphen zwischen zwei Schnittstellen einschliessen.
+T Liegt $f$ über $g$, ist ein schmaler Streifen dazwischen $f(x)-g(x)$ hoch. Die Fläche ist darum $A=\int_a^b(f(x)-g(x))\,dx$. Also immer **oben minus unten**.
+T Sind keine Grenzen gegeben, sind es die **Schnittstellen**. Du findest sie mit $f(x)=g(x)$.
+T Welcher Graph oben liegt, zeigt ein **Testwert** zwischen den Schnittstellen. Hast du die Reihenfolge vertauscht, kommt das Ergebnis negativ heraus. Der Betrag stimmt trotzdem.
+T Es spielt keine Rolle, ob die Fläche über oder unter der $x$-Achse liegt. Verschiebst du beide Graphen gleich weit nach oben, ändert sich die Differenz nicht.
+K Schnittstellen mit $f(x)=g(x)$.
+K Oben minus unten integrieren.
+K Zuerst die Differenz vereinfachen, dann integrieren.
+E Parabel und Gerade :: $x^2$ und $2x$ schneiden sich bei $0$ und $2$. $A=\int_0^2(2x-x^2)\,dx=4-\frac{8}{3}=\frac{4}{3}$
+D Schnittstelle :: $x$-Wert, bei dem $f(x)=g(x)$ gilt
+D Differenzfunktion :: $d(x)=f(x)-g(x)$, der senkrechte Abstand mit Vorzeichen
+D Testwert :: eine einfache Zahl im Bereich, mit der du Vorzeichen oder Höhen vergleichst
+M Fläche zwischen zwei Graphen :: A=\int_a^b(f(x)-g(x))\,dx :: Wenn $f(x) \ge g(x)$ auf $[a;b]$ gilt.
+M Ohne Reihenfolge :: A=\left|\int_a^b(f(x)-g(x))\,dx\right| :: Wenn $a$ und $b$ benachbarte Schnittstellen sind.
+B Von der Schnittstelle zur Fläche :: Berechne die Fläche zwischen $f(x)=x+2$ und $g(x)=x^2$. :: $A=\frac{9}{2}$
+B> Schnittstellen berechnen. :: x^2=x+2 \Rightarrow x^2-x-2=0 \Rightarrow x=-1,\ x=2
+B> Testwert $0$: $f(0)=2$, $g(0)=0$, also liegt $f$ oben. :: d(x)=x+2-x^2
+B> Stammfunktion der Differenz. :: D(x)=\frac{x^2}{2}+2x-\frac{x^3}{3}
+B> Einsetzen und subtrahieren. :: A=\left(2+4-\frac{8}{3}\right)-\left(\frac{1}{2}-2+\frac{1}{3}\right)=\frac{10}{3}+\frac{7}{6}=\frac{9}{2}
+S Schnittstellen und Reihenfolge
+N Für $f(x)=x^2$ und $g(x)=4$ gibt $x^2=4$ die Grenzen $-2$ und $2$. Der **Testwert** $0$ zeigt: $g(0)=4$ liegt über $f(0)=0$.
+N Also ist $A=\int_{-2}^2(4-x^2)\,dx=2\cdot\left(8-\frac{8}{3}\right)=\frac{32}{3}$.
+Q# An welchen Stellen schneiden sich $f(x)=x^2$ und $g(x)=3x+4$? :: -1;4 ! $x^2-3x-4=(x+1)(x-4)=0$.
+P Welcher Graph liegt zwischen diesen Schnittstellen $-1$ und $4$ oben?
++ die Gerade $3x+4$
+- die Parabel $x^2$
+- abwechselnd beide
+! Testwert $0$: Die Gerade hat die Höhe $4$, die Parabel $0$.
+P Mit welchem Ausdruck berechnest du diese Fläche?
++ $\int_{-1}^4(3x+4-x^2)\,dx$
+- $\int_{-1}^4(x^2+3x+4)\,dx$
+- $\int_0^4(3x+4-x^2)\,dx$
+! Oben minus unten, zwischen den beiden Schnittstellen.
+S Die Fläche ausrechnen
+N Achte bei der Differenz auf die **Klammern**: Für $f(x)=6-x^2$ und $g(x)=x^2-2$ ist $f(x)-g(x)=6-x^2-(x^2-2)=8-2x^2$.
+N Schnittstellen: $8-2x^2=0$ gibt $\pm 2$. Fläche: $2\cdot\left[8x-\frac{2x^3}{3}\right]_0^2=2\cdot\left(16-\frac{16}{3}\right)=\frac{64}{3}$.
+Q# Berechne die Fläche zwischen $f(x)=x^2$ und $g(x)=3x$. :: 9/2 ! $\int_0^3(3x-x^2)\,dx=\frac{27}{2}-9=\frac{9}{2}$.
+P# Berechne die Fläche zwischen $f(x)=\sqrt{x}$ und $g(x)=x$. :: 1/6 ! Schnittstellen $0$ und $1$: $\frac{2}{3}-\frac{1}{2}=\frac{1}{6}$.
+P Jemand erhält $-\frac{9}{2}$ für eine Fläche zwischen zwei benachbarten Schnittstellen. Was ist passiert?
++ Er hat unten minus oben gerechnet
+- Die Fläche liegt unter der $x$-Achse
+- Er hat zwei falsche Grenzen benutzt
+! Der Betrag $\frac{9}{2}$ ist die gesuchte Fläche.
+W Die Formel gilt auch, wenn beide Graphen unter der $x$-Achse liegen. :: Es zählt nur der Abstand $f(x)-g(x)$.
+W Die Fläche zwischen $f$ und der $x$-Achse ist ein Spezialfall mit $g(x)=0$. :: Die $x$-Achse ist der Graph von $g(x)=0$.
+F Die Grenzen sind die Nullstellen von $f$ und $g$. :: Es sind die Schnittstellen der beiden Graphen.
+F $x-(x^2-x)=-x^2$ :: Das Minus gilt für die ganze Klammer: $2x-x^2$.
+C Ohne gegebene Grenzen integrierst du von Schnittstelle zu ___. :: Schnittstelle :: Dort treffen sich die Graphen.
+O Bringe die Schritte in Ordnung: Fläche zwischen zwei Graphen :: Schnittstellen berechnen :: mit einem Testwert prüfen, wer oben liegt :: Differenz oben minus unten bilden :: integrieren und Grenzen einsetzen
+Z Was gibt $f(x)-g(x)$ an einer Stelle $x$ an, wenn $f$ oben liegt?
++ den senkrechten Abstand der Graphen
+- den Flächeninhalt bis zur Stelle $x$
+- die Steigung der Verbindungslinie
+! So hoch ist ein schmaler Streifen an dieser Stelle.
+X Wie gross ist die Fläche zwischen $f(x)=x^2$ und $g(x)=1$?
++ $\frac{4}{3}$
+- $\frac{2}{3}$
+- $\frac{1}{3}$
+! $2\cdot\int_0^1(1-x^2)\,dx=2\cdot\frac{2}{3}$.
+X Wo schneiden sich $f(x)=x^2-x$ und $g(x)=x+3$?
++ bei $-1$ und $3$
+- bei $1$ und $-3$
+- bei $0$ und $1$
+! $x^2-2x-3=(x+1)(x-3)=0$.
+X Wie gross ist die Fläche zwischen $f(x)=5x-x^2$ und $g(x)=x$?
++ $\frac{32}{3}$
+- $\frac{125}{6}$
+- $\frac{64}{3}$
+! Schnittstellen $0$ und $4$: $\int_0^4(4x-x^2)\,dx=32-\frac{64}{3}$.
+X Beide Graphen werden um $10$ nach oben verschoben. Was passiert mit der Fläche dazwischen?
++ Sie bleibt gleich
+- Sie wird um $10$ grösser
+- Sie wird zehnmal so gross
+! Die $10$ fällt in der Differenz weg.
+FIG 1.4 0
+TPL 1:t1 1:t2 1:t3 1:h1 1:h2
+
+== Mehrere Schnittstellen und feste Grenzen
+FROM 1
+HOOK Kreuzen sich zwei Graphen mehrmals, tauschen sie oben und unten. Dann brauchst du mehr als ein Integral.
+GOAL Du berechnest die gesamte Fläche zwischen zwei Graphen mit mehreren Schnittstellen oder mit gegebenen Grenzen.
+T Schneiden sich zwei Graphen mehr als zweimal, wechselt oft, welcher oben liegt. Integrierst du über alles auf einmal, **heben sich Stücke auf**. Du rechnest darum von jeder Schnittstelle bis zur nächsten und addierst die Beträge.
+T Sind die Grenzen **gegeben**, suchst du trotzdem die Schnittstellen. Nur die im Innern des Bereichs brauchst du. Sie teilen den Bereich auf.
+T Dazu genügt die Differenzfunktion $d(x)=f(x)-g(x)$. Ihre Nullstellen sind die Schnittstellen. So wird aus der Aufgabe die bekannte Fläche zwischen $d$ und der $x$-Achse.
+K Von Schnittstelle zu Schnittstelle rechnen, Beträge addieren.
+K Bei festen Grenzen: Schnittstellen im Innern suchen.
+K Eine Stammfunktion von $d$ genügt für alle Stücke.
+E Zwei gleiche Stücke :: $x^3$ und $x$ schneiden sich bei $-1$, $0$ und $1$. Jedes Stück ist $\frac{1}{4}$, zusammen $\frac{1}{2}$.
+D gesamte Fläche :: Summe der Inhalte aller eingeschlossenen Stücke
+D benachbarte Schnittstellen :: zwei Schnittstellen ohne weitere dazwischen
+D Differenzfunktion :: $d(x)=f(x)-g(x)$; ihre Nullstellen sind die Schnittstellen der Graphen
+M Drei Schnittstellen :: A=\left|\int_{x_1}^{x_2}d(x)\,dx\right|+\left|\int_{x_2}^{x_3}d(x)\,dx\right| :: Mit $d(x)=f(x)-g(x)$.
+B Drei Schnittstellen :: Berechne die gesamte Fläche zwischen $f(x)=x^3$ und $g(x)=x^2+2x$. :: $A=\frac{37}{12}$
+B> Differenz null setzen. :: x^3-x^2-2x=x(x+1)(x-2)=0 \Rightarrow x=-1,\ 0,\ 2
+B> Stammfunktion der Differenz. :: D(x)=\frac{x^4}{4}-\frac{x^3}{3}-x^2
+B> Stück von $-1$ bis $0$. :: D(0)-D(-1)=0-\left(\frac{1}{4}+\frac{1}{3}-1\right)=\frac{5}{12}
+B> Stück von $0$ bis $2$. :: D(2)-D(0)=4-\frac{8}{3}-4=-\frac{8}{3}
+B> Beträge addieren. :: A=\frac{5}{12}+\frac{32}{12}=\frac{37}{12}
+S Mehr als zwei Schnittstellen
+N $f(x)=x^3$ und $g(x)=4x$ schneiden sich bei $-2$, $0$ und $2$. Links von $0$ liegt $x^3$ oben, rechts $4x$.
+N Rechts ist die Fläche $\int_0^2(4x-x^3)\,dx=8-4=4$. Links ist sie wegen der **Symmetrie** gleich gross. Zusammen $8$.
+Q Was gibt $\int_{-2}^2(x^3-4x)\,dx$ in diesem Beispiel?
++ $0$, denn die Stücke heben sich auf
+- $8$, das ist die gesamte Fläche
+- $4$, die halbe Fläche
+! Die Stücke haben verschiedene Vorzeichen und sind gleich gross.
+P# Wie viele Integrale brauchst du bei vier Schnittstellen, wenn du keine Symmetrie nutzt? :: 3 ! Zwischen vier Stellen liegen drei Stücke.
+P# Wie gross ist die gesamte Fläche zwischen $f(x)=x^3$ und $g(x)=9x$? :: 81/2 ! Schnittstellen $-3$, $0$, $3$. Ein Stück: $\frac{81}{2}-\frac{81}{4}=\frac{81}{4}$, zweimal.
+S Gegebene Grenzen
+N Gesucht ist die Fläche zwischen $x^2$ und $2x$ von $0$ bis $3$. Die Schnittstellen sind $0$ und $2$. Die $2$ liegt **im Innern**, also gibt es zwei Stücke.
+N Von $0$ bis $2$: $\left[x^2-\frac{x^3}{3}\right]_0^2=\frac{4}{3}$. Von $2$ bis $3$ liegt die Parabel oben: $\left[\frac{x^3}{3}-x^2\right]_2^3=0-\left(\frac{8}{3}-4\right)=\frac{4}{3}$. Zusammen $\frac{8}{3}$.
+Q Fläche zwischen $x^2$ und $x$ von $0$ bis $2$: Wo teilst du auf?
++ bei $1$
+- bei $0{,}5$
+- gar nicht
+! $x^2=x$ gibt $0$ und $1$. Nur $1$ liegt im Innern.
+P# Wie gross ist diese Fläche zwischen $x^2$ und $x$ von $0$ bis $2$? :: 1 ! Von $0$ bis $1$: $\frac{1}{6}$. Von $1$ bis $2$: $\left(\frac{8}{3}-2\right)-\left(\frac{1}{3}-\frac{1}{2}\right)=\frac{5}{6}$.
+P Fläche zwischen $x^2+1$ und $x$ von $0$ bis $2$: Wie viele Integrale brauchst du?
++ eines, die Graphen schneiden sich nie
+- zwei, denn bei $1$ wird aufgeteilt
+- keines, es gibt keine Fläche
+! $x^2-x+1=0$ hat $D=-3$. Die Parabel liegt überall oben.
+W Die Schnittstellen sind die Nullstellen der Differenzfunktion. :: $f(x)=g(x)$ heisst $f(x)-g(x)=0$.
+W Die Stücke links und rechts einer Schnittstelle können verschieden gross sein. :: Nur bei passender Symmetrie sind sie gleich.
+F Bei gegebenen Grenzen braucht man die Schnittstellen nicht. :: Liegt eine im Innern, heben sich sonst Teile auf.
+F Ein Integral von der ersten bis zur letzten Schnittstelle gibt immer die gesamte Fläche. :: Zwischendurch wechselt oft, welcher Graph oben liegt.
+C Die Stücke addierst du mit ihrem ___. :: Betrag :: So wird kein Stück abgezogen.
+Z Woran merkst du, dass du aufteilen musst?
++ Im Bereich wechselt, welcher Graph oben liegt
+- Die Fläche liegt teilweise unter der $x$-Achse
+- Die Graphen sind beide Parabeln
+! Die Lage zur $x$-Achse ist bei zwei Graphen egal.
+X Die Integrale von $f-g$ über zwei benachbarte Stücke sind $-7$ und $4$. Wie gross ist die gesamte Fläche?
++ $11$
+- $-3$
+- $3$
+! $7+4$.
+X Wo schneiden sich $f(x)=x^3+1$ und $g(x)=x+1$?
++ bei $-1$, $0$ und $1$
+- nur bei $0$ und $1$
+- nur bei $1$
+! $x^3-x=x(x-1)(x+1)=0$.
+X Wie gross ist die gesamte Fläche zwischen $x^3$ und $x$ von $0$ bis $1$ und von $-1$ bis $0$ zusammen?
++ $\frac{1}{2}$
+- $0$
+- $\frac{1}{4}$
+! Jedes Stück ist $\frac{1}{2}-\frac{1}{4}=\frac{1}{4}$.
+X Fläche zwischen $f(x)=4-x^2$ und $g(x)=0$ von $0$ bis $3$: Welcher Ansatz stimmt?
++ $\int_0^2 f(x)\,dx+\left|\int_2^3 f(x)\,dx\right|$
+- $\int_0^3 f(x)\,dx$
+- $\left|\int_0^3 f(x)\,dx\right|$
+! Bei $2$ wechselt $f$ das Vorzeichen.
+FIG 1.2 0 :: Links liegt $x^3$ oben, rechts liegt $x$ oben. Darum haben die zwei gleich grossen Stücke im Integral verschiedene Vorzeichen.
+FIG 1.3 1 :: Von $0$ bis $3$ wechseln die Graphen bei $x=2$ die Plätze. Die Fläche besteht aus zwei Teilen.
+TPL 1:t4 1:t5 1:h3

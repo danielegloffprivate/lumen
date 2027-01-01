@@ -1,0 +1,335 @@
+# Die Ableitungsregeln | 🧰
+SUM Konstanten-, Faktor-, Summen-, Produkt- und Quotientenregel verstehen und anwenden, dazu die Ableitungen der elementaren Funktionen.
+SRC Serlo – Ableitung berechnen | https://de.serlo.org/mathe/2215/ableitung-berechnen
+SRC Serlo – Produktregel | https://de.serlo.org/mathe/1803/produktregel
+SRC Serlo – Quotientenregel | https://de.serlo.org/mathe/1801/quotientenregel
+LIC CC BY-SA 4.0
+
+== Potenzen, Konstanten und Summen ableiten
+FROM 1
+HOOK Mit vier kurzen Regeln leitest du jedes Polynom in einer Zeile ab.
+GOAL Du leitest Polynome mit Potenz-, Konstanten-, Faktor- und Summenregel ab und erklärst die Regeln.
+T Den Grenzwert musst du nicht jedes Mal neu berechnen. Für häufige Funktionen gibt es Regeln. Die **Potenzregel** heisst: $(x^n)'=n\cdot x^{n-1}$. Der Exponent kommt als Faktor nach vorne, der neue Exponent ist um $1$ kleiner.
+T **Konstantenregel:** Eine Zahl allein hat die Ableitung $0$. Ihr Graph ist eine waagrechte Gerade, und die steigt nirgends.
+T **Faktorregel:** Ein konstanter Faktor bleibt stehen. Sind alle Höhen dreimal so gross, ist auch jede Steigung dreimal so gross.
+T **Summenregel:** Eine Summe leitest du Stück für Stück ab. Die Steigungen der Teile zählen sich zusammen.
+K $(x^n)'=n\cdot x^{n-1}$, und $(x)'=1$.
+K Konstante allein: fällt weg. Konstante als Faktor: bleibt stehen.
+K Summen und Differenzen: jedes Glied einzeln ableiten.
+E Polynom :: $f(x)=5x^3-2x+9$ hat $f'(x)=15x^2-2$.
+D Potenzregel :: $(x^n)'=n\cdot x^{n-1}$
+D Konstantenregel :: die Ableitung einer festen Zahl ist $0$
+D Faktorregel :: ein konstanter Faktor bleibt beim Ableiten stehen
+D Summenregel :: eine Summe wird Glied für Glied abgeleitet
+M Potenzregel :: (x^n)'=n\cdot x^{n-1} :: Exponent nach vorne, neuer Exponent um $1$ kleiner.
+M Konstantenregel :: (c)'=0 :: Eine waagrechte Gerade hat die Steigung $0$.
+M Faktorregel :: (a\cdot u(x))'=a\cdot u'(x) :: Der Faktor $a$ bleibt stehen.
+M Summenregel :: (u(x)+v(x))'=u'(x)+v'(x) :: Gilt genauso mit Minus.
+B Ein Polynom ableiten :: Leite $f(x)=2x^4-\frac{1}{2}x^2+6x-8$ ab. :: $f'(x)=8x^3-x+6$
+B> Erstes Glied: $4$ nach vorne, Exponent $3$. :: (2x^4)'=2\cdot 4x^3=8x^3
+B> Zweites Glied. :: \left(-\tfrac{1}{2}x^2\right)'=-\tfrac{1}{2}\cdot 2x=-x
+B> Drittes und viertes Glied: $x$ gibt $1$, die Zahl $-8$ gibt $0$. :: (6x-8)'=6
+B> Zusammensetzen. :: f'(x)=8x^3-x+6
+S Die Potenzregel
+N Aus $x^5$ wird $5x^4$. Aus $x^2$ wird $2x^1=2x$. Und $x=x^1$ gibt $1\cdot x^0=1$.
+N Steht ein Faktor davor, **multiplizierst** du: $4x^3$ gibt $4\cdot 3x^2=12x^2$.
+Q# Leite $f(x)=3x^5$ ab. :: 15*x^4 ! $3\cdot 5x^4=15x^4$.
+P Was ist die Ableitung von $f(x)=x^7$?
++ $7x^6$
+- $7x^7$
+- $6x^7$
+! Exponent nach vorne und dann um $1$ kleiner machen.
+P# Wie steil ist der Graph von $f(x)=x^3$ an der Stelle $2$? :: 12 ! $f'(x)=3x^2$, also $3\cdot 4=12$.
+S Summen und Konstanten
+N $f(x)=x^2$ und $g(x)=x^2+9$ haben dieselbe Ableitung $2x$. Die $9$ **verschiebt** den Graphen nur nach oben, seine Steigung ändert sie nicht.
+N Eine Summe leitest du Glied für Glied ab: $x^3+x^2$ gibt $3x^2+2x$.
+Q# Leite $f(x)=x^3-4x^2+5x-7$ ab. :: 3*x^2-8*x+5 ! Jedes Glied einzeln: $3x^2$, $-8x$, $5$ und $0$.
+P Was ist $(2x^3+10)'$?
++ $6x^2$
+- $6x^2+10$
+- $6x^2+1$
+! Die $10$ steht allein und fällt weg.
+P# An welcher Stelle hat $f(x)=x^2-6x$ die Steigung $0$? :: 3 ! $f'(x)=2x-6=0$, also $x=3$.
+W $f(x)=x^4$ und $g(x)=x^4-100$ haben dieselbe Ableitung. :: Die Zahl $-100$ verschiebt den Graphen nur.
+W $(7x)'=7$ :: Eine Gerade mit Steigung $7$ hat überall die Steigung $7$.
+F $(5x^2)'=10x^2$ :: Der Exponent wird kleiner: $5\cdot 2x=10x$.
+F Die Ableitung von $12$ ist $12$. :: Eine konstante Funktion hat die Steigung $0$.
+C Ein konstanter Faktor bleibt beim Ableiten ___. :: stehen | erhalten :: Er verschwindet nicht.
+Z Warum fällt eine Konstante beim Ableiten weg?
++ Sie ändert die Höhe, aber nicht die Steigung
+- Sie ist im Vergleich zu $x$ sehr klein
+- Sie wird durch den Grenzwert unendlich klein
+! Der Graph wird nur nach oben oder unten verschoben.
+X Was ist $f'(x)$ für $f(x)=\frac{1}{3}x^3-x^2$?
++ $x^2-2x$
+- $\frac{1}{9}x^2-2x$
+- $x^2-x$
+! $\frac{1}{3}\cdot 3x^2=x^2$ und $(x^2)'=2x$.
+X Wie gross ist $f'(1)$ für $f(x)=2x^5+3x$?
++ $13$
+- $10$
+- $5$
+! $f'(x)=10x^4+3$, also $10+3$.
+X Welche Funktion hat die Ableitung $6x$?
++ $3x^2+4$
+- $6x^2$
+- $3x^2+4x$
+! $(3x^2)'=6x$, und die $4$ fällt weg.
+X Welche Regel erlaubt $(x^3+x)'=3x^2+1$ Glied für Glied?
++ die Summenregel
+- die Faktorregel
+- die Konstantenregel
+! Zwei Summanden werden einzeln abgeleitet.
+FIG 1.0 intro
+FIG 1.1 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:h1 1:h2
+
+== Die Ableitungen der elementaren Funktionen
+FROM 1
+HOOK Sechs Ableitungen kennst du besser auswendig. Alles andere baust du daraus zusammen.
+GOAL Du leitest Wurzeln, Kehrwerte, $\sin x$, $\cos x$, $e^x$ und $\ln x$ ab.
+T Die Potenzregel gilt für alle reellen Exponenten, auch für Brüche und negative Zahlen. Darum schreibst du Wurzeln und Kehrwerte zuerst als **Potenz**: $\sqrt{x}=x^{\frac{1}{2}}$ und $\frac{1}{x^2}=x^{-2}$.
+T Die Exponentialfunktion $e^x$ ist **ihre eigene Ableitung**. An jeder Stelle ist sie so steil, wie sie hoch ist.
+T Die Ableitung von $\ln x$ ist $\frac{1}{x}$. Je grösser $x$, desto flacher der Graph.
+T Die Ableitung von $\sin x$ ist $\cos x$. Die Ableitung von $\cos x$ ist $-\sin x$, mit **Minus**. Das gilt im Bogenmass.
+K Wurzel und Kehrwert zuerst als Potenz schreiben.
+K $(e^x)'=e^x$, $(\ln x)'=\frac{1}{x}$
+K $(\sin x)'=\cos x$, $(\cos x)'=-\sin x$
+E Wurzel :: $(\sqrt{x})'=\left(x^{\frac{1}{2}}\right)'=\frac{1}{2}x^{-\frac{1}{2}}=\frac{1}{2\sqrt{x}}$
+E Kehrwert :: $\left(\frac{1}{x}\right)'=(x^{-1})'=-x^{-2}=-\frac{1}{x^2}$
+D Kehrwert als Potenz :: $\frac{1}{x^k}=x^{-k}$
+D Wurzel als Potenz :: $\sqrt{x}=x^{\frac{1}{2}}$
+D eulersche Zahl :: $e \approx 2{,}718$, die Basis der natürlichen Exponentialfunktion
+M Kehrwert :: \left(\frac{1}{x}\right)'=-\frac{1}{x^2} :: Potenzregel mit $n=-1$.
+M Wurzel :: (\sqrt{x})'=\frac{1}{2\sqrt{x}} :: Potenzregel mit $n=\frac{1}{2}$.
+M Exponentialfunktion :: (e^x)'=e^x :: Steigung und Höhe sind überall gleich.
+M Logarithmus :: (\ln x)'=\frac{1}{x} :: Für $x>0$.
+M Sinus und Kosinus :: (\sin x)'=\cos x,\quad (\cos x)'=-\sin x :: Im Bogenmass.
+B Zuerst umschreiben :: Leite $f(x)=\frac{4}{x^3}+6\sqrt{x}$ ab. :: $f'(x)=-\frac{12}{x^4}+\frac{3}{\sqrt{x}}$
+B> Als Potenzen schreiben. :: f(x)=4x^{-3}+6x^{\frac{1}{2}}
+B> Potenzregel, Glied für Glied. :: f'(x)=-12x^{-4}+3x^{-\frac{1}{2}}
+B> Zurück zu Bruch und Wurzel. :: f'(x)=-\frac{12}{x^4}+\frac{3}{\sqrt{x}}
+S Negative und gebrochene Exponenten
+N Bei $x^{-2}$ kommt $-2$ nach vorne, und der Exponent wird um $1$ **kleiner**: $-3$. Also ist $(x^{-2})'=-2x^{-3}=-\frac{2}{x^3}$.
+N Bei $x^{\frac{1}{2}}$ wird der Exponent $\frac{1}{2}-1=-\frac{1}{2}$.
+Q Was ist die Ableitung von $f(x)=\frac{1}{x^3}$?
++ $-\frac{3}{x^4}$
+- $-\frac{3}{x^2}$
+- $\frac{1}{3x^2}$
+! $(x^{-3})'=-3x^{-4}$. Eins weniger als $-3$ ist $-4$.
+P# Wie gross ist die Steigung von $f(x)=\sqrt{x}$ an der Stelle $9$? :: 1/6 ! $\frac{1}{2\sqrt{9}}=\frac{1}{6}$.
+P# Berechne $f'(2)$ für $f(x)=\frac{1}{x}$. :: -1/4 ! $-\frac{1}{2^2}=-\frac{1}{4}$.
+S $e^x$, $\ln x$, $\sin x$ und $\cos x$
+N Faktor- und Summenregel gelten auch hier: $(5e^x-2\sin x)'=5e^x-2\cos x$.
+N Beim Kosinus kommt ein **Minus** dazu. Aus $-\cos x$ wird darum $+\sin x$.
+Q Was ist die Ableitung von $f(x)=3\cos x+e^x$?
++ $-3\sin x+e^x$
+- $3\sin x+e^x$
+- $-3\sin x+x\,e^{x-1}$
+! $(\cos x)'=-\sin x$, und $e^x$ bleibt $e^x$. Die Potenzregel gilt hier nicht, denn $x$ steht im Exponenten.
+P# Leite $f(x)=4\ln x+x^2$ ab. :: 4/x+2*x ! $4\cdot\frac{1}{x}+2x$.
+P Wie steil ist $f(x)=e^x$ an der Stelle $0$?
++ Steigung $1$
+- Steigung $0$
+- Steigung $e$
+! $f'(0)=e^0=1$.
+W $(\sin x)'$ ist an der Stelle $0$ gleich $1$. :: $\cos 0=1$.
+W $f(x)=\ln x$ wird für grosse $x$ immer flacher. :: Die Steigung $\frac{1}{x}$ geht gegen $0$.
+F $(e^x)'=x\cdot e^{x-1}$ :: Die Potenzregel gilt für $x^n$. Bei $e^x$ steht $x$ im Exponenten.
+F $(x^{-4})'=-4x^{-3}$ :: $-4-1=-5$, also $-4x^{-5}$.
+C Die Ableitung von $\cos x$ ist ___ $\sin x$. :: minus | - :: Das Vorzeichen geht oft vergessen.
+Z Wie schreibst du $\frac{5}{x^2}$, um es abzuleiten?
++ $5x^{-2}$
+- $(5x)^{-2}$
+- $5x^{\frac{1}{2}}$
+! Nur das $x$ steht im Nenner im Quadrat, die $5$ bleibt Faktor.
+X Was ist $(6\sqrt{x})'$?
++ $\frac{3}{\sqrt{x}}$
+- $\frac{6}{\sqrt{x}}$
+- $3\sqrt{x}$
+! $6\cdot\frac{1}{2\sqrt{x}}=\frac{3}{\sqrt{x}}$.
+X Welche Funktion hat die Ableitung $\sin x$?
++ $-\cos x$
+- $\cos x$
+- $-\sin x$
+! $(-\cos x)'=-(-\sin x)=\sin x$.
+X An welcher Stelle hat $f(x)=\ln x$ die Steigung $\frac{1}{5}$?
++ $x=5$
+- $x=\frac{1}{5}$
+- $x=\ln 5$
+! $\frac{1}{x}=\frac{1}{5}$ gibt $x=5$.
+X Was ist $f'(x)$ für $f(x)=2e^x+\frac{1}{x}$?
++ $2e^x-\frac{1}{x^2}$
+- $2e^x+\ln x$
+- $2x\,e^{x-1}-\frac{1}{x^2}$
+! $\ln x$ hat die Ableitung $\frac{1}{x}$, nicht umgekehrt.
+FIG 3.0 intro :: Zu jeder dieser Kurven gehört eine Funktion, die an jeder Stelle die Steigung (gelb) angibt.
+FIG 3.2 1
+TPL 3:t1 3:t2 3:t4 3:t5 3:t6 3:h4
+
+== Die Produktregel
+FROM 2 1
+HOOK $(u\cdot v)'$ ist nicht $u'\cdot v'$. Ein Rechteck zeigt, warum.
+GOAL Du leitest ein Produkt von zwei Funktionen ab und erklärst, woher die zwei Summanden kommen.
+T Ist $f(x)=u(x)\cdot v(x)$, dann gilt $f'=u'\cdot v+u\cdot v'$. Du leitest immer nur **einen** Faktor ab und lässt den anderen stehen. Dann zählst du beide Produkte zusammen.
+T Stell dir ein Rechteck mit den Seiten $u$ und $v$ vor. Wächst $u$ ein wenig, kommt an einer Seite ein Streifen dazu, so lang wie $v$. Wächst $v$, kommt ein Streifen dazu, so lang wie $u$. Darum gibt es **zwei Summanden**. Die winzige Ecke verschwindet im Grenzwert.
+T Ist ein Faktor nur eine Zahl, brauchst du die Produktregel nicht. Dann genügt die Faktorregel.
+K $(u\cdot v)'=u'\cdot v+u\cdot v'$
+K Jeder Faktor wird genau einmal abgeleitet.
+K Zahl mal Funktion: Faktorregel genügt.
+E Mit Sinus :: $(x\cdot\sin x)'=1\cdot\sin x+x\cdot\cos x$
+D Produktregel :: $(u\cdot v)'=u'\cdot v+u\cdot v'$
+D Faktor :: Teil eines Produkts
+D Summand :: Teil einer Summe
+M Produktregel :: (u\cdot v)'=u'\cdot v+u\cdot v' :: Erster abgeleitet mal zweiter, plus erster mal zweiter abgeleitet.
+B Mit der Produktregel ableiten :: Leite $f(x)=x^3\cdot e^x$ ab. :: $f'(x)=(x^3+3x^2)\,e^x$
+B> Faktoren benennen. :: u=x^3,\quad v=e^x
+B> Beide ableiten. :: u'=3x^2,\quad v'=e^x
+B> In die Regel einsetzen. :: f'(x)=3x^2\cdot e^x+x^3\cdot e^x
+B> $e^x$ ausklammern. :: f'(x)=(x^3+3x^2)\,e^x
+B Woher die Regel kommt :: Leite die Produktregel aus der Definition her. :: $(uv)'=u'v+uv'$
+B> Differenzenquotient mit $x+h$ statt $x$ und $x$ statt $x_0$. :: \frac{u(x+h)v(x+h)-u(x)v(x)}{h}
+B> Im Zähler denselben Term abziehen und wieder dazuzählen. :: \frac{u(x+h)v(x+h)-u(x+h)v(x)+u(x+h)v(x)-u(x)v(x)}{h}
+B> In zwei Brüche aufteilen und ausklammern. :: u(x+h)\cdot\frac{v(x+h)-v(x)}{h}+v(x)\cdot\frac{u(x+h)-u(x)}{h}
+B> $h$ gegen $0$: Aus $u(x+h)$ wird $u(x)$, die Brüche werden Ableitungen. :: u(x)\cdot v'(x)+v(x)\cdot u'(x)
+S Warum zwei Summanden?
+N Probe mit $x^5=x^2\cdot x^3$: Richtig ist $5x^4$. Multiplizierst du nur die Ableitungen, erhältst du $2x\cdot 3x^2=6x^3$. Das ist **falsch**.
+N Mit der Produktregel stimmt es: $2x\cdot x^3+x^2\cdot 3x^2=2x^4+3x^4=5x^4$.
+Q Was ist $(x\cdot e^x)'$?
++ $e^x+x\,e^x$
+- $1\cdot e^x$
+- $e^x+x$
+! $u'=1$ und $v'=e^x$: $1\cdot e^x+x\cdot e^x$.
+P Welcher Ausdruck ist $(x^2\cdot\cos x)'$?
++ $2x\cos x-x^2\sin x$
+- $2x\cos x+x^2\sin x$
+- $-2x\sin x$
+! $(\cos x)'=-\sin x$ bringt das Minus.
+P# Es ist $u(1)=2$, $u'(1)=3$, $v(1)=4$ und $v'(1)=5$. Berechne $(u\cdot v)'(1)$. :: 22 ! $3\cdot 4+2\cdot 5=12+10=22$.
+S Produktregel oder nicht?
+N Bei $7\cdot\sin x$ ist $7$ nur eine Zahl. Die **Faktorregel** gibt sofort $7\cos x$.
+N Ein Produkt von Polynomen kannst du auch zuerst ausmultiplizieren. Beide Wege geben dasselbe.
+Q Wo brauchst du die Produktregel wirklich?
++ $x\cdot\ln x$
+- $5\cdot\ln x$
+- $x+\ln x$
+! Nur hier hängen beide Faktoren von $x$ ab und stehen als Produkt da.
+P# Leite $f(x)=(x+1)(x^2+3)$ ab. :: 3*x^2+2*x+3 ! $1\cdot(x^2+3)+(x+1)\cdot 2x=3x^2+2x+3$.
+P# Leite $f(x)=x\cdot\ln x$ ab. :: ln(x)+1 ! $1\cdot\ln x+x\cdot\frac{1}{x}=\ln x+1$.
+W $(3x^2)'$ geht auch mit der Produktregel. :: $0\cdot x^2+3\cdot 2x=6x$. Die Faktorregel ist nur kürzer.
+W In der Produktregel darfst du $u$ und $v$ vertauschen. :: Die zwei Summanden tauschen dann den Platz, die Summe bleibt gleich.
+F $(u\cdot v)'=u'\cdot v'$ :: Bei $x\cdot x$ gäbe das $1$ statt $2x$.
+F Bei $x^2\cdot\sin x$ gibt die Produktregel $2x\cos x$. :: Es sind zwei Summanden: $2x\sin x+x^2\cos x$.
+C Die Produktregel hat zwei ___, die zusammengezählt werden. :: Summanden :: So heissen die Teile einer Summe.
+O Bringe die Schritte der Produktregel in Ordnung :: $u$ und $v$ festlegen :: $u'$ und $v'$ berechnen :: in $u'v+uv'$ einsetzen :: zusammenfassen
+Z Was kommt im Rechteck dazu, wenn nur $u$ um $\Delta u$ wächst?
++ ein Streifen $\Delta u\cdot v$
+- ein Streifen $u\cdot\Delta v$
+- ein Streifen $\Delta u\cdot\Delta v$
+! Der neue Streifen ist $\Delta u$ breit und so lang wie die Seite $v$.
+X Was ist $(x^2\cdot e^x)'$?
++ $(x^2+2x)\,e^x$
+- $2x\,e^x$
+- $(x^2+2)\,e^x$
+! $2x\,e^x+x^2e^x$.
+X Was ist $(\sin x\cdot\cos x)'$?
++ $\cos^2 x-\sin^2 x$
+- $-\cos x\cdot\sin x$
+- $\cos^2 x+\sin^2 x$
+! $\cos x\cdot\cos x+\sin x\cdot(-\sin x)$.
+X Wie gross ist $f'(0)$ für $f(x)=(x+4)\cdot e^x$?
++ $5$
+- $1$
+- $4$
+! $f'(x)=e^x+(x+4)e^x$, bei $0$ also $1+4$.
+X Welchen Term fügt man bei der Herleitung im Zähler ein und zieht ihn wieder ab?
++ $u(x+h)\,v(x)$
+- $u(x)\,v(x)$
+- $u(x+h)\,v(x+h)$
+! Er verbindet die beiden vorhandenen Produkte und lässt sich je einmal ausklammern.
+FIG 2.1 0
+TPL 2:t1 2:t2
+
+== Die Quotientenregel
+FROM 3 1
+HOOK Beim Bruch kommt es auf die Reihenfolge an. Ein Merkspruch hilft.
+GOAL Du leitest einen Bruch von zwei Funktionen mit der Quotientenregel ab.
+T Ist $f(x)=\frac{u(x)}{v(x)}$, dann gilt $f'=\frac{u'\cdot v-u\cdot v'}{v^2}$. Der Zähler sieht aus wie die Produktregel, aber mit **Minus**. Unten steht der alte Nenner im Quadrat.
+T Wegen des Minus ist die Reihenfolge wichtig. Merkhilfe: **NAZ minus ZAN**. Das heisst Nenner mal Ableitung des Zählers, minus Zähler mal Ableitung des Nenners.
+T Steht im Nenner nur eine Zahl, genügt die Faktorregel. Steht im Zähler nur eine Zahl und unten eine Potenz, schreibst du den Bruch als Potenz.
+K $\left(\frac{u}{v}\right)'=\frac{u'\cdot v-u\cdot v'}{v^2}$
+K NAZ minus ZAN, alles durch den Nenner im Quadrat.
+K Klammern um den Zähler setzen, sonst geht beim Minus ein Vorzeichen verloren.
+E Bruch :: $\left(\frac{x}{x+1}\right)'=\frac{1\cdot(x+1)-x\cdot 1}{(x+1)^2}=\frac{1}{(x+1)^2}$
+D Quotient :: Ergebnis einer Division, hier der Bruch $\frac{u}{v}$
+D Quotientenregel :: Regel für die Ableitung eines Bruchs $\frac{u}{v}$
+D NAZ minus ZAN :: Nenner mal Ableitung des Zählers minus Zähler mal Ableitung des Nenners
+M Quotientenregel :: \left(\frac{u}{v}\right)'=\frac{u'\cdot v-u\cdot v'}{v^2} :: Gilt dort, wo $v(x) \neq 0$ ist.
+M Tangens :: (\tan x)'=\frac{1}{\cos^2 x}=1+\tan^2 x :: Folgt aus $\tan x=\frac{\sin x}{\cos x}$.
+B Einen Bruch ableiten :: Leite $f(x)=\frac{x^2}{x-3}$ ab. :: $f'(x)=\frac{x^2-6x}{(x-3)^2}$
+B> Zähler und Nenner benennen und ableiten. :: u=x^2,\ u'=2x,\quad v=x-3,\ v'=1
+B> In die Regel einsetzen. :: f'(x)=\frac{2x(x-3)-x^2\cdot 1}{(x-3)^2}
+B> Den Zähler zusammenfassen, den Nenner stehen lassen. :: f'(x)=\frac{x^2-6x}{(x-3)^2}
+B Der Tangens :: Leite $\tan x=\frac{\sin x}{\cos x}$ ab. :: $(\tan x)'=\frac{1}{\cos^2 x}$
+B> Einsetzen, mit $u'=\cos x$ und $v'=-\sin x$. :: \frac{\cos x\cdot\cos x-\sin x\cdot(-\sin x)}{\cos^2 x}
+B> Minus mal Minus gibt Plus. :: \frac{\cos^2 x+\sin^2 x}{\cos^2 x}
+B> Es gilt $\sin^2 x+\cos^2 x=1$. :: \frac{1}{\cos^2 x}
+S Einsetzen mit Klammern
+N Für $f(x)=\frac{2x+1}{x+5}$ ist $u'=2$ und $v'=1$. Der Zähler wird $2(x+5)-(2x+1)\cdot 1$.
+N Achte auf die **Klammer** nach dem Minus: $2x+10-2x-1=9$. Also ist $f'(x)=\frac{9}{(x+5)^2}$.
+Q Was ist die Ableitung von $f(x)=\frac{x}{x+4}$?
++ $\frac{4}{(x+4)^2}$
+- $\frac{-4}{(x+4)^2}$
+- $\frac{4}{x+4}$
+! $1\cdot(x+4)-x\cdot 1=4$, und der Nenner wird quadriert.
+P# Berechne $f'(1)$ für $f(x)=\frac{x^2}{x+1}$. :: 3/4 ! $f'(x)=\frac{2x(x+1)-x^2}{(x+1)^2}$, bei $1$ also $\frac{4-1}{4}$.
+P Jemand schreibt für $\frac{3x}{x-2}$: Zähler $3x\cdot 1-3(x-2)$. Was ist falsch?
++ Die Reihenfolge ist vertauscht
+- Es müsste ein Plus stehen
+- $3x$ ist falsch abgeleitet
+! Richtig ist $3(x-2)-3x\cdot 1=-6$. Vertauscht kommt das falsche Vorzeichen heraus.
+S Brauche ich die Regel überhaupt?
+N $\frac{x^3}{5}$ ist $\frac{1}{5}x^3$. Die Faktorregel gibt $\frac{3}{5}x^2$. Und $\frac{5}{x^3}=5x^{-3}$ gibt mit der **Potenzregel** $-15x^{-4}$.
+N Hängen Zähler und Nenner beide von $x$ ab und lässt sich nichts kürzen, nimmst du die Quotientenregel.
+Q Welcher Bruch braucht die Quotientenregel?
++ $\frac{\sin x}{x}$
+- $\frac{\sin x}{4}$
+- $\frac{4}{x^2}$
+! Hier hängen Zähler und Nenner von $x$ ab. Die anderen gehen mit Faktor- oder Potenzregel.
+P Was ist $\left(\frac{\sin x}{x}\right)'$?
++ $\frac{x\cos x-\sin x}{x^2}$
+- $\frac{\sin x-x\cos x}{x^2}$
+- $\frac{x\cos x+\sin x}{x^2}$
+! NAZ: $x\cos x$. ZAN: $\sin x\cdot 1$. Dazwischen steht Minus.
+P# Berechne $f'(0)$ für $f(x)=\frac{e^x}{x+1}$. :: 0 ! $\frac{e^x(x+1)-e^x}{(x+1)^2}$, bei $0$ also $\frac{1-1}{1}=0$.
+W Im Nenner der Ableitung steht der alte Nenner im Quadrat. :: So verlangt es die Regel, der Nenner ist $v^2$.
+W $\left(\frac{x^2}{7}\right)'=\frac{2x}{7}$ :: Der Faktor $\frac{1}{7}$ bleibt stehen.
+F $\left(\frac{u}{v}\right)'=\frac{u'}{v'}$ :: Bei $\frac{x^2}{x}=x$ gäbe das $2x$ statt $1$.
+F Im Zähler der Quotientenregel darf man die beiden Produkte vertauschen. :: Dazwischen steht ein Minus. Vertauscht ändert sich das Vorzeichen.
+C Im Zähler der Quotientenregel steht zwischen den beiden Produkten ein ___. :: Minus | - | Minuszeichen :: Bei der Produktregel steht dort ein Plus.
+Z Wofür steht «NAZ» in der Merkhilfe?
++ Nenner mal Ableitung des Zählers
+- Nenner minus Ableitung des Zählers
+- Nenner abgeleitet mal Zähler
+! Das ist der Teil vor dem Minus, also $v\cdot u'$.
+X Was ist $\left(\frac{x+1}{x-1}\right)'$?
++ $\frac{-2}{(x-1)^2}$
+- $\frac{2}{(x-1)^2}$
+- $\frac{2x}{(x-1)^2}$
+! $1\cdot(x-1)-(x+1)\cdot 1=-2$.
+X Was ist $(\tan x)'$?
++ $\frac{1}{\cos^2 x}$
+- $\frac{1}{\sin^2 x}$
+- $\frac{\cos x}{-\sin x}$
+! Im Zähler steht $\cos^2 x+\sin^2 x=1$.
+X Für welches $x$ ist $f'(x)=0$ bei $f(x)=\frac{x}{x^2+9}$?
++ $x=3$ und $x=-3$
+- $x=0$
+- für kein $x$
+! Zähler: $(x^2+9)-x\cdot 2x=9-x^2=0$.
+X Was ist $\left(\frac{\ln x}{x}\right)'$?
++ $\frac{1-\ln x}{x^2}$
+- $\frac{\ln x-1}{x^2}$
+- $\frac{1}{x}$
+! $\frac{1}{x}\cdot x-\ln x\cdot 1=1-\ln x$.
+TPL 2:t3 2:t5 2:h1 2:h3
