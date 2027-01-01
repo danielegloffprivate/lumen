@@ -1,0 +1,161 @@
+# Was ein Katalysator tut | 🏔️
+SUM Erklären, was Aktivierungsenergie ist und wie ein Katalysator eine Reaktion schneller macht.
+SRC Wikibooks – Anorganische Chemie für Schüler, Reaktionskinetik | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Reaktionskinetik
+SRC Serlo – Katalysator | https://de.serlo.org/chemie/77224/katalysator
+SRC Wikibooks – Anorganische Chemie für Schüler, Metalle und Redoxreaktionen & Energiediagramm | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Metalle_und_Redoxreaktionen_&_Energiediagramm
+LIC CC BY-SA 4.0
+
+== Die Aktivierungsenergie
+FROM 1 3
+HOOK Holz und Luft liegen jahrelang nebeneinander. Erst ein Streichholz bringt das Feuer.
+GOAL Du erklärst mit Stössen und Aktivierungsenergie, warum Reaktionen verschieden schnell sind.
+T Damit Teilchen reagieren, müssen sie **zusammenstossen**. Nicht jeder Stoss führt zu einer Reaktion: Die Teilchen müssen genug Energie haben und in einer passenden Richtung aufeinandertreffen.
+T Die Energie, die es mindestens braucht, heisst **Aktivierungsenergie** $E_A$. Stell dir einen Berg zwischen zwei Tälern vor. Auch wenn das Ziel tiefer liegt, muss der Ball zuerst über den Berg.
+T Im **Energiediagramm** siehst du das: links die Edukte, in der Mitte der Gipfel, rechts die Produkte. $E_A$ ist die Höhe vom Edukt bis zum Gipfel. $\Delta H$ ist der Unterschied zwischen Produkten und Edukten.
+T Eine Reaktion läuft schneller bei höherer **Temperatur** (mehr Teilchen schaffen den Berg), bei höherer **Konzentration** (mehr Stösse) und bei feiner Verteilung fester Stoffe (grössere Oberfläche).
+K Wirksamer Stoss: genug Energie und passende Richtung.
+K Hohe Aktivierungsenergie bedeutet langsame Reaktion.
+K $E_A$ bestimmt das Tempo, $\Delta H$ die umgesetzte Wärme.
+E Anzünden :: Das Streichholz liefert die Aktivierungsenergie. Danach liefert die exotherme Reaktion sie selbst.
+E Kühlschrank :: Tiefere Temperatur, weniger wirksame Stösse: Das Essen verdirbt langsamer.
+D Aktivierungsenergie $E_A$ :: Mindestenergie, damit die Teilchen reagieren können
+D wirksamer Stoss :: Zusammenstoss, der zu einer Reaktion führt
+D Energiediagramm :: Zeichnung, die den Energieverlauf von den Edukten zu den Produkten zeigt
+D Reaktionsgeschwindigkeit :: Mass dafür, wie schnell sich Konzentrationen bei einer Reaktion ändern
+M Aus dem Diagramm ablesen :: E_A = E_{\text{Gipfel}} - E_{\text{Edukte}} \qquad \Delta H = E_{\text{Produkte}} - E_{\text{Edukte}} :: Beides misst du ab der Höhe der Edukte.
+S Das Diagramm lesen
+N Edukte bei $50$ kJ/mol, Gipfel bei $130$ kJ/mol, Produkte bei $20$ kJ/mol: $E_A=130-50=80$ kJ/mol und $\Delta H=20-50=-30$ kJ/mol. Die Reaktion ist **exotherm**.
+Q# Edukte $40$, Gipfel $100$, Produkte $60$ (kJ/mol). Wie gross ist $E_A$ in kJ/mol? :: 60 ! $100-40=60$.
+P# Edukte $40$, Gipfel $100$, Produkte $60$ (kJ/mol). Wie gross ist $\Delta H$ in kJ/mol? :: 20 ! $60-40=+20$. Die Reaktion ist endotherm.
+P Eine Reaktion ist stark exotherm und läuft bei Raumtemperatur trotzdem nicht merklich. Warum?
++ Die Aktivierungsenergie ist hoch
+- Die Reaktionsenthalpie ist negativ
+- Die Produkte liegen höher
+! Der Berg ist zu hoch, auch wenn das Tal dahinter tief liegt.
+S Schneller machen
+N Bei doppelter Konzentration treffen sich die Teilchen öfter. Bei höherer Temperatur sind sie schneller, und **viel mehr** von ihnen haben genug Energie.
+N Darum brennen Holzspäne schneller als ein Holzklotz: Mehr Oberfläche berührt die Luft.
+Q Warum beschleunigt Wärme eine Reaktion?
++ Mehr Teilchen erreichen die Aktivierungsenergie
+- Der Berg der Aktivierungsenergie wird niedriger
+- Die Teilchen stossen seltener, aber genauer zusammen
+! Der Berg bleibt gleich hoch. Die Teilchen haben mehr Schwung.
+P Wie reagiert Kalk mit Säure am schnellsten?
++ als feines Pulver in warmer Säure
+- als ganzes Stück in warmer Säure
+- als feines Pulver in kalter Säure
+! Grosse Oberfläche und hohe Temperatur helfen beide.
+W Nicht jeder Zusammenstoss führt zu einer Reaktion. :: Energie und Richtung müssen stimmen.
+W $E_A$ misst man von den Edukten bis zum Gipfel. :: Die Produkte spielen dafür keine Rolle.
+F Exotherme Reaktionen brauchen keine Aktivierungsenergie. :: Auch Papier muss man anzünden.
+F Je negativer $\Delta H$, desto schneller die Reaktion. :: Das Tempo hängt von $E_A$ ab, nicht von $\Delta H$.
+C Die Mindestenergie für eine Reaktion heisst ___. :: Aktivierungsenergie :: Sie bringt die Teilchen über den Berg.
+Z Was entscheidet über das Tempo einer Reaktion?
++ Die Höhe der Aktivierungsenergie
+- Die Masse der Produkte
+- Das Vorzeichen von $\Delta H$
+! Je höher der Berg, desto weniger Teilchen kommen hinüber.
+X Edukte $70$, Gipfel $150$, Produkte $20$ (kJ/mol). Was stimmt?
++ $E_A=80$, $\Delta H=-50$
+- $E_A=130$, $\Delta H=-50$
+- $E_A=80$, $\Delta H=+50$
+! $150-70=80$ und $20-70=-50$.
+X Was braucht ein wirksamer Stoss?
++ Genug Energie und passende Richtung
+- Nur eine möglichst grosse Masse
+- Nur eine möglichst hohe Konzentration
+! Hohe Konzentration macht Stösse häufiger, aber nicht wirksamer.
+X Warum verdirbt Milch im Kühlschrank langsamer?
++ Weniger Teilchen haben genug Energie
+- Die Aktivierungsenergie wird null
+- Die Milch hat eine kleinere Masse
+! Bei tiefer Temperatur sind die Teilchen langsamer.
+X Mehlstaub kann explodieren, ein Mehlsack nicht. Warum?
++ Die Oberfläche ist viel grösser
+- Der Staub ist ein anderer Stoff
+- Der Staub braucht keinen Sauerstoff
+! Fast jedes Körnchen ist von Luft umgeben.
+FIG 2.0 intro
+FIG 2.3 0 :: Lies ab: Edukte 50, Gipfel 130, Produkte 20 kJ/mol. Von den Edukten zum Gipfel sind es 80, von den Edukten zu den Produkten −30.
+
+== Der Katalysator: ein Weg mit niedrigerem Berg
+FROM 1 2
+HOOK Ein Stoff hilft mit, und am Schluss ist er unverändert wieder da.
+GOAL Du erklärst, wie ein Katalysator wirkt und was er nicht verändert.
+T Ein **Katalysator** macht eine Reaktion schneller und liegt am Ende wieder **unverbraucht** vor. Eine kleine Menge genügt darum für sehr viel Stoff.
+T Er eröffnet einen anderen Reaktionsweg mit **kleinerer Aktivierungsenergie**. Bei gleicher Temperatur schaffen nun viel mehr Teilchen den Berg.
+T Unterwegs verbindet er sich kurz mit einem Edukt. Diese **Zwischenstufe** reagiert weiter, und der Katalysator wird wieder frei. Der Kreislauf beginnt von vorn.
+T Nicht verändert werden die Energie der Edukte und der Produkte. Also bleibt auch $\Delta H$ gleich. Hin- und Rückreaktion werden beide schneller. Mehr Produkt, als ohne ihn möglich wäre, entsteht nicht, es entsteht nur früher.
+K Katalysator: kleinere Aktivierungsenergie, schnellere Reaktion.
+K Er wird nicht verbraucht.
+K $\Delta H$ bleibt gleich.
+E Auto :: Platin, Palladium und Rhodium im Abgaskatalysator helfen bei $\mathrm{2\,CO + 2\,NO \rightarrow 2\,CO_2 + N_2}$. Aus giftigen Gasen werden weniger schädliche.
+E Körper :: Das Enzym Amylase im Speichel beschleunigt den Abbau von Stärke zu Zucker.
+D Katalysator :: Stoff, der eine Reaktion beschleunigt und dabei nicht verbraucht wird
+D Zwischenstufe :: Verbindung, die unterwegs entsteht und gleich weiterreagiert
+D Enzym :: Katalysator in Lebewesen, fast immer ein Protein
+S Der neue Weg
+N Ohne Katalysator: $E_A=75$ kJ/mol. Mit Katalysator: $E_A=50$ kJ/mol. Der Gipfel sinkt um $25$ kJ/mol. Start und Ziel bleiben auf **gleicher Höhe**.
+Q Was verändert der Katalysator im Energiediagramm?
++ Die Höhe des Gipfels
+- Die Höhe der Edukte
+- Die Höhe der Produkte
+! Nur der Weg dazwischen wird anders.
+P# Edukte $30$, Gipfel mit Katalysator $80$, Produkte $10$ (kJ/mol). Wie gross ist $\Delta H$ in kJ/mol? :: -20 ! $10-30=-20$, mit oder ohne Katalysator.
+P Warum läuft die Reaktion mit Katalysator schneller?
++ Mehr Stösse haben genug Energie
+- Die Teilchen werden wärmer
+- Es sind mehr Edukte vorhanden
+! Die nötige Energie ist kleiner, darum reichen mehr Stösse aus.
+S Ein Kreislauf
+N Vereinfacht mit Katalysator K: $\mathrm{K + A \rightarrow KA}$, dann $\mathrm{KA + B \rightarrow AB + K}$. Insgesamt: $\mathrm{A + B \rightarrow AB}$. **K** steht am Anfang und am Ende.
+N Darum schreibt man den Katalysator nicht zu den Edukten, sondern **über den Pfeil**.
+Q Mit Katalysator K läuft $\mathrm{K + A \rightarrow KA}$ und dann $\mathrm{KA + B \rightarrow AB + K}$. Was ist KA?
++ Eine Zwischenstufe
+- Der Katalysator
+- Das Endprodukt
+! KA entsteht kurz und reagiert mit B weiter.
+P Du gibst $1$ g Katalysator zu. Wie viel ist nach der Reaktion davon da?
++ $1$ g
+- $0$ g
+- $2$ g
+! Er wird nicht verbraucht.
+P Ein Zuckerwürfel brennt schlecht. Mit etwas Asche darauf brennt er. Was ist die Asche?
++ Ein Katalysator
+- Ein Brennstoff
+- Ein Produkt
+! Asche brennt selbst nicht mehr. Sie senkt die Aktivierungsenergie.
+W Ein Katalysator nimmt an der Reaktion teil. :: Er bildet eine Zwischenstufe und wird danach wieder frei.
+W Enzyme sind Katalysatoren. :: Sie beschleunigen die Reaktionen in Lebewesen.
+F Mit Katalysator gibt eine Reaktion mehr Wärme ab. :: $\Delta H$ bleibt gleich.
+F Ein Katalysator liefert die fehlende Energie. :: Er liefert keine Energie, er senkt die nötige Aktivierungsenergie.
+C Ein Katalysator senkt die ___. :: Aktivierungsenergie :: Die Höhe des Berges.
+O Ordne den Kreislauf :: Katalysator verbindet sich mit einem Edukt :: Zwischenstufe entsteht :: Zwischenstufe reagiert mit dem zweiten Edukt :: Produkt löst sich :: Katalysator ist wieder frei
+Z Was gilt für einen Katalysator?
++ Er wird nicht verbraucht
+- Er macht die Reaktion exotherm
+- Er steht unter den Produkten
+! Am Ende liegt er wieder unverändert vor.
+X Eine Reaktion hat ohne Katalysator $E_A=90$ und $\Delta H=-40$ (kJ/mol). Was ist mit Katalysator möglich?
++ $E_A=55$, $\Delta H=-40$
+- $E_A=55$, $\Delta H=-75$
+- $E_A=90$, $\Delta H=-75$
+! Nur die Aktivierungsenergie sinkt.
+X Warum reicht wenig Katalysator für viel Stoff?
++ Er wird immer wieder frei
+- Er verwandelt sich in Produkt
+- Er hat eine sehr grosse Masse
+! Dasselbe Teilchen kann den Kreislauf sehr oft durchlaufen.
+X Was bewirkt der Abgaskatalysator im Auto?
++ Er beschleunigt den Umbau schädlicher Gase
+- Er filtert schädliche Gase wie ein Sieb heraus
+- Er kühlt den Motor und spart so Benzin
+! An der Oberfläche der Metalle reagieren zum Beispiel $\mathrm{CO}$ und $\mathrm{NO}$.
+X Was wird durch einen Katalysator nicht verändert?
++ Der Energieunterschied von Edukten und Produkten
+- Die Zeit, bis die Reaktion fertig abgelaufen ist
+- Der Weg, auf dem die Teilchen reagieren
+! $\Delta H$ hängt nur von Anfang und Ende ab.
+FIG 1.0 intro :: Ohne Katalysator müssen die Teilchen über den hohen Berg. Der Katalysator öffnet einen Weg mit niedrigerem Hügel. Anfang und Ende sind gleich.
+FIG 1.3 0
+FIG 1.2 1

@@ -1,0 +1,163 @@
+# Lewis-Formeln und Skelettformeln | 🧩
+SUM Lewis-Formeln mit der Oktettregel aufstellen und Skelettformeln lesen und zeichnen.
+SRC Wikibooks – Anorganische Chemie für Schüler, Die Atombindung | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Die_Atombindung
+SRC Serlo – Strukturformeln | https://de.serlo.org/chemie/160405/strukturformeln
+LIC CC BY-SA 4.0
+
+== Lewis-Formeln mit der Oktettregel
+FROM 1 2
+HOOK Ein Rezept in vier Schritten, und du zeichnest fast jedes kleine Molekül.
+GOAL Du stellst die Lewis-Formel einfacher Moleküle auf und prüfst die Oktettregel.
+T Die **Lewis-Formel** zeigt alle Valenzelektronen eines Moleküls. Jeder Strich ist ein Elektronenpaar. Striche zwischen Atomen sind Bindungen, Striche an einem Atom sind freie Paare.
+T Die **Oktettregel** sagt: Jedes Atom hat im Molekül acht Aussenelektronen um sich. Bindende Paare zählen dabei für beide Atome. **Wasserstoff** ist die Ausnahme, er braucht nur zwei.
+T So gehst du vor: 1. Valenzelektronen aller Atome zusammenzählen und durch zwei teilen, das gibt die Zahl der Striche. 2. Atome anordnen: Das Atom mit den meisten möglichen Bindungen kommt meist in die Mitte, H immer aussen. 3. Mit Einfachbindungen verbinden, übrige Striche als freie Paare verteilen. 4. Fehlt einem Atom etwas, wird aus einem freien Paar des Nachbarn eine Mehrfachbindung.
+T Für die Zahl der Bindungen gilt bei den Hauptgruppen IV bis VII: acht minus Gruppennummer. C hat vier, N drei, O zwei, F eine. Atome ab der dritten Periode, zum Beispiel Schwefel, halten sich nicht immer an die Oktettregel.
+K Striche insgesamt = Valenzelektronen geteilt durch zwei.
+K Jedes Atom ausser H braucht vier Striche um sich.
+K C vier Bindungen, N drei, O zwei, H und die Halogene eine.
+E Wasser $\mathrm{H_2O}$ :: $8$ Valenzelektronen, $4$ Striche: zwei Bindungen O–H und zwei freie Paare am O
+E Ammoniak $\mathrm{NH_3}$ :: $8$ Valenzelektronen, $4$ Striche: drei Bindungen und ein freies Paar am N
+D Lewis-Formel :: Formel, die alle bindenden und freien Elektronenpaare eines Moleküls zeigt
+D Oktettregel :: Atome in Molekülen haben meist acht Aussenelektronen, Wasserstoff zwei
+D Bindigkeit :: Zahl der Bindungen, die ein Atom üblicherweise eingeht
+M Zahl der Striche :: \text{Striche} = \frac{\text{Summe aller Valenzelektronen}}{2} :: Gilt für ungeladene Moleküle mit lauter Elektronenpaaren.
+B Kohlenstoffdioxid :: Stelle die Lewis-Formel von $\mathrm{CO_2}$ auf. :: $\mathrm{O{=}C{=}O}$ mit je zwei freien Paaren an jedem O
+B> Valenzelektronen zählen. :: 4 + 2 \cdot 6 = 16
+B> Zahl der Striche berechnen. :: 16 : 2 = 8
+B> C hat die meisten Bindungen und kommt in die Mitte. Zuerst Einfachbindungen. :: \mathrm{O{-}C{-}O} \quad (2 \text{ Striche})
+B> Sechs Striche bleiben. Gibst du jedem O drei freie Paare, hat C erst vier Elektronen. :: 2 + 6 = 8
+B> Je ein freies Paar jedes O wird zur Bindung. Jetzt hat jedes Atom acht. :: \mathrm{O{=}C{=}O}
+S Elektronen zählen
+N Bei Methan $\mathrm{CH_4}$ bringt C vier und jedes H ein Elektron mit: $4+4=8$. Das sind **vier Striche**, und alle vier werden C–H-Bindungen.
+Q# Wie viele Valenzelektronen hat $\mathrm{H_2S}$ insgesamt (S steht in Hauptgruppe VI)? :: 8 ! $6+2\cdot 1=8$.
+P# Wie viele Striche hat die Lewis-Formel von $\mathrm{CH_2O}$ (Formaldehyd)? :: 6 ! $4+2+6=12$ Elektronen, also $6$ Paare.
+P Welches Atom steht in $\mathrm{NF_3}$ in der Mitte?
++ N
+- Eines der F-Atome
+- Keines, es ist ein Ring
+! N kann drei Bindungen eingehen, F nur eine.
+S Striche verteilen und prüfen
+N Formaldehyd $\mathrm{CH_2O}$ hat sechs Striche: zwei C–H, eine C–O, drei bleiben. Alle drei ans O gesetzt, hat C erst **sechs** Elektronen. Also wird ein Paar zur zweiten C–O-Bindung: $\mathrm{C{=}O}$.
+N **Kontrolle**: C hat vier Bindungen, O hat zwei Bindungen und zwei freie Paare. Summe: $4+2=6$ Striche.
+Q Wie viele freie Paare hat das N-Atom in $\mathrm{NH_3}$?
++ eines
+- keines
+- drei
+! Vier Striche insgesamt, drei davon sind N–H-Bindungen.
+P Welche Formel von $\mathrm{HCN}$ erfüllt die Oktettregel?
++ H–C≡N mit einem freien Paar am N
+- H–C=N mit einem freien Paar am N
+- H–C–N mit drei freien Paaren am N
+! C braucht vier Bindungen: eine zu H und drei zu N. Insgesamt sind es $10$ Elektronen, also $5$ Striche.
+P# Wie viele freie Paare hat das Molekül $\mathrm{CO_2}$ insgesamt? :: 4 ! Acht Striche, vier davon in den zwei Doppelbindungen.
+W In $\mathrm{H_2O}$ hat Sauerstoff vier Elektronenpaare um sich. :: Zwei bindende und zwei freie, zusammen acht Elektronen.
+W Wasserstoff geht immer nur eine Bindung ein. :: Mit einem Paar ist seine Schale voll.
+F Freie Paare kannst du weglassen, weil sie nichts zählen. :: Ohne sie stimmt die Zahl der Valenzelektronen nicht.
+F In $\mathrm{CO_2}$ ist jedes O mit einer Einfachbindung gebunden. :: Dann hätte C nur vier Elektronen. Es sind zwei Doppelbindungen.
+C Die Regel, dass Atome acht Aussenelektronen anstreben, heisst ___. :: Oktettregel :: Okto bedeutet acht.
+O Ordne die Schritte zur Lewis-Formel :: Valenzelektronen zusammenzählen :: durch zwei teilen :: Atome anordnen und einfach verbinden :: freie Paare verteilen :: wo nötig Mehrfachbindungen bilden
+Z Wie viele Bindungen geht Stickstoff üblicherweise ein?
++ drei
+- fünf
+- zwei
+! Acht minus Gruppennummer fünf.
+X Wie viele Valenzelektronen hat $\mathrm{CCl_4}$?
++ $32$
+- $11$
+- $28$
+! $4+4\cdot 7=32$.
+X Welche Lewis-Formel hat $\mathrm{C_2H_4}$ (Ethen)?
++ eine C=C-Bindung, vier C–H
+- eine C–C-Bindung, vier C–H
+- eine C≡C-Bindung, vier C–H
+! $12$ Elektronen, also $6$ Striche: $2+4$. Jedes C hat dann vier Bindungen.
+X Wie viele freie Paare hat Sauerstoff in $\mathrm{H_2O}$?
++ $2$
+- $1$
+- $4$
+! Vier Striche minus zwei Bindungen.
+X Welches Molekül verletzt die Regel «C hat vier Bindungen»?
++ $\mathrm{CH_3}$ als fertiges Molekül
+- $\mathrm{CH_4}$ als fertiges Molekül
+- $\mathrm{C_2H_6}$ als fertiges Molekül
+! In $\mathrm{CH_3}$ hätte C nur drei Bindungen und ein einzelnes Elektron.
+FIG 1.0 intro
+FIG 1.1 0
+TPL 1:t1
+TPL {"id": "t2", "title": "Valenzelektronen eines Alkans", "skill": "Valenzelektronen zählen", "difficulty": 1, "text": "Wie viele Valenzelektronen hat das Molekül mit der Summenformel $\\mathrm{C_{ {x} }H_{ {y} }}$?", "params": [{"name": "x", "min": 2, "max": 8, "step": 1, "exclude": []}], "derived": [{"name": "y", "expr": "2*x+2"}, {"name": "n", "expr": "4*x+y"}], "constraints": [], "answers": [{"label": "Valenzelektronen", "kind": "number", "exprs": ["n"], "vars": [], "display": "{n}"}], "hint": "C hat 4, H hat 1 Valenzelektron.", "steps": ["C: $ {x} \\cdot 4 = {=4*x}$.", "H: $ {y} \\cdot 1 = {y}$.", "Summe: $ {n}$ Valenzelektronen."]}
+TPL {"id": "t3", "title": "Elektronenpaare eines Alkans", "skill": "Paare zählen", "difficulty": 2, "text": "Wie viele Elektronenpaare (Striche) zeichnest du für $\\mathrm{C_{ {x} }H_{ {y} }}$?", "params": [{"name": "x", "min": 2, "max": 8, "step": 1, "exclude": []}], "derived": [{"name": "y", "expr": "2*x+2"}, {"name": "n", "expr": "4*x+y"}, {"name": "p", "expr": "n/2"}], "constraints": [], "answers": [{"label": "Paare", "kind": "number", "exprs": ["p"], "vars": [], "display": "{p}"}], "hint": "Erst alle Valenzelektronen zählen, dann halbieren.", "steps": ["Valenzelektronen: $ {x} \\cdot 4 + {y} \\cdot 1 = {n}$.", "Paare: $ {n} / 2 = {p}$.", "Alle Paare sind bindend (C–C und C–H), freie Paare gibt es keine."]}
+TPL {"id": "t4", "title": "Valenzelektronen eines Alkohols", "skill": "Valenzelektronen zählen", "difficulty": 2, "text": "Wie viele Valenzelektronen hat das Molekül $\\mathrm{C_{ {x} }H_{ {y} }O}$?", "params": [{"name": "x", "min": 2, "max": 6, "step": 1, "exclude": []}], "derived": [{"name": "y", "expr": "2*x+2"}, {"name": "n", "expr": "4*x+y+6"}], "constraints": [], "answers": [{"label": "Valenzelektronen", "kind": "number", "exprs": ["n"], "vars": [], "display": "{n}"}], "hint": "O hat 6 Valenzelektronen.", "steps": ["C: $ {x} \\cdot 4 = {=4*x}$.", "H: $ {y}$.", "O: $6$.", "Summe: $ {n}$."]}
+
+== Skelettformeln lesen und zeichnen
+FROM 2
+HOOK Drei Striche im Zickzack, und schon steht ein Molekül mit 14 Atomen da.
+GOAL Du liest aus einer Skelettformel alle Atome heraus und zeichnest sie selbst.
+T Grosse Kohlenstoffmoleküle würden mit allen Atomen unübersichtlich. Die **Skelettformel** zeigt nur das Gerüst.
+T Die Regeln: Jeder Strich ist eine Bindung. An jeder **Ecke** und an jedem **Ende** sitzt ein C-Atom. H-Atome an C zeichnest du nicht. Alle anderen Atome schreibst du hin, zum Beispiel O, N oder Cl, und auch die H-Atome, die an ihnen hängen: OH, $\mathrm{NH_2}$.
+T Die verborgenen H-Atome findest du mit der Bindigkeit: Jedes C hat vier Bindungen. Ziehe die gezeichneten ab, der Rest sind H-Atome. Ein Doppelstrich zählt zwei.
+K Ecke oder Ende ohne Buchstabe ist ein C-Atom.
+K H-Atome an einem C: vier minus gezeichnete Bindungen.
+K Andere Atome und ihre H-Atome stehen immer da.
+E Butan $\mathrm{C_4H_{10}}$ :: Zickzack aus drei Strichen: zwei Enden mit je $3$ H, zwei Ecken mit je $2$ H
+E Ethanol $\mathrm{C_2H_5OH}$ :: ein Strich für C–C, ein Strich zum OH
+D Skelettformel :: Formel, die nur das Gerüst aus Bindungen zeigt, ohne H-Atome an C
+D Ecke :: Knick oder Verzweigung im Gerüst, steht für ein C-Atom
+D Heteroatom :: Atom im Gerüst, das weder C noch H ist
+M H-Atome an einem C :: \text{H} = 4 - \text{gezeichnete Bindungen} :: Doppelbindung zählt zwei, Dreifachbindung drei.
+B Vom Zickzack zur Summenformel :: Ein Zickzack besteht aus vier Strichen. Der erste ist ein Doppelstrich. Wie heisst die Summenformel? :: $\mathrm{C_5H_{10}}$
+B> Enden und Ecken zählen. :: 2 + 3 = 5 \text{ C-Atome}
+B> Ende mit Doppelstrich: zwei Bindungen gezeichnet. :: 4 - 2 = 2
+B> Ecke daneben: Doppelstrich und Einfachstrich. :: 4 - 3 = 1
+B> Zwei weitere Ecken und das andere Ende. :: 2 + 2 + 3 = 7
+B> Zusammenzählen. :: 2 + 1 + 7 = 10 \text{ H-Atome}
+S Verborgene Atome finden
+N Ein Zickzack aus **vier** Strichen hat zwei Enden und drei Ecken, also fünf C-Atome. Es ist Pentan, $\mathrm{C_5H_{12}}$.
+N Ein Ende hat eine gezeichnete Bindung, also **drei** H. Eine Ecke hat zwei, also zwei H.
+Q# Wie viele C-Atome hat ein Zickzack aus fünf Strichen? :: 6 ! Ein C mehr als Striche: zwei Enden und vier Ecken.
+P# Von einer Ecke einer Skelettformel gehen drei Einfachstriche aus. Wie viele H-Atome trägt dieses C? :: 1 ! $4-3=1$.
+P# Von einer Ecke einer Skelettformel gehen ein Doppelstrich und ein Einfachstrich aus. Wie viele H trägt dieses C? :: 1 ! $2+1=3$ Bindungen, es bleibt eine.
+S Von der Lewis-Formel zur Skelettformel
+N Lass alle H-Atome an C weg, dann die Buchstaben C. Zeichne die Kette als **Zickzack**, damit du jede Ecke siehst. OH, NH und andere Atome bleiben stehen.
+Q Wie zeichnest du Propan-1-ol, $\mathrm{CH_3CH_2CH_2OH}$?
++ Zickzack aus drei Strichen, am Ende OH
+- Zickzack aus vier Strichen, am Ende OH
+- Zickzack aus drei Strichen ohne Buchstaben
+! Zwei Striche verbinden die drei C-Atome, der dritte führt zum OH. Drei Striche ohne Buchstaben wären Butan.
+P Welche H-Atome musst du in einer Skelettformel zeichnen?
++ Die an O oder N
+- Die an den Enden der Kette
+- Die an jeder Ecke
+! H an C lässt du weg, H an anderen Atomen schreibst du hin.
+W Ein einzelner Strich ohne Buchstaben steht für Ethan. :: Zwei Enden, also zwei C-Atome mit je drei H: $\mathrm{C_2H_6}$.
+W Ein Cl-Atom muss in der Skelettformel stehen. :: Nur C und die H an C lässt man weg.
+F In der Skelettformel fehlen H-Atome, also hat das Molekül keine. :: Sie sind da, man zeichnet sie nur nicht.
+F Ein Ende ohne Buchstabe ist ein H-Atom. :: Es ist ein C-Atom mit seinen H-Atomen, meist $\mathrm{CH_3}$.
+C An jeder Ecke ohne Buchstabe sitzt ein ___-Atom. :: C :: Das Gerüst organischer Moleküle.
+Z Eine Skelettformel ist ein Sechseck ohne Buchstaben. Wie viele C-Atome hat es?
++ $6$
+- $7$
+- $12$
+! Jede Ecke ist ein C-Atom. Enden gibt es im Ring nicht.
+X Ein Zickzack aus drei Strichen (nur Einfachbindungen): Welche Summenformel hat es?
++ $\mathrm{C_4H_{10}}$
+- $\mathrm{C_3H_8}$
+- $\mathrm{C_4H_8}$
+! Zwei Enden mit je drei H und zwei Ecken mit je zwei H: $6+4=10$.
+X Wie viele H trägt in einer Skelettformel ein C am Ende mit einem Doppelstrich?
++ $2$
+- $3$
+- $1$
+! $4-2=2$.
+X Eine Skelettformel ist ein Sechseck aus lauter Einfachstrichen. Wie viele H-Atome hat es?
++ $12$
+- $6$
+- $14$
+! Sechs Ecken mit je zwei gezeichneten Bindungen tragen je zwei H.
+X Was bedeutet in einer Skelettformel der Buchstabe N an einer Ecke?
++ Dort sitzt ein N statt eines C
+- Dort hängt ein N zusätzlich am C
+- Dort fehlen alle H-Atome
+! Ohne Buchstabe wäre es ein C-Atom.
+FIG 2.0 intro
+FIG 2.1 0 :: Hexan: Vom Ende geht nur ein Strich aus. Zu vier Bindungen fehlen drei, das sind drei verborgene H-Atome (blau). Wie viele H trägt das C mit dem Fragezeichen?
+TPL 2:t5 2:t6 2:h4

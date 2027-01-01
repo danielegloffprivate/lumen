@@ -1,0 +1,89 @@
+# Was die Ordnungszahl verrät | 🔢
+SUM Aus der Ordnungszahl Element, Kernladung, Elektronenzahl und Valenzelektronen bestimmen.
+SRC Serlo – Das Periodensystem der Elemente | https://de.serlo.org/chemie/152324/das-periodensystem-der-elemente
+SRC Serlo – Schalenmodell | https://de.serlo.org/chemie/158205/schalenmodell
+LIC CC BY-SA 4.0
+
+== Von der Ordnungszahl zu den Valenzelektronen
+FROM 1 2
+HOOK Eine einzige Zahl genügt, und du kennst das ganze Atom.
+GOAL Du bestimmst aus $Z$ das Element, die Kernladung und die Zahl der Valenzelektronen.
+T Die **Ordnungszahl** $Z$ ist die Nummer eines Elements im Periodensystem. Sie ist gleich der Anzahl Protonen im Kern.
+T Daraus folgt die **Kernladung**: Jedes Proton trägt eine positive Elementarladung $e$. Ein Kern mit $Z=8$ hat die Ladung $+8e$. Im neutralen Atom hat es auch acht Elektronen.
+T Verteile die Elektronen auf die Schalen ($2$, $8$, $8$, Rest), dann siehst du die **Valenzelektronen**.
+T Das Periodensystem verrät dasselbe auf einen Blick. Die Zeile heisst **Periode** und gibt die Zahl der besetzten Schalen an. Die Spalte heisst **Gruppe**. Bei den acht Hauptgruppen (I bis VIII) ist die Gruppennummer gleich der Zahl der Valenzelektronen. Ausnahme: Helium steht in VIII, hat aber nur $2$.
+K $Z$ = Protonen = Kernladung in $e$ = Elektronen im neutralen Atom.
+K Periode: Zahl der Schalen. Hauptgruppe: Zahl der Valenzelektronen.
+K Zählt man die Spalten von 1 bis 18, entspricht Spalte 13 der Hauptgruppe III und Spalte 18 der Hauptgruppe VIII.
+E $Z=15$ :: Phosphor, Kernladung $+15e$, Schalen $2, 8, 5$, also $5$ Valenzelektronen: Periode 3, Hauptgruppe V.
+D Ordnungszahl :: Anzahl Protonen im Kern, zugleich Platznummer im Periodensystem
+D Kernladung :: positive Ladung des Kerns, $+Ze$
+D Elementarladung $e$ :: kleinste Ladungsmenge, Betrag der Ladung eines Protons oder Elektrons
+D Periode :: Zeile des Periodensystems
+D Hauptgruppe :: eine der acht Spalten I bis VIII mit gleicher Zahl von Valenzelektronen
+B Das ganze Atom aus einer Zahl :: Ein Atom hat $Z=13$. Bestimme Element, Kernladung und Valenzelektronen. :: Aluminium, $+13e$, $3$ Valenzelektronen
+B> Nummer 13 im Periodensystem suchen. :: Z=13 \Rightarrow \mathrm{Al}
+B> Dreizehn Protonen geben die Kernladung. :: +13e
+B> Elektronen verteilen. :: 13 = 2 + 8 + 3
+B> Die äusserste Schale ablesen. :: 3
+S Element und Kernladung
+N Magnesium hat $Z=12$. Der Kern enthält $12$ Protonen und trägt die Ladung $+12e$. Neutronen ändern daran nichts, denn sie sind **ungeladen**.
+Q# Wie gross ist die Kernladung von Silicium ($Z=14$) in Elementarladungen? :: 14 ! Vierzehn Protonen mit je einer positiven Ladung.
+P Ein Kern hat die Ladung $+6e$. Was steht fest?
++ Es ist Kohlenstoff
+- Das Atom hat sechs Neutronen
+- Die Massenzahl ist sechs
+! Sechs Protonen heisst $Z=6$. Die Neutronenzahl kennst du damit nicht.
+S Valenzelektronen bestimmen
+N Schwefel hat $Z=16$. Aus $2$, $8$, $6$ folgen **sechs** Valenzelektronen. Im Periodensystem steht er in Hauptgruppe VI.
+N Auch rückwärts geht es: Periode 2 und Hauptgruppe IV heisst $2$ innen und $4$ aussen, also $Z=6$.
+Q# Wie viele Valenzelektronen hat ein Atom mit $Z=17$? :: 7 ! $2$, $8$, $7$.
+P# Ein Element steht in Periode 3 und Hauptgruppe II. Welche Ordnungszahl hat es? :: 12 ! $2+8+2=12$.
+P# Calcium hat $Z=20$. Wie viele Valenzelektronen hat es? :: 2 ! $2$, $8$, $8$, $2$.
+S Grössere Elemente
+N Für Elemente nach Calcium reicht das einfache Füllen nicht, denn zwischen II und III stehen die **Nebengruppen**. Bei Hauptgruppen liest du einfach die Gruppennummer ab: Brom ($Z=35$) steht in VII und hat $7$ Valenzelektronen.
+Q Barium ($Z=56$) steht in Hauptgruppe II. Wie viele Valenzelektronen hat es?
++ $2$
+- $6$
+- $56$
+! Hauptgruppe II bedeutet zwei. Die $6$ ist die Nummer der Periode.
+P Welches Element hat eine andere Zahl von Valenzelektronen als seine Hauptgruppennummer?
++ Helium
+- Neon
+- Argon
+! Helium hat nur zwei Elektronen, steht aber bei den Edelgasen in VIII.
+W Die Ordnungszahl ist gleich der Anzahl Protonen. :: Darum heisst sie auch Protonenzahl.
+W Alle Elemente der Hauptgruppe I haben ein Valenzelektron. :: Die Gruppennummer zählt die Valenzelektronen.
+F Die Kernladung wächst mit jedem Neutron. :: Neutronen sind ungeladen.
+F Ein Element in Periode 3 hat drei Valenzelektronen. :: Die Periode zählt die Schalen, nicht die Valenzelektronen.
+C Die Zeilen im Periodensystem heissen ___. :: Perioden :: Sie geben die Zahl der Schalen an.
+O Ordne den Weg von der Ordnungszahl zur Hauptgruppe :: Ordnungszahl ablesen :: Zahl der Elektronen gleichsetzen :: Elektronen auf die Schalen verteilen :: äusserste Schale abzählen
+Z Was gibt die Hauptgruppennummer an?
++ Die Zahl der Valenzelektronen
+- Die Zahl der besetzten Schalen
+- Die Zahl der Neutronen
+! Die Schalen zählt die Periode.
+X Ein neutrales Atom hat $Z=9$. Was stimmt?
++ Kernladung $+9e$, sieben Valenzelektronen
+- Kernladung $+7e$, neun Valenzelektronen
+- Kernladung $+9e$, neun Valenzelektronen
+! $9=2+7$.
+X Welche Ordnungszahl gehört zu Periode 3, Hauptgruppe IV?
++ $14$
+- $12$
+- $34$
+! $2+8+4=14$.
+X Was haben Lithium ($Z=3$) und Natrium ($Z=11$) gemeinsam?
++ ein Valenzelektron
+- drei besetzte Schalen
+- dieselbe Kernladung
+! $2, 1$ und $2, 8, 1$.
+X Iod steht in Periode 5 und Hauptgruppe VII. Wie viele Valenzelektronen hat es?
++ $7$
+- $5$
+- $12$
+! Nur die Hauptgruppe zählt.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.3 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5

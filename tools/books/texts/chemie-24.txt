@@ -1,0 +1,178 @@
+# Das Prinzip von Le Châtelier | 🎚️
+SUM Voraussagen, wohin sich ein Gleichgewicht bei Änderung von Konzentration, Druck oder Temperatur verschiebt.
+SRC Serlo – Prinzip von Le Chatelier/Prinzip des kleinsten Zwangs | https://de.serlo.org/chemie/80903/prinzip-von-le-chatelierprinzip-des-kleinsten-zwangs
+SRC Wikibooks – Anorganische Chemie für Schüler, Das chemische Gleichgewicht | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler:_Das_chemische_Gleichgewicht
+LIC CC BY-SA 4.0
+
+== Konzentration und Druck
+FROM 1 2
+HOOK Stör ein Gleichgewicht, und es wehrt sich.
+GOAL Du sagst voraus, wohin sich ein Gleichgewicht verschiebt, wenn du Konzentration oder Druck änderst.
+T Das **Prinzip von Le Châtelier** lautet: Stört man ein Gleichgewicht, so verschiebt es sich so, dass die Störung **kleiner** wird. Danach stellt sich ein neues Gleichgewicht ein.
+T «Nach rechts verschieben» heisst: Die Hinreaktion läuft eine Zeit lang schneller, es entsteht mehr Produkt. «Nach links» heisst: mehr Edukt.
+T **Konzentration:** Gibst du einen gasförmigen oder gelösten Stoff dazu, wird er teilweise verbraucht. Das Gleichgewicht verschiebt sich von ihm weg. Entfernst du einen Stoff, wird er nachgebildet. Es verschiebt sich zu ihm hin.
+T **Druck:** Er zählt nur, wenn Gase beteiligt sind. Gasteilchen machen den Druck. Presst du das Gemisch zusammen, weicht es auf die Seite mit **weniger Gasteilchen** aus. Sind auf beiden Seiten gleich viele, passiert nichts.
+K Die Verschiebung macht die Störung kleiner, aber nicht ganz rückgängig.
+K Stoff dazu: weg von ihm. Stoff weg: hin zu ihm.
+K Druck rauf: zur Seite mit weniger Gasteilchen.
+E Ammoniak :: $\mathrm{N_2 + 3\,H_2 \rightleftharpoons 2\,NH_3}$: links $4$, rechts $2$ Gasteilchen. Hoher Druck fördert Ammoniak.
+E Mineralwasser :: Öffnest du die Flasche, sinkt der Druck, und gelöstes $\mathrm{CO_2}$ wird wieder zu Gas. Das sprudelt.
+D Prinzip von Le Châtelier :: Ein gestörtes Gleichgewicht verschiebt sich so, dass die Störung kleiner wird
+D Verschiebung nach rechts :: Es entsteht mehr Produkt, bis ein neues Gleichgewicht erreicht ist
+D Ausbeute :: Anteil des Produkts, den man im Verhältnis zum möglichen Höchstwert erhält
+B Druck erhöhen :: Wohin verschiebt sich $\mathrm{2\,SO_2(g) + O_2(g) \rightleftharpoons 2\,SO_3(g)}$ bei höherem Druck? :: nach rechts
+B> Gasteilchen links zählen. :: 2 + 1 = 3
+B> Gasteilchen rechts zählen. :: 2
+B> Vergleichen: Rechts sind es weniger. :: 2 < 3
+B> Höherer Druck fördert die Seite mit weniger Gasteilchen. :: \Rightarrow \text{nach rechts}
+S Konzentration ändern
+N Essigsäure und Ethanol bilden einen Duftstoff (Ester) und Wasser: Säure + Alkohol $\rightleftharpoons$ Ester + Wasser. Destilliert man den Ester laufend ab, wird er **nachgebildet**. So erhält man viel mehr davon.
+Q Bei Säure + Alkohol $\rightleftharpoons$ Ester + Wasser gibst du mehr Alkohol dazu. Was passiert?
++ Es verschiebt sich nach rechts
+- Es verschiebt sich nach links
+- Es ändert sich nichts
+! Der zugegebene Alkohol wird teilweise verbraucht, dabei entsteht mehr Ester.
+P Bei Säure + Alkohol $\rightleftharpoons$ Ester + Wasser entfernst du Wasser. Wohin verschiebt es sich?
++ Nach rechts
+- Nach links
+- Gar nicht
+! Wasser steht rechts und wird nachgebildet.
+P Bei $\mathrm{N_2 + 3\,H_2 \rightleftharpoons 2\,NH_3}$ gibst du $\mathrm{NH_3}$ dazu. Was entsteht vermehrt?
++ $\mathrm{N_2}$ und $\mathrm{H_2}$
+- nur $\mathrm{N_2}$
+- noch mehr $\mathrm{NH_3}$
+! Das Gleichgewicht weicht nach links aus und verbraucht einen Teil des Ammoniaks.
+S Druck ändern
+N Zähle nur **Gase**, also Stoffe mit (g). Feste (s) und flüssige (l) Stoffe zählen nicht mit.
+N Bei $\mathrm{C(s) + CO_2(g) \rightleftharpoons 2\,CO(g)}$ sind es links ein Gasteilchen, rechts zwei. Hoher Druck verschiebt nach **links**.
+Q# Wie viele Mol Gas stehen links in $\mathrm{N_2(g) + 3\,H_2(g) \rightleftharpoons 2\,NH_3(g)}$? :: 4 ! $1+3=4$.
+P Der Druck auf $\mathrm{H_2(g) + I_2(g) \rightleftharpoons 2\,HI(g)}$ wird erhöht. Was passiert?
++ Es verschiebt sich nicht
+- Es verschiebt sich nach rechts
+- Es verschiebt sich nach links
+! Auf beiden Seiten sind es zwei Gasteilchen.
+P Bei $\mathrm{CaCO_3(s) \rightleftharpoons CaO(s) + CO_2(g)}$ wird der Druck gesenkt. Wohin verschiebt es sich?
++ Nach rechts
+- Nach links
+- Gar nicht
+! Kleiner Druck fördert die Seite mit mehr Gasteilchen. Nur $\mathrm{CO_2}$ ist ein Gas.
+W Entfernt man laufend ein Produkt, entsteht mehr davon. :: Das Gleichgewicht verschiebt sich immer wieder nach rechts.
+W Höherer Druck fördert die Seite mit weniger Gasteilchen. :: Weniger Teilchen machen weniger Druck.
+F Nach einer Störung kehrt alles genau in den alten Zustand zurück. :: Es entsteht ein neues Gleichgewicht, die Störung wird nur kleiner.
+F Druck verschiebt jedes Gleichgewicht. :: Nur wenn sich die Zahl der Gasteilchen unterscheidet.
+C Erhöht man den Druck, weicht das Gleichgewicht auf die Seite mit weniger ___ aus. :: Gasteilchen :: Sie verursachen den Druck.
+Z Was passiert, wenn du ein gasförmiges oder gelöstes Edukt zugibst?
++ Es entsteht mehr Produkt
+- Es entsteht weniger Produkt
+- Die Reaktion hört auf
+! Die Störung wird kleiner, indem ein Teil verbraucht wird.
+X $\mathrm{N_2O_4(g) \rightleftharpoons 2\,NO_2(g)}$ wird zusammengepresst. Wohin verschiebt es sich?
++ Nach links
+- Nach rechts
+- Gar nicht
+! Links ist ein Gasteilchen, rechts sind zwei.
+X Säure + Alkohol $\rightleftharpoons$ Ester + Wasser: Wie erhöhst du die Ausbeute an Ester?
++ Ester laufend abdestillieren
+- Wasser laufend zugeben
+- Alkohol laufend entfernen
+! Was du wegnimmst, wird nachgebildet.
+X Bei welcher Reaktion fördert hoher Druck die Produkte?
++ $\mathrm{2\,CO(g) + O_2(g) \rightleftharpoons 2\,CO_2(g)}$
+- $\mathrm{N_2(g) + O_2(g) \rightleftharpoons 2\,NO(g)}$
+- $\mathrm{CaCO_3(s) \rightleftharpoons CaO(s) + CO_2(g)}$
+! Nur hier nimmt die Zahl der Gasteilchen ab: von $3$ auf $2$.
+X Warum sprudelt eine Mineralwasserflasche beim Öffnen?
++ Der Druck sinkt, gelöstes $\mathrm{CO_2}$ wird Gas
+- Der Druck steigt, das Wasser beginnt zu sieden
+- Die Luft löst sich und verdrängt das Wasser
+! Das System weicht auf die Seite mit mehr Gasteilchen aus.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+
+== Temperatur und Ammoniaksynthese
+FROM 1 2
+HOOK Bei Ammoniak wollen Tempo und Ausbeute genau das Gegenteil.
+GOAL Du sagst Verschiebungen bei Erwärmen und Abkühlen voraus und erklärst den Kompromiss in der Industrie.
+T Ist die Hinreaktion exotherm, so ist die Rückreaktion **endotherm**, und umgekehrt. Denk dir die Wärme wie einen Stoff in der Gleichung: $\mathrm{N_2 + 3\,H_2 \rightleftharpoons 2\,NH_3} + \text{Wärme}$.
+T **Erwärmen** fördert die endotherme Richtung, denn sie verbraucht Wärme. **Abkühlen** fördert die exotherme Richtung, denn sie liefert Wärme.
+T Die Ammoniaksynthese (**Haber-Bosch-Verfahren**) ist in der Hinrichtung exotherm. Tiefe Temperatur gäbe viel Ammoniak, aber die Reaktion wäre viel zu langsam. Man wählt darum einen Kompromiss: etwa $400$ bis $500$ °C, hohen Druck von etwa $200$ bar und einen Katalysator aus Eisen.
+T Der Katalysator verschiebt das Gleichgewicht **nicht**. Er macht es nur schneller erreichbar. Zudem kühlt man das Gasgemisch laufend ab: Das Ammoniak wird flüssig und fliesst ab, das restliche Gas geht zurück.
+K Erwärmen: endotherme Richtung. Abkühlen: exotherme Richtung.
+K Ein Katalysator verschiebt nichts.
+K Temperatur ändert Lage und Tempo zugleich.
+E Braunes Gas :: $\mathrm{2\,NO_2 \rightleftharpoons N_2O_4}$ ist nach rechts exotherm. $\mathrm{NO_2}$ ist braun, $\mathrm{N_2O_4}$ farblos. In Eiswasser wird das Gas heller, in heissem Wasser dunkler.
+D exotherme Richtung :: Reaktionsrichtung, die Wärme abgibt
+D endotherme Richtung :: Reaktionsrichtung, die Wärme aufnimmt
+D Haber-Bosch-Verfahren :: Herstellung von Ammoniak aus Stickstoff und Wasserstoff in der Industrie
+B Abkühlen :: $\mathrm{2\,SO_2 + O_2 \rightleftharpoons 2\,SO_3}$ hat $\Delta H=-198$ kJ/mol. Wohin verschiebt Abkühlen? :: nach rechts
+B> Vorzeichen deuten. :: \Delta H < 0 \Rightarrow \text{Hinreaktion exotherm}
+B> Abkühlen nimmt Wärme weg. :: \text{gefördert wird, was Wärme liefert}
+B> Das ist die Hinreaktion. :: \Rightarrow \text{nach rechts, mehr } \mathrm{SO_3}
+S Erwärmen und abkühlen
+N Das Vorzeichen von $\Delta H$ gehört immer zur **Hinreaktion**, so wie die Gleichung dasteht. Positiv heisst: Erwärmen verschiebt nach rechts.
+Q $\mathrm{N_2 + O_2 \rightleftharpoons 2\,NO}$ hat $\Delta H=+180$ kJ/mol. Was passiert beim Erwärmen?
++ Es entsteht mehr $\mathrm{NO}$
+- Es entsteht weniger $\mathrm{NO}$
+- Die Menge $\mathrm{NO}$ bleibt gleich
+! Die Hinreaktion ist endotherm und wird durch Wärme gefördert. Darum entsteht $\mathrm{NO}$ im heissen Motor.
+P Ein Kolben mit $\mathrm{NO_2}$ (braun) und $\mathrm{N_2O_4}$ (farblos) kommt in heisses Wasser. Was siehst du?
++ Es wird dunkler braun
+- Es wird fast farblos
+- Die Farbe bleibt gleich
+! Wärme fördert die endotherme Richtung zu $\mathrm{NO_2}$.
+P Eine Gleichung hat $\Delta H=-50$ kJ/mol. Womit erhältst du mehr Produkt?
++ Mit tieferer Temperatur
+- Mit höherer Temperatur
+- Mit einem Katalysator
+! Die exotherme Hinreaktion wird durch Abkühlen gefördert.
+S Der Kompromiss bei Ammoniak
+N Hoher Druck hilft doppelt: $4$ Gasteilchen werden zu $2$, und die Teilchen stossen öfter zusammen. Bei der Temperatur gibt es einen **Zielkonflikt**: kühl für die Ausbeute, heiss für das Tempo.
+Q Warum stellt man Ammoniak nicht bei Raumtemperatur her?
++ Die Reaktion wäre viel zu langsam
+- Es entstünde gar kein Gleichgewicht
+- Das Ammoniak würde sofort zerfallen
+! Die Ausbeute wäre gut, aber man würde ewig warten.
+P Was bewirkt der Eisenkatalysator bei der Ammoniaksynthese?
++ Das Gleichgewicht stellt sich schneller ein
+- Das Gleichgewicht verschiebt sich nach rechts
+- Die Hinreaktion wird stärker exotherm
+! Hin- und Rückreaktion werden gleich stark beschleunigt.
+P Warum entfernt man bei der Ammoniaksynthese das Ammoniak laufend?
++ So wird ständig neues gebildet
+- So sinkt die Aktivierungsenergie
+- So wird der Katalysator verbraucht
+! Entfernen eines Produkts verschiebt nach rechts.
+W Abkühlen fördert die exotherme Richtung. :: Sie liefert einen Teil der fehlenden Wärme nach.
+W Bei Ammoniak erhöht hoher Druck die Ausbeute. :: Rechts stehen weniger Gasteilchen.
+F Erwärmen fördert immer die Produkte. :: Nur wenn die Hinreaktion endotherm ist.
+F Ein Katalysator erhöht die Menge Ammoniak im Gleichgewicht. :: Die Lage bleibt gleich, es geht nur schneller.
+C Erwärmen verschiebt ein Gleichgewicht in die ___ Richtung. :: endotherme :: Diese Richtung verbraucht Wärme.
+O Ordne das Vorgehen bei einer Temperaturänderung :: Vorzeichen von $\Delta H$ ablesen :: exotherme und endotherme Richtung bestimmen :: fragen, ob Wärme zugeführt oder entzogen wird :: Richtung angeben, die dem entgegenwirkt
+Z Was ändert die Lage eines Gleichgewichts nicht?
++ Ein Katalysator
+- Eine höhere Temperatur
+- Das Entfernen eines Produkts
+! Er beschleunigt nur das Einstellen.
+X $\mathrm{N_2 + 3\,H_2 \rightleftharpoons 2\,NH_3}$ ist nach rechts exotherm. Was gibt die höchste Ausbeute?
++ tiefe Temperatur, hoher Druck
+- hohe Temperatur, hoher Druck
+- tiefe Temperatur, tiefer Druck
+! Kühl fördert exotherm, hoher Druck fördert weniger Gasteilchen.
+X $\mathrm{CaCO_3(s) \rightleftharpoons CaO(s) + CO_2(g)}$ ist nach rechts endotherm. Womit brennt man Kalk am besten?
++ Mit grosser Hitze und Abzug für das Gas
+- Mit grosser Hitze und dichtem Deckel
+- Mit tiefer Temperatur und Abzug für das Gas
+! Hitze fördert die endotherme Richtung, entweichendes $\mathrm{CO_2}$ wird nachgebildet.
+X Beim Erwärmen entsteht mehr Edukt. Was gilt für die Hinreaktion?
++ Sie ist exotherm
+- Sie ist endotherm
+- Sie ist katalysiert
+! Wärme fördert die Rückreaktion, also ist diese endotherm.
+X Was passiert mit einem Gleichgewicht bei höherer Temperatur immer?
++ Es stellt sich schneller ein
+- Es verschiebt sich nach rechts
+- Es enthält mehr Gasteilchen
+! Beide Reaktionen werden schneller. Die Richtung der Verschiebung hängt von $\Delta H$ ab.
+FIG 2.0 0
+FIG 2.3 1

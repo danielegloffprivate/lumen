@@ -1,0 +1,97 @@
+# Lewis-Schreibweise der Atome | ✏️
+SUM Hauptgruppenatome mit ihren Valenzelektronen als Punkte und Striche zeichnen.
+SRC Serlo – Strukturformeln | https://de.serlo.org/chemie/160405/strukturformeln
+SRC Wikibooks – Anorganische Chemie für Schüler, Die Atombindung | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Die_Atombindung
+LIC CC BY-SA 4.0
+
+== Punkte und Striche um das Symbol
+FROM 1 2
+HOOK Ein Buchstabe und ein paar Punkte zeigen dir, wie viele Bindungen ein Atom eingeht.
+GOAL Du zeichnest die Lewis-Schreibweise jedes Hauptgruppenatoms.
+T In der **Lewis-Schreibweise** steht das Elementsymbol für den Kern und alle inneren Elektronen. Rundherum zeichnest du nur die **Valenzelektronen**. Ihre Zahl ist die Nummer der Hauptgruppe.
+T Ein einzelnes Elektron ist ein **Punkt**. Zwei Elektronen zusammen sind ein Paar, gezeichnet als zwei Punkte oder als **Strich**.
+T Denk dir vier Seiten um das Symbol: oben, rechts, unten, links. Zuerst bekommt jede Seite einen Punkt. Erst ab dem fünften Elektron bildest du Paare.
+T Die einzelnen Punkte zeigen, wie viele Bindungen ein Nichtmetallatom üblicherweise eingeht. Stickstoff hat ein Paar und drei einzelne Punkte, also geht er drei Bindungen ein.
+T Ausnahme Helium: Es hat nur zwei Elektronen. Weil seine Schale damit voll ist, zeichnest du ein Paar.
+K Gezeichnet werden nur die Valenzelektronen.
+K Zuerst vier einzelne Punkte, dann Paare.
+K Einzelne Punkte bei Nichtmetallen: Zahl der üblichen Bindungen.
+E Kohlenstoff (IV) :: vier einzelne Punkte
+E Sauerstoff (VI) :: zwei Paare und zwei einzelne Punkte
+E Neon (VIII) :: vier Paare, also vier Striche
+D Lewis-Schreibweise :: Elementsymbol mit den Valenzelektronen als Punkte und Striche
+D Elektronenpaar :: zwei Elektronen, die zusammen gezeichnet werden
+D einzelnes Elektron :: Elektron ohne Partner, gezeichnet als Punkt
+B Schwefel zeichnen :: Schwefel steht in Hauptgruppe VI. Wie sieht seine Lewis-Schreibweise aus? :: zwei Paare und zwei einzelne Punkte
+B> Zahl der Valenzelektronen ablesen. :: \text{Hauptgruppe VI} \Rightarrow 6
+B> Jeder Seite einen Punkt geben. :: 6 - 4 = 2 \text{ bleiben übrig}
+B> Die restlichen Punkte zu vorhandenen setzen. :: 2 \text{ Paare} + 2 \text{ einzelne}
+S Nur die äussersten zählen
+N Natrium hat $11$ Elektronen: $2, 8, 1$. Zehn davon stecken im Symbol. Gezeichnet wird **ein Punkt**.
+N Silicium hat $14$ Elektronen, aber nur vier aussen. Es sieht gleich aus wie Kohlenstoff, nur mit dem Symbol $\mathrm{Si}$.
+Q# Wie viele Valenzelektronen zeichnest du bei Phosphor ($Z=15$)? :: 5 ! $2, 8, 5$. Phosphor steht in Hauptgruppe V.
+P Welches Atom hat in der Lewis-Schreibweise gleich viele Punkte wie Magnesium?
++ Calcium
+- Natrium
+- Aluminium
+! Magnesium und Calcium stehen beide in Hauptgruppe II.
+P# Wie viele Elektronen von Chlor ($Z=17$) stecken im Symbol und werden nicht gezeichnet? :: 10 ! $2+8=10$ innere Elektronen, sieben aussen.
+S Einzeln oder als Paar?
+N Sauerstoff hat sechs Valenzelektronen. Vier Punkte kommen auf vier Seiten. Der fünfte und der sechste setzen sich dazu: **zwei Paare, zwei einzelne**.
+N Faustregel ab fünf: Zahl der Paare gleich Valenzelektronen minus vier.
+Q Wie sieht Fluor (Hauptgruppe VII) in der Lewis-Schreibweise aus?
++ drei Paare und ein Punkt
+- zwei Paare und drei Punkte
+- sieben einzelne Punkte
+! $7-4=3$ Paare, $7-6=1$ einzelner Punkt.
+P# Wie viele Paare hat Stickstoff (Hauptgruppe V) in der Lewis-Schreibweise? :: 1 ! $5-4=1$. Dazu kommen drei einzelne Punkte.
+P Warum zeichnest du bei Kohlenstoff keine Paare?
++ Vier Elektronen verteilen sich auf vier Seiten
+- Kohlenstoff hat gar keine Valenzelektronen
+- Kohlenstoff hat eine voll besetzte Aussenschale
+! Paare entstehen erst ab dem fünften Elektron.
+S Was die Punkte verraten
+N Ein einzelnes Elektron kann mit dem eines anderen Atoms ein gemeinsames Paar bilden. Stickstoff mit drei einzelnen Punkten verbindet sich darum mit **drei** H-Atomen zu $\mathrm{NH_3}$.
+Q Wie viele H-Atome bindet ein Sauerstoffatom?
++ zwei
+- vier
+- sechs
+! Es hat zwei einzelne Elektronen. So entsteht $\mathrm{H_2O}$.
+P Welches Atom geht normalerweise keine Bindungen ein?
++ Neon
+- Kohlenstoff
+- Wasserstoff
+! Neon hat vier Paare und kein einzelnes Elektron.
+W Kohlenstoff und Silicium haben gleich viele Punkte. :: Beide stehen in Hauptgruppe IV.
+W Ein Strich bedeutet zwei Elektronen. :: Strich und zwei Punkte sind zwei Schreibweisen für ein Paar.
+F In der Lewis-Schreibweise zeichnet man alle Elektronen des Atoms. :: Nur die Valenzelektronen.
+F Sauerstoff hat sechs einzelne Punkte. :: Er hat zwei Paare und zwei einzelne Elektronen.
+C Zwei Elektronen zusammen zeichnest du als Strich. Er steht für ein Elektronen___. :: paar :: Zwei, die zusammengehören.
+Z Was steht für die inneren Elektronen?
++ Das Elementsymbol
+- Die einzelnen Punkte
+- Die Striche
+! Das Symbol steht für den Kern und alle inneren Schalen.
+X Welches Atom hat ein Paar und drei einzelne Punkte?
++ N
+- C
+- O
+! Fünf Valenzelektronen: Hauptgruppe V.
+X Wie zeichnest du Aluminium ($Z=13$)?
++ drei einzelne Punkte
+- ein Paar und ein Punkt
+- dreizehn Punkte
+! $2, 8, 3$, und drei Punkte verteilen sich auf drei Seiten.
+X Wie viele einzelne Elektronen hat Chlor?
++ $1$
+- $3$
+- $7$
+! Sieben Valenzelektronen: drei Paare und eines allein.
+X Warum zeichnet man Helium mit einem Paar?
++ Seine einzige Schale ist mit zwei Elektronen voll
+- Es hat im Ganzen acht Elektronen in der Aussenschale
+- Es steht in Hauptgruppe II bei den Metallen
+! In die erste Schale passen nur zwei Elektronen.
+FIG 1.0 intro
+FIG 1.1 1
+FIG 1.3 2

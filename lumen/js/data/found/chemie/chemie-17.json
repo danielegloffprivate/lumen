@@ -1,1 +1,320 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Wie sich ein Salz in Wasser löst","emoji":"🧂","summary":"Wasserdipole ziehen Ionen aus dem Gitter, umhüllen sie mit einer Hydrathülle, und die Energiebilanz aus Gitterenergie und Hydratationsenergie entscheidet über Löslichkeit, Erwärmung oder Abkühlung.","sources":[{"kind":"url","name":"Lösungsvorgang von Salzen in Wasser (Serlo)","url":"https://de.serlo.org/chemie/77187/loesungsvorgang-von-salzen-in-wasser"},{"kind":"url","name":"Das Lösen von Salzen (Die Chemie-Schule)","url":"https://www.chemie-schule.de/Anorganische_Chemie/Das_Loesen_von_Salzen.php"},{"kind":"url","name":"Hydratation (Wikipedia)","url":"https://de.wikipedia.org/wiki/Hydratation"}]},"groups":[{"title":"Lösen von Salzen","blocks":[{"title":"Vom Ionengitter zur Hydrathülle","emoji":"💧","lernziele":["chemie-17"],"sources":[{"source":1,"location":"Die beteiligten Teilchen; Der Lösungsvorgang; Bedeutung der Energiebeträge"},{"source":2,"location":"Abschnitte 1–3: Wechselwirkung, Energiebilanz, Formulierung"},{"source":3,"location":"Hydratation gelöster Ionen; Einflussfaktoren"}],"overview":["Ein Salz besteht aus einem **Ionengitter**: positiv geladene Kationen und negativ geladene Anionen. Wasser ist ein **Dipol**: Das Molekül hat eine teilweise positive Seite (δ+) und eine teilweise negative Seite (δ−).","Beim Lösen drehen sich die Wassermoleküle passend zu den Ionen. Die negative Seite zeigt zum Kation, die positive Seite zum Anion. So ziehen sie Ionen an Oberflächen und Kanten Stück für Stück aus dem Gitter. Dafür muss die **Gitterenergie** aufgebracht werden.","Die gelösten Ionen werden von Wassermolekülen umhüllt. Diese **Hydrathülle** entsteht durch Ion-Dipol-Wechselwirkung. Dabei wird die **Hydratationsenergie** frei. Man schreibt solche Ionen mit (aq), z. B. $\\mathrm{Na^+(aq)}$.","Ob es warm oder kalt wird, hängt vom Vergleich beider Energien ab. Ist die Hydratationsenergie grösser, erwärmt sich die Lösung (exotherm). Ist die Gitterenergie etwas grösser, kühlt sie ab (endotherm). Ist die Gitterenergie viel grösser, löst sich das Salz praktisch nicht."],"intro":{"hook":"Salz verschwindet in der Suppe. Aber wohin? Die Ionen sind noch da, nur gut verpackt in Wasser.","why":"Das Lösen von Salzen erklärt, warum Kühlkompressen kalt werden, warum manche Salze unlöslich sind und was das (aq) in Gleichungen bedeutet.","goals":["Du kannst erklären, wie Wasserdipole Ionen aus dem Gitter lösen.","Du kannst Hydratation und Hydrathülle beschreiben.","Du kannst mit Gitterenergie und Hydratationsenergie begründen, ob eine Lösung warm oder kalt wird.","Du kannst Lösungsgleichungen mit (aq) aufschreiben."]},"keyPoints":["Wasser ist ein Dipol mit δ+ (Wasserstoff-Seite) und δ− (Sauerstoff-Seite).","Wassermoleküle richten sich aus: δ− zum Kation, δ+ zum Anion.","Um Ionen aus dem Gitter zu lösen, muss die Gitterenergie aufgebracht werden.","Beim Bilden der Hydrathülle wird Hydratationsenergie frei.","In der Hydrathülle ist die Anziehung zwischen Kation und Anion stark geschwächt (in Wasser etwa 1/80 der Anziehung in Luft).","Hydratationsenergie ≥ Gitterenergie: Salz gut löslich; deutlich grösser: Lösung erwärmt sich.","Gitterenergie etwas grösser: Lösung kühlt ab; viel grösser: Salz unlöslich.","(aq) bedeutet: Ion ist von einer nicht genau bestimmten Zahl Wassermoleküle umhüllt."],"examples":[{"concept":"Lösungsgleichung","example":"$\\mathrm{MgCl_2 \\xrightarrow{H_2O} Mg^{2+}(aq) + 2\\,Cl^-(aq)}$. Die Ladungen gleichen sich aus: $+2$ und $2 \\cdot (-1)$."},{"concept":"Gut löslich vs. unlöslich","example":"Gitterenergie NaCl: 787 kJ/mol. Gitterenergie AgCl: 915 kJ/mol. NaCl löst sich gut, AgCl ist praktisch unlöslich, weil die Hydratationsenergie seine grössere Gitterenergie nicht deckt."},{"concept":"Abkühlung","example":"Calciumchlorid-Hexahydrat und Natriumhydrogencarbonat (Natron): Die Gitterenergie ist etwas grösser als die Hydratationsenergie. Die fehlende Energie kommt aus der Umgebung, die Lösung wird kälter."},{"concept":"Ausrichtung der Dipole","example":"Um ein $\\mathrm{Na^+}$-Ion zeigen die Sauerstoff-Seiten (δ−) der Wassermoleküle nach innen. Um ein $\\mathrm{Cl^-}$-Ion zeigen die Wasserstoff-Seiten (δ+) nach innen."},{"concept":"Ionengrösse","example":"Bei gleicher Ladung bilden kleinere Ionen eine grössere Hydrathülle als grössere Ionen. Anionen sind meist grösser als Kationen und daher schwächer hydratisiert."}],"story":{"title":"Das Rätsel der kalten Kompresse","setting":"Du arbeitest als Assistent im Chemielabor deiner Schule. Die Lehrerin gibt dir verschiedene Salze und ein Thermometer.","ending":"Du kannst jetzt jeden Lösungsvorgang erklären: Dipole ziehen, Hydrathüllen bilden sich, und die Energiebilanz entscheidet über warm, kalt oder unlöslich.","scenes":[{"heading":"Die Teilchen","narration":["Vor dir liegt ein Kochsalzkristall. Er besteht aus Na⁺- und Cl⁻-Ionen im Gitter. Im Becherglas ist Wasser, ein Dipol mit δ+ und δ−."],"challenge":{"prompt":"Warum kann Wasser überhaupt mit Ionen wechselwirken?","options":["Weil Wassermoleküle Teilladungen δ+ und δ− haben","Weil Wasser selbst vollständig aus Ionen besteht","Weil Wassermoleküle eine ganze Ladung tragen"],"answer":0,"explain":"Wasser ist ein Dipol. Seine Teilladungen werden von den Ionenladungen angezogen.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Im Wassermolekül trägt das O-Atom die Teilladung δ−. Die Teilladung δ+ sitzt an den ___.","answers":["Wasserstoffatomen","H-Atomen","Wasserstoff-Atomen","Wasserstoffen","H"],"hint":"Das andere Element im Molekül","explain":"Sauerstoff zieht die Elektronen stärker an. Darum sind die H-Atome leicht positiv."},{"type":"choice","prompt":"Kochsalz löst sich nicht in Hexan. Hexan-Moleküle haben fast keine Teilladungen. Was ist der Grund?","options":["Hexan kann die Ionen nicht anziehen und umhüllen","Hexan-Moleküle sind zu klein für die Ionen","Kochsalz hat in Hexan keine Ionen mehr"],"answer":0,"explain":"Nur ein Dipol wie Wasser zieht Ionen an. Ohne diese Anziehung bleiben die Ionen im Gitter."}]},{"heading":"Am Kristallrand","narration":["Du beobachtest mit der Lupe. Wassermoleküle lagern sich an Oberflächen und Kanten des Kristalls an. Ihre δ−-Seite zeigt zu Na⁺, ihre δ+-Seite zu Cl⁻."],"challenge":{"prompt":"Welche Seite des Wassermoleküls zeigt zu einem Cl⁻-Ion?","options":["Die Sauerstoff-Seite (δ−)","Die Wasserstoff-Seite (δ+)","Keine, Wasser meidet Anionen"],"answer":1,"explain":"Gegensätzliche Ladungen ziehen sich an: δ+ zeigt zum negativ geladenen Anion.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Zu einem Mg²⁺ dreht ein Wassermolekül sein ___-Atom.","answers":["Sauerstoff","O"],"hint":"Welches Atom trägt δ−?","explain":"Das Kation ist positiv und zieht die δ−-Seite an. Das ist das Sauerstoffatom."},{"type":"choice","prompt":"Bei welchem Ion zeigen die H-Atome des Wassers zum Ion hin?","options":["Al³⁺","K⁺","S²⁻"],"answer":2,"explain":"Die H-Atome sind δ+. Sie zeigen zum negativen Ion, hier zum Sulfid-Ion."}]},{"heading":"Raus aus dem Gitter","narration":["Ion für Ion wird herausgezogen. Das kostet Energie: die Gitterenergie. Jedes freie Ion wird sofort von Wasser umhüllt. Dabei wird Hydratationsenergie frei.","Diese Hülle aus Wassermolekülen heisst **Hydrathülle**. Sie wird durch die **Ion-Dipol-Wechselwirkung** zusammengehalten: Die Ladung des Ions zieht die Teilladungen des Wassers an."],"challenge":{"prompt":"Welche Energie wird beim Bilden der Hydrathülle frei?","options":["Gitterenergie","Ionisierungsenergie","Hydratationsenergie"],"answer":2,"explain":"Gitterenergie muss aufgebracht werden. Hydratationsenergie wird frei.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Die Anziehung zwischen einem Ion und den Teilladungen des Wassers heisst ___-Wechselwirkung.","answers":["Ion-Dipol","Ionen-Dipol"],"hint":"Zwei Wörter: das geladene Teilchen und das Molekül mit Teilladungen","explain":"Die ganze Ladung des Ions zieht die Teilladungen des Dipols an. Das hält die Hydrathülle zusammen."},{"type":"choice","prompt":"Jemand sagt: «Wasser zieht ganze NaCl-Teilchen aus dem Kristall.» Was stimmt?","options":["Richtig, NaCl bleibt als Paar zusammen","Falsch, jedes Ion wird einzeln herausgelöst und umhüllt","Falsch, das Wasser zerlegt NaCl in Atome"],"answer":1,"explain":"In der Lösung schwimmen Na⁺ und Cl⁻ getrennt, jedes mit eigener Hydrathülle. Es entstehen keine Atome."}]},{"heading":"Die Hülle als Schutzschild","narration":["Warum finden Na⁺ und Cl⁻ im Wasser nicht gleich wieder zusammen? Die Hydrathülle **schirmt sie ab**. Die Anziehung zwischen Kation und Anion sinkt in Wasser auf etwa 1/80 des Werts in Luft. Die Ladung der Ionen bleibt aber erhalten.","Die Hülle hat mehrere Schichten. Die erste haftet direkt am Ion. Weitere Wassermoleküle lagern sich über **Wasserstoffbrücken** an diese erste Schicht an."],"challenge":{"prompt":"Öl schwächt die Anziehung zwischen Ionen viel weniger als Wasser. Was erwartest du für Kochsalz in Öl?","options":["Die Ionen verlieren im Öl ihre Ladung","Die Ionen bleiben im Gitter beisammen","Die Ionen schwimmen einzeln im Öl"],"answer":1,"explain":"Ohne Hydrathülle schirmt nichts die Ionen voneinander ab. Kation und Anion ziehen sich weiter stark an, das Salz löst sich nicht."},"practice":[{"type":"number","prompt":"Zwei Ionen ziehen sich in Luft mit einer Kraft von 240 Einheiten an. Wasser schwächt die Kraft auf etwa $\\frac{1}{80}$. Wie viele Einheiten sind es in Wasser?","kind":"number","exprs":["240/80"],"vars":[],"explain":"In Wasser bleibt etwa 1/80 der Anziehung: 240 : 80 = 3."}]},{"heading":"Klein und stark geladen","narration":["Auch die Grösse zählt. Bei gleicher Ladung bildet das **kleinere Ion** die grössere Hydrathülle, weil das Wasser näher an die Ladung herankommt. Anionen sind meist grösser als Kationen und darum schwächer hydratisiert.","Auch die Ladung zählt. Ein **zweifach geladenes Ion** wie Ca²⁺ zieht das Wasser viel stärker an als Na⁺. Beim Umhüllen wird dann besonders viel Energie frei."],"challenge":{"prompt":"Li⁺ ist kleiner als K⁺. Was gilt für die Hydrathüllen?","options":["Die von K⁺ ist grösser","Beide sind gleich gross","Die von Li⁺ ist grösser"],"answer":2,"explain":"Beide Ionen sind einfach positiv. Am kleineren Li⁺ wirkt die Ladung aus kürzerem Abstand und bindet mehr Wasser.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"choice","prompt":"Mg²⁺ ist kleiner als K⁺ und Na⁺. Welches der drei Ionen bindet das Wasser am stärksten?","options":["K⁺, weil es am grössten ist","Alle gleich, weil alle positiv sind","Mg²⁺, weil es klein und zweifach geladen ist"],"answer":2,"explain":"Kleine Grösse und hohe Ladung verstärken beide die Anziehung. Mg²⁺ hat beides."}]},{"heading":"Das Thermometer steigt","narration":["Die Lehrerin gibt dir ein Salz, dessen Hydratationsenergie deutlich grösser ist als seine Gitterenergie. Du löst es auf."],"challenge":{"prompt":"Was zeigt das Thermometer?","options":["Die Temperatur steigt (exotherm)","Die Temperatur sinkt (endotherm)","Das Salz löst sich nicht"],"answer":0,"explain":"Mehr Energie wird frei als gebraucht. Der Überschuss erwärmt die Lösung.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Ein Lösungsvorgang, bei dem sich die Lösung erwärmt, verläuft ___.","answers":["exotherm"],"hint":"Vorsilbe für «hinaus»","explain":"Es wird mehr Hydratationsenergie frei, als das Gitter kostet. Der Rest geht als Wärme an die Lösung."},{"type":"number","prompt":"Ein Salz hat die Gitterenergie 770 kJ/mol und die Hydratationsenergie 820 kJ/mol. Wie viel Energie wird beim Lösen insgesamt frei? (in kJ/mol)","kind":"number","exprs":["820-770"],"vars":[],"explain":"820 − 770 = 50 kJ/mol. Dieser Überschuss erwärmt die Lösung."}]},{"heading":"Die kalte Kompresse","narration":["Jetzt löst du Calciumchlorid-Hexahydrat. Bei diesem Salz ist die Gitterenergie etwas grösser als die Hydratationsenergie.","Einen solchen Vorgang, der Wärme aufnimmt, nennt man **endotherm**. Auch Natron, also Natriumhydrogencarbonat, kühlt seine Lösung ab. Beim Lösen wird also nicht immer Wärme frei."],"challenge":{"prompt":"Woher kommt die fehlende Energie?","options":["Aus dem Kristallgitter selbst","Aus der Umgebung, die Lösung kühlt ab","Sie fehlt einfach, das Salz löst sich nie"],"answer":1,"explain":"Ist die Gitterenergie nur etwas grösser, nimmt der Vorgang Wärme aus der Umgebung auf. Die Lösung wird kälter.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Reicht die Hydratationsenergie knapp nicht aus, nimmt der Lösungsvorgang die fehlende Energie als ___ aus der Umgebung auf.","answers":["Wärme","Wärmeenergie"],"hint":"Man merkt es am Thermometer.","explain":"Der Umgebung fehlt diese Energie dann. Darum wird die Lösung kälter."},{"type":"choice","prompt":"Du suchst ein Salz für eine Kältekompresse. Welches passt? (Gitterenergie / Hydratationsenergie in kJ/mol)","options":["Salz A: 690 / 675","Salz B: 700 / 760","Salz C: 950 / 600"],"answer":0,"explain":"Bei A fehlt nur wenig Energie: Es löst sich und kühlt. B erwärmt die Lösung, C löst sich kaum."}]},{"heading":"Der Bodensatz","narration":["Zum Schluss gibst du Silberchlorid ins Wasser. Seine Gitterenergie (915 kJ/mol) ist viel höher als die von NaCl (787 kJ/mol). Am Boden bleibt weisser Feststoff liegen."],"challenge":{"prompt":"Warum löst sich AgCl praktisch nicht?","options":["Wasser kann Silber-Ionen nicht als Dipol anziehen","Die Gitterenergie ist viel grösser als die Hydratationsenergie","Die Hydratationsenergie ist viel grösser als die Gitterenergie"],"answer":1,"explain":"Ist die Gitterenergie viel grösser, reicht die Hydratation nicht, um die Ionen herauszulösen.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Ein Salz, dessen Gitterenergie viel grösser ist als die Hydratationsenergie, ist in Wasser praktisch ___.","answers":["unlöslich","nicht löslich","schwer löslich","schwerlöslich"],"hint":"Es bleibt als Bodensatz liegen.","explain":"Das Wasser kann die Ionen nicht aus dem Gitter holen, weil zu viel Energie fehlt."},{"type":"choice","prompt":"AgCl liegt am Boden des Glases. Ein Schüler will es durch langes Rühren ganz auflösen. Klappt das?","options":["Ja, Rühren liefert die Hydratationsenergie","Nein, Rühren ändert die Energiebilanz des Salzes nicht","Ja, Rühren senkt die Gitterenergie"],"answer":1,"explain":"Die Gitterenergie ist zu gross. Rühren verteilt nur schneller, was sich überhaupt lösen kann."}]},{"heading":"Die Bilanz im Laborheft","narration":["Du fasst zusammen: Rechne **Betrag der Hydratationsenergie minus Betrag der Gitterenergie**. Ist das Ergebnis positiv, wird mehr Energie frei als gebraucht: **exotherm**. Ist es etwas negativ, kühlt die Lösung ab. Ist es null, sind beide Energien gleich gross und die Temperatur bleibt gleich."],"challenge":{"prompt":"Hydratationsenergie 700 kJ/mol, Gitterenergie 700 kJ/mol. Was macht die Temperatur?","options":["Sie bleibt gleich","Sie steigt stark an","Sie sinkt ein wenig"],"answer":0,"explain":"700 − 700 = 0. Es wird genau so viel Energie frei, wie das Gitter braucht.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"number","prompt":"Gitterenergie 705 kJ/mol, Hydratationsenergie 690 kJ/mol. Berechne die Bilanz (Hydratationsenergie minus Gitterenergie) mit Vorzeichen. (in kJ/mol)","kind":"number","exprs":["690-705"],"vars":[],"explain":"690 − 705 = −15 kJ/mol. Etwas negativ: Das Salz löst sich, und die Lösung kühlt ab."}]},{"heading":"Löst es sich überhaupt?","narration":["Gut löslich ist ein Salz, wenn die Hydratationsenergie **mindestens so gross** ist wie die Gitterenergie. Ist die Gitterenergie nur etwas grösser, löst es sich noch. Ist sie viel grösser, bleibt es liegen."],"challenge":{"prompt":"Ein Salz hat die Gitterenergie 2900 kJ/mol und die Hydratationsenergie 2300 kJ/mol. Was passiert im Wasser?","options":["Es löst sich gut, die Lösung wird warm","Es löst sich gut, die Temperatur bleibt gleich","Es bleibt grösstenteils am Boden liegen"],"answer":2,"explain":"Dem Wasser fehlen 600 kJ/mol. Die Gitterenergie ist also viel grösser, die Ionen kommen kaum aus dem Gitter."},"practice":[]},{"heading":"Das Energieschema","narration":["Dazu zeichnest du ein **Schema**. Vom Kristall geht ein Pfeil hinauf zu den freien Ionen: die Gitterenergie. Von dort geht ein Pfeil hinunter zu den gelösten Ionen: die Hydratationsenergie. Endet er tiefer als der Kristall, wird es warm, endet er höher, wird es kalt."],"challenge":{"prompt":"Im Schema ist der Pfeil hinunter länger als der Pfeil hinauf. Was zeigt das Thermometer in der Lösung?","options":["Die Temperatur steigt","Die Temperatur sinkt","Die Temperatur bleibt gleich"],"answer":0,"explain":"Der lange Pfeil hinunter ist die Hydratationsenergie. Sie ist hier grösser als die Gitterenergie, also bleibt Energie übrig und erwärmt die Lösung."},"practice":[{"type":"choice","prompt":"Im Energieschema liegt das Niveau der gelösten Ionen höher als das des Kristalls. Was folgt?","options":["Die Hydratationsenergie ist grösser, es wird warm","Beide Energien sind gleich gross","Die Gitterenergie ist grösser, es wird kalt"],"answer":2,"explain":"Der Pfeil hinunter ist kürzer als der Pfeil hinauf. Die fehlende Energie kommt aus der Umgebung."}]},{"heading":"Die Lösungsgleichung","narration":["Nun schreibst du auf, was im Glas passiert. Hydratisierte Ionen kennzeichnet man mit **(aq)**. Das heisst: Das Ion ist von einer nicht genau bestimmten Zahl Wassermoleküle umhüllt.","Der **Index** in der Formel wird zur Anzahl der Ionen vor dem Ion. Jedes Ion schwimmt einzeln und behält seine Ladung. Beispiel: $\\mathrm{AlCl_3 \\rightarrow Al^{3+}(aq) + 3\\,Cl^-(aq)}$. Es entsteht also kein $\\mathrm{Cl_3^-}$."],"challenge":{"prompt":"Jemand schreibt für gelöstes $\\mathrm{FeBr_3}$: $\\mathrm{Fe^{3+}(aq) + Br_3^{3-}(aq)}$. Was stimmt nicht?","options":["Das Eisen-Ion verliert beim Lösen seine Ladung","Die drei $\\mathrm{Br^-}$ schwimmen einzeln, nicht als Gruppe","Das (aq) gehört nur zum Eisen-Ion"],"answer":1,"explain":"Der Index 3 wird zur Zahl vor dem Ion: $\\mathrm{3\\,Br^-(aq)}$. Jedes Ion hat seine eigene Hydrathülle."},"practice":[{"type":"number","prompt":"Wie viele einzelne Ionen entstehen, wenn sich eine Formeleinheit MgBr₂ in Wasser löst?","kind":"number","exprs":["1+2"],"vars":[],"explain":"Ein Mg²⁺(aq) und zwei Br⁻(aq): zusammen 3. Ein Ion Br₂²⁻ gibt es nicht."}]},{"heading":"Ladungen finden und prüfen","narration":["Die Ladungen findest du im Periodensystem: Halogenide wie Chlorid und Bromid sind $1-$, Oxid und Sulfid $2-$, Natrium-Ionen $1+$. Zur Kontrolle muss die **Summe null** sein: $+3 + 3\\cdot(-1) = 0$. Eine römische Zahl im Namen nennt die Ladung des Metalls, etwa Eisen(II) für $\\mathrm{Fe^{2+}}$."],"challenge":{"prompt":"Welche Gleichung beschreibt das Lösen von Kaliumsulfid richtig?","options":["$\\mathrm{K_2S \\rightarrow K_2^{2+}(aq) + S^{2-}(aq)}$","$\\mathrm{K_2S \\rightarrow 2\\,K^+(aq) + S^{2-}(aq)}$","$\\mathrm{K_2S \\rightarrow 2\\,K^+(aq) + S^{-}(aq)}$"],"answer":1,"explain":"Zwei einzelne $\\mathrm{K^+}$ gleichen ein $\\mathrm{S^{2-}}$ aus: $2\\cdot(+1) + (-2) = 0$.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"choice","prompt":"Welche Gleichung beschreibt das Lösen von Calciumiodid richtig?","options":["$\\mathrm{CaI_2 \\rightarrow Ca^{2+}(aq) + I_2^{2-}(aq)}$","$\\mathrm{CaI_2 \\rightarrow Ca^{2+}(aq) + 2\\,I^-(aq)}$","$\\mathrm{CaI_2 \\rightarrow Ca^{+}(aq) + 2\\,I^-(aq)}$"],"answer":1,"explain":"Der Index 2 wird zur Anzahl vor dem Ion. Kontrolle: $+2 + 2\\cdot(-1) = 0$."}]}]},"terms":[{"term":"Dipol","definition":"Molekül mit einer teilweise positiven (δ+) und einer teilweise negativen (δ−) Seite, beim Wasser durch Unterschiede in der Elektronegativität."},{"term":"Ionengitter","definition":"Regelmässige Anordnung von Kationen und Anionen in einem Salzkristall."},{"term":"Gitterenergie","definition":"Energie, die aufgebracht werden muss, um die Ionen aus dem Gitter zu lösen."},{"term":"Hydratation","definition":"Anlagerung von Wassermolekülen an gelöste Ionen."},{"term":"Hydrathülle","definition":"Hülle aus Wassermolekülen um ein gelöstes Ion."},{"term":"Hydratationsenergie","definition":"Energie, die beim Bilden der Hydrathülle frei wird; Mass dafür, wie stark ein Ion Wasser bindet."},{"term":"Ion-Dipol-Wechselwirkung","definition":"Elektrostatische Anziehung zwischen einem Ion und den Teilladungen von Wassermolekülen."},{"term":"(aq)","definition":"Kennzeichen für ein hydratisiertes Ion, umhüllt von einer nicht genau bestimmten Zahl Wassermoleküle."},{"term":"exotherm / endotherm","definition":"Exotherm: Energie wird frei, die Lösung erwärmt sich. Endotherm: Energie wird aufgenommen, die Lösung kühlt ab."}],"facts":[{"statement":"Beim Lösen eines Salzes zeigt die δ−-Seite des Wassers zum Kation.","isTrue":true,"explain":"Die negative Teilladung wird vom positiven Kation angezogen."},{"statement":"Die Gitterenergie wird beim Lösen frei.","isTrue":false,"explain":"Die Gitterenergie muss aufgebracht werden. Frei wird die Hydratationsenergie."},{"statement":"Ist die Hydratationsenergie deutlich grösser als die Gitterenergie, erwärmt sich die Lösung.","isTrue":true,"explain":"Der Energieüberschuss wird als Wärme abgegeben (exotherm)."},{"statement":"Ist die Gitterenergie viel grösser als die Hydratationsenergie, kühlt die Lösung stark ab, aber das Salz löst sich vollständig.","isTrue":false,"explain":"Ist die Gitterenergie viel grösser, ist das Salz unlöslich."},{"statement":"Natriumhydrogencarbonat kühlt die Lösung beim Lösen ab.","isTrue":true,"explain":"Seine Gitterenergie ist etwas grösser als die Hydratationsenergie."},{"statement":"In der Hydrathülle ist die Anziehung zwischen Kation und Anion stärker als im Kristall.","isTrue":false,"explain":"Sie ist stark geschwächt, in Wasser etwa auf 1/80 der Anziehung in Luft."},{"statement":"(aq) bedeutet, dass ein Ion hydratisiert ist.","isTrue":true,"explain":"Das Ion ist von einer nicht genau bestimmten Zahl Wassermoleküle umgeben."},{"statement":"Bei gleicher Ladung bilden grössere Ionen eine grössere Hydrathülle als kleinere.","isTrue":false,"explain":"Umgekehrt: Kleinere Ionen bilden die grössere Hydrathülle."},{"statement":"Anionen sind meist schwächer hydratisiert als Kationen, weil sie grösser sind.","isTrue":true,"explain":"Grössere Ionen binden Wasser weniger stark."},{"statement":"AgCl hat eine kleinere Gitterenergie als NaCl.","isTrue":false,"explain":"AgCl: 915 kJ/mol, NaCl: 787 kJ/mol. AgCl hat die grössere Gitterenergie."}],"quiz":[{"question":"Was muss beim Herauslösen der Ionen aus dem Kristall überwunden werden?","options":["Die Hydratationsenergie","Die Gitterenergie","Die Wasserstoffbrücken im Kristall","Die Schmelztemperatur"],"answer":1,"explain":"Die Gitterenergie hält die Ionen im Gitter zusammen."},{"question":"Wie heisst die Hülle aus Wassermolekülen um ein gelöstes Ion?","options":["Elektronenhülle","Kristallhülle","Hydrathülle","Dipolgitter"],"answer":2,"explain":"Die Anlagerung heisst Hydratation, die Hülle Hydrathülle."},{"question":"Welche Kraft hält die Hydrathülle zusammen?","options":["Ion-Dipol-Wechselwirkung","Metallbindung","Kovalente Bindung zwischen Ion und Wasser","Magnetische Kräfte"],"answer":0,"explain":"Die Ionenladung zieht die Teilladungen der Wasserdipole an."},{"question":"Ein Salz löst sich und die Temperatur sinkt. Was gilt?","options":["Hydratationsenergie deutlich grösser als Gitterenergie","Beide Energien sind genau gleich","Das Salz ist unlöslich","Gitterenergie etwas grösser als Hydratationsenergie"],"answer":3,"explain":"Die fehlende Energie wird der Umgebung entzogen: endotherm."},{"question":"Wann gilt ein Salz als gut löslich?","options":["Hydratationsenergie mindestens so gross wie Gitterenergie","Gitterenergie deutlich grösser als Hydratationsenergie","Nur wenn beim Lösen Wärme aus der Umgebung aufgenommen wird","Wenn das Salz gar keine Ionen enthält"],"answer":0,"explain":"Dann deckt die frei werdende Energie den Aufwand für das Gitter."},{"question":"Welche Lösungsgleichung ist richtig?","options":["$\\mathrm{MgCl_2 \\rightarrow Mg^{+}(aq) + Cl_2^-(aq)}$","$\\mathrm{MgCl_2 \\rightarrow Mg^{2+}(aq) + 2\\,Cl^-(aq)}$","$\\mathrm{MgCl_2 \\rightarrow Mg(aq) + 2\\,Cl(aq)}$","$\\mathrm{MgCl_2 \\rightarrow Mg^{2+}(aq) + Cl^-(aq)}$"],"answer":1,"explain":"Ladungen müssen ausgeglichen sein: $+2 + 2\\cdot(-1) = 0$."},{"question":"Die Temperatur bleibt beim Lösen gleich. Was gilt?","options":["Hydratationsenergie und Gitterenergie sind gleich gross","Die Gitterenergie ist null, es braucht keine Energie","Die Hydratationsenergie ist grösser als die Gitterenergie","Wasser wirkt dabei nicht mehr als Dipol"],"answer":0,"explain":"Hydratationsenergie minus Gitterenergie ergibt 0: keine Temperaturänderung."}],"cloze":[{"sentence":"Wassermoleküle sind ___ mit den Teilladungen δ+ und δ−.","answer":"Dipole","hint":"Zwei Pole"},{"sentence":"Um Ionen aus dem Kristall zu lösen, muss die ___ aufgebracht werden.","answer":"Gitterenergie","hint":"Energie des Ionengitters"},{"sentence":"Beim Bilden der Hydrathülle wird die ___ frei.","answer":"Hydratationsenergie","hint":"Hydrat…"},{"sentence":"Das Kürzel ___ kennzeichnet ein hydratisiertes Ion.","answer":"(aq)","hint":"lateinisch aqua"},{"sentence":"Kühlt eine Lösung beim Lösen ab, verläuft der Vorgang ___.","answer":"endotherm","hint":"Energie wird aufgenommen"},{"sentence":"Zum Kation zeigt die ___-Seite des Wassermoleküls.","answer":"δ−","hint":"Gegensätze ziehen sich an"}],"sequences":[{"prompt":"Ordne die Schritte beim Lösen eines Salzes.","items":["Wassermoleküle richten sich mit ihren Teilladungen zu den Ionen aus","Wassermoleküle lagern sich an Oberflächen und Kanten des Kristalls an","Ionen werden aus dem Gitter gezogen (Gitterenergie wird aufgebracht)","Ionen werden von einer Hydrathülle umgeben (Hydratationsenergie wird frei)"]}],"exam":[{"question":"Warum ist AgCl praktisch unlöslich, NaCl aber gut löslich?","options":["Die Hydratation deckt die Gitterenergie von AgCl nicht","AgCl ist aus Molekülen statt aus Ionen aufgebaut","NaCl hat die höhere Gitterenergie und löst sich trotzdem","Silber-Ionen können gar keine Hydrathülle bilden"],"answer":0,"explain":"Gitterenergie AgCl 915 kJ/mol gegenüber NaCl 787 kJ/mol."},{"question":"Calciumchlorid-Hexahydrat kühlt beim Lösen ab. Welche Aussage erklärt das?","options":["Hydratationsenergie deutlich grösser als Gitterenergie","Gitterenergie etwas grösser; Rest stammt aus der Umgebung","Gitterenergie viel grösser; das Salz bleibt fast ungelöst","Wasser gibt Wärme ab, weil keine Hydrathülle entsteht"],"answer":1,"explain":"Nur etwas grössere Gitterenergie: Das Salz löst sich trotzdem, nimmt aber Wärme auf."},{"question":"Rechnerisch prüft man: Betrag Hydratationsenergie minus Betrag Gitterenergie. Das Ergebnis ist positiv. Was folgt?","options":["Endotherm, Umgebung kühlt ab","Keine Temperaturänderung","Exotherm, Umgebung erwärmt sich","Das Salz ist sicher unlöslich"],"answer":2,"explain":"Ergebnis > 0: Mehr Energie wird frei als gebraucht."},{"question":"Welche Lösungsgleichung für Eisen(III)-bromid ist korrekt?","options":["$\\mathrm{FeBr_3 \\rightarrow Fe^{3+}(aq) + Br_3^-(aq)}$","$\\mathrm{FeBr_3 \\rightarrow Fe^{+}(aq) + 3\\,Br^-(aq)}$","$\\mathrm{FeBr_3 \\rightarrow Fe^{3+}(aq) + Br^{3-}(aq)}$","$\\mathrm{FeBr_3 \\rightarrow Fe^{3+}(aq) + 3\\,Br^-(aq)}$"],"answer":3,"explain":"$+3 + 3\\cdot(-1) = 0$; Bromid ist $\\mathrm{Br^-}$."},{"question":"Welche Lösungsgleichung für Natriumsulfid ist korrekt?","options":["$\\mathrm{Na_2S \\rightarrow 2\\,Na^+(aq) + S^{2-}(aq)}$","$\\mathrm{Na_2S \\rightarrow Na_2^{+}(aq) + S^-(aq)}$","$\\mathrm{Na_2S \\rightarrow Na^{2+}(aq) + S^{2-}(aq)}$","$\\mathrm{Na_2S \\rightarrow 2\\,Na(aq) + S(aq)}$"],"answer":0,"explain":"Zwei Na⁺ gleichen ein S²⁻ aus: $2\\cdot(+1) + (-2) = 0$."},{"question":"Warum wirkt die Hydrathülle wie eine Abschirmung?","options":["Sie neutralisiert die Ionenladung vollständig","Sie schwächt die Anziehung zwischen Kation und Anion stark","Sie verbindet Kation und Anion kovalent","Sie macht Wasser unpolar"],"answer":1,"explain":"Die Anziehung sinkt in Wasser auf etwa 1/80 des Werts in Luft, so bleiben die Ionen getrennt."},{"question":"Zwei Ionen haben dieselbe Ladung, eines ist kleiner. Welches bildet die grössere Hydrathülle?","options":["Das grössere","Beide gleich","Das kleinere","Keines, nur Anionen werden hydratisiert"],"answer":2,"explain":"Bei gleicher Ladung bilden kleinere Ionen die grössere Hydrathülle."},{"question":"Nach der ersten Wasserschicht um ein Ion lagern sich weitere Wassermoleküle an. Wodurch?","options":["Ionenbindungen","Wasserstoffbrücken","Metallbindungen","Gar nicht, es gibt nur eine Schicht"],"answer":1,"explain":"Weitere Wassermoleküle binden über Wasserstoffbrücken an die erste Schicht."},{"question":"Welche Aussage über Energie beim Lösen ist falsch?","options":["Gitterenergie wird gebraucht","Hydratationsenergie wird frei","Die Energiebilanz entscheidet über Erwärmung oder Abkühlung","Beim Lösen wird immer Wärme frei"],"answer":3,"explain":"Beim Lösen kann auch Wärme aufgenommen werden, z. B. bei Natron oder Calciumchlorid-Hexahydrat."}],"math":{"formulas":[],"workedExamples":[],"templates":[]}}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Wie sich ein Salz löst",
+  "emoji": "🌊",
+  "summary": "Auf der Teilchenebene erklären, was beim Lösen eines Salzes geschieht und warum es warm oder kalt wird.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Serlo – Lösungsvorgang von Salzen in Wasser",
+    "url": "https://de.serlo.org/chemie/77187/loesungsvorgang-von-salzen-in-wasser"
+   },
+   {
+    "kind": "url",
+    "name": "Serlo – Dissoziationsgleichung",
+    "url": "https://de.serlo.org/chemie/32305/dissoziationsgleichung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikibooks – Anorganische Chemie für Schüler, Ionen, Salze, Fällungsreaktionen und Ionenbindung",
+    "url": "https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Ionen,_Salze,_Fällungsreaktionen_und_Ionenbindung"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Wie sich ein Salz löst",
+   "blocks": [
+    {
+     "title": "Vom Kristall zu einzelnen Ionen",
+     "lernziele": [
+      "chemie-17"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Serlo – Lösungsvorgang von Salzen in Wasser, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Serlo – Dissoziationsgleichung, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikibooks – Anorganische Chemie für Schüler, Ionen, Salze, Fällungsreaktionen und Ionenbindung, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Wassermoleküle sind **Dipole**: Das O-Atom ist leicht negativ, die H-Atome sind leicht positiv. Darum werden sie von Ionen angezogen.",
+      "Kommt ein Salzkristall ins Wasser, lagern sich Wassermoleküle an seine Oberfläche. Sie ziehen vor allem an den Ionen der **Ecken und Kanten**, denn diese haben weniger Nachbarn. Ein Ion nach dem anderen löst sich heraus.",
+      "Jedes gelöste Ion wird sofort von Wassermolekülen umgeben. Diese Hülle heisst **Hydrathülle**, der Vorgang **Hydratation**. Um ein Kation zeigen die O-Atome nach innen, um ein Anion die H-Atome.",
+      "Energie: Das Gitter aufzubrechen kostet Energie (**Gitterenergie**). Die Hydratation setzt Energie frei (**Hydratationsenergie**). Wird mehr frei als nötig, wird die Lösung warm. Braucht es mehr, wird sie kalt.",
+      "Als Gleichung: $\\mathrm{NaCl(s) \\rightarrow Na^+(aq) + Cl^-(aq)}$. Dabei heisst (s) fest und (aq) in Wasser gelöst. Es entstehen keine neuen Ionen, sie waren schon im Kristall."
+     ],
+     "intro": {
+      "hook": "$801$ °C braucht es, um Kochsalz zu schmelzen. Kaltes Wasser zerlegt den Kristall im Nu.",
+      "why": "",
+      "goals": [
+       "Du erklärst das Lösen eines Salzes mit Wassermolekülen, Hydrathülle und Energie."
+      ]
+     },
+     "keyPoints": [
+      "Wasserdipole lösen die Ionen aus dem Gitter und umhüllen sie.",
+      "Kation: O zeigt zum Ion. Anion: H zeigt zum Ion.",
+      "Warm oder kalt entscheidet der Vergleich von Gitterenergie und Hydratationsenergie."
+     ],
+     "examples": [
+      {
+       "concept": "Wird warm",
+       "example": "Calciumchlorid $\\mathrm{CaCl_2}$ in Wasser, genutzt in Wärmepackungen"
+      },
+      {
+       "concept": "Wird kalt",
+       "example": "Ammoniumnitrat $\\mathrm{NH_4NO_3}$ in Wasser, genutzt in Kältepackungen"
+      }
+     ],
+     "story": {
+      "title": "Vom Kristall zu einzelnen Ionen",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Wasser richtet sich aus",
+        "narration": [
+         "**$\\mathrm{Na^+}$** ist positiv. Es zieht die negative Seite des Wassers an, also das O-Atom. Bei **$\\mathrm{Cl^-}$** ist es umgekehrt: Die H-Atome zeigen zum Ion."
+        ],
+        "challenge": {
+         "prompt": "Welche Seite der Wassermoleküle zeigt zu $\\mathrm{Mg^{2+}}$?",
+         "options": [
+          "Die H-Atome",
+          "Das O-Atom",
+          "Abwechselnd O und H"
+         ],
+         "answer": 1,
+         "explain": "Das Kation ist positiv und zieht das leicht negative O an."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Um welches gelöste Ion zeigen die H-Atome der Wassermoleküle nach innen?",
+          "options": [
+           "$\\mathrm{Br^-}$",
+           "$\\mathrm{K^+}$",
+           "$\\mathrm{Ca^{2+}}$"
+          ],
+          "answer": 0,
+          "explain": "Die leicht positiven H-Atome werden vom Anion angezogen."
+         },
+         {
+          "type": "choice",
+          "prompt": "Warum löst sich Kochsalz nicht in Benzin?",
+          "options": [
+           "Benzinmoleküle sind zu leicht",
+           "Benzin enthält schon viele Ionen",
+           "Benzinmoleküle sind keine Dipole"
+          ],
+          "answer": 2,
+          "explain": "Unpolare Moleküle ziehen die Ionen zu schwach an."
+         }
+        ]
+       },
+       {
+        "heading": "Warm oder kalt?",
+        "narration": [
+         "Denk an eine Bilanz. Ist die Gitterenergie **kleiner** als die Hydratationsenergie, bleibt Energie übrig: Das Wasser wird warm (**exotherm**).",
+         "Ist sie etwas **grösser**, holt sich der Vorgang die fehlende Energie aus dem Wasser. Es kühlt ab (**endotherm**). Ist sie viel grösser, löst sich das Salz kaum."
+        ],
+        "challenge": {
+         "prompt": "Ein Salz löst sich, und das Wasser kühlt ab. Was gilt?",
+         "options": [
+          "Die Hydratationsenergie ist grösser",
+          "Die Gitterenergie ist grösser",
+          "Beide sind genau gleich gross"
+         ],
+         "answer": 1,
+         "explain": "Die Differenz wird dem Wasser als Wärme entzogen."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Ein Salz hat die Gitterenergie $700$ kJ/mol, die Hydratationsenergie beträgt $720$ kJ/mol. Wie viele kJ pro mol werden frei?",
+          "kind": "number",
+          "exprs": [
+           "20"
+          ],
+          "vars": [],
+          "explain": "$720-700=20$. Die Lösung wird warm."
+         },
+         {
+          "type": "choice",
+          "prompt": "Kalk löst sich fast nicht in Wasser. Was ist eine gute Erklärung?",
+          "options": [
+           "Seine Ionen halten sehr stark zusammen",
+           "Seine Ionen haben gar keine Ladung",
+           "Seine Ionen sind Dipole wie Wasser"
+          ],
+          "answer": 0,
+          "explain": "$\\mathrm{Ca^{2+}}$ und $\\mathrm{CO_3^{2-}}$ sind zweifach geladen und ziehen sich stark an. Genau genommen spielt auch mit, wie stark sie die Wassermoleküle ordnen."
+         }
+        ]
+       },
+       {
+        "heading": "Gleichung schreiben",
+        "narration": [
+         "Links steht das feste Salz, rechts stehen die einzelnen Ionen. Achte auf die Anzahl: $\\mathrm{CaCl_2(s) \\rightarrow Ca^{2+}(aq) + 2\\,Cl^-(aq)}$.",
+         "Mehratomige Ionen wie Sulfat bleiben **ganz**."
+        ],
+        "challenge": {
+         "prompt": "Was entsteht, wenn sich $\\mathrm{Na_2SO_4}$ löst?",
+         "options": [
+          "$\\mathrm{2\\,Na^+ + S^{2-} + 4\\,O}$",
+          "$\\mathrm{2\\,Na^+ + SO_4^{2-}}$",
+          "$\\mathrm{Na_2^{2+} + SO_4^{2-}}$"
+         ],
+         "answer": 1,
+         "explain": "Die Natrium-Ionen sind einzeln, das Sulfat-Ion bleibt zusammen."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Wie viele Ionen entstehen aus einer Formeleinheit $\\mathrm{AlCl_3}$?",
+          "kind": "number",
+          "exprs": [
+           "4"
+          ],
+          "vars": [],
+          "explain": "Ein $\\mathrm{Al^{3+}}$ und drei $\\mathrm{Cl^-}$."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Hydrathülle",
+       "definition": "Hülle aus Wassermolekülen um ein gelöstes Ion"
+      },
+      {
+       "term": "Hydratation",
+       "definition": "Umhüllen eines Teilchens mit Wassermolekülen"
+      },
+      {
+       "term": "Gitterenergie",
+       "definition": "Energie, die nötig ist, um das Ionengitter in einzelne Ionen zu trennen"
+      },
+      {
+       "term": "Hydratationsenergie",
+       "definition": "Energie, die beim Umhüllen der Ionen frei wird"
+      },
+      {
+       "term": "gesättigte Lösung",
+       "definition": "Lösung, in der sich nichts mehr löst; überschüssiges Salz bleibt liegen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die Ionen sind schon im Kristall vorhanden.",
+       "isTrue": true,
+       "explain": "Das Wasser trennt sie nur voneinander."
+      },
+      {
+       "statement": "Beim Lösen kann die Temperatur sinken.",
+       "isTrue": true,
+       "explain": "Das geschieht, wenn die Gitterenergie grösser ist als die Hydratationsenergie."
+      },
+      {
+       "statement": "Beim Lösen von Kochsalz entstehen $\\mathrm{NaCl}$-Moleküle im Wasser.",
+       "isTrue": false,
+       "explain": "Es gibt einzelne $\\mathrm{Na^+}$ und $\\mathrm{Cl^-}$ mit Hydrathülle."
+      },
+      {
+       "statement": "Alle Salze lösen sich gut in Wasser.",
+       "isTrue": false,
+       "explain": "Kalk oder Silberchlorid lösen sich kaum."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Warum kann Wasser Ionen aus dem Gitter lösen?",
+       "options": [
+        "Wassermoleküle sind sehr heiss",
+        "Wassermoleküle sind Dipole",
+        "Wassermoleküle sind selbst Ionen"
+       ],
+       "answer": 1,
+       "explain": "Mit ihren geladenen Enden ziehen sie an beiden Ionensorten."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Hülle aus Wassermolekülen um ein Ion heisst ___.",
+       "answer": "Hydrathülle",
+       "hint": "Hydro kommt vom griechischen Wort für Wasser."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne den Lösungsvorgang",
+       "items": [
+        "Wassermoleküle lagern sich an den Kristall",
+        "Ionen an Ecken und Kanten lösen sich",
+        "Wassermoleküle umhüllen die Ionen",
+        "die Ionen verteilen sich im Wasser"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Wo löst sich ein Kristall zuerst auf?",
+       "options": [
+        "In der Mitte des Kristalls",
+        "An Ecken und Kanten",
+        "Überall genau gleichzeitig"
+       ],
+       "answer": 1,
+       "explain": "Dort haben die Ionen am wenigsten Nachbarn, die sie festhalten."
+      },
+      {
+       "question": "Was setzt beim Lösen Energie frei?",
+       "options": [
+        "Das Trennen der Ionen im Gitter",
+        "Das Zerfallen der Wassermoleküle",
+        "Das Umhüllen der Ionen mit Wasser"
+       ],
+       "answer": 2,
+       "explain": "Zum Trennen braucht es Energie. Wassermoleküle zerfallen nicht."
+      },
+      {
+       "question": "Warum leitet eine Salzlösung den Strom?",
+       "options": [
+        "Die Wassermoleküle geben Elektronen ab",
+        "Die Ionen sind frei beweglich",
+        "Der Kristall schwimmt im Wasser"
+       ],
+       "answer": 1,
+       "explain": "Im festen Kristall sitzen die Ionen fest."
+      },
+      {
+       "question": "Welche Gleichung stimmt?",
+       "options": [
+        "$\\mathrm{MgBr_2 \\rightarrow Mg^{2+} + 2\\,Br^-}$",
+        "$\\mathrm{MgBr_2 \\rightarrow Mg^{2+} + Br_2}$",
+        "$\\mathrm{MgBr_2 \\rightarrow Mg^+ + 2\\,Br^-}$"
+       ],
+       "answer": 0,
+       "explain": "Es entstehen die Ionen, aus denen das Salz besteht, und die Ladungen gleichen sich aus."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

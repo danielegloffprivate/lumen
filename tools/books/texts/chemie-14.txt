@@ -1,0 +1,176 @@
+# Wasserstoffbrücken | 💧
+SUM Wasserstoffbrücken erkennen und ihre Bedeutung für Wasser, DNA und Proteine erklären.
+SRC Serlo – Wasserstoffbrückenbindungen (Zwischenmolekulare Kräfte) | https://de.serlo.org/chemie/80871/wasserstoffbrueckenbindungen-zwischenmolekulare-kraefte
+SRC Serlo – Arten der Zwischenmolekulare Kräfte | https://de.serlo.org/chemie/80877/arten-der-zwischenmolekulare-kraefte
+SRC Wikibooks – Anorganische Chemie für Schüler, Die Atombindung | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Die_Atombindung
+LIC CC BY-SA 4.0
+
+== Wasserstoffbrücken erkennen
+FROM 1 2
+HOOK Ein fast nacktes Proton sucht ein freies Elektronenpaar.
+GOAL Du erkennst, zwischen welchen Molekülen sich Wasserstoffbrücken bilden.
+T Eine **Wasserstoffbrücke** ist eine besonders starke zwischenmolekulare Kraft. Sie wirkt zwischen zwei Molekülen oder zwischen zwei Stellen eines grossen Moleküls.
+T Es braucht zwei Partner. Der **Donator** hat ein H-Atom, das an **F, O oder N** gebunden ist. Diese Atome ziehen die Elektronen so stark an, dass das H deutlich positiv wird ($\delta^+$).
+T Der **Akzeptor** hat ein freies Elektronenpaar an einem F-, O- oder N-Atom. Dieses ist leicht negativ ($\delta^-$). Das positive H wird vom freien Paar angezogen.
+T Du zeichnest die Brücke als gepunktete Linie. Sie ist viel schwächer als eine Elektronenpaarbindung, aber stärker als andere zwischenmolekulare Kräfte bei ähnlich grossen Molekülen.
+K Donator: H an F, O oder N.
+K Akzeptor: freies Paar an F, O oder N.
+K H an einem C-Atom bildet keine Wasserstoffbrücken.
+E Ethanol und Wasser :: Beide haben eine O–H-Gruppe und freie Paare am O. Darum mischen sie sich in jedem Verhältnis.
+D Wasserstoffbrücke :: Anziehung zwischen einem H an F, O oder N und einem freien Paar an F, O oder N
+D Donator :: Partner, der das positive H-Atom beisteuert
+D Akzeptor :: Partner mit dem freien Elektronenpaar
+S Zwei Fragen genügen
+N Frage 1: Gibt es ein **H an F, O oder N**? Frage 2: Gibt es beim Partner ein **freies Paar** an F, O oder N? Zweimal Ja heisst: Wasserstoffbrücke.
+N Methan $\mathrm{CH_4}$ hat nur H an C. Zwischen Methanmolekülen gibt es keine Wasserstoffbrücken.
+Q Zwischen welchen gleichen Molekülen gibt es Wasserstoffbrücken?
++ $\mathrm{NH_3}$
+- $\mathrm{CH_4}$
+- $\mathrm{CO_2}$
+! Nur in Ammoniak ist H an N gebunden, und N hat ein freies Paar.
+P Warum bilden sich bei $\mathrm{H_2S}$ kaum Wasserstoffbrücken?
++ S zieht die Elektronen zu wenig an
+- S hat gar keine freien Paare
+- S ist kein Nichtmetall
+! H an S ist kaum positiv geladen.
+P Welches H-Atom in $\mathrm{CH_3OH}$ kann eine Wasserstoffbrücke bilden?
++ Das am O
+- Die drei am C
+- Alle vier
+! Nur die O–H-Bindung ist stark polar.
+S Nur Akzeptor
+N Aceton ($\mathrm{CH_3COCH_3}$) hat ein O-Atom mit freien Paaren, aber kein H an O. Untereinander bilden Acetonmoleküle darum **keine** Wasserstoffbrücken. Mit Wasser geht es, denn Wasser liefert das H.
+Q Wer ist der Donator zwischen Aceton und Wasser?
++ Wasser
+- Aceton
+- Keiner von beiden
+! Wasser bringt das H am O mit, Aceton das freie Paar.
+P Ethanol $\mathrm{C_2H_5OH}$ siedet bei $78$ °C, Propan $\mathrm{C_3H_8}$ mit fast gleicher Masse bei $-42$ °C. Warum?
++ Nur Ethanol bildet Wasserstoffbrücken
+- Nur Ethanol hat Van-der-Waals-Kräfte
+- Nur Propan hat starke C–H-Bindungen
+! Van-der-Waals-Kräfte haben beide, die Brücken kommen bei Ethanol dazu.
+W Ein Molekül kann Akzeptor sein, ohne Donator zu sein. :: Aceton ist ein Beispiel.
+W Eine Wasserstoffbrücke ist schwächer als die O–H-Bindung im Molekül. :: Sie ist ungefähr zwanzigmal schwächer.
+F Jedes Molekül mit H-Atomen bildet Wasserstoffbrücken. :: Das H muss an F, O oder N sitzen.
+F Die Bindung zwischen O und H im Wassermolekül ist eine Wasserstoffbrücke. :: Das ist eine polare Elektronenpaarbindung. Die Brücke wirkt zwischen den Molekülen.
+C Der Partner mit dem freien Elektronenpaar heisst ___. :: Akzeptor :: Er nimmt an.
+Z An welche Atome muss H gebunden sein?
++ F, O oder N
+- C, O oder S
+- C, H oder N
+! Diese drei haben eine sehr hohe Elektronegativität und sind klein.
+X Zwischen welchen Molekülen gibt es keine Wasserstoffbrücken?
++ $\mathrm{C_6H_{14}}$ und $\mathrm{H_2O}$
+- $\mathrm{NH_3}$ und $\mathrm{H_2O}$
+- $\mathrm{CH_3OH}$ und $\mathrm{H_2O}$
+! Hexan hat weder H an F, O, N noch freie Paare.
+X Was braucht der Akzeptor?
++ Ein freies Elektronenpaar
+- Ein positives H-Atom
+- Eine ganze negative Ladung
+! Das H bringt der Donator mit.
+X Ordne nach steigender Stärke (ähnlich grosse Moleküle).
++ Van-der-Waals-Kraft, Wasserstoffbrücke, Elektronenpaarbindung
+- Wasserstoffbrücke, Van-der-Waals-Kraft, Elektronenpaarbindung
+- Elektronenpaarbindung, Wasserstoffbrücke, Van-der-Waals-Kraft
+! Die Bindung im Molekül ist mit Abstand am stärksten.
+X Wie zeichnet man eine Wasserstoffbrücke?
++ als gepunktete Linie
+- als Doppelstrich
+- als Pfeil vom C zum H
+! So unterscheidet sie sich von einer Bindung im Molekül.
+FIG 1.1 0
+FIG 1.2 1
+
+== Wasser und Moleküle des Lebens
+FROM 1 3
+HOOK Ohne Wasserstoffbrücken wäre Wasser bei Zimmertemperatur ein Gas.
+GOAL Du erklärst besondere Eigenschaften des Wassers und den Zusammenhalt von DNA und Proteinen.
+T **Wasser** ist besonders gut im Brückenbauen: Ein Molekül hat zwei H-Atome und zwei freie Paare. Im Eis bildet jedes Molekül vier Wasserstoffbrücken.
+T Daraus folgen drei Besonderheiten. Wasser siedet für ein so kleines Molekül sehr hoch. Es hat eine grosse **Oberflächenspannung**: Die Moleküle an der Oberfläche halten sich fest, und ein Wasserläufer sinkt nicht ein. Und **Eis schwimmt**: Im Eis halten die Brücken die Moleküle in einem weiten Gitter mit Hohlräumen, darum ist Eis weniger dicht als Wasser.
+T Die **DNA** trägt die Erbinformation. Ihre zwei Stränge hängen über Wasserstoffbrücken zwischen den Basen zusammen: Adenin mit Thymin über zwei, Guanin mit Cytosin über drei.
+T **Proteine** sind lange Ketten. Wasserstoffbrücken zwischen N–H und C=O halten sie in Form, zum Beispiel als Spirale ($\alpha$-Helix) oder Faltblatt.
+T Einzeln sind die Brücken schwach, viele zusammen halten gut. Und sie lassen sich wieder öffnen, ohne dass die Kette zerreisst.
+K Hohe Siedetemperatur, Oberflächenspannung und schwimmendes Eis kommen von den Brücken.
+K DNA: A–T zwei Brücken, G–C drei.
+K Viele schwache Brücken: stabil und doch lösbar.
+E DNA verdoppeln :: Die Zelle öffnet die Wasserstoffbrücken wie einen Reissverschluss. Die festen Bindungen in jedem Strang bleiben.
+E Ei kochen :: Hitze löst die schwachen Kräfte im Eiweiss. Die Kette verliert ihre Form und das Ei wird fest.
+D Oberflächenspannung :: Zusammenhalt der Teilchen an der Oberfläche einer Flüssigkeit
+D DNA :: Molekül aus zwei Strängen, das die Erbinformation trägt
+D Protein :: grosses Molekül aus einer Kette von Aminosäuren, auch Eiweiss genannt
+D Denaturieren :: Ein Protein verliert seine Form, zum Beispiel durch Hitze
+S Das besondere Wasser
+N $\mathrm{H_2S}$ hat grössere Moleküle als $\mathrm{H_2O}$ und siedet trotzdem schon bei $-60$ °C. Ohne **Wasserstoffbrücken** würde Wasser noch tiefer sieden.
+N Im Eis bilden die Moleküle sechseckige Ringe mit leerem Raum. Beim Schmelzen bricht das Gitter zusammen, und die Moleküle rücken **näher**.
+Q Warum schwimmt Eis auf Wasser?
++ Seine Moleküle haben grössere Abstände
+- Seine Moleküle sind leichter geworden
+- Seine Moleküle enthalten mehr Luft
+! Weniger Moleküle pro Liter bedeuten eine kleinere Dichte.
+P Eis schwimmt auf Wasser. Was ist das für einen See der Vorteil?
++ Er friert von oben zu, unten bleibt Wasser
+- Er friert zuerst am Grund zu
+- Er kann gar nicht zufrieren
+! Die Eisschicht schwimmt und schützt das Wasser darunter vor der Kälte.
+P# Wie viele Wasserstoffbrücken hat ein Wassermolekül im Eis? :: 4 ! Zwei über die eigenen H-Atome, zwei über die freien Paare.
+S DNA: halten und öffnen
+N Die Basen passen paarweise zusammen: **A mit T**, **G mit C**. Nur so liegen Donatoren und Akzeptoren einander genau gegenüber.
+Q# Ein Stück DNA hat drei A–T-Paare und zwei G–C-Paare. Wie viele Wasserstoffbrücken sind das? :: 12 ! $3\cdot 2+2\cdot 3=6+6=12$.
+P Welches DNA-Stück lässt sich schwerer trennen?
++ Eines mit vielen G–C-Paaren
+- Eines mit vielen A–T-Paaren
+- Beide trennen sich gleich leicht
+! G–C hat drei statt zwei Brücken.
+P Warum sind schwache Kräfte zwischen den DNA-Strängen ein Vorteil?
++ Die Stränge lassen sich zum Kopieren öffnen
+- Die Stränge zerfallen dadurch in Atome
+- Die Stränge lösen sich dadurch in Fett
+! Die starken Bindungen im Strang bleiben dabei ganz.
+S Proteine in Form
+N Ein Protein funktioniert nur in der richtigen **Form**. Sehr viele Wasserstoffbrücken halten Spiralen und Faltblätter zusammen.
+N Bei hohem Fieber oder in der Pfanne schwingen die Teile stark. Brücken lösen sich, das Protein **denaturiert**.
+Q Was geschieht beim Kochen mit dem Eiweiss?
++ Schwache Kräfte lösen sich, die Form geht verloren
+- Starke Bindungen brechen, es entstehen Atome
+- Neue Wassermoleküle bauen sich in die Kette ein
+! Die Kette selbst bleibt ganz.
+P Zwischen welchen Gruppen bilden sich Brücken in der Proteinkette?
++ N–H und C=O
+- C–H und C–H
+- C–C und C=O
+! N–H ist Donator, das O von C=O ist Akzeptor.
+W Wasser siedet wegen der Wasserstoffbrücken ungewöhnlich hoch. :: Zwischen den Molekülen wirken viel stärkere Kräfte als bei $\mathrm{H_2S}$.
+W G und C sind durch drei Wasserstoffbrücken verbunden. :: A und T durch zwei.
+F Eis ist dichter als flüssiges Wasser. :: Umgekehrt: Es ist weniger dicht und schwimmt.
+F Die Atome in einem DNA-Strang sind nur durch Wasserstoffbrücken verbunden. :: Im Strang sind es feste Elektronenpaarbindungen. Die Brücken verbinden die zwei Stränge.
+C In der DNA paart sich Adenin mit ___. :: Thymin :: Die Base beginnt mit T.
+Z Was hält die zwei DNA-Stränge zusammen?
++ Wasserstoffbrücken
+- Ionenbindungen
+- Elektronenpaarbindungen
+! Die Brücken liegen zwischen den Basenpaaren.
+X Warum sinkt ein Wasserläufer nicht ein?
++ Wassermoleküle halten an der Oberfläche zusammen
+- Seine Beine sind aus Eis und schwimmen darum
+- Das Wasser unter den Beinen ist gefroren
+! Das ist die Oberflächenspannung.
+X Welche Eigenschaft des Wassers kommt nicht von den Wasserstoffbrücken?
++ Seine Gesamtladung ist null
+- Seine hohe Siedetemperatur
+- Seine grosse Oberflächenspannung
+! Jedes Molekül ist ungeladen, auch solche ohne Brücken.
+X Wie viele Brücken hat ein DNA-Stück aus vier G–C-Paaren?
++ $12$
+- $8$
+- $4$
+! $4\cdot 3=12$.
+X Warum verliert ein Enzym (ein Protein) bei Hitze seine Wirkung?
++ Es verliert seine Form
+- Es wird zu einem Salz
+- Es verliert seine Masse
+! Die Wasserstoffbrücken, die es in Form halten, lösen sich.
+FIG 2.0 intro
+FIG 2.2 0
+FIG 2.3 1

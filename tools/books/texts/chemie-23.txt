@@ -1,0 +1,98 @@
+# Das chemische Gleichgewicht | ⚖️
+SUM Erklären, warum im Gleichgewicht beide Reaktionen weiterlaufen, obwohl sich von aussen nichts ändert.
+SRC Serlo – Merkmale des chemischen Gleichgewichts | https://de.serlo.org/chemie/80892/merkmale-des-chemischen-gleichgewichts
+SRC Serlo – Umkehrbare Reaktionen | https://de.serlo.org/chemie/80883/umkehrbare-reaktionen
+SRC Wikibooks – Anorganische Chemie für Schüler, Das chemische Gleichgewicht | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler:_Das_chemische_Gleichgewicht
+LIC CC BY-SA 4.0
+
+== Zwei Reaktionen, gleich schnell
+FROM 1 2 3
+HOOK Auf der Rolltreppe rückwärts laufen: viel Bewegung, und doch bleibst du am Ort.
+GOAL Du erklärst das chemische Gleichgewicht als dynamischen Zustand.
+T Viele Reaktionen laufen in beide Richtungen: Edukte werden zu Produkten (**Hinreaktion**), Produkte werden wieder zu Edukten (**Rückreaktion**). Solche Reaktionen heissen **umkehrbar**. Man schreibt einen Doppelpfeil: $\mathrm{N_2 + 3\,H_2 \rightleftharpoons 2\,NH_3}$.
+T Am Anfang gibt es nur Edukte, die Hinreaktion ist schnell. Mit der Zeit werden es weniger, sie wird langsamer. Gleichzeitig entsteht Produkt, und die Rückreaktion wird schneller.
+T Irgendwann sind beide **gleich schnell**. Dann entsteht pro Sekunde so viel Produkt, wie zerfällt. Die Konzentrationen ändern sich nicht mehr. Das ist das **chemische Gleichgewicht**.
+T Es ist **dynamisch**: Von aussen sieht alles ruhig aus, aber die Teilchen reagieren ständig weiter. Voraussetzung ist ein **geschlossenes System**, aus dem kein Stoff entweicht, und eine gleichbleibende Temperatur.
+K Gleichgewicht: Hin- und Rückreaktion laufen gleich schnell.
+K Die Konzentrationen bleiben konstant. Gleich gross sind sie meist nicht.
+K Entweicht ein Stoff aus dem Gefäss, stellt sich kein Gleichgewicht ein.
+E Mineralwasser :: In der geschlossenen Flasche gehen gleich viele $\mathrm{CO_2}$-Teilchen ins Gas, wie sich im Wasser lösen. Öffnest du sie, entweicht Gas, und das Gleichgewicht ist gestört.
+D umkehrbare Reaktion :: Reaktion, die in beide Richtungen ablaufen kann
+D chemisches Gleichgewicht :: Zustand, in dem Hin- und Rückreaktion gleich schnell sind
+D dynamisch :: in Bewegung: Die Reaktionen laufen ständig weiter
+D geschlossenes System :: Gefäss, aus dem kein Stoff entweicht und in das keiner gelangt
+M Bedingung für das Gleichgewicht :: v_{\text{hin}} = v_{\text{rück}} :: $v$ ist die Reaktionsgeschwindigkeit. Beide sind gleich gross, aber nicht null.
+S Ein Modell mit Bällen
+N Zwei Gruppen werfen sich über ein Netz Bälle zu. Links fliegt pro Sekunde ein Zehntel der Bälle hinüber, rechts sind es drei Zehntel. Anfangs liegen alle $20$ Bälle links.
+N Nach einer Weile liegen etwa $15$ links und $5$ rechts. Links fliegen dann $0{,}1 \cdot 15=1{,}5$ Bälle pro Sekunde los, rechts $0{,}3 \cdot 5=1{,}5$. Die Zahlen bleiben **stehen**, das Werfen nicht.
+Q Zwei Gruppen werfen sich Bälle zu, bis Gleichgewicht herrscht. Was ist dann auf beiden Seiten gleich?
++ Die Zahl der Würfe pro Sekunde
+- Die Zahl der liegenden Bälle
+- Die Zahl der Werfenden
+! $15$ und $5$ sind verschieden, aber es fliegen gleich viele hin wie zurück.
+P Im Ballmodell liegen im Gleichgewicht $15$ Bälle links und $5$ rechts. Was bedeutet das für eine Reaktion?
++ Edukte und Produkte liegen in festem, oft ungleichem Verhältnis vor
+- Edukte und Produkte müssen stets genau gleich viele sein
+- Edukte verschwinden am Ende immer vollständig
+! Konstant heisst nicht gleich gross.
+P# Im Gleichgewicht zerfallen pro Sekunde $400$ Moleküle Produkt. Wie viele entstehen pro Sekunde? :: 400 ! Hin- und Rückreaktion sind gleich schnell.
+S Der Weg ins Gleichgewicht
+N Im Diagramm mit der Zeit nach rechts und der Konzentration nach oben fallen die Edukte, die Produkte steigen. Sobald beide Kurven **waagrecht** verlaufen, ist das Gleichgewicht erreicht.
+N Du kannst auch mit reinem Produkt beginnen. Bei gleicher Temperatur, gleichem Gefäss und gleichen Mengen an Atomen kommst du zum **selben Gleichgewicht**.
+Q Wie ändert sich am Anfang die Geschwindigkeit der Hinreaktion?
++ Sie nimmt ab
+- Sie nimmt zu
+- Sie ist null
+! Edukte werden verbraucht, also gibt es weniger Stösse zwischen ihnen.
+P Woran erkennst du im Diagramm das Gleichgewicht?
++ Alle Kurven verlaufen waagrecht
+- Die beiden Kurven schneiden sich
+- Die Kurve der Edukte erreicht null
+! Am Schnittpunkt sind die Konzentrationen zufällig gleich, sie ändern sich aber noch.
+S Nur im geschlossenen Gefäss
+N Zink reagiert mit Salzsäure zu Zinkchlorid und Wasserstoffgas. Im offenen Glas **entweicht** das Gas. Die Rückreaktion hat keine Chance, und die Reaktion läuft weiter, bis ein Edukt aufgebraucht ist.
+Q Warum stellt sich im offenen Gefäss oft kein Gleichgewicht ein?
++ Ein Produkt entweicht
+- Die Luft ist zu kalt
+- Das Glas reagiert mit
+! Ohne dieses Produkt gibt es keine Rückreaktion.
+P Was macht ein Katalysator mit dem Gleichgewicht?
++ Es stellt sich schneller ein
+- Es entsteht mehr Produkt
+- Es entsteht mehr Edukt
+! Er beschleunigt Hin- und Rückreaktion gleich stark.
+W Im Gleichgewicht laufen beide Reaktionen weiter. :: Darum heisst es dynamisch.
+W Die Konzentrationen bleiben im Gleichgewicht konstant. :: Es entsteht gleich viel, wie verschwindet.
+F Im Gleichgewicht steht die Reaktion still. :: Nur von aussen sieht es so aus.
+F Im Gleichgewicht sind Edukte und Produkte gleich konzentriert. :: Gleich sind die Geschwindigkeiten, nicht die Konzentrationen.
+C Weil die Reaktionen weiterlaufen, nennt man das Gleichgewicht ___. :: dynamisch :: Das Gegenteil von starr.
+O Ordne, wie sich ein Gleichgewicht einstellt :: nur Edukte sind vorhanden :: die Hinreaktion bildet erste Produkte :: die Rückreaktion setzt ein und wird schneller :: beide Reaktionen sind gleich schnell :: die Konzentrationen bleiben konstant
+Z Was ist im chemischen Gleichgewicht gleich gross?
++ Die Geschwindigkeit von Hin- und Rückreaktion
+- Die Konzentration von Edukten und Produkten
+- Die Masse von Edukten und Produkten
+! Alles andere kann verschieden sein.
+X Was bedeutet der Doppelpfeil $\rightleftharpoons$?
++ Die Reaktion läuft in beide Richtungen
+- Die Reaktion läuft doppelt so schnell
+- Die Reaktion ist bereits beendet
+! Hin- und Rückreaktion finden beide statt.
+X $v_{\text{hin}}$ ist grösser als $v_{\text{rück}}$. Was passiert?
++ Die Menge an Produkt nimmt noch zu
+- Die Menge an Produkt bleibt konstant
+- Die Menge an Produkt nimmt schon ab
+! Das Gleichgewicht ist noch nicht erreicht.
+X Im Gleichgewicht werden einige $\mathrm{H_2}$-Moleküle mit schwerem Wasserstoff ersetzt. Nach einiger Zeit findet man schweren Wasserstoff auch in $\mathrm{NH_3}$. Was zeigt das?
++ Die Reaktionen laufen im Gleichgewicht weiter
+- Das Gleichgewicht war noch nicht erreicht
+- Schwerer Wasserstoff ist ein Katalysator
+! Isotope reagieren chemisch fast gleich. So sieht man die verborgene Bewegung.
+X Welches System kann ins Gleichgewicht kommen?
++ Eine verschlossene Flasche Mineralwasser
+- Ein offenes Glas Mineralwasser
+- Eine brennende Kerze im Freien
+! Nur aus der geschlossenen Flasche entweicht nichts.
+FIG 1.0 intro
+FIG 1.2 0 :: 15 Bälle links, 5 rechts, und es wird weiter geworfen. Wie viele fliegen pro Sekunde in jede Richtung?
+FIG 2.2 1
+FIG 1.3 2

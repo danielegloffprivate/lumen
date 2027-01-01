@@ -1,0 +1,191 @@
+# Ionen und Salzformeln | 🧮
+SUM Ladungen einatomiger Ionen aus dem Periodensystem ableiten, Salzformeln aufstellen und Salze benennen.
+SRC Serlo – Ionenladung | https://de.serlo.org/chemie/158031/ionenladung
+SRC Serlo – Ionen | https://de.serlo.org/chemie/32005/ionen
+SRC Serlo – Ionenbindung | https://de.serlo.org/chemie/157270/ionenbindung
+SRC Serlo – Salze | https://de.serlo.org/chemie/77125/salze
+SRC Wikibooks – Anorganische Chemie für Schüler, Ionen, Salze, Fällungsreaktionen und Ionenbindung | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Ionen,_Salze,_Fällungsreaktionen_und_Ionenbindung
+LIC CC BY-SA 4.0
+
+== Welche Ladung hat ein Ion?
+FROM 1 2 5
+HOOK Das Periodensystem ist auch eine Ladungstabelle.
+GOAL Du gibst die Ladung einatomiger Ionen an und schreibst, wie sie entstehen.
+T Ein **Ion** ist ein geladenes Teilchen. Es entsteht, wenn ein Atom Elektronen abgibt oder aufnimmt. Der Kern bleibt dabei unverändert.
+T **Metallatome** geben ihre Valenzelektronen ab. Danach überwiegen die Protonen, das Ion ist positiv: ein **Kation**. Hauptgruppe I gibt $1+$, II gibt $2+$, Aluminium aus III gibt $3+$.
+T **Nichtmetallatome** füllen ihre Aussenschale auf acht auf. Danach überwiegen die Elektronen, das Ion ist negativ: ein **Anion**. Hauptgruppe VII gibt $1-$, VI gibt $2-$, Stickstoff aus V gibt $3-$.
+T So bekommen beide eine **Edelgaskonfiguration**. Die Ladung schreibst du oben rechts, zuerst die Zahl, dann das Zeichen: $\mathrm{Mg^{2+}}$. Eine $1$ lässt du weg: $\mathrm{Na^+}$.
+T Nebengruppenmetalle folgen dieser Regel nicht. Merke dir: $\mathrm{Ag^+}$, $\mathrm{Zn^{2+}}$, $\mathrm{Cu^{2+}}$, $\mathrm{Fe^{2+}}$ und $\mathrm{Fe^{3+}}$.
+K Metalle der Hauptgruppen I bis III: Ladung = Hauptgruppennummer, positiv.
+K Nichtmetalle: Ladung = Hauptgruppennummer minus acht, also negativ.
+K Kation: positiv. Anion: negativ.
+E Calcium (II) :: gibt zwei Elektronen ab: $\mathrm{Ca \rightarrow Ca^{2+} + 2\,e^-}$
+E Sauerstoff (VI) :: nimmt zwei auf: $\mathrm{O + 2\,e^- \rightarrow O^{2-}}$
+D Ion :: Teilchen mit ungleich vielen Protonen und Elektronen
+D Kation :: positiv geladenes Ion
+D Anion :: negativ geladenes Ion
+D Edelgaskonfiguration :: voll besetzte Aussenschale wie bei einem Edelgas
+M Ladung eines Ions :: z = \text{Protonen} - \text{Elektronen} :: Mehr Protonen: positiv. Mehr Elektronen: negativ.
+S Metalle geben ab
+N Magnesium ($2, 8, 2$) gibt zwei Elektronen ab. Übrig bleiben $12$ Protonen und $10$ Elektronen: $12-10=2$, also $\mathrm{Mg^{2+}}$. Die Hülle ist jetzt wie bei **Neon**.
+Q# Wie viele Elektronen hat $\mathrm{Al^{3+}}$ ($Z=13$)? :: 10 ! $13-3=10$.
+P Welches Ion bildet Kalium (Hauptgruppe I)?
++ $\mathrm{K^+}$
+- $\mathrm{K^-}$
+- $\mathrm{K^{7-}}$
+! Ein Elektron abzugeben ist viel leichter, als sieben aufzunehmen.
+P Ein Teilchen hat $20$ Protonen und $18$ Elektronen. Was ist es?
++ $\mathrm{Ca^{2+}}$
+- $\mathrm{Ca^{2-}}$
+- $\mathrm{Ar^{2+}}$
+! Die Protonenzahl $20$ gehört zu Calcium. Zwei Elektronen fehlen.
+S Nichtmetalle nehmen auf
+N Chlor hat sieben Valenzelektronen. Es fehlt eines, also entsteht $\mathrm{Cl^-}$. Rechne: $7-8=-1$.
+N Die Namen der Anionen enden auf **-id**: Fluorid $\mathrm{F^-}$, Chlorid $\mathrm{Cl^-}$, Bromid $\mathrm{Br^-}$, Iodid $\mathrm{I^-}$, Oxid $\mathrm{O^{2-}}$, Sulfid $\mathrm{S^{2-}}$, Nitrid $\mathrm{N^{3-}}$.
+Q Welches Ion bildet Schwefel (Hauptgruppe VI)?
++ $\mathrm{S^{2-}}$
+- $\mathrm{S^{6-}}$
+- $\mathrm{S^{2+}}$
+! $6-8=-2$.
+P# Wie viele Elektronen nimmt ein Stickstoffatom (Hauptgruppe V) bis zur vollen Schale auf? :: 3 ! $8-5=3$.
+P Wie heisst $\mathrm{O^{2-}}$?
++ Oxid
+- Sauerstoffion
+- Ozon
+! Einatomige Anionen enden auf -id.
+W $\mathrm{Na^+}$ hat gleich viele Elektronen wie Neon. :: Beide haben zehn.
+W Ein Anion hat mehr Elektronen als Protonen. :: Darum ist es negativ.
+F Ein Kation entsteht, wenn ein Atom Protonen aufnimmt. :: Es gibt Elektronen ab. Der Kern bleibt gleich.
+F Chlorid und Chlor sind dasselbe. :: Chlor ist ein giftiges Gas aus $\mathrm{Cl_2}$-Molekülen, Chlorid das Ion $\mathrm{Cl^-}$ im Kochsalz.
+C Ein positiv geladenes Ion heisst ___. :: Kation :: Gegenteil von Anion.
+Z Welche Ladung haben Ionen der Halogene?
++ $1-$
+- $7+$
+- $7-$
+! Es fehlt genau ein Elektron zur vollen Schale.
+X Welche Zeile ist richtig?
++ $\mathrm{Mg \rightarrow Mg^{2+} + 2\,e^-}$
+- $\mathrm{Mg + 2\,e^- \rightarrow Mg^{2+}}$
+- $\mathrm{Mg \rightarrow Mg^{2-} + 2\,e^-}$
+! Wer Elektronen abgibt, wird positiv.
+X Welches Ion hat nicht dieselbe Elektronenzahl wie Neon ($10$)?
++ $\mathrm{Cl^-}$
+- $\mathrm{F^-}$
+- $\mathrm{Na^+}$
+! $17+1=18$ Elektronen, wie Argon.
+X Ein Ion hat $16$ Protonen und $18$ Elektronen. Wie heisst es?
++ Sulfid
+- Chlorid
+- Argon
+! $Z=16$ ist Schwefel, die Ladung ist $16-18=-2$.
+X Welches Metall bildet zwei verschiedene wichtige Ionen?
++ Eisen
+- Natrium
+- Calcium
+! Es gibt $\mathrm{Fe^{2+}}$ und $\mathrm{Fe^{3+}}$.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+TPL 1:t1 1:t2 1:t3 1:t4
+
+== Salzformeln aufstellen und benennen
+FROM 4 3 5
+HOOK Plus und Minus müssen sich genau ausgleichen. Mehr Regel braucht es nicht.
+GOAL Du leitest aus den Ionenladungen die Formel ab und benennst das Salz.
+T Ein **Salz** besteht aus Kationen und Anionen. Es ist nach aussen neutral: Alle positiven Ladungen zusammen gleichen alle negativen aus.
+T So findest du die Formel: Suche das kleinste gemeinsame Vielfache (kgV) der beiden Ladungen. Teile es durch jede Ladung. Das ergibt die Anzahl jedes Ions. Du schreibst sie tiefgestellt, eine $1$ lässt du weg.
+T Die Formel nennt das kleinste **Zahlenverhältnis**, nicht ein Molekül. Im Ionengitter liegen riesig viele Ionen nebeneinander. $\mathrm{MgCl_2}$ heisst: auf ein $\mathrm{Mg^{2+}}$ kommen zwei $\mathrm{Cl^-}$.
+T Benennen: zuerst das Metall, dann das Anion mit **-id**. Zahlwörter wie «di» braucht es nicht. Gibt es vom Metall mehrere Ionen, schreibst du die Ladung als römische Zahl dazu: Eisen(III)-chlorid $\mathrm{FeCl_3}$.
+K Summe aller Ladungen im Salz: null.
+K Zuerst das Kation, dann das Anion.
+K Römische Zahl: Ladung des Metallions, nicht seine Anzahl.
+E Natriumoxid :: $\mathrm{Na^+}$ und $\mathrm{O^{2-}}$: zwei Natrium auf ein Oxid, $\mathrm{Na_2O}$
+E Magnesiumoxid :: $\mathrm{Mg^{2+}}$ und $\mathrm{O^{2-}}$: eins zu eins, $\mathrm{MgO}$
+D Salz :: Stoff aus positiven und negativen Ionen
+D Verhältnisformel :: gibt das kleinste Zahlenverhältnis der Ionen an
+D Ionenbindung :: Anziehung zwischen positiven und negativen Ionen im Gitter
+B Aluminiumoxid :: Stelle die Formel von Aluminiumoxid auf. :: $\mathrm{Al_2O_3}$
+B> Ladungen bestimmen. :: \mathrm{Al^{3+}} \quad \mathrm{O^{2-}}
+B> Kleinstes gemeinsames Vielfaches von 3 und 2. :: 6
+B> Durch jede Ladung teilen. :: 6 : 3 = 2 \qquad 6 : 2 = 3
+B> Formel schreiben und prüfen. :: 2 \cdot 3 - 3 \cdot 2 = 0 \Rightarrow \mathrm{Al_2O_3}
+S Ladungen ausgleichen
+N Bei **Calciumfluorid** hat $\mathrm{Ca^{2+}}$ zwei Plus, $\mathrm{F^-}$ ein Minus. Es braucht zwei Fluorid: $\mathrm{CaF_2}$.
+N Die Ladungen verschwinden in der fertigen Formel. Die Ionen sind aber weiterhin geladen.
+Q Welche Formel hat Magnesiumchlorid?
++ $\mathrm{MgCl_2}$
+- $\mathrm{Mg_2Cl}$
+- $\mathrm{MgCl}$
+! Ein $2+$ braucht zwei $1-$.
+P Welche Formel hat Kaliumsulfid?
++ $\mathrm{K_2S}$
+- $\mathrm{KS_2}$
+- $\mathrm{KS}$
+! Zwei $\mathrm{K^+}$ gleichen ein $\mathrm{S^{2-}}$ aus.
+P# Wie viele Ionen stehen in der Formel von Magnesiumnitrid ($\mathrm{Mg^{2+}}$ und $\mathrm{N^{3-}}$) insgesamt? :: 5 ! $\mathrm{Mg_3N_2}$: $3\cdot 2=6$ Plus und $2\cdot 3=6$ Minus.
+S Namen geben
+N $\mathrm{CaBr_2}$ heisst **Calciumbromid**. Dass es zwei Bromid sind, folgt aus den Ladungen. Du sagst es nicht.
+N Bei Eisen muss die Ladung dabeistehen. In $\mathrm{FeCl_2}$ gibt es zwei Minus, also ist Eisen $\mathrm{Fe^{2+}}$: Eisen(II)-chlorid.
+Q Wie heisst $\mathrm{Fe_2O_3}$?
++ Eisen(III)-oxid
+- Eisen(II)-oxid
+- Dieisentrioxid(II)
+! Drei Oxid haben sechs Minus. Zwei Eisen teilen sich sechs Plus, also je $3+$.
+P Wie heisst $\mathrm{Na_2S}$?
++ Natriumsulfid
+- Dinatriumschwefel
+- Natrium(II)-sulfid
+! Natrium ist immer $1+$, darum braucht es keine römische Zahl.
+P Welche Formel hat Kupfer(II)-oxid?
++ $\mathrm{CuO}$
+- $\mathrm{Cu_2O}$
+- $\mathrm{CuO_2}$
+! Die (II) ist die Ladung $2+$. Sie gleicht ein $\mathrm{O^{2-}}$ genau aus.
+S Kein Molekül, sondern ein Gitter
+N Im Kochsalzkristall ist jedes $\mathrm{Na^+}$ von sechs $\mathrm{Cl^-}$ umgeben und umgekehrt. Es gibt keine festen **Paare**.
+Q Was bedeutet die Formel $\mathrm{NaCl}$?
++ Gleich viele $\mathrm{Na^+}$ wie $\mathrm{Cl^-}$
+- Moleküle aus je einem Na und einem Cl
+- Ein Kristall aus genau zwei Ionen
+! Salze bilden Gitter, keine Moleküle.
+P Warum ist Kochsalz nach aussen neutral?
++ Plus und Minus sind gleich viele
+- Die Ionen verlieren im Gitter ihre Ladung
+- Die Atome teilen sich Elektronen
+! Die Ladungen sind da, heben sich aber im Ganzen auf.
+W $\mathrm{Al_2S_3}$ ist neutral. :: $2\cdot 3=6$ Plus und $3\cdot 2=6$ Minus.
+W In $\mathrm{FeCl_3}$ hat Eisen die Ladung $3+$. :: Drei $\mathrm{Cl^-}$ verlangen drei Plus.
+F In Eisen(II)-chlorid gibt es zwei Eisen pro Chlorid. :: Die (II) ist die Ladung. Es sind zwei Chlorid pro Eisen.
+F Calciumoxid hat die Formel $\mathrm{Ca_2O_2}$. :: Man kürzt auf das kleinste Verhältnis: $\mathrm{CaO}$.
+C Das Ion $\mathrm{S^{2-}}$ heisst ___. :: Sulfid :: Wortstamm Sulf und die Endung für einatomige Anionen.
+O Ordne die Schritte zur Salzformel :: Ladungen der Ionen bestimmen :: kleinstes gemeinsames Vielfaches suchen :: durch jede Ladung teilen :: Anzahlen tiefgestellt schreiben :: Summe der Ladungen prüfen
+Z Welche Formel passt zu $\mathrm{Al^{3+}}$ und $\mathrm{F^-}$?
++ $\mathrm{AlF_3}$
+- $\mathrm{Al_3F}$
+- $\mathrm{AlF}$
+! Drei Minus gleichen drei Plus aus.
+X Welche Formel hat Lithiumnitrid?
++ $\mathrm{Li_3N}$
+- $\mathrm{LiN_3}$
+- $\mathrm{LiN}$
+! $\mathrm{N^{3-}}$ braucht drei $\mathrm{Li^+}$.
+X Wie heisst $\mathrm{BaCl_2}$?
++ Bariumchlorid
+- Barium(I)-chlorid
+- Bariumchlor
+! Barium steht in Hauptgruppe II und ist immer $2+$.
+X In welchem Salz ist Kupfer $1+$ geladen?
++ $\mathrm{Cu_2O}$
+- $\mathrm{CuO}$
+- $\mathrm{CuCl_2}$
+! Zwei Kupfer teilen sich zwei Plus.
+X Ein Salz hat die Formel $\mathrm{XBr_2}$. Aus welcher Hauptgruppe kann das Metall X stammen?
++ II
+- I
+- VII
+! Zwei $\mathrm{Br^-}$ verlangen $\mathrm{X^{2+}}$.
+FIG 2.0 intro
+FIG 2.2 0
+FIG 2.3 1
+FIG 3.3 2
+TPL 2:t5 2:t6 2:t7 2:t8

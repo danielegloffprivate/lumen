@@ -1,0 +1,88 @@
+# Die Elektronenpaarbindung | 🤝
+SUM Erklären, warum Nichtmetallatome Elektronenpaare teilen und wann Einfach-, Doppel- und Dreifachbindungen entstehen.
+SRC Serlo – Kovalente Bindung | https://de.serlo.org/chemie/80760/kovalente-bindung
+SRC Wikibooks – Anorganische Chemie für Schüler, Die Atombindung | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Die_Atombindung
+SRC Serlo – Moleküle | https://de.serlo.org/chemie/154658/molekuele
+LIC CC BY-SA 4.0
+
+== Nichtmetallatome teilen Elektronen
+FROM 1 2 3
+HOOK Zwei Atome brauchen je noch ein Elektron. Die Lösung: teilen.
+GOAL Du erklärst, wie eine kovalente Bindung entsteht und warum es Mehrfachbindungen gibt.
+T Nichtmetallatomen fehlen wenige Elektronen zur vollen Aussenschale. Treffen sich zwei, gibt keines gern etwas her. Stattdessen legen sie einzelne Elektronen zu einem **gemeinsamen Elektronenpaar** zusammen.
+T Die beiden Hüllen überlappen sich. Das gemeinsame Paar hält sich vor allem zwischen den Kernen auf. Beide positiven Kerne ziehen es an. Diese Anziehung ist die **kovalente Bindung**, auch Elektronenpaarbindung oder Atombindung.
+T Das Paar zählt für beide Atome. So erreicht jedes **Edelgaskonfiguration**: acht Elektronen aussen, Wasserstoff zwei. Dabei wird Energie frei, der gebundene Zustand ist also stabiler.
+T Fehlen mehr Elektronen, teilen die Atome mehr Paare. Ein Paar ist eine **Einfachbindung**, zwei sind eine **Doppelbindung**, drei eine **Dreifachbindung**.
+K Kovalente Bindung: gemeinsames Elektronenpaar zwischen Nichtmetallatomen.
+K Grund: Beide Kerne ziehen das gemeinsame Paar an, und beide Atome haben eine volle Aussenschale.
+K Je mehr gemeinsame Paare, desto kürzer und stärker ist die Bindung zwischen gleichen Atomen.
+E Einfachbindung :: $\mathrm{H{-}H}$ und $\mathrm{Cl{-}Cl}$
+E Doppelbindung :: $\mathrm{O{=}O}$
+E Dreifachbindung :: $\mathrm{N{\equiv}N}$
+D kovalente Bindung :: Bindung durch gemeinsame Elektronenpaare, auch Elektronenpaarbindung
+D bindendes Paar :: Elektronenpaar, das zwei Atome gemeinsam haben
+D freies Paar :: Elektronenpaar, das nur zu einem Atom gehört
+D Doppelbindung :: Bindung aus zwei gemeinsamen Elektronenpaaren
+D Molekül :: Teilchen aus mindestens zwei kovalent verbundenen Atomen
+S Ein Paar für zwei
+N Ein **H-Atom** hat ein Elektron und braucht zwei für die volle Schale. Zwei H-Atome legen ihre Elektronen zusammen: $\mathrm{H_2}$.
+N Chlor hat sieben Valenzelektronen: drei Paare und ein einzelnes. Die beiden einzelnen Elektronen bilden das **bindende Paar** in $\mathrm{Cl_2}$. Die übrigen sechs Paare sind frei.
+Q Was hält die zwei H-Atome in $\mathrm{H_2}$ zusammen?
++ Beide Kerne ziehen das gemeinsame Paar an
+- Ein Atom gibt sein Elektron ganz an das andere ab
+- Die beiden Kerne ziehen sich gegenseitig an
+! Kerne sind beide positiv und stossen sich ab. Das Elektronenpaar dazwischen hält sie zusammen.
+P# Wie viele Elektronen hat jedes Cl-Atom in $\mathrm{Cl_2}$ aussen, wenn das gemeinsame Paar für beide zählt? :: 8 ! Drei freie Paare und das gemeinsame Paar: $6+2=8$.
+P Zwischen welchen Atomen entsteht eine kovalente Bindung?
++ H und Cl
+- Na und Cl
+- Na und Na
+! H und Cl sind beide Nichtmetalle. Natrium ist ein Metall.
+S Doppel- und Dreifachbindung
+N Sauerstoff fehlen **zwei** Elektronen. Mit nur einem gemeinsamen Paar hätte jedes Atom erst sieben. Darum teilen sie zwei Paare.
+N Stickstoff fehlen **drei**. In $\mathrm{N_2}$ gibt es drei gemeinsame Paare. Diese Bindung ist sehr stark, darum reagiert Stickstoff aus der Luft so träge.
+Q Warum hat $\mathrm{O_2}$ eine Doppelbindung?
++ Jedem O-Atom fehlen zwei Elektronen
+- Jedes O-Atom hat zwei Schalen
+- Das Molekül hat zwei Atome
+! Mit zwei gemeinsamen Paaren kommt jedes auf acht.
+P# Wie viele gemeinsame Elektronen hat $\mathrm{N_2}$? :: 6 ! Drei gemeinsame Paare zu zwei Elektronen.
+P Welche Bindung zwischen zwei C-Atomen ist am kürzesten?
++ Die Dreifachbindung
+- Die Doppelbindung
+- Die Einfachbindung
+! Mehr gemeinsame Paare ziehen die Kerne näher zusammen.
+W In einer kovalenten Bindung zählt das gemeinsame Paar für beide Atome. :: So haben beide eine volle Aussenschale.
+W Beim Entstehen einer Bindung wird Energie frei. :: Um sie wieder zu trennen, brauchst du gleich viel Energie.
+F Bei der kovalenten Bindung gibt ein Atom Elektronen ganz ab. :: Das geschieht bei der Ionenbindung. Hier wird geteilt.
+F Ein Strich zwischen zwei Atomen steht für ein Elektron. :: Er steht für zwei Elektronen, also ein Paar.
+C Drei gemeinsame Elektronenpaare bilden eine ___bindung. :: Dreifach :: Wie bei Stickstoff.
+O Ordne, wie $\mathrm{Cl_2}$ entsteht :: zwei Chloratome mit je sieben Valenzelektronen nähern sich :: ihre Hüllen überlappen sich :: die einzelnen Elektronen bilden ein gemeinsames Paar :: beide Atome haben acht Aussenelektronen
+Z Welche Atome bilden kovalente Bindungen?
++ Nichtmetallatome untereinander
+- Metallatome untereinander
+- Metallatome mit Nichtmetallatomen
+! Metall und Nichtmetall bilden meist Ionen.
+X Wie viele freie Paare hat das Molekül $\mathrm{Cl_2}$ insgesamt?
++ $6$
+- $3$
+- $7$
+! Drei an jedem Chloratom.
+X Warum teilen Nichtmetallatome Elektronen?
++ Beide erreichen so eine volle Aussenschale
+- Beide werden dadurch zu geladenen Ionen
+- Beide verlieren dadurch ihre Aussenschale
+! Keines der Atome muss Elektronen ganz abgeben.
+X Welche Bindung hat das Molekül $\mathrm{N_2}$?
++ Dreifachbindung
+- Doppelbindung
+- Einfachbindung
+! Jedem Stickstoffatom fehlen drei Elektronen.
+X Warum gibt es kein Molekül $\mathrm{He_2}$?
++ Jedes He-Atom hat schon eine volle Schale
+- Helium hat überhaupt keine Elektronen
+- Helium ist ein Metall mit freien Elektronen
+! Es bringt keinen Vorteil, Elektronen zu teilen.
+FIG 1.0 intro
+FIG 1.2 0
+FIG 2.3 1

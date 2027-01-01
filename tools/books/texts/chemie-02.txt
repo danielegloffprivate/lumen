@@ -1,0 +1,180 @@
+# Filtration und Destillation | ⚗️
+SUM Gemische durch Filtrieren und Destillieren trennen und beide Verfahren mit den Teilchen erklären.
+SRC Wikibooks – Anorganische Chemie für Schüler, Stoffgemische und Stofftrennung | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Stoffgemische_und_Stofftrennung
+SRC Wikibooks – Anorganische Chemie für Schüler, Wasser, Lösungen und die Teilchentheorie | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Wasser,_Lösungen_und_die_Teilchentheorie
+SRC Serlo – Aggregatzustand | https://de.serlo.org/chemie/25371/aggregatzustand
+LIC CC BY-SA 4.0
+
+== Filtration: trennen nach der Grösse
+FROM 1 2
+HOOK Jeder Teebeutel ist ein Trenngerät.
+GOAL Du beschreibst die Filtration und erklärst sie mit der Grösse der Teilchen und der Poren.
+T Beim **Filtrieren** giesst du ein Gemisch aus Flüssigkeit und ungelöstem Feststoff durch Filterpapier. Die Flüssigkeit läuft durch, der Feststoff bleibt hängen.
+T Was im Filter bleibt, heisst **Rückstand**. Was durchläuft, heisst **Filtrat**.
+T Auf der Teilchenebene zählt die Grösse. Das Papier hat winzige Löcher, die **Poren**. Sie sind etwa $2$ bis $25$ Mikrometer breit. Sandkörner sind grösser und bleiben liegen. Wasserteilchen sind rund zehntausendmal kleiner als die Poren und passen durch.
+T Gelöste Stoffe sind in einzelne Teilchen verteilt. Auch diese passen durch jede Pore. Darum kannst du Salzwasser nicht durch Filtrieren trennen.
+K Getrennt wird nach der Grösse der Körner im Vergleich zu den Poren.
+K Filtrieren trennt Suspensionen, aber keine Lösungen.
+K Im Filter: Rückstand. Im Gefäss darunter: Filtrat.
+E Sand und Salzwasser :: Der Sand ist der Rückstand, das Salzwasser ist das Filtrat.
+D Filtration :: Trennen von ungelöstem Feststoff und Flüssigkeit mit einem porösen Filter
+D Rückstand :: Feststoff, der im Filter bleibt
+D Filtrat :: Flüssigkeit, die durch den Filter läuft
+D Pore :: winziges Loch im Filterpapier
+S So gehst du vor
+N Lass den Feststoff zuerst absetzen. Giess dann die klare Flüssigkeit in den Filter und erst am Schluss den Feststoff. So **verstopft** das Papier nicht so schnell.
+N Zum Schluss spülst du den Rückstand mit etwas sauberem Wasser nach und lässt ihn trocknen.
+Q Du filtrierst Wasser mit Sand. Was ist der Sand?
++ Der Rückstand
+- Das Filtrat
+- Das Lösungsmittel
+! Der Sand bleibt im Filter zurück.
+G Die Flüssigkeit, die durch den Filter läuft, heisst ___. :: Filtrat :: Das Wort steckt fast ganz im Wort Filter. ! Der Feststoff im Filter ist der Rückstand.
+P Warum giesst du den abgesetzten Sand erst am Schluss in den Filter?
++ Sonst verstopfen die Poren früh
+- Sonst löst sich der Sand im Wasser
+- Sonst läuft der Sand durch die Poren
+! Liegt viel Sand auf dem Papier, fliesst das Wasser nur noch langsam.
+S Blick auf die Teilchen
+N Ein Wasserteilchen ist etwa $0{,}0003$ Mikrometer gross, eine Pore mehrere Mikrometer. Ein Sandkorn misst $63$ Mikrometer und mehr. Es besteht aus **sehr vielen Teilchen**, die fest zusammenhalten.
+N Gelöstes Salz hat keine Körner mehr. Seine Teilchen sind ähnlich klein wie die Wasserteilchen.
+Q Warum bleibt gelöstes Salz nicht im Filter?
++ Seine Teilchen sind viel kleiner als die Poren
+- Seine Teilchen sind leichter als die Wasserteilchen
+- Seine Teilchen werden vom Papier abgestossen
+! Beim Filtrieren zählt nur die Grösse, nicht die Masse.
+P Ein Korn misst $40$ Mikrometer, die Poren messen $10$ Mikrometer. Was passiert?
++ Das Korn bleibt im Filter
+- Das Korn läuft durch den Filter
+- Das Korn löst sich im Filter
+! $40$ ist grösser als $10$, also passt es nicht durch.
+P Was kannst du durch Filtrieren trennen?
++ Kreidepulver und Wasser
+- Zucker und Wasser in einer Lösung
+- Alkohol und Wasser
+! Kreide löst sich kaum und bleibt als Pulver im Filter.
+W Filtrieren trennt nach der Grösse. :: Was grösser ist als die Poren, bleibt zurück.
+W Salzwasser läuft unverändert durch das Filterpapier. :: Wasser- und Salzteilchen sind beide viel kleiner als die Poren.
+F Der Rückstand ist die Flüssigkeit im Becherglas. :: Das ist das Filtrat. Der Rückstand liegt im Filter.
+F Mit genug Filterpapier wird Salzwasser zu reinem Wasser. :: Auch viele Lagen Papier halten die gelösten Teilchen nicht zurück.
+C Der Feststoff, der im Filter bleibt, heisst ___. :: Rückstand :: Er bleibt zurück.
+O Ordne die Schritte beim Filtrieren :: Feststoff absetzen lassen :: klare Flüssigkeit in den Filter giessen :: Feststoff in den Filter geben :: Rückstand nachspülen und trocknen
+Z Welches Gemisch trennst du durch Filtrieren?
++ Schlamm
+- Salzwasser
+- Essig
+! Im Schlamm schweben ungelöste Körner. Die anderen beiden sind Lösungen.
+X Ein Gemisch aus Sand, Salz und Wasser wird filtriert. Was ist im Filtrat?
++ Salz und Wasser
+- Nur reines Wasser
+- Sand und Salz
+! Das gelöste Salz läuft mit dem Wasser durch. Nur der Sand bleibt.
+X Worauf beruht die Filtration?
++ Auf der Grösse der Körner und Poren
+- Auf der Siedetemperatur der Stoffe
+- Auf der Löslichkeit des Papiers
+! Verschiedene Siedetemperaturen nutzt die Destillation.
+X Was stimmt für die Poren im Filterpapier?
++ Sie sind viel grösser als Wasserteilchen
+- Sie sind etwa so gross wie Wasserteilchen
+- Sie sind viel grösser als Sandkörner
+! Ein Wasserteilchen ist rund zehntausendmal kleiner als eine Pore.
+X Tee aus dem Beutel: Was ist der Rückstand?
++ Die Blattstücke
+- Der fertige Tee
+- Die Farbstoffe
+! Die Farbstoffe sind gelöst und gehen durch das Papier.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+
+== Destillation: trennen nach der Siedetemperatur
+FROM 1 2 3
+HOOK So wird aus Meerwasser Trinkwasser und aus Wein Schnaps.
+GOAL Du beschreibst die Destillation und erklärst Verdampfen und Kondensieren mit den Teilchen.
+T Beim **Destillieren** erhitzt du eine Lösung, bis ein Stoff verdampft. Den Dampf kühlst du an einem anderen Ort wieder ab, und er wird flüssig. So fängst du ihn getrennt auf.
+T Es geht, weil die Stoffe verschiedene **Siedetemperaturen** haben. Wasser siedet bei $100$ °C, Kochsalz erst weit über $1000$ °C. Aus Salzwasser verdampft darum nur das Wasser.
+T Teilchenebene: In einer Flüssigkeit halten Anziehungskräfte die Teilchen beisammen. Beim Erhitzen bewegen sie sich schneller. Sind sie schnell genug, überwinden sie die Anziehung und gehen in den Dampf. Im Kühler verlieren sie Energie, werden langsamer und finden wieder zusammen.
+T Die Teilchen selbst gehen dabei nicht kaputt. Wasserdampf besteht aus denselben Wassermolekülen wie flüssiges Wasser.
+K Verdampfen im Kolben, Kondensieren im Kühler.
+K Der Stoff mit der tieferen Siedetemperatur verdampft bevorzugt.
+K Destillieren trennt auch Lösungen.
+E Salzwasser :: Das Wasser geht über, das Salz bleibt im Kolben.
+D Destillation :: Trennen durch Verdampfen und anschliessendes Kondensieren
+D Siedetemperatur :: Temperatur, bei der eine Flüssigkeit siedet; sie hängt vom Druck ab
+D Kondensieren :: Übergang von gasförmig zu flüssig
+D Destillat :: die aufgefangene Flüssigkeit nach dem Kühler
+S Der Weg durch die Apparatur
+N Im **Rundkolben** siedet das Gemisch. Der Dampf steigt am Thermometer vorbei in den **Kühler**. Dort fliesst aussen kaltes Wasser. Der Dampf wird flüssig und tropft in die **Vorlage**.
+N Siedesteinchen im Kolben sorgen dafür, dass es ruhig siedet.
+Q Was geschieht beim Destillieren im Kühler?
++ Der Dampf kondensiert
+- Die Flüssigkeit verdampft
+- Der Feststoff schmilzt
+! Der Dampf gibt Wärme an das Kühlwasser ab und wird flüssig.
+G Die aufgefangene Flüssigkeit heisst ___. :: Destillat :: Abgeleitet von Destillation. ! Sie sammelt sich in der Vorlage.
+P Du destillierst Salzwasser. Was bleibt im Kolben?
++ Das Salz
+- Das reine Wasser
+- Nichts
+! Das Salz hat eine viel höhere Siedetemperatur und verdampft nicht.
+S Blick auf die Teilchen
+N Beim Sieden müssen sich die Teilchen voneinander lösen. Je stärker sie sich anziehen, desto mehr Energie braucht es, und desto **höher** ist die Siedetemperatur.
+N Im Dampf sind die Abstände sehr gross, die Teilchen fliegen frei umher. Beim Abkühlen werden sie **langsamer**, und die Anziehung gewinnt wieder.
+Q Warum siedet ein Stoff bei hoher Temperatur?
++ Seine Teilchen ziehen sich stark an
+- Seine Teilchen sind besonders heiss
+- Seine Teilchen zerfallen nur schwer
+! Beim Sieden trennen sich die Teilchen voneinander. Sie zerfallen nicht.
+P Was ändert sich beim Verdampfen von Wasser?
++ Der Abstand zwischen den Molekülen
+- Die Grösse der einzelnen Moleküle
+- Die Atome in den Molekülen
+! Die Moleküle bleiben gleich, sie entfernen sich nur voneinander.
+S Zwei Flüssigkeiten trennen
+N Alkohol (Ethanol) siedet bei $78$ °C, Wasser bei $100$ °C. Erhitzt du Wein, enthält der Dampf zuerst **mehr Alkohol** als der Wein.
+N Ganz reiner Alkohol entsteht so nicht: Auch unter $100$ °C gehen schon Wasserteilchen in den Dampf. Destillierst du nochmals, steigt der Anteil weiter.
+Q Du destillierst Wein. Was kommt zuerst in der Vorlage an?
++ Ein Gemisch mit mehr Alkohol als im Wein
+- Ein Gemisch mit weniger Alkohol als im Wein
+- Reiner Alkohol ganz ohne Wasser
+! Alkohol hat die tiefere Siedetemperatur, aber etwas Wasser verdampft mit.
+P Stoff A siedet bei $65$ °C, Stoff B bei $118$ °C. Welcher geht zuerst über?
++ Vor allem A
+- Vor allem B
+- Beide gleich viel
+! A hat die tiefere Siedetemperatur.
+W Beim Destillieren wird zuerst verdampft und dann kondensiert. :: Genau diese beiden Schritte trennen die Stoffe an zwei Orte.
+W Destillieren kann eine Lösung trennen. :: Salzwasser wird in Wasser und Salz getrennt. Filtrieren kann das nicht.
+F Beim Sieden zerfallen Wassermoleküle in Wasserstoff und Sauerstoff. :: Die Moleküle bleiben ganz. Sie trennen sich nur voneinander.
+F Der Stoff mit der höheren Siedetemperatur geht zuerst über. :: Es ist der mit der tieferen.
+C Der Übergang von gasförmig zu flüssig heisst ___. :: Kondensieren :: Das passiert am kalten Fenster.
+O Ordne den Weg des Wassers bei der Destillation :: im Kolben erhitzen :: Wasser verdampft :: Dampf gelangt in den Kühler :: Dampf kondensiert :: Destillat tropft in die Vorlage
+Z Welche Eigenschaft nutzt die Destillation?
++ Verschiedene Siedetemperaturen
+- Verschiedene Korngrössen
+- Verschiedene Farben
+! Die Korngrösse ist beim Filtrieren wichtig.
+X Was passiert mit den Teilchen im Kühler?
++ Sie werden langsamer und kommen sich näher
+- Sie werden schneller und entfernen sich
+- Sie werden kleiner und dadurch flüssig
+! Sie geben Energie ab. Die Anziehung hält sie wieder beisammen.
+X Wie gewinnst du aus Meerwasser reines Wasser?
++ durch Destillieren
+- durch Filtrieren
+- durch Absetzenlassen
+! Gelöste Salze laufen durch jeden Papierfilter.
+X Warum kühlt man beim Destillieren den Dampf?
++ Damit er flüssig wird
+- Damit er schneller steigt
+- Damit er sich entmischt
+! Flüssig lässt er sich in der Vorlage auffangen.
+X Sand und Salz liegen gemischt vor. Wie erhältst du beide getrennt?
++ Wasser zugeben, filtrieren, Filtrat eindampfen
+- Trocken durch Filterpapier schütten, dann wägen
+- Wasser zugeben, alles zusammen eindampfen
+! Nur das Salz löst sich. Der Sand bleibt im Filter, das Salz nach dem Verdampfen im Gefäss.
+FIG 2.0 intro :: Nur das Wasser verdampft und wird an der kalten Scheibe wieder flüssig. Das Salz (weisse Punkte) bleibt im Becken.
+FIG 2.1 0
+FIG 2.2 1

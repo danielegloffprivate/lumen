@@ -1,0 +1,157 @@
+# Kern-Hülle-Modell und Schalenmodell | ⚛️
+SUM Den Aufbau des Atoms aus Kern und Hülle beschreiben und die Elektronen auf Schalen verteilen.
+SRC Wikibooks – Anorganische Chemie für Schüler, Atombau – Das Kern-Hüllen Modell und das Periodensystem der Elemente | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Atombau_–_Das_Kern-Hüllen_Modell_und_das_Periodensystem_der_Elemente
+SRC Serlo – Atome | https://de.serlo.org/chemie/154653/atome
+SRC Serlo – Schalenmodell | https://de.serlo.org/chemie/158205/schalenmodell
+LIC CC BY-SA 4.0
+
+== Das Kern-Hülle-Modell
+FROM 1 2
+HOOK Ein Goldring ist fast nur leerer Raum.
+GOAL Du beschreibst Kern und Hülle und begründest das Modell mit Rutherfords Versuch.
+T Jedes Atom hat einen winzigen **Kern** und darum herum eine grosse **Hülle**. Im Kern sitzen **Protonen** (positiv geladen) und **Neutronen** (ungeladen). In der Hülle bewegen sich die **Elektronen** (negativ geladen).
+T Der Kern enthält fast die ganze Masse: Ein Proton ist etwa so schwer wie ein Neutron, aber rund $1800$-mal so schwer wie ein Elektron. Der Durchmesser des Atoms ist etwa $100\,000$-mal so gross wie der des Kerns.
+T Ein Atom ist neutral, wenn es gleich viele Elektronen wie Protonen hat.
+T Die Zahl der Protonen heisst **Ordnungszahl** $Z$. Protonen und Neutronen zusammen ergeben die **Massenzahl** $A$. Du schreibst beide links neben das Symbol: $^{23}_{11}\mathrm{Na}$.
+K Kern: klein, schwer, positiv. Hülle: gross, leicht, negativ.
+K $Z$ zählt Protonen, $A$ zählt Protonen und Neutronen.
+K Neutrales Atom: gleich viele Elektronen wie Protonen.
+E Ablesen :: $^{23}_{11}\mathrm{Na}$: $11$ Protonen, $23-11=12$ Neutronen, $11$ Elektronen.
+D Proton :: positiv geladenes Teilchen im Atomkern
+D Neutron :: ungeladenes Teilchen im Atomkern
+D Elektron :: negativ geladenes, sehr leichtes Teilchen in der Hülle
+D Ordnungszahl $Z$ :: Anzahl Protonen im Kern
+D Massenzahl $A$ :: Anzahl Protonen und Neutronen zusammen
+M Massenzahl :: A = Z + N :: $N$ ist die Zahl der Neutronen.
+S Rutherfords Versuch
+N Rutherford liess 1909 positiv geladene **Alphateilchen** auf eine hauchdünne Goldfolie schiessen. Fast alle flogen gerade hindurch. Also ist das Atom zum grössten Teil leer.
+N Einige wurden abgelenkt, ganz wenige sogar stark. Es muss also in der Mitte etwas Winziges, Schweres und **positiv Geladenes** geben: den Kern.
+Q Was folgt daraus, dass fast alle Alphateilchen gerade durchfliegen?
++ Atome sind fast leer
+- Atome sind positiv geladen
+- Atome haben keinen Kern
+! Wo nichts ist, wird auch nichts abgelenkt.
+P Warum werden einige Alphateilchen stark abgelenkt?
++ Der positive Kern stösst sie ab
+- Die Elektronen halten sie auf
+- Die Neutronen ziehen sie an
+! Gleiche Ladungen stossen sich ab. Elektronen sind viel zu leicht, um ein Alphateilchen umzulenken.
+P# Ein Kernmodell hat $1$ cm Durchmesser. Wie gross wäre das Atom im gleichen Massstab, in Metern? :: 1000 ! $1\ \mathrm{cm}\cdot 100\,000=100\,000\ \mathrm{cm}=1000\ \mathrm{m}$.
+S Teilchen zählen
+N Bei $^{27}_{13}\mathrm{Al}$ steht unten $Z=13$: $13$ Protonen und im neutralen Atom $13$ Elektronen. Oben steht $A=27$, also $27-13=14$ **Neutronen**.
+Q# Wie viele Neutronen hat $^{19}_{9}\mathrm{F}$? :: 10 ! $19-9=10$.
+P# Ein Atom hat $15$ Protonen und $16$ Neutronen. Wie gross ist seine Massenzahl? :: 31 ! $15+16=31$.
+P Was verrät die Massenzahl allein nicht?
++ Zu welchem Element das Atom gehört
+- Wie viele Teilchen im Kern sitzen
+- Wie schwer das Atom ungefähr ist
+! Das Element folgt aus der Protonenzahl.
+W Fast die ganze Masse des Atoms steckt im Kern. :: Die Elektronen sind rund $1800$-mal leichter als Protonen.
+W Ein neutrales Atom mit $8$ Protonen hat $8$ Elektronen. :: So gleichen sich die Ladungen aus.
+F Neutronen sind negativ geladen. :: Sie sind ungeladen. Negativ sind die Elektronen.
+F Die Massenzahl zählt Protonen und Elektronen. :: Sie zählt Protonen und Neutronen.
+C Die ungeladenen Teilchen im Kern heissen ___. :: Neutronen :: Der Name erinnert an neutral.
+Z Wo sitzen die Elektronen?
++ In der Hülle
+- Im Kern
+- Zwischen Protonen und Neutronen
+! Der Kern enthält nur Protonen und Neutronen.
+X Wie viele Neutronen hat $^{40}_{20}\mathrm{Ca}$?
++ $20$
+- $40$
+- $60$
+! $40-20=20$.
+X Was zeigte Rutherfords Versuch?
++ Das Atom hat einen kleinen positiven Kern
+- Das Atom ist eine gleichmässig gefüllte Kugel
+- Die Elektronen kreisen auf festen Schalen
+! Die Schalen kamen erst später durch Bohr dazu.
+X Wievielmal so gross wie der Kern ist das Atom im Durchmesser ungefähr?
++ $100\,000$-mal
+- $1000$-mal
+- $10$-mal
+! Kern rund $10^{-15}$ m, Atom rund $10^{-10}$ m.
+X Ein neutrales Atom hat $A=35$ und $18$ Neutronen. Wie viele Elektronen hat es?
++ $17$
+- $18$
+- $53$
+! $35-18=17$ Protonen, also auch $17$ Elektronen.
+FIG 1.0 intro
+FIG 1.2 0
+FIG 1.4 1 :: Helium-4: Unten stehen die 2 Protonen, oben alle 4 Kernteilchen zusammen. Aussen sind gleich viele Elektronen wie Protonen.
+TPL 1:t1 1:t2 1:t3 1:h2
+
+== Das Schalenmodell
+FROM 3 1
+HOOK Elektronen dürfen nicht irgendwo sein. Sie haben Stockwerke.
+GOAL Du verteilst die Elektronen der ersten 20 Elemente auf Schalen und liest die Valenzelektronen ab.
+T Im **Schalenmodell** von Bohr bewegen sich die Elektronen nur auf bestimmten **Schalen** um den Kern. Jede Schale gehört zu einer festen Energie. Je weiter aussen, desto höher ist sie.
+T Die Schalen werden von innen nach aussen nummeriert: $n=1, 2, 3, \ldots$ Oft heissen sie auch K, L, M, N. In Schale $n$ haben höchstens $2n^2$ Elektronen Platz, also $2$, $8$, $18$.
+T Gefüllt wird von innen nach aussen. Für die ersten $20$ Elemente merkst du dir: **2, 8, 8, dann der Rest**. Die äusserste Schale hat nämlich nie mehr als $8$ Elektronen.
+T Die Elektronen der äussersten Schale heissen **Valenzelektronen** oder Aussenelektronen. Sie bestimmen, wie ein Atom reagiert.
+K Auffüllen bis Calcium: 2, 8, 8, 2.
+K Valenzelektronen sitzen auf der äussersten besetzten Schale.
+K Das Modell ist vereinfacht: Echte Elektronen kreisen nicht auf festen Bahnen.
+E Natrium, $11$ Elektronen :: $2$, $8$, $1$. Es hat $1$ Valenzelektron.
+E Chlor, $17$ Elektronen :: $2$, $8$, $7$. Es hat $7$ Valenzelektronen.
+D Schale :: erlaubter Aufenthaltsbereich der Elektronen mit einer bestimmten Energie
+D Valenzelektron :: Elektron auf der äussersten besetzten Schale
+D Energieniveau :: fester Energiewert, der zu einer Schale gehört
+M Platz in einer Schale :: 2n^2 :: $n$ ist die Nummer der Schale, von innen gezählt.
+S Schalen füllen
+N Stickstoff hat $7$ Elektronen. Zwei passen auf Schale $1$, die übrigen **fünf** kommen auf Schale $2$.
+N Bei Kalium mit $19$ Elektronen gilt $2$, $8$, $8$, $1$. In Schale $3$ hätte es zwar $18$ Plätze, aber aussen sind höchstens acht erlaubt. Darum beginnt Schale $4$.
+Q# Wie viele Valenzelektronen hat ein Atom mit $14$ Elektronen? :: 4 ! $2$, $8$, $4$.
+P# Wie viele Schalen sind bei einem Atom mit $12$ Elektronen besetzt? :: 3 ! $2$, $8$, $2$.
+P Wie verteilen sich $20$ Elektronen?
++ $2, 8, 8, 2$
+- $2, 8, 10$
+- $8, 8, 4$
+! Aussen dürfen nie mehr als acht sein, und die innerste Schale fasst nur zwei.
+S Sprünge und Licht
+N Führst du Energie zu, springt ein Elektron auf eine **äussere Schale**. Kurz darauf fällt es zurück und gibt die Energie wieder ab, oft als Licht.
+N Weil nur bestimmte Energien erlaubt sind, entstehen nur bestimmte **Farben**. So leuchtet Natrium in der Flamme immer gelb. Das war ein Grund für Bohrs Modell.
+Q Was geschieht, wenn ein Elektron auf eine innere Schale zurückfällt?
++ Es gibt Energie ab
+- Es nimmt Energie auf
+- Es verlässt das Atom
+! Innen ist die Energie kleiner. Der Unterschied wird frei, zum Beispiel als Licht.
+P Warum sendet ein bestimmtes Element nur bestimmte Farben aus?
++ Die Schalen haben feste Energien
+- Die Kerne sind verschieden schwer
+- Die Elektronen sind verschieden gross
+! Jeder Sprung hat eine feste Energiedifferenz, also eine feste Farbe.
+W In die erste Schale passen nur zwei Elektronen. :: $2\cdot 1^2=2$.
+W Ein Elektron weiter aussen hat mehr Energie. :: Um es hinauszubringen, musst du Energie zuführen.
+F Zwischen zwei Schalen halten sich Elektronen am liebsten auf. :: Im Schalenmodell gibt es dort keine erlaubten Plätze.
+F Ein Atom mit $10$ Elektronen hat $10$ Valenzelektronen. :: Zwei sitzen innen, acht aussen.
+C Elektronen der äussersten Schale heissen Aussenelektronen oder ___. :: Valenzelektronen :: Sie sind für Bindungen wichtig.
+Z Wie viele Elektronen passen höchstens in Schale $2$?
++ $8$
+- $2$
+- $18$
+! $2\cdot 2^2=8$.
+X Welche Verteilung gehört zu Schwefel mit $16$ Elektronen?
++ $2, 8, 6$
+- $2, 6, 8$
+- $8, 8$
+! Von innen nach aussen füllen: $2+8+6=16$.
+X Wie viele Valenzelektronen hat ein Atom mit $9$ Elektronen?
++ $7$
+- $9$
+- $2$
+! $2$, $7$.
+X Was sagt das Schalenmodell mehr als das Kern-Hülle-Modell?
++ Wie die Hülle aufgebaut ist
+- Wie der Kern aufgebaut ist
+- Wie gross der Kern ist
+! Es gliedert die Hülle in Schalen mit festen Energien.
+X Wo liegt eine Grenze des Schalenmodells?
++ Elektronen kreisen nicht wirklich auf festen Bahnen
+- Elektronen haben in Wirklichkeit gar keine Ladung
+- Atome haben in Wirklichkeit gar keinen Kern
+! Genauere Modelle beschreiben nur Räume, in denen Elektronen wahrscheinlich sind.
+FIG 2.0 intro
+FIG 2.3 0
+FIG 2.4 1
+TPL 2:t4 2:t5 2:t6

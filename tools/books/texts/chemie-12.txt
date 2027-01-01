@@ -1,0 +1,160 @@
+# Die räumliche Gestalt von Molekülen | 🎈
+SUM Mit dem Elektronenpaar-Abstossungs-Modell Form und Winkel kleiner Moleküle bestimmen.
+SRC Wikibooks – Anorganische Chemie für Schüler, Die Atombindung | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Die_Atombindung
+SRC Serlo – Strukturformeln | https://de.serlo.org/chemie/160405/strukturformeln
+SRC Serlo – Molekülbaukasten zum Selbstbauen | https://de.serlo.org/chemie/155299/molekuelbaukasten-zum-selbstbauen
+LIC CC BY-SA 4.0
+
+== Elektronenpaare stossen sich ab
+FROM 1 2
+HOOK Binde vier Luftballons zusammen: Sie zeigen von selbst in die Ecken eines Tetraeders.
+GOAL Du bestimmst die Form von Molekülen ohne freie Paare am Zentralatom.
+T Auf Papier sind Moleküle flach, in Wirklichkeit füllen sie den Raum. Das **EPA-Modell** (Elektronenpaar-Abstossung) erklärt warum: Elektronenpaare sind negativ und stossen sich ab. Sie gehen so weit wie möglich auseinander.
+T Zähle um das mittlere Atom, das **Zentralatom**, die Elektronenwolken. Eine Einfachbindung ist eine Wolke. Eine Doppel- oder Dreifachbindung zählt auch nur als **eine** Wolke, denn ihre Paare zeigen alle in dieselbe Richtung.
+T Zwei Wolken stehen sich gegenüber: **linear**, $180°$. Drei liegen in einer Ebene: **trigonal planar**, $120°$. Vier zeigen in die Ecken eines **Tetraeders**, $109{,}5°$.
+T Zum Zeichnen gibt es die **Keilstrichformel**: Ein ausgefüllter Keil zeigt zu dir, ein gestrichelter nach hinten, ein normaler Strich liegt in der Papierebene.
+K Paare stossen sich ab und nehmen den grössten Abstand ein.
+K Mehrfachbindungen zählen als eine Wolke.
+K $2$: linear. $3$: trigonal planar. $4$: tetraedrisch.
+E $\mathrm{CO_2}$ :: zwei Doppelbindungen, also zwei Wolken: linear, $180°$
+E $\mathrm{BF_3}$ :: drei Wolken am Bor: trigonal planar, $120°$ (Bor hat hier nur sechs Aussenelektronen)
+E $\mathrm{CH_4}$ :: vier Wolken: Tetraeder, $109{,}5°$
+D EPA-Modell :: Modell, nach dem sich Elektronenpaare abstossen und so die Gestalt bestimmen
+D Zentralatom :: Atom in der Mitte, an das die anderen gebunden sind
+D Tetraeder :: Körper mit vier gleichen dreieckigen Flächen und vier Ecken
+D Keilstrichformel :: Zeichnung, in der Keile nach vorn und gestrichelte Linien nach hinten zeigen
+S Warum nicht flach?
+N Flach als Kreuz hätte Methan Winkel von nur $90°$. Im Raum haben die vier Bindungen **$109{,}5°$** Abstand, also mehr Platz.
+N Keine Ecke des Tetraeders ist bevorzugt. Alle vier H-Atome sind gleichwertig.
+Q Warum ist $\mathrm{CH_4}$ ein Tetraeder und kein flaches Kreuz?
++ Die vier Paare haben so den grössten Abstand
+- Die vier H-Atome ziehen sich so am stärksten an
+- Das C-Atom ist selbst ein kleiner Tetraeder
+! Paare stossen sich ab. $109{,}5°$ ist mehr als $90°$.
+P Was bedeutet ein ausgefüllter Keil in der Zeichnung?
++ Die Bindung zeigt zu dir hin
+- Die Bindung zeigt von dir weg
+- Die Bindung ist eine Doppelbindung
+! Nach hinten zeigt der gestrichelte Keil.
+S Wolken zählen
+N Formaldehyd $\mathrm{CH_2O}$: Am C gibt es vier Striche, aber nur **drei Wolken**: $\mathrm{C{=}O}$ und zweimal C–H. Das Molekül ist trigonal planar.
+N Wasserstoffcyanid $\mathrm{H{-}C{\equiv}N}$: zwei Wolken am C, also linear.
+Q# Wie viele Elektronenwolken hat das C-Atom in $\mathrm{O{=}C{=}O}$? :: 2 ! Jede Doppelbindung zählt als eine Wolke.
+P Welche Form hat $\mathrm{BF_3}$ (drei Einfachbindungen am B, kein freies Paar)?
++ trigonal planar
+- tetraedrisch
+- linear
+! Drei Wolken verteilen sich in einer Ebene mit $120°$.
+P# Wie gross ist der Winkel O–C–O in $\mathrm{CO_2}$, in Grad? :: 180 ! Zwei Wolken stehen sich genau gegenüber.
+W Eine Doppelbindung zählt als eine Wolke. :: Beide Paare zeigen in dieselbe Richtung.
+W Im Tetraeder beträgt der Winkel etwa $109{,}5°$. :: Das gilt zum Beispiel für Methan.
+F $\mathrm{CO_2}$ ist gewinkelt, weil es drei Atome hat. :: Am C sind nur zwei Wolken, also ist es linear.
+F Elektronenpaare ziehen sich an. :: Sie sind negativ geladen und stossen sich ab.
+C Vier Wolken zeigen in die Ecken eines ___. :: Tetraeders :: Körper mit vier Ecken.
+Z Welcher Winkel gehört zu drei Wolken?
++ $120°$
+- $109{,}5°$
+- $90°$
+! $360° : 3 = 120°$.
+X Welche Form hat $\mathrm{SiH_4}$?
++ tetraedrisch
+- trigonal planar
+- quadratisch flach
+! Vier Einfachbindungen, kein freies Paar, wie bei $\mathrm{CH_4}$.
+X Welches Molekül ist linear?
++ $\mathrm{H{-}C{\equiv}N}$
+- $\mathrm{CH_2O}$
+- $\mathrm{CCl_4}$
+! Am C sind nur zwei Wolken.
+X Wie viele Wolken hat ein C-Atom in $\mathrm{H_2C{=}CH_2}$?
++ $3$
+- $4$
+- $2$
+! Zwei C–H und die Doppelbindung als eine.
+X Worauf beruht das EPA-Modell?
++ Auf der Abstossung negativer Ladungen
+- Auf der Anziehung zwischen Atomkernen
+- Auf der Masse der gebundenen Atome
+! Elektronenpaare sind negativ geladen.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.3 1
+
+== Freie Paare verändern die Form
+FROM 1 3
+HOOK Wasser ist geknickt. Ohne diesen Knick gäbe es kein Leben.
+GOAL Du bestimmst die Gestalt von Molekülen mit freien Paaren und schätzt den Winkel.
+T Auch **freie Paare** am Zentralatom brauchen Platz. Du zählst sie bei den Wolken mit. Beim Namen der Form schaust du aber nur auf die **Atome**.
+T Ammoniak $\mathrm{NH_3}$ hat vier Wolken: drei Bindungen und ein freies Paar. Die Wolken bilden ungefähr einen Tetraeder. Die Atome bilden eine flache **Pyramide**.
+T Wasser $\mathrm{H_2O}$ hat auch vier Wolken: zwei Bindungen und zwei freie Paare. Die Atome liegen **gewinkelt**.
+T Freie Paare beanspruchen etwas mehr Raum als bindende. Sie drücken die Bindungen zusammen: $109{,}5°$ in $\mathrm{CH_4}$, rund $107°$ in $\mathrm{NH_3}$, $104{,}5°$ in $\mathrm{H_2O}$.
+T Bei grösseren Molekülen untersuchst du jedes Zentralatom einzeln. Ein Modell aus Kugeln und Stäben hilft beim Vorstellen.
+K Wolken: Bindungen und freie Paare zählen.
+K Form benennen: nur die Atome anschauen.
+K Freie Paare machen die Winkel kleiner.
+E Vier Wolken, drei Formen :: $\mathrm{CH_4}$ Tetraeder, $\mathrm{NH_3}$ Pyramide, $\mathrm{H_2O}$ gewinkelt
+D trigonale Pyramide :: Form mit dem Zentralatom als Spitze über drei Atomen
+D gewinkelt :: drei Atome, die nicht auf einer Geraden liegen
+D Bindungswinkel :: Winkel zwischen zwei Bindungen am selben Atom
+B Die Form von $\mathrm{PH_3}$ :: Phosphor steht in Hauptgruppe V. Welche Form hat $\mathrm{PH_3}$? :: trigonale Pyramide
+B> Striche der Lewis-Formel zählen. :: (5 + 3) : 2 = 4
+B> Drei sind P–H-Bindungen, eines ist ein freies Paar. :: 3 + 1 = 4 \text{ Wolken}
+B> Die Wolken ordnen sich ungefähr als Tetraeder an. :: 4 \Rightarrow \text{etwa Tetraeder}
+B> Nur die Atome anschauen. :: 3 \text{ H unter dem P} \Rightarrow \text{Pyramide}
+S Immer gleich vorgehen
+N Beim **Wasser** liefert die Lewis-Formel vier Paare am O. Zwei davon sind frei. Du lässt sie beim Namen weg, und es bleibt ein Winkel H–O–H.
+Q Welche Form hat $\mathrm{H_2S}$ (zwei Bindungen, zwei freie Paare am S)?
++ gewinkelt
+- linear
+- tetraedrisch
+! Vier Wolken wie bei Wasser. Von den Atomen her ist es gewinkelt.
+P Warum ist $\mathrm{NH_3}$ nicht flach, $\mathrm{BF_3}$ aber schon?
++ N hat ein freies Paar, B nicht
+- N ist viel grösser als B
+- H ist viel schwerer als F
+! Das freie Paar drückt die drei Bindungen auf eine Seite.
+P# Wie viele Wolken hat das N-Atom in $\mathrm{NF_3}$? :: 4 ! Drei Bindungen und ein freies Paar.
+S Winkel schätzen
+N Mit jedem freien Paar wird der Winkel etwas **kleiner**. Du musst die genauen Werte nicht berechnen. Wichtig ist die Reihenfolge.
+Q Welcher Winkel ist am kleinsten?
++ H–O–H in $\mathrm{H_2O}$
+- H–N–H in $\mathrm{NH_3}$
+- H–C–H in $\mathrm{CH_4}$
+! Wasser hat zwei freie Paare am Zentralatom.
+P Im Ethanol ist C–O–H gewinkelt. Warum?
++ O hat zwei freie Paare
+- O hat eine Doppelbindung
+- H stösst das C-Atom an
+! Am O gibt es vier Wolken, wie im Wasser.
+W $\mathrm{NH_3}$ hat gleich viele Wolken am Zentralatom wie $\mathrm{CH_4}$. :: Beide haben vier. Bei $\mathrm{NH_3}$ ist eine davon ein freies Paar.
+W Freie Paare brauchen mehr Platz als bindende. :: Darum werden die Bindungswinkel kleiner.
+F Wasser ist linear, weil O zwei Bindungen hat. :: Die zwei freien Paare drücken die Bindungen zur Seite.
+F Freie Paare zählen nicht, weil man sie nicht benennt. :: Für die Anordnung zählen sie, nur im Namen der Form kommen sie nicht vor.
+C Drei Atome, die nicht auf einer Geraden liegen, nennt man ___. :: gewinkelt :: Wie das Wassermolekül.
+O Ordne die Schritte zur Molekülgestalt :: Lewis-Formel zeichnen :: Wolken am Zentralatom zählen :: Anordnung der Wolken bestimmen :: Form nur nach den Atomen benennen
+Z Welche Form hat $\mathrm{NH_3}$?
++ trigonale Pyramide
+- trigonal planar
+- Tetraeder aus Atomen
+! Ein freies Paar sitzt oben auf dem N.
+X Warum ist $\mathrm{CO_2}$ linear, $\mathrm{H_2O}$ aber gewinkelt?
++ Nur O im Wasser hat als Zentralatom freie Paare
+- Nur $\mathrm{CO_2}$ besteht aus Nichtmetallen
+- Nur im $\mathrm{H_2O}$ stossen sich Elektronen ab
+! Das C in $\mathrm{CO_2}$ hat kein freies Paar.
+X Welche Form hat $\mathrm{PCl_3}$ (drei Bindungen, ein freies Paar am P)?
++ trigonale Pyramide
+- trigonal planar
+- gewinkelt
+! Wie bei Ammoniak.
+X Ordne nach abnehmendem Winkel.
++ $\mathrm{CH_4}$, $\mathrm{NH_3}$, $\mathrm{H_2O}$
+- $\mathrm{H_2O}$, $\mathrm{NH_3}$, $\mathrm{CH_4}$
+- $\mathrm{NH_3}$, $\mathrm{CH_4}$, $\mathrm{H_2O}$
+! Kein, ein, zwei freie Paare.
+X Ein Zentralatom hat zwei Bindungen und ein freies Paar. Welche Form entsteht?
++ gewinkelt
+- linear
+- trigonal planar
+! Drei Wolken, aber nur zwei gebundene Atome.
+FIG 2.0 intro

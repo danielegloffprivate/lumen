@@ -1,0 +1,154 @@
+# Mol, Molmasse und Konzentration | 🧪
+SUM Mol, Molmasse und molare Konzentration definieren und damit Massen, Stoffmengen und Volumen berechnen.
+SRC Serlo – Das Mol | https://de.serlo.org/chemie/25812/das-mol
+SRC Serlo – Die molare Masse | https://de.serlo.org/chemie/127473/die-molare-masse
+SRC Serlo – Die Stoffmenge | https://de.serlo.org/chemie/127465/die-stoffmenge
+SRC Serlo – Die Stoffmengenkonzentration | https://de.serlo.org/chemie/157510/die-stoffmengenkonzentration
+SRC Wikibooks – Anorganische Chemie für Schüler, Chemisches Rechnen | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Chemisches_Rechnen
+LIC CC BY-SA 4.0
+
+== Mol und Molmasse
+FROM 1 2 3 5
+HOOK Eier zählt man im Dutzend, Teilchen im Mol.
+GOAL Du erklärst Mol und Molmasse und rechnest zwischen Masse und Stoffmenge um.
+T Atome sind zu klein und zu viele, um sie einzeln zu zählen. Darum zählt man sie in Paketen. Ein **Mol** sind $6{,}022 \cdot 10^{23}$ Teilchen. Die Anzahl Mole heisst **Stoffmenge** $n$, Einheit mol.
+T Die Zahl $6{,}022 \cdot 10^{23}$ pro mol heisst **Avogadro-Konstante** $N_A$. Sie ist so gewählt, dass die Zahlen praktisch passen: Ein Atom mit $12$ u ergibt pro Mol $12$ g.
+T Die **Molmasse** $M$ ist die Masse von einem Mol, Einheit g/mol. Sie heisst auch molare Masse. Du liest sie im Periodensystem ab: gleiche Zahl wie die Atommasse in u.
+T Bei Verbindungen zählst du alle Atome zusammen. Wasser: $M(\mathrm{H_2O})=2 \cdot 1+16=18$ g/mol. Ein Mol Wasser, das sind $18$ g, füllt etwa einen Esslöffel.
+K Ein Mol ist immer gleich viele Teilchen, aber je nach Stoff verschieden schwer.
+K Molmasse: Masse pro Mol, in g/mol.
+K Gramm in Mol: teilen durch $M$. Mol in Gramm: mal $M$.
+E $2$ mol Wasser :: $2 \cdot 18 = 36$ g
+E $6$ g Kohlenstoff :: $6 : 12 = 0{,}5$ mol
+D Mol :: Stoffmenge mit $6{,}022 \cdot 10^{23}$ Teilchen
+D Stoffmenge $n$ :: Menge eines Stoffes, angegeben in mol
+D Molmasse $M$ :: Masse von einem Mol eines Stoffes in g/mol, auch molare Masse
+D Avogadro-Konstante $N_A$ :: Teilchenzahl pro Mol, $6{,}022 \cdot 10^{23}\ \mathrm{mol^{-1}}$
+M Stoffmenge aus der Masse :: n = \frac{m}{M} :: $m$ in Gramm, $M$ in Gramm pro Mol, $n$ in Mol.
+M Masse aus der Stoffmenge :: m = n \cdot M :: Dieselbe Formel, nach $m$ aufgelöst.
+M Teilchenzahl :: N = n \cdot N_A :: $N$ ist die Anzahl Teilchen.
+B Wie viele Mol sind das? :: Wie gross ist die Stoffmenge von $22$ g Kohlenstoffdioxid $\mathrm{CO_2}$ (C: $12$, O: $16$)? :: $0{,}5$ mol
+B> Molmasse berechnen. :: M = 12 + 2 \cdot 16 = 44\ \mathrm{g/mol}
+B> Formel aufschreiben. :: n = \frac{m}{M}
+B> Einsetzen und ausrechnen. :: n = \frac{22\ \mathrm{g}}{44\ \mathrm{g/mol}} = 0{,}5\ \mathrm{mol}
+S Molmassen berechnen
+N Zähle jedes Atom so oft, wie es in der Formel steht. Bei $\mathrm{Ca(NO_3)_2}$ gilt die $2$ für die ganze **Klammer**: ein Ca, zwei N, sechs O.
+Q# Wie gross ist die Molmasse von $\mathrm{CH_4}$ in g/mol (C: $12$, H: $1$)? :: 16 ! $12+4\cdot 1=16$.
+P# Wie gross ist die Molmasse von $\mathrm{NaOH}$ in g/mol (Na: $23$, O: $16$, H: $1$)? :: 40 ! $23+16+1=40$.
+P# Wie gross ist die Molmasse von $\mathrm{Ca(NO_3)_2}$ in g/mol (Ca: $40$, N: $14$, O: $16$)? :: 164 ! $40+2\cdot 14+6\cdot 16=40+28+96=164$.
+S Umrechnen
+N Merkhilfe über die Einheiten: g geteilt durch g/mol ergibt **mol**. Mol mal g/mol ergibt **g**.
+Q# Wie viele Mol sind $90$ g Wasser ($M=18$ g/mol)? :: 5 ! $90:18=5$.
+P# Welche Masse in g haben $0{,}25$ mol $\mathrm{NaOH}$ ($M=40$ g/mol)? :: 10 ! $0{,}25\cdot 40=10$.
+P Was enthält mehr Teilchen: $10$ g Helium ($M=4$) oder $10$ g Neon ($M=20$)?
++ $10$ g Helium
+- $10$ g Neon
+- Beide gleich viele
+! Helium: $10:4=2{,}5$ mol. Neon: $10:20=0{,}5$ mol.
+W Ein Mol Eisen und ein Mol Kohlenstoff enthalten gleich viele Atome. :: Ein Mol ist immer gleich viele Teilchen.
+W Zwei Mol eines Stoffes wiegen doppelt so viel wie ein Mol. :: $m=n\cdot M$.
+F Ein Mol ist bei jedem Stoff gleich schwer. :: Gleich ist die Anzahl, nicht die Masse.
+F Die Molmasse hängt davon ab, wie viel Stoff du hast. :: Sie ist eine feste Eigenschaft des Stoffes.
+C Die Masse von einem Mol eines Stoffes heisst ___. :: Molmasse :: Auch molare Masse genannt.
+Z Was ist ein Mol?
++ Eine bestimmte Anzahl Teilchen
+- Eine bestimmte Masse in Gramm
+- Ein bestimmtes Volumen in Litern
+! Es sind $6{,}022 \cdot 10^{23}$ Teilchen.
+X Wie viele Mol sind $8$ g Sauerstoffgas $\mathrm{O_2}$ (O: $16$)?
++ $0{,}25$ mol
+- $0{,}5$ mol
+- $4$ mol
+! $M(\mathrm{O_2})=32$ g/mol, $8:32=0{,}25$.
+X Wie viele Moleküle sind in $2$ mol Wasser?
++ $1{,}204 \cdot 10^{24}$
+- $6{,}022 \cdot 10^{46}$
+- $3{,}011 \cdot 10^{23}$
+! $2\cdot 6{,}022\cdot 10^{23}=12{,}044\cdot 10^{23}=1{,}2044\cdot 10^{24}$.
+X Welche Masse haben $3$ mol $\mathrm{CO_2}$ ($M=44$ g/mol)?
++ $132$ g
+- $44$ g
+- $14{,}7$ g
+! $3\cdot 44=132$.
+X $5$ g eines Stoffes sind $0{,}1$ mol. Wie gross ist die Molmasse?
++ $50$ g/mol
+- $0{,}5$ g/mol
+- $0{,}02$ g/mol
+! $M=m:n=5:0{,}1=50$.
+FIG 1.1 intro
+FIG 1.2 0
+FIG 1.3 1 :: :: 0.5 mol => 0,5 mol; 1.5 mol => 1,5 mol
+TPL 1:t1 ~1:t2 ~1:t3 1:h1
+
+== Molare Konzentration
+FROM 4 5
+HOOK Zwei Sirupgläser mit gleich viel Zucker. Warum ist eines süsser?
+GOAL Du definierst die molare Konzentration und berechnest, wie viel Stoff du für eine Lösung brauchst.
+T Die **molare Konzentration** $c$ sagt, wie viele Mol eines Stoffes in einem Liter Lösung sind. Einheit: mol/L. Sie heisst auch Stoffmengenkonzentration.
+T Wichtig ist das Volumen der **fertigen Lösung**, nicht das des Wassers, das du dazugibst. Im Labor gibst du den Stoff in einen Messkolben und füllst mit Wasser bis zur Marke auf.
+T Oft ist die Masse gesucht. Dann rechnest du in zwei Schritten: Zuerst $n=c \cdot V$, dann $m=n \cdot M$.
+T Rechne Milliliter immer zuerst in Liter um: $1000$ mL sind $1$ L.
+K $c$ = Stoffmenge geteilt durch Volumen der Lösung.
+K Volumen in Liter einsetzen.
+K Mehr Wasser: gleiche Stoffmenge, kleinere Konzentration.
+E Gleiche Menge, mehr Wasser :: $0{,}5$ mol in $1$ L: $c=0{,}5$ mol/L. Verdünnt auf $2$ L: $c=0{,}25$ mol/L.
+D molare Konzentration $c$ :: Stoffmenge pro Liter Lösung, in mol/L
+D verdünnen :: Lösungsmittel zugeben, sodass die Konzentration sinkt
+D Messkolben :: Gefäss mit einer Marke für ein genaues Volumen
+M Molare Konzentration :: c = \frac{n}{V} :: $n$ in Mol, $V$ in Liter Lösung.
+M Stoffmenge in einer Lösung :: n = c \cdot V :: Nach $n$ aufgelöst.
+B Kochsalzlösung ansetzen :: Du brauchst $500$ mL Lösung mit $c=0{,}2$ mol/L. Wie viel $\mathrm{NaCl}$ ($M=58{,}5$ g/mol) wägst du ab? :: $5{,}85$ g
+B> Volumen in Liter umrechnen. :: 500\ \mathrm{mL} = 0{,}5\ \mathrm{L}
+B> Stoffmenge berechnen. :: n = 0{,}2 \cdot 0{,}5 = 0{,}1\ \mathrm{mol}
+B> Masse berechnen. :: m = 0{,}1 \cdot 58{,}5 = 5{,}85\ \mathrm{g}
+S Konzentration berechnen
+N Sind $0{,}3$ mol Zucker in $1{,}5$ L Lösung, teilst du: $c=0{,}3:1{,}5=0{,}2$ **mol/L**.
+Q# In $2$ L Lösung sind $3$ mol Salz. Wie gross ist $c$ in mol/L? :: 1.5 ! $3:2=1{,}5$.
+P# In $250$ mL Lösung sind $0{,}5$ mol Zucker. Wie gross ist $c$ in mol/L? :: 2 ! $250$ mL $=0{,}25$ L, $0{,}5:0{,}25=2$.
+P Du gibst Wasser zu einer Salzlösung. Was bleibt gleich?
++ Die Stoffmenge des Salzes
+- Die Konzentration des Salzes
+- Das Volumen der Lösung
+! Das Salz wird nicht weniger, es verteilt sich nur auf mehr Liter.
+S Eine Lösung herstellen
+N Für $1$ L $\mathrm{NaOH}$ mit $c=0{,}1$ mol/L brauchst du $0{,}1$ mol, also $0{,}1 \cdot 40=4$ **g**.
+Q# Wie viele Mol sind in $200$ mL einer Lösung mit $c=0{,}5$ mol/L? :: 0.1 ! $0{,}5\cdot 0{,}2=0{,}1$.
+P# Wie viel g $\mathrm{NaOH}$ ($M=40$ g/mol) brauchst du für $250$ mL mit $c=2$ mol/L? :: 20 ! $n=2\cdot 0{,}25=0{,}5$ mol, $m=0{,}5\cdot 40=20$ g.
+P Du löst einen Stoff im Messkolben. Warum füllst du erst am Schluss bis zur Marke auf?
++ Die Konzentration gilt pro Liter Lösung
+- Der Stoff löst sich sonst überhaupt nicht
+- Das Wasser verdunstet sonst vollständig
+! Gibst du zu einem ganzen Liter Wasser noch Stoff, wird das Volumen etwas anders als ein Liter.
+W Doppelte Stoffmenge im gleichen Volumen ergibt die doppelte Konzentration. :: $c=n:V$.
+W $100$ mL und $1$ L derselben Lösung haben die gleiche Konzentration. :: Auch das Volumen ist zehnmal kleiner, der Quotient bleibt.
+F $0{,}1$ mol/L heisst: $0{,}1$ g pro Liter. :: Es sind $0{,}1$ mol pro Liter. Die Masse hängt von der Molmasse ab.
+F Die Konzentration bezieht sich auf einen Liter Wasser. :: Sie bezieht sich auf einen Liter fertige Lösung.
+C Gibst du Wasser zu einer Lösung, nennt man das ___. :: verdünnen :: Das machst du auch mit zu süssem Sirup.
+O Ordne das Ansetzen einer Lösung :: nötige Masse berechnen :: Stoff abwägen :: im Messkolben mit wenig Wasser lösen :: bis zur Marke auffüllen :: gut mischen
+Z Welche Einheit hat die molare Konzentration?
++ mol/L
+- g/mol
+- g/L
+! g/mol gehört zur Molmasse.
+X Wie gross ist $c$, wenn $0{,}2$ mol in $400$ mL Lösung sind?
++ $0{,}5$ mol/L
+- $0{,}08$ mol/L
+- $2$ mol/L
+! $0{,}2:0{,}4=0{,}5$.
+X Wie viel Liter einer Lösung mit $c=2$ mol/L enthalten $0{,}5$ mol?
++ $0{,}25$ L
+- $1$ L
+- $4$ L
+! $V=n:c=0{,}5:2=0{,}25$.
+X $1$ L Lösung mit $c=1$ mol/L wird auf $4$ L verdünnt. Wie gross ist $c$ jetzt?
++ $0{,}25$ mol/L
+- $4$ mol/L
+- $1$ mol/L
+! $1$ mol verteilt sich auf $4$ L.
+X $5{,}85$ g $\mathrm{NaCl}$ ($M=58{,}5$ g/mol) sind in $1$ L Lösung. Wie gross ist $c$?
++ $0{,}1$ mol/L
+- $5{,}85$ mol/L
+- $10$ mol/L
+! $n=5{,}85:58{,}5=0{,}1$ mol.
+FIG 1.4 0
+TPL 1:t4 1:t5 1:t8

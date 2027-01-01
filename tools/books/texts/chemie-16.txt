@@ -1,0 +1,105 @@
+# Vier wichtige mehratomige Ionen | 🏷️
+SUM Namen, Formeln und Ladungen von Sulfat, Phosphat, Nitrat und Carbonat kennen und in Salzformeln verwenden.
+SRC Wikibooks – Anorganische Chemie für Schüler, Ionen, Salze, Fällungsreaktionen und Ionenbindung | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Ionen,_Salze,_Fällungsreaktionen_und_Ionenbindung
+SRC Serlo – Ionen | https://de.serlo.org/chemie/32005/ionen
+SRC Serlo – Salze | https://de.serlo.org/chemie/77125/salze
+LIC CC BY-SA 4.0
+
+== Sulfat, Phosphat, Nitrat, Carbonat
+FROM 1 2 3
+HOOK Gips, Dünger, Kalk: Überall steckt eines dieser vier Ionen drin.
+GOAL Du kennst die vier Ionen auswendig und stellst mit ihnen Salzformeln auf.
+T Manche Ionen bestehen aus mehreren Atomen. Diese sind durch Elektronenpaarbindungen fest verbunden und tragen **als Ganzes** eine Ladung. Man nennt sie mehratomige Ionen oder Molekülionen.
+T Diese vier musst du können: **Nitrat** $\mathrm{NO_3^-}$, **Carbonat** $\mathrm{CO_3^{2-}}$, **Sulfat** $\mathrm{SO_4^{2-}}$ und **Phosphat** $\mathrm{PO_4^{3-}}$.
+T Merkhilfe: Stickstoff und Kohlenstoff stehen in Periode 2 und haben $3$ O. Schwefel und Phosphor stehen in Periode 3 und haben $4$ O. Die Ladungen sind $1-$, $2-$, $2-$, $3-$.
+T Die Endung **-at** verrät den Sauerstoff. Sulf**id** $\mathrm{S^{2-}}$ hat keinen, Sulf**at** $\mathrm{SO_4^{2-}}$ schon. Kommt ein solches Ion in einer Formel mehrmals vor, setzt du es in Klammern: $\mathrm{Ca(NO_3)_2}$.
+K $\mathrm{NO_3^-}$ Nitrat und $\mathrm{CO_3^{2-}}$ Carbonat: drei O.
+K $\mathrm{SO_4^{2-}}$ Sulfat und $\mathrm{PO_4^{3-}}$ Phosphat: vier O.
+K Mehrmals dasselbe Ion: Klammer setzen, Zahl dahinter.
+E Im Alltag :: Kalk $\mathrm{CaCO_3}$, Gips enthält $\mathrm{CaSO_4}$, Dünger enthält $\mathrm{KNO_3}$, Knochen enthalten Calciumphosphat
+D Nitrat :: Ion $\mathrm{NO_3^-}$
+D Carbonat :: Ion $\mathrm{CO_3^{2-}}$
+D Sulfat :: Ion $\mathrm{SO_4^{2-}}$
+D Phosphat :: Ion $\mathrm{PO_4^{3-}}$
+D Molekülion :: geladenes Teilchen aus mehreren verbundenen Atomen
+B Calciumphosphat :: Stelle die Formel von Calciumphosphat auf. :: $\mathrm{Ca_3(PO_4)_2}$
+B> Ladungen notieren. :: \mathrm{Ca^{2+}} \quad \mathrm{PO_4^{3-}}
+B> Kleinstes gemeinsames Vielfaches von 2 und 3. :: 6
+B> Durch jede Ladung teilen. :: 6 : 2 = 3 \qquad 6 : 3 = 2
+B> Phosphat kommt zweimal vor, also Klammer. :: \mathrm{Ca_3(PO_4)_2}
+S Die vier Steckbriefe
+N Die kleine Zahl unten zählt die **O-Atome**. Die Zahl oben ist die **Ladung** des ganzen Ions. In $\mathrm{CO_3^{2-}}$ sind es drei O-Atome und die Ladung $2-$.
+Q Welche Formel hat das Sulfat-Ion?
++ $\mathrm{SO_4^{2-}}$
+- $\mathrm{S^{2-}}$
+- $\mathrm{SO_3^{2-}}$
+! $\mathrm{S^{2-}}$ ist Sulfid. Sulfat hat vier O-Atome.
+P Wie heisst $\mathrm{NO_3^-}$?
++ Nitrat
+- Nitrid
+- Nitrit
+! Nitrid ist $\mathrm{N^{3-}}$. Nitrit gibt es auch, es hat ein O weniger: $\mathrm{NO_2^-}$.
+P# Wie viele negative Ladungen trägt das Phosphat-Ion? :: 3 ! $\mathrm{PO_4^{3-}}$.
+S Salze mit diesen Ionen
+N Du gleichst die Ladungen aus wie bei einfachen Salzen. Das Ion bleibt immer als **Ganzes** zusammen.
+N Natriumcarbonat: Zwei $\mathrm{Na^+}$ auf ein $\mathrm{CO_3^{2-}}$ ergibt $\mathrm{Na_2CO_3}$. Eine Klammer braucht es nicht, weil Carbonat nur einmal vorkommt.
+Q Welche Formel hat Magnesiumnitrat?
++ $\mathrm{Mg(NO_3)_2}$
+- $\mathrm{MgNO_3}$
+- $\mathrm{Mg_2NO_3}$
+! $\mathrm{Mg^{2+}}$ braucht zweimal $\mathrm{NO_3^-}$.
+P Wie heisst $\mathrm{Al_2(SO_4)_3}$?
++ Aluminiumsulfat
+- Aluminiumsulfid
+- Aluminium(II)-sulfat
+! Aluminium ist immer $3+$, eine römische Zahl ist nicht nötig.
+P# Wie viele O-Atome stehen in $\mathrm{Ca(NO_3)_2}$? :: 6 ! Zweimal drei O-Atome.
+S Die Ladung des Metalls finden
+N In $\mathrm{FeSO_4}$ trägt Sulfat $2-$. Damit alles neutral ist, muss Eisen **$2+$** sein: Eisen(II)-sulfat.
+Q Wie heisst $\mathrm{Fe(NO_3)_3}$?
++ Eisen(III)-nitrat
+- Eisen(I)-nitrat
+- Eisen(III)-nitrid
+! Drei Nitrat tragen zusammen $3-$.
+P Welche Ladung hat Kupfer in $\mathrm{CuCO_3}$?
++ $2+$
+- $1+$
+- $3+$
+! Carbonat trägt $2-$. Die $3$ zählt O-Atome.
+W Im Nitrat-Ion sind die Atome durch Elektronenpaarbindungen verbunden. :: N und O sind Nichtmetalle. Nur als Ganzes ist das Teilchen ein Ion.
+W Carbonat und Sulfat haben die gleiche Ladung. :: Beide tragen $2-$.
+F Die Endung -id zeigt, dass Sauerstoff im Ion gebunden ist. :: Das zeigt -at. Sulfid $\mathrm{S^{2-}}$ enthält keinen Sauerstoff.
+F In $\mathrm{Ca_3(PO_4)_2}$ gibt es zwei Calcium-Ionen. :: Es sind drei Calcium- und zwei Phosphat-Ionen.
+C Das Ion $\mathrm{CO_3^{2-}}$ heisst ___. :: Carbonat :: Es steckt in Kalk.
+Z Welches Ion trägt nur eine einzige Ladung?
++ Nitrat
+- Sulfat
+- Phosphat
+! $\mathrm{NO_3^-}$ ist $1-$.
+X Welche Formel hat Natriumphosphat?
++ $\mathrm{Na_3PO_4}$
+- $\mathrm{NaPO_4}$
+- $\mathrm{Na(PO_4)_3}$
+! Drei $\mathrm{Na^+}$ gleichen $\mathrm{PO_4^{3-}}$ aus.
+X Welches Paar hat gleich viele O-Atome?
++ Sulfat und Phosphat
+- Sulfat und Nitrat
+- Carbonat und Phosphat
+! Beide haben vier. Nitrat und Carbonat haben drei.
+X Was ist $\mathrm{K_2SO_4}$?
++ Kaliumsulfat
+- Kaliumsulfid
+- Kaliumphosphat
+! Zwei $\mathrm{K^+}$ und ein $\mathrm{SO_4^{2-}}$.
+X Warum steht in $\mathrm{Mg(NO_3)_2}$ eine Klammer?
++ Das ganze Nitrat kommt zweimal vor
+- Das Magnesium kommt zweimal vor
+- Die Ladung des Nitrats ist zwei
+! Ohne Klammer würde die $2$ nur zum O gehören.
+X Welches Ion steckt in Kalk?
++ Carbonat
+- Nitrat
+- Sulfat
+! Kalk ist $\mathrm{CaCO_3}$.
+FIG 1.0 intro
+FIG 1.1 1

@@ -1,0 +1,97 @@
+# Exotherm oder endotherm abschätzen | 🔥
+SUM Mit Bindungsenthalpien abschätzen, ob eine Reaktion Wärme abgibt oder aufnimmt.
+SRC Serlo – Chemische Reaktionen und Energie | https://de.serlo.org/chemie/25882/chemische-reaktionen-und-energie
+SRC Serlo – Kovalente Bindung | https://de.serlo.org/chemie/80760/kovalente-bindung
+SRC Wikibooks – Anorganische Chemie für Schüler, Metalle und Redoxreaktionen & Energiediagramm | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Metalle_und_Redoxreaktionen_&_Energiediagramm
+LIC CC BY-SA 4.0
+
+== Bindungen trennen, Bindungen bilden
+FROM 1 2 3
+HOOK Warum wird es warm, wenn Gas verbrennt? Zähl die Bindungen.
+GOAL Du schätzt mit einer Bindungsbilanz ab, ob eine Reaktion exotherm oder endotherm ist.
+T Gibt eine Reaktion Wärme an die Umgebung ab, ist sie **exotherm**. Nimmt sie Wärme auf, ist sie **endotherm**. Die Wärme bei gleichbleibendem Druck heisst **Reaktionsenthalpie** $\Delta H$ (oder $\Delta H_R$), hier in kJ/mol. Exotherm: $\Delta H$ ist negativ. Endotherm: $\Delta H$ ist positiv.
+T Bei molekularen Stoffen kannst du das Vorzeichen abschätzen. Denk dir die Reaktion in zwei Schritten: Zuerst werden Bindungen der Edukte **getrennt**, das kostet Energie. Dann bilden sich die Bindungen der Produkte, das setzt Energie **frei**.
+T Wie viel Energie eine Bindung braucht, sagt die **Bindungsenthalpie**. Starke Bindungen haben grosse Werte. Beim Bilden wird genau dieser Betrag frei.
+T Wird beim Bilden mehr frei, als das Trennen kostet, ist die Reaktion exotherm. Es ist eine Abschätzung: Tabellenwerte sind Mittelwerte und gelten für Gase.
+K Trennen kostet, Bilden gibt.
+K Starke Bindungen in den Produkten machen eine Reaktion exotherm.
+K $\Delta H<0$: exotherm. $\Delta H>0$: endotherm.
+E Exotherm :: Verbrennen von Erdgas, Wasserstoff und Benzin
+E Endotherm :: Wasser in Wasserstoff und Sauerstoff zerlegen
+E Werte in kJ/mol :: H–H $436$; Cl–Cl $242$; O=O $498$; N≡N $945$; H–Cl $431$; O–H $463$; C–H $413$; N–H $391$; C–Cl $328$
+D exotherm :: gibt Wärme an die Umgebung ab
+D endotherm :: nimmt Wärme aus der Umgebung auf
+D Reaktionsenthalpie $\Delta H$ :: umgesetzte Wärme einer Reaktion bei konstantem Druck
+D Bindungsenthalpie :: Energie, die das Trennen von einem Mol einer Bindung kostet
+M Bilanz :: \Delta H \approx \text{Trennen} - \text{Bilden} :: Trennen: Summe aller Bindungen in den Edukten. Bilden: Summe aller Bindungen in den Produkten. Kurz auch $\Delta H_R \approx \sum E_{\text{gespalten}} - \sum E_{\text{gebildet}}$; $\sum$ heisst Summe, $E$ Energie.
+B Wasserstoff mit Chlor :: Ist $\mathrm{H_2 + Cl_2 \rightarrow 2\,HCl}$ exotherm? (H–H $436$, Cl–Cl $242$, H–Cl $431$ kJ/mol) :: Ja, $\Delta H \approx -184$ kJ/mol
+B> Bindungen der Edukte zusammenzählen. :: 436 + 242 = 678
+B> Bindungen der Produkte zusammenzählen: zwei H–Cl. :: 2 \cdot 431 = 862
+B> Trennen minus Bilden rechnen. :: 678 - 862 = -184
+B> Vorzeichen deuten. :: \Delta H < 0 \Rightarrow \text{exotherm}
+S Trennen kostet, Bilden gibt
+N Eine Bindung hält zwei Atome zusammen. Um sie auseinanderzuziehen, musst du **Energie hineinstecken**. Umgekehrt wird sie frei, wenn die Bindung entsteht.
+Q Was passiert, wenn sich aus zwei H-Atomen $\mathrm{H_2}$ bildet?
++ Energie wird frei
+- Energie wird verbraucht
+- Die Energie ändert sich nicht
+! Jedes Bilden einer Bindung gibt Energie ab.
+P Trennen kostet $900$ kJ/mol, Bilden gibt $1100$ kJ/mol. Was ist die Reaktion?
++ exotherm
+- endotherm
+- energetisch neutral
+! Es wird mehr frei, als nötig ist.
+P# Trennen kostet $1500$ kJ/mol, Bilden gibt $1300$ kJ/mol. Wie gross ist $\Delta H$ in kJ/mol? :: 200 ! $1500-1300=+200$: endotherm.
+S Bindungen richtig zählen
+N Zeichne zuerst die Lewis-Formeln. Ein Wassermolekül hat **zwei** O–H-Bindungen, $2\,\mathrm{H_2O}$ haben also vier.
+N Für $\mathrm{2\,H_2 + O_2 \rightarrow 2\,H_2O}$ gilt: Trennen $2 \cdot 436+498=1370$, Bilden $4 \cdot 463=1852$. Also $\Delta H \approx 1370-1852=-482$ kJ/mol: **exotherm**.
+Q# Wie viele N–H-Bindungen gibt es in $2\,\mathrm{NH_3}$? :: 6 ! Zwei Moleküle mit je drei Bindungen.
+P# Schätze $\Delta H$ für $\mathrm{N_2 + 3\,H_2 \rightarrow 2\,NH_3}$ in kJ/mol (N≡N $945$, H–H $436$, N–H $391$). :: -93 ! Trennen: $945+3\cdot 436=2253$. Bilden: $6\cdot 391=2346$. Differenz $-93$, exotherm.
+P Was gilt für die Zerlegung $\mathrm{2\,H_2O \rightarrow 2\,H_2 + O_2}$?
++ $\Delta H \approx +482$ kJ/mol, endotherm
+- $\Delta H \approx -482$ kJ/mol, exotherm
+- $\Delta H \approx -482$ kJ/mol, endotherm
+! Die umgekehrte Reaktion hat denselben Betrag, aber das andere Vorzeichen.
+S Nur zählen, was sich ändert
+N Bei $\mathrm{CH_4 + Cl_2 \rightarrow CH_3Cl + HCl}$ bleiben drei C–H-Bindungen **bestehen**. Du kannst sie weglassen.
+N Getrennt werden eine C–H und die Cl–Cl: $413+242=655$. Gebildet werden C–Cl und H–Cl: $328+431=759$. Also $\Delta H \approx -104$ kJ/mol.
+Q Warum darfst du unveränderte Bindungen weglassen?
++ Sie heben sich in der Bilanz auf
+- Sie enthalten gar keine Energie
+- Sie werden beim Trennen exotherm
+! Sie stünden auf beiden Seiten mit demselben Wert.
+P# Schätze $\Delta H$ für $\mathrm{C_2H_4 + H_2 \rightarrow C_2H_6}$ in kJ/mol: getrennt werden C=C ($614$) und H–H ($436$), gebildet werden C–C ($348$) und zweimal C–H ($413$). :: -124 ! $1050-(348+826)=1050-1174=-124$.
+W Auch eine exotherme Reaktion muss zuerst Bindungen lösen. :: Darum braucht es oft einen Zündfunken.
+W Starke Bindungen in den Produkten sprechen für exotherm. :: Beim Bilden wird dann viel Energie frei.
+F Beim Trennen einer Bindung wird Energie frei. :: Trennen kostet immer Energie.
+F $\Delta H=+50$ kJ/mol bedeutet: Die Umgebung wird wärmer. :: Plus heisst endotherm, die Reaktion nimmt Wärme auf.
+C Eine Reaktion, die Wärme aufnimmt, heisst ___. :: endotherm :: Gegenteil von exotherm.
+O Ordne die Abschätzung :: Gleichung ausgleichen :: Bindungen der Edukte und Produkte zählen :: beide Summen mit den Tabellenwerten bilden :: Trennen minus Bilden rechnen :: Vorzeichen deuten
+Z Wann ist eine Reaktion exotherm?
++ Wenn Bilden mehr gibt, als Trennen kostet
+- Wenn Trennen mehr kostet, als Bilden gibt
+- Wenn gar keine Bindungen getrennt werden
+! Der Überschuss geht als Wärme an die Umgebung.
+X Edukte: Bindungen zusammen $2000$ kJ/mol. Produkte: $2400$ kJ/mol. Wie gross ist $\Delta H$?
++ $-400$ kJ/mol
+- $+400$ kJ/mol
+- $-4400$ kJ/mol
+! $2000-2400=-400$.
+X $\mathrm{H_2 + Br_2 \rightarrow 2\,HBr}$ mit H–H $436$, Br–Br $193$, H–Br $366$. Was stimmt?
++ exotherm, etwa $-103$ kJ/mol
+- endotherm, etwa $+263$ kJ/mol
+- exotherm, etwa $-263$ kJ/mol
+! $629-732=-103$. Wer nur ein H–Br zählt, erhält $+263$.
+X Warum ist das Ergebnis nur eine Schätzung?
++ Tabellenwerte sind Mittelwerte vieler Moleküle
+- Bindungen haben in Wahrheit gar keine Energie
+- Atome gehen bei der Reaktion verloren
+! Je nach Molekül ist zum Beispiel eine C–H-Bindung etwas stärker oder schwächer.
+X Eine Reaktion hat $\Delta H=-90$ kJ/mol. Was gilt für die Rückreaktion?
++ $\Delta H=+90$ kJ/mol
+- $\Delta H=-90$ kJ/mol
+- $\Delta H=0$ kJ/mol
+! In umgekehrter Richtung wird gleich viel aufgenommen, wie vorher abgegeben wurde.
+FIG 1.1 0 :: :: \Delta H_R => \Delta H
+FIG 1.3 1 :: :: \Delta H_R => \Delta H
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5

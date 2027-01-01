@@ -1,0 +1,100 @@
+# Warum Metalle leiten und sich biegen lassen | 🔩
+SUM Leitfähigkeit und Duktilität der Metalle mit dem Elektronengasmodell erklären.
+SRC Serlo – Metallbindung | https://de.serlo.org/chemie/80774/metallbindung
+SRC Serlo – Eigenschaften von Metallen | https://de.serlo.org/chemie/154244/eigenschaften-von-metallen
+SRC Wikibooks – Anorganische Chemie für Schüler, Metalle und Redoxreaktionen & Energiediagramm | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Metalle_und_Redoxreaktionen_&_Energiediagramm
+LIC CC BY-SA 4.0
+
+== Das Elektronengasmodell
+FROM 1 2 3
+HOOK Ein Modell, zwei Erklärungen: Kabel und Alufolie.
+GOAL Du erklärst mit Atomrümpfen und frei beweglichen Elektronen, warum Metalle leiten und duktil sind.
+T Metallatome halten ihre Valenzelektronen nur schwach fest. Im Metall gehören diese Elektronen keinem einzelnen Atom mehr. Sie bewegen sich frei durch den ganzen Kristall, wie ein Gas. Darum heisst das Modell **Elektronengasmodell**.
+T Zurück bleiben positiv geladene **Atomrümpfe**. Sie sitzen regelmässig im Metallgitter und schwingen um ihre Plätze. Die Anziehung zwischen Rümpfen und Elektronengas ist die **Metallbindung**. Sie wirkt in alle Richtungen gleich.
+T **Strom leiten:** Legst du eine Spannung an, bewegen sich die freien Elektronen im Mittel zum Pluspol. Die Rümpfe bleiben an Ort.
+T **Duktil sein:** Beim Hämmern gleiten Schichten von Rümpfen aneinander vorbei. Das Elektronengas ist überall und hält sie auch nach dem Verschieben zusammen. Nichts bricht.
+K Metall = positive Atomrümpfe im Gitter + frei bewegliche Elektronen.
+K Strom: Die Elektronen wandern, die Rümpfe nicht.
+K Duktil: Schichten gleiten, das Elektronengas hält weiter zusammen.
+E Natrium :: Jedes Atom gibt ein Valenzelektron ins Elektronengas. Es bleibt der Rumpf $\mathrm{Na^+}$.
+E Legierung :: Im Stahl stören Kohlenstoffatome das Gleiten. Darum ist Stahl härter als reines Eisen.
+D Atomrumpf :: Atom ohne seine Valenzelektronen, positiv geladen
+D Elektronengas :: alle frei beweglichen Valenzelektronen eines Metalls
+D Metallbindung :: Anziehung zwischen Atomrümpfen und Elektronengas
+D Duktilität :: Fähigkeit, sich bleibend verformen zu lassen, ohne zu brechen
+S Strom fliesst
+N Ohne Spannung fliegen die Elektronen durcheinander. Mit Spannung kommt eine gemeinsame **Richtung** dazu: weg vom Minuspol, hin zum Pluspol.
+N Wird das Metall heisser, schwingen die Rümpfe stärker. Die Elektronen stossen öfter an. Darum leitet ein heisses Metall **schlechter**.
+Q Was bewegt sich im Kupferdraht, wenn Strom fliesst?
++ Die freien Elektronen
+- Die Atomrümpfe
+- Ganze Kupferatome
+! Die Rümpfe schwingen nur um ihre Plätze.
+P Warum leitet ein Salzkristall nicht, ein Metall aber schon?
++ Nur im Metall gibt es frei bewegliche Ladungen
+- Nur im Metall gibt es geladene Teilchen
+- Nur im Salz ziehen sich Teilchen an
+! Auch das Salz hat geladene Teilchen, aber sie sitzen fest.
+P Wie verändert sich die Leitfähigkeit eines Metalls beim Erhitzen?
++ Sie nimmt ab
+- Sie nimmt zu
+- Sie bleibt genau gleich
+! Die stärker schwingenden Rümpfe bremsen die Elektronen.
+S Schichten gleiten
+N Verschiebst du im Metall eine Schicht um einen Platz, sieht es nachher **gleich aus wie vorher**: Rümpfe in einem Meer von Elektronen.
+N Im Salz dagegen geraten beim Verschieben gleiche Ladungen nebeneinander. Sie stossen sich ab, und der Kristall **zerspringt**.
+Q Warum bricht ein Metall beim Hämmern nicht?
++ Das Elektronengas hält die Rümpfe weiter zusammen
+- Die Rümpfe verlieren beim Schlag ihre Ladung
+- Die Schichten können sich gar nicht verschieben
+! Die Schichten verschieben sich, aber die Anziehung bleibt erhalten.
+P Warum ist Bronze (Kupfer mit Zinn) härter als reines Kupfer?
++ Die grösseren Zinnatome stören das Gleiten
+- Die Zinnatome nehmen alle Elektronen auf
+- Die Zinnatome machen daraus ein Salz
+! Ungleich grosse Atome machen die Schichten uneben.
+S Was das Modell noch erklärt
+N Freie Elektronen übertragen auch Bewegungsenergie. Darum leiten Metalle **Wärme** gut. Und sie werfen Licht zurück, darum **glänzen** Metalle.
+Q Warum fühlt sich ein Metalllöffel in heisser Suppe schnell heiss an?
++ Freie Elektronen tragen die Energie schnell weiter
+- Heisse Atomrümpfe wandern vom einen Ende zum anderen
+- Suppe dringt zwischen die Schichten des Metalls
+! Die Rümpfe geben zwar Schwingungen weiter, den grössten Teil übernehmen aber die Elektronen.
+P Was ist der Atomrumpf von Magnesium (Hauptgruppe II)?
++ $\mathrm{Mg^{2+}}$
+- $\mathrm{Mg^{2-}}$
+- $\mathrm{Mg^{+}}$
+! Beide Valenzelektronen gehen ins Elektronengas.
+W Das Metall ist als Ganzes neutral. :: Die Elektronen gleichen die Ladung der Rümpfe genau aus.
+W Die Valenzelektronen gehören keinem einzelnen Atom. :: Sie bewegen sich frei durch das ganze Metall.
+F Im Metalldraht wandern die Atomrümpfe zum Minuspol. :: Sie bleiben an ihren Plätzen. Nur die Elektronen wandern.
+F Metalle sind duktil, weil zwischen den Atomen keine Anziehung wirkt. :: Es wirkt eine starke Anziehung, aber in alle Richtungen gleich.
+C Die frei beweglichen Elektronen im Metall nennt man ___. :: Elektronengas :: Sie verteilen sich wie ein Gas.
+Z Was hält ein Metall zusammen?
++ Anziehung zwischen Rümpfen und Elektronen
+- Anziehung zwischen den positiven Rümpfen
+- Anziehung zwischen Kationen und Anionen
+! Rümpfe untereinander stossen sich ab. Anionen gibt es im Metall nicht.
+X Wohin bewegen sich die Elektronen bei angelegter Spannung?
++ Zum Pluspol
+- Zum Minuspol
+- Zu den Rümpfen und bleiben dort
+! Sie sind negativ und werden vom Pluspol angezogen.
+X Warum lässt sich Gold zu hauchdünnem Blatt schlagen?
++ Seine Schichten gleiten, ohne dass der Zusammenhalt verloren geht
+- Seine Atome werden durch das Hämmern immer kleiner
+- Seine Elektronen lassen sich aus dem Metall herausschlagen
+! Das ist Duktilität.
+X Zwei Stoffe werden geschlagen. Einer zerspringt, einer wird platt. Was passt?
++ Salz zerspringt, Metall wird platt
+- Metall zerspringt, Salz wird platt
+- Beide bestehen aus Molekülen
+! Im Salz treffen gleiche Ladungen aufeinander.
+X Was macht Stahl härter als reines Eisen?
++ Kohlenstoffatome behindern das Gleiten der Schichten
+- Kohlenstoffatome erhöhen die Zahl der Protonen im Eisen
+- Kohlenstoffatome entfernen das Elektronengas aus dem Eisen
+! Eine Legierung ist meist härter als das reine Metall.
+FIG 1.1 intro
+FIG 1.2 0
+FIG 2.1 1

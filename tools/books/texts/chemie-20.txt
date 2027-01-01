@@ -1,0 +1,101 @@
+# Reaktionsgleichungen | ➡️
+SUM Reaktionen als Gleichung schreiben, Schritt für Schritt ausgleichen und die Mengenverhältnisse ablesen.
+SRC Serlo – Aufstellen von Reaktionsgleichungen | https://de.serlo.org/chemie/154656/aufstellen-von-reaktionsgleichungen
+SRC Serlo – Chemische Zeichensprache | https://de.serlo.org/chemie/32387/chemische-zeichensprache
+SRC Serlo – Chemische Reaktionen und Massenerhaltung | https://de.serlo.org/chemie/243867/chemische-reaktionen-und-massenerhaltung
+SRC Wikibooks – Anorganische Chemie für Schüler, Gesetzmässigkeiten chemischer Reaktionen | https://de.wikibooks.org/wiki/Anorganische_Chemie_f%C3%BCr_Sch%C3%BCler/_Gesetzm%C3%A4%C3%9Figkeiten_chemischer_Reaktionen
+LIC CC BY-SA 4.0
+
+== Gleichungen aufstellen und ausgleichen
+FROM 1 2 3 4
+HOOK Atome verschwinden nie. Sie wechseln nur die Partner.
+GOAL Du stellst eine Reaktionsgleichung auf und gleichst sie aus.
+T Bei einer **chemischen Reaktion** entstehen neue Stoffe. Die Ausgangsstoffe heissen **Edukte**, sie stehen links. Die neuen Stoffe heissen **Produkte**, sie stehen rechts. Der Pfeil bedeutet «reagiert zu».
+T Atome gehen nicht verloren und entstehen nicht neu. Darum muss jede Atomsorte links und rechts **gleich oft** vorkommen. Darum bleibt auch die Gesamtmasse gleich.
+T Zum Ausgleichen setzt du Zahlen **vor** die Formeln. Diese Koeffizienten gelten für die ganze Formel: $2\,\mathrm{H_2O}$ enthält vier H und zwei O. Die kleinen Zahlen in der Formel (Indizes) darfst du nie ändern, sonst wäre es ein anderer Stoff.
+T Merke dir die Elemente, die als zweiatomige Moleküle vorkommen: $\mathrm{H_2}$, $\mathrm{N_2}$, $\mathrm{O_2}$, $\mathrm{F_2}$, $\mathrm{Cl_2}$, $\mathrm{Br_2}$, $\mathrm{I_2}$. Metalle schreibst du mit dem blossen Symbol.
+K Edukte links, Produkte rechts.
+K Nur Koeffizienten ändern, nie Indizes.
+K Am Schluss jede Atomsorte links und rechts zählen.
+E Kohlenstoff verbrennt :: $\mathrm{C + O_2 \rightarrow CO_2}$, schon ausgeglichen
+E Magnesium verbrennt :: $\mathrm{2\,Mg + O_2 \rightarrow 2\,MgO}$
+D Edukt :: Ausgangsstoff einer Reaktion
+D Produkt :: Stoff, der bei einer Reaktion entsteht
+D Koeffizient :: Zahl vor einer Formel, gilt für die ganze Formel
+D Index :: tiefgestellte Zahl in einer Formel, zählt die Atome davor
+D Massenerhaltung :: Die Gesamtmasse bleibt bei einer chemischen Reaktion gleich
+B Methan verbrennt :: Methan $\mathrm{CH_4}$ verbrennt mit Sauerstoff zu Kohlenstoffdioxid und Wasser. Stelle die Gleichung auf. :: $\mathrm{CH_4 + 2\,O_2 \rightarrow CO_2 + 2\,H_2O}$
+B> Formeln hinschreiben. :: \mathrm{CH_4 + O_2 \rightarrow CO_2 + H_2O}
+B> C zählen: links 1, rechts 1. :: 1 = 1
+B> H zählen: links 4, rechts 2. Also zwei Wasser. :: \mathrm{CH_4 + O_2 \rightarrow CO_2 + 2\,H_2O}
+B> O zuletzt: rechts 2 + 2 = 4, links 2. Also zwei Sauerstoff. :: \mathrm{CH_4 + 2\,O_2 \rightarrow CO_2 + 2\,H_2O}
+B> Kontrolle. :: \text{C: } 1 = 1 \quad \text{H: } 4 = 4 \quad \text{O: } 4 = 4
+S Atome zählen
+N Koeffizient mal Index ergibt die Anzahl. In $3\,\mathrm{CO_2}$ sind es $3 \cdot 1=3$ C und $3 \cdot 2=6$ **O**.
+N Bei Klammern multiplizierst du auch den Index der Klammer: $\mathrm{Ca(OH)_2}$ enthält zwei O und zwei H.
+Q# Wie viele H-Atome enthält $4\,\mathrm{NH_3}$? :: 12 ! $4\cdot 3=12$.
+P# Wie viele O-Atome enthält $2\,\mathrm{Al_2O_3}$? :: 6 ! $2\cdot 3=6$.
+P Was bedeutet $2\,\mathrm{O_2}$?
++ zwei Moleküle aus je zwei O
+- ein Molekül aus vier O
+- zwei einzelne O-Atome
+! Die Zahl vorn zählt Moleküle, die kleine Zahl Atome im Molekül.
+S Ausgleichen
+N Bewährte Reihenfolge: zuerst Atome, die nur in einer Formel pro Seite vorkommen, **Sauerstoff und Wasserstoff** eher am Schluss.
+N Bei $\mathrm{Al + O_2 \rightarrow Al_2O_3}$ hat O links $2$, rechts $3$. Das kleinste gemeinsame Vielfache ist $6$: $\mathrm{3\,O_2}$ und $\mathrm{2\,Al_2O_3}$. Dann braucht es $4$ Al.
+Q# $\mathrm{N_2 + \square\,H_2 \rightarrow 2\,NH_3}$: Welche Zahl gehört in das Kästchen? :: 3 ! Rechts sind es $2\cdot 3=6$ H, also links drei $\mathrm{H_2}$.
+P Welche Gleichung ist richtig ausgeglichen?
++ $\mathrm{2\,H_2 + O_2 \rightarrow 2\,H_2O}$
+- $\mathrm{H_2 + O_2 \rightarrow H_2O}$
+- $\mathrm{2\,H_2 + O_2 \rightarrow H_2O}$
+! Vier H und zwei O auf jeder Seite.
+P Warum ist $\mathrm{H_2 + O_2 \rightarrow H_2O_2}$ keine Lösung für das Verbrennen zu Wasser?
++ $\mathrm{H_2O_2}$ ist ein anderer Stoff
+- Die Zahl der Atome stimmt nicht
+- Sauerstoff muss rechts stehen
+! Die Atomzahl stimmt, aber $\mathrm{H_2O_2}$ ist Wasserstoffperoxid. Indizes ändert man nicht.
+S Was die Gleichung verrät
+N Die Koeffizienten geben das **Verhältnis** an. Es gilt für Teilchen und genauso für Mole: $2$ mol $\mathrm{H_2}$ reagieren mit $1$ mol $\mathrm{O_2}$ zu $2$ mol $\mathrm{H_2O}$.
+N In Gramm: $4$ g Wasserstoff und $32$ g Sauerstoff geben $36$ g Wasser. Die Masse bleibt **erhalten**.
+Q# $\mathrm{2\,Na + Cl_2 \rightarrow 2\,NaCl}$: Wie viele Mol $\mathrm{NaCl}$ entstehen aus $3$ mol $\mathrm{Cl_2}$? :: 6 ! Pro $\mathrm{Cl_2}$ entstehen zwei $\mathrm{NaCl}$.
+P# $7$ g Eisen reagieren vollständig mit $4$ g Schwefel. Wie viel g Eisensulfid entstehen? :: 11 ! Massenerhaltung: $7+4=11$.
+P Eine Kerze verbrennt und wird leichter. Was ist los?
++ Die Produkte entweichen als Gase
+- Atome werden beim Brennen vernichtet
+- Atome werden beim Brennen leichter
+! Kohlenstoffdioxid und Wasserdampf gehen in die Luft. Mitgewogen wäre die Masse gleich.
+W Ein Koeffizient gilt für alle Atome der Formel dahinter. :: $2\,\mathrm{CO_2}$ enthält zwei C und vier O.
+W Sauerstoffgas schreibt man $\mathrm{O_2}$. :: Es besteht aus zweiatomigen Molekülen.
+F Um auszugleichen, darf man Indizes ändern. :: Das ergäbe einen anderen Stoff.
+F Links und rechts muss die Zahl der Moleküle gleich sein. :: Nur die Zahl der Atome jeder Sorte muss stimmen.
+C Die Stoffe rechts vom Pfeil heissen ___. :: Produkte :: Sie entstehen bei der Reaktion.
+O Ordne die Schritte :: Edukte und Produkte benennen :: richtige Formeln hinschreiben :: Koeffizienten setzen :: jede Atomsorte kontrollieren
+Z Was darfst du beim Ausgleichen verändern?
++ Die Zahlen vor den Formeln
+- Die kleinen Zahlen in den Formeln
+- Die Reihenfolge der Atome im Molekül
+! Die Formeln stehen fest, sobald die Stoffe bekannt sind.
+X Welche Gleichung stimmt für das Verbrennen von Aluminium?
++ $\mathrm{4\,Al + 3\,O_2 \rightarrow 2\,Al_2O_3}$
+- $\mathrm{2\,Al + O_2 \rightarrow Al_2O_3}$
+- $\mathrm{2\,Al + 3\,O_2 \rightarrow Al_2O_3}$
+! Vier Al und sechs O auf beiden Seiten.
+X $\mathrm{C_3H_8 + 5\,O_2 \rightarrow 3\,CO_2 + \square\,H_2O}$: Was fehlt?
++ $4$
+- $8$
+- $5$
+! Acht H links ergeben vier Wasser. Kontrolle O: $10=6+4$.
+X Welche Gleichung ist falsch?
++ $\mathrm{Mg + O_2 \rightarrow MgO}$
+- $\mathrm{S + O_2 \rightarrow SO_2}$
+- $\mathrm{H_2 + Cl_2 \rightarrow 2\,HCl}$
+! Links zwei O, rechts eines. Richtig: $\mathrm{2\,Mg + O_2 \rightarrow 2\,MgO}$.
+X $24$ g Kohlenstoff verbrennen zu $88$ g Kohlenstoffdioxid. Wie viel Sauerstoff wurde verbraucht?
++ $64$ g
+- $112$ g
+- $88$ g
+! $88-24=64$.
+FIG 1.0 intro
+FIG 1.1 1
+FIG 1.3 0
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:t6 1:h1 1:h2

@@ -1,0 +1,260 @@
+# Stoffeigenschaften aus der Bindung verstehen | 🔨
+SUM Aus dem inneren Aufbau von Salzen, Metallen, Atomgittern und Molekülstoffen ableiten, wie sie sich verhalten.
+SRC Serlo – Liste von Stoffeigenschaften | https://de.serlo.org/chemie/31700/liste-von-stoffeigenschaften
+SRC Serlo – Salze | https://de.serlo.org/chemie/77125/salze
+SRC Serlo – Eigenschaften von Metallen | https://de.serlo.org/chemie/154244/eigenschaften-von-metallen
+SRC Serlo – Arten der Zwischenmolekulare Kräfte | https://de.serlo.org/chemie/80877/arten-der-zwischenmolekulare-kraefte
+SRC Wikibooks – Anorganische Chemie für Schüler, Ionen, Salze, Fällungsreaktionen und Ionenbindung | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Ionen,_Salze,_Fällungsreaktionen_und_Ionenbindung
+LIC CC BY-SA 4.0
+
+== Salze und Metalle
+FROM 2 3 5 1
+HOOK Ein Hammerschlag: Das Salzkorn zerspringt, der Kupferdraht wird platt.
+GOAL Du erklärst Härte, Sprödigkeit, Duktilität, Schmelztemperatur und Leitfähigkeit von Salzen und Metallen.
+T **Salze** bestehen aus Ionen, das sind geladene Teilchen. Plus und Minus sitzen abwechselnd in einem **Ionengitter** und ziehen sich stark an.
+T **Metalle** bestehen aus positiven Atomrümpfen. Dazwischen bewegen sich Elektronen frei. Diese negativen Elektronen halten die Rümpfe zusammen.
+T Aus der starken Anziehung folgt in beiden Fällen: meist hohe Schmelztemperatur. Kochsalz schmilzt bei $801$ °C, Kupfer bei $1085$ °C. Beim Strom und beim Hammer unterscheiden sie sich.
+T Strom fliesst nur, wenn sich geladene Teilchen **bewegen** können. Im Metall sind das die Elektronen. Im festen Salz sitzen die Ionen fest. Erst geschmolzen oder in Wasser gelöst werden sie beweglich.
+K Salz: hart, spröde, hohe Schmelztemperatur, leitet nur geschmolzen oder gelöst.
+K Metall: duktil, leitet schon als Feststoff.
+K Leitfähigkeit braucht bewegliche geladene Teilchen.
+E Ionengitter :: Kochsalz $\mathrm{NaCl}$, Kalk $\mathrm{CaCO_3}$
+E Metallgitter :: Kupfer, Eisen, Gold
+D Ion :: elektrisch geladenes Teilchen
+D Ionengitter :: regelmässige Anordnung, in der sich positive und negative Ionen abwechseln
+D spröde :: zerbricht, statt sich zu verformen
+D duktil :: lässt sich bleibend verformen, zum Beispiel zu Draht ziehen
+D elektrische Leitfähigkeit :: Fähigkeit eines Stoffes, elektrischen Strom zu leiten
+S Der Hammerschlag
+N Im **Salz** verschiebt der Schlag eine Schicht. Plötzlich liegt Plus über Plus und Minus über Minus. Gleiche Ladungen stossen sich ab, und der Kristall bricht. Salze sind spröde.
+N Im **Metall** dürfen die Schichten rutschen. Die freien Elektronen sind überall und halten die Rümpfe auch nachher zusammen. Metalle sind duktil.
+N Hart sein heisst etwas anderes: Ein harter Stoff lässt sich schwer **ritzen**. Salze sind oft recht hart und trotzdem spröde.
+Q Warum zerspringt ein Salzkristall beim Schlag?
++ Gleiche Ladungen liegen übereinander und stossen sich ab
+- Die Ionen verlieren beim Schlag ihre ganze elektrische Ladung
+- Die freien Elektronen werden aus dem Kristall geschlagen
+! Nach dem Verschieben trifft Plus auf Plus. Freie Elektronen hat das Salz nicht.
+P Wie heisst die Eigenschaft, dass sich Gold zu dünnem Blatt schlagen lässt?
++ Duktilität
+- Sprödigkeit
+- Härte
+! Duktil ist das Gegenteil von spröde.
+S Strom und Hitze
+N Trockenes Kochsalz leitet nicht, Salzwasser schon. Die Ionen waren immer da, aber erst im Wasser können sie **wandern**.
+N Beim Schmelzen müssen die Ionen ihre festen Plätze verlassen. Weil sich die Ladungen stark anziehen, braucht das viel Energie.
+Q Was leitet den Strom im Salzwasser?
++ Bewegliche Ionen
+- Freie Elektronen
+- Die Wassermoleküle
+! Freie Elektronen gibt es im Metall. Wassermoleküle sind insgesamt nicht geladen.
+P Welcher Stoff leitet im festen Zustand?
++ Kupfer
+- Kochsalz
+- Kalk
+! Nur das Metall hat bewegliche Elektronen.
+P Ein Feststoff leitet nicht. Geschmolzen leitet er gut. Was ist er?
++ Ein Salz
+- Ein Metall
+- Ein Molekülstoff wie Zucker
+! Beim Schmelzen werden die Ionen beweglich.
+W Festes Kochsalz enthält Ionen, leitet aber nicht. :: Die Ionen sitzen fest auf ihren Plätzen.
+W Metalle leiten, weil sich ihre Elektronen frei bewegen. :: Die Atomrümpfe bleiben dabei an ihrem Platz.
+F Was hart ist, kann nicht spröde sein. :: Quarz und Diamant sind hart und spröde.
+F Im Salzwasser wandern Elektronen. :: Es wandern die Ionen.
+C Ein Stoff, der beim Verformen bricht, ist ___. :: spröde :: Gegenteil von duktil.
+Z Was haben Salze und Metalle gemeinsam?
++ Meist hohe Schmelztemperaturen
+- Gute Leitfähigkeit als Feststoff
+- Grosse Duktilität
+! In beiden Gittern ziehen sich geladene Teilchen stark an.
+X Warum leitet festes Kochsalz den Strom nicht?
++ Die Ionen sind nicht beweglich
+- Es enthält keine geladenen Teilchen
+- Die Ionen sind zu schwer
+! Geladene Teilchen sind da, aber sie sitzen fest.
+X Warum bleibt Kupfer beim Hämmern ganz?
++ Freie Elektronen halten die Rümpfe weiter zusammen
+- Kupfer ist weicher als die meisten Salze
+- Die Atomrümpfe stossen sich nicht ab
+! Die Rümpfe sind alle positiv. Erst die Elektronen dazwischen halten sie zusammen.
+X Welche Eigenschaften passen zu einem Salz?
++ hart, spröde, schmilzt bei hoher Temperatur
+- weich, duktil, leitet als Feststoff
+- spröde, leitet als Feststoff gut
+! Salze leiten erst geschmolzen oder gelöst.
+X Was bedeutet «hart»?
++ schwer zu ritzen
+- schwer zu schmelzen
+- leicht zu verformen
+! Härte misst man mit dem Ritzen. Diamant ritzt alle anderen Mineralien.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+
+== Atomgitter und Molekülstoffe
+FROM 1 4
+HOOK Diamant und Zucker sind beides Kristalle. Der eine übersteht jede Pfanne, der andere schmilzt.
+GOAL Du erklärst, warum Atomgitter sehr hart sind und Molekülstoffe schon bei tiefer Temperatur schmelzen.
+T Nichtmetallatome halten zusammen, indem sie Elektronenpaare teilen. Diese **Elektronenpaarbindung** ist stark. Nun gibt es zwei Möglichkeiten.
+T Im **Atomgitter** geht das Netz dieser Bindungen durch den ganzen Kristall. Beispiele sind Diamant und Quarz ($\mathrm{SiO_2}$). Wer den Stoff schmelzen oder ritzen will, muss starke Bindungen aufbrechen. Darum sind solche Stoffe sehr hart, schmelzen extrem hoch und lösen sich in keinem üblichen Lösungsmittel.
+T Im **Molekülstoff** sind nur wenige Atome zu einem Molekül verbunden. Zwischen den Molekülen wirken viel schwächere **zwischenmolekulare Kräfte**. Beim Schmelzen und Sieden überwindest du nur diese. Die Moleküle bleiben ganz.
+T Beide Stoffarten haben normalerweise weder Ionen noch freie Elektronen. Darum leiten sie den Strom nicht. Eine Ausnahme ist Graphit.
+K Atomgitter: starke Bindungen überall, sehr hart, extrem hohe Schmelztemperatur.
+K Molekülstoff: starke Bindung im Molekül, schwache Kräfte dazwischen.
+K Beim Sieden eines Molekülstoffs bleiben die Moleküle ganz.
+E Atomgitter :: Diamant, Quarz $\mathrm{SiO_2}$, Siliciumcarbid $\mathrm{SiC}$
+E Molekülstoffe :: Wasser, Zucker, Kerzenwachs, Sauerstoff
+D Atomgitter :: Kristall, in dem alle Atome durch Elektronenpaarbindungen verknüpft sind
+D Molekül :: Teilchen aus wenigen oder vielen fest verbundenen Atomen
+D zwischenmolekulare Kräfte :: Anziehungskräfte zwischen Molekülen, viel schwächer als Bindungen im Molekül
+S Ein Netz durch den ganzen Kristall
+N Im **Diamant** ist jedes Kohlenstoffatom mit vier Nachbarn verbunden. Verschieben geht nicht, ohne Bindungen zu brechen. Darum ist Diamant hart und zugleich spröde.
+N Alle Aussenelektronen stecken in Bindungen. Frei bewegliche Ladungen fehlen, also **leitet Diamant nicht**.
+N Graphit besteht auch nur aus Kohlenstoff, aber in Schichten. In den Schichten gibt es bewegliche Elektronen, darum leitet er. Zwischen den Schichten sind die Kräfte schwach, darum ist er weich.
+Q Warum schmilzt Quarz erst bei etwa $1700$ °C?
++ Es müssen starke Bindungen brechen
+- Es müssen schwere Moleküle verdampfen
+- Es müssen sich Ionen voneinander lösen
+! Quarz ist ein Atomgitter. Moleküle oder einzelne Ionen gibt es darin nicht.
+P Warum leitet Graphit, Diamant aber nicht?
++ Nur Graphit hat bewegliche Elektronen
+- Nur Graphit besteht aus Metallatomen
+- Nur Graphit enthält Ionen
+! Beide bestehen aus Kohlenstoff, aber die Atome sind anders verbunden.
+S Schwache Kräfte zwischen Molekülen
+N Zucker schmilzt bei etwa $186$ °C, Kochsalz bei $801$ °C. Im Zucker löst du nur Moleküle voneinander, im Salz trennst du **Ionen**. (Heisser Zucker beginnt sich dabei auch schon zu zersetzen, er wird zu Karamell.)
+N Viele Molekülstoffe sind bei Raumtemperatur flüssig oder gasförmig. Feste sind meist weich, zum Beispiel Wachs.
+Q Was überwindest du beim Sieden von Wasser?
++ Kräfte zwischen den Molekülen
+- Bindungen in den Molekülen
+- Kräfte zwischen Ionen
+! Der Dampf besteht immer noch aus $\mathrm{H_2O}$-Molekülen.
+P Ein Stoff ist weich, schmilzt bei $60$ °C und leitet auch geschmolzen nicht. Was ist er?
++ Ein Molekülstoff
+- Ein Salz
+- Ein Atomgitter
+! Ein Salz würde geschmolzen leiten, ein Atomgitter erst bei sehr hoher Temperatur schmelzen.
+P Ein Stoff ist extrem hart, schmilzt über $2000$ °C und leitet nicht. Was ist er?
++ Ein Atomgitter
+- Ein Molekülstoff
+- Ein Metall
+! Ein Metall würde leiten.
+W Beim Schmelzen von Eis bleiben die Moleküle ganz. :: Nur die Kräfte zwischen den Molekülen werden überwunden.
+W In Diamant ist jedes Atom mit vier anderen fest verbunden. :: So entsteht ein Netz durch den ganzen Kristall.
+F Molekülstoffe schmelzen tief, weil die Bindungen im Molekül schwach sind. :: Diese sind stark. Schwach sind die Kräfte zwischen den Molekülen.
+F Alle Stoffe aus Kohlenstoff leiten den Strom nicht. :: Graphit leitet.
+C Die Anziehung zwischen Molekülen nennt man ___ Kräfte. :: zwischenmolekulare :: Zwischen den Molekülen.
+Z Welcher Stoff bildet ein Atomgitter?
++ Quarz
+- Zucker
+- Kochsalz
+! Zucker besteht aus Molekülen, Kochsalz aus Ionen.
+X Was hat die tiefste Schmelztemperatur?
++ Kerzenwachs
+- Kochsalz
+- Diamant
+! Nur im Wachs halten bloss zwischenmolekulare Kräfte den Feststoff zusammen.
+X Warum ist Diamant so hart?
++ Er ist ein Netz aus starken Bindungen
+- Er besteht aus besonders schweren Atomen
+- Er enthält viele freie Elektronen
+! Zum Ritzen muss man Elektronenpaarbindungen brechen.
+X Warum leitet geschmolzener Zucker nicht?
++ Seine Moleküle sind nicht geladen
+- Seine Ionen sind zu gross
+- Seine Moleküle bewegen sich nicht
+! In der Schmelze bewegen sie sich, aber ohne Ladung gibt es keinen Strom.
+X Welche Zuordnung stimmt?
++ Eis – Molekülstoff
+- Eis – Ionengitter
+- Eis – Atomgitter
+! Eis besteht aus $\mathrm{H_2O}$-Molekülen, die schwache Kräfte zusammenhalten.
+FIG 1.4 0
+FIG 2.1 1
+FIG 2.0 intro
+
+== Zwischenmolekulare Kräfte und Löslichkeit
+FROM 4 1 2
+HOOK Warum ist Campinggas ein Gas, Benzin flüssig und Kerzenwachs fest?
+GOAL Du vergleichst Siedetemperaturen und Löslichkeit mithilfe der Kräfte zwischen den Teilchen.
+T Zwischen allen Molekülen wirken **Van-der-Waals-Kräfte**. Sie entstehen, weil die Elektronen kurz ungleich verteilt sind. Je grösser die Oberfläche und die Elektronenzahl der Moleküle, desto stärker sind sie.
+T Manche Moleküle haben dauernd ein leicht positives und ein leicht negatives Ende. Man nennt sie **polar**. Zwischen ihnen wirken zusätzlich **Dipol-Dipol-Kräfte**. Besonders stark ist die **Wasserstoffbrücke**, zum Beispiel zwischen Wassermolekülen.
+T Stärkere Kräfte heissen bei ähnlicher Molekülgrösse: höhere Schmelz- und Siedetemperatur.
+T Auch für das Lösen gibt es eine Faustregel: **Ähnliches löst sich in Ähnlichem**. Polare Stoffe und viele Salze lösen sich in Wasser. Unpolare Stoffe wie Öl lösen sich in Benzin, aber nicht in Wasser.
+K Grosse Moleküle sieden höher als kleine der gleichen Sorte.
+K Reihenfolge bei ähnlicher Grösse: Van der Waals, Dipol-Dipol, Wasserstoffbrücke.
+K Ähnliches löst sich in Ähnlichem.
+E Molekülgrösse :: Pentan $\mathrm{C_5H_{12}}$ siedet bei $36$ °C, Octan $\mathrm{C_8H_{18}}$ bei $126$ °C.
+D Van-der-Waals-Kräfte :: schwache Anziehung zwischen allen Teilchen durch kurzzeitig verschobene Elektronen
+D polares Molekül :: Molekül mit einem leicht positiven und einem leicht negativen Ende
+D Wasserstoffbrücke :: besonders starke Kraft zwischen Molekülen, zum Beispiel im Wasser
+D Löslichkeit :: wie viel von einem Stoff sich in einem bestimmten Lösungsmittel löst
+S Grösser heisst: siedet höher
+N **Alkane** sind unpolare Moleküle aus Kohlenstoff und Wasserstoff. Methan $\mathrm{CH_4}$ siedet bei $-162$ °C, Octan bei $126$ °C. Nur die Grösse ist anders.
+N Lange Moleküle berühren sich auf einer grossen Fläche. Das macht die **Van-der-Waals-Kräfte** stärker.
+Q Welches Alkan siedet am höchsten?
++ $\mathrm{C_8H_{18}}$
+- $\mathrm{C_5H_{12}}$
+- $\mathrm{C_3H_8}$
+! Es ist das grösste Molekül, also sind die Van-der-Waals-Kräfte am stärksten.
+P Warum ist Kerzenwachs bei Raumtemperatur fest?
++ Seine Moleküle sind sehr lang
+- Seine Moleküle sind geladen
+- Seine Moleküle sind sehr klein
+! Lange Ketten ziehen sich auf ihrer ganzen Länge an.
+P Wasser und Methan haben fast gleich schwere Moleküle. Wasser siedet bei $100$ °C, Methan bei $-162$ °C. Woran liegt das?
++ An den Wasserstoffbrücken im Wasser
+- An den starken O–H-Bindungen im Wassermolekül
+- An den Ionen im Wasser
+! Beim Sieden bleiben die Moleküle ganz. Es zählen die Kräfte zwischen ihnen, und die sind im Wasser viel stärker.
+S Was löst sich worin?
+N Wasser ist polar. Es zieht Ionen und polare Moleküle an. Darum lösen sich **Kochsalz** und **Zucker** gut in Wasser.
+N Öl ist unpolar. Wassermoleküle halten sich untereinander viel stärker fest, als sie Öl anziehen. Darum bleibt das Öl draussen.
+N Nicht jedes Salz löst sich gut: Kalk löst sich kaum, weil sich seine Ionen sehr stark anziehen. Metalle und Atomgitter lösen sich nicht einfach auf.
+Q Worin löst sich Fett am besten?
++ In Benzin
+- In Wasser
+- In Salzwasser
+! Fett und Benzin sind beide unpolar.
+P Warum löst sich Kochsalz nicht in Öl?
++ Öl zieht die Ionen kaum an
+- Öl ist leichter als Wasser
+- Öl ist zu dickflüssig
+! Ölmoleküle sind unpolar und können die Ionen nicht aus dem Gitter holen.
+P Zucker löst sich gut in Wasser. Was folgt daraus?
++ Zuckermoleküle sind polar
+- Zucker besteht aus Ionen
+- Zuckermoleküle sind unpolar
+! Ähnliches löst sich in Ähnlichem. Zuckerwasser leitet nicht, also sind es keine Ionen.
+W Van-der-Waals-Kräfte wirken zwischen allen Molekülen. :: Auch zwischen polaren. Dort kommen weitere Kräfte dazu.
+W Octan siedet höher als Pentan. :: Octan hat die grösseren Moleküle.
+F Alle Salze lösen sich sehr gut in Wasser. :: Kalk zum Beispiel löst sich kaum.
+F Wasser siedet hoch, weil die Bindung zwischen O und H im Molekül stark ist. :: Massgebend sind die Kräfte zwischen den Molekülen, vor allem Wasserstoffbrücken.
+C Die stärksten Kräfte zwischen Wassermolekülen heissen ___. :: Wasserstoffbrücken :: Ein Übergang über einen Fluss steckt im Wort.
+Z Welche Regel gilt für das Lösen?
++ Ähnliches löst sich in Ähnlichem
+- Schweres löst sich in Leichtem
+- Kleines löst sich in Grossem
+! Polar zu polar, unpolar zu unpolar.
+X Zwei unpolare Stoffe: A hat kleine, B hat grosse Moleküle. Was gilt?
++ B siedet höher
+- A siedet höher
+- Beide sieden gleich
+! Grössere Moleküle haben stärkere Van-der-Waals-Kräfte.
+X Was löst sich am schlechtesten in Wasser?
++ Öl
+- Zucker
+- Kochsalz
+! Öl ist unpolar.
+X Welche Kraft ist bei ähnlicher Molekülgrösse am stärksten?
++ Wasserstoffbrücke
+- Van-der-Waals-Kraft
+- Dipol-Dipol-Kraft
+! Sie ist ein besonders starker Fall der Dipol-Dipol-Kraft.
+X Ein Molekülstoff ist bei Raumtemperatur ein Gas. Was vermutest du?
++ Kleine, unpolare Moleküle
+- Grosse, polare Moleküle
+- Viele Wasserstoffbrücken
+! Schwache Kräfte bedeuten eine tiefe Siedetemperatur.
+FIG 2.2 0 :: :: Oktan => Octan
+FIG 2.3 1 :: Wasser hat geladene Enden (δ+ und δ−) und bildet Wasserstoffbrücken. Das Alkan hat keine solchen Enden. Darum mischen sie sich nicht.

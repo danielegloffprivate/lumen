@@ -1,0 +1,185 @@
+# Reinstoff, Gemisch und Phase | 🧂
+SUM Reinstoffe, Gemische und Lösungen unterscheiden und Stoffsysteme nach ihren Phasen als homogen oder heterogen einordnen.
+SRC Wikibooks – Anorganische Chemie für Schüler, Stoffgemische und Stofftrennung | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Stoffgemische_und_Stofftrennung
+SRC Wikibooks – Anorganische Chemie für Schüler, Einteilung chemischer Reaktionen | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Einteilung_chemischer_Reaktionen
+SRC Serlo – Stoffe und Eigenschaften | https://de.serlo.org/chemie/30676/stoffe-und-eigenschaften
+LIC CC BY-SA 4.0
+
+== Reinstoff, Gemisch und Lösung
+FROM 1 2 3
+HOOK Zwei Gläser sehen gleich aus. Trotzdem ist nur in einem wirklich bloss Wasser.
+GOAL Du unterscheidest Reinstoff, Gemisch und Lösung und begründest es mit den Teilchen.
+T Alle Stoffe bestehen aus winzigen Teilchen. Ein **Reinstoff** besteht aus einem einzigen Stoff. Darum hat er feste Eigenschaften: Reines Wasser siedet bei normalem Luftdruck immer bei $100$ °C.
+T Ein **Gemisch** enthält mindestens zwei Reinstoffe. Seine Eigenschaften hängen davon ab, wie viel von jedem Stoff darin ist. Salzwasser schmeckt je nach Salzmenge verschieden und siedet erst über $100$ °C.
+T Eine **Lösung** ist ein besonderes Gemisch: Der gelöste Stoff ist bis in einzelne Teilchen zerteilt und überall gleichmässig im Lösungsmittel verteilt. Auch unter dem Mikroskop siehst du keine Körnchen.
+T Reinstoffe teilt man weiter ein. Ein **Element** lässt sich chemisch nicht zerlegen, zum Beispiel Eisen. Eine **Verbindung** lässt sich in Elemente zerlegen, zum Beispiel Wasser in Wasserstoff und Sauerstoff.
+K Reinstoff: ein Stoff, feste Eigenschaften.
+K Gemisch: mehrere Reinstoffe, Eigenschaften je nach Anteil.
+K Jede Lösung ist ein Gemisch, aber nicht jedes Gemisch ist eine Lösung.
+E Reinstoffe :: destilliertes Wasser, Zucker, reines Gold, Sauerstoff
+E Gemische :: Luft, Messing, Milch, Beton
+E Lösungen :: Salzwasser, Essig, Sirup in Wasser
+D Reinstoff :: Stoff, der nur aus einem einzigen Stoff besteht und feste Eigenschaften hat
+D Gemisch :: Stoffportion aus mindestens zwei Reinstoffen
+D Lösung :: gleichmässiges Gemisch, in dem der gelöste Stoff bis in einzelne Teilchen verteilt ist
+D Lösungsmittel :: Stoff, in dem sich ein anderer löst, zum Beispiel Wasser
+D Verbindung :: Reinstoff, der sich chemisch in Elemente zerlegen lässt
+S Ein Stoff oder mehrere?
+N Hahnenwasser sieht rein aus. Zwischen den Wasserteilchen sind aber gelöste Salze und Gase. Darum ist es ein **Gemisch**.
+N Der Name auf der Packung hilft nicht immer. Frag dich: Wie viele verschiedene Stoffe sind drin?
+Q Was davon ist ein Reinstoff?
++ Reiner Zucker
+- Hahnenwasser
+- Luft
+! Zucker besteht nur aus Zuckerteilchen. Luft enthält vor allem Stickstoff und Sauerstoff.
+P Eine klare Flüssigkeit siedet nicht bei einer festen Temperatur: Beim Kochen steigt die Temperatur langsam weiter. Was ist sie?
++ Ein Gemisch
+- Ein Element
+- Eine Verbindung
+! Ein Reinstoff siedet bei gleichem Druck bei einer festen Temperatur.
+P Wozu gehört Wasser ($\mathrm{H_2O}$)?
++ Reinstoff, und zwar Verbindung
+- Reinstoff, und zwar Element
+- Gemisch aus Wasserstoff und Sauerstoff
+! Wasser besteht aus lauter gleichen Molekülen. Man kann es aber chemisch in zwei Elemente zerlegen.
+S Was beim Lösen passiert
+N Gibst du Salz in Wasser, zerfällt der Kristall Teilchen für Teilchen. Am Schluss sitzen die Salzteilchen überall zwischen den Wasserteilchen. Das Salz ist noch da, nur **fein verteilt**.
+N Sand in Wasser ist auch ein Gemisch. Er bleibt aber in Körnern beisammen, darum ist das **keine Lösung**.
+N Auch Gase können gelöst sein: Im Mineralwasser ist es Kohlenstoffdioxid.
+Q Warum sind im Zuckerwasser keine Körnchen mehr zu sehen?
++ Der Zucker ist in einzelne Teilchen verteilt
+- Der Zucker hat sich in Wasser umgewandelt
+- Der Zucker ist beim Rühren verschwunden
+! Es schmeckt süss: Der Zucker ist noch da. Beim Eindampfen bekommst du ihn zurück.
+G Im Salzwasser heisst das Wasser das ___. :: Lösungsmittel :: Der Stoff, in dem sich etwas löst. ! Das Salz ist der gelöste Stoff.
+P Welches Gemisch ist eine Lösung?
++ Essig
+- Sand in Wasser
+- Orangensaft mit Fruchtfleisch
+! Im Essig ist Essigsäure in Wasser gelöst. Sand und Fruchtfleisch bleiben sichtbar.
+S Gemische ohne Wasser
+N Trockene **Luft** ist ein Gasgemisch: etwa $78$ von $100$ Teilchen sind Stickstoff, $21$ Sauerstoff, dazu etwas Argon.
+N Messing ist ein Gemisch aus Kupfer und Zink. Ein Gemisch aus Metallen, die man zusammen geschmolzen hat, heisst **Legierung**.
+Q Was ist Messing?
++ Ein Gemisch aus zwei Metallen
+- Eine Verbindung aus zwei Metallen
+- Ein Element mit gelber Farbe
+! Kupfer und Zink lassen sich in verschiedenen Anteilen mischen.
+P Woran merkst du, dass Luft ein Gemisch ist?
++ Sie enthält mehrere verschiedene Gase
+- Sie ist unsichtbar und riecht nicht
+- Sie lässt sich stark zusammendrücken
+! Gemisch heisst: mehrere Reinstoffe zusammen.
+W Eine Lösung ist immer ein Gemisch. :: Es sind mindestens zwei Stoffe: der gelöste Stoff und das Lösungsmittel.
+W Die Eigenschaften eines Gemischs hängen von den Anteilen ab. :: Mehr Salz im Wasser ändert zum Beispiel Geschmack und Siedetemperatur.
+F Klare, farblose Flüssigkeiten sind Reinstoffe. :: Salzwasser ist klar und farblos, aber ein Gemisch.
+F Verbindungen wie Wasser sind Gemische, weil sie aus zwei Elementen bestehen. :: Alle Wassermoleküle sind gleich. Es ist ein einziger Stoff.
+C Ein Stoff, der nur aus einem einzigen Stoff besteht, heisst ___. :: Reinstoff :: Gegenteil von Gemisch.
+Z Was unterscheidet eine Lösung von Sand in Wasser?
++ Der Stoff ist bis in einzelne Teilchen verteilt
+- Eine Lösung enthält nur einen einzigen Stoff
+- Eine Lösung entsteht nur durch starkes Erhitzen
+! Bei Sand bleiben ganze Körner beisammen.
+X Welche Reihe enthält nur Reinstoffe?
++ Gold, Zucker, Sauerstoff
+- Gold, Messing, Sauerstoff
+- Luft, Zucker, Eisen
+! Messing ist eine Legierung, Luft ein Gasgemisch.
+X Was gilt für einen Reinstoff?
++ Er hat eine feste Siedetemperatur
+- Er besteht immer aus einem Element
+- Er ist immer farblos und klar
+! Auch Verbindungen sind Reinstoffe, zum Beispiel Wasser. Die Siedetemperatur gilt bei festem Druck.
+X Was ist eine Legierung?
++ Ein Gemisch von Metallen
+- Ein gelöstes Gas
+- Ein reines Metall
+! Beispiele sind Messing und Bronze.
+X Salzwasser wird eingedampft, zurück bleibt Salz. Was zeigt das?
++ Das Salz war die ganze Zeit vorhanden
+- Das Salz ist beim Erhitzen neu entstanden
+- Das Wasser hat sich in Salz verwandelt
+! Beim Lösen verteilt sich das Salz nur. Es entsteht kein neuer Stoff.
+FIG 1.0 intro
+FIG 1.1 1
+FIG 1.3 2
+
+== Phasen: homogen oder heterogen?
+FROM 1
+HOOK Milch sieht überall gleich weiss aus. Unter dem Mikroskop ist das vorbei.
+GOAL Du erkennst Phasen und ordnest ein Stoffsystem als homogen oder heterogen ein.
+T Eine **Phase** ist ein Bereich, in dem überall die gleichen Eigenschaften herrschen, zum Beispiel gleiche Dichte und Farbe. An der Grenze zur nächsten Phase ändern sich die Eigenschaften sprunghaft.
+T Ein Stoffsystem mit nur einer Phase heisst **homogen** (einheitlich). Salzwasser ist homogen: Jede Probe ist gleich. Ein System mit zwei oder mehr Phasen heisst **heterogen** (uneinheitlich). Granit ist heterogen: Du siehst verschiedene Körner.
+T Massgebend ist auch der Blick durchs Mikroskop. Milch besteht aus Fetttröpfchen in Wasser, also ist sie heterogen.
+T Die Phasen zählst du nach Art, nicht nach Stück: Drei Eiswürfel in Wasser sind zwei Phasen, Eis und Wasser. Das ist sogar ein einziger Reinstoff.
+K Homogen: eine Phase. Heterogen: mehrere Phasen.
+K Lösungen und Gasgemische sind homogen.
+K Auch ein Reinstoff kann ein heterogenes System bilden, zum Beispiel Eis in Wasser.
+E Homogen :: Salzwasser, Luft, Messing, reines Wasser
+E Heterogen :: Granit, Öl auf Essig, Milch, Nebel
+D Phase :: Bereich mit überall gleichen Eigenschaften, durch eine Grenzfläche vom Rest getrennt
+D homogenes Stoffsystem :: System aus einer einzigen Phase
+D heterogenes Stoffsystem :: System aus mindestens zwei Phasen
+D Suspension :: feste Teilchen, verteilt in einer Flüssigkeit
+D Emulsion :: Tröpfchen einer Flüssigkeit in einer anderen Flüssigkeit
+S Phasen zählen
+N Giesst du Öl auf Essig, entstehen zwei Schichten. Innerhalb einer Schicht ist die Dichte überall gleich. An der Grenze macht sie einen Sprung. Das sind **zwei Phasen**.
+N Schüttelst du, gibt es viele Tröpfchen. Es bleiben trotzdem zwei Phasen: Öl und Essig.
+Q# Wie viele Phasen hat Salzwasser, in dem Sand liegt (ohne die Luft)? :: 2 ! Salzwasser ist eine Lösung, also eine Phase. Der Sand ist die zweite.
+P# In einem Glas Wasser schwimmen fünf Eiswürfel. Wie viele Phasen sind das (ohne die Luft)? :: 2 ! Alle Eiswürfel zusammen zählen als eine Phase, das Wasser ist die andere.
+P Was bleibt innerhalb einer Phase gleich?
++ Dichte und Zusammensetzung
+- Die Menge jeder Stoffportion
+- Die Form des Gefässes
+! Eine Phase ist ein Bereich mit überall gleichen Eigenschaften.
+S Heterogene Gemische haben Namen
+N Entscheidend ist, was worin verteilt ist. Fest in flüssig: **Suspension** (Schlamm). Flüssig in flüssig: **Emulsion** (Milch).
+N Fest in Gas: **Rauch**. Flüssig in Gas: **Nebel**. Gas in flüssig: Schaum.
+Q Was ist Milch?
++ Eine Emulsion: Fetttröpfchen in Wasser
+- Eine Lösung: einzelne Fettteilchen in Wasser
+- Eine Suspension: Fettkörner in Wasser
+! Fett und Wasser sind beide flüssig und bilden zwei Phasen.
+P Nebel besteht aus winzigen Wassertröpfchen in Luft. Was für ein System ist das?
++ heterogen
+- homogen
+- ein Reinstoff
+! Tröpfchen und Luft sind zwei Phasen.
+P Was ist Rauch?
++ Feste Teilchen in einem Gas
+- Feste Teilchen in einer Flüssigkeit
+- Tröpfchen in einem Gas
+! Tröpfchen in einem Gas heissen Nebel.
+W Jede Lösung ist homogen. :: Die Teilchen sind gleichmässig verteilt, es gibt nur eine Phase.
+W Eis in Wasser ist ein heterogenes System aus einem Reinstoff. :: Fest und flüssig sind zwei Phasen desselben Stoffs.
+F Milch ist homogen, weil sie überall weiss aussieht. :: Unter dem Mikroskop siehst du Fetttröpfchen in Wasser.
+F Homogen bedeutet, dass ein Stoff rein ist. :: Auch Salzwasser und Luft sind homogen, aber Gemische.
+C Ein Stoffsystem mit mehreren Phasen nennt man ___. :: heterogen :: Das Gegenteil von homogen.
+Z Welches System ist homogen?
++ Trockene Luft
+- Granit
+- Schlamm
+! Gase mischen sich vollständig, es gibt nur eine Phase.
+X Was ist eine Phase?
++ Ein Bereich mit überall gleichen Eigenschaften
+- Ein Stoff, der nicht weiter zerlegbar ist
+- Eine Schicht aus genau einem Reinstoff
+! Auch eine Lösung aus mehreren Stoffen ist eine einzige Phase.
+X Wie viele Phasen bilden Öl, Wasser und ein Kieselstein (ohne Luft)?
++ drei
+- eine
+- zwei
+! Öl, Wasser und Stein grenzen aneinander und haben je eigene Eigenschaften.
+X Welches Paar stimmt?
++ Schlamm – Suspension
+- Nebel – Emulsion
+- Salzwasser – Suspension
+! Schlamm: feste Teilchen in Wasser. Nebel: Tröpfchen in Gas. Salzwasser: Lösung.
+X Welche Aussage über Lösungen stimmt?
++ Sie sind homogene Gemische
+- Sie sind heterogene Gemische
+- Sie sind homogene Reinstoffe
+! Mehrere Stoffe, aber nur eine Phase.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.3 1

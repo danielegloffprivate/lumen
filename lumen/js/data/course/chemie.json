@@ -4,26 +4,26 @@
   "chemie-01": {
    "level": 1,
    "after": [],
-   "minutes": 45
+   "minutes": 19
   },
   "chemie-02": {
    "level": 2,
    "after": [
     "chemie-01"
    ],
-   "minutes": 64
+   "minutes": 23
   },
   "chemie-04": {
    "level": 1,
    "after": [],
-   "minutes": 87
+   "minutes": 52
   },
   "chemie-05": {
    "level": 2,
    "after": [
     "chemie-04"
    ],
-   "minutes": 50
+   "minutes": 34
   },
   "chemie-06": {
    "level": 2,
@@ -31,7 +31,7 @@
     "chemie-04",
     "chemie-05"
    ],
-   "minutes": 48
+   "minutes": 33
   },
   "chemie-07": {
    "level": 2,
@@ -39,14 +39,14 @@
     "chemie-05",
     "chemie-06"
    ],
-   "minutes": 86
+   "minutes": 42
   },
   "chemie-08": {
    "level": 3,
    "after": [
     "chemie-06"
    ],
-   "minutes": 104,
+   "minutes": 24,
    "prep": [
     3
    ]
@@ -56,7 +56,7 @@
    "after": [
     "chemie-06"
    ],
-   "minutes": 25
+   "minutes": 12
   },
   "chemie-10": {
    "level": 3,
@@ -65,21 +65,21 @@
     "chemie-08",
     "chemie-15"
    ],
-   "minutes": 69
+   "minutes": 13
   },
   "chemie-11": {
    "level": 3,
    "after": [
     "chemie-10"
    ],
-   "minutes": 119
+   "minutes": 75
   },
   "chemie-12": {
    "level": 3,
    "after": [
     "chemie-11"
    ],
-   "minutes": 73
+   "minutes": 24
   },
   "chemie-13": {
    "level": 3,
@@ -87,7 +87,7 @@
     "chemie-08",
     "chemie-10"
    ],
-   "minutes": 64
+   "minutes": 49
   },
   "chemie-14": {
    "level": 3,
@@ -95,7 +95,7 @@
     "chemie-13",
     "chemie-08"
    ],
-   "minutes": 66
+   "minutes": 27
   },
   "chemie-15": {
    "level": 3,
@@ -103,7 +103,7 @@
     "chemie-06",
     "chemie-08"
    ],
-   "minutes": 155,
+   "minutes": 76,
    "prep": [
     3
    ]
@@ -113,7 +113,7 @@
    "after": [
     "chemie-15"
    ],
-   "minutes": 31
+   "minutes": 13
   },
   "chemie-17": {
    "level": 3,
@@ -121,7 +121,7 @@
     "chemie-13",
     "chemie-15"
    ],
-   "minutes": 46
+   "minutes": 14
   },
   "chemie-18": {
    "level": 3,
@@ -129,7 +129,7 @@
     "chemie-08",
     "chemie-15"
    ],
-   "minutes": 62
+   "minutes": 14
   },
   "chemie-03": {
    "level": 4,
@@ -140,14 +140,14 @@
     "chemie-15",
     "chemie-18"
    ],
-   "minutes": 79
+   "minutes": 47
   },
   "chemie-19": {
    "level": 3,
    "after": [
     "chemie-07"
    ],
-   "minutes": 69
+   "minutes": 74
   },
   "chemie-20": {
    "level": 2,
@@ -155,7 +155,7 @@
     "chemie-15",
     "chemie-16"
    ],
-   "minutes": 55
+   "minutes": 34
   },
   "chemie-21": {
    "level": 3,
@@ -163,14 +163,14 @@
     "chemie-10",
     "chemie-20"
    ],
-   "minutes": 66
+   "minutes": 39
   },
   "chemie-22": {
    "level": 3,
    "after": [
     "chemie-21"
    ],
-   "minutes": 76,
+   "minutes": 24,
    "prep": [
     2
    ]
@@ -181,7 +181,7 @@
     "chemie-20",
     "chemie-22"
    ],
-   "minutes": 75
+   "minutes": 19
   },
   "chemie-24": {
    "level": 4,
@@ -189,7 +189,7 @@
     "chemie-21",
     "chemie-23"
    ],
-   "minutes": 91
+   "minutes": 31
   },
   "chemie-25": {
    "level": 3,

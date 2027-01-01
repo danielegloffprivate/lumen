@@ -1,0 +1,160 @@
+# Atommasse, Metalle und Nichtmetalle | ⚖️
+SUM Die Atommasse in u definieren und berechnen und Metalle von Nichtmetallen unterscheiden.
+SRC Serlo – Atommasse und atomare Masseneinheit | https://de.serlo.org/chemie/127689/atommasse-und-atomare-masseneinheit
+SRC Serlo – Isotope | https://de.serlo.org/chemie/160845/isotope
+SRC Serlo – Eigenschaften von Metallen | https://de.serlo.org/chemie/154244/eigenschaften-von-metallen
+SRC Wikibooks – Anorganische Chemie für Schüler, Hauptgruppen des PSE | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Hauptgruppen_des_PSE
+LIC CC BY-SA 4.0
+
+== Atommasse in der Einheit u
+FROM 1 2
+HOOK Ein Wasserstoffatom wiegt etwa $0{,}0000000000000000000000017$ g. Niemand will so rechnen.
+GOAL Du erklärst die Einheit u und berechnest die mittlere Atommasse eines Elements.
+T Die **Atommasse** ist die Masse eines einzelnen Atoms. Weil sie winzig ist, gibt man sie in der **atomaren Masseneinheit** u an.
+T Festgelegt ist: $1\ \mathrm{u}$ ist ein Zwölftel der Masse eines Atoms $^{12}\mathrm{C}$. Das sind rund $1{,}66 \cdot 10^{-27}$ kg. Ein Proton und ein Neutron haben je etwa $1$ u. Darum ist die Atommasse in u fast so gross wie die Massenzahl.
+T Im Periodensystem steht die **mittlere Atommasse** des natürlichen Isotopengemischs. Häufige Isotope zählen dabei mehr.
+T Die Masse eines Moleküls ist die Summe seiner Atommassen. Wasser $\mathrm{H_2O}$ hat $2 \cdot 1\ \mathrm{u}+16\ \mathrm{u}=18\ \mathrm{u}$.
+K $1\ \mathrm{u}=\frac{1}{12}$ der Masse von $^{12}\mathrm{C}$.
+K Mittlere Atommasse: jede Isotopenmasse mal ihren Anteil, dann zusammenzählen.
+K Molekülmasse: Atommassen zusammenzählen.
+E Bor :: $20$ % B-10 und $80$ % B-11: $0{,}20 \cdot 10+0{,}80 \cdot 11=10{,}8$ u
+D Atommasse :: Masse eines Atoms, meist in u
+D atomare Masseneinheit u :: ein Zwölftel der Masse eines Atoms $^{12}\mathrm{C}$
+D mittlere Atommasse :: Durchschnitt über das natürliche Isotopengemisch
+M Mittlere Atommasse bei zwei Isotopen :: \bar m = h_1 \cdot m_1 + h_2 \cdot m_2 :: $h_1$ und $h_2$ sind die Anteile als Dezimalzahlen, zusammen $1$.
+B Mittlere Atommasse von Chlor :: $76$ % der Atome haben $35$ u, $24$ % haben $37$ u. Wie gross ist die mittlere Atommasse? :: $35{,}48$ u
+B> Prozente in Dezimalzahlen umwandeln. :: h_1 = 0{,}76,\quad h_2 = 0{,}24
+B> Jede Masse mit ihrem Anteil multiplizieren. :: 0{,}76 \cdot 35 = 26{,}6 \qquad 0{,}24 \cdot 37 = 8{,}88
+B> Zusammenzählen. :: 26{,}6\ \mathrm{u} + 8{,}88\ \mathrm{u} = 35{,}48\ \mathrm{u}
+S Vergleichen mit u
+N Ein Heliumatom mit zwei Protonen und zwei Neutronen hat rund $4$ u. Es ist so schwer wie **vier** Portionen zu $1$ u.
+N Umrechnen in Kilogramm: mal $1{,}66 \cdot 10^{-27}$.
+Q Womit vergleicht man die Masse eines Atoms?
++ Mit einem Zwölftel von $^{12}\mathrm{C}$
+- Mit einem ganzen Atom $^{12}\mathrm{C}$
+- Mit einem Gramm Kohlenstoff
+! So hat $^{12}\mathrm{C}$ genau $12$ u.
+P# Ein Atom hat $9$ Protonen und $10$ Neutronen. Wie gross ist seine Masse ungefähr, in u? :: 19 ! Jedes Kernteilchen hat rund $1$ u, die Elektronen zählen fast nichts.
+P# Wie gross ist die Molekülmasse von $\mathrm{CO_2}$ in u (C: $12$, O: $16$)? :: 44 ! $12+2\cdot 16=44$.
+S Der gewichtete Mittelwert
+N Der Mittelwert liegt zwischen den Isotopenmassen, und zwar näher beim **häufigeren** Isotop.
+N Kupfer besteht zu $69$ % aus Cu-63 und zu $31$ % aus Cu-65. Der Mittelwert $63{,}6$ u liegt näher bei $63$.
+Q# Ein Element besteht zu $75$ % aus Atomen mit $20$ u und zu $25$ % aus Atomen mit $24$ u. Wie gross ist die mittlere Atommasse in u? :: 21 ! $0{,}75\cdot 20+0{,}25\cdot 24=15+6=21$.
+P Lithium hat im Mittel $6{,}94$ u. Seine Isotope sind Li-6 und Li-7. Was folgt?
++ Li-7 ist viel häufiger
+- Li-6 ist viel häufiger
+- Beide sind gleich häufig
+! Der Mittelwert liegt ganz nahe bei $7$.
+W $^{12}\mathrm{C}$ hat genau die Masse $12$ u. :: So ist die Einheit festgelegt.
+W Die Atommasse im Periodensystem ist ein Mittelwert. :: Er gilt für das natürliche Isotopengemisch.
+F Jedes Chloratom wiegt $35{,}45$ u. :: Es gibt Atome mit rund $35$ u und solche mit rund $37$ u.
+F Die Elektronen machen etwa die Hälfte der Atommasse aus. :: Fast die ganze Masse liegt im Kern.
+C Die Einheit u ist ein ___ der Masse eines Atoms $^{12}\mathrm{C}$. :: Zwölftel :: Ein Bruchteil, der zur Massenzahl passt.
+Z Was bedeutet Atommasse $16{,}0$ u?
++ Ein Atom ist $16$-mal so schwer wie $1$ u
+- Ein Atom hat im Kern genau $16$ Protonen
+- Ein Atom wiegt auf der Waage $16$ Gramm
+! Die Masse ist ein Vielfaches der Einheit u.
+X Ein Element hat $90$ % Atome mit $24$ u und $10$ % mit $26$ u. Wie gross ist die mittlere Atommasse?
++ $24{,}2$ u
+- $25{,}0$ u
+- $25{,}8$ u
+! $0{,}9\cdot 24+0{,}1\cdot 26=21{,}6+2{,}6=24{,}2$.
+X Wie gross ist die Molekülmasse von $\mathrm{NH_3}$ (N: $14$, H: $1$)?
++ $17$ u
+- $15$ u
+- $42$ u
+! $14+3\cdot 1=17$.
+X Warum ist die Atommasse in u fast gleich der Massenzahl?
++ Jedes Kernteilchen hat rund $1$ u
+- Jedes Elektron hat rund $1$ u
+- Jedes Atom hat rund $12$ u
+! Die Massenzahl zählt die Kernteilchen.
+X Was ist schwerer, ein Atom mit $40$ u oder $1$ g desselben Elements?
++ $1$ g ist viel schwerer
+- Das Atom ist viel schwerer
+- Beide sind gleich schwer
+! $40$ u sind nur etwa $6{,}6 \cdot 10^{-26}$ kg.
+FIG 1.0 intro
+FIG 1.2 1
+TPL 1:t1 1:t2 1:t3
+TPL {"id": "t4", "title": "Molekülmasse aus Atommassen", "skill": "Atommassen addieren", "difficulty": 2, "text": "Berechne die Molekülmasse von $\\mathrm{C_{ {c} }H_{ {h} }}$ in u (C: $12$ u, H: $1$ u).", "params": [{"name": "c", "min": 2, "max": 8, "step": 1, "exclude": []}], "derived": [{"name": "h", "expr": "2*c+2"}, {"name": "M", "expr": "12*c+h"}], "constraints": [], "answers": [{"label": "Molekülmasse", "kind": "number", "exprs": ["M"], "vars": [], "display": ""}], "hint": "Anzahl Atome mal Atommasse, dann addieren.", "steps": ["C: $ {c} \\cdot 12 = {=12*c} $.", "H: $ {h} \\cdot 1 = {h} $.", "Summe: $ {M} $ u."]}
+TPL 1:h1
+
+== Metalle und Nichtmetalle unterscheiden
+FROM 3 4
+HOOK Von den bekannten Elementen sind rund vier von fünf Metalle.
+GOAL Du erkennst Metalle und Nichtmetalle an Eigenschaften und an ihrem Platz im Periodensystem.
+T **Metalle** glänzen, leiten Strom und Wärme gut und lassen sich verformen. Bei Raumtemperatur sind sie fest, ausser **Quecksilber**.
+T **Nichtmetalle** sind unterschiedlich: Viele sind Gase (Sauerstoff, Stickstoff), andere sind spröde Feststoffe (Schwefel). Sie leiten Strom und Wärme schlecht. Ausnahme: Graphit, eine Form von Kohlenstoff, leitet Strom.
+T Im Periodensystem trennt eine Treppenlinie von Bor bis Astat die beiden. Links und unten stehen die Metalle, rechts oben die Nichtmetalle. Wasserstoff steht links, ist aber ein Nichtmetall.
+T Der Grund liegt in den Valenzelektronen. Metallatome haben meist wenige und geben sie leicht **ab**. Nichtmetallatome haben meist vier bis acht und nehmen eher Elektronen **auf** oder teilen sie. Edelgase tun fast nichts davon.
+K Metalle: links und unten. Nichtmetalle: rechts oben, dazu Wasserstoff.
+K Metallatome geben Elektronen leicht ab.
+K Halbmetalle wie Silicium liegen an der Grenze und leiten mittelmässig.
+E Metalle :: Natrium, Eisen, Kupfer, Quecksilber
+E Nichtmetalle :: Wasserstoff, Kohlenstoff, Sauerstoff, Schwefel, Chlor
+D Metall :: Element, das Strom und Wärme gut leitet, glänzt und verformbar ist
+D Nichtmetall :: Element ohne typische Metalleigenschaften, meist Gas oder spröder Feststoff
+D Halbmetall :: Element an der Grenze mit mittlerer Leitfähigkeit, zum Beispiel Silicium
+S Eigenschaften prüfen
+N Ein Merkmal allein genügt nicht. Iodkristalle glänzen auch, sind aber spröde und leiten kaum. Achte auf die **Kombination**: Glanz, Leitfähigkeit und Verformbarkeit.
+Q Ein Element glänzt, leitet Strom und lässt sich walzen. Was ist es?
++ Ein Metall
+- Ein Nichtmetall
+- Ein Halbmetall
+! Alle drei typischen Merkmale sind da.
+P Welches Metall ist bei $20$ °C flüssig?
++ Quecksilber
+- Natrium
+- Zinn
+! Natrium schmilzt bei $98$ °C, Zinn bei $232$ °C.
+P Schwefel ist gelb, spröde und leitet nicht. Was ist er?
++ Ein Nichtmetall
+- Ein Metall
+- Eine Legierung
+! Spröde und nicht leitend passt zu einem Nichtmetall.
+S Der Platz im Periodensystem
+N In einer Periode nimmt der Metallcharakter von links nach rechts **ab**, in einer Hauptgruppe von oben nach unten **zu**. Ganz links unten stehen die typischsten Metalle.
+Q Welches Element ist ein Nichtmetall, obwohl es ganz links steht?
++ Wasserstoff
+- Lithium
+- Kalium
+! Wasserstoff ist ein Gas und leitet nicht.
+P Welche Reihe enthält nur Nichtmetalle?
++ O, Cl, Ne
+- Na, Cl, O
+- Mg, S, N
+! Natrium und Magnesium stehen links und sind Metalle.
+W Die meisten Elemente sind Metalle. :: Es sind rund $80$ %.
+W Metallatome geben ihre Valenzelektronen leicht ab. :: Sie haben meist nur wenige und halten sie schwach fest.
+F Alle Metalle sind bei Raumtemperatur fest. :: Quecksilber ist flüssig.
+F Kein Nichtmetall leitet den Strom. :: Graphit leitet.
+C Silicium an der Treppenlinie ist ein ___. :: Halbmetall :: Halb das eine, halb das andere.
+Z Wo stehen die Nichtmetalle im Periodensystem?
++ Rechts oben
+- Links unten
+- In der Mitte
+! Dazu kommt Wasserstoff links oben.
+X Welche Eigenschaft ist typisch für Metalle?
++ gute Wärmeleitung
+- grosse Sprödigkeit
+- tiefe Siedetemperatur
+! Darum macht man Pfannen aus Metall.
+X Welches Paar ist richtig zugeordnet?
++ Calcium – Metall
+- Stickstoff – Metall
+- Eisen – Nichtmetall
+! Calcium steht links in Hauptgruppe II.
+X Welcher Unterschied in der Hülle ist typisch?
++ Metallatome haben meist weniger Valenzelektronen
+- Metallatome haben meist gar keine Valenzelektronen
+- Metallatome haben immer genau acht Valenzelektronen
+! Viele Metalle haben ein bis drei.
+X In Hauptgruppe IV steht oben Kohlenstoff, unten Blei. Was zeigt das?
++ Der Metallcharakter nimmt nach unten zu
+- Der Metallcharakter nimmt nach unten ab
+- Eine Hauptgruppe enthält nur Metalle
+! Kohlenstoff ist ein Nichtmetall, Blei ein Metall.
+FIG 2.0 intro
+FIG 2.1 0

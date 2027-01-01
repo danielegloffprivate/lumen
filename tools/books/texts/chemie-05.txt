@@ -1,0 +1,93 @@
+# Element und Isotope | 🔬
+SUM Ein Element über die Protonenzahl definieren und Isotope erkennen und vergleichen.
+SRC Serlo – Isotope | https://de.serlo.org/chemie/160845/isotope
+SRC Wikibooks – Anorganische Chemie für Schüler, Atombau – Das Kern-Hüllen Modell und das Periodensystem der Elemente | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Atombau_–_Das_Kern-Hüllen_Modell_und_das_Periodensystem_der_Elemente
+LIC CC BY-SA 4.0
+
+== Gleiches Element, verschiedene Isotope
+FROM 1 2
+HOOK Zwei Kohlenstoffatome, und trotzdem ist eines schwerer. Wie geht das?
+GOAL Du definierst Element und Isotop und liest Protonen und Neutronen aus der Schreibweise ab.
+T Ein **Element** ist ein Stoff, dessen Atome alle gleich viele **Protonen** haben. Sechs Protonen heisst immer Kohlenstoff, sieben immer Stickstoff.
+T Die Zahl der Neutronen darf verschieden sein. Atome mit gleich vielen Protonen, aber verschieden vielen Neutronen heissen **Isotope** eines Elements.
+T Isotope unterscheidest du mit der Massenzahl: $^{12}\mathrm{C}$ oder C-12 hat $6$ Neutronen, $^{14}\mathrm{C}$ hat $8$. Die Ordnungszahl kannst du weglassen, denn das Symbol C sagt schon $Z=6$.
+T Isotope haben die gleiche Elektronenhülle. Darum reagieren sie chemisch fast gleich. Verschieden ist vor allem die Masse. Manche Isotope sind zudem radioaktiv, ihr Kern zerfällt mit der Zeit.
+K Die Protonenzahl legt das Element fest.
+K Isotope: gleiche Protonenzahl, andere Neutronenzahl, andere Masse.
+K Chemisch verhalten sich Isotope fast gleich.
+E Wasserstoff :: $^{1}\mathrm{H}$ hat kein Neutron, $^{2}\mathrm{H}$ (Deuterium) hat eines, $^{3}\mathrm{H}$ (Tritium) hat zwei.
+D Element :: Stoff aus Atomen mit gleicher Protonenzahl
+D Isotope :: Atome desselben Elements mit verschiedener Neutronenzahl
+D Nuklid :: Atomsorte mit bestimmter Protonen- und Neutronenzahl
+D Reinelement :: Element, das in der Natur nur aus einer Isotopensorte besteht
+D Nukleonen :: gemeinsamer Name für Protonen und Neutronen
+S Was das Element festlegt
+N Kommt ein **Neutron** dazu, bleibt das Element gleich. Kommt ein **Proton** dazu, ist es ein anderes Element. Fehlt ein Elektron, ist es ein Ion desselben Elements.
+Q Ein Atom hat $7$ Protonen und $8$ Neutronen. Ein anderes hat $8$ Protonen und $8$ Neutronen. Was sind sie?
++ Atome verschiedener Elemente
+- Isotope desselben Elements
+- Ionen desselben Elements
+! Die Protonenzahl ist verschieden.
+P Welche beiden Atome sind Isotope?
++ $^{35}_{17}\mathrm{Cl}$ und $^{37}_{17}\mathrm{Cl}$
+- $^{40}_{18}\mathrm{Ar}$ und $^{40}_{20}\mathrm{Ca}$
+- $^{14}_{6}\mathrm{C}$ und $^{14}_{7}\mathrm{N}$
+! Nur Chlor hat zweimal dieselbe Protonenzahl.
+P Was ändert sich nicht, wenn du von einem Isotop zum anderen gehst?
++ Die Zahl der Elektronen im neutralen Atom
+- Die Masse des ganzen Atoms
+- Die Zahl der Teilchen im Kern
+! Gleich viele Protonen heisst gleich viele Elektronen.
+S Rechnen mit Isotopen
+N Bei C-14 ist $A=14$ und $Z=6$. Also hat es $14-6=8$ **Neutronen**, zwei mehr als C-12.
+Q# Kupfer hat $Z=29$. Wie viele Neutronen hat Cu-65? :: 36 ! $65-29=36$.
+P# Wie viele Neutronen hat Tritium $^{3}_{1}\mathrm{H}$? :: 2 ! $3-1=2$.
+P# Uran hat $Z=92$. Wie viele Neutronen hat U-238 mehr als U-235? :: 3 ! Die Protonenzahl ist gleich, also ist der Unterschied $238-235=3$.
+S Mischungen in der Natur
+N Viele Elemente kommen als **Isotopengemisch** vor. Von $100$ Chloratomen sind etwa $76$ Cl-35 und $24$ Cl-37. Darum steht im Periodensystem für Chlor ein Mittelwert von $35{,}45$.
+N Aluminium ist ein **Reinelement**: In der Natur gibt es praktisch nur Al-27. Verwechsle das nicht mit Reinstoff.
+Q Warum steht bei Chlor $35{,}45$ und keine ganze Zahl?
++ Es ist ein Mittelwert der Isotope
+- Jedes Atom hat halbe Neutronen
+- Die Elektronen wiegen sehr viel
+! Jedes einzelne Atom hat eine ganze Zahl von Kernteilchen.
+P Was ist ein Reinelement?
++ Ein Element mit nur einem natürlichen Isotop
+- Ein Element, das nicht chemisch reagiert
+- Ein Element ohne jede Verunreinigung
+! Zum Beispiel Aluminium, Fluor oder Natrium.
+W C-12 und C-14 haben gleich viele Protonen. :: Beide sind Kohlenstoff mit sechs Protonen.
+W Isotope reagieren chemisch fast gleich. :: Ihre Elektronenhülle ist gleich aufgebaut.
+F Isotope unterscheiden sich in der Zahl der Elektronen. :: Sie unterscheiden sich in der Zahl der Neutronen.
+F Alle Isotope sind radioaktiv. :: C-12 und C-13 zum Beispiel sind stabil.
+C Isotope haben gleich viele Protonen, aber verschieden viele ___. :: Neutronen :: Ungeladene Kernteilchen.
+Z Wodurch ist ein Element festgelegt?
++ Durch die Protonenzahl
+- Durch die Massenzahl
+- Durch die Neutronenzahl
+! Gleiche Protonenzahl, gleiches Element.
+X Was gilt für $^{16}\mathrm{O}$ und $^{18}\mathrm{O}$?
++ gleiche Protonenzahl, andere Masse
+- andere Protonenzahl, gleiche Masse
+- gleiche Neutronenzahl, andere Ladung
+! Es sind Isotope des Sauerstoffs.
+X Ein Kern hat $26$ Protonen und $30$ Neutronen (Eisen). Wie heisst das Nuklid?
++ Fe-56
+- Fe-30
+- Fe-26
+! Die Zahl hinter dem Symbol ist die Massenzahl $26+30=56$.
+X Magnesium hat $Z=12$. Welches Atom ist ein Magnesium-Isotop?
++ $12$ Protonen und $13$ Neutronen
+- $13$ Protonen und $12$ Neutronen
+- $11$ Protonen und $13$ Neutronen
+! Nur die Protonenzahl entscheidet.
+X Warum verhalten sich Isotope chemisch fast gleich?
++ Sie haben gleich viele Elektronen
+- Sie haben gleich viele Neutronen
+- Sie haben dieselbe Masse
+! Chemische Reaktionen spielen sich in der Hülle ab.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.4 2
+FIG 1.3 1 :: Alle drei haben 1 Proton und 1 Elektron. Deuterium hat 1 Neutron. Wie viele hat Tritium?
+TPL 1:t2 1:t3 1:t4 1:h1

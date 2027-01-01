@@ -1,0 +1,166 @@
+# Warum sich Eigenschaften wiederholen | 🔁
+SUM Die Periodizität mit den Valenzelektronen begründen und die wichtigsten Trends im Periodensystem erklären.
+SRC Serlo – Das Periodensystem der Elemente | https://de.serlo.org/chemie/152324/das-periodensystem-der-elemente
+SRC Serlo – Alkalimetalle | https://de.serlo.org/chemie/161845/alkalimetalle
+SRC Serlo – Edelgase | https://de.serlo.org/chemie/158092/edelgase
+SRC Serlo – Trends im Periodensystem | https://de.serlo.org/chemie/161873/trends-im-periodensystem
+SRC Wikibooks – Anorganische Chemie für Schüler, Hauptgruppen des PSE | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Hauptgruppen_des_PSE
+LIC CC BY-SA 4.0
+
+== Gleiche Aussenschale, ähnliches Verhalten
+FROM 1 2 3 5
+HOOK Lithium, Natrium, Kalium: Alle drei reagieren mit Wasser, und je weiter unten sie stehen, desto heftiger.
+GOAL Du erklärst, warum Elemente einer Hauptgruppe sich ähnlich verhalten.
+T Ordnest du die Elemente nach der Ordnungszahl, kehren ähnliche Eigenschaften in Abständen wieder. Das nennt man **Periodizität**. Ähnliche Elemente stehen darum untereinander.
+T Die Ursache ist der Bau der Hülle: Mit jeder neuen Schale beginnt das Füllen von vorn. So wiederholt sich die Zahl der **Valenzelektronen**. Sie bestimmt das chemische Verhalten.
+T **Alkalimetalle** (Hauptgruppe I) haben ein Valenzelektron und geben es sehr leicht ab. **Halogene** (VII) haben sieben, ihnen fehlt genau eines. Beide reagieren heftig.
+T **Edelgase** (VIII) haben aussen acht Elektronen, Helium zwei. Man nennt die Aussenschale dann voll. Dieser Zustand ist besonders stabil. Darum reagieren Edelgase fast nie.
+K Ursache der Periodizität: Die Zahl der Valenzelektronen wiederholt sich.
+K Gleiche Hauptgruppe heisst gleich viele Valenzelektronen und ähnliche Eigenschaften.
+K Volle Aussenschale heisst stabil (Edelgaskonfiguration).
+E Hauptgruppe I :: Li ($2, 1$), Na ($2, 8, 1$), K ($2, 8, 8, 1$): weich, glänzend, sehr reaktiv
+E Hauptgruppe VIII :: Ne ($2, 8$), Ar ($2, 8, 8$): farblose, reaktionsträge Gase
+D Periodizität :: regelmässige Wiederkehr ähnlicher Eigenschaften bei steigender Ordnungszahl
+D Edelgaskonfiguration :: voll besetzte Aussenschale wie bei einem Edelgas
+D Alkalimetalle :: Elemente der Hauptgruppe I ohne Wasserstoff
+D Halogene :: Elemente der Hauptgruppe VII, zum Beispiel Fluor und Chlor
+S Das Muster erkennen
+N Von Lithium ($Z=3$) bis Neon ($Z=10$) wächst die Zahl der Valenzelektronen von $1$ auf $8$. Bei Natrium ($Z=11$) beginnt eine **neue Schale** wieder mit $1$.
+Q Warum ähnelt Natrium dem Lithium?
++ Beide haben ein Valenzelektron
+- Beide haben drei besetzte Schalen
+- Beide haben fast dieselbe Masse
+! Die Zahl der Schalen und die Masse sind verschieden.
+P Chlor hat $17$ Elektronen. Welches Atom verhält sich ähnlich?
++ Das mit $9$ Elektronen
+- Das mit $16$ Elektronen
+- Das mit $18$ Elektronen
+! $17=2+8+7$ und $9=2+7$. Beide haben sieben Valenzelektronen.
+P# Um wie viele Plätze liegen Fluor ($Z=9$) und das nächste Halogen Chlor ($Z=17$) auseinander? :: 8 ! $17-9=8$.
+S Auf dem Weg zur vollen Schale
+N Natrium gibt sein Aussenelektron ab. Übrig bleibt $2, 8$ wie bei **Neon**. Chlor nimmt ein Elektron auf und hat dann $2, 8, 8$ wie **Argon**.
+N Darum reagieren Natrium und Chlor so gut miteinander.
+Q Warum reagieren Edelgase kaum?
++ Ihre Aussenschale ist schon voll
+- Sie haben gar keine Elektronen
+- Sie sind leichter als alle Metalle
+! Sie müssen weder Elektronen aufnehmen noch abgeben.
+P Was tut ein Kaliumatom ($2, 8, 8, 1$) am ehesten?
++ Ein Elektron abgeben
+- Ein Elektron aufnehmen
+- Sieben Elektronen aufnehmen
+! Danach ist die äusserste Schale mit acht besetzt.
+W Elemente einer Hauptgruppe haben gleich viele Valenzelektronen. :: Nur Helium ist eine Ausnahme: zwei statt acht.
+W Wasserstoff steht in Gruppe I, ist aber kein Alkalimetall. :: Er ist ein Gas und ein Nichtmetall.
+F Ähnliche Elemente haben gleich viele Schalen. :: Sie haben gleich viele Valenzelektronen. Die Schalenzahl wächst nach unten.
+F Die Periodizität kommt von den Neutronen im Kern. :: Sie kommt vom Bau der Elektronenhülle.
+C Die Elemente der Hauptgruppe VII heissen ___. :: Halogene :: Dazu gehören Fluor, Chlor, Brom und Iod.
+Z Was ist die Ursache der Periodizität?
++ Die Zahl der Valenzelektronen wiederholt sich
+- Die Zahl der Protonen wiederholt sich
+- Die Atommasse wiederholt sich
+! Protonenzahl und Masse nehmen immer weiter zu.
+X Welche drei Elemente verhalten sich ähnlich?
++ F, Cl, Br
+- N, O, F
+- Na, Mg, Al
+! Sie stehen untereinander in Hauptgruppe VII. Die anderen stehen nebeneinander.
+X Welche Elektronenverteilung gehört zu einem Edelgas?
++ $2, 8, 8$
+- $2, 8, 1$
+- $2, 8, 6$
+! Es ist Argon mit voller Aussenschale.
+X Warum sind Alkalimetalle so reaktiv?
++ Sie geben ihr Aussenelektron leicht ab
+- Sie nehmen leicht viele Elektronen auf
+- Ihre Aussenschale ist bereits voll
+! Danach haben sie Edelgaskonfiguration.
+X Was passiert in der Hülle beim Übergang von Neon zu Natrium?
++ Eine neue Schale beginnt
+- Schale zwei wird voll
+- Ein Elektron verschwindet
+! Neon ist $2, 8$, Natrium $2, 8, 1$.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+
+== Trends: Radius, Ionisierungsenergie, Elektronegativität
+FROM 4 5
+HOOK Mit zwei Fragen an das Periodensystem sparst du dir das Auswendiglernen.
+GOAL Du erklärst mit Kernladung und Abstand, wie sich drei Grössen im Periodensystem ändern.
+T Wie fest der Kern die Aussenelektronen hält, hängt von zwei Dingen ab: von seiner Ladung und vom **Abstand**. Innere Elektronen schirmen den Kern zusätzlich ab.
+T **In einer Periode nach rechts** kommen Protonen dazu, aber keine neue Schale. Der Kern zieht stärker. Der Atomradius nimmt ab.
+T **In einer Hauptgruppe nach unten** kommt jedes Mal eine Schale dazu. Die Aussenelektronen sind weiter weg und besser abgeschirmt. Der Radius nimmt zu, der Zug auf die Aussenelektronen nimmt ab.
+T Daraus folgen zwei Grössen. Die **Ionisierungsenergie** braucht es, um ein Elektron wegzunehmen. Die **Elektronegativität** sagt, wie stark ein Atom in einer Bindung die gemeinsamen Elektronen zu sich zieht. Beide nehmen nach rechts im Grossen und Ganzen zu und nach unten ab.
+K Nach rechts: kleinerer Radius, stärkerer Zug.
+K Nach unten: grösserer Radius, schwächerer Zug.
+K Fluor hat die höchste Elektronegativität ($4{,}0$). Den leichten Edelgasen gibt man keinen Wert.
+E Natrium und Chlor :: Beide in Periode 3. Chlor ist kleiner und hält seine Elektronen viel fester.
+E Lithium und Cäsium :: Beide in Gruppe I. Cäsium gibt sein Aussenelektron viel leichter ab.
+D Atomradius :: Mass für die Grösse eines Atoms
+D Ionisierungsenergie :: Energie, die es braucht, um einem Atom ein Elektron zu entreissen
+D Elektronegativität (EN) :: Mass dafür, wie stark ein Atom die gemeinsamen Elektronen einer Bindung anzieht
+D Abschirmung :: Innere Elektronen schwächen die Anziehung des Kerns auf die äusseren
+S Ein Schritt nach rechts
+N Magnesium hat ein Proton mehr als Natrium, aber ebenfalls drei Schalen. Die grössere **Kernladung** zieht die Hülle enger zusammen.
+Q Welches Atom ist das kleinste?
++ Cl
+- Na
+- Si
+! Alle drei stehen in Periode 3. Chlor steht am weitesten rechts.
+P Warum braucht es bei Chlor mehr Energie als bei Natrium, um ein Elektron zu entfernen?
++ Der Kern zieht stärker und ist näher
+- Chlor hat eine Schale mehr
+- Chlor hat weniger Protonen
+! Beide haben drei Schalen, Chlor hat aber $17$ statt $11$ Protonen.
+S Ein Schritt nach unten
+N Kalium hat zwar mehr Protonen als Natrium. Trotzdem hält es sein Aussenelektron schwächer, weil es **weiter weg** und stärker abgeschirmt ist.
+N Das erklärt, warum Kalium heftiger mit Wasser reagiert als Natrium.
+Q Welches Element gibt sein Aussenelektron am leichtesten ab?
++ K
+- Na
+- Li
+! Von den dreien hat Kalium die meisten Schalen.
+P Wie ändert sich die Elektronegativität von Fluor zu Iod?
++ Sie nimmt ab
+- Sie nimmt zu
+- Sie bleibt gleich
+! Nach unten in der Gruppe wird der Abstand zum Kern grösser.
+P Welches Element hat die grösste Elektronegativität?
++ O
+- S
+- C
+! Sauerstoff steht über Schwefel und rechts von Kohlenstoff.
+W Der Atomradius nimmt in einer Periode nach rechts ab. :: Die Kernladung wächst, die Zahl der Schalen nicht.
+W Fluor hat die höchste Elektronegativität. :: Es steht rechts oben und ist klein.
+F Mehr Protonen heisst immer grösserer Radius. :: In einer Periode wird das Atom mit mehr Protonen kleiner.
+F Die Ionisierungsenergie nimmt in einer Gruppe nach unten zu. :: Sie nimmt ab, weil das Elektron weiter weg ist.
+C Die Energie, um einem Atom ein Elektron zu entreissen, heisst ___. :: Ionisierungsenergie :: Danach ist das Atom ein Ion.
+Z Warum nimmt der Radius in einer Gruppe nach unten zu?
++ Es kommen Schalen dazu
+- Es kommen Neutronen dazu
+- Die Kernladung nimmt ab
+! Die Kernladung nimmt sogar zu. Die neue Schale überwiegt.
+X Ordne nach steigendem Radius: Li, K, Na.
++ Li, Na, K
+- K, Na, Li
+- Na, Li, K
+! Alle stehen in Gruppe I, nach unten wird der Radius grösser.
+X Wo stehen Elemente mit grosser Elektronegativität?
++ Rechts oben
+- Links unten
+- Rechts unten
+! Dort ist der Kern nah und die Kernladung im Verhältnis gross.
+X Welches Atom hat die kleinste Ionisierungsenergie?
++ Cs
+- Li
+- F
+! Cäsium steht ganz links und weit unten.
+X Von Na zu Mg bleibt die Zahl der Schalen gleich. Was passiert mit dem Radius?
++ Er wird kleiner
+- Er wird grösser
+- Er bleibt gleich
+! Ein Proton mehr zieht stärker an der Hülle.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 3.3 1

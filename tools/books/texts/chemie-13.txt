@@ -1,0 +1,168 @@
+# Polare Bindungen und Dipole | 🧲
+SUM Mit der Elektronegativität polare Bindungen erkennen und entscheiden, ob ein Molekül ein Dipol ist.
+SRC Serlo – Elektronegativität | https://de.serlo.org/chemie/152309/elektronegativitaet
+SRC Wikibooks – Anorganische Chemie für Schüler, Die Atombindung | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Die_Atombindung
+SRC Serlo – Intermolekulare Kräfte | https://de.serlo.org/chemie/128636/intermolekulare-kraefte
+LIC CC BY-SA 4.0
+
+== Polare Bindungen erkennen
+FROM 1 2
+HOOK Geteilt heisst nicht immer gerecht geteilt.
+GOAL Du bestimmst mit der Elektronegativität, ob eine Bindung polar ist und wo $\delta^+$ und $\delta^-$ stehen.
+T In einer Bindung ziehen beide Atome am gemeinsamen Elektronenpaar. Wie stark, sagt die **Elektronegativität** (EN). Je grösser der Wert, desto stärker der Zug.
+T Ziehen beide gleich stark, liegt das Paar in der Mitte. Die Bindung ist **unpolar**. Zieht ein Atom stärker, rückt das Paar zu ihm. Dieses Atom wird ein wenig negativ ($\delta^-$), das andere ein wenig positiv ($\delta^+$). Die Bindung ist **polar**.
+T Massgebend ist die Differenz $\Delta EN$. Als Richtwerte gelten: bis etwa $0{,}4$ schwach polar, also fast unpolar, darüber stark polar, ab etwa $1{,}7$ eher eine Ionenbindung.
+T Das sind keine scharfen Grenzen. Zwischen zwei Nichtmetallen bleibt es auch bei grosser Differenz eine kovalente Bindung, zum Beispiel in $\mathrm{HF}$.
+K Das Atom mit der grösseren EN trägt $\delta^-$.
+K $\Delta EN$ gross heisst stark polar.
+K C–H gilt als fast unpolar.
+E Chlorwasserstoff $\mathrm{HCl}$ :: $3{,}16-2{,}20=0{,}96$: polar, Cl trägt $\delta^-$, H trägt $\delta^+$
+E Werte zum Rechnen :: H $2{,}20$; C $2{,}55$; N $3{,}04$; O $3{,}44$; F $3{,}98$; Cl $3{,}16$; Na $0{,}93$
+D Elektronegativität :: Mass dafür, wie stark ein Atom in einer Bindung die Elektronen an sich zieht
+D polare Bindung :: kovalente Bindung mit ungleich verteilten Elektronen
+D Teilladung :: kleiner Ladungsüberschuss, geschrieben $\delta^+$ oder $\delta^-$
+M Differenz der Elektronegativitäten :: \Delta EN = EN_{\text{gross}} - EN_{\text{klein}} :: Immer positiv: grösserer minus kleinerer Wert.
+S Wer zieht stärker?
+N In O–H zieht Sauerstoff stärker: $3{,}44-2{,}20=1{,}24$. Die Bindung ist stark polar, **O** trägt $\delta^-$.
+N In $\mathrm{O_2}$ sind beide Atome gleich, also ist $\Delta EN=0$. Die Bindung ist unpolar.
+Q# Wie gross ist $\Delta EN$ der Bindung N–H (N $3{,}04$; H $2{,}20$)? :: 0.84 ! $3{,}04-2{,}20=0{,}84$.
+P Wer trägt in der Bindung C–O die Teilladung $\delta^-$?
++ O
+- C
+- beide gleich
+! Sauerstoff hat mit $3{,}44$ die grössere EN als Kohlenstoff mit $2{,}55$.
+P Welche Bindung ist unpolar?
++ Cl–Cl
+- H–Cl
+- C–Cl
+! Zwei gleiche Atome ziehen gleich stark.
+S Polar oder ionisch?
+N Bei Natrium und Chlor ist $\Delta EN=3{,}16-0{,}93=2{,}23$. Hier geht das Elektron praktisch ganz über. Es entstehen **Ionen**.
+N Ein schneller Test: Metall mit Nichtmetall gibt meist Ionen, zwei Nichtmetalle geben eine kovalente Bindung.
+Q Welche Bindung ist am stärksten polar, aber noch kovalent?
++ H–O
+- H–C
+- H–N
+! $\Delta EN$: H–O $1{,}24$, H–N $0{,}84$, H–C $0{,}35$.
+P Was entsteht aus Natrium und Fluor ($\Delta EN=3{,}05$)?
++ Ionen
+- polare Moleküle
+- unpolare Moleküle
+! Metall und Nichtmetall mit sehr grosser Differenz.
+W In $\mathrm{HCl}$ trägt H eine positive Teilladung. :: Chlor zieht das Paar stärker an.
+W C–H gilt als fast unpolar. :: $\Delta EN$ ist nur $0{,}35$.
+F $\delta^-$ bedeutet eine ganze negative Ladung. :: Es ist nur ein Bruchteil einer Elementarladung.
+F Das grössere Atom zieht immer stärker. :: Es zählt die Elektronegativität. Fluor ist klein und zieht am stärksten.
+C Eine Bindung mit ungleich verteilten Elektronen heisst ___. :: polar :: Wie ein Magnet mit zwei Polen.
+Z Woran erkennst du eine polare Bindung?
++ An verschiedenen Elektronegativitäten
+- An verschieden vielen Neutronen
+- An der Zahl der freien Paare
+! Je grösser die Differenz, desto polarer.
+X Ordne nach steigender Polarität: C–H, H–F, N–H.
++ C–H, N–H, H–F
+- H–F, N–H, C–H
+- N–H, C–H, H–F
+! Die Differenzen sind $0{,}35$; $0{,}84$; $1{,}78$.
+X Welche Angabe stimmt für die Bindung C–Cl?
++ Cl trägt $\delta^-$
+- C trägt $\delta^-$
+- keines trägt eine Teilladung
+! $3{,}16$ ist grösser als $2{,}55$.
+X Ein Atom X hat EN $2{,}0$. Mit welchem Partner trägt es $\delta^-$?
++ EN $1{,}2$
+- EN $2{,}0$
+- EN $3{,}0$
+! Nur gegen den kleineren Wert zieht X stärker.
+X Warum ist die Bindung in $\mathrm{N_2}$ unpolar?
++ Beide Atome ziehen gleich stark
+- Stickstoff hat keine Valenzelektronen
+- Es ist eine Dreifachbindung
+! Auch Dreifachbindungen können polar sein, zum Beispiel C≡N.
+FIG 1.0 intro
+FIG 1.1 1 :: Je weiter rechts, desto ungleicher ziehen die Atome. C–H liegt mit 0,35 noch ganz links; die Grenzen sind Richtwerte. :: C–H: 2,5 − 2,1 = 0,4 => C–H: 2,55 − 2,20 = 0,35; C–H bei 0,4 => C–H bei 0,35
+TPL 1:t1 1:h3
+
+== Wann ist ein Molekül ein Dipol?
+FROM 2 3
+HOOK $\mathrm{CO_2}$ hat zwei polare Bindungen und ist trotzdem unpolar.
+GOAL Du entscheidest mit Bindungen und Form, ob ein Molekül polar ist.
+T Ein **Dipol** ist ein Molekül mit einer positiven und einer negativen Seite. Man sagt auch: Es ist ein **polares Molekül**.
+T Dafür braucht es zwei Dinge. Erstens: polare Bindungen. Zweitens: eine Form, bei der sich die Wirkungen **nicht aufheben**.
+T Denk dir an jeder polaren Bindung einen Pfeil zum $\delta^-$-Ende. In $\mathrm{CO_2}$ zeigen zwei gleich lange Pfeile genau auseinander. Sie heben sich auf, das Molekül ist unpolar. In $\mathrm{H_2O}$ zeigen beide schräg zum O. Es bleibt etwas übrig, Wasser ist ein Dipol.
+T Gleichbedeutend: Fällt die Mitte aller positiven Teilladungen mit der Mitte der negativen zusammen, ist es kein Dipol.
+K Polare Bindungen und unsymmetrische Form ergeben einen Dipol.
+K Symmetrische Form mit gleichen Partnern: Die Bindungen heben sich auf.
+K Ohne polare Bindungen gibt es normalerweise keinen Dipol.
+E Dipole :: $\mathrm{HCl}$, $\mathrm{H_2O}$, $\mathrm{NH_3}$, $\mathrm{CHCl_3}$
+E Keine Dipole :: $\mathrm{CO_2}$, $\mathrm{CH_4}$, $\mathrm{CCl_4}$, $\mathrm{O_2}$
+D Dipol :: Molekül mit einem positiven und einem negativen Ende
+D polares Molekül :: anderes Wort für ein Molekül, das ein Dipol ist
+D Ladungsschwerpunkt :: gedachte Mitte aller positiven oder aller negativen Teilladungen
+B Ist $\mathrm{CCl_4}$ ein Dipol? :: Kohlenstoff trägt vier Chloratome. Prüfe das Molekül. :: Nein, $\mathrm{CCl_4}$ ist unpolar.
+B> Polarität der Bindungen bestimmen. :: \Delta EN = 3{,}16 - 2{,}55 = 0{,}61 \Rightarrow \text{polar}
+B> Form bestimmen: vier Wolken, kein freies Paar. :: \text{Tetraeder}
+B> Vier gleiche Pfeile zeigen in die Ecken eines Tetraeders. :: \text{Summe} = 0
+S Gleiche Pfeile, andere Form
+N Der Knick macht den Unterschied: $\mathrm{H_2O}$ ist gewinkelt, $\mathrm{CO_2}$ **linear**. Darum ist nur Wasser ein Dipol.
+Q Warum ist $\mathrm{CO_2}$ kein Dipol?
++ Die polaren Bindungen heben sich auf
+- Die Bindungen sind völlig unpolar
+- Das Molekül enthält keine Elektronen
+! C=O ist polar, aber die zwei Bindungen zeigen genau in Gegenrichtung.
+P Wo ist im Wassermolekül die negative Seite?
++ Beim O-Atom
+- Bei den H-Atomen
+- In der Mitte zwischen den H
+! Sauerstoff zieht die Elektronen zu sich.
+P Ist $\mathrm{NH_3}$ (Pyramide) ein Dipol?
++ Ja, mit N als negativer Seite
+- Ja, mit H als negativer Seite
+- Nein, denn die Pfeile heben sich auf
+! Alle drei N–H-Pfeile zeigen schräg zum N.
+S Prüfen in drei Schritten
+N Frag der Reihe nach: Gibt es polare Bindungen? Welche Form hat das Molekül? Heben sich die Pfeile auf?
+N Tauschst du in $\mathrm{CCl_4}$ ein Cl gegen ein H, ist die Symmetrie weg. $\mathrm{CHCl_3}$ ist darum ein **Dipol**.
+Q Welches Molekül ist ein Dipol?
++ $\mathrm{CH_3Cl}$
+- $\mathrm{CCl_4}$
+- $\mathrm{Cl_2}$
+! Nur hier ist ein Partner anders, und C–Cl ist polar.
+P $\mathrm{BF_3}$ ist trigonal planar mit drei gleichen polaren Bindungen. Was folgt?
++ Es ist kein Dipol
+- Es ist ein Dipol mit F als Pluspol
+- Es ist ein Dipol mit B als Minuspol
+! Drei gleiche Pfeile im Winkel von $120°$ heben sich auf.
+W Ein unpolares Molekül kann polare Bindungen haben. :: $\mathrm{CO_2}$ ist ein Beispiel.
+W Jedes zweiatomige Molekül mit polarer Bindung ist ein Dipol. :: Es gibt keinen zweiten Pfeil, der die Wirkung aufheben könnte.
+F Wasser ist unpolar, weil seine Gesamtladung null ist. :: Es ist ungeladen, aber die Teilladungen liegen an verschiedenen Orten.
+F Die Form spielt für die Polarität keine Rolle. :: Wäre Wasser linear, wäre es kein Dipol.
+C Ein Molekül mit einer positiven und einer negativen Seite heisst ___. :: Dipol :: Di bedeutet zwei.
+O Ordne die Prüfung, ob ein Molekül ein Dipol ist :: Lewis-Formel zeichnen :: polare Bindungen mit $\Delta EN$ suchen :: Form des Moleküls bestimmen :: prüfen, ob sich die Wirkungen aufheben
+Z Welches Molekül ist unpolar?
++ $\mathrm{CO_2}$
+- $\mathrm{H_2O}$
+- $\mathrm{HCl}$
+! Linear mit zwei gleichen Bindungen.
+X Was braucht ein Dipol?
++ Polare Bindungen und passende Form
+- Nur möglichst viele polare Bindungen
+- Mindestens drei verschiedene Atome
+! Schon $\mathrm{HCl}$ mit zwei Atomen ist ein Dipol.
+X Warum ist $\mathrm{H_2S}$ ein schwächerer Dipol als $\mathrm{H_2O}$ (EN S $2{,}58$)?
++ S–H ist weniger polar als O–H
+- $\mathrm{H_2S}$ ist linear gebaut
+- $\mathrm{H_2S}$ hat keine freien Paare
+! $\Delta EN$ ist $0{,}38$ statt $1{,}24$. Gewinkelt sind beide.
+X Welche Reihe enthält nur Dipole?
++ $\mathrm{HF}$, $\mathrm{H_2O}$, $\mathrm{NH_3}$
+- $\mathrm{HF}$, $\mathrm{CO_2}$, $\mathrm{NH_3}$
+- $\mathrm{O_2}$, $\mathrm{H_2O}$, $\mathrm{CCl_4}$
+! $\mathrm{CO_2}$, $\mathrm{O_2}$ und $\mathrm{CCl_4}$ sind unpolar.
+X Ein Strahl Wasser wird von einem geladenen Stab abgelenkt. Warum?
++ Wassermoleküle sind Dipole
+- Wassermoleküle sind Ionen
+- Wassermoleküle sind leicht
+! Die Dipole drehen sich mit der passenden Seite zum Stab und werden angezogen.
+FIG 1.2 0 :: Die Pfeile zeigen, wohin die Elektronen gezogen werden. Beide sind gleich lang und zeigen genau auseinander.
+FIG 1.3 1 :: :: 104,45° => 104,5°

@@ -1,0 +1,100 @@
+# Wie sich ein Salz löst | 🌊
+SUM Auf der Teilchenebene erklären, was beim Lösen eines Salzes geschieht und warum es warm oder kalt wird.
+SRC Serlo – Lösungsvorgang von Salzen in Wasser | https://de.serlo.org/chemie/77187/loesungsvorgang-von-salzen-in-wasser
+SRC Serlo – Dissoziationsgleichung | https://de.serlo.org/chemie/32305/dissoziationsgleichung
+SRC Wikibooks – Anorganische Chemie für Schüler, Ionen, Salze, Fällungsreaktionen und Ionenbindung | https://de.wikibooks.org/wiki/Anorganische_Chemie_für_Schüler/_Ionen,_Salze,_Fällungsreaktionen_und_Ionenbindung
+LIC CC BY-SA 4.0
+
+== Vom Kristall zu einzelnen Ionen
+FROM 1 2 3
+HOOK $801$ °C braucht es, um Kochsalz zu schmelzen. Kaltes Wasser zerlegt den Kristall im Nu.
+GOAL Du erklärst das Lösen eines Salzes mit Wassermolekülen, Hydrathülle und Energie.
+T Wassermoleküle sind **Dipole**: Das O-Atom ist leicht negativ, die H-Atome sind leicht positiv. Darum werden sie von Ionen angezogen.
+T Kommt ein Salzkristall ins Wasser, lagern sich Wassermoleküle an seine Oberfläche. Sie ziehen vor allem an den Ionen der **Ecken und Kanten**, denn diese haben weniger Nachbarn. Ein Ion nach dem anderen löst sich heraus.
+T Jedes gelöste Ion wird sofort von Wassermolekülen umgeben. Diese Hülle heisst **Hydrathülle**, der Vorgang **Hydratation**. Um ein Kation zeigen die O-Atome nach innen, um ein Anion die H-Atome.
+T Energie: Das Gitter aufzubrechen kostet Energie (**Gitterenergie**). Die Hydratation setzt Energie frei (**Hydratationsenergie**). Wird mehr frei als nötig, wird die Lösung warm. Braucht es mehr, wird sie kalt.
+T Als Gleichung: $\mathrm{NaCl(s) \rightarrow Na^+(aq) + Cl^-(aq)}$. Dabei heisst (s) fest und (aq) in Wasser gelöst. Es entstehen keine neuen Ionen, sie waren schon im Kristall.
+K Wasserdipole lösen die Ionen aus dem Gitter und umhüllen sie.
+K Kation: O zeigt zum Ion. Anion: H zeigt zum Ion.
+K Warm oder kalt entscheidet der Vergleich von Gitterenergie und Hydratationsenergie.
+E Wird warm :: Calciumchlorid $\mathrm{CaCl_2}$ in Wasser, genutzt in Wärmepackungen
+E Wird kalt :: Ammoniumnitrat $\mathrm{NH_4NO_3}$ in Wasser, genutzt in Kältepackungen
+D Hydrathülle :: Hülle aus Wassermolekülen um ein gelöstes Ion
+D Hydratation :: Umhüllen eines Teilchens mit Wassermolekülen
+D Gitterenergie :: Energie, die nötig ist, um das Ionengitter in einzelne Ionen zu trennen
+D Hydratationsenergie :: Energie, die beim Umhüllen der Ionen frei wird
+D gesättigte Lösung :: Lösung, in der sich nichts mehr löst; überschüssiges Salz bleibt liegen
+S Wasser richtet sich aus
+N **$\mathrm{Na^+}$** ist positiv. Es zieht die negative Seite des Wassers an, also das O-Atom. Bei **$\mathrm{Cl^-}$** ist es umgekehrt: Die H-Atome zeigen zum Ion.
+Q Welche Seite der Wassermoleküle zeigt zu $\mathrm{Mg^{2+}}$?
++ Das O-Atom
+- Die H-Atome
+- Abwechselnd O und H
+! Das Kation ist positiv und zieht das leicht negative O an.
+P Um welches gelöste Ion zeigen die H-Atome der Wassermoleküle nach innen?
++ $\mathrm{Br^-}$
+- $\mathrm{K^+}$
+- $\mathrm{Ca^{2+}}$
+! Die leicht positiven H-Atome werden vom Anion angezogen.
+P Warum löst sich Kochsalz nicht in Benzin?
++ Benzinmoleküle sind keine Dipole
+- Benzinmoleküle sind zu leicht
+- Benzin enthält schon viele Ionen
+! Unpolare Moleküle ziehen die Ionen zu schwach an.
+S Warm oder kalt?
+N Denk an eine Bilanz. Ist die Gitterenergie **kleiner** als die Hydratationsenergie, bleibt Energie übrig: Das Wasser wird warm (**exotherm**).
+N Ist sie etwas **grösser**, holt sich der Vorgang die fehlende Energie aus dem Wasser. Es kühlt ab (**endotherm**). Ist sie viel grösser, löst sich das Salz kaum.
+Q Ein Salz löst sich, und das Wasser kühlt ab. Was gilt?
++ Die Gitterenergie ist grösser
+- Die Hydratationsenergie ist grösser
+- Beide sind genau gleich gross
+! Die Differenz wird dem Wasser als Wärme entzogen.
+P# Ein Salz hat die Gitterenergie $700$ kJ/mol, die Hydratationsenergie beträgt $720$ kJ/mol. Wie viele kJ pro mol werden frei? :: 20 ! $720-700=20$. Die Lösung wird warm.
+P Kalk löst sich fast nicht in Wasser. Was ist eine gute Erklärung?
++ Seine Ionen halten sehr stark zusammen
+- Seine Ionen haben gar keine Ladung
+- Seine Ionen sind Dipole wie Wasser
+! $\mathrm{Ca^{2+}}$ und $\mathrm{CO_3^{2-}}$ sind zweifach geladen und ziehen sich stark an. Genau genommen spielt auch mit, wie stark sie die Wassermoleküle ordnen.
+S Gleichung schreiben
+N Links steht das feste Salz, rechts stehen die einzelnen Ionen. Achte auf die Anzahl: $\mathrm{CaCl_2(s) \rightarrow Ca^{2+}(aq) + 2\,Cl^-(aq)}$.
+N Mehratomige Ionen wie Sulfat bleiben **ganz**.
+Q Was entsteht, wenn sich $\mathrm{Na_2SO_4}$ löst?
++ $\mathrm{2\,Na^+ + SO_4^{2-}}$
+- $\mathrm{2\,Na^+ + S^{2-} + 4\,O}$
+- $\mathrm{Na_2^{2+} + SO_4^{2-}}$
+! Die Natrium-Ionen sind einzeln, das Sulfat-Ion bleibt zusammen.
+P# Wie viele Ionen entstehen aus einer Formeleinheit $\mathrm{AlCl_3}$? :: 4 ! Ein $\mathrm{Al^{3+}}$ und drei $\mathrm{Cl^-}$.
+W Die Ionen sind schon im Kristall vorhanden. :: Das Wasser trennt sie nur voneinander.
+W Beim Lösen kann die Temperatur sinken. :: Das geschieht, wenn die Gitterenergie grösser ist als die Hydratationsenergie.
+F Beim Lösen von Kochsalz entstehen $\mathrm{NaCl}$-Moleküle im Wasser. :: Es gibt einzelne $\mathrm{Na^+}$ und $\mathrm{Cl^-}$ mit Hydrathülle.
+F Alle Salze lösen sich gut in Wasser. :: Kalk oder Silberchlorid lösen sich kaum.
+C Die Hülle aus Wassermolekülen um ein Ion heisst ___. :: Hydrathülle :: Hydro kommt vom griechischen Wort für Wasser.
+O Ordne den Lösungsvorgang :: Wassermoleküle lagern sich an den Kristall :: Ionen an Ecken und Kanten lösen sich :: Wassermoleküle umhüllen die Ionen :: die Ionen verteilen sich im Wasser
+Z Warum kann Wasser Ionen aus dem Gitter lösen?
++ Wassermoleküle sind Dipole
+- Wassermoleküle sind sehr heiss
+- Wassermoleküle sind selbst Ionen
+! Mit ihren geladenen Enden ziehen sie an beiden Ionensorten.
+X Wo löst sich ein Kristall zuerst auf?
++ An Ecken und Kanten
+- In der Mitte des Kristalls
+- Überall genau gleichzeitig
+! Dort haben die Ionen am wenigsten Nachbarn, die sie festhalten.
+X Was setzt beim Lösen Energie frei?
++ Das Umhüllen der Ionen mit Wasser
+- Das Trennen der Ionen im Gitter
+- Das Zerfallen der Wassermoleküle
+! Zum Trennen braucht es Energie. Wassermoleküle zerfallen nicht.
+X Warum leitet eine Salzlösung den Strom?
++ Die Ionen sind frei beweglich
+- Die Wassermoleküle geben Elektronen ab
+- Der Kristall schwimmt im Wasser
+! Im festen Kristall sitzen die Ionen fest.
+X Welche Gleichung stimmt?
++ $\mathrm{MgBr_2 \rightarrow Mg^{2+} + 2\,Br^-}$
+- $\mathrm{MgBr_2 \rightarrow Mg^{2+} + Br_2}$
+- $\mathrm{MgBr_2 \rightarrow Mg^+ + 2\,Br^-}$
+! Es entstehen die Ionen, aus denen das Salz besteht, und die Ladungen gleichen sich aus.
+FIG 1.0 intro
+FIG 1.1 0 :: Um Na⁺ zeigen die O-Atome (δ−) nach innen. Wie drehen sich die Wassermoleküle um Cl⁻?
+FIG 1.3 1
