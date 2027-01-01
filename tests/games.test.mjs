@@ -44,3 +44,14 @@ test('least played exercises come first', () => {
   assert.ok(rest.length >= 2);
   assert.equal(handsOnFor(lb, { plays: { [first.id]: 1 } }).at(-1).id, first.id);
 });
+
+test('every exercise belongs to a block that exists', async () => {
+  const { default: maths } = await app('data/exercises/maths/index.js'), { packs } = await readJson('js/data/found-index.json');
+  const blocks = async (option, lz) => (await readJson(`js/data/found/${option}/${lz}.json`)).groups.flatMap((g) => g.blocks).length;
+  const gone = [];
+  for (const [id, courses] of Object.entries(maths)) for (const option of ['mathematik', 'physik']) for (const key of (courses[option] || '').split(' ').filter(Boolean)) {
+    const [nr, n] = key.split('-'), lz = `${option}-${nr}`;
+    if (!packs[option]?.[lz] || +n > await blocks(option, lz)) gone.push(`${id} ${lz}-${n}`);
+  }
+  assert.deepEqual(gone, []);
+});

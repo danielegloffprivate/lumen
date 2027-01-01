@@ -644,7 +644,7 @@ put('m01-2 s48-1', () => {
     )
   );
 });
-put('m01-3 s48-1', () => {
+put('m01-4 s48-1', () => {
   const [x, y, z] = [R.int(-3, 4), R.int(-3, 4, 0), R.int(-3, 4, 0)],
     b1 = R.int(1, 2),
     c1 = R.int(-2, 3, 0),
@@ -686,7 +686,7 @@ put('m01-3 s48-1', () => {
     { env: { x, y, z } },
   );
 });
-put('m02-1', () =>
+put('m02-4', () =>
   T(
     'Leite die Lösungsformel her ($a \\neq 0$).',
     'ax^2+bx+c=0',
@@ -708,7 +708,7 @@ put('m02-1', () =>
     { root: 'x', env: { a: 2, b: -3, c: -7 } },
   ),
 );
-put('m02-1', () => {
+put('m02-4', () => {
   const p = R.int(-6, 6, 0),
     s = R.int(1, 7),
     c = p * p - s * s;
@@ -738,7 +738,7 @@ put('m02-1', () => {
     )
   );
 });
-put('m02-2', () => {
+put('m02-3', () => {
   const a = R.int(1, 3),
     x1 = R.int(-6, 7),
     n = R.int(-9, 9, 0),
@@ -841,7 +841,7 @@ put('m04-1', () => {
     )
   );
 });
-put('m04-2', () => {
+put('m04-3', () => {
   const a = R.int(2, 4),
     u = R.int(-6, 7, 0),
     v = R.int(-6, 7, 0, u, -u),
@@ -983,7 +983,7 @@ put('m06-1', () => {
     { fn: { P: poly(p) } },
   );
 });
-put('m06-1', () => {
+put('m06-2', () => {
   const [u, v, w] = R.shuffle([1, -1, 2, -2, 3, -3, 4, -4, 5]).slice(0, 3),
     S = v + w,
     Q = v * w,
@@ -1039,7 +1039,7 @@ put('m07-2', () => {
     )
   );
 });
-put('m17-2 p04-3 s40-3', () =>
+put('m17-3 s40-3', () =>
   T(
     'Führe den Logarithmus zur Basis $a$ auf $\\ln$ zurück.',
     r`y=\log_a(x)`,
@@ -1063,7 +1063,7 @@ put('m17-2 p04-3 s40-3', () =>
     { env: { y: r`\ln(x)/\ln(a)` } },
   ),
 );
-put('m17-2 p04-3 s40-3', () => {
+put('m17-3 s40-3', () => {
   const a = R.int(2, 6),
     c = R.int(2, 9),
     k = R.int(2, 5),
@@ -1088,7 +1088,7 @@ put('m17-2 p04-3 s40-3', () => {
 });
 
 /* ================= limits and derivatives ================= */
-put('m29-1 m26-1 m30-2', () => {
+put('m29-1', () => {
   const p = R.int(-4, 5, 0),
     s = R.int(-6, 6, 0, p, -p),
     B = -(p + s),
@@ -1121,7 +1121,7 @@ put('m29-1 m26-1 m30-2', () => {
     )
   );
 });
-put('m29-2 m30-1', () => {
+put('m29-2', () => {
   const a = R.int(1, 9),
     c = R.int(2, 7),
     B = R.int(-9, 9, 0),
@@ -1153,7 +1153,7 @@ put('m29-2 m30-1', () => {
     )
   );
 });
-put('m30-1 m30-2', () => {
+put('m30-2', () => {
   const p = R.int(-4, 4),
     s = R.int(-5, 5, p),
     t = R.int(-5, 5, p, s),
@@ -1187,7 +1187,7 @@ put('m30-1 m30-2', () => {
     { fn: { f: r`\frac{${num2}}{${den}}` } },
   );
 });
-put('m36-1 m32-1 s28-2 m34-3', () => {
+put('m36-1 s28-2', () => {
   const a = R.int(1, 6);
   const k = a === 1 ? '' : a;
   return T(
@@ -1210,7 +1210,7 @@ put('m36-1 m32-1 s28-2 m34-3', () => {
     { fn: { f: `${a}x^2` } },
   );
 });
-put('m36-1 m32-1 m32-2', () => {
+put('m36-1', () => {
   const x0 = R.int(1, 5),
     c = R.int(-4, 5, 0),
     F = x0 * x0 + c * x0,
@@ -1239,7 +1239,7 @@ put('m36-1 m32-1 m32-2', () => {
     )
   );
 });
-put('m36-1 m32-1 m34-3', () =>
+put('m36-1', () =>
   T(
     'Leite $f(x)=x^3$ mit der h-Methode ab.',
     r`\frac{f(x+h)-f(x)}{h}`,
@@ -1261,7 +1261,7 @@ put('m36-1 m32-1 m34-3', () =>
     { fn: { f: 'x^3' } },
   ),
 );
-put('m36-1 m32-1 m34-3', () => {
+put('m36-1', () => {
   const k = R.int(1, 6);
   return T(
     `Leite $f(x)=\\frac{${k}}{x}$ mit der h-Methode ab.`,
@@ -1286,7 +1286,7 @@ put('m36-1 m32-1 m34-3', () => {
     { fn: { f: r`\frac{${k}}{x}` } },
   );
 });
-put('m36-1 m34-3', () =>
+put('m36-1', () =>
   T(
     'Leite $f(x)=\\sqrt{x}$ mit der h-Methode ab ($x>0$).',
     r`\frac{f(x+h)-f(x)}{h}`,
@@ -1312,7 +1312,7 @@ put('m36-1 m34-3', () =>
     { fn: { f: r`\sqrt{x}` }, env: { N: r`\sqrt{x+h}+\sqrt{x}` } },
   ),
 );
-put('p05-4', () => {
+put('p05-2', () => {
   const a = R.int(1, 5),
     t0 = R.int(1, 6),
     k = a === 1 ? '' : a;
@@ -1343,7 +1343,7 @@ put('p05-4', () => {
     { fn: { s: ['t', `${a}t^2`] }, env: { [r`\Delta s`]: r`s(${t0}+\Delta t)-s(${t0})`.replace('${t0}', t0) } },
   );
 });
-put('m34-2', () => {
+put('m34-3', () => {
   const a = R.int(2, 5),
     c = R.int(-7, 7, 0);
   return T(
@@ -1369,7 +1369,7 @@ put('m34-2', () => {
     { fn: { f: `x^2(${poly([a, c])})`, u: 'x^2', v: poly([a, c]) } },
   );
 });
-put('m34-2', () => {
+put('m34-4', () => {
   const a = R.int(2, 7),
     c = R.int(1, 6);
   return T(
@@ -1476,7 +1476,7 @@ put('m44-1', () => {
     )
   );
 });
-put('m40-1', () => {
+put('m40-3', () => {
   const x = 2 * R.int(2, 12),
     river = Math.random() < 0.5,
     U = 4 * x; // square, or half of it along a river
@@ -1513,7 +1513,7 @@ put('m40-1', () => {
     { fn: { A: ['b', `b(${g})`] }, env: { b: x, l } },
   );
 });
-put('m40-1', () => {
+put('m40-3', () => {
   const k = R.int(1, 5),
     c = 3 * k * k;
   return T(
@@ -1578,7 +1578,7 @@ put('m41-2', () => {
     )
   );
 });
-put('m41-2', () => {
+put('m41-3', () => {
   const w = R.int(-3, 3, 0),
     c = R.int(-5, 5, 0),
     d = R.int(-5, 5, 0),
@@ -1658,7 +1658,7 @@ put('m41-1', () => {
         { fn: { f: F } },
       );
 });
-put('m42-1', () => {
+put('m42-2', () => {
   const a = R.int(1, 4) * R.pick([1, -1]),
     x = R.int(-4, 5, 0),
     y = R.int(-9, 9, 0, x),
@@ -1705,7 +1705,7 @@ put('m42-1', () => {
 });
 
 /* ================= integrals ================= */
-put('m45-2 m46-1 m51-1 s28-1', () => {
+put('m45-2 s28-1', () => {
   const a = R.int(1, 4),
     c = R.int(-5, 5, 0),
     p = R.int(-2, 3, 0),
@@ -1795,7 +1795,7 @@ put('m46-2', () => {
     },
   );
 });
-put('m51-2 s10-3', () => {
+put('m51-1 s10-3', () => {
   const a = R.int(1, 3),
     c = R.int(-4, 5, 0),
     lo = R.int(-2, 1),
@@ -1832,7 +1832,7 @@ put('m51-2 s10-3', () => {
     )
   );
 });
-put('m49-1', () => {
+put('m49-2', () => {
   const n = R.pick([4, 5]),
     w = R.pick([1, 2, 0.5]),
     B = n * w,
@@ -1870,7 +1870,7 @@ put('m49-1', () => {
     { fn: { f }, env: { [`U_${n}`]: `${w}(${xs.map((x) => `f(${x})`).join('+')})`, [r`\Delta x`]: B / n } },
   );
 });
-put('m49-2 s10-3', () =>
+put('m49-3 s10-3', () =>
   T(
     'Berechne $\\int_0^1 x^2\\,dx$ als Grenzwert der Obersummen.',
     r`O_n=\frac{1}{n}\left(\frac{1^2}{n^2}+\frac{2^2}{n^2}+\dots+\frac{n^2}{n^2}\right)`,
@@ -1895,7 +1895,7 @@ put('m49-2 s10-3', () =>
     { startC: ['n=5'], env: { n: 5, O_n: r`\frac{1}{5}(0.04+0.16+0.36+0.64+1)` } },
   ),
 );
-put('m49-2 s10-3', () =>
+put('m49-3 s10-3', () =>
   T(
     'Berechne $\\int_0^1 x\\,dx$ als Grenzwert der Obersummen.',
     r`O_n=\frac{1}{n}\left(\frac{1}{n}+\frac{2}{n}+\dots+\frac{n}{n}\right)`,
@@ -1919,7 +1919,7 @@ put('m49-2 s10-3', () =>
     { startC: ['n=5'], env: { n: 5, O_n: r`\frac{1}{5}(0.2+0.4+0.6+0.8+1)` } },
   ),
 );
-put('m53-1', () => {
+put('m53-2', () => {
   const p = R.int(-3, 2),
     w = R.pick([2, 3, 3, 4, 6]),
     q = p + w,
@@ -2043,7 +2043,7 @@ put('m55-1', () => {
     { env: { a, c, b: r`\sqrt{${c}^2-${a}^2}` } },
   );
 });
-put('m55-2 m56-1 m57-1 m17-1', () =>
+put('m57-1', () =>
   T(
     'Beweise im rechtwinkligen Dreieck: $\\sin^2\\alpha+\\cos^2\\alpha=1$. Seite $a$ liegt $\\alpha$ gegenüber, $b$ liegt an, $c$ ist die Hypotenuse.',
     '',
@@ -2086,7 +2086,7 @@ put('m57-1', () =>
     'So findest du den Kosinus direkt aus dem Tangens.',
   ),
 );
-put('m57-1 m56-1', () => {
+put('m57-1', () => {
   const [u, v, c] = R.pick(TRIPLES.slice(0, 5)),
     [a, B] = R.pick([
       [u, v],
@@ -2120,7 +2120,7 @@ put('m57-1 m56-1', () => {
     { env: { [r`\alpha`]: s > 0 ? Math.asin(a / c) : Math.PI - Math.asin(a / c) } },
   );
 });
-put('m57-2 m56-1', () => {
+put('m57-3', () => {
   const w = R.pick([30, 45, 60]),
     q = R.int(1, 3),
     al = [180 - w, 180 + w, 360 - w][q - 1],
@@ -2158,7 +2158,7 @@ put('m57-2 m56-1', () => {
     'Am Einheitskreis: Der Sinus ist die y-Koordinate, der Kosinus die x-Koordinate.',
   );
 });
-put('m59-1', () =>
+put('m59-3', () =>
   T(
     'Leite aus dem Additionstheorem zwei Formeln für den doppelten Winkel her.',
     r`\cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta`,
@@ -2185,7 +2185,7 @@ put('m59-1', () =>
     { startC: ['1=1'] },
   ),
 );
-put('m59-1', () =>
+put('m59-3', () =>
   T(
     'Leite das Additionstheorem für den Tangens her.',
     r`\tan(\alpha+\beta)=\frac{\sin(\alpha+\beta)}{\cos(\alpha+\beta)}`,
@@ -2268,7 +2268,7 @@ put('m59-1', () => {
     )
   );
 });
-put('m61-1', () => {
+put('m61-2', () => {
   const s = Math.random() < 0.5,
     [c, w] = R.pick(
       s
@@ -2419,7 +2419,7 @@ put('m63-1', () =>
     { env: { h: 4, [r`\alpha`]: 0.9, [r`\beta`]: 0.6, b: r`4/\sin 0.9`, a: r`4/\sin 0.6` }, fig: TRI(['b', 'a', 'c'], ['α', 'β']) },
   ),
 );
-put('m63-2', () =>
+put('m63-3', () =>
   T(
     'Beweise den Kosinussatz. Die Höhe $h$ teilt die Seite $b$. Das linke Stück heisst $x$.',
     '',
@@ -2454,7 +2454,7 @@ put('m63-2', () =>
     },
   ),
 );
-put('m63-2', () => {
+put('m63-3', () => {
   const [a, B, c, g] = R.pick([
       [3, 8, 7, 60],
       [5, 8, 7, 60],
@@ -2501,7 +2501,7 @@ put('m63-2', () => {
 });
 
 /* ================= vectors ================= */
-put('m65-2 m67-1', () => {
+put('m65-3', () => {
   const a = [1, R.int(-4, 5, 0)],
     q = [R.int(-4, 5, 0), R.int(-4, 5, 0)],
     u = R.int(-4, 5, 0),
@@ -2535,7 +2535,7 @@ put('m65-2 m67-1', () => {
     )
   );
 });
-put('m65-2 m67-1', () => {
+put('m65-4', () => {
   const a = [1, R.int(-5, 5, 0)],
     q = [R.int(-5, 5, 0), R.int(-5, 5, 0)],
     k = q[1] - a[1] * q[0],
@@ -2570,7 +2570,7 @@ put('m65-2 m67-1', () => {
     )
   );
 });
-put('m68-1', () =>
+put('m68-3', () =>
   T(
     'Zeige: Der Schwerpunkt $S$ hat den Ortsvektor $\\frac{1}{3}(\\vec a+\\vec b+\\vec c)$. $M$ ist die Mitte von $BC$, und $S$ teilt die Strecke $AM$ im Verhältnis $2:1$.',
     r`\vec s=\vec a+\frac{2}{3}\overrightarrow{AM}`,
@@ -2608,96 +2608,6 @@ const minus = (a, c) => a.map((x, i) => x - c[i]),
   dot = (a, c) => times(a, c),
   pt = (a) => `(${a.map((x) => (x < 0 ? `{${x}}` : x)).join('\\,|\\,')})`;
 const terms = (a, op = '+') => a.map((x, i) => (i ? op : '') + x).join('');
-put('m69-1 m70-1 m67-3', () => {
-  const N = [
-      [1, 2, 2],
-      [2, 1, 2],
-      [2, 3, 6],
-      [6, 2, 3],
-      [1, 4, 8],
-      [4, 4, 7],
-      [2, 2, 1],
-      [4, 0, 3],
-    ],
-    a = R.shuffle(R.pick(N)).map((x) => x * R.pick([1, -1])),
-    q = R.shuffle(R.pick(N)).map((x) => x * R.pick([1, -1])),
-    s = dot(a, q),
-    la = Math.hypot(...a),
-    lb = Math.hypot(...q),
-    w = rd((Math.acos(s / la / lb) * 180) / Math.PI, 1);
-  return (
-    s &&
-    Math.abs(s) < la * lb * 0.95 &&
-    T(
-      'Berechne den Winkel $\\varphi$ zwischen den beiden Vektoren.',
-      r`\vec a=${V(...a)},\quad\vec b=${V(...q)}`,
-      [
-        [
-          'Skalarprodukt: Komponenten multiplizieren und addieren',
-          r`\vec a\cdot\vec b=${terms(a.map((x, i) => `${b(x)}\\cdot ${b(q[i])}`))}=${s}`,
-        ],
-        ['Die beiden Längen berechnen', r`|\vec a|=${la},\quad|\vec b|=${lb}`, { need: [] }],
-        [
-          'Skalarprodukt durch das Produkt der Längen',
-          r`\cos\varphi=\frac{${s}}{${la}\cdot ${lb}}`,
-          { ask: ['Produkt der Längen durch das Skalarprodukt', 'Skalarprodukt mal das Produkt der Längen'] },
-        ],
-        ['Mit dem Arkuskosinus den Winkel bestimmen', r`\varphi\approx ${w}^\circ`],
-      ],
-      [
-        [r`\cos\varphi=\frac{${la}\cdot ${lb}}{${s}}`, 'Zähler und Nenner sind vertauscht. Der Kosinus liegt immer zwischen $-1$ und $1$.'],
-        [r`\cos\varphi=\frac{${s}}{${la}+${lb}}`, 'Die Längen werden multipliziert, nicht addiert.'],
-        [
-          r`\varphi\approx ${rd((Math.asin(s / la / lb) * 180) / Math.PI, 1)}^\circ`,
-          'Zum Skalarprodukt gehört der Kosinus, nicht der Sinus.',
-        ],
-      ],
-      s > 0 ? 'Positives Skalarprodukt: Der Winkel ist spitz.' : 'Negatives Skalarprodukt: Der Winkel ist stumpf.',
-      { env: { [r`\vec a`]: a, [r`\vec b`]: q, [r`\varphi`]: r`\arccos\left(\frac{\vec a\cdot\vec b}{|\vec a|\cdot|\vec b|}\right)` } },
-    )
-  );
-});
-put('m71-1', () => {
-  const a = some(3, -3, 4),
-    q = some(3, -3, 4),
-    n = cross(a, q),
-    L = Math.hypot(...n);
-  return (
-    L > 2 &&
-    L % 1 === 0 &&
-    n.every(Boolean) &&
-    T(
-      'Berechne die Fläche des Dreiecks, das die beiden Vektoren aufspannen.',
-      r`\vec a=${V(...a)},\quad\vec b=${V(...q)}`,
-      [
-        [
-          'Das Kreuzprodukt aufschreiben',
-          r`\vec a\times\vec b=${V(
-            ...[
-              [1, 2],
-              [2, 0],
-              [0, 1],
-            ].map(([i, j]) => `${a[i]}\\cdot ${b(q[j])}-${b(a[j])}\\cdot ${b(q[i])}`),
-          )}`,
-        ],
-        ['Die Komponenten ausrechnen', r`\vec a\times\vec b=${V(...n)}`],
-        [
-          'Seine Länge ist die Fläche des Parallelogramms',
-          r`A_P=\sqrt{${terms(n.map((x) => `${b(x)}^2`))}}=${L}`,
-          { ask: ['Seine Länge ist die Fläche des Dreiecks', 'Seine Länge ist der Umfang'] },
-        ],
-        ['Das Dreieck ist halb so gross', `A_D=${L / 2}`],
-      ],
-      [
-        [r`\vec a\times\vec b=${V(n[0], -n[1], n[2])}`, 'Die mittlere Komponente hat das falsche Vorzeichen.'],
-        [r`A_P=${terms(n.map((x) => b(x)))}=${n[0] + n[1] + n[2]}`, 'Die Länge ist die Wurzel aus der Summe der Quadrate.'],
-        [`A_D=${2 * L}`, 'Das Dreieck ist die Hälfte des Parallelogramms, nicht das Doppelte.'],
-      ],
-      `Kontrolle: $${V(...n)}$ steht senkrecht auf beiden Vektoren.`,
-      { env: { [r`\vec a`]: a, [r`\vec b`]: q, A_P: r`|\vec a\times\vec b|`, A_D: 'A_P/2' } },
-    )
-  );
-});
 put('m71-2', () => {
   const [A, B, C] = [some(2), some(2), some(2)],
     u = minus(B, A),
@@ -2746,7 +2656,7 @@ put('m71-2', () => {
     )
   );
 });
-put('m73-2', () => {
+put('m73-4', () => {
   const p = some(2, -5, 6, 0),
     d = some(2, -5, 5, 0),
     n = [d[1], -d[0]],
@@ -2784,7 +2694,7 @@ put('m73-2', () => {
     )
   );
 });
-put('m74-1', () => {
+put('m74-3', () => {
   const m1 = R.int(-5, 6, 0),
     m2 = R.int(-5, 6, 0, m1),
     x = R.int(-6, 6, 0),
@@ -2816,7 +2726,7 @@ put('m74-1', () => {
     )
   );
 });
-put('m74-2 m84-1', () => {
+put('m74-2', () => {
   const u = [1, R.int(-4, 5, 0)],
     v = some(2, -4, 5, 0),
     S = some(2, -6, 7),
@@ -3059,7 +2969,7 @@ put('m76-2', () => {
     )
   );
 });
-put('m77-1', () => {
+put('m77-2', () => {
   const [rr, pts] = R.pick([
       [
         5,
@@ -3131,7 +3041,7 @@ put('m77-1', () => {
     )
   );
 });
-put('m77-2', () => {
+put('m77-3', () => {
   const [y, a, r1, c, r2] = R.pick([
       [4, 3, 5, 3, 5],
       [12, 5, 13, 9, 15],
@@ -3211,7 +3121,7 @@ put('m82-2', () => {
     )
   );
 });
-put('m84-2', () => {
+put('m84-3', () => {
   const p = some(3, -3, 4),
     a = R.int(-3, 4, 0),
     c = R.int(-3, 4, 0),
@@ -3256,7 +3166,7 @@ put('m84-2', () => {
 });
 
 /* ================= probability and statistics ================= */
-put('m98-2 s43-2', () => {
+put('m98-4 s43-2', () => {
   const d = R.shuffle(
       R.pick([
         [3, -1, -1, -1],
@@ -3297,7 +3207,7 @@ put('m98-2 s43-2', () => {
     { startC: ['1=1'], env: { [r`\bar x`]: r`\frac{1}{${n}}\sum x_i`, s: r`\sqrt{\frac{1}{${n - 1}}\sum (x_i-${m})^2}` }, list: { x } },
   );
 });
-put('m98-2 s43-2', () =>
+put('m98-3 s43-2', () =>
   T(
     'Beweise den Verschiebungssatz für die Varianz.',
     r`\tilde s^2=\frac{1}{n}\sum(x_i-\bar x)^2`,
@@ -3320,7 +3230,7 @@ put('m98-2 s43-2', () =>
     { env: { n: 4, [r`\bar x`]: 4.5, [r`\tilde s`]: r`\sqrt{7.25}` }, list: { x: [1, 3, 6, 8] } },
   ),
 );
-put('m102-1', () => {
+put('m106-3', () => {
   const n = R.int(2, 8),
     [q, g] = R.pick([
       ['mindestens eine Sechs', 6],
@@ -3354,7 +3264,7 @@ put('m102-1', () => {
     { env: { 'P(A)': `1-(\\frac{5}{6})^${n}`, 'P(\\bar A)': `(\\frac{5}{6})^${n}`, p: '5/6' } },
   );
 });
-put('m102-1 m17-2', () => {
+put('m17-3', () => {
   const [z, g, what] = R.pick([
       [1, 6, 'Würfel, Sechs'],
       [1, 4, 'Glücksrad mit 4 gleichen Feldern'],
@@ -3398,7 +3308,7 @@ put('m102-1 m17-2', () => {
     )
   );
 });
-put('m102-2', () =>
+put('m102-3', () =>
   T(
     '$A$ und $B$ sind unabhängig. Zeige, dass dann auch $A$ und $\\bar B$ unabhängig sind.',
     r`P(A\cap B)=P(A)\cdot P(B)`,
@@ -3467,7 +3377,7 @@ put('m104-1', () => {
     )
   );
 });
-put('m104-2 m104-1', () => {
+put('m104-3', () => {
   const k = R.pick([1, 2, 5, 10]) / 100,
     s = R.pick([80, 90, 95]) / 100,
     f = R.pick([2, 5, 10]) / 100,
@@ -3500,7 +3410,7 @@ put('m104-2 m104-1', () => {
     { env: { 'P(K)': k, 'P(K\\cap T)': k * s, 'P(\\bar K\\cap T)': (1 - k) * f, 'P(T)': t, 'P_T(K)': `P(K\\cap T)/P(T)` } },
   );
 });
-put('m104-2 m106-1', () => {
+put('m104-3 m106-1', () => {
   const u1 = [R.int(1, 7), R.int(1, 7)],
     u2 = [R.int(1, 7), R.int(1, 7)],
     n1 = u1[0] + u1[1],
@@ -3546,7 +3456,7 @@ put('m104-2 m106-1', () => {
     )
   );
 });
-put('m106-1', () => {
+put('m106-2', () => {
   const B = R.int(2, 6),
     r0 = R.int(2, 6, B),
     n = B + r0,
@@ -3574,7 +3484,7 @@ put('m106-1', () => {
     { env: { P_1: z / N, P_2: z / N, 'P(E)': (2 * z) / N } },
   );
 });
-put('p07-2 s08-4', () =>
+put('p07-3 s08-4', () =>
   T(
     'Leite für konstante Beschleunigung eine Formel ohne die Zeit her.',
     [r`v=v_0+a\,t`, r`s=v_0t+\frac{1}{2}at^2`],
@@ -3595,7 +3505,7 @@ put('p07-2 s08-4', () =>
     { env: { v: 'v_0+at', s: r`v_0t+\frac{1}{2}at^2` } },
   ),
 );
-put('p08-1 p13-2 s08-2', () =>
+put('p13-2 s08-2', () =>
   T(
     'Leite eine Formel für die Radialkraft her, in der nur $m$, $r$ und $T$ vorkommen.',
     '',
@@ -3639,7 +3549,7 @@ put('p12-2', () =>
     { env: { [r`\alpha`]: 0.45, [r`\mu`]: r`\tan 0.45`, F_H: r`mg\sin\alpha`, F_R: r`mg\sin\alpha` } },
   ),
 );
-put('p15-1 p16-1', () =>
+put('p16-1', () =>
   T(
     'Leite die Formel für die Bewegungsenergie her. Ein Körper wird aus der Ruhe mit konstanter Kraft beschleunigt.',
     '',
@@ -3722,7 +3632,7 @@ put('p19-2', () =>
     { env: { m: r`\rho Ah`, F_G: 'mg', p: r`\rho gh` } },
   ),
 );
-put('p20-1', () => {
+put('p20-2', () => {
   const A1 = R.pick([2, 4, 5, 8, 10]),
     k = R.int(5, 40),
     F1 = R.pick([50, 80, 100, 120, 150, 200]),
@@ -3804,7 +3714,7 @@ put('p21-2', () => {
     { env: { [r`\rho_K`]: k, [r`\rho_F`]: f, [r`V_{\text{ein}}`]: `V\\cdot ${k}/${f}`, F_A: r`\rho_FV_{\text{ein}}g`, F_G: r`\rho_KVg` } },
   );
 });
-put('p22-1', () =>
+put('p22-2', () =>
   T(
     'Wie schnell fliegt ein Satellit auf einer Kreisbahn mit Radius $r$ um einen Planeten der Masse $M$?',
     '',
@@ -3827,7 +3737,7 @@ put('p22-1', () =>
     { env: { v: r`\sqrt{GM/r}` } },
   ),
 );
-put('p23-2 p23-1 p22-1', () =>
+put('p23-2', () =>
   T(
     'Leite das 3. Keplersche Gesetz für Kreisbahnen her.',
     '',
@@ -3851,7 +3761,7 @@ put('p23-2 p23-1 p22-1', () =>
     { env: { [r`\omega`]: r`\sqrt{GM/r^3}`, T: r`2\pi/\omega` } },
   ),
 );
-put('p32-1 p27-1', () => {
+put('p32-1', () => {
   const [m1, m2] = [R.pick([100, 200, 300, 400]), R.pick([100, 200, 300, 500])],
     t2 = R.int(8, 25),
     D = R.int(4, 14) * 5,
@@ -3928,8 +3838,8 @@ const ICE = (q, t, name) =>
     },
   );
 put('p32-2', () => ICE('q_S', r`\vartheta`, 'M'));
-put('p27-2', () => ICE('L_s', 'T', 'm'));
-put('p35-1 s19-1', () =>
+put('p32-2', () => ICE('L_s', 'T', 'm'));
+put('p36-1 s19-1', () =>
   T(
     'Ein Elektron startet in Ruhe und durchläuft die Spannung $U$. Leite seine Geschwindigkeit her.',
     '',
@@ -3950,7 +3860,7 @@ put('p35-1 s19-1', () =>
     { env: { e: 1.6, F: r`e\cdot E`, W: 'eEd', U: 'Ed', v: r`\sqrt{2eEd/m}` } },
   ),
 );
-put('p38-2', () =>
+put('p38-3', () =>
   T(
     'Leite den Ersatzwiderstand $R$ von zwei parallelen Widerständen her.',
     '',
@@ -3974,7 +3884,7 @@ put('p38-2', () =>
     { env: { R_1: 6, R_2: 9.5, R: r`\frac{R_1R_2}{R_1+R_2}`, I_1: 'U/R_1', I_2: 'U/R_2', I: 'U/R' } },
   ),
 );
-put('p38-2 p40-2', () => {
+put('p40-2', () => {
   const R1 = R.int(2, 12),
     R2 = R.int(2, 12, R1),
     I = R.int(1, 4),
@@ -4028,7 +3938,7 @@ put('p40-1', () =>
     { env: { U: 'RI', P: 'RI^2' } },
   ),
 );
-put('p42-1 s19-3', () =>
+put('s19-3', () =>
   T(
     'Leite die Kraft auf einen stromführenden Leiter aus der Lorentzkraft her. $Q$ ist die Ladung, die sich im Leiterstück der Länge $l$ mit $v$ bewegt.',
     '',
@@ -4117,7 +4027,7 @@ put('s06-1', () =>
     },
   ),
 );
-put('p49-1 p50-2 s32-1', () =>
+put('s32-1', () =>
   T(
     'Leite die Halbwertszeit $T_{1/2}$ aus dem Zerfallsgesetz her.',
     r`N(t)=N_0\cdot e^{-\lambda t}`,
@@ -4137,7 +4047,7 @@ put('p49-1 p50-2 s32-1', () =>
     { env: { [r`T_{1/2}`]: r`\ln 2/\lambda` }, fn: { N: ['t', r`N_0\cdot e^{-\lambda t}`] } },
   ),
 );
-put('p49-1 p50-2', () => {
+put('p49-1', () => {
   const [name, T0, u] = R.pick([
       ['C-14', 5730, 'Jahre'],
       ['Jod-131', 8, 'Tage'],
@@ -4171,7 +4081,7 @@ put('p49-1 p50-2', () => {
     { env: { [r`T_{1/2}`]: T0, t: `${T0}\\ln(${p / 100})/\\ln(0.5)` }, fn: { N: ['t', r`N_0\cdot(\frac{1}{2})^{t/T_{1/2}}`] } },
   );
 });
-put('p50-2 s40-1', () => {
+put('p50-3 s40-1', () => {
   const p = R.pick([2, 3, 4, 5, 6, 8, 10, 12]),
     q = 1 + p / 100,
     t = rd(Math.log(2) / Math.log(q), 1);
@@ -4193,7 +4103,7 @@ put('p50-2 s40-1', () => {
     { env: { T: `\\ln 2/\\ln(${q})` }, fn: { B: ['t', `A\\cdot ${q}^t`] } },
   );
 });
-put('p14-1 s07-2', () => {
+put('p16-1 s07-2', () => {
   const m1 = R.int(2, 9),
     m2 = R.int(1, 9),
     v1 = R.int(3, 12),
@@ -5342,7 +5252,7 @@ put('s44-1', () => {
     )
   );
 });
-put('s45-2 m44-1', () =>
+put('s45-2', () =>
   T(
     'Leite die Formel des Newton-Verfahrens her. $t$ ist die Tangente an $f$ bei $x_n$.',
     '',
