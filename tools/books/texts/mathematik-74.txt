@@ -1,0 +1,241 @@
+# Wie zwei Geraden zueinander liegen | ✂️
+SUM Bei zwei Geraden in der Ebene entscheiden, ob sie sich schneiden, parallel oder identisch sind, und den Schnittpunkt berechnen.
+SRC Serlo – Lagebeziehung zwischen zwei Geraden | https://de.serlo.org/mathe/1939/lagebeziehung-zwischen-zwei-geraden
+SRC Serlo – Berechnung des Schnittpunkts zweier Geraden | https://de.serlo.org/mathe/32200/berechnung-des-schnittpunkts-zweier-geraden
+SRC Serlo – Geradensteigung | https://de.serlo.org/mathe/1785/geradensteigung
+LIC CC BY-SA 4.0
+
+== Schneidend, parallel oder identisch
+FROM 1
+HOOK Zwei Geraden in der Ebene haben einen, keinen oder unendlich viele gemeinsame Punkte.
+GOAL Du bestimmst die gegenseitige Lage zweier Geraden in Parameterform.
+T In der Ebene gibt es drei Fälle. Zwei Geraden **schneiden** sich in genau einem Punkt, sie sind **echt parallel** und haben keinen gemeinsamen Punkt, oder sie sind **identisch** und haben alle Punkte gemeinsam.
+T Erste Frage: Sind die Richtungsvektoren kollinear? Wenn nein, schneiden sich die Geraden. Fertig.
+T Wenn ja, folgt die zweite Frage: Liegt ein Punkt der einen Geraden auf der anderen? Mache die Punktprobe. Ja bedeutet identisch, nein bedeutet echt parallel.
+K Richtungen nicht kollinear: genau ein Schnittpunkt.
+K Richtungen kollinear: Punktprobe entscheidet zwischen identisch und echt parallel.
+E Echt parallel :: $\vec x=\begin{pmatrix}0\\0\end{pmatrix}+s\begin{pmatrix}1\\2\end{pmatrix}$ und $\vec x=\begin{pmatrix}0\\3\end{pmatrix}+t\begin{pmatrix}2\\4\end{pmatrix}$: gleiche Richtung, aber $(0 \mid 3)$ liegt nicht auf der ersten Geraden.
+D identisch :: zwei Gleichungen beschreiben dieselbe Gerade
+D echt parallel :: gleiche Richtung, aber kein gemeinsamer Punkt
+D Schnittpunkt :: einziger gemeinsamer Punkt zweier Geraden
+D gegenseitige Lage :: wie zwei Figuren zueinander liegen
+M Gleiche Richtung :: \vec v=k\cdot\vec u :: Gilt das für eine Zahl $k$, sind die Geraden parallel oder identisch.
+B Parallel oder identisch? :: $g:\ \vec x=\begin{pmatrix}1\\2\end{pmatrix}+s\begin{pmatrix}2\\-1\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}7\\-1\end{pmatrix}+t\begin{pmatrix}-4\\2\end{pmatrix}$. Wie liegen sie zueinander? :: identisch
+B> Richtungen vergleichen. :: \begin{pmatrix}-4\\2\end{pmatrix}=-2\cdot\begin{pmatrix}2\\-1\end{pmatrix}
+B> Kollinear, also Punktprobe: $(7 \mid -1)$ in $g$ einsetzen, obere Zeile. :: 1+2s=7\ \Rightarrow\ s=3
+B> Untere Zeile prüfen. :: 2-3=-1
+B> Der Punkt liegt auf $g$. :: g=h
+S Zuerst die Richtung
+N $\begin{pmatrix}2\\1\end{pmatrix}$ und $\begin{pmatrix}1\\-1\end{pmatrix}$ sind nicht kollinear. Die zugehörigen Geraden **schneiden sich**, egal wo sie liegen.
+N $\begin{pmatrix}2\\1\end{pmatrix}$ und $\begin{pmatrix}-4\\-2\end{pmatrix}$ sind kollinear mit dem Faktor $-2$. Dass der Faktor negativ ist, spielt keine Rolle.
+N Ein schneller Test: Ist die Determinante $u_1v_2-u_2v_1$ null, sind die Richtungen kollinear.
+Q $g$ hat den Richtungsvektor $\begin{pmatrix}3\\-6\end{pmatrix}$, $h$ den Richtungsvektor $\begin{pmatrix}-1\\2\end{pmatrix}$. Was weisst du?
++ Sie sind parallel oder identisch
+- Sie schneiden sich in einem Punkt
+- Sie sind sicher echt parallel
+! $\begin{pmatrix}3\\-6\end{pmatrix}=-3\cdot\begin{pmatrix}-1\\2\end{pmatrix}$. Ob es einen gemeinsamen Punkt gibt, ist noch offen.
+P# Für welches $k$ haben Geraden mit den Richtungsvektoren $\begin{pmatrix}2\\5\end{pmatrix}$ und $\begin{pmatrix}6\\k\end{pmatrix}$ keinen eindeutigen Schnittpunkt? :: 15 ! Der Faktor ist $3$, also $k=15$.
+P Zwei Geraden der Ebene haben Richtungsvektoren, die nicht kollinear sind. Wie viele gemeinsame Punkte gibt es?
++ genau einen
+- keinen oder einen
+- unendlich viele
+! In der Ebene müssen sie sich irgendwo treffen.
+S Dann der Punkt
+N $g:\ \vec x=\begin{pmatrix}0\\1\end{pmatrix}+s\begin{pmatrix}3\\2\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}6\\4\end{pmatrix}+t\begin{pmatrix}3\\2\end{pmatrix}$ haben dieselbe Richtung. Liegt $(6 \mid 4)$ auf $g$? Oben gibt $s=2$, unten $1+2\cdot 2=5\neq 4$. Also **echt parallel**.
+N Wäre der Stützpunkt von $h$ der Punkt $(6 \mid 5)$, wären die Geraden **identisch**.
+Q $g:\ \vec x=\begin{pmatrix}2\\0\end{pmatrix}+s\begin{pmatrix}1\\4\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}3\\4\end{pmatrix}+t\begin{pmatrix}-1\\-4\end{pmatrix}$. Wie liegen sie?
++ identisch
+- echt parallel
+- sie schneiden sich
+! Die Richtungen sind kollinear, und $(3 \mid 4)$ liegt mit $s=1$ auf $g$.
+P $g:\ \vec x=\begin{pmatrix}1\\1\end{pmatrix}+s\begin{pmatrix}2\\2\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}0\\3\end{pmatrix}+t\begin{pmatrix}1\\1\end{pmatrix}$. Wie liegen sie?
++ echt parallel
+- identisch
+- sie schneiden sich
+! Gleiche Richtung, aber $(0 \mid 3)$ verlangt oben $s=-\frac12$ und unten $s=1$.
+P# $g:\ \vec x=\begin{pmatrix}1\\2\end{pmatrix}+s\begin{pmatrix}3\\1\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}7\\a\end{pmatrix}+t\begin{pmatrix}-3\\-1\end{pmatrix}$ sind identisch. Wie gross ist $a$? :: 4 ! Oben ist $s=2$, unten $2+2=4$.
+W Haben zwei Geraden zwei verschiedene Punkte gemeinsam, sind sie identisch. :: Durch zwei Punkte geht nur eine Gerade.
+W Identische Geraden können verschiedene Gleichungen haben. :: Stützpunkt und Länge des Richtungsvektors sind frei wählbar.
+F Verschiedene Stützvektoren bedeuten verschiedene Geraden. :: Beide Stützpunkte können auf derselben Geraden liegen.
+F Ohne gemeinsame Richtung können Geraden der Ebene aneinander vorbeilaufen. :: Das geht nur im Raum.
+C Zwei verschiedene Geraden mit gleicher Richtung heissen echt ___. :: parallel :: Sie treffen sich nie.
+O Bringe die Schritte zur Lage zweier Geraden in Ordnung :: Richtungsvektoren auf Kollinearität prüfen :: bei kollinearen Richtungen einen Stützpunkt auswählen :: mit ihm die Punktprobe in der anderen Gleichung machen :: identisch oder echt parallel folgern
+Z Wie viele gemeinsame Punkte haben identische Geraden?
++ unendlich viele
+- genau zwei
+- genau einen
+! Jeder Punkt der einen liegt auch auf der anderen.
+X $g:\ \vec x=\begin{pmatrix}1\\0\end{pmatrix}+s\begin{pmatrix}2\\3\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}5\\6\end{pmatrix}+t\begin{pmatrix}4\\6\end{pmatrix}$. Wie liegen sie?
++ identisch
+- echt parallel
+- sie schneiden sich
+! Gleiche Richtung, und $(5 \mid 6)$ liegt mit $s=2$ auf $g$.
+X $g:\ \vec x=\begin{pmatrix}4\\1\end{pmatrix}+s\begin{pmatrix}1\\-2\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}4\\1\end{pmatrix}+t\begin{pmatrix}2\\1\end{pmatrix}$. Wie liegen sie?
++ sie schneiden sich in $(4 \mid 1)$
+- sie sind identisch
+- sie sind echt parallel
+! Derselbe Stützpunkt, aber verschiedene Richtungen.
+X Welche Gerade ist echt parallel zu $\vec x=\begin{pmatrix}0\\0\end{pmatrix}+s\begin{pmatrix}1\\3\end{pmatrix}$?
++ $\vec x=\begin{pmatrix}1\\1\end{pmatrix}+t\begin{pmatrix}-2\\-6\end{pmatrix}$
+- $\vec x=\begin{pmatrix}2\\6\end{pmatrix}+t\begin{pmatrix}1\\3\end{pmatrix}$
+- $\vec x=\begin{pmatrix}1\\1\end{pmatrix}+t\begin{pmatrix}3\\1\end{pmatrix}$
+! Die Richtung passt, und $(1 \mid 1)$ liegt nicht auf der gegebenen Geraden. Mit dem Stützpunkt $(2 \mid 6)$ ist es dieselbe Gerade, also identisch.
+X Was prüfst du bei der Lage zweier Geraden in Parameterform zuerst?
++ ob die Richtungsvektoren kollinear sind
+- ob die Stützvektoren gleich sind
+- ob die Stützvektoren kollinear sind
+! Die Stützvektoren allein sagen nichts über die Lage.
+FIG 2.1 0
+TPL 2:t5 2:t6
+
+== Den Schnittpunkt berechnen
+FROM 1
+HOOK Im Schnittpunkt liefern beide Gleichungen denselben Ort.
+GOAL Du berechnest den Schnittpunkt zweier Geraden in Parameterform.
+T Der Schnittpunkt $S$ liegt auf beiden Geraden. Also setzt du die beiden Terme für $\vec x$ **gleich**: $\vec p+s\cdot\vec u=\vec q+t\cdot\vec v$.
+T Das sind zwei Gleichungen, eine pro Zeile, mit den Unbekannten $s$ und $t$. Nimm für die beiden Geraden **verschiedene Parameter**. Sie sind im Schnittpunkt meist nicht gleich gross.
+T Hast du $s$, setzt du es in die erste Gerade ein und erhältst $S$. Setzt du $t$ in die zweite ein, muss derselbe Punkt herauskommen. Das ist die Probe.
+K Gleichsetzen, Gleichungssystem lösen, einsetzen.
+K Zwei Geraden brauchen zwei verschiedene Parameter.
+E Probe :: $g$ liefert mit $s=2$ den Punkt $(5 \mid 4)$, $h$ mit $t=2$ ebenfalls. Also $S(5 \mid 4)$.
+D gleichsetzen :: zwei Terme für dieselbe Grösse mit einem Gleichheitszeichen verbinden
+D Gleichungssystem :: mehrere Gleichungen, die gleichzeitig gelten müssen
+D Probe :: Kontrolle, indem man die Lösung in die Ausgangsgleichungen einsetzt
+M Ansatz :: \vec p+s\cdot\vec u=\vec q+t\cdot\vec v :: Links ein Punkt von $g$, rechts ein Punkt von $h$.
+B Schnittpunkt zweier Geraden :: $g:\ \vec x=\begin{pmatrix}1\\2\end{pmatrix}+s\begin{pmatrix}2\\1\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}3\\6\end{pmatrix}+t\begin{pmatrix}1\\-1\end{pmatrix}$ :: $S(5 \mid 4)$
+B> Gleichsetzen, Zeile für Zeile. :: 1+2s=3+t,\quad 2+s=6-t
+B> Beide Gleichungen addieren, $t$ fällt weg. :: 3+3s=9\ \Rightarrow\ s=2
+B> In die zweite Gleichung einsetzen. :: 4=6-t\ \Rightarrow\ t=2
+B> $s$ in $g$ einsetzen. :: \begin{pmatrix}1+4\\2+2\end{pmatrix}=\begin{pmatrix}5\\4\end{pmatrix}
+B> Probe mit $t$ in $h$. :: \begin{pmatrix}3+2\\6-2\end{pmatrix}=\begin{pmatrix}5\\4\end{pmatrix}
+S Gleichsetzen und lösen
+N $g:\ \vec x=\begin{pmatrix}0\\1\end{pmatrix}+s\begin{pmatrix}1\\1\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}4\\1\end{pmatrix}+t\begin{pmatrix}-1\\1\end{pmatrix}$. Oben: $s=4-t$. Unten: $1+s=1+t$, also $s=t$.
+N Zusammen: $t=4-t$, also $t=2$ und $s=2$. Einsetzen in $g$ gibt **$S(2 \mid 3)$**.
+Q Was gehört zum Ansatz für $g:\ \vec x=\begin{pmatrix}2\\1\end{pmatrix}+s\begin{pmatrix}3\\-1\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}0\\5\end{pmatrix}+t\begin{pmatrix}1\\2\end{pmatrix}$?
++ $2+3s=t$ und $1-s=5+2t$
+- $2+3s=5+2t$ und $1-s=t$
+- $2+3s=s$ und $1-s=5+2s$
+! Obere Zeile mit oberer Zeile, untere mit unterer. Und zwei verschiedene Parameter.
+P# $g:\ \vec x=\begin{pmatrix}1\\0\end{pmatrix}+s\begin{pmatrix}1\\2\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}0\\5\end{pmatrix}+t\begin{pmatrix}1\\-1\end{pmatrix}$. Wie gross ist $s$ im Schnittpunkt? :: 4/3 ! $1+s=t$ und $2s=5-t$. Also $2s=5-1-s$ und $3s=4$.
+P# $g:\ \vec x=\begin{pmatrix}0\\0\end{pmatrix}+s\begin{pmatrix}2\\1\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}1\\5\end{pmatrix}+t\begin{pmatrix}1\\-1\end{pmatrix}$. Wie gross ist die $x$-Koordinate des Schnittpunkts? :: 4 ! $2s=1+t$ und $s=5-t$. Addieren: $3s=6$, also $s=2$ und $x=4$.
+S Was das Ergebnis bedeutet
+N Genau eine Lösung: Es gibt einen Schnittpunkt. Steht am Schluss eine **falsche Aussage** wie $0=3$, sind die Geraden echt parallel.
+N Steht eine immer wahre Aussage wie $0=0$, sind sie **identisch**.
+Q Du setzt zwei Geraden gleich, und beim Lösen bleibt $0=7$ stehen. Was bedeutet das?
++ Die Geraden sind echt parallel
+- Der Schnittpunkt liegt bei $x=7$
+- Die Geraden sind identisch
+! Keine Zahlen $s$ und $t$ erfüllen beide Gleichungen.
+P Du setzt $g$ (Parameter $s$) und $h$ (Parameter $t$) gleich und findest $s=3$, $t=-1$. Wie bekommst du den Schnittpunkt?
++ $s=3$ in $g$ einsetzen
+- $s=3$ in $h$ einsetzen
+- $S(3 \mid -1)$ aufschreiben
+! $s$ gehört zu $g$. Die Parameter sind nicht die Koordinaten.
+P# Wo schneidet $\vec x=\begin{pmatrix}6\\-2\end{pmatrix}+s\begin{pmatrix}-3\\1\end{pmatrix}$ die $x$-Achse? Gib den $x$-Wert an. :: 0 ! $-2+s=0$ gibt $s=2$, dann $x=6-6=0$.
+W Im Schnittpunkt dürfen $s$ und $t$ verschieden sein. :: Jede Gerade hat ihren eigenen Startpunkt und ihre eigene Schrittlänge.
+W Für die Koordinaten von $S$ reicht einer der beiden Parameter. :: Der andere dient der Probe.
+F Ergeben sich beim Gleichsetzen die Parameter $s=2$ und $t=5$, ist der Schnittpunkt $S(2 \mid 5)$. :: Du musst zuerst einsetzen.
+F Man darf für beide Geraden denselben Buchstaben als Parameter nehmen. :: Dann suchst du nur Orte, die beide beim gleichen Parameterwert erreichen.
+C Zur Berechnung des Schnittpunkts werden beide Terme für $\vec x$ ___. :: gleichgesetzt :: Dazwischen kommt ein Gleichheitszeichen.
+O Bringe die Berechnung des Schnittpunkts in Ordnung :: beide Terme für $\vec x$ gleichsetzen :: für jede Zeile eine Gleichung schreiben :: das System nach $s$ und $t$ lösen :: $s$ in die erste Gerade einsetzen :: mit $t$ die Probe machen
+Z $g:\ \vec x=\begin{pmatrix}0\\0\end{pmatrix}+s\begin{pmatrix}1\\1\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}0\\4\end{pmatrix}+t\begin{pmatrix}1\\0\end{pmatrix}$. Wo schneiden sie sich?
++ $(4 \mid 4)$
+- $(0 \mid 4)$
+- $(4 \mid 0)$
+! $h$ hat immer $y=4$. Auf $g$ ist dann auch $x=4$.
+X $g:\ \vec x=\begin{pmatrix}1\\1\end{pmatrix}+s\begin{pmatrix}1\\3\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}5\\1\end{pmatrix}+t\begin{pmatrix}-1\\1\end{pmatrix}$. Wo schneiden sie sich?
++ $(2 \mid 4)$
+- $(1 \mid 3)$
+- $(4 \mid 2)$
+! $1+s=5-t$ und $3s=t$. Also $4s=4$, $s=1$, $t=3$.
+X $g:\ \vec x=\begin{pmatrix}0\\2\end{pmatrix}+s\begin{pmatrix}2\\-1\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}1\\0\end{pmatrix}+t\begin{pmatrix}-4\\2\end{pmatrix}$. Was ergibt das Gleichungssystem?
++ keine Lösung
+- genau eine Lösung
+- unendlich viele Lösungen
+! Die Richtungen sind kollinear, und $(1 \mid 0)$ liegt nicht auf $g$: oben $s=\frac12$, unten $s=2$.
+X Zwei Schiffe fahren auf Bahnen, die sich in $S$ schneiden. Das erste ist zur Zeit $s=2$ dort, das zweite zur Zeit $t=3$. Stossen sie zusammen?
++ Nein, sie sind zu verschiedenen Zeiten dort
+- Ja, denn die Bahnen haben einen Schnittpunkt
+- Ja, aber erst nach fünf Stunden
+! Der gleiche Ort genügt nicht, es müsste auch die gleiche Zeit sein.
+X $g:\ \vec x=\begin{pmatrix}3\\-1\end{pmatrix}+s\begin{pmatrix}0\\1\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}0\\2\end{pmatrix}+t\begin{pmatrix}1\\1\end{pmatrix}$. Wo schneiden sie sich?
++ $(3 \mid 5)$
+- $(3 \mid 2)$
+- $(0 \mid 2)$
+! $g$ hat immer $x=3$, also $t=3$ und $y=2+3$.
+FIG 2.5 intro
+FIG 2.2 1 :: Beide Geraden treffen sich in $(5 \mid 4)$: $g$ nach $s=2$ Schritten $\vec u$, $h$ nach $t=2$ Schritten $\vec v$.
+TPL 2:t7 2:t8 2:h3
+
+== Lage und Schnittpunkt ohne Parameter
+FROM 2 3
+HOOK Mit Steigungen siehst du die Lage auf einen Blick.
+GOAL Du bestimmst Lage und Schnittpunkt von Geraden in Steigungsform und Koordinatenform.
+T Bei $y=m_1x+q_1$ und $y=m_2x+q_2$ vergleichst du die Steigungen. Verschieden: ein Schnittpunkt. Gleich und $q_1\neq q_2$: echt parallel. Gleich und $q_1=q_2$: identisch.
+T Für den Schnittpunkt setzt du die Terme für $y$ gleich, löst nach $x$ auf und setzt $x$ in eine der Gleichungen ein. In manchen Aufgaben heisst der $y$-Achsenabschnitt $t$ statt $q$, und statt $y$ steht $f(x)$.
+T Bei Koordinatenformen wie $ax+by=c$ löst du das **Gleichungssystem**. Zwei Geraden stehen senkrecht, wenn $m_1\cdot m_2=-1$ ist.
+K Gleiche Steigung: parallel oder identisch.
+K $x_S=\frac{q_2-q_1}{m_1-m_2}$
+K Senkrecht: $m_1\cdot m_2=-1$
+E Schnittpunkt :: $3x+2=2x+5$ gibt $x=3$, und $y=3\cdot 3+2=11$. Also $S(3 \mid 11)$.
+D Steigung :: die Zahl $m$ vor $x$ in $y=mx+q$
+D $y$-Achsenabschnitt :: die Zahl $q$ in $y=mx+q$
+D Additionsverfahren :: Gleichungen so multiplizieren und addieren, dass eine Unbekannte wegfällt
+M Stelle des Schnittpunkts :: x_S=\frac{q_2-q_1}{m_1-m_2} :: Für $y=m_1x+q_1$ und $y=m_2x+q_2$ mit $m_1\neq m_2$.
+M Senkrechte Geraden :: m_1\cdot m_2=-1 :: Gilt, wenn beide Geraden eine Steigung haben.
+B Zwei Koordinatenformen :: Schneide $2x+3y=12$ mit $4x-y=10$. :: $S(3 \mid 2)$
+B> Zweite Gleichung mit $3$ multiplizieren. :: 12x-3y=30
+B> Zur ersten addieren, $y$ fällt weg. :: 14x=42\ \Rightarrow\ x=3
+B> In die zweite Gleichung einsetzen. :: 12-y=10\ \Rightarrow\ y=2
+S Steigungen vergleichen
+N $y=2x+1$ und $y=2x-4$ haben dieselbe Steigung, aber verschiedene Achsenabschnitte. Sie sind **echt parallel**.
+N $y=-x+6$ und $y=2x$: $-x+6=2x$ gibt $x=2$ und $y=4$.
+Q# Bei welchem $x$ schneiden sich $y=5x-3$ und $y=2x+9$? :: 4 ! $3x=12$.
+P Wie liegen $y=\frac12x+3$ und $x-2y=4$?
++ echt parallel
+- identisch
+- sie schneiden sich
+! $x-2y=4$ wird zu $y=\frac12x-2$. Gleiche Steigung, anderer Achsenabschnitt.
+P# Welche Steigung hat eine Gerade, die senkrecht auf $y=\frac14x+1$ steht? :: -4 ! $\frac14\cdot(-4)=-1$.
+S Mit Gleichungssystem
+N $x+y=7$ und $x-y=1$: Addieren gibt $2x=8$, also $x=4$ und $y=3$.
+N Ist bei $ax+by=c$ die eine Gleichung ein **Vielfaches** der anderen, sind die Geraden identisch. Passt das Vielfache nur links, sind sie echt parallel.
+Q Wie liegen $2x-4y=6$ und $-x+2y=-3$?
++ identisch
+- echt parallel
+- sie schneiden sich
+! Die erste Gleichung ist das $(-2)$-Fache der zweiten, auch rechts: $-2\cdot(-3)=6$.
+P# $3x+y=9$ und $x-y=3$: Wie gross ist $x$ im Schnittpunkt? :: 3 ! Addieren: $4x=12$.
+P# $3x+y=9$ und $x-y=3$: Wie gross ist $y$ im Schnittpunkt? :: 0 ! Addieren: $4x=12$, $x=3$. Dann $3-y=3$.
+W $y=3x$ und $y=-\frac13x+5$ stehen senkrecht aufeinander. :: $3\cdot\left(-\frac13\right)=-1$.
+W Eine Gerade in Parameterform kannst du auch in eine Koordinatenform einsetzen. :: Zeile für Zeile für $x$ und $y$ einsetzen und nach dem Parameter auflösen.
+F Gleiche Achsenabschnitte bedeuten parallele Geraden. :: Dann schneiden sie sich auf der $y$-Achse oder sind identisch.
+F $x+2y=3$ und $2x+4y=7$ sind identisch. :: Links passt der Faktor $2$, rechts nicht: echt parallel.
+C Zwei Geraden mit verschiedenen Steigungen haben genau ___ Schnittpunkt. :: einen :: Sie treffen sich nicht öfter.
+Z Wo schneiden sich $y=x+1$ und $y=-x+5$?
++ $(2 \mid 3)$
+- $(3 \mid 2)$
+- $(2 \mid 5)$
+! $2x=4$, also $x=2$ und $y=3$.
+X Wo schneiden sich $y=-2x+7$ und $y=x-2$?
++ $(3 \mid 1)$
+- $(1 \mid 5)$
+- $(5 \mid 3)$
+! $3x=9$, also $x=3$ und $y=1$.
+X Für welches $a$ sind $y=ax+1$ und $6x-2y=5$ echt parallel?
++ $a=3$
+- $a=-3$
+- $a=6$
+! $y=3x-\frac52$.
+X Wo schneiden sich $x+3y=5$ und $2x-y=3$?
++ $(2 \mid 1)$
+- $(1 \mid 2)$
+- $(-1 \mid 2)$
+! Einsetzen: $2+3=5$ und $4-1=3$.
+X $\vec x=\begin{pmatrix}1\\1\end{pmatrix}+s\begin{pmatrix}2\\-1\end{pmatrix}$ und $x+y=5$. Für welches $s$ schneiden sie sich?
++ $s=3$
+- $s=1$
+- $s=5$
+! $1+2s+1-s=5$, also $s=3$ und $S(7 \mid -2)$.
+FIG 1.1 0 :: Die Geraden $f:\ y=3x+2$ und $g:\ y=2x+5$ haben verschiedene Steigungen. Bei $x=3$ sind beide gleich hoch: $S(3 \mid 11)$.
+TPL 1:t1 1:t2 1:h1 1:h2

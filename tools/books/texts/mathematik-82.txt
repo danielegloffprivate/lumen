@@ -1,0 +1,246 @@
+# Geraden und Ebenen im Raum aufstellen | 🧊
+SUM Parametergleichungen von Geraden und Ebenen im Raum aus Punkten, Geraden und Richtungen aufstellen und mit der Punktprobe prüfen.
+SRC Serlo – Geradengleichung in der analytischen Geometrie | https://de.serlo.org/mathe/1937/geradengleichung-in-der-analytischen-geometrie
+SRC Serlo – Ebene aus drei Punkten | https://de.serlo.org/mathe/2069/ebene-aus-drei-punkten
+SRC Serlo – Ebene aus zwei Geraden | https://de.serlo.org/mathe/2123/ebene-aus-zwei-geraden
+SRC Serlo – Ebene | https://de.serlo.org/mathe/1793/ebene
+LIC CC BY-SA 4.0
+
+== Die Gerade im Raum
+FROM 1
+HOOK Im Raum kommt nur eine Zeile dazu. Die Idee bleibt: Startpunkt und Richtung.
+GOAL Du stellst die Parametergleichung einer Geraden im Raum auf und machst die Punktprobe.
+T Punkte im Raum haben drei Koordinaten: $P(x_1 \mid x_2 \mid x_3)$. Statt $x_1$, $x_2$, $x_3$ schreibt man auch $x$, $y$, $z$. Vektoren haben drei Zeilen, gerechnet wird Zeile für Zeile wie in der Ebene. Um Platz zu sparen, schreibt man sie auch in einer Zeile: $(2;\,1;\,-4)$.
+T Eine Gerade im Raum beschreibst du mit einem **Stützvektor** $\vec a$ und einem **Richtungsvektor** $\vec u\neq\vec 0$: $\vec x=\vec a+\lambda\cdot\vec u$. Aus zwei Punkten $A$ und $B$ erhältst du $\vec u=\overrightarrow{AB}$.
+T Eine Form wie $y=mx+q$ oder $ax+by=c$ gibt es für eine Gerade im Raum **nicht**. Hier brauchst du die Parametergleichung.
+K $g:\ \vec x=\overrightarrow{OA}+\lambda\cdot\overrightarrow{AB}$
+K Punktprobe: dasselbe $\lambda$ in allen drei Zeilen.
+E Aufstellen :: $A(1 \mid 0 \mid 2)$, $B(3 \mid 1 \mid -2)$: $\vec x=\begin{pmatrix}1\\0\\2\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\1\\-4\end{pmatrix}$
+D Stützvektor :: Ortsvektor eines Punktes, der auf der Geraden oder Ebene liegt
+D Richtungsvektor :: Vektor, der die Richtung einer Geraden angibt
+D Parameter :: frei wählbare Zahl, die einen Punkt der Geraden auswählt
+M Gerade im Raum :: g:\ \vec x=\vec a+\lambda\cdot\vec u :: $\lambda$ ist eine beliebige reelle Zahl, $\vec u\neq\vec 0$.
+B Aufstellen und prüfen :: Gerade durch $A(2 \mid -1 \mid 3)$ und $B(4 \mid 0 \mid 1)$. Liegt $C(8 \mid 2 \mid -3)$ darauf? :: Ja, mit $\lambda=3$
+B> Richtungsvektor: Spitze minus Fuss. :: \overrightarrow{AB}=\begin{pmatrix}4-2\\0-(-1)\\1-3\end{pmatrix}=\begin{pmatrix}2\\1\\-2\end{pmatrix}
+B> Gleichung. :: \vec x=\begin{pmatrix}2\\-1\\3\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\1\\-2\end{pmatrix}
+B> $C$ einsetzen, erste Zeile. :: 2+2\lambda=8\ \Rightarrow\ \lambda=3
+B> Die anderen Zeilen prüfen. :: -1+3=2,\quad 3-2\cdot 3=-3
+S Aus zwei Punkten
+N $A(0 \mid 5 \mid 1)$ und $B(3 \mid 5 \mid -1)$: $\overrightarrow{AB}=\begin{pmatrix}3\\0\\-2\end{pmatrix}$. Die $0$ bedeutet: Die zweite Koordinate **bleibt immer $5$**.
+N Auch im Raum darfst du jeden Punkt der Geraden als Stützpunkt nehmen und jedes Vielfache der Richtung ausser dem Nullvektor.
+Q Welche Gleichung gehört zur Geraden durch $A(1 \mid 2 \mid 3)$ und $B(2 \mid 0 \mid 7)$?
++ $\vec x=\begin{pmatrix}1\\2\\3\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\-2\\4\end{pmatrix}$
+- $\vec x=\begin{pmatrix}1\\2\\3\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\0\\7\end{pmatrix}$
+- $\vec x=\begin{pmatrix}1\\-2\\4\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\2\\3\end{pmatrix}$
+! Die Richtung ist $\overrightarrow{AB}$, nicht der Ortsvektor von $B$.
+P# $\vec x=\begin{pmatrix}4\\1\\0\end{pmatrix}+\lambda\cdot\begin{pmatrix}-1\\3\\2\end{pmatrix}$. Welche dritte Koordinate hat der Punkt für $\lambda=-2$? :: -4 ! $0+2\cdot(-2)$.
+P Welche Gerade läuft parallel zur $x_3$-Achse?
++ $\vec x=\begin{pmatrix}2\\5\\0\end{pmatrix}+\lambda\cdot\begin{pmatrix}0\\0\\3\end{pmatrix}$
+- $\vec x=\begin{pmatrix}0\\0\\3\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\5\\0\end{pmatrix}$
+- $\vec x=\begin{pmatrix}2\\5\\0\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\1\\0\end{pmatrix}$
+! Nur die dritte Koordinate ändert sich.
+S Die Punktprobe mit drei Zeilen
+N Liegt $P(5 \mid 4 \mid 1)$ auf $\vec x=\begin{pmatrix}1\\2\\0\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\1\\1\end{pmatrix}$? Zeile 1: $\lambda=2$. Zeile 2: $\lambda=2$. Zeile 3: $\lambda=1$. **Nein**, $P$ liegt nicht auf der Geraden.
+N Zwei passende Zeilen reichen im Raum nicht.
+Q Welcher Punkt liegt auf $\vec x=\begin{pmatrix}0\\1\\2\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\1\\-1\end{pmatrix}$?
++ $(3 \mid 4 \mid -1)$
+- $(3 \mid 4 \mid 5)$
+- $(3 \mid 3 \mid -1)$
+! $\lambda=3$: $0+3$, $1+3$, $2-3$.
+P# $P(7 \mid 0 \mid p)$ liegt auf $\vec x=\begin{pmatrix}1\\2\\5\end{pmatrix}+\lambda\cdot\begin{pmatrix}3\\-1\\4\end{pmatrix}$. Wie gross ist $p$? :: 13 ! $\lambda=2$, also $5+8$.
+P# Bei welchem $\lambda$ hat $\vec x=\begin{pmatrix}6\\1\\8\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\0\\-2\end{pmatrix}$ die dritte Koordinate $0$? :: 4 ! $8-2\lambda=0$.
+W Durch zwei verschiedene Punkte im Raum geht genau eine Gerade. :: Startpunkt und Richtung sind damit festgelegt.
+W $\lambda=1$ liefert bei $\vec x=\overrightarrow{OA}+\lambda\overrightarrow{AB}$ den Punkt $B$. :: Von $A$ aus einmal der ganze Weg $\overrightarrow{AB}$.
+F Stimmt bei der Punktprobe im Raum das $\lambda$ in zwei Zeilen überein, liegt der Punkt auf der Geraden. :: Auch die dritte Zeile muss passen.
+F Im Raum hat eine Gerade die Gleichung $y=mx+q$. :: Dort braucht es eine Parametergleichung.
+C In $\vec x=\vec a+\lambda\cdot\vec u$ heisst $\vec a$ ___. :: Stützvektor :: Er beginnt im Ursprung.
+Z Welchen Richtungsvektor hat die Gerade durch $A(5 \mid 5 \mid 5)$ und $B(5 \mid 2 \mid 6)$?
++ $\begin{pmatrix}0\\-3\\1\end{pmatrix}$
+- $\begin{pmatrix}5\\2\\6\end{pmatrix}$
+- $\begin{pmatrix}10\\7\\11\end{pmatrix}$
+! $\overrightarrow{AB}$: Spitze minus Fuss.
+X Welche Gleichung beschreibt die Gerade durch $A(0 \mid 1 \mid -2)$ und $B(2 \mid 1 \mid 4)$?
++ $\vec x=\begin{pmatrix}2\\1\\4\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\0\\3\end{pmatrix}$
+- $\vec x=\begin{pmatrix}0\\1\\-2\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\2\\2\end{pmatrix}$
+- $\vec x=\begin{pmatrix}2\\0\\6\end{pmatrix}+\lambda\cdot\begin{pmatrix}0\\1\\-2\end{pmatrix}$
+! $\overrightarrow{AB}=\begin{pmatrix}2\\0\\6\end{pmatrix}=2\cdot\begin{pmatrix}1\\0\\3\end{pmatrix}$, Stützpunkt ist $B$.
+X Liegt $P(4 \mid 0 \mid 3)$ auf $\vec x=\begin{pmatrix}2\\2\\1\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\-1\\1\end{pmatrix}$?
++ Ja, mit $\lambda=2$
+- Ja, mit $\lambda=4$
+- Nein, die Zeilen widersprechen sich
+! $2+2$, $2-2$, $1+2$.
+X Ein Flugzeug startet in $(0 \mid 0 \mid 0)$ und fliegt pro Minute $\begin{pmatrix}4\\3\\1\end{pmatrix}$ (in km). In welcher Höhe ist es nach 6 Minuten?
++ 6 km
+- 24 km
+- 30 km
+! Die dritte Koordinate ist die Höhe: $6\cdot 1$.
+X Welche Gerade geht durch den Ursprung?
++ $\vec x=\begin{pmatrix}2\\4\\6\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\2\\3\end{pmatrix}$
+- $\vec x=\begin{pmatrix}1\\1\\1\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\2\\3\end{pmatrix}$
+- $\vec x=\begin{pmatrix}0\\0\\1\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\1\\0\end{pmatrix}$
+! Mit $\lambda=-2$ ergibt sich $(0 \mid 0 \mid 0)$.
+TPL 1:t1 1:t2 1:t3 1:t4 1:h1
+
+== Die Ebene aus drei Punkten
+FROM 2 4
+HOOK Ein dreibeiniger Hocker wackelt nie: Drei Punkte legen eine Ebene fest.
+GOAL Du stellst die Parametergleichung einer Ebene aus drei Punkten auf und bestimmst Punkte der Ebene.
+T Für eine **Ebene** brauchst du einen Punkt und **zwei** Richtungen: $E:\ \vec x=\vec a+\lambda\cdot\vec u+\mu\cdot\vec v$. Die Vektoren $\vec u$ und $\vec v$ heissen **Spannvektoren**. Der zweite Parameter heisst $\mu$ (Mü). Oft stehen auch $s$ und $t$ statt $\lambda$ und $\mu$.
+T Aus drei Punkten $A$, $B$, $C$ nimmst du $\overrightarrow{OA}$ als Stützvektor und $\overrightarrow{AB}$, $\overrightarrow{AC}$ als Spannvektoren.
+T Die Spannvektoren dürfen **nicht kollinear** sein. Liegen die drei Punkte auf einer Geraden, legen sie keine Ebene fest.
+K $E:\ \vec x=\overrightarrow{OA}+\lambda\cdot\overrightarrow{AB}+\mu\cdot\overrightarrow{AC}$
+K Spannvektoren dürfen nicht kollinear sein.
+K Zwei Parameter: Jeder Punkt gehört zu einem Paar $(\lambda;\,\mu)$.
+E Aus drei Punkten :: $A(1 \mid 0 \mid 0)$, $B(0 \mid 2 \mid 0)$, $C(0 \mid 0 \mid 3)$: $\vec x=\begin{pmatrix}1\\0\\0\end{pmatrix}+\lambda\begin{pmatrix}-1\\2\\0\end{pmatrix}+\mu\begin{pmatrix}-1\\0\\3\end{pmatrix}$
+D Ebene :: flache Fläche, die sich in zwei Richtungen ohne Ende ausdehnt
+D Spannvektoren :: zwei nicht kollineare Vektoren, die in der Ebene liegen
+D kollineare Punkte :: Punkte, die alle auf einer Geraden liegen
+M Ebene in Parameterform :: E:\ \vec x=\vec a+\lambda\cdot\vec u+\mu\cdot\vec v :: $\vec u$ und $\vec v$ nicht kollinear, $\lambda$ und $\mu$ beliebige reelle Zahlen.
+B Ebene aus drei Punkten :: Stelle die Ebene durch $A(1 \mid 2 \mid 0)$, $B(3 \mid 2 \mid 1)$, $C(0 \mid 5 \mid 1)$ auf. :: $\vec x=\begin{pmatrix}1\\2\\0\end{pmatrix}+\lambda\begin{pmatrix}2\\0\\1\end{pmatrix}+\mu\begin{pmatrix}-1\\3\\1\end{pmatrix}$
+B> Erster Spannvektor. :: \overrightarrow{AB}=\begin{pmatrix}3-1\\2-2\\1-0\end{pmatrix}=\begin{pmatrix}2\\0\\1\end{pmatrix}
+B> Zweiter Spannvektor, ebenfalls ab $A$. :: \overrightarrow{AC}=\begin{pmatrix}0-1\\5-2\\1-0\end{pmatrix}=\begin{pmatrix}-1\\3\\1\end{pmatrix}
+B> Prüfen: kein Vielfaches voneinander. :: 2=k\cdot(-1),\ 0=k\cdot 3\quad\text{geht nicht}
+B> Gleichung aufschreiben. :: \vec x=\begin{pmatrix}1\\2\\0\end{pmatrix}+\lambda\begin{pmatrix}2\\0\\1\end{pmatrix}+\mu\begin{pmatrix}-1\\3\\1\end{pmatrix}
+S Punkt und zwei Richtungen
+N Im Beispiel gehört $A$ zu $\lambda=\mu=0$, $B$ zu $\lambda=1$, $\mu=0$ und $C$ zu $\lambda=0$, $\mu=1$.
+N Mit $\lambda=1$ und $\mu=2$ kommst du zu $\begin{pmatrix}1+2-2\\2+0+6\\0+1+2\end{pmatrix}=\begin{pmatrix}1\\8\\3\end{pmatrix}$, also zum Punkt **$(1 \mid 8 \mid 3)$**.
+Q Welche Gleichung gehört zur Ebene durch $A(0 \mid 0 \mid 1)$, $B(2 \mid 0 \mid 1)$, $C(0 \mid 3 \mid 2)$?
++ $\vec x=\begin{pmatrix}0\\0\\1\end{pmatrix}+\lambda\begin{pmatrix}2\\0\\0\end{pmatrix}+\mu\begin{pmatrix}0\\3\\1\end{pmatrix}$
+- $\vec x=\begin{pmatrix}0\\0\\1\end{pmatrix}+\lambda\begin{pmatrix}2\\0\\1\end{pmatrix}+\mu\begin{pmatrix}0\\3\\2\end{pmatrix}$
+- $\vec x=\begin{pmatrix}0\\0\\1\end{pmatrix}+\lambda\begin{pmatrix}2\\0\\0\end{pmatrix}+\mu\begin{pmatrix}-4\\0\\0\end{pmatrix}$
+! Spannvektoren sind $\overrightarrow{AB}$ und $\overrightarrow{AC}$. $\begin{pmatrix}2\\0\\0\end{pmatrix}$ und $\begin{pmatrix}-4\\0\\0\end{pmatrix}$ wären kollinear.
+P# $\vec x=\begin{pmatrix}1\\1\\1\end{pmatrix}+\lambda\begin{pmatrix}1\\0\\2\end{pmatrix}+\mu\begin{pmatrix}0\\1\\-1\end{pmatrix}$. Welche dritte Koordinate hat der Punkt für $\lambda=3$, $\mu=2$? :: 5 ! $1+6-2$.
+P Warum legen $A(1 \mid 1 \mid 1)$, $B(2 \mid 2 \mid 2)$, $C(4 \mid 4 \mid 4)$ keine Ebene fest?
++ Sie liegen auf einer Geraden
+- Sie liegen zu nah beieinander
+- Sie liegen nicht im Ursprung
+! $\overrightarrow{AC}=3\cdot\overrightarrow{AB}$.
+S Liegt ein Punkt in der Ebene?
+N $E:\ \vec x=\begin{pmatrix}1\\0\\0\end{pmatrix}+\lambda\begin{pmatrix}1\\1\\0\end{pmatrix}+\mu\begin{pmatrix}0\\1\\1\end{pmatrix}$ und $P(3 \mid 5 \mid 3)$. Zeile 1: $\lambda=2$. Zeile 3: $\mu=3$. Zeile 2: $2+3=5$. Stimmt, **$P$ liegt in $E$**.
+N Zwei Zeilen liefern $\lambda$ und $\mu$. Die dritte Zeile ist die Kontrolle.
+Q Liegt $Q(2 \mid 2 \mid 2)$ in der Ebene $\vec x=\begin{pmatrix}1\\0\\0\end{pmatrix}+\lambda\begin{pmatrix}1\\1\\0\end{pmatrix}+\mu\begin{pmatrix}0\\1\\1\end{pmatrix}$?
++ Nein, die zweite Zeile ergibt $3$ statt $2$
+- Ja, mit $\lambda=1$ und $\mu=2$ in allen Zeilen
+- Ja, mit $\lambda=2$ und $\mu=2$ in allen Zeilen
+! Zeile 1: $\lambda=1$, Zeile 3: $\mu=2$, Zeile 2: $1+2=3\neq 2$.
+P# $P(4 \mid p \mid 1)$ liegt in $\vec x=\begin{pmatrix}1\\0\\0\end{pmatrix}+\lambda\begin{pmatrix}1\\1\\0\end{pmatrix}+\mu\begin{pmatrix}0\\1\\1\end{pmatrix}$. Wie gross ist $p$? :: 4 ! $\lambda=3$, $\mu=1$, also $p=3+1$.
+P Welche Punkte der Ebene $\vec x=\vec a+\lambda\vec u+\mu\vec v$ gehören zu $\mu=0$?
++ alle Punkte einer Geraden
+- genau ein Punkt
+- alle Punkte der Ebene
+! Es bleibt $\vec x=\vec a+\lambda\vec u$, eine Gerade in der Ebene.
+W Eine Ebene hat unendlich viele Parametergleichungen. :: Stützpunkt und Spannvektoren sind nicht eindeutig.
+W Der Stützpunkt einer Ebene in Parameterform gehört zu $\lambda=0$ und $\mu=0$. :: Dann fallen beide Spannvektoren weg.
+F Drei beliebige Punkte legen immer eine eindeutige Ebene fest. :: Nicht, wenn sie auf einer Geraden liegen.
+F $\overrightarrow{OB}$ und $\overrightarrow{OC}$ sind immer Spannvektoren der Ebene durch $A$, $B$, $C$. :: Das sind Ortsvektoren. Nur wenn der Ursprung in der Ebene liegt, liegen sie in ihr.
+C Die beiden Richtungsvektoren einer Ebene heissen ___. :: Spannvektoren :: Man stellt sich vor, die Ebene sei ein Tuch, das sie straff halten.
+O Bringe die Schritte in Ordnung: Ebene aus drei Punkten :: prüfen, ob die drei Punkte auf einer Geraden liegen :: einen Punkt als Stützpunkt wählen :: von dort zu den anderen Punkten die Spannvektoren bilden :: die Gleichung mit zwei Parametern schreiben
+Z Wie viele Parameter hat die Parametergleichung einer Ebene?
++ zwei
+- einen
+- drei
+! Einen pro Spannvektor.
+X Welche Spannvektoren hat die Ebene durch $A(1 \mid 1 \mid 0)$, $B(1 \mid 4 \mid 0)$, $C(2 \mid 1 \mid 5)$?
++ $\begin{pmatrix}0\\3\\0\end{pmatrix}$ und $\begin{pmatrix}1\\0\\5\end{pmatrix}$
+- $\begin{pmatrix}1\\4\\0\end{pmatrix}$ und $\begin{pmatrix}2\\1\\5\end{pmatrix}$
+- $\begin{pmatrix}2\\5\\0\end{pmatrix}$ und $\begin{pmatrix}3\\2\\5\end{pmatrix}$
+! $\overrightarrow{AB}$ und $\overrightarrow{AC}$: subtrahieren, nicht addieren.
+X Was beschreibt $\vec x=\begin{pmatrix}0\\0\\0\end{pmatrix}+\lambda\begin{pmatrix}1\\2\\3\end{pmatrix}+\mu\begin{pmatrix}2\\4\\6\end{pmatrix}$?
++ nur eine Gerade
+- eine Ebene durch den Ursprung
+- den ganzen Raum
+! Die beiden Vektoren sind kollinear.
+X Welcher Punkt liegt in $\vec x=\begin{pmatrix}0\\0\\2\end{pmatrix}+\lambda\begin{pmatrix}1\\0\\0\end{pmatrix}+\mu\begin{pmatrix}0\\1\\0\end{pmatrix}$?
++ $(7 \mid -3 \mid 2)$
+- $(7 \mid -3 \mid 0)$
+- $(0 \mid 0 \mid 7)$
+! Die dritte Koordinate ist in dieser Ebene immer $2$.
+X $P(5 \mid 1 \mid 4)$ liegt in $\vec x=\begin{pmatrix}1\\1\\0\end{pmatrix}+\lambda\begin{pmatrix}2\\0\\1\end{pmatrix}+\mu\begin{pmatrix}0\\0\\1\end{pmatrix}$. Welche Parameter gehören dazu?
++ $\lambda=2$, $\mu=2$
+- $\lambda=2$, $\mu=4$
+- $\lambda=4$, $\mu=0$
+! Zeile 1: $2\lambda=4$. Zeile 3: $\lambda+\mu=4$.
+FIG 2.0 intro
+FIG 2.2 0 :: Vom Stützpunkt $A$ aus einmal $\vec u$ und zweimal $\vec v$: So erreichst du den Punkt $P$ der Ebene.
+TPL 2:t1 2:t2 2:t3 2:t4 2:t5
+
+== Die Ebene aus Geraden
+FROM 3
+HOOK Zwei Stangen können ein Zelttuch aufspannen, aber nicht jede Lage eignet sich dafür.
+GOAL Du stellst eine Ebene aus einer Geraden und einem Punkt, aus zwei parallelen oder aus zwei sich schneidenden Geraden auf.
+T **Gerade und Punkt**: Die Gerade $g$ liefert Stützpunkt $A$ und ersten Spannvektor. Der zweite ist $\overrightarrow{AP}$. $P$ darf nicht auf $g$ liegen.
+T **Zwei sich schneidende Geraden**: Nimm den Stützpunkt der einen Geraden und die Richtungsvektoren von beiden.
+T **Zwei echt parallele Geraden**: Die Richtungsvektoren sind kollinear, du darfst nur einen verwenden. Der zweite Spannvektor verbindet die beiden Stützpunkte.
+T Im Raum können Geraden auch **windschief** sein: Sie haben verschiedene Richtungen und schneiden sich nicht. Zwei windschiefe Geraden liegen in keiner gemeinsamen Ebene.
+K Schneidend: zwei Richtungsvektoren.
+K Parallel: ein Richtungsvektor und der Verbindungsvektor der Stützpunkte.
+K Windschief oder identisch: keine eindeutige Ebene.
+E Parallel :: $g:\ \vec x=\begin{pmatrix}1\\0\\0\end{pmatrix}+r\begin{pmatrix}1\\1\\0\end{pmatrix}$, $h:\ \vec x=\begin{pmatrix}0\\0\\2\end{pmatrix}+s\begin{pmatrix}1\\1\\0\end{pmatrix}$: Spannvektoren $\begin{pmatrix}1\\1\\0\end{pmatrix}$ und $\begin{pmatrix}-1\\0\\2\end{pmatrix}$
+D windschief :: nicht parallel und ohne gemeinsamen Punkt; nur im Raum möglich
+D echt parallel :: gleiche Richtung, aber kein gemeinsamer Punkt
+D Verbindungsvektor :: Vektor von einem Stützpunkt zum anderen
+M Gerade und Punkt :: E:\ \vec x=\vec a+\lambda\cdot\vec u+\mu\cdot\overrightarrow{AP} :: $g:\ \vec x=\vec a+\lambda\vec u$ und $P$ nicht auf $g$.
+M Schneidende Geraden :: E:\ \vec x=\vec a+\lambda\cdot\vec u+\mu\cdot\vec v :: $\vec u$ und $\vec v$ sind die Richtungsvektoren der beiden Geraden.
+B Gerade und Punkt :: $g:\ \vec x=\begin{pmatrix}1\\2\\0\end{pmatrix}+r\begin{pmatrix}0\\1\\3\end{pmatrix}$ und $P(4 \mid 2 \mid 1)$. Stelle die Ebene auf. :: $\vec x=\begin{pmatrix}1\\2\\0\end{pmatrix}+\lambda\begin{pmatrix}0\\1\\3\end{pmatrix}+\mu\begin{pmatrix}3\\0\\1\end{pmatrix}$
+B> Liegt $P$ auf $g$? Erste Zeile prüfen. :: 1+0\cdot r=4\quad\text{geht nicht}
+B> Zweiter Spannvektor. :: \overrightarrow{AP}=\begin{pmatrix}4-1\\2-2\\1-0\end{pmatrix}=\begin{pmatrix}3\\0\\1\end{pmatrix}
+B> Gleichung aufschreiben. :: \vec x=\begin{pmatrix}1\\2\\0\end{pmatrix}+\lambda\begin{pmatrix}0\\1\\3\end{pmatrix}+\mu\begin{pmatrix}3\\0\\1\end{pmatrix}
+S Welcher Fall liegt vor?
+N Vergleiche zuerst die Richtungsvektoren. Sind sie kollinear, sind die Geraden parallel oder identisch. Sind sie es nicht, **schneiden** sie sich oder sie sind windschief.
+N Zwei Geraden mit demselben Stützpunkt und verschiedenen Richtungen schneiden sich sicher, nämlich in diesem Punkt.
+Q Zwei echt parallele Geraden haben die Richtung $\vec u$ und die Stützpunkte $A$ und $B$. Welche Spannvektoren nimmst du?
++ $\vec u$ und $\overrightarrow{AB}$
+- $\vec u$ und $2\vec u$
+- $\overrightarrow{OA}$ und $\overrightarrow{OB}$
+! $\vec u$ und $2\vec u$ sind kollinear und spannen keine Ebene auf.
+P Welche Geraden legen keine gemeinsame Ebene fest?
++ windschiefe Geraden
+- echt parallele Geraden
+- Geraden mit einem Schnittpunkt
+! Windschiefe Geraden passen in keine Ebene.
+S Aufstellen
+N $g:\ \vec x=\begin{pmatrix}2\\1\\0\end{pmatrix}+r\begin{pmatrix}1\\0\\1\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}2\\1\\0\end{pmatrix}+s\begin{pmatrix}0\\1\\1\end{pmatrix}$ haben denselben Stützpunkt. Ebene: $\vec x=\begin{pmatrix}2\\1\\0\end{pmatrix}+\lambda\begin{pmatrix}1\\0\\1\end{pmatrix}+\mu\begin{pmatrix}0\\1\\1\end{pmatrix}$.
+N **Umbenennen** der Parameter ist erlaubt. Aus $r$ und $s$ werden hier $\lambda$ und $\mu$.
+Q Welche Ebene enthält $g:\ \vec x=\begin{pmatrix}0\\0\\1\end{pmatrix}+r\begin{pmatrix}1\\2\\0\end{pmatrix}$ und $P(0 \mid 0 \mid 4)$?
++ $\vec x=\begin{pmatrix}0\\0\\1\end{pmatrix}+\lambda\begin{pmatrix}1\\2\\0\end{pmatrix}+\mu\begin{pmatrix}0\\0\\3\end{pmatrix}$
+- $\vec x=\begin{pmatrix}1\\2\\0\end{pmatrix}+\lambda\begin{pmatrix}0\\0\\1\end{pmatrix}+\mu\begin{pmatrix}0\\0\\4\end{pmatrix}$
+- $\vec x=\begin{pmatrix}0\\0\\1\end{pmatrix}+\lambda\begin{pmatrix}1\\2\\0\end{pmatrix}+\mu\begin{pmatrix}2\\4\\0\end{pmatrix}$
+! Der zweite Spannvektor ist $\overrightarrow{AP}=\begin{pmatrix}0\\0\\3\end{pmatrix}$.
+P# $g:\ \vec x=\begin{pmatrix}1\\1\\1\end{pmatrix}+r\begin{pmatrix}2\\0\\1\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}1\\4\\3\end{pmatrix}+s\begin{pmatrix}2\\0\\1\end{pmatrix}$ sind parallel. Welche zweite Koordinate hat der Verbindungsvektor der Stützpunkte von $g$ nach $h$? :: 3 ! $4-1=3$.
+P Die Gerade $g$ hat den Stützpunkt $A$ und die Richtung $\vec u$. Warum legen $g$ und ein Punkt $P$ auf $g$ keine eindeutige Ebene fest?
++ $\overrightarrow{AP}$ ist kollinear zu $\vec u$ oder null
+- $\overrightarrow{AP}$ ist länger als $\vec u$
+- $\overrightarrow{AP}$ steht senkrecht auf $\vec u$
+! Durch eine Gerade allein gehen unendlich viele Ebenen.
+W Durch eine Gerade gehen unendlich viele Ebenen. :: Wie die Seiten eines offenen Buches um den Buchrücken.
+W Zwei sich schneidende Geraden legen genau eine Ebene fest. :: Ein Punkt und zwei nicht kollineare Richtungen.
+F Zwei Geraden im Raum mit verschiedenen Richtungen schneiden sich immer. :: Sie können windschief sein.
+F Für die Ebene aus zwei parallelen Geraden nimmst du beide Richtungsvektoren als Spannvektoren. :: Sie sind kollinear. Es braucht den Verbindungsvektor.
+C Zwei Geraden im Raum, die nicht parallel sind und sich nicht schneiden, heissen ___. :: windschief :: Das Wort besteht aus «Wind» und einem Wort für «schräg».
+O Bringe die Schritte in Ordnung: Ebene aus zwei Geraden :: die Richtungsvektoren vergleichen :: die Lage der beiden Geraden bestimmen :: passende Spannvektoren wählen :: Stützpunkt und Spannvektoren einsetzen
+Z Wie viele Ebenen enthalten zwei windschiefe Geraden?
++ keine
+- genau eine
+- unendlich viele
+! Sie haben weder einen gemeinsamen Punkt noch dieselbe Richtung.
+X $g:\ \vec x=\begin{pmatrix}0\\0\\0\end{pmatrix}+r\begin{pmatrix}1\\0\\0\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}0\\0\\0\end{pmatrix}+s\begin{pmatrix}0\\0\\1\end{pmatrix}$. Welche Ebene spannen sie auf?
++ alle Punkte mit $x_2=0$
+- alle Punkte mit $x_1=0$
+- alle Punkte mit $x_3=0$
+! Nur die erste und die dritte Koordinate verändern sich.
+X $g$ und $h$ sind parallel mit Richtung $\begin{pmatrix}1\\1\\1\end{pmatrix}$ und Stützpunkten $A(0 \mid 2 \mid 0)$, $B(3 \mid 2 \mid 1)$. Welcher Vektor ist ein zweiter Spannvektor?
++ $\begin{pmatrix}3\\0\\1\end{pmatrix}$
+- $\begin{pmatrix}3\\4\\1\end{pmatrix}$
+- $\begin{pmatrix}2\\2\\2\end{pmatrix}$
+! $\overrightarrow{AB}=\begin{pmatrix}3-0\\2-2\\1-0\end{pmatrix}$.
+X $g:\ \vec x=\begin{pmatrix}1\\0\\2\end{pmatrix}+r\begin{pmatrix}1\\1\\0\end{pmatrix}$ und $P(3 \mid 2 \mid 2)$. Was gilt?
++ $P$ liegt auf $g$, keine eindeutige Ebene
+- Spannvektoren sind $\begin{pmatrix}1\\1\\0\end{pmatrix}$ und $\begin{pmatrix}2\\2\\0\end{pmatrix}$
+- Spannvektoren sind $\begin{pmatrix}1\\0\\2\end{pmatrix}$ und $\begin{pmatrix}3\\2\\2\end{pmatrix}$
+! $r=2$ ergibt $(3 \mid 2 \mid 2)$.
+X Welche Angabe legt eine Ebene eindeutig fest?
++ zwei Geraden mit genau einem gemeinsamen Punkt
+- eine Gerade und ein Punkt auf ihr
+- zwei Punkte
+! Die anderen Angaben lassen unendlich viele Ebenen zu.
+TPL 2:h3

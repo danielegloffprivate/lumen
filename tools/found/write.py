@@ -25,6 +25,7 @@ One text per Lernziel, named like it (mathematik-02.txt). LaTeX as it is, no dou
     FIG 1.2 intro :: caption             (drawing of the lesson that is there now: block.number, then intro or a scene from 0;
                                           without a caption it keeps its own; a third part changes words inside the
                                           drawing: FIG 1.2 0 :: caption :: Schatz => Lösung; Baum => Punkt). They go to <text>.figs.json for tools/books/merge.py
+    FIG {json}                           (a new drawing, format in tools/figures/FORMAT.md, with its scene)
     TPL {json}                           (a new one, schema in lumen/js/core/schema.js)
 """
 import hashlib, json, pathlib, re, subprocess, sys
@@ -121,6 +122,9 @@ def read(path):
         elif tag == '!' and item is not None: item['explain'] = s
         elif tag == 'B': n, q, r = split(s, 3)[:3]; worked = {'title': n, 'problem': q, 'result': r, 'steps': []}; b['math']['workedExamples'].append(worked)
         elif tag == 'B>' and worked: e, w = split(s, 2)[:2]; worked['steps'].append({'explain': e, 'work': w.strip('$')})
+        elif tag == 'FIG' and s.startswith('{'):
+            try: figs.setdefault(f"rm-{lz.rsplit('-', 1)[0]}-{lz}-{len(blocks)}", []).append(json.loads(s))
+            except ValueError as e: errors.append(f'line {no}: {e}')
         elif tag == 'FIG':
             at, cap, swap = (split(s) + ['', ''])[:3]
             ref, _, where = at.partition(' ')
@@ -169,6 +173,7 @@ def read(path):
             if q['answer'] < 0 or not 3 <= len(o) <= 4 or len(set(o)) < len(o): errors.append(f'{w}: «{name}» needs one right (+) and 2 or 3 different wrong options'); continue
             right = o.pop(q['answer'])
             rest = [len(x) for x in o]
+            if re.search(r'(erste|zweite|dritte|vierte|letzte)n? (Auswahl|Antwort|Option|Möglichkeit)', q['explain']): errors.append(f'{w}: «{name}» names an answer by its place, but the answers change place')
             total += 1; long += len(right) > max(rest) * 1.15
             # The right answer changes place, always the same way for the same question.
             q['answer'] = int(hashlib.sha1(name.encode()).hexdigest(), 16) % (len(o) + 1)

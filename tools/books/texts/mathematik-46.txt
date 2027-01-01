@@ -42,7 +42,7 @@ P Was ist eine Stammfunktion von $f(x)=6\sqrt{x}$?
 + $4x^{\frac{3}{2}}$
 - $9x^{\frac{3}{2}}$
 - $\frac{3}{\sqrt{x}}$
-! $6\cdot\frac{2}{3}=4$. Die dritte Antwort ist die Ableitung.
+! $6\cdot\frac{2}{3}=4$. $\frac{3}{\sqrt{x}}$ ist die Ableitung von $f$, nicht die Stammfunktion.
 S $e^x$, Sinus und Kosinus
 N $e^x$ ist seine eigene Stammfunktion, denn $(e^x)'=e^x$. Bei **Sinus** und Kosinus hilft die Probe: $(-\cos x)'=\sin x$ stimmt.
 N Beispiel: $\int(3e^x-2\sin x)\,dx=3e^x+2\cos x+C$.

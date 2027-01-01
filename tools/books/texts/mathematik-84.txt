@@ -1,0 +1,326 @@
+# Lage von Punkten, Geraden und Ebenen | 🏗️
+SUM Die gegenseitige Lage von Punkten, Geraden und Ebenen im Raum durch Rechnung bestimmen und aus Zeichnungen richtig ablesen.
+SRC Serlo – Lagebeziehung zwischen zwei Geraden | https://de.serlo.org/mathe/1939/lagebeziehung-zwischen-zwei-geraden
+SRC Serlo – Lagebeziehung Punkt-Gerade | https://de.serlo.org/mathe/239042/lagebeziehung-punkt-gerade-inzidenz
+SRC Serlo – Lagebeziehung Punkt-Ebene | https://de.serlo.org/mathe/239076/lagebeziehung-punkt-ebene-inzidenz
+SRC Serlo – Vektor- oder Kreuzprodukt | https://de.serlo.org/mathe/1761/vektor-oder-kreuzprodukt
+SRC Serlo – Ebene von Parameterform in Koordinatenform umwandeln | https://de.serlo.org/mathe/1901/ebene-von-parameterform-in-koordinatenform-umwandeln
+SRC Serlo – Lagebeziehungen von Geraden und Ebenen | https://de.serlo.org/mathe/2037/lagebeziehungen-von-geraden-und-ebenen
+SRC Serlo – Lagebeziehungen von zwei Ebenen | https://de.serlo.org/mathe/2041/lagebeziehungen-von-zwei-ebenen
+LIC CC BY-SA 4.0
+
+== Zwei Geraden im Raum
+FROM 1 2
+HOOK Auf dem Papier kreuzen sich zwei Linien. Im Raum laufen sie vielleicht weit aneinander vorbei.
+GOAL Du bestimmst die Lage eines Punktes zu einer Geraden und die Lage zweier Geraden im Raum.
+T Ob ein Punkt auf einer Geraden liegt, zeigt die Punktprobe: Alle drei Zeilen müssen denselben Parameter liefern. Vektoren stehen in Aufgaben oft in einer Zeile: $(1,\,0,\,2)$.
+T Zwei Geraden im Raum können vier Lagen haben: **identisch**, **echt parallel**, **schneidend** oder **windschief**. Windschief heisst: verschiedene Richtungen und trotzdem kein gemeinsamer Punkt.
+T Zuerst vergleichst du die Richtungsvektoren. Sind sie kollinear, entscheidet die Punktprobe zwischen identisch und echt parallel. Sind sie es nicht, setzt du die Geraden gleich. Zwei Zeilen liefern $s$ und $t$, die dritte entscheidet: Stimmt sie, schneiden sie sich, sonst sind sie windschief.
+T In der **Zeichnung** sieht man das nicht sicher. Ein Kreuzungspunkt auf dem Blatt ist nur dann ein Schnittpunkt, wenn beide Geraden dort dieselben drei Koordinaten haben. Ein zweites Bild aus einer anderen Richtung oder die Rechnung klärt es.
+K Kollineare Richtungen: Punktprobe.
+K Sonst gleichsetzen: Dritte Zeile stimmt heisst Schnittpunkt, stimmt nicht heisst windschief.
+K Ein Kreuzungspunkt in der Zeichnung ist noch kein Beweis.
+E Windschief :: Die $x_1$-Achse und die Gerade $\vec x=\begin{pmatrix}0\\0\\2\end{pmatrix}+t\begin{pmatrix}0\\1\\0\end{pmatrix}$: verschiedene Richtungen, verschiedene Höhen.
+D windschief :: nicht parallel und ohne gemeinsamen Punkt
+D Schnittpunkt :: einziger gemeinsamer Punkt zweier Geraden
+D Kreuzungspunkt in der Zeichnung :: Stelle auf dem Blatt, an der sich zwei gezeichnete Linien treffen; im Raum muss dort kein gemeinsamer Punkt sein
+M Gleichsetzen :: \vec a+s\cdot\vec u=\vec b+t\cdot\vec v :: Drei Zeilen, aber nur zwei Unbekannte. Die übrige Zeile ist die Kontrolle.
+B Schneidend oder windschief? :: $g:\ \vec x=\begin{pmatrix}1\\0\\2\end{pmatrix}+s\begin{pmatrix}1\\2\\-1\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}2\\5\\-2\end{pmatrix}+t\begin{pmatrix}1\\-1\\2\end{pmatrix}$ :: Schnittpunkt $S(3 \mid 4 \mid 0)$
+B> Die Richtungen sind nicht kollinear. Zeilen 1 und 2 gleichsetzen. :: 1+s=2+t,\quad 2s=5-t
+B> Erste Gleichung: $s=1+t$. In die zweite einsetzen. :: 2+2t=5-t\ \Rightarrow\ t=1,\ s=2
+B> Dritte Zeile prüfen. :: 2-2=0,\quad -2+2\cdot 1=0
+B> Stimmt. $s=2$ in $g$ einsetzen. :: S(1+2 \mid 2\cdot 2 \mid 2-2)=S(3 \mid 4 \mid 0)
+S Die Rechnung entscheidet
+N Ändere im Beispiel den Stützpunkt von $h$ zu $(2 \mid 5 \mid -1)$. Aus den ersten zwei Zeilen folgt weiterhin $s=2$, $t=1$. Die dritte Zeile heisst jetzt $0=1$. Die Geraden sind **windschief**.
+N $\begin{pmatrix}1\\2\\-1\end{pmatrix}$ und $\begin{pmatrix}-2\\-4\\2\end{pmatrix}$ sind kollinear. Geraden mit diesen Richtungen sind parallel oder identisch, aber nie windschief.
+Q Zwei Geraden $g$ und $h$ im Raum haben nicht kollineare Richtungen. Beim Gleichsetzen ergibt die dritte Zeile $4=7$. Wie liegen sie?
++ windschief
+- echt parallel
+- schneidend
+! Kein gemeinsamer Punkt und verschiedene Richtungen.
+P $g:\ \vec x=\begin{pmatrix}0\\1\\0\end{pmatrix}+s\begin{pmatrix}1\\0\\2\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}3\\1\\6\end{pmatrix}+t\begin{pmatrix}2\\0\\4\end{pmatrix}$. Wie liegen sie?
++ identisch
+- echt parallel
+- windschief
+! Gleiche Richtung, und $(3 \mid 1 \mid 6)$ liegt mit $s=3$ auf $g$.
+P# $g:\ \vec x=\begin{pmatrix}0\\0\\1\end{pmatrix}+s\begin{pmatrix}1\\1\\0\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}2\\0\\a\end{pmatrix}+t\begin{pmatrix}0\\1\\1\end{pmatrix}$ schneiden sich. Wie gross ist $a$? :: -1 ! Zeile 1: $s=2$. Zeile 2: $t=2$. Zeile 3: $1=a+2$.
+S Die Zeichnung richtig lesen
+N Zwei Strassen auf einer Karte kreuzen sich. Auf einer Brücke fährt man trotzdem **über** die andere hinweg. Genauso ist es mit gezeichneten Geraden.
+N Zeigen zwei Bilder aus verschiedenen Richtungen die Kreuzung an derselben Stelle im Raum, schneiden sich die Geraden wirklich. Parallele Geraden erscheinen im Schrägbild parallel. Umgekehrt muss es nicht stimmen.
+Q In einer Zeichnung kreuzen sich zwei Geraden $g$ und $h$. Was folgt für die Lage im Raum?
++ Sie schneiden sich oder sind windschief
+- Sie schneiden sich auf jeden Fall
+- Sie sind auf jeden Fall windschief
+! Die Zeichnung zeigt die Tiefe nicht. Parallel sind sie jedenfalls nicht.
+P Liegt $P(3 \mid 1 \mid 5)$ auf $\vec x=\begin{pmatrix}1\\0\\1\end{pmatrix}+\lambda\begin{pmatrix}2\\1\\3\end{pmatrix}$?
++ Nein, die dritte Zeile ergibt $4$
+- Ja, mit $\lambda=1$ in allen Zeilen
+- Ja, mit $\lambda=2$ in allen Zeilen
+! $\lambda=1$ passt in den ersten zwei Zeilen, aber $1+3=4\neq 5$.
+W Windschiefe Geraden gibt es nur im Raum. :: In der Ebene schneiden sich Geraden mit verschiedenen Richtungen immer.
+W Haben zwei Geraden kollineare Richtungsvektoren, sind sie nicht windschief. :: Dann sind sie parallel oder identisch.
+F Kreuzen sich zwei Geraden in der Zeichnung, haben sie sicher einen Schnittpunkt. :: Sie können in verschiedener Tiefe verlaufen.
+F Stimmen beim Gleichsetzen zweier Geraden im Raum die ersten zwei Zeilen, schneiden sich die Geraden. :: Auch die dritte Zeile muss stimmen.
+C Geraden mit verschiedenen Richtungen und ohne gemeinsamen Punkt heissen ___. :: windschief :: Das gibt es nur im Raum.
+O Bringe die Schritte zur Lage zweier Geraden mit verschiedenen Richtungen in Ordnung :: beide Geraden gleichsetzen :: aus zwei Zeilen $s$ und $t$ berechnen :: die dritte Zeile mit diesen Werten prüfen :: Schnittpunkt berechnen oder windschief notieren
+Z Wie liegen $\vec x=\begin{pmatrix}1\\1\\1\end{pmatrix}+s\begin{pmatrix}1\\0\\0\end{pmatrix}$ und $\vec x=\begin{pmatrix}1\\1\\1\end{pmatrix}+t\begin{pmatrix}0\\1\\5\end{pmatrix}$?
++ sie schneiden sich in $(1 \mid 1 \mid 1)$
+- sie sind windschief
+- sie sind echt parallel
+! Derselbe Stützpunkt, verschiedene Richtungen.
+X $g:\ \vec x=\begin{pmatrix}0\\0\\0\end{pmatrix}+s\begin{pmatrix}1\\1\\1\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}1\\0\\0\end{pmatrix}+t\begin{pmatrix}0\\1\\2\end{pmatrix}$. Wie liegen sie?
++ windschief
+- schneidend
+- echt parallel
+! Zeile 1: $s=1$. Zeile 2: $t=1$. Zeile 3: $1=2$ ist falsch.
+X $g:\ \vec x=\begin{pmatrix}2\\0\\1\end{pmatrix}+s\begin{pmatrix}1\\-1\\3\end{pmatrix}$ und $h:\ \vec x=\begin{pmatrix}0\\2\\0\end{pmatrix}+t\begin{pmatrix}-2\\2\\-6\end{pmatrix}$. Wie liegen sie?
++ echt parallel
+- identisch
+- windschief
+! Kollineare Richtungen. Für $(0 \mid 2 \mid 0)$ wäre $s=-2$, aber $1-6=-5\neq 0$.
+X Wo schneiden sich $\vec x=\begin{pmatrix}0\\1\\2\end{pmatrix}+s\begin{pmatrix}1\\1\\0\end{pmatrix}$ und $\vec x=\begin{pmatrix}3\\0\\2\end{pmatrix}+t\begin{pmatrix}0\\2\\0\end{pmatrix}$?
++ in $(3 \mid 4 \mid 2)$
+- in $(3 \mid 0 \mid 2)$
+- in $(2 \mid 3 \mid 2)$
+! Zeile 1: $s=3$. Zeile 2: $4=2t$, $t=2$. Zeile 3: $2=2$.
+X Wie viele verschiedene Lagen können zwei Geraden im Raum haben?
++ vier
+- drei
+- zwei
+! Identisch, echt parallel, schneidend, windschief.
+TPL 1:t1 1:t2 1:t3 1:h2
+
+== Normalenvektor, Koordinatenform und Punktprobe
+FROM 4 5 3
+HOOK Ein Vektor, der senkrecht auf der Ebene steht, macht viele Rechnungen kurz.
+GOAL Du bestimmst mit dem Kreuzprodukt die Koordinatenform einer Ebene und prüfst, ob ein Punkt in ihr liegt.
+T Im Raum hat das Skalarprodukt ein Produkt mehr: $\vec a\cdot\vec b=a_1b_1+a_2b_2+a_3b_3$. Null bedeutet weiterhin senkrecht.
+T Ein **Normalenvektor** $\vec n$ der Ebene steht senkrecht auf beiden Spannvektoren. Du erhältst ihn mit dem **Kreuzprodukt** $\vec n=\vec u\times\vec v$. Anders als beim Skalarprodukt ist das Ergebnis ein Vektor.
+T Die Komponenten von $\vec n$ sind die Zahlen $a$, $b$, $c$ in $ax_1+bx_2+cx_3=d$. Die Zahl $d$ findest du, indem du den Stützpunkt einsetzt.
+T **Punkt und Ebene**: Setze den Punkt in die Koordinatenform ein. Stimmt die Gleichung, liegt er in der Ebene. Sonst nicht. In der Zeichnung ist das kaum zu sehen, ausser der Punkt liegt auf einer Achse oder einer Spurgeraden.
+K $\vec n=\vec u\times\vec v$, dann Stützpunkt einsetzen.
+K Kontrolle: $\vec n\cdot\vec u=0$ und $\vec n\cdot\vec v=0$.
+K Punkt in Ebene: einsetzen genügt.
+E Kreuzprodukt :: $\begin{pmatrix}1\\0\\0\end{pmatrix}\times\begin{pmatrix}0\\1\\0\end{pmatrix}=\begin{pmatrix}0\\0\\1\end{pmatrix}$
+D Kreuzprodukt :: Produkt zweier Vektoren im Raum; das Ergebnis ist ein Vektor senkrecht zu beiden
+D Normalenvektor einer Ebene :: Vektor, der senkrecht auf der Ebene steht
+D Koordinatenform :: Ebenengleichung $ax_1+bx_2+cx_3=d$ mit $\vec n=\begin{pmatrix}a\\b\\c\end{pmatrix}$
+M Kreuzprodukt :: \vec u\times\vec v=\begin{pmatrix}u_2v_3-u_3v_2\\u_3v_1-u_1v_3\\u_1v_2-u_2v_1\end{pmatrix} :: In jeder Zeile kommen nur die beiden anderen Zeilen vor.
+M Ebene aus Normalenvektor und Punkt :: ax_1+bx_2+cx_3=\vec n\cdot\vec p :: $\vec p$ ist der Ortsvektor eines Punktes der Ebene.
+B Von der Parameterform zur Koordinatenform :: $E:\ \vec x=\begin{pmatrix}1\\0\\2\end{pmatrix}+\lambda\begin{pmatrix}0\\1\\1\end{pmatrix}+\mu\begin{pmatrix}1\\0\\1\end{pmatrix}$ :: $x_1+x_2-x_3=-1$
+B> Kreuzprodukt der Spannvektoren. :: \begin{pmatrix}0\\1\\1\end{pmatrix}\times\begin{pmatrix}1\\0\\1\end{pmatrix}=\begin{pmatrix}1\cdot 1-1\cdot 0\\1\cdot 1-0\cdot 1\\0\cdot 0-1\cdot 1\end{pmatrix}=\begin{pmatrix}1\\1\\-1\end{pmatrix}
+B> Kontrolle mit beiden Spannvektoren. :: 0+1-1=0,\quad 1+0-1=0
+B> Stützpunkt $(1 \mid 0 \mid 2)$ einsetzen. :: d=1+0-2=-1
+B> Gleichung schreiben. :: x_1+x_2-x_3=-1
+S Das Kreuzprodukt
+N $\begin{pmatrix}1\\2\\0\end{pmatrix}\times\begin{pmatrix}0\\1\\3\end{pmatrix}$: Zeile 1: $2\cdot 3-0\cdot 1=6$. Zeile 2: $0\cdot 0-1\cdot 3=-3$. Zeile 3: $1\cdot 1-2\cdot 0=1$. Ergebnis $\begin{pmatrix}6\\-3\\1\end{pmatrix}$.
+N **Kontrolle**: $1\cdot 6+2\cdot(-3)+0=0$ und $0-3+3=0$. Stimmt.
+Q Was ist $\begin{pmatrix}2\\0\\0\end{pmatrix}\times\begin{pmatrix}0\\3\\0\end{pmatrix}$?
++ $\begin{pmatrix}0\\0\\6\end{pmatrix}$
+- $0$
+- $\begin{pmatrix}2\\3\\0\end{pmatrix}$
+! Zeile 3: $2\cdot 3-0\cdot 0=6$. Das Ergebnis ist ein Vektor.
+P# Welche erste Komponente hat $\begin{pmatrix}1\\4\\2\end{pmatrix}\times\begin{pmatrix}3\\1\\5\end{pmatrix}$? :: 18 ! $4\cdot 5-2\cdot 1$.
+P# Welche zweite Komponente hat $\begin{pmatrix}1\\4\\2\end{pmatrix}\times\begin{pmatrix}3\\1\\5\end{pmatrix}$? :: 1 ! $u_3v_1-u_1v_3=2\cdot 3-1\cdot 5$.
+S Liegt der Punkt in der Ebene?
+N $E:\ 2x_1-x_2+3x_3=7$ und $P(1 \mid 1 \mid 2)$: $2-1+6=7$. $P$ **liegt in $E$**. Für $Q(1 \mid 1 \mid 1)$ ergibt sich $4\neq 7$, $Q$ liegt nicht in $E$.
+N Eine Ebene mit $\vec n=\begin{pmatrix}1\\2\\2\end{pmatrix}$ durch $(3 \mid 0 \mid 1)$: $d=3+0+2=5$, also $x_1+2x_2+2x_3=5$.
+Q Welcher Punkt liegt in $x_1+4x_2-x_3=3$?
++ $(2 \mid 1 \mid 3)$
+- $(1 \mid 1 \mid 1)$
+- $(3 \mid 1 \mid 0)$
+! $2+4-3=3$.
+P# $P(1 \mid p \mid 2)$ liegt in $3x_1+2x_2-x_3=9$. Wie gross ist $p$? :: 4 ! $3+2p-2=9$.
+P# Eine Ebene hat $\vec n=\begin{pmatrix}2\\-1\\4\end{pmatrix}$ und geht durch $(1 \mid 3 \mid 1)$. Wie gross ist $d$? :: 3 ! $2-3+4=3$.
+W Für nicht kollineare Vektoren steht $\vec u\times\vec v$ senkrecht auf $\vec u$ und auf $\vec v$. :: Genau dafür ist das Kreuzprodukt gemacht.
+W Sind $\vec u$ und $\vec v$ kollinear, ist das Kreuzprodukt der Nullvektor. :: Dann spannen sie keine Ebene auf.
+F Das Kreuzprodukt ergibt eine Zahl. :: Das tut das Skalarprodukt. Das Kreuzprodukt ergibt einen Vektor.
+F In $x_1-5x_3=2$ ist $\begin{pmatrix}1\\-5\\2\end{pmatrix}$ ein Normalenvektor. :: $x_2$ fehlt: $\vec n=\begin{pmatrix}1\\0\\-5\end{pmatrix}$.
+C Einen Vektor senkrecht zu zwei Vektoren im Raum liefert das ___. :: Kreuzprodukt | Vektorprodukt :: Sein Zeichen sieht wie ein kleines x aus.
+O Bringe die Schritte in Ordnung: Koordinatenform aus der Parameterform :: beide Spannvektoren ablesen :: ihr Kreuzprodukt berechnen :: die Komponenten vor $x_1$, $x_2$, $x_3$ schreiben :: den Stützpunkt einsetzen und $d$ berechnen
+Z Welchen Normalenvektor hat $3x_1+x_2-2x_3=8$?
++ $\begin{pmatrix}3\\1\\-2\end{pmatrix}$
+- $\begin{pmatrix}3\\1\\8\end{pmatrix}$
+- $\begin{pmatrix}3\\0\\-2\end{pmatrix}$
+! Die Zahlen vor den drei Variablen.
+X Welche Ebene hat die Spannvektoren $\begin{pmatrix}1\\0\\0\end{pmatrix}$ und $\begin{pmatrix}0\\0\\1\end{pmatrix}$ und geht durch $(2 \mid 5 \mid 1)$?
++ $x_2=5$
+- $x_1+x_3=3$
+- $x_2=-1$
+! $\vec n=\begin{pmatrix}0\\-1\\0\end{pmatrix}$, also bleibt $x_2$ fest.
+X Was ist $\begin{pmatrix}1\\1\\0\end{pmatrix}\times\begin{pmatrix}0\\1\\1\end{pmatrix}$?
++ $\begin{pmatrix}1\\-1\\1\end{pmatrix}$
+- $\begin{pmatrix}0\\1\\0\end{pmatrix}$
+- $\begin{pmatrix}1\\1\\1\end{pmatrix}$
+! Zeile 1: $1-0$. Zeile 2: $0-1$. Zeile 3: $1-0$.
+X Liegt $P(2 \mid 0 \mid -1)$ in $5x_1+x_2+4x_3=6$?
++ Ja, denn $10+0-4=6$
+- Nein, denn $10+0+4=14$
+- Nein, denn $x_2=0$
+! Das Vorzeichen von $x_3$ zählt mit.
+X $E$ geht durch $(0 \mid 0 \mid 0)$, $(1 \mid 0 \mid 1)$ und $(0 \mid 1 \mid 1)$. Welche Gleichung hat $E$?
++ $x_1+x_2-x_3=0$
+- $x_1+x_2+x_3=0$
+- $x_1+x_2-x_3=1$
+! Alle drei Punkte einsetzen: $0$, $1-1$, $1-1$.
+TPL {"id":"t1","title":"Kreuzprodukt","skill":"Normalenvektor berechnen","difficulty":2,"text":"Berechne $\\vec u\\times\\vec v$ für $\\vec u=\\begin{pmatrix}{u1}\\\\{u2}\\\\{u3}\\end{pmatrix}$ und $\\vec v=\\begin{pmatrix}{v1}\\\\{v2}\\\\{v3}\\end{pmatrix}$.","params":[{"name":"u1","min":-3,"max":4,"step":1},{"name":"u2","min":-3,"max":4,"step":1},{"name":"u3","min":-3,"max":4,"step":1},{"name":"v1","min":-3,"max":4,"step":1},{"name":"v2","min":-3,"max":4,"step":1},{"name":"v3","min":-3,"max":4,"step":1}],"derived":[{"name":"n1","expr":"u2*v3-u3*v2"},{"name":"n2","expr":"u3*v1-u1*v3"},{"name":"n3","expr":"u1*v2-u2*v1"}],"constraints":["abs(n1)+abs(n2)+abs(n3) > 0"],"answers":[{"label":"n_1","kind":"number","exprs":["n1"],"vars":[],"display":"{n1}"},{"label":"n_2","kind":"number","exprs":["n2"],"vars":[],"display":"{n2}"},{"label":"n_3","kind":"number","exprs":["n3"],"vars":[],"display":"{n3}"}],"hint":"In jeder Zeile kommen nur die beiden anderen Zeilen vor.","steps":["Zeile 1: $({u2})\\cdot({v3})-({u3})\\cdot({v2})={n1}$","Zeile 2: $({u3})\\cdot({v1})-({u1})\\cdot({v3})={n2}$","Zeile 3: $({u1})\\cdot({v2})-({u2})\\cdot({v1})={n3}$"]}
+
+== Gerade und Ebene
+FROM 6
+HOOK Eine Gerade durchstösst die Ebene, schwebt über ihr oder liegt in ihr.
+GOAL Du bestimmst die Lage einer Geraden zu einer Ebene und berechnest den Durchstosspunkt.
+T Es gibt drei Fälle: Die Gerade **schneidet** die Ebene in genau einem Punkt, sie ist **echt parallel** zur Ebene, oder sie **liegt in** der Ebene.
+T Ist die Ebene in Koordinatenform, setzt du die drei Zeilen der Geraden für $x_1$, $x_2$, $x_3$ ein. Genau ein $\lambda$ heisst Schnittpunkt. Eine falsche Aussage wie $0=5$ heisst parallel. Eine wahre wie $0=0$ heisst: $g$ liegt in $E$.
+T Schneller Test mit dem Normalenvektor: Ist $\vec n\cdot\vec u\neq 0$, gibt es einen Schnittpunkt. Ist $\vec n\cdot\vec u=0$, ist $g$ parallel oder liegt in $E$. Dann entscheidet der Stützpunkt.
+T Ist die Ebene in Parameterform, setzt du Gerade und Ebene gleich und löst drei Gleichungen mit drei Unbekannten. In der **Zeichnung** wird der Teil der Geraden hinter der Ebene gestrichelt.
+K Gerade in die Koordinatenform einsetzen.
+K $\vec n\cdot\vec u=0$: parallel oder in der Ebene.
+E Einsetzen :: $g:\ \vec x=\begin{pmatrix}0\\0\\1\end{pmatrix}+\lambda\begin{pmatrix}1\\1\\1\end{pmatrix}$, $E:\ x_1+x_2+x_3=7$: $3\lambda+1=7$, $\lambda=2$, $S(2 \mid 2 \mid 3)$
+D Durchstosspunkt :: Schnittpunkt einer Geraden mit einer Ebene
+D echt parallel zur Ebene :: die Gerade hat keinen gemeinsamen Punkt mit der Ebene
+D in der Ebene liegen :: jeder Punkt der Geraden gehört zur Ebene
+M Parallel oder in der Ebene :: \vec n\cdot\vec u=0 :: $\vec n$ ist der Normalenvektor der Ebene, $\vec u$ der Richtungsvektor der Geraden.
+B Durchstosspunkt berechnen :: $g:\ \vec x=\begin{pmatrix}0\\1\\0\end{pmatrix}+\lambda\begin{pmatrix}0\\-1\\2\end{pmatrix}$ und $E:\ x_1+3x_2-2x_3=10$ :: $S(0 \mid 2 \mid -2)$
+B> Zeilen der Geraden einsetzen. :: 0+3(1-\lambda)-2\cdot 2\lambda=10
+B> Zusammenfassen und lösen. :: 3-7\lambda=10\ \Rightarrow\ \lambda=-1
+B> In die Gerade einsetzen. :: S(0 \mid 1+1 \mid -2)=S(0 \mid 2 \mid -2)
+B> Probe in $E$. :: 0+6+4=10
+S Drei Fälle, eine Rechnung
+N $E:\ x_1+x_2-x_3=4$ und $\vec u=\begin{pmatrix}1\\1\\2\end{pmatrix}$: $\vec n\cdot\vec u=1+1-2=0$. Mit dem Stützpunkt $(1 \mid 1 \mid 1)$: $1\neq 4$, also **echt parallel**.
+N Mit dem Stützpunkt $(3 \mid 2 \mid 1)$: $3+2-1=4$. Dann **liegt die Gerade in $E$**.
+Q Du setzt eine Gerade $g$ in die Gleichung einer Ebene $E$ ein. Dabei fällt $\lambda$ weg, und es bleibt $3=8$. Was gilt?
++ $g$ ist echt parallel zu $E$
+- $g$ liegt in $E$
+- $g$ schneidet $E$ bei $\lambda=5$
+! Kein Wert von $\lambda$ erfüllt die Gleichung.
+P# $g:\ \vec x=\begin{pmatrix}1\\0\\2\end{pmatrix}+\lambda\begin{pmatrix}1\\1\\0\end{pmatrix}$ und $E:\ 2x_1+x_2+x_3=10$. Wie gross ist $\lambda$ im Schnittpunkt? :: 2 ! $2+2\lambda+\lambda+2=10$.
+P# Für welches $k$ ist $\vec u=\begin{pmatrix}1\\2\\k\end{pmatrix}$ parallel zu $E:\ 3x_1+x_2-x_3=6$? :: 5 ! $3+2-k=0$.
+S Ebene in Parameterform und Zeichnung
+N $E:\ \vec x=\lambda\begin{pmatrix}1\\0\\0\end{pmatrix}+\mu\begin{pmatrix}0\\1\\1\end{pmatrix}$ und $g:\ \vec x=\begin{pmatrix}2\\0\\3\end{pmatrix}+t\begin{pmatrix}0\\1\\0\end{pmatrix}$. Zeilen: $\lambda=2$, $\mu=t$, $\mu=3$. Also $t=3$ und **$S(2 \mid 3 \mid 3)$**.
+N Zeichnen: Ebene mit Spurpunkten, Gerade mit zwei Punkten. Den genauen Durchstosspunkt liefert die Rechnung. Du zeichnest ihn mit seinem Weg vom Ursprung aus ein.
+Q In der Zeichnung einer Ebene ist eine Gerade ab einem Punkt $D$ gestrichelt. Was bedeutet das meistens?
++ Dort verläuft sie hinter der Ebene
+- Dort ist die Gerade zu Ende
+- Dort liegt sie in der Ebene
+! $D$ ist der Durchstosspunkt. Dahinter verdeckt die Ebene die Gerade.
+P Wo durchstösst $\vec x=\begin{pmatrix}1\\2\\5\end{pmatrix}+\lambda\begin{pmatrix}0\\0\\1\end{pmatrix}$ die Ebene $x_3=3$?
++ in $(1 \mid 2 \mid 3)$
+- in $(1 \mid 2 \mid 8)$
+- in $(0 \mid 0 \mid 3)$
+! $5+\lambda=3$, also $\lambda=-2$.
+P# $E:\ \vec x=\lambda\begin{pmatrix}1\\0\\1\end{pmatrix}+\mu\begin{pmatrix}0\\1\\1\end{pmatrix}$ und $g:\ \vec x=\begin{pmatrix}1\\2\\0\end{pmatrix}+t\begin{pmatrix}0\\0\\1\end{pmatrix}$. Welche dritte Koordinate hat der Schnittpunkt? :: 3 ! $\lambda=1$, $\mu=2$, also $x_3=1+2$.
+W Hat eine Gerade zwei verschiedene Punkte mit einer Ebene gemeinsam, liegt sie ganz in ihr. :: Genau ein gemeinsamer Punkt oder alle, dazwischen gibt es nichts.
+W Ist der Richtungsvektor einer Geraden ein Vielfaches des Normalenvektors einer Ebene, steht die Gerade senkrecht auf der Ebene. :: Der Normalenvektor ist senkrecht zur Ebene.
+F Ist das Skalarprodukt aus Richtungsvektor der Geraden und Normalenvektor der Ebene null, steht die Gerade senkrecht auf der Ebene. :: Dann ist sie parallel zur Ebene oder liegt in ihr.
+F Gerade und Ebene können windschief sein. :: Eine Gerade, die nicht parallel ist, trifft die Ebene immer.
+C Der Punkt, in dem eine Gerade eine Ebene schneidet, heisst ___. :: Durchstosspunkt | Schnittpunkt :: Die Gerade geht durch die Ebene hindurch.
+O Bringe die Schritte zum Durchstosspunkt in Ordnung :: die Zeilen der Geraden in die Ebenengleichung einsetzen :: nach $\lambda$ auflösen :: $\lambda$ in die Gerade einsetzen :: den Punkt zur Probe in die Ebene einsetzen
+Z $E:\ x_3=4$ und $g:\ \vec x=\begin{pmatrix}1\\1\\1\end{pmatrix}+\lambda\begin{pmatrix}2\\5\\0\end{pmatrix}$. Wie liegt $g$ zu $E$?
++ echt parallel
+- schneidend
+- in der Ebene
+! Die Höhe von $g$ ist immer $1$.
+X Wo schneidet $\vec x=\begin{pmatrix}2\\0\\0\end{pmatrix}+\lambda\begin{pmatrix}-1\\1\\1\end{pmatrix}$ die Ebene $x_1+2x_2+x_3=6$?
++ in $(0 \mid 2 \mid 2)$
+- in $(4 \mid -2 \mid -2)$
+- in $(2 \mid 0 \mid 0)$
+! $2-\lambda+2\lambda+\lambda=6$, also $\lambda=2$.
+X $g:\ \vec x=\begin{pmatrix}1\\1\\0\end{pmatrix}+\lambda\begin{pmatrix}1\\-1\\0\end{pmatrix}$ und $E:\ x_1+x_2+5x_3=2$. Wie liegt $g$?
++ in der Ebene
+- echt parallel
+- schneidend
+! $\vec n\cdot\vec u=0$ und $1+1+0=2$.
+X Welche Gerade steht senkrecht auf $2x_1-x_2+x_3=3$?
++ $\vec x=\begin{pmatrix}0\\0\\0\end{pmatrix}+\lambda\begin{pmatrix}-2\\1\\-1\end{pmatrix}$
+- $\vec x=\begin{pmatrix}0\\0\\0\end{pmatrix}+\lambda\begin{pmatrix}1\\2\\0\end{pmatrix}$
+- $\vec x=\begin{pmatrix}2\\-1\\1\end{pmatrix}+\lambda\begin{pmatrix}0\\1\\1\end{pmatrix}$
+! Die Richtung muss ein Vielfaches von $\begin{pmatrix}2\\-1\\1\end{pmatrix}$ sein. Die anderen Richtungen sind parallel zur Ebene.
+X Eine Gerade $g$ hat die Richtung $\vec u$, eine Ebene $E$ den Normalenvektor $\vec n$. Was prüfst du, wenn $\vec n\cdot\vec u=0$ ist?
++ ob der Stützpunkt von $g$ in $E$ liegt
+- ob $\vec u$ die Länge $1$ hat
+- ob $g$ durch den Ursprung geht
+! Ja heisst: $g$ liegt in $E$. Nein heisst: echt parallel.
+FIG 2.1 1 :: Die Gerade durchstösst die Ebene im Punkt $D$.
+TPL 2:t4 2:h1 2:h2
+
+== Zwei Ebenen
+FROM 7
+HOOK Zwei Wände treffen sich nie in einem Punkt, sondern immer in einer Kante.
+GOAL Du bestimmst die Lage zweier Ebenen und berechnest ihre Schnittgerade.
+T Zwei Ebenen sind **identisch**, **echt parallel** oder sie schneiden sich in einer Geraden, der **Schnittgeraden**. Einen einzelnen gemeinsamen Punkt gibt es nicht.
+T Vergleiche die Normalenvektoren. Sind sie kollinear, sind die Ebenen parallel oder identisch. Identisch sind sie, wenn die ganze Gleichung samt rechter Seite ein Vielfaches der anderen ist.
+T Sind die Normalenvektoren nicht kollinear, gibt es eine Schnittgerade. Du hast zwei Gleichungen für drei Unbekannte. Setze eine davon gleich $t$ und drücke die anderen damit aus.
+T In der **Zeichnung** schneiden sich die Spurgeraden beider Ebenen in den Koordinatenebenen. Diese Schnittpunkte liegen auf der Schnittgeraden. Verbinde zwei davon. Sind die Spurgeraden paarweise parallel, sind die Ebenen parallel.
+K Normalenvektoren kollinear: parallel oder identisch.
+K Sonst: Schnittgerade, eine Variable gleich $t$ setzen.
+E Parallel :: $x_1+2x_2-x_3=3$ und $2x_1+4x_2-2x_3=5$: Links Faktor $2$, rechts nicht.
+D Schnittgerade :: alle gemeinsamen Punkte zweier sich schneidender Ebenen
+D echt parallele Ebenen :: Ebenen ohne gemeinsamen Punkt
+D identische Ebenen :: zwei Gleichungen für dieselbe Ebene
+M Parallel oder identisch :: \vec n_2=k\cdot\vec n_1 :: Identisch, wenn auch $d_2=k\cdot d_1$ gilt. Sonst echt parallel.
+B Schnittgerade berechnen :: $E:\ x_1+x_2+x_3=4$ und $F:\ x_1-x_2=2$ :: $\vec x=\begin{pmatrix}2\\0\\2\end{pmatrix}+t\begin{pmatrix}1\\1\\-2\end{pmatrix}$
+B> Eine Variable frei wählen. :: x_2=t
+B> Aus $F$ folgt $x_1$. :: x_1=2+t
+B> In $E$ einsetzen. :: x_3=4-(2+t)-t=2-2t
+B> Als Gerade schreiben. :: \vec x=\begin{pmatrix}2\\0\\2\end{pmatrix}+t\cdot\begin{pmatrix}1\\1\\-2\end{pmatrix}
+S Normalenvektoren vergleichen
+N $E:\ 2x_1-x_2+x_3=4$ und $F:\ -4x_1+2x_2-2x_3=-8$: Der Faktor ist überall $-2$, auch rechts. Die Ebenen sind **identisch**.
+N Stünde rechts $-5$, wären sie echt parallel.
+N Zwei Ebenen stehen senkrecht aufeinander, wenn ihre Normalenvektoren senkrecht stehen.
+Q Wie liegen $x_1+x_2+x_3=1$ und $3x_1+3x_2+3x_3=1$?
++ echt parallel
+- identisch
+- sie schneiden sich
+! Links ist der Faktor $3$, rechts $1$.
+P# $E:\ x_1+2x_2+3x_3=5$ und $F:\ 2x_1+4x_2+6x_3=d$ sind identisch. Wie gross ist $d$? :: 10 ! Der Faktor ist $2$.
+P Welche Ebene schneidet $x_1+x_2=3$ in einer Geraden?
++ $x_1-x_2=3$
+- $2x_1+2x_2=3$
+- $-x_1-x_2=3$
+! Nur hier sind die Normalenvektoren nicht kollinear.
+S Die Schnittgerade
+N $x_3=2$ und $x_1+x_2+x_3=5$: Setze $x_1=t$. Dann ist $x_2=3-t$, also $\vec x=\begin{pmatrix}0\\3\\2\end{pmatrix}+t\begin{pmatrix}1\\-1\\0\end{pmatrix}$.
+N **Probe**: Die Richtung muss senkrecht auf beiden Normalenvektoren stehen: $1-1+0=0$ und $0=0$.
+Q Welche Richtung hat die Schnittgerade von $x_1=3$ und $x_2=1$?
++ $\begin{pmatrix}0\\0\\1\end{pmatrix}$
+- $\begin{pmatrix}3\\1\\0\end{pmatrix}$
+- $\begin{pmatrix}1\\1\\0\end{pmatrix}$
+! $x_1$ und $x_2$ sind fest, nur $x_3$ ist frei.
+P# $E:\ x_1+x_2+x_3=6$ und $F:\ x_1-x_3=0$. Die Schnittgerade enthält einen Punkt mit $x_3=1$. Wie gross ist dort $x_2$? :: 4 ! $x_1=1$, also $x_2=6-1-1$.
+P In einer Zeichnung treffen sich die Spurgeraden zweier Ebenen in der $x_1x_2$-Ebene im Punkt $P$. Was ist $P$?
++ ein Punkt der Schnittgeraden
+- der einzige gemeinsame Punkt
+- ein Spurpunkt auf der $x_3$-Achse
+! $P$ gehört zu beiden Ebenen, also zur Schnittgeraden.
+W Zwei Ebenen können nicht windschief sein. :: Sind sie nicht parallel, schneiden sie sich immer in einer Geraden.
+W Die Richtung der Schnittgeraden steht senkrecht auf beiden Normalenvektoren. :: Darum liefert auch $\vec n_1\times\vec n_2$ diese Richtung.
+F Zwei Ebenen können genau einen Punkt gemeinsam haben. :: Gemeinsam haben sie keinen Punkt, eine Gerade oder alle Punkte.
+F Sind die Normalenvektoren kollinear, sind die Ebenen immer identisch. :: Sie können auch echt parallel sein.
+C Zwei nicht parallele Ebenen schneiden sich in einer ___. :: Geraden | Schnittgeraden :: Wie die Kante zwischen zwei Wänden.
+O Bringe die Schritte zur Schnittgeraden in Ordnung :: prüfen, dass die Normalenvektoren nicht kollinear sind :: eine Variable gleich $t$ setzen :: die anderen zwei Variablen durch $t$ ausdrücken :: als Parametergleichung schreiben
+Z Wie liegen $x_2=1$ und $x_2=4$ zueinander?
++ echt parallel
+- identisch
+- sie schneiden sich
+! Gleicher Normalenvektor, verschiedene Werte.
+X Welche Gerade ist die Schnittgerade von $x_3=0$ und $2x_1+x_2+x_3=4$?
++ $\vec x=\begin{pmatrix}2\\0\\0\end{pmatrix}+t\begin{pmatrix}1\\-2\\0\end{pmatrix}$
+- $\vec x=\begin{pmatrix}2\\0\\0\end{pmatrix}+t\begin{pmatrix}2\\1\\0\end{pmatrix}$
+- $\vec x=\begin{pmatrix}0\\0\\4\end{pmatrix}+t\begin{pmatrix}1\\-2\\0\end{pmatrix}$
+! $2\cdot 2=4$, und $2\cdot 1-2=0$. Der Punkt $(0 \mid 0 \mid 4)$ hat nicht $x_3=0$.
+X Wie liegen $x_1-2x_2+x_3=3$ und $-2x_1+4x_2-2x_3=-6$?
++ identisch
+- echt parallel
+- sie schneiden sich
+! Der Faktor $-2$ passt auch rechts.
+X Welche Ebenen stehen senkrecht aufeinander?
++ $x_1+x_2=1$ und $x_1-x_2=7$
+- $x_1+x_2=1$ und $x_1+x_2=7$
+- $x_1+x_2=1$ und $x_2+x_3=7$
+! $\begin{pmatrix}1\\1\\0\end{pmatrix}\cdot\begin{pmatrix}1\\-1\\0\end{pmatrix}=0$.
+X In einer Zeichnung sind alle drei Spurgeraden einer Ebene $E$ parallel zu denen einer Ebene $F$, aber nicht gleich. Was gilt?
++ Die Ebenen sind echt parallel
+- Die Ebenen sind identisch
+- Die Ebenen schneiden sich
+! Parallele Ebenen schneiden jede Koordinatenebene in parallelen Geraden.
+TPL 2:h3

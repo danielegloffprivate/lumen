@@ -1,0 +1,232 @@
+# Kreise und ihre Tangenten | ⭕
+SUM Kreisgleichungen aufstellen und lesen und die Gleichungen von Tangenten in einem Kreispunkt und von einem äusseren Punkt aus bestimmen.
+SRC Serlo – Tangente an Kreis | https://de.serlo.org/mathe/1647/tangente-an-kreis
+LIC CC BY-SA 4.0
+
+== Die Kreisgleichung
+FROM 1
+HOOK Ein Kreis ist Pythagoras, der einmal rundherum läuft.
+GOAL Du stellst die Gleichung eines Kreises auf und liest Mittelpunkt und Radius ab.
+T Auf einem Kreis liegen alle Punkte, die vom **Mittelpunkt** $M(u \mid v)$ denselben Abstand $r$ haben. $r$ heisst **Radius**. Der Abstand eines Punktes $(x \mid y)$ von $M$ kommt von Pythagoras. So entsteht die **kartesische Kreisgleichung** $(x-u)^2+(y-v)^2=r^2$.
+T Achte auf die Vorzeichen: In der Klammer steht **minus** die Koordinate von $M$. Rechts steht das Quadrat des Radius.
+T Ausmultipliziert sieht die Gleichung so aus: $x^2+y^2+ax+by+c=0$. Um $M$ und $r$ wieder zu finden, bildest du **quadratische Ergänzungen**: Aus $x^2-6x$ wird $(x-3)^2-9$.
+K $(x-u)^2+(y-v)^2=r^2$
+K Vorzeichen in der Klammer umdrehen: $(y+3)^2$ gehört zu $v=-3$.
+K Rechts steht $r^2$, nicht $r$.
+E Ablesen :: $(x-2)^2+(y+3)^2=25$ hat $M(2 \mid -3)$ und $r=5$.
+D Kreis :: alle Punkte der Ebene mit demselben Abstand von einem Mittelpunkt
+D Radius :: Abstand der Kreispunkte vom Mittelpunkt
+D quadratische Ergänzung :: einen Term wie $x^2-6x$ als $(x-3)^2-9$ schreiben
+M Kreisgleichung :: (x-u)^2+(y-v)^2=r^2 :: Mittelpunkt $M(u \mid v)$, Radius $r>0$.
+M Mittelpunkt im Ursprung :: x^2+y^2=r^2 :: Sonderfall $u=v=0$.
+B Mittelpunkt und Radius finden :: Bestimme $M$ und $r$ von $x^2+y^2-6x+4y-12=0$. :: $M(3 \mid -2)$, $r=5$
+B> Nach $x$ und $y$ ordnen. :: (x^2-6x)+(y^2+4y)=12
+B> Halbe Faktoren quadrieren und auf beiden Seiten addieren. :: (x^2-6x+9)+(y^2+4y+4)=12+9+4
+B> Als Quadrate schreiben. :: (x-3)^2+(y+2)^2=25
+B> Ablesen. :: M(3 \mid -2),\quad r=\sqrt{25}=5
+S Aufstellen und ablesen
+N $M(4 \mid -1)$ und $r=3$ geben $(x-4)^2+(y+1)^2=9$.
+N Kennst du statt $r$ einen Punkt auf dem Kreis, berechne den Abstand zu $M$. Für $M(1 \mid 2)$ und $P(4 \mid 6)$ ist $r^2=3^2+4^2=25$. **Die Wurzel brauchst du gar nicht.**
+Q Welche Gleichung hat der Kreis mit $M(-2 \mid 5)$ und $r=4$?
++ $(x+2)^2+(y-5)^2=16$
+- $(x-2)^2+(y+5)^2=16$
+- $(x+2)^2+(y-5)^2=4$
+! $x-(-2)=x+2$, und rechts steht $4^2$.
+P# Ein Kreis mit $M(1 \mid 1)$ geht durch $P(6 \mid 13)$. Wie gross ist sein Radius? :: 13 ! $\sqrt{25+144}=13$.
+P# Welchen Radius hat $x^2+(y-7)^2=49$? :: 7 ! $r=\sqrt{49}$.
+S Ausmultiplizierte Gleichungen
+N $x^2+y^2+8x-2y+8=0$: $(x+4)^2+(y-1)^2=-8+16+1=9$. Also $M(-4 \mid 1)$ und $r=3$.
+N Nicht jede solche Gleichung ist ein Kreis. Kommt rechts eine **negative Zahl** heraus, gibt es keinen einzigen Punkt. Bei null bleibt nur der Mittelpunkt.
+Q Welchen Mittelpunkt hat $x^2+y^2-10x+6y=2$?
++ $M(5 \mid -3)$
+- $M(-5 \mid 3)$
+- $M(10 \mid -6)$
+! Die Hälfte der Faktoren mit umgekehrtem Vorzeichen.
+P# Welchen Radius hat $x^2+y^2-10x+6y=2$? :: 6 ! $2+25+9=36$.
+P Was beschreibt $x^2+y^2+2x+5=0$?
++ gar keinen Punkt
+- einen Kreis mit $r=2$
+- einen Kreis mit $r=\sqrt5$
+! $(x+1)^2+y^2=-4$ ist unmöglich.
+W $x^2+y^2=10$ beschreibt einen Kreis mit $r=\sqrt{10}$. :: Rechts steht $r^2=10$.
+W Die Punkte $(5 \mid 0)$ und $(-3 \mid 4)$ liegen beide auf $x^2+y^2=25$. :: $25+0=25$ und $9+16=25$.
+F $(x-3)^2+(y-4)^2=10$ hat den Radius $10$. :: Der Radius ist $\sqrt{10}$.
+F $(x+1)^2+y^2=4$ hat den Mittelpunkt $(1 \mid 0)$. :: Er liegt bei $(-1 \mid 0)$.
+C Auf der rechten Seite der Kreisgleichung steht das Quadrat des ___. :: Radius :: Abstand vom Mittelpunkt zum Rand.
+O Bringe die Schritte in Ordnung: Mittelpunkt aus der ausmultiplizierten Gleichung :: nach $x$ und $y$ ordnen :: beide Terme quadratisch ergänzen :: als zwei Quadrate schreiben :: Mittelpunkt und Radius ablesen
+Z Welcher Kreis hat den Mittelpunkt im Ursprung und $r=3$?
++ $x^2+y^2=9$
+- $x^2+y^2=3$
+- $(x-3)^2+(y-3)^2=9$
+! $3^2=9$.
+X Was ergibt $x^2+12x$ nach quadratischer Ergänzung?
++ $(x+6)^2-36$
+- $(x+12)^2-144$
+- $(x+6)^2+36$
+! $(x+6)^2=x^2+12x+36$, also musst du $36$ abziehen.
+X $A(1 \mid 0)$ und $B(7 \mid 8)$ sind Enden eines Durchmessers. Welche Gleichung hat der Kreis?
++ $(x-4)^2+(y-4)^2=25$
+- $(x-4)^2+(y-4)^2=100$
+- $(x-3)^2+(y-4)^2=25$
+! Mitte $(4 \mid 4)$, Durchmesser $10$, Radius $5$.
+X Welcher Punkt liegt auf $(x-1)^2+(y+2)^2=20$?
++ $(3 \mid 2)$
+- $(5 \mid 1)$
+- $(1 \mid 2)$
+! $4+16=20$.
+X Welchen Radius hat $x^2+y^2-4y=0$?
++ $2$
+- $4$
+- $0$
+! $x^2+(y-2)^2=4$.
+FIG 1.1 0
+TPL 1:t1 1:t2 1:t3 1:h1
+
+== Tangente in einem Kreispunkt
+FROM 1
+HOOK Ein Stein an der Schnur, die reisst, fliegt geradeaus weiter: genau auf der Tangente.
+GOAL Du stellst die Gleichung der Tangente in einem Punkt des Kreises auf.
+T Eine **Tangente** berührt den Kreis in genau einem Punkt, dem **Berührpunkt** $B$. Sie steht dort senkrecht auf dem Radius.
+T Der Vektor $\overrightarrow{MB}$ ist also ein **Normalenvektor** der Tangente. Mit ihm und dem Punkt $B$ hast du alles für die Koordinatenform. Löst du sie nach $y$ auf, entsteht $y=kx+c$ mit der Steigung $k$. Dieses $c$ ist der $y$-Achsenabschnitt, nicht die Zahl rechts in $ax+by=c$.
+T Prüfe zuerst, ob $B$ wirklich auf dem Kreis liegt. Sonst gibt es in $B$ keine Tangente.
+K Tangente $\perp$ Radius im Berührpunkt.
+K $\vec n=\overrightarrow{MB}$, dann $B$ einsetzen.
+E Ursprungskreis :: Kreis $x^2+y^2=25$, $B(3 \mid 4)$: $\vec n=\begin{pmatrix}3\\4\end{pmatrix}$, Tangente $3x+4y=25$
+D Tangente :: Gerade, die den Kreis in genau einem Punkt berührt
+D Berührpunkt :: gemeinsamer Punkt von Tangente und Kreis
+D Radiusvektor :: Vektor vom Mittelpunkt zu einem Punkt auf dem Kreis
+M Tangente in B :: (x_B-u)(x-u)+(y_B-v)(y-v)=r^2 :: Kreis mit $M(u \mid v)$ und Radius $r$, Berührpunkt $B(x_B \mid y_B)$.
+B Tangente aufstellen :: Kreis $(x-1)^2+(y-2)^2=25$, $B(4 \mid 6)$. Wie lautet die Tangente in $B$? :: $3x+4y=36$
+B> Prüfen, ob $B$ auf dem Kreis liegt. :: 3^2+4^2=25
+B> Normalenvektor berechnen. :: \vec n=\overrightarrow{MB}=\begin{pmatrix}3\\4\end{pmatrix}
+B> $B$ einsetzen. :: c=3\cdot 4+4\cdot 6=36
+B> Gleichung schreiben. :: 3x+4y=36
+S Der Radius zeigt die Richtung
+N Kreis $x^2+y^2=10$, $B(1 \mid -3)$: $1+9=10$, der Punkt liegt darauf. $\vec n=\begin{pmatrix}1\\-3\end{pmatrix}$ und $c=1+9=10$. Tangente: $x-3y=10$.
+N Liegt $M$ im Ursprung, ist die Tangente einfach $x_Bx+y_By=r^2$. Liegt $M$ woanders, brauchst du **$\overrightarrow{MB}$**, nicht $\overrightarrow{OB}$.
+Q Welche Tangente hat $x^2+y^2=13$ in $B(2 \mid 3)$?
++ $2x+3y=13$
+- $3x-2y=0$
+- $3x+2y=13$
+! $\vec n=\begin{pmatrix}2\\3\end{pmatrix}$ und $c=4+9$. Die Gerade $3x-2y=0$ geht durch $M$, sie ist keine Tangente.
+P# Die Tangente an $x^2+y^2=100$ in $B(-6 \mid 8)$ heisst $-6x+8y=c$. Wie gross ist $c$? :: 100 ! $36+64=100$.
+P# Welche Steigung hat die Tangente an $x^2+y^2=25$ in $B(3 \mid 4)$? :: -3/4 ! Der Radius hat die Steigung $\frac43$, die Tangente steht senkrecht dazu.
+S Kreise mit anderem Mittelpunkt
+N $(x-2)^2+(y+1)^2=20$, $B(4 \mid 3)$: $\vec n=\begin{pmatrix}4-2\\3-(-1)\end{pmatrix}=\begin{pmatrix}2\\4\end{pmatrix}$. $c=2\cdot 4+4\cdot 3=20$. Gekürzt: **$x+2y=10$**.
+N Liegt $B$ genau rechts, links, über oder unter $M$, ist die Tangente senkrecht oder waagrecht.
+Q Kreis mit $M(3 \mid 1)$, Berührpunkt $B(3 \mid 6)$. Wie lautet die Tangente?
++ $y=6$
+- $x=3$
+- $y=6x$
+! $\overrightarrow{MB}=\begin{pmatrix}0\\5\end{pmatrix}$ zeigt nach oben. Die Tangente ist waagrecht.
+P# Kreis mit $M(-1 \mid 2)$, $B(1 \mid 5)$. Die Tangente heisst $2x+3y=c$. Wie gross ist $c$? :: 17 ! $2\cdot 1+3\cdot 5=17$.
+P# Kreis mit $M(0 \mid 3)$, Tangente $4x-3y=16$. Wie gross ist der Radius? :: 5 ! Abstand von $M$ zur Tangente: $\frac{|0-9-16|}{5}=5$.
+W Der Abstand des Mittelpunkts von einer Tangente ist gleich dem Radius. :: Der Radius zum Berührpunkt ist das Lot.
+W Die Tangenten in den beiden Enden eines Durchmessers sind parallel. :: Beide stehen senkrecht auf derselben Geraden.
+F Ein Kreis hat den Mittelpunkt $M$. Dann ist $\overrightarrow{MB}$ ein Richtungsvektor der Tangente in $B$. :: Er ist ein Normalenvektor.
+F Jede Gerade durch einen Kreispunkt $B$ ist eine Tangente. :: Alle anderen Geraden durch $B$ schneiden den Kreis ein zweites Mal.
+C Eine Tangente steht im Berührpunkt senkrecht auf dem ___. :: Radius :: Er verbindet den Mittelpunkt mit dem Berührpunkt.
+O Bringe die Schritte zur Tangente in Ordnung :: prüfen, ob $B$ auf dem Kreis liegt :: $\overrightarrow{MB}$ als Normalenvektor berechnen :: $B$ einsetzen und $c$ bestimmen
+Z Kreis $x^2+y^2=4$, $B(2 \mid 0)$. Wie lautet die Tangente?
++ $x=2$
+- $y=2$
+- $y=0$
+! Der Radius liegt auf der $x$-Achse, die Tangente ist senkrecht.
+X Welche Tangente hat $(x-1)^2+(y-1)^2=5$ in $B(3 \mid 2)$?
++ $2x+y=8$
+- $3x+2y=13$
+- $x-2y=-1$
+! $\vec n=\begin{pmatrix}2\\1\end{pmatrix}$ und $c=6+2$.
+X Ein Kreis um $M(0 \mid 0)$ berührt die Gerade $3x+4y=30$. Wie gross ist $r$?
++ $6$
+- $30$
+- $5$
+! $\frac{30}{5}=6$.
+X Kreis mit $M(2 \mid 2)$ und $B(5 \mid -2)$. Welcher Vektor ist Richtungsvektor der Tangente in $B$?
++ $\begin{pmatrix}4\\3\end{pmatrix}$
+- $\begin{pmatrix}3\\-4\end{pmatrix}$
+- $\begin{pmatrix}5\\-2\end{pmatrix}$
+! $\overrightarrow{MB}=\begin{pmatrix}3\\-4\end{pmatrix}$, senkrecht dazu steht $\begin{pmatrix}4\\3\end{pmatrix}$.
+X Warum hat $x^2+y^2=25$ in $(2 \mid 3)$ keine Tangente?
++ Der Punkt liegt nicht auf dem Kreis
+- Der Punkt liegt zu nah am Rand
+- Der Radius ist dort waagrecht
+! $4+9=13\neq 25$.
+FIG 2.0 intro
+FIG 2.1 0 :: Die Tangente $3x+4y=25$ berührt den Kreis nur in $B(3 \mid 4)$. Der Radius von $M$ zu $B$ steht senkrecht auf ihr.
+TPL 2:t4 2:t5 2:h4
+
+== Tangenten von aussen und mit gegebener Richtung
+FROM 1
+HOOK Von einem Punkt ausserhalb gibt es immer genau zwei Tangenten an den Kreis.
+GOAL Du bestimmst die Tangenten von einem äusseren Punkt aus und Tangenten mit vorgegebener Richtung.
+T Liegt $Q$ **ausserhalb** des Kreises, gibt es zwei Tangenten durch $Q$. In jedem Berührpunkt $B$ liegt ein rechter Winkel zwischen $\overrightarrow{MB}$ und $\overrightarrow{QB}$. Also liegen beide Berührpunkte auf dem **Thaleskreis** über der Strecke $MQ$.
+T Ziehst du die Gleichungen der beiden Kreise voneinander ab, fallen $x^2$ und $y^2$ weg. Übrig bleibt die Gerade durch beide Berührpunkte. Sie heisst **Polare** von $Q$, und $Q$ heisst dazu **Pol**. Schneide sie mit dem Kreis, und du hast die Berührpunkte.
+T Ist statt $Q$ die **Richtung** gegeben, kennst du $a$ und $b$ in $ax+by=c$. Jetzt muss der Abstand von $M$ zur Geraden gleich $r$ sein. Das ergibt zwei Werte für $c$.
+K Zwei Tangenten von aussen, keine von innen.
+K Polare mit Kreis schneiden ergibt die Berührpunkte.
+K Gegebene Richtung: Abstand von $M$ gleich $r$.
+E Polare :: Kreis $x^2+y^2=25$, $Q(7 \mid 1)$: $7x+y=25$
+D Thaleskreis :: Kreis über einer Strecke als Durchmesser; jeder andere Punkt auf ihm sieht die Strecke unter einem rechten Winkel
+D Polare :: Gerade durch die beiden Berührpunkte der Tangenten von $Q$ aus
+D Tangentenabschnitt :: Strecke von $Q$ bis zum Berührpunkt
+M Polare von Q :: (x_Q-u)(x-u)+(y_Q-v)(y-v)=r^2 :: Dieselbe Form wie die Tangente, aber mit dem äusseren Punkt $Q$.
+M Länge des Tangentenabschnitts :: |QB|=\sqrt{|MQ|^2-r^2} :: Pythagoras im rechtwinkligen Dreieck $MBQ$.
+B Tangenten von aussen :: Kreis $x^2+y^2=25$, $Q(7 \mid 1)$. Bestimme beide Tangenten. :: $3x+4y=25$ und $4x-3y=25$
+B> Polare aufstellen. :: 7x+y=25\ \Rightarrow\ y=25-7x
+B> In den Kreis einsetzen. :: x^2+(25-7x)^2=25
+B> Ausmultiplizieren und durch $50$ teilen. :: 50x^2-350x+600=0\ \Rightarrow\ x^2-7x+12=0
+B> Lösen und $y$ berechnen. :: x=3,\ y=4\quad\text{und}\quad x=4,\ y=-3
+B> Tangenten in $B_1(3 \mid 4)$ und $B_2(4 \mid -3)$. :: 3x+4y=25,\quad 4x-3y=25
+S Über die Berührpunkte
+N Woher kommt die Polare? Der Thaleskreis über $MQ$ mit $M(0 \mid 0)$ und $Q(7 \mid 1)$ hat die Gleichung $x^2+y^2-7x-y=0$. Ziehst du sie von $x^2+y^2=25$ ab, bleibt **$7x+y=25$**.
+N Kontrolle: $Q(7 \mid 1)$ muss auf beiden Tangenten liegen. $21+4=25$ und $28-3=25$.
+Q Kreis $x^2+y^2=9$ und $Q(3 \mid 5)$. Wie lautet die Polare?
++ $3x+5y=9$
+- $3x+5y=34$
+- $5x-3y=9$
+! $x_Qx+y_Qy=r^2$.
+P# Kreis mit $r=5$ um $M(0 \mid 0)$, $Q(13 \mid 0)$. Wie lang ist der Tangentenabschnitt? :: 12 ! $\sqrt{169-25}=12$.
+P# Kreis $x^2+y^2=25$ und $Q(x \mid 5)$: Eine Tangente ist $y=5$. Die andere berührt in $(4 \mid -3)$. Wie gross ist $x$? :: 10 ! $4x-3\cdot 5=25$, also $4x=40$.
+S Gegebene Richtung
+N Gesucht sind die Tangenten an $x^2+y^2=4$ parallel zu $3x+4y=0$. Ansatz: $3x+4y=c$ mit $\frac{|c|}{5}=2$. Also **$c=10$ und $c=-10$**.
+N Mit $M(1 \mid 2)$ und $r=3$ und derselben Richtung: $\frac{|3+8-c|}{5}=3$, also $11-c=\pm 15$. Das gibt $c=-4$ und $c=26$.
+Q Welche Tangenten an $x^2+y^2=1$ sind parallel zu $y=7$?
++ $y=1$ und $y=-1$
+- $y=7$ und $y=-7$
+- $x=1$ und $x=-1$
+! Waagrechte Geraden im Abstand $1$ vom Ursprung.
+P# Die Gerade $4x-3y=c$ mit $c>0$ berührt $x^2+y^2=9$. Wie gross ist $c$? :: 15 ! $\frac{c}{5}=3$.
+P# Die Gerade $y=x+q$ mit $q>0$ berührt $x^2+y^2=8$. Wie gross ist $q$? :: 4 ! $x-y=-q$: $\frac{q}{\sqrt2}=\sqrt8$, also $q=\sqrt{16}$.
+W Die beiden Tangentenabschnitte von einem äusseren Punkt $Q$ aus sind gleich lang. :: Beide sind $\sqrt{|MQ|^2-r^2}$ lang.
+W Zu jeder Richtung gibt es genau zwei Tangenten an einen Kreis. :: Sie berühren ihn auf gegenüberliegenden Seiten.
+F Von einem Punkt im Inneren des Kreises gibt es eine Tangente. :: Jede Gerade durch ihn schneidet den Kreis zweimal.
+F Die Polare eines Punktes $Q$ geht durch $Q$, wenn $Q$ ausserhalb liegt. :: Sie geht durch die beiden Berührpunkte, nicht durch $Q$.
+C Die Gerade durch beide Berührpunkte der Tangenten von einem Punkt aus heisst ___. :: Polare :: Der Punkt, von dem die Tangenten ausgehen, heisst Pol.
+O Bringe die Schritte zu den Tangenten von aussen in Ordnung :: die Polare von $Q$ aufstellen :: die Polare mit dem Kreis schneiden :: in jedem Berührpunkt die Tangente aufstellen :: kontrollieren, ob $Q$ auf beiden Tangenten liegt
+Z Wie viele Tangenten gibt es durch einen Punkt, der genau auf dem Kreis liegt?
++ eine
+- keine
+- zwei
+! Nur die Tangente in diesem Punkt selbst.
+X Kreis mit $M(0 \mid 0)$ und $r=6$, $Q(0 \mid 10)$. Wie lang ist der Tangentenabschnitt?
++ $8$
+- $4$
+- $\sqrt{136}$
+! $\sqrt{100-36}=8$.
+X Kreis $x^2+y^2=5$, $Q(3 \mid 1)$. Welche Gerade ist eine Tangente durch $Q$?
++ $2x-y=5$
+- $3x+y=5$
+- $x-3y=0$
+! $6-1=5$, und der Abstand vom Ursprung ist $\frac{5}{\sqrt5}=\sqrt5$. $3x+y=5$ ist die Polare.
+X Welche Werte von $c$ machen $5x+12y=c$ zur Tangente an $x^2+y^2=4$?
++ $26$ und $-26$
+- $2$ und $-2$
+- $13$ und $-13$
+! $\frac{|c|}{13}=2$.
+X Warum liegen die Berührpunkte der Tangenten von $Q$ an einen Kreis um $M$ auf dem Thaleskreis über $MQ$?
++ Bei ihnen liegt ein rechter Winkel
+- Sie sind von $Q$ und $M$ gleich weit entfernt
+- Sie halbieren die Strecke $MQ$
+! Der Radius steht senkrecht auf der Tangente.
+TPL 2:t6 2:h2

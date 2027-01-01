@@ -1,0 +1,230 @@
+# Flächen mit Vektoren berechnen | 🔷
+SUM Flächen von Parallelogrammen, Dreiecken und Vierecken in der Ebene mit der Determinante und mit dem Sinus berechnen.
+SRC Serlo – Flächeninhalt eines Dreiecks im Koordinatensystem | https://de.serlo.org/mathe/2021/flaecheninhalt-eines-dreiecks-im-koordinatensystem
+SRC Serlo – Flächenberechnung in der analytischen Geometrie | https://de.serlo.org/mathe/2097/flaechenberechnung-in-der-analytischen-geometrie
+SRC Serlo – Vektor- oder Kreuzprodukt | https://de.serlo.org/mathe/1761/vektor-oder-kreuzprodukt
+LIC CC BY-SA 4.0
+
+== Die Determinante misst eine Fläche
+FROM 2 1
+HOOK Zwei Produkte, eine Differenz: Mehr braucht es nicht für eine schiefe Fläche.
+GOAL Du berechnest die Fläche des Parallelogramms und des Dreiecks, das zwei Vektoren aufspannen.
+T Zwei Vektoren $\vec a$ und $\vec b$ mit gemeinsamem Anfang **spannen** ein Parallelogramm auf. Seine Fläche steckt in der **Determinante** $a_1b_2-a_2b_1$: links oben mal rechts unten minus links unten mal rechts oben.
+T Die Determinante kann negativ sein, eine Fläche nicht. Darum nimmst du den **Betrag**: $A=|a_1b_2-a_2b_1|$.
+T Die Diagonale teilt das Parallelogramm in zwei gleich grosse Dreiecke. Die Fläche des Dreiecks ist also die Hälfte.
+K Parallelogramm: $|a_1b_2-a_2b_1|$
+K Dreieck: die Hälfte davon.
+K Kollineare Vektoren haben die Determinante $0$.
+E Parallelogramm :: $\vec a=\begin{pmatrix}4\\1\end{pmatrix}$, $\vec b=\begin{pmatrix}1\\3\end{pmatrix}$: $A=|4\cdot 3-1\cdot 1|=11$
+D Determinante :: die Zahl $a_1b_2-a_2b_1$ zu zwei Vektoren der Ebene
+D aufspannen :: zwei Vektoren bilden mit gemeinsamem Anfang zwei Seiten einer Figur
+D Betrag :: Zahl ohne ihr Vorzeichen, zum Beispiel $|-7|=7$
+M Determinante :: \det(\vec a,\vec b)=\begin{vmatrix}a_1&b_1\\a_2&b_2\end{vmatrix}=a_1b_2-a_2b_1 :: Die Vektoren stehen in den Spalten.
+M Fläche des Parallelogramms :: A=|a_1b_2-a_2b_1| :: Immer mit Betrag.
+M Fläche des Dreiecks :: A=\tfrac12\,|a_1b_2-a_2b_1| :: Die Hälfte des Parallelogramms.
+B Warum die Formel stimmt :: Leite die Formel her. Das Parallelogramm hat die Grundseite $|\vec a|$. :: $A=|a_1b_2-a_2b_1|$
+B> Einen gleich langen Vektor senkrecht zu $\vec a$ nehmen. :: \vec n=\begin{pmatrix}-a_2\\a_1\end{pmatrix},\quad |\vec n|=|\vec a|
+B> Die Höhe ist der Schatten von $\vec b$ auf der Richtung von $\vec n$. :: h=\frac{|\vec n\cdot\vec b|}{|\vec n|}
+B> Grundseite mal Höhe, die Normen kürzen sich. :: A=|\vec a|\cdot h=|\vec n\cdot\vec b|
+B> Skalarprodukt ausrechnen. :: |-a_2b_1+a_1b_2|=|a_1b_2-a_2b_1|
+S Über Kreuz rechnen
+N $\vec a=\begin{pmatrix}5\\2\end{pmatrix}$ und $\vec b=\begin{pmatrix}1\\4\end{pmatrix}$: $5\cdot 4-2\cdot 1=18$. Das Parallelogramm hat die Fläche $18$, das Dreieck $9$.
+N Vertauschst du die Vektoren, ergibt sich $1\cdot 2-4\cdot 5=-18$. Nur das **Vorzeichen** ändert sich. Mit dem Betrag ist die Fläche gleich.
+Q Welche Fläche hat das Parallelogramm aus $\begin{pmatrix}3\\-1\end{pmatrix}$ und $\begin{pmatrix}2\\4\end{pmatrix}$?
++ $14$
+- $10$
+- $2$
+! $3\cdot 4-(-1)\cdot 2=12+2=14$.
+P# Welche Fläche hat das Dreieck aus $\begin{pmatrix}6\\0\end{pmatrix}$ und $\begin{pmatrix}2\\5\end{pmatrix}$? :: 15 ! $\frac12\cdot|6\cdot 5-0\cdot 2|=15$.
+P# Berechne die Determinante zu $\vec a=\begin{pmatrix}1\\4\end{pmatrix}$ und $\vec b=\begin{pmatrix}3\\2\end{pmatrix}$. :: -10 ! $1\cdot 2-4\cdot 3=-10$. Die Fläche wäre $10$.
+S Wenn null herauskommt
+N $\begin{pmatrix}2\\3\end{pmatrix}$ und $\begin{pmatrix}4\\6\end{pmatrix}$: $2\cdot 6-3\cdot 4=0$. Die Vektoren sind **kollinear**. Das Parallelogramm ist flachgedrückt und hat keine Fläche.
+N So prüfst du schnell, ob zwei Vektoren parallel sind: Determinante null heisst kollinear. Skalarprodukt null heisst senkrecht.
+Q# Für welches $t$ sind $\begin{pmatrix}3\\t\end{pmatrix}$ und $\begin{pmatrix}1\\4\end{pmatrix}$ kollinear? :: 12 ! $3\cdot 4-t\cdot 1=0$.
+P Die Fläche des Dreiecks aus $\vec a$ und $\vec b$ ist $7$. Wie gross ist sie für $2\vec a$ und $\vec b$?
++ $14$
+- $7$
+- $28$
+! Die Grundseite verdoppelt sich, die Höhe bleibt.
+P# Für welches positive $t$ hat das Parallelogramm aus $\begin{pmatrix}t\\1\end{pmatrix}$ und $\begin{pmatrix}2\\3\end{pmatrix}$ die Fläche $10$? :: 4 ! $3t-2=10$, also $t=4$.
+W Die Determinante kann negativ sein. :: Das hängt von der Reihenfolge der Vektoren ab.
+W Das Dreieck ist halb so gross wie das Parallelogramm aus denselben Vektoren. :: Die Diagonale halbiert das Parallelogramm.
+F Ist die Determinante null, stehen die Vektoren senkrecht. :: Dann sind sie parallel. Für senkrecht ist das Skalarprodukt zuständig.
+F Das Parallelogramm aus $\vec a$ und $\vec b$ hat die Fläche $|a_1b_1-a_2b_2|$. :: Gerechnet wird über Kreuz: $|a_1b_2-a_2b_1|$.
+C Von der Determinante nimmst du für die Fläche den ___. :: Betrag :: Er entfernt ein Minus.
+Z Welche Fläche hat das Dreieck aus $\begin{pmatrix}4\\2\end{pmatrix}$ und $\begin{pmatrix}1\\3\end{pmatrix}$?
++ $5$
+- $10$
+- $7$
+! $\frac12\cdot|12-2|=5$.
+X Welche Fläche hat das Parallelogramm aus $\begin{pmatrix}-2\\5\end{pmatrix}$ und $\begin{pmatrix}3\\1\end{pmatrix}$?
++ $17$
+- $13$
+- $8{,}5$
+! $-2\cdot 1-5\cdot 3=-17$, mit Betrag $17$.
+X Welche Fläche hat das Dreieck $O(0 \mid 0)$, $B(7 \mid 1)$, $C(3 \mid 5)$?
++ $16$
+- $32$
+- $19$
+! $\frac12\cdot|35-3|=16$.
+X Welche zwei Vektoren spannen keine Fläche auf?
++ $\begin{pmatrix}2\\-4\end{pmatrix}$ und $\begin{pmatrix}-3\\6\end{pmatrix}$
+- $\begin{pmatrix}2\\-4\end{pmatrix}$ und $\begin{pmatrix}4\\2\end{pmatrix}$
+- $\begin{pmatrix}2\\-4\end{pmatrix}$ und $\begin{pmatrix}-4\\2\end{pmatrix}$
+! $2\cdot 6-(-4)\cdot(-3)=0$.
+X Was passiert mit der Determinante, wenn du die Vektoren vertauschst?
++ Sie wechselt das Vorzeichen
+- Sie halbiert sich
+- Sie bleibt genau gleich
+! Aus $a_1b_2-a_2b_1$ wird $b_1a_2-b_2a_1$.
+TPL 2:t6 2:t9
+
+== Flächen aus Eckpunkten
+FROM 1 2
+HOOK Gegeben sind nur die Ecken. Der Rest ist Spitze minus Fuss.
+GOAL Du berechnest die Fläche von Dreiecken, Parallelogrammen und anderen Vierecken aus ihren Eckpunkten.
+T Sind Punkte gegeben, bildest du zuerst zwei Vektoren mit **demselben Anfang**, zum Beispiel $\overrightarrow{AB}$ und $\overrightarrow{AC}$. Danach folgt die Determinante.
+T Ein Viereck zerlegst du mit einer **Diagonale** in zwei Dreiecke. Berechne beide Flächen und addiere sie.
+T Gesucht ist manchmal eine **Höhe**. Du bekommst sie aus der Fläche: $h=\frac{2A}{g}$, wobei $g$ die zugehörige Grundseite ist.
+K Zwei Vektoren ab derselben Ecke, dann Determinante.
+K Viereck = zwei Dreiecke.
+K Höhe $=\frac{2A}{\text{Grundseite}}$
+E Parallelogramm $ABCD$ :: Nimm $\overrightarrow{AB}$ und $\overrightarrow{AD}$, nicht $\overrightarrow{AC}$. $\overrightarrow{AC}$ ist die Diagonale.
+D Diagonale :: Strecke zwischen zwei Ecken, die nicht benachbart sind
+D Grundseite :: Seite, auf der die Höhe senkrecht steht
+D Höhe :: senkrechter Abstand einer Ecke von der Grundseite
+M Dreieck aus drei Punkten :: A=\tfrac12\left|\det(\overrightarrow{AB},\overrightarrow{AC})\right| :: Beide Vektoren beginnen in $A$.
+M Höhe :: h=\frac{2A}{g} :: Aus $A=\frac12\cdot g\cdot h$ nach $h$ aufgelöst.
+B Dreieck und Höhe :: Dreieck $A(1 \mid 1)$, $B(5 \mid 4)$, $C(2 \mid 7)$. Berechne die Fläche und die Höhe auf $AB$. :: $A=10{,}5$ und $h=4{,}2$
+B> Zwei Vektoren ab $A$. :: \overrightarrow{AB}=\begin{pmatrix}4\\3\end{pmatrix},\quad \overrightarrow{AC}=\begin{pmatrix}1\\6\end{pmatrix}
+B> Determinante. :: 4\cdot 6-3\cdot 1=21
+B> Halbieren. :: A=\tfrac12\cdot 21=10{,}5
+B> Grundseite berechnen und durch sie teilen. :: |\overrightarrow{AB}|=5,\quad h=\frac{21}{5}=4{,}2
+S Dreieck und Parallelogramm
+N $A(1 \mid 1)$, $B(5 \mid 2)$, $C(2 \mid 4)$: $\overrightarrow{AB}=\begin{pmatrix}4\\1\end{pmatrix}$, $\overrightarrow{AC}=\begin{pmatrix}1\\3\end{pmatrix}$. Die Determinante ist $12-1=11$, die Dreiecksfläche $5{,}5$.
+N Welche Ecke du als Anfang nimmst, ist egal. Wichtig ist nur: **beide Vektoren ab derselben Ecke**.
+Q $A(2 \mid 1)$, $B(6 \mid 3)$, $C(3 \mid 5)$. Wie gross ist die Fläche des Dreiecks?
++ $7$
+- $14$
+- $9$
+! $\begin{pmatrix}4\\2\end{pmatrix}$ und $\begin{pmatrix}1\\4\end{pmatrix}$: $\frac12\cdot|16-2|=7$.
+P# Ein Parallelogramm $ABCD$ hat die Ecken $A(0 \mid 1)$, $B(5 \mid 2)$, $D(2 \mid 6)$. Wie gross ist seine Fläche? :: 23 ! $\begin{pmatrix}5\\1\end{pmatrix}$ und $\begin{pmatrix}2\\5\end{pmatrix}$: $25-2=23$.
+P# $A(-1 \mid 0)$, $B(3 \mid -2)$, $C(1 \mid 4)$: Wie gross ist die Dreiecksfläche? :: 10 ! $\begin{pmatrix}4\\-2\end{pmatrix}$ und $\begin{pmatrix}2\\4\end{pmatrix}$: $\frac12\cdot|16+4|=10$.
+S Vierecke zerlegen
+N $A(0 \mid 0)$, $B(6 \mid 0)$, $C(5 \mid 4)$, $D(1 \mid 3)$. Die Diagonale $AC$ teilt das Viereck in $ABC$ und $ACD$.
+N $ABC$: $\frac12\cdot|6\cdot 4-0\cdot 5|=12$. $ACD$: $\frac12\cdot|5\cdot 3-4\cdot 1|=5{,}5$. **Zusammen** sind es $17{,}5$.
+Q Womit beginnst du bei einem allgemeinen Viereck $ABCD$?
++ mit einer Diagonale als Trennlinie
+- mit der Determinante aus $\overrightarrow{AB}$ und $\overrightarrow{CD}$
+- mit dem Produkt aus beiden Diagonalen
+! So entstehen zwei Dreiecke, für die du die Formel kennst.
+P# $A(0 \mid 0)$, $B(4 \mid 0)$, $C(5 \mid 3)$, $D(1 \mid 4)$. Wie gross ist die Fläche des Vierecks? :: 29/2 ! $ABC$: $\frac12\cdot 12=6$. $ACD$: $\frac12\cdot|20-3|=8{,}5$. Zusammen $14{,}5$.
+P# Ein Dreieck hat die Fläche $12$, die Seite $AB$ ist $8$ lang. Wie lang ist die Höhe auf $AB$? :: 3 ! $h=\frac{2\cdot 12}{8}=3$.
+W Mit $\overrightarrow{BA}$ und $\overrightarrow{BC}$ erhältst du dieselbe Dreiecksfläche wie mit $\overrightarrow{AB}$ und $\overrightarrow{AC}$. :: Jede Ecke darf der Anfang sein.
+W Liegen drei Punkte auf einer Geraden, ergibt die Formel für die Dreiecksfläche $0$. :: Die Vektoren sind dann kollinear.
+F Für das Parallelogramm $ABCD$ nimmst du die Hälfte von $|\det(\overrightarrow{AB},\overrightarrow{AD})|$. :: Die Hälfte gilt für ein Dreieck, nicht für das ganze Parallelogramm.
+F Für die Dreiecksfläche kommen die Koordinaten der Ecken immer direkt in die Determinante. :: Nur wenn eine Ecke der Ursprung ist. Sonst brauchst du zuerst Verbindungsvektoren.
+C Ein Viereck zerlegst du für die Fläche in zwei ___. :: Dreiecke :: Die Diagonale macht das.
+O Bringe die Schritte in Ordnung: Fläche eines Dreiecks aus drei Punkten :: zwei Vektoren ab derselben Ecke bilden :: die Determinante berechnen :: den Betrag nehmen und halbieren
+Z $A(1 \mid 0)$, $B(4 \mid 0)$, $C(2 \mid 6)$. Wie gross ist die Dreiecksfläche?
++ $9$
+- $18$
+- $12$
+! $\begin{pmatrix}3\\0\end{pmatrix}$ und $\begin{pmatrix}1\\6\end{pmatrix}$: $\frac12\cdot 18$.
+X $A(-2 \mid 1)$, $B(3 \mid 3)$, $C(0 \mid 7)$. Wie gross ist die Dreiecksfläche?
++ $13$
+- $26$
+- $17$
+! $\begin{pmatrix}5\\2\end{pmatrix}$ und $\begin{pmatrix}2\\6\end{pmatrix}$: $\frac12\cdot|30-4|=13$.
+X Parallelogramm $ABCD$ mit $A(1 \mid 1)$, $B(4 \mid 2)$, $D(2 \mid 5)$. Wie gross ist die Fläche?
++ $11$
+- $5{,}5$
+- $13$
+! $\begin{pmatrix}3\\1\end{pmatrix}$ und $\begin{pmatrix}1\\4\end{pmatrix}$: $12-1=11$.
+X $A(0 \mid 0)$, $B(3 \mid 4)$, $C(c \mid 0)$ mit $c>0$. Die Fläche ist $10$. Wie gross ist $c$?
++ $5$
+- $2{,}5$
+- $10$
+! $\frac12\cdot|3\cdot 0-4c|=2c=10$.
+X $A(0 \mid 0)$, $B(8 \mid 6)$, $C(2 \mid 4)$. Wie lang ist die Höhe auf $AB$?
++ $2$
+- $4$
+- $1$
+! Determinante $32-12=20$, Grundseite $10$: $h=\frac{20}{10}$.
+TPL 2:t7 2:t8 2:h1 2:h3
+
+== Flächen mit dem Sinus
+FROM 3
+HOOK Kennst du zwei Seiten und den Winkel dazwischen, brauchst du keine Koordinaten.
+GOAL Du berechnest Flächen aus zwei Normen und dem Zwischenwinkel.
+T Im Parallelogramm aus $\vec a$ und $\vec b$ ist die Höhe auf $\vec a$ gleich $|\vec b|\cdot\sin\varphi$. Also ist die Fläche $|\vec a|\cdot|\vec b|\cdot\sin\varphi$. Das Dreieck ist wieder die Hälfte.
+T Kennst du Skalarprodukt und Normen, findest du zuerst $\cos\varphi$ und daraus den Winkel. Oder du nutzt $\sin^2\varphi+\cos^2\varphi=1$.
+T Zu einer Fläche gehören meist **zwei** Winkel: $\varphi$ und $180^\circ-\varphi$ haben denselben Sinus.
+K Parallelogramm: $|\vec a|\cdot|\vec b|\cdot\sin\varphi$
+K Dreieck: $\frac12\cdot|\vec a|\cdot|\vec b|\cdot\sin\varphi$
+K Der Winkel muss zwischen den beiden Seiten liegen.
+E Dreieck :: Seiten $6$ und $5$, Zwischenwinkel $30^\circ$: $A=\frac12\cdot 6\cdot 5\cdot 0{,}5=7{,}5$
+D eingeschlossener Winkel :: Winkel zwischen den beiden gegebenen Seiten
+D Höhe im Parallelogramm :: senkrechter Abstand der beiden parallelen Seiten
+D Sinus :: im rechtwinkligen Dreieck Gegenkathete durch Hypotenuse
+M Parallelogramm :: A=|\vec a|\cdot|\vec b|\cdot\sin\varphi :: Grundseite mal Höhe.
+M Dreieck :: A=\tfrac12\cdot|\vec a|\cdot|\vec b|\cdot\sin\varphi :: $\varphi$ ist der eingeschlossene Winkel.
+B Fläche aus dem Skalarprodukt :: $|\vec a|=5$, $|\vec b|=4$, $\vec a\cdot\vec b=12$. Welche Fläche hat das Parallelogramm? :: $16$
+B> Kosinus berechnen. :: \cos\varphi=\frac{12}{5\cdot 4}=0{,}6
+B> Daraus der Sinus. Er ist zwischen $0^\circ$ und $180^\circ$ nicht negativ. :: \sin\varphi=\sqrt{1-0{,}36}=0{,}8
+B> Fläche berechnen. :: A=5\cdot 4\cdot 0{,}8=16
+S Zwei Seiten und ein Winkel
+N Grundseite $8$, zweite Seite $6$, dazwischen $30^\circ$. Die Höhe ist $6\cdot\sin 30^\circ=3$. Das Parallelogramm misst $24$, das Dreieck $12$.
+N Am grössten ist die Fläche bei **$90^\circ$**. Dann ist $\sin\varphi=1$ und aus dem Parallelogramm wird ein Rechteck.
+Q Zwei Seiten sind $10$ und $7$ lang, der Winkel dazwischen ist $30^\circ$. Wie gross ist das Dreieck?
++ $17{,}5$
+- $35$
+- $70$
+! $\frac12\cdot 10\cdot 7\cdot 0{,}5$.
+P# Ein Parallelogramm hat die Seiten $4$ und $9$ mit dem Zwischenwinkel $150^\circ$. Wie gross ist die Fläche? :: 18 ! $\sin 150^\circ=0{,}5$, also $36\cdot 0{,}5$.
+P# Ein gleichseitiges Dreieck hat die Seite $2$. Wie gross ist seine Fläche exakt? :: sqrt(3) ! $\frac12\cdot 2\cdot 2\cdot\sin 60^\circ=2\cdot\frac{\sqrt3}{2}$.
+S Rückwärts zum Winkel
+N Ein Dreieck mit den Seiten $5$ und $8$ hat die Fläche $10$. Dann ist $\sin\varphi=\frac{2\cdot 10}{5\cdot 8}=0{,}5$.
+N Möglich sind $\varphi=30^\circ$ **und** $\varphi=150^\circ$. Der Taschenrechner zeigt nur den ersten Winkel.
+Q Ein Parallelogramm hat die Seiten $6$ und $4$ und die Fläche $12$. Welche Winkel sind möglich?
++ $30^\circ$ und $150^\circ$
+- nur $30^\circ$
+- $60^\circ$ und $120^\circ$
+! $\sin\varphi=\frac{12}{24}=0{,}5$.
+P Zwei Vektoren haben die Normen $3$ und $5$. Wie gross kann ihr Parallelogramm höchstens sein?
++ $15$
+- $7{,}5$
+- beliebig gross
+! $\sin\varphi$ ist höchstens $1$.
+P# $|\vec a|=10$, $|\vec b|=5$, $\vec a\cdot\vec b=40$. Wie gross ist das Parallelogramm? :: 30 ! $\cos\varphi=0{,}8$, $\sin\varphi=0{,}6$, also $50\cdot 0{,}6$.
+W $\sin 40^\circ=\sin 140^\circ$ :: Winkel, die sich zu $180^\circ$ ergänzen, haben denselben Sinus.
+W Bei $\varphi=90^\circ$ ist die Fläche des Parallelogramms aus $\vec a$ und $\vec b$ gleich $|\vec a|\cdot|\vec b|$. :: Das ist ein Rechteck.
+F Für $\frac12\cdot|\vec a|\cdot|\vec b|\cdot\sin\varphi$ darfst du irgendeinen Winkel des Dreiecks nehmen. :: Es muss der Winkel zwischen den beiden Seiten sein.
+F Verdoppelst du beide Seiten eines Parallelogramms und lässt den Winkel gleich, verdoppelt sich die Fläche. :: Sie wird viermal so gross.
+C Die Höhe im Parallelogramm ist die schräge Seite mal den ___ des Winkels. :: Sinus :: Die Höhe ist die Gegenkathete.
+Z Seiten $4$ und $4$, Zwischenwinkel $90^\circ$. Wie gross ist die Fläche des Dreiecks?
++ $8$
+- $16$
+- $4$
+! $\frac12\cdot 16\cdot 1$.
+X Seiten $12$ und $5$, Zwischenwinkel $150^\circ$. Wie gross ist das Dreieck?
++ $15$
+- $30$
+- $-15$
+! $\frac12\cdot 60\cdot 0{,}5=15$. Der Sinus ist bei $150^\circ$ positiv.
+X $|\vec a|=2$, $|\vec b|=10$, $\vec a\cdot\vec b=-12$. Wie gross ist das Parallelogramm?
++ $16$
+- $12$
+- $8$
+! $\cos\varphi=-0{,}6$, $\sin\varphi=0{,}8$, also $20\cdot 0{,}8$.
+X Ein Dreieck mit den Seiten $6$ und $8$ hat die Fläche $24$. Wie gross ist der Zwischenwinkel?
++ $90^\circ$
+- $45^\circ$
+- $30^\circ$
+! $\sin\varphi=\frac{48}{48}=1$.
+X Welche Formel gibt die Fläche des Dreiecks aus $\vec a$ und $\vec b$?
++ $\frac12|\vec a||\vec b|\sin\varphi$
+- $\frac12|\vec a||\vec b|\cos\varphi$
+- $|\vec a||\vec b|\sin\varphi$
+! Ohne den Faktor $\frac12$ ist es die Fläche des Parallelogramms.
+TPL 1:t5

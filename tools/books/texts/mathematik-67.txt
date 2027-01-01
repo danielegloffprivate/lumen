@@ -1,0 +1,251 @@
+# Basen und Koordinatensysteme | 🧭
+SUM Basen von Ebene und Raum erkennen, Koordinaten bezüglich einer Basis bestimmen und orthonormierte Basen mit dem gewohnten Koordinatensystem verbinden.
+SRC Serlo – Basis eines Vektorraums | https://de.serlo.org/mathe/1985/basis-eines-vektorraums
+SRC Serlo – Erzeugendensystem | https://de.serlo.org/mathe/1983/erzeugendensystem
+SRC Serlo – Lineare (Un)abhängigkeit | https://de.serlo.org/mathe/1665/lineare-unabhaengigkeit
+SRC Serlo – Länge eines Vektors | https://de.serlo.org/mathe/1777/laenge-eines-vektors
+SRC Serlo – Orthogonalität | https://de.serlo.org/mathe/1791/orthogonalitaet
+LIC CC BY-SA 4.0
+
+== Basis und Koordinaten in der Ebene
+FROM 1 3
+HOOK Mit zwei passenden Schritten erreichst du jeden Ort. Die Koordinaten sagen nur, wie oft du jeden Schritt gehst.
+GOAL Du erkennst eine Basis der Ebene und bestimmst die Koordinaten eines Vektors bezüglich dieser Basis.
+T Zwei Vektoren $\vec b_1$ und $\vec b_2$ bilden eine **Basis** der Ebene, wenn sie nicht kollinear sind. Dann lässt sich jeder Vektor der Ebene auf genau eine Art aus ihnen kombinieren.
+T In $\vec v=x\cdot\vec b_1+y\cdot\vec b_2$ heissen die Faktoren $x$ und $y$ die **Koordinaten** von $\vec v$ bezüglich dieser Basis. Nimmst du eine andere Basis, ändern sich die Koordinaten. Der Pfeil bleibt derselbe.
+T Die gewohnte Basis besteht aus $\vec e_1=\begin{pmatrix}1\\0\end{pmatrix}$ und $\vec e_2=\begin{pmatrix}0\\1\end{pmatrix}$. Sie heisst **Standardbasis**. Steht nichts dabei, sind immer Koordinaten bezüglich dieser Basis gemeint.
+K Basis der Ebene: genau zwei Vektoren, nicht kollinear.
+K Koordinaten sind die Linearfaktoren zur Basis.
+K Andere Basis, andere Zahlen, gleicher Pfeil.
+E Standardbasis :: $\begin{pmatrix}7\\5\end{pmatrix}=7\cdot\vec e_1+5\cdot\vec e_2$
+D Basis der Ebene :: zwei Vektoren, aus denen sich jeder Vektor der Ebene eindeutig kombinieren lässt
+D Basisvektor :: einer der Vektoren einer Basis
+D Koordinaten :: Linearfaktoren eines Vektors bezüglich einer Basis
+D Standardbasis :: die Basis aus $\vec e_1=\begin{pmatrix}1\\0\end{pmatrix}$ und $\vec e_2=\begin{pmatrix}0\\1\end{pmatrix}$
+M Koordinaten bezüglich einer Basis :: \vec v=x\cdot\vec b_1+y\cdot\vec b_2 :: $x$ und $y$ sind die Koordinaten von $\vec v$ bezüglich $\vec b_1$, $\vec b_2$.
+B Koordinaten bestimmen :: Welche Koordinaten hat $\vec v=\begin{pmatrix}1\\7\end{pmatrix}$ bezüglich $\vec b_1=\begin{pmatrix}1\\2\end{pmatrix}$ und $\vec b_2=\begin{pmatrix}-1\\1\end{pmatrix}$? :: $x=\frac83$, $y=\frac53$
+B> Ansatz Zeile für Zeile. :: x-y=1,\quad 2x+y=7
+B> Beide Gleichungen addieren, dann fällt $y$ weg. :: 3x=8\ \Rightarrow\ x=\tfrac83
+B> In die erste Gleichung einsetzen. :: y=x-1=\tfrac53
+S Basis oder nicht?
+N $\vec b_1=\begin{pmatrix}2\\1\end{pmatrix}$ und $\vec b_2=\begin{pmatrix}1\\3\end{pmatrix}$ sind nicht kollinear: Oben wäre der Faktor $\frac12$, unten $3$. Also bilden sie eine **Basis**.
+N $\begin{pmatrix}2\\1\end{pmatrix}$ und $\begin{pmatrix}4\\2\end{pmatrix}$ bilden keine Basis. Mit ihnen kommst du nur entlang einer einzigen Geraden voran.
+N Drei Vektoren sind in der Ebene zu viel. Einer davon lässt sich immer aus den anderen kombinieren.
+Q Welches Paar bildet eine Basis der Ebene?
++ $\begin{pmatrix}3\\1\end{pmatrix}$ und $\begin{pmatrix}1\\3\end{pmatrix}$
+- $\begin{pmatrix}3\\1\end{pmatrix}$ und $\begin{pmatrix}-6\\-2\end{pmatrix}$
+- $\begin{pmatrix}3\\1\end{pmatrix}$ und $\begin{pmatrix}0\\0\end{pmatrix}$
+! Das richtige Paar ist nicht kollinear. $\begin{pmatrix}-6\\-2\end{pmatrix}$ ist das $(-2)$-Fache von $\begin{pmatrix}3\\1\end{pmatrix}$. Mit dem Nullvektor kommst du nirgends hin.
+P# Für welches $t$ bilden $\begin{pmatrix}2\\6\end{pmatrix}$ und $\begin{pmatrix}3\\t\end{pmatrix}$ keine Basis? :: 9 ! Kollinear mit dem Faktor $1{,}5$: $t=1{,}5\cdot 6=9$.
+P Warum sind drei Vektoren keine Basis der Ebene?
++ Einer ist immer überflüssig
+- Drei sind immer alle parallel
+- Drei reichen nicht für alle Orte
+! Eine Basis enthält keinen überflüssigen Vektor.
+S Koordinaten ablesen und berechnen
+N Die Koordinaten bezüglich $\vec b_1=\begin{pmatrix}2\\1\end{pmatrix}$ und $\vec b_2=\begin{pmatrix}1\\3\end{pmatrix}$ sind $x=2$ und $y=1$. Welcher Vektor ist das? $2\cdot\begin{pmatrix}2\\1\end{pmatrix}+1\cdot\begin{pmatrix}1\\3\end{pmatrix}=\begin{pmatrix}5\\5\end{pmatrix}$.
+N Umgekehrt stellst du ein **Gleichungssystem** auf: eine Gleichung pro Zeile.
+Q $\vec v$ hat bezüglich $\vec b_1=\begin{pmatrix}1\\1\end{pmatrix}$ und $\vec b_2=\begin{pmatrix}-1\\1\end{pmatrix}$ die Koordinaten $x=4$ und $y=3$. Was ist $\vec v$?
++ $\begin{pmatrix}1\\7\end{pmatrix}$
+- $\begin{pmatrix}4\\3\end{pmatrix}$
+- $\begin{pmatrix}7\\1\end{pmatrix}$
+! $4\cdot 1+3\cdot(-1)=1$ und $4+3=7$.
+P# $\vec v=\begin{pmatrix}7\\4\end{pmatrix}$, $\vec b_1=\begin{pmatrix}3\\0\end{pmatrix}$, $\vec b_2=\begin{pmatrix}1\\2\end{pmatrix}$. Wie gross ist die Koordinate $y$ zu $\vec b_2$? :: 2 ! Untere Zeile: $2y=4$.
+P# $\vec v=\begin{pmatrix}7\\4\end{pmatrix}$, $\vec b_1=\begin{pmatrix}3\\0\end{pmatrix}$, $\vec b_2=\begin{pmatrix}1\\2\end{pmatrix}$. Wie gross ist die Koordinate $x$ zu $\vec b_1$? :: 5/3 ! Untere Zeile: $y=2$. Obere Zeile: $3x+2=7$, also $x=\frac53$.
+W Die Ebene hat unendlich viele verschiedene Basen. :: Jedes Paar nicht kollinearer Vektoren ist eine.
+W Bezüglich der Standardbasis sind die Koordinaten gerade die Komponenten. :: $\begin{pmatrix}a\\b\end{pmatrix}=a\vec e_1+b\vec e_2$.
+F Ein Vektor hat in jeder Basis dieselben Koordinaten. :: Die Zahlen ändern sich, nur der Pfeil bleibt.
+F Zwei beliebige Vektoren bilden immer eine Basis der Ebene. :: Sie dürfen nicht kollinear sein.
+C Eine Basis der Ebene besteht aus genau ___ Vektoren. :: zwei :: So viele, wie ein Punkt der Ebene Koordinaten hat.
+Z Welche Koordinaten hat $\vec b_1$ bezüglich der Basis $\vec b_1$, $\vec b_2$?
++ $x=1$ und $y=0$
+- $x=0$ und $y=1$
+- $x=1$ und $y=1$
+! $\vec b_1=1\cdot\vec b_1+0\cdot\vec b_2$.
+X Was ist eine Basis der Ebene?
++ $\begin{pmatrix}0\\2\end{pmatrix}$ und $\begin{pmatrix}5\\0\end{pmatrix}$
+- $\begin{pmatrix}1\\-2\end{pmatrix}$ und $\begin{pmatrix}-2\\4\end{pmatrix}$
+- $\begin{pmatrix}1\\0\end{pmatrix}$, $\begin{pmatrix}0\\1\end{pmatrix}$ und $\begin{pmatrix}1\\1\end{pmatrix}$
+! $\begin{pmatrix}-2\\4\end{pmatrix}$ ist das $(-2)$-Fache von $\begin{pmatrix}1\\-2\end{pmatrix}$, dieses Paar ist kollinear. Drei Vektoren sind in der Ebene einer zu viel.
+X Welche Koordinaten hat $\begin{pmatrix}4\\2\end{pmatrix}$ bezüglich $\vec b_1=\begin{pmatrix}1\\1\end{pmatrix}$, $\vec b_2=\begin{pmatrix}1\\-1\end{pmatrix}$?
++ $x=3$, $y=1$
+- $x=4$, $y=2$
+- $x=1$, $y=3$
+! $x+y=4$ und $x-y=2$, also $x=3$ und $y=1$.
+X $\vec v$ hat bezüglich $\vec b_1=\begin{pmatrix}2\\0\end{pmatrix}$, $\vec b_2=\begin{pmatrix}1\\4\end{pmatrix}$ die Koordinaten $(-1 \mid 2)$. Was ist $\vec v$?
++ $\begin{pmatrix}0\\8\end{pmatrix}$
+- $\begin{pmatrix}-1\\2\end{pmatrix}$
+- $\begin{pmatrix}4\\8\end{pmatrix}$
+! $-2+2=0$ und $0+8=8$.
+X Du wechselst die Basis. Was bleibt gleich?
++ der Vektor als Pfeil
+- die Koordinaten des Vektors
+- die Linearfaktoren des Vektors
+! Koordinaten und Linearfaktoren sind dasselbe. Sie hängen von der Basis ab.
+FIG 1.1 0 :: Die Basisvektoren $\vec b_1=\begin{pmatrix}2\\1\end{pmatrix}$ und $\vec b_2=\begin{pmatrix}1\\3\end{pmatrix}$ zeigen in verschiedene Richtungen. Ihr schiefes Gitter deckt die ganze Ebene ab. :: Strassengitter => Gitter
+FIG 1.2 1 :: Zum Ort $(5 \mid 5)$ führen zwei Schritte $\vec b_1$ und ein Schritt $\vec b_2$. Die Koordinaten in dieser Basis sind $2$ und $1$.
+TPL 1:t1 1:t2 1:t3 1:h1
+
+== Basis und Koordinatensystem im Raum
+FROM 1 2 3
+HOOK Im Raum reichen zwei Richtungen nicht mehr. Es fehlt die Höhe.
+GOAL Du erkennst eine Basis des Raums und erklärst, wie Basis, Ursprung und Koordinaten zusammenhängen.
+T Im Raum hat ein Vektor drei Komponenten. Gerechnet wird wie in der Ebene, nur mit einer Zeile mehr. Platzsparend schreibt man ihn auch in einer Zeile, zum Beispiel $(1;\,0;\,2)$ oder $(1,0,2)$. Die Standardbasis ist $\vec e_1=\begin{pmatrix}1\\0\\0\end{pmatrix}$, $\vec e_2=\begin{pmatrix}0\\1\\0\end{pmatrix}$, $\vec e_3=\begin{pmatrix}0\\0\\1\end{pmatrix}$.
+T Drei Vektoren bilden eine **Basis des Raums**, wenn sie nicht alle in einer Ebene liegen. Liegen sie in einer Ebene, heissen sie **komplanar**. Dann lässt sich einer von ihnen aus den anderen kombinieren.
+T Ein **Koordinatensystem** besteht aus einem festen Punkt, dem Ursprung $O$, und einer Basis. Die Basisvektoren legen die Achsen und ihre Einheiten fest. Die Koordinaten eines Punktes $P$ sind dann die Koordinaten seines Ortsvektors $\overrightarrow{OP}$.
+K Basis des Raums: genau drei Vektoren, nicht komplanar.
+K Koordinatensystem = Ursprung + Basis.
+K Koordinaten von $P$ sind die Linearfaktoren von $\overrightarrow{OP}$.
+E Komplanar :: $\begin{pmatrix}3\\3\\5\end{pmatrix}=2\cdot\begin{pmatrix}1\\1\\2\end{pmatrix}+\begin{pmatrix}1\\1\\1\end{pmatrix}$. Diese drei Vektoren sind keine Basis.
+D Basis des Raums :: drei Vektoren, aus denen sich jeder Vektor des Raums eindeutig kombinieren lässt
+D komplanar :: in derselben Ebene liegend, wenn man die Pfeile am selben Punkt beginnen lässt
+D Ursprung :: der feste Anfangspunkt $O$ eines Koordinatensystems
+D Koordinatensystem :: Ursprung und Basis zusammen
+M Koordinaten eines Punktes :: \overrightarrow{OP}=x\cdot\vec b_1+y\cdot\vec b_2+z\cdot\vec b_3 :: $P$ hat in diesem Koordinatensystem die Koordinaten $(x \mid y \mid z)$.
+S Drei Richtungen für den Raum
+N $\begin{pmatrix}7\\5\\3\end{pmatrix}=7\vec e_1+5\vec e_2+3\vec e_3$: 7 Schritte entlang der ersten Achse, 5 entlang der zweiten, 3 entlang der dritten.
+N $\begin{pmatrix}1\\0\\0\end{pmatrix}$, $\begin{pmatrix}0\\1\\0\end{pmatrix}$ und $\begin{pmatrix}1\\1\\0\end{pmatrix}$ liegen alle am Boden. Die Höhe erreichst du damit nie. Sie sind **komplanar**, also keine Basis.
+Q Welcher Vektor ergänzt $\begin{pmatrix}1\\0\\0\end{pmatrix}$ und $\begin{pmatrix}0\\1\\0\end{pmatrix}$ zu einer Basis des Raums?
++ $\begin{pmatrix}2\\3\\1\end{pmatrix}$
+- $\begin{pmatrix}2\\3\\0\end{pmatrix}$
+- $\begin{pmatrix}0\\-1\\0\end{pmatrix}$
+! Nur er hat eine dritte Komponente ungleich null und führt vom Boden weg.
+P Zwei nicht kollineare Vektoren im Raum: Sind sie eine Basis des Raums?
++ Nein, sie erreichen nur eine Ebene
+- Ja, sie sind linear unabhängig
+- Nein, im Raum braucht es vier
+! Für den Raum braucht es drei nicht komplanare Vektoren.
+P# $\begin{pmatrix}4\\1\\t\end{pmatrix}=r\cdot\begin{pmatrix}1\\0\\2\end{pmatrix}+s\cdot\begin{pmatrix}0\\1\\1\end{pmatrix}$: Für welches $t$ geht das? :: 9 ! Oben: $r=4$. Mitte: $s=1$. Unten: $t=2\cdot 4+1=9$.
+S Koordinaten in einer schiefen Basis
+N Nimm $\vec b_1=\begin{pmatrix}1\\0\\0\end{pmatrix}$, $\vec b_2=\begin{pmatrix}1\\1\\0\end{pmatrix}$, $\vec b_3=\begin{pmatrix}1\\1\\1\end{pmatrix}$. Gesucht sind die Koordinaten von $\begin{pmatrix}6\\3\\1\end{pmatrix}$.
+N Beginne unten: $z=1$. Die mittlere Zeile heisst $y+z=3$, also $y=2$. Die obere heisst $x+y+z=6$, also $x=3$.
+Q# $\begin{pmatrix}9\\5\\2\end{pmatrix}=x\cdot\begin{pmatrix}1\\0\\0\end{pmatrix}+y\cdot\begin{pmatrix}1\\1\\0\end{pmatrix}+z\cdot\begin{pmatrix}1\\1\\1\end{pmatrix}$. Wie gross ist $x$? :: 4 ! $z=2$, $y=5-2=3$, $x=9-3-2=4$.
+P Was gehört zu einem Koordinatensystem?
++ ein Ursprung und eine Basis
+- nur eine Basis
+- ein Ursprung und ein Punkt
+! Die Basis gibt Richtungen und Einheiten, der Ursprung den Startort.
+P Ein Punkt hat den Ortsvektor $2\vec b_1-\vec b_2+4\vec b_3$. Welche Koordinaten hat er bezüglich der Basis $\vec b_1$, $\vec b_2$, $\vec b_3$?
++ $(2 \mid -1 \mid 4)$
+- $(2 \mid 1 \mid 4)$
+- $(2 \mid 0 \mid 4)$
+! Vor $\vec b_2$ steht der Faktor $-1$.
+W Die Koordinaten eines Punktes hängen vom gewählten Ursprung ab. :: Ein anderer Ursprung ergibt einen anderen Ortsvektor.
+W Drei komplanare Vektoren sind keine Basis des Raums. :: Sie erreichen höchstens eine Ebene.
+F Vier Vektoren können eine Basis des Raums sein. :: Eine Basis des Raums hat genau drei Vektoren.
+F Eine Basis des Raums muss aus $\vec e_1$, $\vec e_2$, $\vec e_3$ bestehen. :: Jede Wahl von drei nicht komplanaren Vektoren geht.
+C Drei Vektoren, die in einer Ebene liegen, heissen ___. :: komplanar :: Das Wort enthält «plan» wie Ebene.
+Z Sind $\begin{pmatrix}1\\0\\1\end{pmatrix}$, $\begin{pmatrix}0\\1\\0\end{pmatrix}$ und $\begin{pmatrix}1\\1\\1\end{pmatrix}$ eine Basis des Raums?
++ Nein, der dritte ist die Summe der anderen
+- Ja, keine zwei davon sind parallel
+- Ja, denn es sind genau drei Vektoren
+! Paarweise nicht parallel genügt nicht. Die drei sind komplanar.
+X Welche drei Vektoren bilden eine Basis des Raums?
++ $\begin{pmatrix}1\\0\\0\end{pmatrix}$, $\begin{pmatrix}0\\2\\0\end{pmatrix}$, $\begin{pmatrix}0\\0\\3\end{pmatrix}$
+- $\begin{pmatrix}1\\0\\0\end{pmatrix}$, $\begin{pmatrix}2\\0\\0\end{pmatrix}$, $\begin{pmatrix}0\\0\\3\end{pmatrix}$
+- $\begin{pmatrix}1\\2\\0\end{pmatrix}$, $\begin{pmatrix}0\\2\\0\end{pmatrix}$, $\begin{pmatrix}3\\1\\0\end{pmatrix}$
+! $\begin{pmatrix}1\\0\\0\end{pmatrix}$ und $\begin{pmatrix}2\\0\\0\end{pmatrix}$ sind parallel. Ist die dritte Komponente überall null, liegen alle drei Vektoren in einer Ebene.
+X Wie viele Vektoren hat jede Basis des Raums?
++ drei
+- zwei
+- beliebig viele, aber mindestens drei
+! Genau drei: weniger reichen nicht, mehr sind überflüssig.
+X $\vec b_1=\begin{pmatrix}1\\0\\0\end{pmatrix}$, $\vec b_2=\begin{pmatrix}0\\1\\1\end{pmatrix}$, $\vec b_3=\begin{pmatrix}0\\0\\1\end{pmatrix}$. Welche Koordinaten hat $\begin{pmatrix}2\\3\\7\end{pmatrix}$?
++ $(2 \mid 3 \mid 4)$
+- $(2 \mid 3 \mid 7)$
+- $(2 \mid 3 \mid 10)$
+! Unten steht $y+z=7$ mit $y=3$, also $z=4$.
+X Was sind die Koordinaten eines Punktes $P$?
++ die Linearfaktoren von $\overrightarrow{OP}$
+- die Längen der Basisvektoren
+- die Komponenten von $\vec b_1$
+! Der Ortsvektor wird aus den Basisvektoren kombiniert.
+FIG 1.4 0
+TPL 1:t4 1:h3
+
+== Orthonormierte Basen
+FROM 1 4 5
+HOOK Warum rechnen alle mit Häuschenpapier und nicht mit schiefen Gittern? Weil dort Längen einfach sind.
+GOAL Du erkennst eine orthonormierte Basis, normierst Vektoren und bestimmst Koordinaten in einer gedrehten Basis.
+T Eine Basis heisst **orthonormiert**, wenn ihre Vektoren senkrecht aufeinander stehen und alle die Länge $1$ haben. Die Abkürzung ist **ONB**. Die Standardbasis ist so eine Basis, in der Ebene und im Raum.
+T Ein Koordinatensystem mit orthonormierter Basis heisst **kartesisch**. Nur dort gilt der Satz des Pythagoras direkt für die Koordinaten: $\begin{pmatrix}a\\b\end{pmatrix}$ hat die Länge $\sqrt{a^2+b^2}$, im Raum hat $\begin{pmatrix}a\\b\\c\end{pmatrix}$ die Länge $\sqrt{a^2+b^2+c^2}$.
+T Einen Vektor **normieren** heisst: ihn durch seine Länge teilen. Die Richtung bleibt, die Länge wird $1$. Einen senkrechten Vektor in der Ebene findest du durch Vertauschen: Aus $\begin{pmatrix}a\\b\end{pmatrix}$ wird $\begin{pmatrix}-b\\a\end{pmatrix}$.
+T In einer ONB der Ebene findest du die Koordinaten $v_1$ und $v_2$ von $\vec v$ besonders schnell: Multipliziere $\vec v$ zeilenweise mit dem Basisvektor und addiere. Das schreibt man $v_1=\vec v\cdot\vec b_1$ und $v_2=\vec v\cdot\vec b_2$. Für $\begin{pmatrix}a\\b\end{pmatrix}$ steht in Aufgaben auch kurz $\binom ab$.
+K Orthonormiert: senkrecht und Länge $1$.
+K Normieren: durch die eigene Länge teilen.
+K Kartesisch: rechtwinklige Achsen mit gleichen Einheiten der Länge $1$.
+E Normieren :: $\begin{pmatrix}3\\4\end{pmatrix}$ hat die Länge $5$. Normiert: $\frac15\begin{pmatrix}3\\4\end{pmatrix}=\begin{pmatrix}0{,}6\\0{,}8\end{pmatrix}$
+D orthonormiert :: senkrecht aufeinander und von der Länge $1$
+D Einheitsvektor :: Vektor der Länge $1$
+D normieren :: einen Vektor durch seine Länge teilen
+D kartesisches Koordinatensystem :: Koordinatensystem mit orthonormierter Basis
+M Länge in der Ebene :: |\vec v|=\sqrt{a^2+b^2} :: Für $\vec v=\begin{pmatrix}a\\b\end{pmatrix}$ bezüglich einer orthonormierten Basis.
+M Normieren :: \vec v_0=\frac{1}{|\vec v|}\cdot\vec v :: $\vec v_0$ hat dieselbe Richtung wie $\vec v$ und die Länge $1$.
+B Gedrehte Basis :: Welche Koordinaten hat $\vec v=\begin{pmatrix}1\\2\end{pmatrix}$ bezüglich $\vec b_1=\frac{1}{\sqrt2}\begin{pmatrix}1\\1\end{pmatrix}$ und $\vec b_2=\frac{1}{\sqrt2}\begin{pmatrix}-1\\1\end{pmatrix}$? :: $x=\frac{3}{\sqrt2}$, $y=\frac{1}{\sqrt2}$
+B> Ansatz Zeile für Zeile. :: \frac{x-y}{\sqrt2}=1,\quad \frac{x+y}{\sqrt2}=2
+B> Mit $\sqrt2$ multiplizieren. :: x-y=\sqrt2,\quad x+y=2\sqrt2
+B> Addieren ergibt $x$. :: 2x=3\sqrt2\ \Rightarrow\ x=\tfrac{3\sqrt2}{2}=\tfrac{3}{\sqrt2}
+B> Subtrahieren ergibt $y$. :: 2y=\sqrt2\ \Rightarrow\ y=\tfrac{\sqrt2}{2}=\tfrac{1}{\sqrt2}
+S Senkrecht und Länge 1
+N $\begin{pmatrix}2\\0\end{pmatrix}$ und $\begin{pmatrix}0\\3\end{pmatrix}$ stehen senkrecht, sind aber zu lang. Normiert werden daraus $\vec e_1$ und $\vec e_2$.
+N Eine Basis ist **nur dann orthonormiert**, wenn beides stimmt: rechte Winkel und Länge $1$.
+Q# Wie lang ist $\begin{pmatrix}5\\-12\end{pmatrix}$? :: 13 ! $\sqrt{25+144}=\sqrt{169}=13$.
+P Welches ist der normierte Vektor zu $\begin{pmatrix}0\\-4\end{pmatrix}$?
++ $\begin{pmatrix}0\\-1\end{pmatrix}$
+- $\begin{pmatrix}0\\1\end{pmatrix}$
+- $\begin{pmatrix}0\\-\frac14\end{pmatrix}$
+! Die Länge ist $4$. Geteilt durch $4$ bleibt die Richtung nach unten.
+P Warum ist die Basis $\begin{pmatrix}1\\0\end{pmatrix}$, $\begin{pmatrix}1\\1\end{pmatrix}$ nicht orthonormiert?
++ Die Vektoren stehen nicht senkrecht
+- Die Vektoren sind kollinear
+- Beide Vektoren sind zu lang
+! Dazwischen liegen nur $45^\circ$. Zudem hat der zweite Vektor die Länge $\sqrt2$.
+S Eine gedrehte orthonormierte Basis
+N $\frac15\begin{pmatrix}3\\4\end{pmatrix}$ hat die Länge $1$. Der senkrechte Partner ist $\frac15\begin{pmatrix}-4\\3\end{pmatrix}$. Zusammen bilden sie eine **gedrehte** orthonormierte Basis.
+N Auch in der gedrehten Basis gilt Pythagoras. Im Beispiel oben hat $\vec v$ die Koordinaten $\frac{3}{\sqrt2}$ und $\frac{1}{\sqrt2}$: $\sqrt{\frac92+\frac12}=\sqrt5$. Das passt zu $\sqrt{1^2+2^2}=\sqrt5$.
+Q Welcher Vektor ergänzt $\begin{pmatrix}0{,}8\\0{,}6\end{pmatrix}$ zu einer orthonormierten Basis?
++ $\begin{pmatrix}-0{,}6\\0{,}8\end{pmatrix}$
+- $\begin{pmatrix}0{,}6\\0{,}8\end{pmatrix}$
+- $\begin{pmatrix}-0{,}8\\0{,}6\end{pmatrix}$
+! Zahlen tauschen und ein Vorzeichen wechseln.
+P# Ein Vektor hat in einer orthonormierten Basis die Koordinaten $(6 \mid 8)$. Wie lang ist er? :: 10 ! $\sqrt{36+64}=10$.
+P In einer schiefen Basis hat $\vec v$ die Koordinaten $(3 \mid 4)$. Ist $\vec v$ sicher $5$ lang?
++ Nein, das gilt nur in orthonormierten Basen
+- Ja, denn $3^2+4^2=5^2$ gilt in jeder Basis
+- Ja, sofern die Basisvektoren die Länge $1$ haben
+! Pythagoras braucht rechte Winkel und die Einheit $1$.
+W $\vec e_1$, $\vec e_2$, $\vec e_3$ bilden eine orthonormierte Basis des Raums. :: Sie stehen paarweise senkrecht und haben die Länge $1$.
+W Dreht man eine orthonormierte Basis, bleibt sie orthonormiert. :: Längen und Winkel ändern sich beim Drehen nicht.
+F Es gibt in der Ebene nur eine orthonormierte Basis. :: Jede gedrehte Standardbasis ist auch eine.
+F Beim Normieren ändert sich die Richtung. :: Nur die Länge ändert sich, sie wird $1$.
+C Ein Vektor der Länge 1 heisst ___. :: Einheitsvektor :: Das Wort für die Zahl 1 als Masseinheit steckt darin.
+O Bringe die Schritte zu einer orthonormierten Basis in Ordnung :: einen Vektor $\begin{pmatrix}a\\b\end{pmatrix}$ wählen :: durch Vertauschen den senkrechten Vektor $\begin{pmatrix}-b\\a\end{pmatrix}$ bilden :: beide Vektoren durch ihre Länge teilen
+Z Welche Basis ist orthonormiert?
++ $\begin{pmatrix}0\\1\end{pmatrix}$ und $\begin{pmatrix}-1\\0\end{pmatrix}$
+- $\begin{pmatrix}1\\1\end{pmatrix}$ und $\begin{pmatrix}-1\\1\end{pmatrix}$
+- $\begin{pmatrix}1\\0\end{pmatrix}$ und $\begin{pmatrix}0\\2\end{pmatrix}$
+! $\begin{pmatrix}1\\1\end{pmatrix}$ hat die Länge $\sqrt2$ und $\begin{pmatrix}0\\2\end{pmatrix}$ die Länge $2$. Beide müssten die Länge $1$ haben.
+X Normiere $\begin{pmatrix}6\\-8\end{pmatrix}$.
++ $\begin{pmatrix}0{,}6\\-0{,}8\end{pmatrix}$
+- $\begin{pmatrix}3\\-4\end{pmatrix}$
+- $\begin{pmatrix}-0{,}6\\0{,}8\end{pmatrix}$
+! Die Länge ist $10$. Jede Komponente wird durch $10$ geteilt.
+X Was ist ein kartesisches Koordinatensystem?
++ eines mit orthonormierter Basis
+- eines mit beliebiger Basis
+- eines ohne festen Ursprung
+! Achsen senkrecht, Einheit auf jeder Achse gleich $1$.
+X Was fehlt der Basis $\begin{pmatrix}3\\0\end{pmatrix}$, $\begin{pmatrix}0\\3\end{pmatrix}$, um orthonormiert zu sein?
++ die Länge $1$
+- der rechte Winkel
+- ein dritter Vektor
+! Senkrecht sind sie, aber je $3$ lang.
+X Welche Koordinaten hat $\vec v=\begin{pmatrix}2\\2\end{pmatrix}$ bezüglich $\frac{1}{\sqrt2}\begin{pmatrix}1\\1\end{pmatrix}$, $\frac{1}{\sqrt2}\begin{pmatrix}-1\\1\end{pmatrix}$?
++ $(2\sqrt2 \mid 0)$
+- $(2 \mid 2)$
+- $(2 \mid 0)$
+! $\vec v$ zeigt genau in Richtung des ersten Basisvektors und ist $\sqrt8=2\sqrt2$ lang.
+FIG 2.0 intro :: Drei Gitter mit ihren zwei Grundschritten. Nur rechts stehen sie senkrecht und sind beide genau $1$ lang: Dort zählst du einfach Häuschen.
+FIG 2.1 0
+FIG 2.2 1 :: Die beiden Basisvektoren sind um $45^\circ$ gedreht. Sie stehen senkrecht aufeinander und haben die Länge $1$.
+TPL 2:t5 2:t7

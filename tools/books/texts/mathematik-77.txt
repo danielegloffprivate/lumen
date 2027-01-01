@@ -1,0 +1,237 @@
+# Punkte, Geraden und Kreise zueinander | 🎯
+SUM Berechnen, ob Punkte auf Geraden oder Kreisen liegen, wie eine Gerade einen Kreis trifft und wie zwei Kreise zueinander liegen.
+SRC Serlo – Sekante, Tangente, Passante | https://de.serlo.org/mathe/81893/sekante-tangente-passante
+SRC Serlo – Lagebeziehung Punkt-Gerade | https://de.serlo.org/mathe/239042/lagebeziehung-punkt-gerade-inzidenz
+SRC Serlo – Tangente an Kreis | https://de.serlo.org/mathe/1647/tangente-an-kreis
+LIC CC BY-SA 4.0
+
+== Punkt und Gerade, Punkt und Kreis
+FROM 2
+HOOK Einsetzen genügt: Die Gleichung sagt dir, wo der Punkt liegt.
+GOAL Du entscheidest rechnerisch, ob ein Punkt auf einer Geraden, auf einem Kreis, innerhalb oder ausserhalb liegt.
+T Ein Punkt liegt auf einer Geraden oder er liegt nicht darauf. Du setzt seine Koordinaten in die Gleichung ein. Stimmt sie, liegt er darauf. Statt $P(2 \mid 5)$ schreibt man auch $P(2;5)$. Bei einer Parametergleichung müssen **beide Zeilen** denselben Parameter liefern.
+T Beim Kreis gibt es drei Fälle. Vergleiche den Abstand $|MP|$ mit dem Radius: kleiner bedeutet **innerhalb**, gleich bedeutet **auf dem Kreis**, grösser bedeutet **ausserhalb**.
+T Die Wurzel kannst du dir sparen. Vergleiche direkt $(x_P-u)^2+(y_P-v)^2$ mit $r^2$.
+K Gerade: einsetzen, stimmt oder stimmt nicht.
+K Kreis: $|MP|^2$ mit $r^2$ vergleichen.
+E Im Kreis :: $x^2+y^2=25$ und $W(1 \mid 2)$: $1+4=5<25$, also innerhalb.
+D Punktprobe :: Koordinaten in eine Gleichung einsetzen und prüfen, ob sie stimmt
+D Kreisinneres :: alle Punkte mit einem kleineren Abstand als $r$ vom Mittelpunkt
+D Kreisäusseres :: alle Punkte mit einem grösseren Abstand als $r$ vom Mittelpunkt
+M Lage zum Kreis :: (x_P-u)^2+(y_P-v)^2\ \begin{cases}<r^2&\text{innen}\\=r^2&\text{darauf}\\>r^2&\text{aussen}\end{cases} :: Kreis mit $M(u \mid v)$ und Radius $r$.
+B Abstand zum Kreis :: Kreis mit $M(2 \mid 1)$ und $r=4$, $P(8 \mid 9)$. Wo liegt $P$, und wie weit ist er vom Kreis entfernt? :: ausserhalb, Abstand $6$
+B> Quadrat des Abstands zu $M$. :: 6^2+8^2=100
+B> Mit $r^2$ vergleichen. :: 100>16
+B> Abstand zum Kreisrand: vom Abstand den Radius abziehen. :: 10-4=6
+S Punkt und Gerade
+N Liegt $P(4 \mid -1)$ auf $2x+3y=5$? $8-3=5$. Ja.
+N Liegt $P(7 \mid 6)$ auf $\vec x=\begin{pmatrix}1\\2\end{pmatrix}+\lambda\cdot\begin{pmatrix}3\\1\end{pmatrix}$? Oben $\lambda=2$, unten $\lambda=4$. **Nein**.
+Q Welcher Punkt liegt auf $y=-2x+3$?
++ $(4 \mid -5)$
+- $(-5 \mid 4)$
+- $(1 \mid 5)$
+! $-8+3=-5$.
+P# Für welches $a$ liegt $(a \mid 3)$ auf $5x-2y=9$? :: 3 ! $5a-6=9$.
+S Punkt und Kreis
+N Kreis $(x-1)^2+(y+2)^2=25$. $P(5 \mid 1)$: $16+9=25$, **auf dem Kreis**. $Q(6 \mid 2)$: $25+16=41>25$, ausserhalb.
+N Der kürzeste Weg von einem Punkt zum Kreis läuft auf der Geraden durch $M$. Seine Länge ist $\big||MP|-r\big|$.
+Q Wo liegt $P(-2 \mid 3)$ beim Kreis $x^2+y^2=16$?
++ innerhalb
+- ausserhalb
+- auf dem Kreis
+! $4+9=13<16$.
+P Wo liegt der Ursprung beim Kreis $(x-3)^2+(y-4)^2=25$?
++ auf dem Kreis
+- innerhalb
+- ausserhalb
+! $9+16=25$.
+P# Kreis mit $M(0 \mid 0)$ und $r=10$, $P(3 \mid 4)$. Wie weit ist $P$ vom Kreisrand entfernt? :: 5 ! $|5-10|=5$.
+W Der Mittelpunkt liegt nicht auf dem Kreis. :: Sein Abstand zu sich selbst ist $0$, nicht $r$.
+W Für die Lage von $P$ zum Kreis um $M$ genügt es, $|MP|^2$ mit $r^2$ zu vergleichen. :: Beide Zahlen sind nicht negativ, darum bleibt die Reihenfolge beim Quadrieren gleich.
+F $P(3 \mid 3)$ liegt auf $x^2+y^2=9$. :: $9+9=18>9$, er liegt ausserhalb.
+F Passt ein Parameterwert in der oberen Zeile, liegt der Punkt sicher auf der Geraden. :: Die untere Zeile muss denselben Wert ergeben.
+C Ist der Abstand zum Mittelpunkt kleiner als der Radius, liegt der Punkt ___ des Kreises. :: innerhalb :: Das Gegenteil von ausserhalb.
+Z Kreis mit $M(1 \mid 1)$ und $r=3$. Welcher Punkt liegt ausserhalb?
++ $(4 \mid 2)$
+- $(1 \mid 4)$
+- $(3 \mid 3)$
+! $9+1=10>9$. $(1 \mid 4)$ liegt genau auf dem Kreis, $(3 \mid 3)$ innerhalb.
+X Wo liegt $P(7 \mid 1)$ beim Kreis $(x-2)^2+(y-1)^2=25$?
++ auf dem Kreis
+- innerhalb
+- ausserhalb
+! $25+0=25$.
+X Wo liegt $P(1 \mid 1)$ beim Kreis $x^2+y^2-6x+2y=0$?
++ innerhalb
+- auf dem Kreis
+- ausserhalb
+! $(x-3)^2+(y+1)^2=10$ und $4+4=8<10$.
+X Für welche $k$ liegt $(k \mid 4)$ auf $x^2+y^2=25$?
++ $k=3$ und $k=-3$
+- nur $k=3$
+- $k=9$ und $k=-9$
+! $k^2=9$.
+X Kreis mit $M(0 \mid 0)$ und $r=5$, $P(5 \mid 12)$. Wie weit ist $P$ vom Kreis entfernt?
++ $8$
+- $13$
+- $12$
+! $|MP|=13$, minus Radius $5$.
+TPL 1:t1 1:t2
+
+== Gerade und Kreis
+FROM 1 3
+HOOK Zweimal, einmal oder gar nicht: So oft kann eine Gerade einen Kreis treffen.
+GOAL Du bestimmst, ob eine Gerade Sekante, Tangente oder Passante ist, und berechnest die Schnittpunkte.
+T Berechne den Abstand $d$ des Mittelpunkts von der Geraden und vergleiche mit $r$. Bei $d<r$ schneidet die Gerade den Kreis zweimal: **Sekante**. Bei $d=r$ berührt sie ihn: **Tangente**. Bei $d>r$ läuft sie vorbei: **Passante**.
+T Für die **Schnittpunkte** setzt du die Gerade in die Kreisgleichung ein. Es entsteht eine quadratische Gleichung. Ihre Diskriminante $D=b^2-4ac$ zeigt die Lage ebenfalls: positiv heisst zwei Punkte, null heisst einer, negativ heisst keiner.
+T Das Stück der Sekante im Kreis heisst **Sehne**. Mit Pythagoras ist die halbe Sehne $\sqrt{r^2-d^2}$ lang.
+K $d<r$ Sekante, $d=r$ Tangente, $d>r$ Passante.
+K Schnittpunkte: Gerade in den Kreis einsetzen.
+K Sehnenlänge: $2\sqrt{r^2-d^2}$
+E Sekante :: $x^2+y^2=25$ und $3x+4y=15$: $d=\frac{15}{5}=3<5$
+D Sekante :: Gerade, die den Kreis in zwei Punkten schneidet
+D Tangente :: Gerade, die den Kreis in einem Punkt berührt
+D Passante :: Gerade, die keinen Punkt mit dem Kreis gemeinsam hat
+D Sehne :: Strecke zwischen zwei Punkten auf dem Kreis
+M Sehnenlänge :: s=2\sqrt{r^2-d^2} :: $d$ ist der Abstand des Mittelpunkts von der Geraden.
+B Schnittpunkte berechnen :: Schneide $y=x+1$ mit $x^2+y^2=25$. :: $(3 \mid 4)$ und $(-4 \mid -3)$
+B> Gerade einsetzen. :: x^2+(x+1)^2=25
+B> Ordnen und durch $2$ teilen. :: 2x^2+2x-24=0\ \Rightarrow\ x^2+x-12=0
+B> Lösen. :: (x-3)(x+4)=0\ \Rightarrow\ x=3\ \text{oder}\ x=-4
+B> $y$ aus der Geraden berechnen. :: y=3+1=4,\quad y=-4+1=-3
+S Abstand und Radius vergleichen
+N Kreis $(x-1)^2+(y-2)^2=9$ und Gerade $3x+4y=26$: $d=\frac{|3+8-26|}{5}=3$. Das ist genau $r$. Die Gerade ist eine **Tangente**.
+N Mit $3x+4y=36$ wäre $d=5>3$: eine Passante.
+Q Ein Kreis hat $r=4$, der Mittelpunkt ist $3{,}5$ von der Geraden entfernt. Was ist die Gerade?
++ Sekante
+- Tangente
+- Passante
+! $3{,}5<4$.
+P# Wie weit ist der Mittelpunkt von $x^2+y^2=4$ von $5x+12y=39$ entfernt? :: 3 ! $\frac{39}{13}=3$. Die Gerade ist also eine Passante.
+P# Ein Kreis hat $r=5$, eine Sekante hat vom Mittelpunkt den Abstand $3$. Wie lang ist die Sehne? :: 8 ! $2\cdot\sqrt{25-9}=8$.
+S Einsetzen und lösen
+N $y=5$ und $x^2+y^2=25$: $x^2=0$, nur $x=0$. Ein Punkt, also Tangente.
+N $y=6$ und $x^2+y^2=25$: $x^2=-11$. **Keine Lösung**, also Passante.
+Q# $x=3$ schneidet $x^2+y^2=25$ zweimal. Wie gross ist das positive $y$? :: 4 ! $y^2=25-9=16$.
+P Du setzt eine Gerade in eine Kreisgleichung ein. Die quadratische Gleichung hat die Diskriminante $D=-7$. Was ist die Gerade?
++ Passante
+- Tangente
+- Sekante
+! Ohne Lösung gibt es keinen gemeinsamen Punkt.
+P Wo schneidet $y=x$ den Kreis $x^2+y^2=18$?
++ in $(3 \mid 3)$ und $(-3 \mid -3)$
+- nur in $(3 \mid 3)$
+- in $(9 \mid 9)$ und $(-9 \mid -9)$
+! $2x^2=18$, also $x=\pm 3$.
+W Jede Gerade durch den Mittelpunkt ist eine Sekante. :: Dann ist $d=0<r$.
+W Die längste Sehne eines Kreises ist der Durchmesser. :: Bei $d=0$ ist die Sehne $2r$ lang.
+F Ein Kreis und eine Gerade können drei Punkte gemeinsam haben. :: Eine quadratische Gleichung hat höchstens zwei Lösungen.
+F Ist der Abstand $d$ des Mittelpunkts von der Geraden grösser als $r$, ist sie eine Sekante. :: Dann läuft sie am Kreis vorbei: Passante.
+C Eine Gerade ohne gemeinsamen Punkt mit dem Kreis heisst ___. :: Passante :: Das Wort kommt vom französischen Verb für «vorbeigehen».
+O Bringe die Schritte zu den Schnittpunkten in Ordnung :: die Gerade nach $y$ auflösen :: in die Kreisgleichung einsetzen :: die quadratische Gleichung nach $x$ lösen :: die zugehörigen $y$-Werte berechnen
+Z Kreis mit $r=6$, Abstand der Geraden vom Mittelpunkt $6$. Was ist die Gerade?
++ Tangente
+- Sekante
+- Passante
+! $d=r$.
+X Was ist $4x-3y=25$ für den Kreis $x^2+y^2=16$?
++ Passante
+- Tangente
+- Sekante
+! $d=\frac{25}{5}=5>4$.
+X Wo schneidet $y=-x+5$ den Kreis $x^2+y^2=13$?
++ in $(2 \mid 3)$ und $(3 \mid 2)$
+- in $(1 \mid 4)$ und $(4 \mid 1)$
+- in $(-2 \mid 7)$ und $(3 \mid 2)$
+! $x^2+(5-x)^2=13$ gibt $x^2-5x+6=0$.
+X Ein Kreis mit $r=13$ hat eine Sehne der Länge $10$. Wie weit ist sie vom Mittelpunkt entfernt?
++ $12$
+- $\sqrt{69}$
+- $8$
+! $\sqrt{169-25}=12$. Gerechnet wird mit der halben Sehne $5$.
+X Für welche $c$ ist $x+y=c$ eine Tangente an $x^2+y^2=2$?
++ $c=2$ und $c=-2$
+- $c=\sqrt2$ und $c=-\sqrt2$
+- nur $c=2$
+! $\frac{|c|}{\sqrt2}=\sqrt2$, also $|c|=2$.
+FIG 1.4 0
+TPL 1:t3 1:t4 1:t5 1:h1
+
+== Zwei Kreise
+FROM 1
+HOOK Zwei Radien und ein Abstand entscheiden über alles.
+GOAL Du bestimmst die Lage zweier Kreise und berechnest ihre Schnittpunkte.
+T Vergleiche den Abstand $d=|M_1M_2|$ der Mittelpunkte mit Summe und Differenz der Radien. Bei $d>r_1+r_2$ liegen die Kreise getrennt nebeneinander. Bei $d=r_1+r_2$ **berühren** sie sich von aussen.
+T Liegt $d$ zwischen $|r_1-r_2|$ und $r_1+r_2$, **schneiden** sie sich in zwei Punkten. Bei $d=|r_1-r_2|$ und $d>0$ berühren sie sich von innen. Ist $d$ noch kleiner, liegt der eine ganz im anderen.
+T Schnittpunkte findest du, indem du die Gleichungen **subtrahierst**. Die Quadrate fallen weg, und es bleibt eine Gerade durch beide Schnittpunkte. Sie heisst **Potenzgerade**. Schneide sie mit einem der Kreise.
+K Aussen berühren: $d=r_1+r_2$. Innen berühren: $d=|r_1-r_2|$.
+K Dazwischen: zwei Schnittpunkte.
+K Schnittpunkte: Gleichungen subtrahieren, dann Gerade mit Kreis schneiden.
+E Zwei Schnittpunkte :: $r_1=7$, $r_2=4$, $d=10$: $3<10<11$
+D konzentrisch :: mit demselben Mittelpunkt
+D Potenzgerade :: Gerade, die beim Subtrahieren zweier Kreisgleichungen entsteht
+D berühren :: genau einen gemeinsamen Punkt haben, ohne sich zu durchkreuzen
+M Zwei Schnittpunkte :: |r_1-r_2|<d<r_1+r_2 :: $d$ ist der Abstand der Mittelpunkte.
+B Schnittpunkte zweier Kreise :: $k_1:\ x^2+y^2=25$ und $k_2:\ (x-6)^2+y^2=13$ :: $(4 \mid 3)$ und $(4 \mid -3)$
+B> Zweite Gleichung ausmultiplizieren. :: x^2-12x+36+y^2=13
+B> Von der ersten abziehen. :: 12x-36=12\ \Rightarrow\ x=4
+B> In $k_1$ einsetzen. :: 16+y^2=25\ \Rightarrow\ y=\pm 3
+S Summe und Differenz
+N $M_1(0 \mid 0)$, $r_1=3$ und $M_2(6 \mid 8)$, $r_2=7$: $d=10=3+7$. Die Kreise **berühren sich von aussen**.
+N $r_1=8$, $r_2=2$, $d=1$: Die Differenz ist $6$, und $1<6$. Der kleine Kreis liegt ganz im grossen.
+Q Zwei Kreise haben $r_1=5$, $r_2=2$ und den Mittelpunktsabstand $d=3$. Wie liegen die Kreise?
++ Sie berühren sich von innen
+- Sie berühren sich von aussen
+- Sie schneiden sich zweimal
+! $d=5-2$.
+P# Zwei Kreise mit $r_1=4$ und $r_2=9$ berühren sich von aussen. Wie weit sind die Mittelpunkte entfernt? :: 13 ! $4+9$.
+P $M_1(1 \mid 1)$, $r_1=4$ und $M_2(4 \mid 5)$, $r_2=3$. Wie viele gemeinsame Punkte gibt es?
++ zwei
+- einen
+- keinen
+! $d=5$ liegt zwischen $1$ und $7$.
+S Schnittpunkte berechnen
+N $x^2+y^2=10$ und $(x-2)^2+(y-2)^2=10$: Die zweite Gleichung wird zu $x^2+y^2-4x-4y=2$. Subtrahieren gibt $4x+4y=8$, also $x+y=2$.
+N Einsetzen von $y=2-x$: $x^2-2x-3=0$, also $x=3$ oder $x=-1$. Die Punkte sind **$(3 \mid -1)$ und $(-1 \mid 3)$**.
+Q# $x^2+y^2=20$ und $(x-5)^2+y^2=5$: Welche $x$-Koordinate haben die Schnittpunkte? :: 4 ! $10x-25=15$.
+P Wie liegt die Potenzgerade zweier Kreise zur Verbindung der Mittelpunkte?
++ senkrecht dazu
+- parallel dazu
+- sie ist dieselbe Gerade
+! Ihr Normalenvektor ist ein Vielfaches von $\overrightarrow{M_1M_2}$.
+P# $x^2+y^2=5$ und $x^2+(y-3)^2=2$: Welche $y$-Koordinate haben die Schnittpunkte? :: 2 ! $6y-9=3$.
+W Zwei verschiedene Kreise haben höchstens zwei gemeinsame Punkte. :: Die Gerade durch sie trifft jeden Kreis höchstens zweimal.
+W Konzentrische Kreise mit verschiedenen Radien haben keinen gemeinsamen Punkt. :: Hier ist $d=0$ und kleiner als die Differenz der Radien.
+F Ist der Mittelpunktsabstand $d$ kleiner als $r_1+r_2$, schneiden sich die Kreise immer. :: Der eine kann auch ganz im anderen liegen.
+F Ist der Mittelpunktsabstand $d$ gleich $r_1+r_2$, haben die Kreise zwei gemeinsame Punkte. :: Sie berühren sich nur: ein Punkt.
+C Kreise mit demselben Mittelpunkt heissen ___. :: konzentrisch :: Im Wort steckt «Zentrum».
+O Bringe die Schritte zu den Schnittpunkten zweier Kreise in Ordnung :: beide Gleichungen ausmultiplizieren :: sie voneinander subtrahieren :: die entstandene Gerade in einen Kreis einsetzen :: die quadratische Gleichung lösen
+Z Zwei Kreise haben $r_1=3$, $r_2=3$ und den Mittelpunktsabstand $d=7$. Wie liegen die Kreise?
++ getrennt nebeneinander
+- sie berühren sich
+- sie schneiden sich
+! $7>6$.
+X $M_1(0 \mid 0)$, $r_1=6$ und $M_2(3 \mid 4)$, $r_2=1$. Wie liegen die Kreise?
++ Sie berühren sich von innen
+- Sie schneiden sich zweimal
+- Sie liegen getrennt nebeneinander
+! $d=5=6-1$.
+X Für welche Mittelpunktsabstände $d$ schneiden sich Kreise mit $r_1=8$ und $r_2=5$ zweimal?
++ $3<d<13$
+- $d<13$
+- $5<d<8$
+! Zwischen Differenz und Summe der Radien.
+X Zwei Kreise haben verschiedene Mittelpunkte. Was bleibt, wenn du ihre Gleichungen voneinander abziehst?
++ die Gleichung einer Geraden
+- die Gleichung eines dritten Kreises
+- nur eine einzelne Zahl
+! $x^2$ und $y^2$ fallen weg. Nur bei gleichem Mittelpunkt fielen auch $x$ und $y$ weg.
+X Wo schneiden sich $x^2+y^2=25$ und $(x-8)^2+y^2=41$?
++ in $(3 \mid 4)$ und $(3 \mid -4)$
+- in $(4 \mid 3)$ und $(4 \mid -3)$
+- in $(5 \mid 0)$
+! $16x-64=-16$, also $x=3$ und $y=\pm 4$.
+FIG 2.1 0 :: $r_1+r_2=11$ ist grösser als der Abstand $d=10$, und $r_1-r_2=3$ ist kleiner. Darum schneiden sich die Kreise zweimal.
+FIG 2.2 0
+FIG 2.3 1
+TPL 2:t1 2:t2 2:t3 2:t4

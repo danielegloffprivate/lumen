@@ -1,0 +1,160 @@
+# Der Winkel zwischen zwei Vektoren | 📐
+SUM Mit Skalarprodukt und Normen den Winkel zwischen zwei Vektoren berechnen und Innenwinkel in Figuren bestimmen.
+SRC Serlo – Skalarprodukt | https://de.serlo.org/mathe/1715/skalarprodukt
+SRC Serlo – Schnittwinkel in der analytischen Geometrie | https://de.serlo.org/mathe/2109/schnittwinkel-in-der-analytischen-geometrie
+LIC CC BY-SA 4.0
+
+== Den Winkel berechnen
+FROM 1
+HOOK Zwei Formeln für dieselbe Zahl: Zusammen verraten sie den Winkel.
+GOAL Du berechnest den Winkel zwischen zwei Vektoren aus ihren Komponenten.
+T Das Skalarprodukt kennst du in zwei Formen: $a_1b_1+a_2b_2$ und $|\vec a|\cdot|\vec b|\cdot\cos\varphi$. Löst du nach dem Kosinus auf, steht da: $\cos\varphi=\frac{\vec a\cdot\vec b}{|\vec a|\cdot|\vec b|}$.
+T Du rechnest in vier Schritten: Skalarprodukt, beide Normen, Bruch, dann die **Umkehrfunktion** $\cos^{-1}$ auf dem Taschenrechner. Er muss auf Grad eingestellt sein.
+T Der Winkel liegt immer zwischen $0^\circ$ und $180^\circ$. Ist das Skalarprodukt negativ, kommt ein stumpfer Winkel heraus. Lass das Minus also stehen.
+K $\cos\varphi=\frac{\vec a\cdot\vec b}{|\vec a|\cdot|\vec b|}$
+K Negativer Kosinus bedeutet stumpfer Winkel.
+K Der Bruch liegt immer zwischen $-1$ und $1$. Sonst hast du dich verrechnet.
+E Kurzes Beispiel :: $\vec a=\begin{pmatrix}1\\0\end{pmatrix}$, $\vec b=\begin{pmatrix}1\\1\end{pmatrix}$: $\cos\varphi=\frac{1}{1\cdot\sqrt2}$, also $\varphi=45^\circ$
+D Zwischenwinkel :: Winkel zwischen zwei Pfeilen, die am selben Punkt beginnen
+D Arkuskosinus :: Umkehrung des Kosinus; macht aus dem Wert $\cos\varphi$ wieder den Winkel, Taste $\cos^{-1}$
+D stumpfer Winkel :: Winkel zwischen $90^\circ$ und $180^\circ$
+M Winkel zwischen Vektoren :: \cos\varphi=\frac{\vec a\cdot\vec b}{|\vec a|\cdot|\vec b|} :: Keiner der Vektoren darf der Nullvektor sein, sonst teilst du durch null.
+B Einen Winkel berechnen :: Wie gross ist der Winkel zwischen $\vec a=\begin{pmatrix}1\\2\end{pmatrix}$ und $\vec b=\begin{pmatrix}-3\\-1\end{pmatrix}$? :: $\varphi=135^\circ$
+B> Skalarprodukt. :: \vec a\cdot\vec b=1\cdot(-3)+2\cdot(-1)=-5
+B> Beide Normen. :: |\vec a|=\sqrt5,\quad |\vec b|=\sqrt{10}
+B> Einsetzen. :: \cos\varphi=\frac{-5}{\sqrt{50}}\approx -0{,}7071
+B> Umkehrfunktion. :: \varphi=\cos^{-1}(-0{,}7071)\approx 135^\circ
+S Vier Schritte
+N Für $\vec a=\begin{pmatrix}1\\2\end{pmatrix}$ und $\vec b=\begin{pmatrix}3\\1\end{pmatrix}$: Skalarprodukt $3+2=5$, Normen $\sqrt5$ und $\sqrt{10}$. Der Bruch ist $\frac{5}{\sqrt{50}}\approx 0{,}7071$, also $\varphi=45^\circ$.
+N **Runde erst am Schluss.** Gib den ganzen Bruch in den Taschenrechner ein.
+Q Wie gross ist $\cos\varphi$ für $\vec a=\begin{pmatrix}3\\4\end{pmatrix}$ und $\vec b=\begin{pmatrix}4\\3\end{pmatrix}$?
++ $\frac{24}{25}$
+- $\frac{24}{5}$
+- $\frac{24}{10}$
+! $12+12=24$, und beide Normen sind $5$. Sie werden multipliziert.
+P# Berechne den Winkel zwischen $\begin{pmatrix}2\\1\end{pmatrix}$ und $\begin{pmatrix}1\\3\end{pmatrix}$ in Grad. :: 45 ! $\cos\varphi=\frac{5}{\sqrt5\cdot\sqrt{10}}=\frac{5}{\sqrt{50}}$.
+P# Berechne den Winkel zwischen $\begin{pmatrix}6\\0\end{pmatrix}$ und $\begin{pmatrix}-2\\2\end{pmatrix}$ in Grad. :: 135 ! $\cos\varphi=\frac{-12}{6\cdot\sqrt8}=-\frac{\sqrt2}{2}$.
+S Das Ergebnis prüfen
+N Schau zuerst auf das **Vorzeichen** des Skalarprodukts: Plus heisst unter $90^\circ$, Minus heisst über $90^\circ$. Passt dein Ergebnis nicht dazu, suche den Fehler.
+N Zeigt der Taschenrechner einen Fehler, ist der Bruch grösser als $1$ oder kleiner als $-1$. Dann stimmt eine Norm oder das Skalarprodukt nicht.
+Q Jemand erhält $\cos\varphi=-0{,}5$ und schreibt $\varphi=60^\circ$. Was ist richtig?
++ $120^\circ$
+- $-60^\circ$
+- $150^\circ$
+! $\cos 60^\circ=+0{,}5$. Zum Minus gehört der stumpfe Winkel $180^\circ-60^\circ$.
+P $\vec b$ wird verdoppelt. Was passiert mit dem Winkel zu $\vec a$?
++ Er bleibt gleich
+- Er verdoppelt sich
+- Er halbiert sich
+! Zähler und Nenner verdoppeln sich. Nur die Richtung zählt.
+P# Welcher Winkel in Grad liegt zwischen $\vec a=\begin{pmatrix}5\\-2\end{pmatrix}$ und $-\vec a$? :: 180 ! Die Pfeile zeigen genau auseinander: $\cos\varphi=-1$.
+W Ist das Skalarprodukt null, ist der Winkel $90^\circ$. :: $\cos^{-1}(0)=90^\circ$, sofern keiner der Nullvektor ist.
+W Zwischen $\vec a$ und $3\vec a$ liegt der Winkel $0^\circ$. :: Beide zeigen in dieselbe Richtung.
+F $\cos\varphi=1{,}2$ ergibt einen Winkel über $90^\circ$. :: Ein Kosinus über $1$ ist unmöglich, da steckt ein Rechenfehler.
+F Zwischen zwei Vektoren kann ein Winkel von $200^\circ$ liegen. :: Gemessen wird immer der Winkel bis höchstens $180^\circ$.
+C Im Nenner der Winkelformel steht das Produkt der beiden ___. :: Normen :: Ein anderes Wort für Beträge oder Längen.
+O Bringe die Schritte zum Winkel in Ordnung :: Skalarprodukt berechnen :: beide Normen berechnen :: Skalarprodukt durch das Produkt der Normen teilen :: mit $\cos^{-1}$ den Winkel bestimmen
+Z Welcher Winkel liegt zwischen $\begin{pmatrix}0\\5\end{pmatrix}$ und $\begin{pmatrix}3\\3\end{pmatrix}$?
++ $45^\circ$
+- $60^\circ$
+- $30^\circ$
+! $\frac{15}{5\cdot\sqrt{18}}=\frac{1}{\sqrt2}$.
+X Wie gross ist der Winkel zwischen $\begin{pmatrix}1\\7\end{pmatrix}$ und $\begin{pmatrix}1\\1\end{pmatrix}$?
++ etwa $36{,}9^\circ$
+- etwa $53{,}1^\circ$
+- etwa $0{,}8^\circ$
+! $\frac{8}{\sqrt{50}\cdot\sqrt2}=\frac{8}{10}$ und $\cos^{-1}(0{,}8)\approx 36{,}9^\circ$.
+X $\vec a\cdot\vec b=-6$, $|\vec a|=3$, $|\vec b|=4$. Wie gross ist $\varphi$?
++ $120^\circ$
+- $60^\circ$
+- $150^\circ$
+! $\cos\varphi=\frac{-6}{12}=-0{,}5$.
+X Warum darf in der Winkelformel keiner der Vektoren der Nullvektor sein?
++ Im Nenner stünde null
+- Im Zähler stünde null
+- Der Winkel wäre $90^\circ$
+! Die Norm des Nullvektors ist $0$. Durch null kann man nicht teilen.
+X Welches Paar hat den kleinsten Zwischenwinkel?
++ $\begin{pmatrix}1\\2\end{pmatrix}$ und $\begin{pmatrix}2\\4\end{pmatrix}$
+- $\begin{pmatrix}1\\2\end{pmatrix}$ und $\begin{pmatrix}2\\1\end{pmatrix}$
+- $\begin{pmatrix}1\\2\end{pmatrix}$ und $\begin{pmatrix}2\\-1\end{pmatrix}$
+! $\begin{pmatrix}2\\4\end{pmatrix}$ ist das Doppelte von $\begin{pmatrix}1\\2\end{pmatrix}$, also $0^\circ$. $\begin{pmatrix}2\\-1\end{pmatrix}$ steht senkrecht dazu.
+FIG 1.0 intro
+FIG 1.1 0
+TPL 1:t1 1:t4
+
+== Winkel in Figuren
+FROM 1 2
+HOOK Ein Pfeil in der falschen Richtung, und aus $50^\circ$ werden $130^\circ$.
+GOAL Du berechnest Innenwinkel von Figuren und bestimmst Vektoren zu einem vorgegebenen Winkel.
+T Für einen **Innenwinkel** brauchst du zwei Vektoren, die beide in dieser Ecke beginnen. Für den Winkel $\alpha$ bei $A$ sind das $\overrightarrow{AB}$ und $\overrightarrow{AC}$.
+T Nimmst du versehentlich einen Vektor, der in der Ecke endet, erhältst du den **Nebenwinkel** $180^\circ-\alpha$.
+T Im Dreieck sind alle Winkel zusammen $180^\circ$. Kennst du zwei, hast du den dritten. Oder du nutzt die Summe als Kontrolle.
+K Beide Vektoren beginnen in der Ecke des gesuchten Winkels.
+K Winkelsumme im Dreieck: $180^\circ$.
+E Winkel bei $A$ :: $A(0 \mid 0)$, $B(5 \mid 0)$, $C(3 \mid 4)$: $\cos\alpha=\frac{15}{5\cdot 5}=0{,}6$, also $\alpha\approx 53{,}1^\circ$
+D Innenwinkel :: Winkel im Inneren einer Figur, zum Beispiel $\alpha$ bei der Ecke $A$
+D Nebenwinkel :: Winkel, der einen anderen zu $180^\circ$ ergänzt
+D Winkelsumme :: alle Innenwinkel zusammen; im Dreieck $180^\circ$
+M Winkel bei der Ecke A :: \cos\alpha=\frac{\overrightarrow{AB}\cdot\overrightarrow{AC}}{|\overrightarrow{AB}|\cdot|\overrightarrow{AC}|} :: Beide Vektoren beginnen in $A$.
+B Alle Winkel eines Dreiecks :: Bestimme die Winkel im Dreieck $A(1 \mid 1)$, $B(4 \mid 2)$, $C(2 \mid 3)$. :: $\alpha=45^\circ$, $\beta=45^\circ$, $\gamma=90^\circ$
+B> Vektoren ab $A$. :: \overrightarrow{AB}=\begin{pmatrix}3\\1\end{pmatrix},\quad \overrightarrow{AC}=\begin{pmatrix}1\\2\end{pmatrix}
+B> Winkel bei $A$. :: \cos\alpha=\frac{5}{\sqrt{10}\cdot\sqrt5}\ \Rightarrow\ \alpha=45^\circ
+B> Vektoren ab $C$. :: \overrightarrow{CA}=\begin{pmatrix}-1\\-2\end{pmatrix},\quad \overrightarrow{CB}=\begin{pmatrix}2\\-1\end{pmatrix}
+B> Skalarprodukt ist null. :: -2+2=0\ \Rightarrow\ \gamma=90^\circ
+B> Rest mit der Winkelsumme. :: \beta=180^\circ-45^\circ-90^\circ=45^\circ
+S Die richtige Ecke
+N Gesucht ist der Winkel bei $B$ im Dreieck $A(0 \mid 0)$, $B(2 \mid 0)$, $C(5 \mid 3)$. Du brauchst $\overrightarrow{BA}=\begin{pmatrix}-2\\0\end{pmatrix}$ und $\overrightarrow{BC}=\begin{pmatrix}3\\3\end{pmatrix}$.
+N Mit $\overrightarrow{AB}$ statt $\overrightarrow{BA}$ hättest du den **Nebenwinkel** berechnet.
+Q Welche Vektoren brauchst du für den Innenwinkel bei $C$ im Dreieck $ABC$?
++ $\overrightarrow{CA}$ und $\overrightarrow{CB}$
+- $\overrightarrow{AC}$ und $\overrightarrow{CB}$
+- $\overrightarrow{AB}$ und $\overrightarrow{BC}$
+! Beide Pfeile müssen in $C$ beginnen.
+P# In einem Dreieck ist $\overrightarrow{BA}=\begin{pmatrix}-2\\0\end{pmatrix}$ und $\overrightarrow{BC}=\begin{pmatrix}3\\3\end{pmatrix}$. Wie gross ist der Winkel bei $B$ in Grad? :: 135 ! $\cos\beta=\frac{-6}{2\cdot\sqrt{18}}=-\frac{1}{\sqrt2}$.
+P Jemand rechnet für den Winkel bei $A$ mit $\overrightarrow{AB}$ und $\overrightarrow{CA}$ und erhält $110^\circ$. Wie gross ist der Winkel wirklich?
++ $70^\circ$
+- $110^\circ$
+- $55^\circ$
+! $\overrightarrow{CA}$ zeigt verkehrt herum: $180^\circ-110^\circ$.
+S Einen Vektor zum Winkel suchen
+N Welches positive $t$ macht den Winkel zwischen $\begin{pmatrix}1\\0\end{pmatrix}$ und $\begin{pmatrix}t\\3\end{pmatrix}$ zu $45^\circ$? Ansatz: $\frac{t}{\sqrt{t^2+9}}=\frac{1}{\sqrt2}$.
+N **Quadrieren**: $\frac{t^2}{t^2+9}=\frac12$, also $2t^2=t^2+9$ und $t=3$. Die zweite Lösung $t=-3$ gehört zu $135^\circ$. Mach darum nach dem Quadrieren immer die Probe.
+Q# Für welches positive $t$ liegt zwischen $\begin{pmatrix}1\\0\end{pmatrix}$ und $\begin{pmatrix}t\\5\end{pmatrix}$ ein Winkel von $45^\circ$? :: 5 ! $2t^2=t^2+25$, also $t^2=25$.
+P# Für welches $t$ liegt zwischen $\begin{pmatrix}1\\2\end{pmatrix}$ und $\begin{pmatrix}t\\3\end{pmatrix}$ ein Winkel von $90^\circ$? :: -6 ! $t+6=0$.
+P Du suchst einen Vektor zu einem gegebenen Winkel und quadrierst die Gleichung. Warum braucht es danach eine Probe?
++ Ein Minus geht beim Quadrieren verloren
+- Die Norm kann dabei negativ werden
+- Der Kosinus wird dabei grösser als $1$
+! $45^\circ$ und $135^\circ$ haben denselben quadrierten Kosinus.
+W Im Parallelogramm ergänzen sich benachbarte Winkel zu $180^\circ$. :: Ihre Vektoren unterscheiden sich nur durch ein umgedrehtes Vorzeichen.
+W Sind zwei Seiten eines Dreiecks senkrecht, ergeben die anderen zwei Winkel zusammen $90^\circ$. :: $180^\circ-90^\circ=90^\circ$.
+F Der Winkel zwischen $\overrightarrow{AB}$ und $\overrightarrow{BC}$ ist der Innenwinkel bei $B$. :: $\overrightarrow{AB}$ endet in $B$. Das ergibt den Nebenwinkel.
+F Ein Dreieck kann zwei stumpfe Winkel haben. :: Zusammen wären sie mehr als $180^\circ$.
+C Im Dreieck ergeben alle Innenwinkel zusammen ___ Grad. :: 180 :: Ein halber Kreis.
+Z Im Dreieck sind $\alpha=35^\circ$ und $\beta=80^\circ$. Wie gross ist $\gamma$?
++ $65^\circ$
+- $115^\circ$
+- $45^\circ$
+! $180^\circ-115^\circ=65^\circ$.
+X Dreieck mit $A(0 \mid 0)$, $B(4 \mid 0)$, $C(0 \mid 4)$. Wie gross ist der Winkel bei $B$?
++ $45^\circ$
+- $90^\circ$
+- $135^\circ$
+! $\overrightarrow{BA}=\begin{pmatrix}-4\\0\end{pmatrix}$, $\overrightarrow{BC}=\begin{pmatrix}-4\\4\end{pmatrix}$: $\frac{16}{4\cdot\sqrt{32}}=\frac{1}{\sqrt2}$.
+X Dreieck mit $A(1 \mid 0)$, $B(4 \mid 1)$, $C(3 \mid 4)$. Was stimmt?
++ Der Winkel bei $B$ ist ein rechter
+- Der Winkel bei $A$ ist ein rechter
+- Alle Winkel sind kleiner als $90^\circ$
+! $\overrightarrow{BA}\cdot\overrightarrow{BC}=\begin{pmatrix}-3\\-1\end{pmatrix}\cdot\begin{pmatrix}-1\\3\end{pmatrix}=3-3=0$.
+X $|\overrightarrow{AB}|=4$, $|\overrightarrow{AC}|=5$ und $\overrightarrow{AB}\cdot\overrightarrow{AC}=10$. Wie gross ist $\alpha$?
++ $60^\circ$
+- $30^\circ$
+- $120^\circ$
+! $\cos\alpha=\frac{10}{20}=0{,}5$.
+X Im Parallelogramm $ABCD$ liegt bei $A$ der Winkel $72^\circ$. Wie gross ist der Winkel bei $B$?
++ $108^\circ$
+- $72^\circ$
+- $18^\circ$
+! Benachbarte Winkel ergänzen sich zu $180^\circ$.
+TPL {"id":"t1","title":"Innenwinkel im Dreieck","skill":"Vektoren ab einer Ecke bilden und den Winkel berechnen","difficulty":2,"text":"Gegeben ist das Dreieck $A({xa}|{ya})$, $B({xb}|{yb})$, $C({xc}|{yc})$. Berechne den Innenwinkel bei $A$ in Grad (auf 1 Dezimale).","params":[{"name":"xa","min":-5,"max":5,"step":1},{"name":"ya","min":-5,"max":5,"step":1},{"name":"xb","min":-5,"max":6,"step":1},{"name":"yb","min":-5,"max":6,"step":1},{"name":"xc","min":-5,"max":6,"step":1},{"name":"yc","min":-5,"max":6,"step":1}],"derived":[{"name":"u1","expr":"xb-xa"},{"name":"u2","expr":"yb-ya"},{"name":"v1","expr":"xc-xa"},{"name":"v2","expr":"yc-ya"},{"name":"d","expr":"u1*v1+u2*v2"},{"name":"p","expr":"u1^2+u2^2"},{"name":"r","expr":"v1^2+v2^2"},{"name":"w","expr":"acos(d/sqrt(p*r))*180/pi"}],"constraints":["abs(u1*v2-u2*v1) > 3"],"answers":[{"label":"\\alpha","kind":"number","exprs":["w"],"vars":[],"display":"{=round(w,1)}^\\circ"}],"hint":"Beide Vektoren beginnen in $A$: $\\overrightarrow{AB}$ und $\\overrightarrow{AC}$.","steps":["$\\overrightarrow{AB} = ({u1};\\,{u2})$, $\\overrightarrow{AC} = ({v1};\\,{v2})$","Skalarprodukt: $({u1})\\cdot({v1}) + ({u2})\\cdot({v2}) = {d}$","Normen: $\\sqrt{{p}}$ und $\\sqrt{{r}}$","$\\cos\\alpha = \\frac{{d}}{\\sqrt{{p}}\\cdot\\sqrt{{r}}}$, also $\\alpha \\approx {=round(w,1)}^\\circ$"]}

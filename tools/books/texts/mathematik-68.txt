@@ -1,0 +1,228 @@
+# Länge, Mittelpunkt und Schwerpunkt | 📍
+SUM Die Norm eines Vektors berechnen und die Koordinaten von Streckenmittelpunkt und Dreiecksschwerpunkt bestimmen.
+SRC Serlo – Länge eines Vektors | https://de.serlo.org/mathe/1777/laenge-eines-vektors
+SRC Serlo – Vektor zwischen zwei Punkten berechnen | https://de.serlo.org/mathe/1775/vektor-zwischen-zwei-punkten-berechnen
+SRC Serlo – Strecke im Verhältnis teilen | https://de.serlo.org/mathe/2151/strecke-im-verhaeltnis-teilen
+SRC Serlo – Schwerpunkt | https://de.serlo.org/mathe/1915/schwerpunkt
+LIC CC BY-SA 4.0
+
+== Die Norm eines Vektors
+FROM 1 2
+HOOK Jeder Vektor ist die lange Seite eines rechtwinkligen Dreiecks.
+GOAL Du berechnest die Norm eines Vektors und den Abstand zweier Punkte.
+T Die **Norm** eines Vektors ist die Länge seines Pfeils. Man sagt auch **Betrag**. Geschrieben wird sie $|\vec a|$, in manchen Büchern $\|\vec a\|$.
+T Die beiden Komponenten stehen senkrecht aufeinander. Darum gilt der Satz des Pythagoras: Komponenten quadrieren, addieren, Wurzel ziehen.
+T Der **Abstand** zweier Punkte $A$ und $B$ ist die Norm von $\overrightarrow{AB}$. Multiplizierst du einen Vektor mit $k$, wird seine Norm mit dem Betrag $|k|$ multipliziert.
+K $|\vec a|=\sqrt{a_1^2+a_2^2}$
+K Abstand von $A$ und $B$: zuerst $\overrightarrow{AB}$, dann die Norm.
+K Eine Norm ist nie negativ.
+E Norm :: $\vec a=\begin{pmatrix}-1\\3\end{pmatrix}$: $|\vec a|=\sqrt{(-1)^2+3^2}=\sqrt{10}$
+D Norm :: Länge eines Vektors, auch Betrag genannt
+D Abstand zweier Punkte :: Länge der Strecke zwischen ihnen, also $|\overrightarrow{AB}|$
+D Einheitsvektor :: Vektor mit der Norm $1$
+M Norm :: |\vec a|=\sqrt{a_1^2+a_2^2} :: Pythagoras mit den Komponenten als Katheten.
+M Norm eines Vielfachen :: |k\cdot\vec a|=|k|\cdot|\vec a| :: Ein Minus bei $k$ ändert nur die Richtung, nicht die Länge.
+B Abstand zweier Punkte :: Wie weit ist $A(2 \mid -1)$ von $B(-4 \mid 7)$ entfernt? :: $10$
+B> Verbindungsvektor: Spitze minus Fuss. :: \overrightarrow{AB}=\begin{pmatrix}-4-2\\7-(-1)\end{pmatrix}=\begin{pmatrix}-6\\8\end{pmatrix}
+B> Quadrieren und addieren. :: (-6)^2+8^2=36+64=100
+B> Wurzel ziehen. :: |\overrightarrow{AB}|=\sqrt{100}=10
+S Pythagoras im Pfeil
+N $\begin{pmatrix}3\\4\end{pmatrix}$ geht 3 nach rechts und 4 nach oben. Der Pfeil ist die Hypotenuse: $\sqrt{9+16}=5$.
+N Negative Komponenten stören nicht, denn ein **Quadrat** ist nie negativ. $\begin{pmatrix}3\\4\end{pmatrix}$ und $\begin{pmatrix}-3\\-4\end{pmatrix}$ sind gleich lang.
+Q# Berechne die Norm von $\begin{pmatrix}-8\\6\end{pmatrix}$. :: 10 ! $\sqrt{64+36}=\sqrt{100}=10$.
+P Jemand rechnet $\left|\begin{pmatrix}5\\-2\end{pmatrix}\right|=\sqrt{25-4}$. Was ist falsch?
++ $(-2)^2$ ist $+4$
+- Die Wurzel gehört weg
+- Es müsste $5-2$ heissen
+! Richtig ist $\sqrt{25+4}=\sqrt{29}$.
+P# Berechne die Norm von $\begin{pmatrix}2\\-4\end{pmatrix}$ exakt. :: 2*sqrt(5) ! $\sqrt{4+16}=\sqrt{20}=2\sqrt5$.
+S Abstand und Vielfache
+N Der Abstand von $A(1 \mid 1)$ und $B(4 \mid 5)$ ist die Norm von $\overrightarrow{AB}=\begin{pmatrix}3\\4\end{pmatrix}$, also $5$.
+N Ist $|\vec a|=6$, dann ist $|-2\vec a|=2\cdot 6=12$. Für die Länge zählt nur der **Betrag** des Faktors.
+N Teilst du $\vec a$ durch seine Norm, entsteht ein Einheitsvektor: $\frac15\begin{pmatrix}3\\4\end{pmatrix}$ hat die Norm $1$.
+Q# Wie weit ist $P(-2 \mid 3)$ von $Q(3 \mid -9)$ entfernt? :: 13 ! $\overrightarrow{PQ}=\begin{pmatrix}5\\-12\end{pmatrix}$ und $\sqrt{25+144}=13$.
+P# Es ist $|\vec v|=7$. Wie gross ist $|-3\vec v|$? :: 21 ! $|-3|\cdot 7=21$.
+P Welcher Vektor hat die Norm $1$?
++ $\begin{pmatrix}0{,}6\\-0{,}8\end{pmatrix}$
+- $\begin{pmatrix}1\\1\end{pmatrix}$
+- $\begin{pmatrix}0{,}5\\0{,}5\end{pmatrix}$
+! $0{,}36+0{,}64=1$. Die anderen haben die Norm $\sqrt2$ und $\sqrt{0{,}5}$.
+W $\vec a$ und $-\vec a$ haben dieselbe Norm. :: Beim Quadrieren fallen die Vorzeichen weg.
+W Der Abstand von $A$ zu $B$ ist gleich dem Abstand von $B$ zu $A$. :: $\overrightarrow{BA}$ ist der Gegenvektor und gleich lang.
+F $|\vec a+\vec b|$ ist immer $|\vec a|+|\vec b|$. :: Ein Umweg ist meist länger: $\begin{pmatrix}3\\0\end{pmatrix}$ und $\begin{pmatrix}0\\4\end{pmatrix}$ sind zusammen $7$, die Summe ist nur $5$ lang.
+F $\left|\begin{pmatrix}3\\4\end{pmatrix}\right|=3+4$ :: Es braucht Quadrate und eine Wurzel: $5$.
+C Die Norm eines Vektors berechnest du mit dem Satz des ___. :: Pythagoras :: Er gilt im rechtwinkligen Dreieck.
+Z Wie gross ist die Norm von $\begin{pmatrix}1\\-1\end{pmatrix}$?
++ $\sqrt2$
+- $0$
+- $2$
+! $1+1=2$ und daraus die Wurzel.
+X Berechne $|\vec a|$ für $\vec a=\begin{pmatrix}-6\\-3\end{pmatrix}$.
++ $3\sqrt5$
+- $-9$
+- $\sqrt{27}$
+! $36+9=45$ und $\sqrt{45}=3\sqrt5$.
+X Wie weit ist $A(4 \mid 0)$ von $B(1 \mid -4)$ entfernt?
++ $5$
+- $7$
+- $\sqrt{41}$
+! $\overrightarrow{AB}=\begin{pmatrix}-3\\-4\end{pmatrix}$ hat die Norm $\sqrt{9+16}$.
+X Für welche Zahlen $t$ hat $\begin{pmatrix}t\\5\end{pmatrix}$ die Norm $13$?
++ $t=12$ und $t=-12$
+- nur $t=12$
+- $t=8$ und $t=-8$
+! $t^2+25=169$, also $t^2=144$.
+X $|\vec v|=4$. Welcher Vektor hat die Norm $1$?
++ $\frac14\vec v$
+- $\vec v-3$
+- $4\vec v$
+! $\frac14\cdot 4=1$. Von einem Vektor kann man keine Zahl abziehen.
+FIG 2.6 1
+TPL 2:t7 2:t9
+
+== Der Mittelpunkt einer Strecke
+FROM 3 2
+HOOK In der Mitte zwischen zwei Punkten liegt der Durchschnitt ihrer Koordinaten.
+GOAL Du berechnest den Mittelpunkt einer Strecke und einen fehlenden Endpunkt.
+T Der **Mittelpunkt** $M$ teilt die Strecke $AB$ in zwei gleich lange Teile. Du erreichst ihn, wenn du von $A$ aus die Hälfte von $\overrightarrow{AB}$ gehst.
+T Mit Ortsvektoren gerechnet: $\overrightarrow{OM}=\overrightarrow{OA}+\frac12\overrightarrow{AB}=\frac12\left(\overrightarrow{OA}+\overrightarrow{OB}\right)$. Jede Koordinate von $M$ ist also der **Durchschnitt** der beiden Koordinaten.
+T Kennst du $M$ und $A$, findest du $B$ so: Von $A$ nach $M$ und dann nochmals denselben Weg.
+K Mittelpunkt: Koordinaten addieren und durch 2 teilen.
+K Fehlender Endpunkt: $x_B=2x_M-x_A$, ebenso für $y$.
+E Mittelpunkt :: $A(1 \mid 8)$, $B(5 \mid 2)$: $M\left(\frac{1+5}{2} \mid \frac{8+2}{2}\right)=M(3 \mid 5)$
+D Mittelpunkt :: Punkt auf einer Strecke, der von beiden Enden gleich weit entfernt ist
+D Durchschnitt :: Summe zweier Zahlen geteilt durch 2
+D Seitenmitte :: Mittelpunkt einer Dreiecksseite
+M Streckenmittelpunkt :: M\left(\frac{x_A+x_B}{2} \mid \frac{y_A+y_B}{2}\right) :: Durchschnitt der $x$-Werte und Durchschnitt der $y$-Werte.
+B Fehlender Endpunkt :: $M(2 \mid -1)$ ist der Mittelpunkt von $AB$ mit $A(5 \mid 3)$. Wo liegt $B$? :: $B(-1 \mid -5)$
+B> Weg von $A$ nach $M$. :: \overrightarrow{AM}=\begin{pmatrix}2-5\\-1-3\end{pmatrix}=\begin{pmatrix}-3\\-4\end{pmatrix}
+B> Denselben Weg von $M$ aus nochmals gehen. :: \overrightarrow{OB}=\begin{pmatrix}2\\-1\end{pmatrix}+\begin{pmatrix}-3\\-4\end{pmatrix}=\begin{pmatrix}-1\\-5\end{pmatrix}
+B> Probe mit dem Durchschnitt. :: \frac{5+(-1)}{2}=2,\quad \frac{3+(-5)}{2}=-1
+S Die halbe Strecke
+N Für $A(-3 \mid 4)$ und $B(7 \mid 1)$ ist $x_M=\frac{-3+7}{2}=2$ und $y_M=\frac{4+1}{2}=2{,}5$. Also $M(2 \mid 2{,}5)$.
+N Achtung: Hier wird **addiert**, nicht subtrahiert. Die Hälfte der Differenz ist der halbe Weg, nicht der Ort.
+Q Was ist der Mittelpunkt von $A(2 \mid 7)$ und $B(6 \mid -1)$?
++ $M(4 \mid 3)$
+- $M(2 \mid -4)$
+- $M(8 \mid 6)$
+! $\frac{2+6}{2}=4$ und $\frac{7-1}{2}=3$.
+P# $A(-5 \mid 2)$ und $B(-1 \mid 9)$: Wie gross ist die $x$-Koordinate der Mitte? :: -3 ! $\frac{-5-1}{2}=-3$.
+P# $A(-5 \mid 2)$ und $B(-1 \mid 9)$: Wie gross ist die $y$-Koordinate der Mitte? :: 11/2 ! $\frac{2+9}{2}=5{,}5$.
+S Rückwärts rechnen
+N $M(4 \mid 1)$ ist die Mitte von $A(1 \mid 3)$ und $B$. Aus $\frac{1+x_B}{2}=4$ folgt $x_B=2\cdot 4-1=7$. Ebenso $y_B=2\cdot 1-3=-1$.
+N Das geht auch für Parallelogramme: Ihre Diagonalen **halbieren** sich. Beide Diagonalen haben denselben Mittelpunkt.
+Q $M(0 \mid 2)$ ist die Mitte von $A(3 \mid 5)$ und $B$. Wo liegt $B$?
++ $B(-3 \mid -1)$
+- $B(1{,}5 \mid 3{,}5)$
+- $B(3 \mid 7)$
+! $2\cdot 0-3=-3$ und $2\cdot 2-5=-1$.
+P# $ABCD$ ist ein Parallelogramm mit $A(0 \mid 0)$, $B(5 \mid 1)$, $C(7 \mid 4)$. Wie gross ist $x_D$? :: 2 ! Die Mitte von $AC$ hat $x=3{,}5$. Also $x_D=7-5=2$.
+P# $ABCD$ ist ein Parallelogramm mit $A(0 \mid 0)$, $B(5 \mid 1)$, $C(7 \mid 4)$. Wie gross ist $y_D$? :: 3 ! Die Mitte von $AC$ hat $y=2$. Also $y_D=4-1=3$.
+W Der Mittelpunkt von $A$ und $B$ ist auch der Mittelpunkt von $B$ und $A$. :: Beim Addieren spielt die Reihenfolge keine Rolle.
+W $\overrightarrow{AM}=\overrightarrow{MB}$, wenn $M$ die Mitte von $AB$ ist. :: Gleich lang und gleich gerichtet.
+F Für die Mitte $M$ der Strecke $AB$ gilt $x_M=\frac{x_B-x_A}{2}$. :: Das ist der halbe Weg. Für den Ort brauchst du die Summe.
+F Ein Mittelpunkt hat immer ganze Koordinaten. :: Zwischen $2$ und $5$ liegt $3{,}5$.
+C Die Koordinaten der Mitte sind der ___ der Koordinaten beider Endpunkte. :: Durchschnitt :: Du addierst zwei Zahlen und teilst durch $2$.
+Z Welcher Punkt ist die Mitte von $(-4 \mid -6)$ und $(4 \mid 2)$?
++ $(0 \mid -2)$
+- $(0 \mid -4)$
+- $(4 \mid 4)$
+! $\frac{-4+4}{2}=0$ und $\frac{-6+2}{2}=-2$.
+X Was ist der Mittelpunkt von $A(-2 \mid 5)$ und $B(8 \mid -3)$?
++ $(3 \mid 1)$
+- $(5 \mid -4)$
+- $(6 \mid 2)$
+! $\frac{6}{2}=3$ und $\frac22=1$.
+X $M(1 \mid 1)$ ist die Mitte von $A(-3 \mid 4)$ und $B$. Wo liegt $B$?
++ $(5 \mid -2)$
+- $(-1 \mid 2{,}5)$
+- $(4 \mid -3)$
+! $2-(-3)=5$ und $2-4=-2$.
+X Wie lautet der Ortsvektor der Mitte von $AB$?
++ $\frac12(\overrightarrow{OA}+\overrightarrow{OB})$
+- $\frac12(\overrightarrow{OB}-\overrightarrow{OA})$
+- $\frac12\overrightarrow{AB}$
+! Die beiden anderen Terme sind gleich: Sie geben nur den halben Weg von $A$ nach $B$ an.
+X $A(0 \mid 0)$ und $B(6 \mid 8)$. Wie weit ist die Mitte von $A$ entfernt?
++ $5$
+- $10$
+- $7$
+! $M(3 \mid 4)$ und $\sqrt{9+16}=5$, die Hälfte von $10$.
+FIG 1.4 0
+FIG 1.5 intro
+TPL 1:t1
+
+== Der Schwerpunkt eines Dreiecks
+FROM 4 3
+HOOK Auf diesem einen Punkt kannst du ein Dreieck aus Karton mit einem Finger balancieren.
+GOAL Du berechnest den Schwerpunkt eines Dreiecks und weisst, wie er die Seitenhalbierenden teilt.
+T Eine **Seitenhalbierende** verbindet eine Ecke mit der Mitte der gegenüberliegenden Seite. Die drei Seitenhalbierenden schneiden sich in einem Punkt, dem **Schwerpunkt** $S$.
+T Seine Koordinaten sind der Durchschnitt der drei Ecken: $x$-Werte addieren und durch $3$ teilen, dann dasselbe mit den $y$-Werten.
+T $S$ teilt jede Seitenhalbierende im Verhältnis **$2:1$**. Das längere Stück liegt bei der Ecke.
+K Schwerpunkt: Koordinaten der drei Ecken addieren, durch $3$ teilen.
+K Von der Ecke bis $S$ sind es $\frac23$ der Seitenhalbierenden.
+E Schwerpunkt :: $A(1 \mid 2)$, $B(7 \mid 0)$, $C(4 \mid 7)$: $S\left(\frac{12}{3} \mid \frac93\right)=S(4 \mid 3)$
+D Seitenhalbierende :: Strecke von einer Ecke zur Mitte der gegenüberliegenden Seite, auch Schwerlinie
+D Schwerpunkt :: Schnittpunkt der drei Seitenhalbierenden
+D Verhältnis $2:1$ :: das eine Stück ist doppelt so lang wie das andere
+M Schwerpunkt :: S\left(\frac{x_A+x_B+x_C}{3} \mid \frac{y_A+y_B+y_C}{3}\right) :: Durchschnitt der drei Ecken, für $x$ und $y$ getrennt.
+B Warum durch 3? :: Zeige: Der Punkt bei $\frac23$ der Seitenhalbierenden von $C$ ist der Durchschnitt der Ecken. :: $\overrightarrow{OS}=\frac13(\vec a+\vec b+\vec c)$
+B> Ortsvektoren der Ecken heissen $\vec a$, $\vec b$, $\vec c$. Mitte von $AB$: :: \vec m=\tfrac12(\vec a+\vec b)
+B> Von $C$ aus $\frac23$ des Wegs zur Mitte gehen. :: \overrightarrow{OS}=\vec c+\tfrac23(\vec m-\vec c)
+B> Ausmultiplizieren. :: \vec c-\tfrac23\vec c+\tfrac23\cdot\tfrac12(\vec a+\vec b)
+B> Zusammenfassen. Das Ergebnis behandelt alle Ecken gleich. :: \tfrac13(\vec a+\vec b+\vec c)
+S Drei Ecken, ein Durchschnitt
+N $A(0 \mid 0)$, $B(6 \mid 3)$, $C(3 \mid 9)$: $x_S=\frac{0+6+3}{3}=3$ und $y_S=\frac{0+3+9}{3}=4$. Also $S(3 \mid 4)$.
+N Auch eine Koordinate $0$ zählt mit. Geteilt wird immer durch **drei**.
+Q Was ist der Schwerpunkt von $A(-1 \mid 2)$, $B(4 \mid 5)$, $C(3 \mid -1)$?
++ $S(2 \mid 2)$
+- $S(3 \mid 3)$
+- $S(6 \mid 6)$
+! Die Summen sind $6$ und $6$, geteilt durch $3$.
+P# $A(-7 \mid 1)$, $B(2 \mid 4)$, $C(-1 \mid -8)$: Wie gross ist die $x$-Koordinate des Schwerpunkts im Dreieck $ABC$? :: -2 ! $\frac{-7+2-1}{3}=\frac{-6}{3}$.
+P# $A(-7 \mid 1)$, $B(2 \mid 4)$, $C(-1 \mid -8)$: Wie gross ist die $y$-Koordinate des Schwerpunkts im Dreieck $ABC$? :: -1 ! $\frac{1+4-8}{3}=\frac{-3}{3}$.
+S Das Verhältnis 2 zu 1
+N Ist eine Seitenhalbierende $9$ lang, liegt $S$ im Abstand $6$ von der Ecke und $3$ von der Seitenmitte.
+N Fehlt eine Ecke, rechnest du rückwärts: $x_C=3x_S-x_A-x_B$. Denn die Summe der drei Werte ist **$3x_S$**.
+Q# Von der Ecke bis zum Schwerpunkt sind es $8$. Wie lang ist die ganze Seitenhalbierende? :: 12 ! $8$ sind zwei Drittel, ein Drittel ist $4$.
+P# Ein Dreieck $ABC$ hat den Schwerpunkt $S(1 \mid 2)$ und die Ecken $A(0 \mid 0)$, $B(5 \mid 1)$. Wie gross ist $x_C$? :: -2 ! $3\cdot 1-0-5=-2$.
+P Wo liegt der Schwerpunkt $S$ eines Dreiecks auf einer Seitenhalbierenden?
++ näher bei der Seitenmitte
+- näher bei der Ecke
+- genau in der Mitte
+! Das Stück zur Ecke ist doppelt so lang.
+W Zwei Seitenhalbierende genügen, um den Schwerpunkt zu finden. :: Die dritte geht durch denselben Punkt.
+W Der Schwerpunkt liegt immer im Dreieck. :: Jede Seitenhalbierende verläuft ganz im Inneren.
+F Der Schwerpunkt ist von allen Ecken gleich weit entfernt. :: Das gilt für den Umkreismittelpunkt, nicht für den Schwerpunkt.
+F Für den Schwerpunkt eines Dreiecks addierst du die Koordinaten und teilst durch $2$. :: Bei drei Ecken wird durch $3$ geteilt.
+C Der Schwerpunkt teilt eine Seitenhalbierende im Verhältnis 2 zu ___. :: 1 :: Das kürzere Stück ist halb so lang.
+O Bringe die Konstruktion des Schwerpunkts in Ordnung :: die Mitten von zwei Seiten bestimmen :: jede Mitte mit der gegenüberliegenden Ecke verbinden :: den Schnittpunkt als $S$ bezeichnen
+Z Eine Seitenhalbierende ist $15$ lang. Wie weit ist der Schwerpunkt $S$ von der Ecke entfernt?
++ $10$
+- $5$
+- $7{,}5$
+! Zwei Drittel von $15$.
+X Was ist der Schwerpunkt von $(2 \mid 1)$, $(-5 \mid 4)$, $(6 \mid 7)$?
++ $(1 \mid 4)$
+- $(1{,}5 \mid 6)$
+- $(3 \mid 12)$
+! Die Summen sind $3$ und $12$.
+X Ein Dreieck $ABC$ hat den Schwerpunkt $S(0 \mid 0)$ und die Ecken $A(4 \mid 1)$ und $B(-1 \mid 5)$. Wo liegt $C$?
++ $(-3 \mid -6)$
+- $(3 \mid 6)$
+- $(-1 \mid -2)$
+! Die Summe aller Koordinaten muss $0$ sein: $4-1-3=0$ und $1+5-6=0$.
+X Was ist eine Seitenhalbierende?
++ Strecke von einer Ecke zur gegenüberliegenden Seitenmitte
+- Senkrechte auf einer Seite durch ihren Mittelpunkt
+- Senkrechte auf einer Seite durch die gegenüberliegende Ecke
+! Die Senkrechte durch den Mittelpunkt einer Seite heisst Mittelsenkrechte, die Senkrechte durch die Ecke heisst Höhe.
+X Wie lautet der Ortsvektor des Schwerpunkts $S$ im Dreieck $ABC$?
++ $\frac13(\overrightarrow{OA}+\overrightarrow{OB}+\overrightarrow{OC})$
+- $\frac13(\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CA})$
+- $\frac12(\overrightarrow{OA}+\overrightarrow{OB}+\overrightarrow{OC})$
+! $\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CA}$ ist der Nullvektor: Einmal rund um das Dreieck bringt dich an den Anfang zurück.
+FIG 1.0 intro
+FIG 1.2 0
+FIG 1.3 1
+TPL 1:t3 1:t6 1:h1 1:h4

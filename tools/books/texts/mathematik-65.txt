@@ -1,0 +1,322 @@
+# Vektoren: addieren, strecken, kombinieren | ➡️
+SUM Vektoren als Verschiebungen verstehen, addieren, mit einer Zahl multiplizieren, zu Linearkombinationen zusammensetzen und kollineare Vektoren erkennen.
+SRC Serlo – Vektor | https://de.serlo.org/mathe/1573/vektor
+SRC Serlo – Vektor zwischen zwei Punkten berechnen | https://de.serlo.org/mathe/1775/vektor-zwischen-zwei-punkten-berechnen
+SRC Serlo – Vektoren addieren und subtrahieren | https://de.serlo.org/mathe/1759/vektoren-addieren-und-subtrahieren
+SRC Serlo – Skalare Multiplikation | https://de.serlo.org/mathe/169805/skalare-multiplikation
+SRC Serlo – Gegenvektor | https://de.serlo.org/mathe/177622/gegenvektor
+SRC Serlo – Linearkombination | https://de.serlo.org/mathe/1987/linearkombination
+SRC Serlo – Lineare (Un)abhängigkeit | https://de.serlo.org/mathe/1665/lineare-unabhaengigkeit
+LIC CC BY-SA 4.0
+
+== Was ein Vektor ist
+FROM 1 2
+HOOK Ein Vektor sagt nicht, wo du bist. Er sagt, wie du dich bewegst.
+GOAL Du erklärst den Begriff Vektor und berechnest den Vektor von einem Punkt zu einem anderen.
+T Ein **Vektor** beschreibt eine Verschiebung. Du zeichnest ihn als Pfeil. Wichtig sind nur die **Länge** und die **Richtung** des Pfeils, nicht der Ort, an dem er beginnt.
+T In der Ebene schreibst du einen Vektor mit zwei Zahlen: $\vec v=\begin{pmatrix}3\\1\end{pmatrix}$ heisst 3 nach rechts und 1 nach oben. Diese Zahlen heissen **Komponenten**. Ein Minus bedeutet nach links oder nach unten. Um Platz zu sparen, steht ein Vektor manchmal in einer Zeile: $(3;\,1)$.
+T Der Vektor von $A$ nach $B$ heisst $\overrightarrow{AB}$. Du rechnest **Spitze minus Fuss**: Koordinaten von $B$ minus Koordinaten von $A$.
+K Ein Vektor ist durch Länge und Richtung bestimmt, nicht durch seinen Ort.
+K Oben steht der Weg nach rechts, unten der Weg nach oben.
+K $\overrightarrow{AB}$: Ende minus Anfang.
+E Von Punkt zu Punkt :: Von $A(4 \mid -6)$ nach $B(2 \mid -8)$: $\overrightarrow{AB}=\begin{pmatrix}2-4\\-8-(-6)\end{pmatrix}=\begin{pmatrix}-2\\-2\end{pmatrix}$
+D Vektor :: Verschiebung mit bestimmter Länge und Richtung
+D Repräsentant :: einer der vielen gleichen Pfeile, die denselben Vektor darstellen
+D Komponente :: eine der Zahlen in einem Vektor
+D Ortsvektor :: Vektor vom Ursprung $O(0 \mid 0)$ zu einem Punkt, zum Beispiel $\overrightarrow{OA}$
+M Verbindungsvektor :: \overrightarrow{AB}=\begin{pmatrix}x_B-x_A\\y_B-y_A\end{pmatrix} :: Spitze minus Fuss, zuerst für $x$, dann für $y$.
+S Gleiche Pfeile, ein Vektor
+N Zeichne den Pfeil «3 nach rechts, 1 nach oben» an drei Stellen auf ein Blatt. Alle drei Pfeile sind gleich lang und gleich gerichtet. Sie stellen **denselben Vektor** dar.
+N Ein Punkt $A(3 \mid 1)$ ist ein Ort. Der Vektor $\begin{pmatrix}3\\1\end{pmatrix}$ ist ein Weg. Beginnt dieser Weg im Ursprung, endet er in $A$. Dann heisst er **Ortsvektor** von $A$.
+Q Was bedeutet der Vektor $\begin{pmatrix}-2\\5\end{pmatrix}$?
++ 2 nach links und 5 nach oben
+- 2 nach rechts und 5 nach oben
+- 5 nach links und 2 nach oben
+! Die obere Zahl gehört zur waagrechten Richtung. Das Minus dreht sie nach links.
+P Zwei Pfeile sind gleich lang und parallel, zeigen aber in entgegengesetzte Richtungen. Stellen sie denselben Vektor dar?
++ Nein, die Richtung ist verschieden
+- Ja, weil sie gleich lang sind
+- Ja, weil sie parallel sind
+! Beides muss stimmen: Länge und Richtung.
+S Spitze minus Fuss
+N Gesucht ist der Weg von $A(2 \mid 1)$ nach $B(6 \mid 4)$. Nach rechts sind es $6-2=4$, nach oben $4-1=3$. Also $\overrightarrow{AB}=\begin{pmatrix}4\\3\end{pmatrix}$.
+N Der Rückweg $\overrightarrow{BA}$ hat **umgekehrte Vorzeichen**: $\begin{pmatrix}-4\\-3\end{pmatrix}$. Pass auf bei negativen Koordinaten: $2-(-3)=5$.
+Q Wie lautet $\overrightarrow{AB}$ für $A(1 \mid 5)$ und $B(4 \mid 3)$?
++ $\begin{pmatrix}3\\-2\end{pmatrix}$
+- $\begin{pmatrix}-3\\2\end{pmatrix}$
+- $\begin{pmatrix}5\\8\end{pmatrix}$
+! $4-1=3$ und $3-5=-2$.
+P# $C(-3 \mid 2)$ und $D(2 \mid 7)$: Wie gross ist die obere Komponente von $\overrightarrow{CD}$? :: 5 ! $2-(-3)=5$.
+P# $P(6 \mid -1)$ und $Q(4 \mid -5)$: Wie gross ist die untere Komponente von $\overrightarrow{PQ}$? :: -4 ! $-5-(-1)=-4$.
+W Der Ortsvektor eines Punktes hat dieselben Zahlen wie der Punkt. :: Er beginnt im Ursprung, also wird $0$ abgezogen.
+W Ein Vektor hat unendlich viele Repräsentanten. :: Du darfst den Pfeil an jeder Stelle beginnen lassen.
+F $\overrightarrow{AB}$ und $\overrightarrow{BA}$ sind derselbe Vektor. :: Sie sind gleich lang, zeigen aber in entgegengesetzte Richtungen.
+F Verschiebst du einen Pfeil, entsteht ein anderer Vektor. :: Länge und Richtung bleiben gleich, also auch der Vektor.
+C Den Vektor von $A$ nach $B$ berechnest du mit Spitze minus ___. :: Fuss :: So heisst der Anfang des Pfeils.
+Z Von wo nach wo führt $\begin{pmatrix}1\\-3\end{pmatrix}$?
++ von $(2 \mid 5)$ nach $(3 \mid 2)$
+- von $(3 \mid 2)$ nach $(2 \mid 5)$
+- von $(1 \mid -3)$ nach $(0 \mid 0)$
+! $3-2=1$ und $2-5=-3$.
+X Wie lautet $\overrightarrow{AB}$ für $A(-1 \mid 4)$ und $B(3 \mid -2)$?
++ $\begin{pmatrix}4\\-6\end{pmatrix}$
+- $\begin{pmatrix}2\\2\end{pmatrix}$
+- $\begin{pmatrix}-4\\6\end{pmatrix}$
+! $3-(-1)=4$ und $-2-4=-6$.
+X Ein Pfeil zum Vektor $\begin{pmatrix}2\\-3\end{pmatrix}$ beginnt in $A(1 \mid 1)$. Wo endet er?
++ in $(3 \mid -2)$
+- in $(-1 \mid 4)$
+- in $(2 \mid -3)$
+! $1+2=3$ und $1-3=-2$.
+X Was macht einen Vektor eindeutig?
++ seine Länge und seine Richtung
+- seine Länge und sein Anfangspunkt
+- sein Anfangspunkt und sein Endpunkt
+! Der Ort spielt keine Rolle. Alle verschobenen Pfeile gehören zum selben Vektor.
+X $\overrightarrow{AB}=\begin{pmatrix}3\\2\end{pmatrix}$ und $B(5 \mid 5)$. Welche Koordinaten hat $A$?
++ $A(2 \mid 3)$
+- $A(8 \mid 7)$
+- $A(-2 \mid -3)$
+! Du gehst von $B$ aus rückwärts: $5-3=2$ und $5-2=3$.
+FIG 1.1 0 :: Drei Pfeile an verschiedenen Orten, aber ein einziger Vektor: Länge und Richtung sind gleich.
+FIG 3.2 1
+TPL 1:t3 3:t3
+
+== Addieren und mit einer Zahl multiplizieren
+FROM 3 4 5
+HOOK Zwei Wege hintereinander oder ein Weg mehrmals: Beides rechnest du Zeile für Zeile.
+GOAL Du addierst und subtrahierst Vektoren und multiplizierst sie mit einer Zahl, rechnerisch und mit Pfeilen.
+T Vektoren **addieren** heisst: zwei Wege hintereinander gehen. Hänge den zweiten Pfeil an die Spitze des ersten. Die Summe ist der direkte Pfeil vom Anfang zum Ende. Gerechnet wird in jeder Zeile einzeln.
+T Eine einfache Zahl heisst hier **Skalar**. Multiplizierst du einen Vektor mit einem Skalar, multiplizierst du jede Komponente. Der Pfeil wird länger oder kürzer. Bei einer negativen Zahl zeigt er danach in die Gegenrichtung.
+T Der **Gegenvektor** $-\vec a$ ist gleich lang wie $\vec a$ und zeigt genau umgekehrt. Subtrahieren heisst: den Gegenvektor addieren.
+K Addieren: Pfeil an Pfeil hängen, Zeile für Zeile rechnen.
+K Mit einem Skalar multiplizieren: jede Komponente mal diese Zahl.
+K Minus einen Vektor heisst: denselben Weg rückwärts.
+E Subtrahieren :: $\begin{pmatrix}3\\1\end{pmatrix}-\begin{pmatrix}-1\\2\end{pmatrix}=\begin{pmatrix}3-(-1)\\1-2\end{pmatrix}=\begin{pmatrix}4\\-1\end{pmatrix}$
+D Skalar :: gewöhnliche Zahl, im Unterschied zu einem Vektor
+D Gegenvektor :: gleich langer Vektor in der entgegengesetzten Richtung, geschrieben $-\vec a$
+D Summenvektor :: Vektor, der zwei Wege zu einem direkten Weg zusammenfasst
+D Nullvektor :: Vektor $\vec 0=\begin{pmatrix}0\\0\end{pmatrix}$, der keine Verschiebung bewirkt
+M Addition :: \vec a+\vec b=\begin{pmatrix}a_1+b_1\\a_2+b_2\end{pmatrix} :: Jede Zeile wird für sich addiert.
+M Multiplikation mit einem Skalar :: k\cdot\vec a=\begin{pmatrix}k\cdot a_1\\k\cdot a_2\end{pmatrix} :: $k$ ist eine Zahl. Sie streckt oder staucht den Pfeil.
+B Beides zusammen :: Berechne $2\vec a-3\vec b$ für $\vec a=\begin{pmatrix}4\\-1\end{pmatrix}$ und $\vec b=\begin{pmatrix}2\\-3\end{pmatrix}$. :: $\begin{pmatrix}2\\7\end{pmatrix}$
+B> Zuerst mit den Zahlen multiplizieren. :: 2\vec a=\begin{pmatrix}8\\-2\end{pmatrix},\quad 3\vec b=\begin{pmatrix}6\\-9\end{pmatrix}
+B> Dann Zeile für Zeile subtrahieren. :: \begin{pmatrix}8\\-2\end{pmatrix}-\begin{pmatrix}6\\-9\end{pmatrix}=\begin{pmatrix}8-6\\-2-(-9)\end{pmatrix}
+B> Ausrechnen. :: \begin{pmatrix}2\\7\end{pmatrix}
+S Wege aneinanderhängen
+N $\begin{pmatrix}2\\1\end{pmatrix}+\begin{pmatrix}1\\1\end{pmatrix}=\begin{pmatrix}3\\2\end{pmatrix}$. Mit Pfeilen: Zeichne $\begin{pmatrix}2\\1\end{pmatrix}$ und hänge an die Spitze $\begin{pmatrix}1\\1\end{pmatrix}$. Der direkte Pfeil ist die **Summe**.
+N Die Reihenfolge spielt keine Rolle. Ob du zuerst $\vec a$ oder zuerst $\vec b$ gehst, du kommst am selben Ort an.
+N Bei $\vec a-\vec b$ gehst du zuerst $\vec a$ und dann $\vec b$ **rückwärts**.
+Q Was ergibt $\begin{pmatrix}7\\9\end{pmatrix}+\begin{pmatrix}1\\-4\end{pmatrix}$?
++ $\begin{pmatrix}8\\5\end{pmatrix}$
+- $\begin{pmatrix}8\\13\end{pmatrix}$
+- $\begin{pmatrix}6\\13\end{pmatrix}$
+! $7+1=8$ und $9-4=5$.
+P# Berechne $\begin{pmatrix}5\\2\end{pmatrix}-\begin{pmatrix}-3\\4\end{pmatrix}$. Wie gross ist die obere Komponente? :: 8 ! $5-(-3)=8$. Unten steht $2-4=-2$.
+P Du hast $\vec a$ und $\vec b$ gezeichnet, $\vec b$ beginnt an der Spitze von $\vec a$. Wo liegt $\vec a+\vec b$?
++ vom Anfang von $\vec a$ zur Spitze von $\vec b$
+- von der Spitze von $\vec b$ zum Anfang von $\vec a$
+- vom Anfang von $\vec b$ zur Spitze von $\vec a$
+! Die Summe ist der direkte Weg vom Start zum Ziel.
+S Strecken, stauchen, umdrehen
+N $2\cdot\vec a$ heisst: $\vec a$ zweimal hintereinander. Der Pfeil wird **doppelt so lang**. $\frac12\vec a$ ist halb so lang.
+N $-2\cdot\vec a$ ist auch doppelt so lang, zeigt aber in die **Gegenrichtung**.
+Q Wie verändert sich ein Pfeil, wenn du ihn mit $-\frac13$ multiplizierst?
++ Er wird kürzer und dreht um
+- Er wird länger und dreht um
+- Er wird kürzer, gleiche Richtung
+! Die Länge wird mit $\frac13$ multipliziert, das Minus kehrt die Richtung um.
+P# Berechne $-4\cdot\begin{pmatrix}3\\-2\end{pmatrix}$. Wie gross ist die untere Komponente? :: 8 ! $-4\cdot(-2)=8$. Oben steht $-12$.
+P Welcher Vektor ist der Gegenvektor von $\begin{pmatrix}1\\-2\end{pmatrix}$?
++ $\begin{pmatrix}-1\\2\end{pmatrix}$
+- $\begin{pmatrix}-2\\1\end{pmatrix}$
+- $\begin{pmatrix}1\\2\end{pmatrix}$
+! Beide Vorzeichen wechseln, die Plätze bleiben.
+W $\vec a+\vec b=\vec b+\vec a$ :: Beide Wege enden am selben Ort.
+W $\vec a+(-\vec a)=\vec 0$ :: Hin und zurück ergibt keine Verschiebung.
+F $3\cdot\begin{pmatrix}2\\5\end{pmatrix}=\begin{pmatrix}6\\5\end{pmatrix}$ :: Auch die untere Komponente wird multipliziert: $\begin{pmatrix}6\\15\end{pmatrix}$.
+F $-\vec a$ ist kürzer als $\vec a$. :: Beide Pfeile sind gleich lang, nur die Richtung ist umgekehrt.
+C Multiplizierst du einen Vektor mit einer negativen Zahl, dreht sich seine ___ um. :: Richtung :: Denk daran, wohin die Pfeilspitze zeigt.
+O Bringe die Schritte zum Zeichnen von $\vec a-\vec b$ in Ordnung :: $\vec a$ von einem Startpunkt aus zeichnen :: den Gegenvektor $-\vec b$ an die Spitze hängen :: vom Startpunkt zur neuen Spitze einen Pfeil zeichnen
+Z Was ergibt $2\cdot\begin{pmatrix}3\\-1\end{pmatrix}+\begin{pmatrix}-5\\4\end{pmatrix}$?
++ $\begin{pmatrix}1\\2\end{pmatrix}$
+- $\begin{pmatrix}-4\\6\end{pmatrix}$
+- $\begin{pmatrix}1\\3\end{pmatrix}$
+! $6-5=1$ und $-2+4=2$.
+X Was ergibt $\begin{pmatrix}-6\\5\end{pmatrix}-\begin{pmatrix}3\\-2\end{pmatrix}$?
++ $\begin{pmatrix}-9\\7\end{pmatrix}$
+- $\begin{pmatrix}-3\\3\end{pmatrix}$
+- $\begin{pmatrix}-9\\3\end{pmatrix}$
+! $-6-3=-9$ und $5-(-2)=7$.
+X $\vec a=\begin{pmatrix}6\\-9\end{pmatrix}$. Was ist $\frac13\vec a$?
++ $\begin{pmatrix}2\\-3\end{pmatrix}$
+- $\begin{pmatrix}2\\-9\end{pmatrix}$
+- $\begin{pmatrix}18\\-27\end{pmatrix}$
+! Jede Komponente wird durch $3$ geteilt.
+X Welcher Vektor $\vec x$ erfüllt $\begin{pmatrix}2\\5\end{pmatrix}+\vec x=\begin{pmatrix}-1\\7\end{pmatrix}$?
++ $\begin{pmatrix}-3\\2\end{pmatrix}$
+- $\begin{pmatrix}3\\-2\end{pmatrix}$
+- $\begin{pmatrix}1\\12\end{pmatrix}$
+! $\vec x=\begin{pmatrix}-1\\7\end{pmatrix}-\begin{pmatrix}2\\5\end{pmatrix}$.
+X Wie lang ist $-3\vec a$ im Vergleich zu $\vec a$?
++ dreimal so lang
+- minus dreimal so lang
+- ein Drittel so lang
+! Eine Länge ist nie negativ. Das Minus betrifft nur die Richtung.
+FIG 1.2 0
+FIG 1.4 1
+TPL 1:t1 1:t2
+
+== Linearkombinationen
+FROM 6
+HOOK Aus nur zwei Vektoren baust du jeden Ort der Ebene zusammen.
+GOAL Du berechnest Linearkombinationen und stellst einen Vektor als Linearkombination von zwei anderen dar.
+T Streckst du mehrere Vektoren mit Zahlen und addierst sie, entsteht eine **Linearkombination**: $\vec u=r\cdot\vec a+s\cdot\vec b$. Das Ergebnis ist wieder ein Vektor.
+T Die Zahlen $r$ und $s$ heissen **Linearfaktoren**. Sie sagen, wie oft du jeden Vektor gehst. Sie dürfen auch negativ oder Brüche sein.
+T Oft ist $\vec u$ gegeben und die Faktoren sind gesucht. Jede Zeile der Vektorgleichung wird dann eine gewöhnliche Gleichung. Zwei Zeilen geben zwei Gleichungen für $r$ und $s$.
+K Linearkombination: strecken und addieren.
+K Faktoren finden: Zeile für Zeile ein Gleichungssystem aufstellen.
+E Einfachster Fall :: $\begin{pmatrix}3\\4\end{pmatrix}=3\cdot\begin{pmatrix}1\\0\end{pmatrix}+4\cdot\begin{pmatrix}0\\1\end{pmatrix}$
+D Linearkombination :: Summe von Vektoren, die je mit einer Zahl multipliziert sind
+D Linearfaktor :: Zahl, mit der ein Vektor in einer Linearkombination multipliziert wird
+D Gleichungssystem :: mehrere Gleichungen, die gleichzeitig gelten müssen
+M Linearkombination :: \vec u=r\cdot\vec a+s\cdot\vec b :: $r$ und $s$ sind beliebige reelle Zahlen.
+B Faktoren bestimmen :: Stelle $\vec u=\begin{pmatrix}8\\4\end{pmatrix}$ als Linearkombination von $\vec a=\begin{pmatrix}1\\2\end{pmatrix}$ und $\vec b=\begin{pmatrix}3\\0\end{pmatrix}$ dar. :: $\vec u=2\vec a+2\vec b$
+B> Ansatz aufschreiben. :: \begin{pmatrix}8\\4\end{pmatrix}=r\cdot\begin{pmatrix}1\\2\end{pmatrix}+s\cdot\begin{pmatrix}3\\0\end{pmatrix}
+B> Jede Zeile wird eine Gleichung. :: r+3s=8,\quad 2r=4
+B> Die zweite Gleichung lösen. :: r=2
+B> In die erste einsetzen. :: 2+3s=8\ \Rightarrow\ s=2
+S Strecken und addieren
+N Mit $\vec a=\begin{pmatrix}1\\2\end{pmatrix}$ und $\vec b=\begin{pmatrix}3\\0\end{pmatrix}$ ist $\vec a+\vec b=\begin{pmatrix}4\\2\end{pmatrix}$. Das ist die Linearkombination mit $r=1$ und $s=1$.
+N Mit anderen Faktoren kommst du an andere Orte: $2\vec a-\vec b=\begin{pmatrix}2\\4\end{pmatrix}-\begin{pmatrix}3\\0\end{pmatrix}=\begin{pmatrix}-1\\4\end{pmatrix}$.
+Q $\vec a=\begin{pmatrix}2\\-1\end{pmatrix}$ und $\vec b=\begin{pmatrix}1\\3\end{pmatrix}$. Was ist $3\vec a+2\vec b$?
++ $\begin{pmatrix}8\\3\end{pmatrix}$
+- $\begin{pmatrix}8\\9\end{pmatrix}$
+- $\begin{pmatrix}5\\5\end{pmatrix}$
+! $6+2=8$ und $-3+6=3$.
+P# $\vec a=\begin{pmatrix}4\\1\end{pmatrix}$ und $\vec b=\begin{pmatrix}2\\5\end{pmatrix}$: Wie gross ist die untere Komponente von $\vec a-2\vec b$? :: -9 ! $1-2\cdot 5=-9$.
+P Welche Faktoren stecken in $5\vec a-\vec b$?
++ $r=5$ und $s=-1$
+- $r=5$ und $s=1$
+- $r=5$ und $s=0$
+! $-\vec b$ ist $(-1)\cdot\vec b$.
+S Die Faktoren suchen
+N Gesucht sind $r$ und $s$ mit $\begin{pmatrix}1\\7\end{pmatrix}=r\cdot\begin{pmatrix}1\\1\end{pmatrix}+s\cdot\begin{pmatrix}-1\\2\end{pmatrix}$. Oben steht $r-s=1$, unten $r+2s=7$.
+N Aus der ersten Gleichung ist $r=1+s$. **Einsetzen** gibt $1+s+2s=7$, also $s=2$ und $r=3$. Probe oben: $3-2=1$.
+Q Welches Gleichungssystem gehört zu $\begin{pmatrix}5\\2\end{pmatrix}=r\cdot\begin{pmatrix}3\\1\end{pmatrix}+s\cdot\begin{pmatrix}1\\-4\end{pmatrix}$?
++ $3r+s=5$ und $r-4s=2$
+- $3r+s=2$ und $r-4s=5$
+- $3r+r=5$ und $s-4s=2$
+! Die oberen Zahlen bilden die erste Gleichung, die unteren die zweite.
+P# $\begin{pmatrix}7\\6\end{pmatrix}=r\cdot\begin{pmatrix}2\\3\end{pmatrix}+s\cdot\begin{pmatrix}1\\0\end{pmatrix}$: Wie gross ist $r$? :: 2 ! Unten steht $3r=6$.
+P# $\begin{pmatrix}7\\6\end{pmatrix}=r\cdot\begin{pmatrix}2\\3\end{pmatrix}+s\cdot\begin{pmatrix}1\\0\end{pmatrix}$: Wie gross ist $s$? :: 3 ! Oben steht $2\cdot 2+s=7$.
+W Auch $\vec a-\vec b$ ist eine Linearkombination von $\vec a$ und $\vec b$. :: Die Faktoren sind $1$ und $-1$.
+W Der Nullvektor ist eine Linearkombination von $\vec a$ und $\vec b$. :: Nimm beide Faktoren $0$.
+F Linearfaktoren sind immer ganze Zahlen. :: Jede reelle Zahl ist erlaubt, auch $\frac12$.
+F Das Ergebnis einer Linearkombination ist eine Zahl. :: Gestreckte Vektoren addiert ergeben wieder einen Vektor.
+C Eine Vektorgleichung in der Ebene liefert ___ gewöhnliche Gleichungen. :: zwei :: Eine pro Zeile.
+O Bringe die Schritte in Ordnung: Linearfaktoren bestimmen :: Ansatz $\vec u=r\vec a+s\vec b$ aufschreiben :: für jede Zeile eine Gleichung notieren :: das Gleichungssystem lösen :: mit einer Probe kontrollieren
+Z Welche Linearkombination ergibt $\begin{pmatrix}1\\4\end{pmatrix}$?
++ $2\cdot\begin{pmatrix}1\\1\end{pmatrix}+\begin{pmatrix}-1\\2\end{pmatrix}$
+- $2\cdot\begin{pmatrix}1\\1\end{pmatrix}+\begin{pmatrix}1\\2\end{pmatrix}$
+- $\begin{pmatrix}1\\1\end{pmatrix}+\begin{pmatrix}1\\3\end{pmatrix}$
+! $2-1=1$ und $2+2=4$.
+X $\vec a=\begin{pmatrix}1\\-2\end{pmatrix}$, $\vec b=\begin{pmatrix}4\\3\end{pmatrix}$. Was ist $-2\vec a+\vec b$?
++ $\begin{pmatrix}2\\7\end{pmatrix}$
+- $\begin{pmatrix}2\\-1\end{pmatrix}$
+- $\begin{pmatrix}6\\7\end{pmatrix}$
+! $-2+4=2$ und $4+3=7$.
+X $\begin{pmatrix}9\\1\end{pmatrix}=r\cdot\begin{pmatrix}2\\1\end{pmatrix}+s\cdot\begin{pmatrix}1\\-1\end{pmatrix}$. Was sind $r$ und $s$?
++ $r=\frac{10}{3}$, $s=\frac73$
+- $r=4$, $s=1$
+- $r=3$, $s=3$
+! Addiere $2r+s=9$ und $r-s=1$: $3r=10$. Dann ist $s=r-1=\frac73$.
+X Wie heisst die Zahl $r$ in $r\cdot\vec a+s\cdot\vec b$?
++ Linearfaktor
+- Gegenvektor
+- Komponente
+! Komponenten sind die Zahlen im Vektor selbst.
+X Im Dreieck $ABC$ ist $\vec a=\overrightarrow{AB}$ und $\vec b=\overrightarrow{AC}$. Was ist $\overrightarrow{BC}$?
++ $-\vec a+\vec b$
+- $\vec a+\vec b$
+- $\vec a-\vec b$
+! Von $B$ gehst du zuerst $\vec a$ rückwärts nach $A$, dann $\vec b$ nach $C$.
+FIG 2.1 0 :: Die Linearkombination $1\cdot\vec a+1\cdot\vec b$ mit $\vec a=\begin{pmatrix}1\\2\end{pmatrix}$ und $\vec b=\begin{pmatrix}3\\0\end{pmatrix}$ führt zu $(4 \mid 2)$.
+FIG 2.2 intro :: Das Ziel $(8 \mid 4)$ steht fest. Gesucht ist, wie oft du $\vec a=\begin{pmatrix}1\\2\end{pmatrix}$ und wie oft $\vec b=\begin{pmatrix}3\\0\end{pmatrix}$ gehst.
+TPL 2:t5 2:t6 2:h2 2:h4
+
+== Kollineare Vektoren
+FROM 7 1
+HOOK Manche Vektoren sehen verschieden aus und liegen doch auf derselben Richtung.
+GOAL Du prüfst, ob zwei Vektoren kollinear sind, und bestimmst den Faktor.
+T Zwei Vektoren heissen **kollinear**, wenn ihre Pfeile parallel sind. Dann ist einer ein Vielfaches des anderen: $\vec b=k\cdot\vec a$.
+T Zum Prüfen suchst du die Zahl $k$ in der oberen Zeile und schaust, ob dieselbe Zahl auch unten passt. Passt sie in beiden Zeilen, sind die Vektoren kollinear.
+T Kollineare Vektoren nennt man auch **linear abhängig**. Sind zwei Vektoren nicht kollinear, heissen sie **linear unabhängig**. Nur dann lässt sich jeder Vektor der Ebene aus ihnen kombinieren.
+K Kollinear: $\vec b=k\cdot\vec a$ mit derselben Zahl $k$ in jeder Zeile.
+K $k<0$ bedeutet: parallel, aber entgegengesetzt gerichtet.
+E Kollinear :: $\begin{pmatrix}6\\3\end{pmatrix}=3\cdot\begin{pmatrix}2\\1\end{pmatrix}$
+D kollinear :: parallel; einer der Vektoren ist ein Vielfaches des anderen
+D linear abhängig :: bei zwei Vektoren dasselbe wie kollinear
+D linear unabhängig :: bei zwei Vektoren: nicht parallel
+M Kollinearität :: \vec b=k\cdot\vec a :: Dieselbe Zahl $k$ muss für alle Komponenten passen ($\vec a\neq\vec 0$).
+B Kollinear oder nicht? :: Sind $\vec a=\begin{pmatrix}1\\3\end{pmatrix}$ und $\vec b=\begin{pmatrix}4\\10\end{pmatrix}$ kollinear? :: nein
+B> Obere Zeile nach $k$ auflösen. :: 4=k\cdot 1\ \Rightarrow\ k=4
+B> Mit diesem $k$ die untere Zeile prüfen. :: 4\cdot 3=12\neq 10
+B> Keine Zahl passt für beide Zeilen. :: \vec b\neq k\cdot\vec a
+S Den Faktor suchen
+N $\vec a=\begin{pmatrix}2\\-3\end{pmatrix}$ und $\vec b=\begin{pmatrix}-4\\6\end{pmatrix}$: Oben ist $k=-4:2=-2$. Unten passt es: $-2\cdot(-3)=6$. Also sind sie **kollinear**.
+N Weil $k$ negativ ist, zeigen die Pfeile in entgegengesetzte Richtungen.
+Q Welcher Vektor ist kollinear zu $\begin{pmatrix}3\\-1\end{pmatrix}$?
++ $\begin{pmatrix}-6\\2\end{pmatrix}$
+- $\begin{pmatrix}-6\\-2\end{pmatrix}$
+- $\begin{pmatrix}1\\-3\end{pmatrix}$
+! $-6=-2\cdot 3$ und $2=-2\cdot(-1)$.
+P# $\begin{pmatrix}10\\-15\end{pmatrix}=k\cdot\begin{pmatrix}-2\\3\end{pmatrix}$. Wie gross ist $k$? :: -5 ! $-5\cdot(-2)=10$ und $-5\cdot 3=-15$.
+P Sind $\begin{pmatrix}2\\6\end{pmatrix}$ und $\begin{pmatrix}3\\8\end{pmatrix}$ kollinear?
++ Nein, oben wäre $k=1{,}5$, unten nicht
+- Ja, mit dem Faktor $k=1{,}5$
+- Ja, denn beide zeigen nach rechts oben
+! $1{,}5\cdot 6=9$, aber unten steht $8$.
+S Eine fehlende Zahl bestimmen
+N Für welches $t$ sind $\begin{pmatrix}2\\5\end{pmatrix}$ und $\begin{pmatrix}6\\t\end{pmatrix}$ kollinear? Die obere Zeile gibt $k=3$. Also muss $t=3\cdot 5=15$ sein.
+N Drei Punkte $A$, $B$, $C$ liegen auf **einer Geraden**, wenn $\overrightarrow{AB}$ und $\overrightarrow{AC}$ kollinear sind.
+Q# Für welches $t$ sind $\begin{pmatrix}4\\t\end{pmatrix}$ und $\begin{pmatrix}2\\-3\end{pmatrix}$ kollinear? :: -6 ! Oben ist der Faktor $2$, also $t=2\cdot(-3)=-6$.
+P Liegen $A(0 \mid 1)$, $B(2 \mid 2)$ und $C(6 \mid 4)$ auf einer Geraden?
++ Ja, denn $\overrightarrow{AC}=3\cdot\overrightarrow{AB}$
+- Nein, denn $\overrightarrow{AB}\neq\overrightarrow{AC}$
+- Nein, denn $\overrightarrow{AC}=\begin{pmatrix}6\\4\end{pmatrix}$
+! $\overrightarrow{AB}=\begin{pmatrix}2\\1\end{pmatrix}$ und $\overrightarrow{AC}=\begin{pmatrix}6\\3\end{pmatrix}$.
+P# $A(1 \mid 1)$, $B(3 \mid 4)$ und $C(7 \mid y)$ liegen auf einer Geraden. Wie gross ist $y$? :: 10 ! $\overrightarrow{AB}=\begin{pmatrix}2\\3\end{pmatrix}$, $\overrightarrow{AC}=\begin{pmatrix}6\\y-1\end{pmatrix}$. Der Faktor ist $3$, also $y-1=9$.
+W Ein Vektor und sein Gegenvektor sind kollinear. :: Der Faktor ist $-1$.
+W Zwei linear unabhängige Vektoren der Ebene sind nicht parallel. :: Parallel hiesse kollinear, also abhängig.
+F Kollineare Vektoren sind immer gleich lang. :: Nur die Richtung ist gleich oder entgegengesetzt, die Länge ist beliebig.
+F $\begin{pmatrix}1\\2\end{pmatrix}$ und $\begin{pmatrix}2\\1\end{pmatrix}$ sind kollinear. :: Oben wäre $k=2$, unten $k=\frac12$.
+C Zwei kollineare Vektoren sind zueinander ___. :: parallel :: So liegen auch Bahnschienen.
+Z Für welches $t$ sind $\begin{pmatrix}1\\4\end{pmatrix}$ und $\begin{pmatrix}-3\\t\end{pmatrix}$ kollinear?
++ $t=-12$
+- $t=12$
+- $t=0$
+! Der Faktor ist $-3$, also $t=-3\cdot 4$.
+X Welches Paar ist linear unabhängig?
++ $\begin{pmatrix}2\\4\end{pmatrix}$ und $\begin{pmatrix}3\\5\end{pmatrix}$
+- $\begin{pmatrix}2\\4\end{pmatrix}$ und $\begin{pmatrix}3\\6\end{pmatrix}$
+- $\begin{pmatrix}2\\4\end{pmatrix}$ und $\begin{pmatrix}-1\\-2\end{pmatrix}$
+! Die anderen Paare haben die Faktoren $1{,}5$ und $-\frac12$.
+X $\vec b=-\frac12\vec a$. Was stimmt?
++ $\vec b$ ist halb so lang und zeigt umgekehrt
+- $\vec b$ ist doppelt so lang und zeigt umgekehrt
+- $\vec b$ ist halb so lang und zeigt gleich wie $\vec a$
+! Der Betrag $\frac12$ gibt die Länge, das Minus die Gegenrichtung.
+X Wie gross ist $k$ in $\begin{pmatrix}-9\\12\end{pmatrix}=k\cdot\begin{pmatrix}3\\-4\end{pmatrix}$?
++ $k=-3$
+- $k=3$
+- $k=-\frac13$
+! $-3\cdot 3=-9$ und $-3\cdot(-4)=12$.
+X Warum kannst du $\begin{pmatrix}1\\0\end{pmatrix}$ nicht aus $\begin{pmatrix}1\\1\end{pmatrix}$ und $\begin{pmatrix}2\\2\end{pmatrix}$ kombinieren?
++ Die beiden Vektoren sind parallel
+- Die beiden Vektoren sind zu lang
+- Die Linearfaktoren wären negativ
+! Mit parallelen Vektoren bleibst du immer auf derselben Linie: Oben und unten steht stets die gleiche Zahl.
+FIG 2.3 0
+FIG 2.6 intro
+TPL 2:t8 2:h3

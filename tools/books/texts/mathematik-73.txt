@@ -1,0 +1,311 @@
+# Geradengleichungen in der Ebene | 📏
+SUM Parametergleichung, Normalenform und Koordinatenform einer Geraden aufstellen, ineinander umwandeln und Richtungsvektor, Normalenvektor und Steigung bestimmen.
+SRC Serlo – Geradengleichung in der analytischen Geometrie | https://de.serlo.org/mathe/1937/geradengleichung-in-der-analytischen-geometrie
+SRC Serlo – Geradengleichung | https://de.serlo.org/mathe/1747/geradengleichung
+SRC Serlo – Geradensteigung | https://de.serlo.org/mathe/1785/geradensteigung
+SRC Serlo – Steigung und Steigungswinkel | https://de.serlo.org/mathe/1535/steigung-und-steigungswinkel
+LIC CC BY-SA 4.0
+
+== Die Parametergleichung
+FROM 1
+HOOK Ein Startpunkt und eine Richtung: Damit ist die ganze Gerade festgelegt.
+GOAL Du stellst die Parametergleichung einer Geraden auf und prüfst, ob ein Punkt auf ihr liegt.
+T Eine Gerade beschreibst du mit einem bekannten Punkt $P$ und einem **Richtungsvektor** $\vec u$. Von $P$ aus gehst du ein beliebiges Vielfaches von $\vec u$: $\vec x=\vec p+\lambda\cdot\vec u$.
+T $\vec p$ ist der Ortsvektor von $P$ und heisst **Stützvektor**. Die Zahl $\lambda$ (Lambda) heisst **Parameter**. Jeder Wert von $\lambda$ gehört zu genau einem Punkt $X$ der Geraden. $\vec x$ ist der Ortsvektor von $X$.
+T Sind zwei Punkte $A$ und $B$ gegeben, nimmst du $\vec u=\overrightarrow{AB}$. Dieselbe Gerade hat viele Gleichungen, denn du darfst jeden ihrer Punkte und jedes Vielfache von $\vec u$ (ausser $\vec 0$) wählen.
+K $\vec x=$ Stützvektor $+\ \lambda\cdot$ Richtungsvektor
+K Aus zwei Punkten: $\vec u=\overrightarrow{AB}$.
+K Punktprobe: In beiden Zeilen muss dasselbe $\lambda$ herauskommen.
+E Aus zwei Punkten :: $A(1 \mid 2)$, $B(4 \mid 3)$: $g:\ \vec x=\begin{pmatrix}1\\2\end{pmatrix}+\lambda\cdot\begin{pmatrix}3\\1\end{pmatrix}$
+D Richtungsvektor :: Vektor, der parallel zur Geraden verläuft
+D Stützvektor :: Ortsvektor eines Punktes auf der Geraden
+D Parameter :: frei wählbare Zahl; jeder Wert liefert einen Punkt der Geraden
+D Punktprobe :: Kontrolle, ob ein Punkt auf der Geraden liegt
+M Parametergleichung :: g:\ \vec x=\vec p+\lambda\cdot\vec u :: $\vec p$ führt auf die Gerade, $\vec u$ ihr entlang, $\lambda$ ist eine reelle Zahl.
+B Aufstellen und prüfen :: Stelle die Gerade durch $A(-3 \mid 2)$ und $B(1 \mid 3)$ auf. Liegt $C(-5 \mid 1{,}5)$ darauf? :: Ja, mit $\lambda=-\frac12$
+B> Richtungsvektor bestimmen. :: \vec u=\overrightarrow{AB}=\begin{pmatrix}4\\1\end{pmatrix}
+B> Gleichung aufschreiben. :: \vec x=\begin{pmatrix}-3\\2\end{pmatrix}+\lambda\cdot\begin{pmatrix}4\\1\end{pmatrix}
+B> $C$ einsetzen, obere Zeile. :: -5=-3+4\lambda\ \Rightarrow\ \lambda=-\tfrac12
+B> Untere Zeile mit demselben $\lambda$ prüfen. :: 2+1\cdot\left(-\tfrac12\right)=1{,}5
+S Punkt und Richtung
+N Bei $\vec x=\begin{pmatrix}1\\2\end{pmatrix}+\lambda\cdot\begin{pmatrix}3\\1\end{pmatrix}$ ist $\lambda=0$ der Punkt $(1 \mid 2)$, $\lambda=1$ der Punkt $(4 \mid 3)$ und $\lambda=2$ der Punkt $(7 \mid 4)$.
+N **Negative Werte** von $\lambda$ führen in die Gegenrichtung: $\lambda=-1$ gibt $(-2 \mid 1)$.
+Q Welche Gleichung beschreibt die Gerade durch $A(2 \mid 5)$ und $B(6 \mid 3)$?
++ $\vec x=\begin{pmatrix}2\\5\end{pmatrix}+\lambda\cdot\begin{pmatrix}4\\-2\end{pmatrix}$
+- $\vec x=\begin{pmatrix}2\\5\end{pmatrix}+\lambda\cdot\begin{pmatrix}6\\3\end{pmatrix}$
+- $\vec x=\begin{pmatrix}4\\-2\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\5\end{pmatrix}$
+! Der Stützvektor führt zu $A$, die Richtung ist $\overrightarrow{AB}=\begin{pmatrix}6-2\\3-5\end{pmatrix}$.
+P# $\vec x=\begin{pmatrix}1\\-4\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\3\end{pmatrix}$. Wie gross ist die $y$-Koordinate des Punktes für $\lambda=3$? :: 5 ! $-4+3\cdot 3=5$.
+P Welcher Vektor ist auch ein Richtungsvektor von $\vec x=\begin{pmatrix}0\\7\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\-1\end{pmatrix}$?
++ $\begin{pmatrix}-6\\3\end{pmatrix}$
+- $\begin{pmatrix}1\\2\end{pmatrix}$
+- $\begin{pmatrix}0\\7\end{pmatrix}$
+! $\begin{pmatrix}-6\\3\end{pmatrix}=-3\cdot\begin{pmatrix}2\\-1\end{pmatrix}$.
+S Die Punktprobe
+N Liegt $P(9 \mid 1)$ auf $\vec x=\begin{pmatrix}1\\5\end{pmatrix}+\lambda\cdot\begin{pmatrix}4\\-2\end{pmatrix}$? Oben: $1+4\lambda=9$, also $\lambda=2$. Unten: $5-2\cdot 2=1$. Es passt, **$P$ liegt auf der Geraden**.
+N Liefern die Zeilen verschiedene Werte, liegt der Punkt nicht auf der Geraden.
+Q Liegt $Q(7 \mid 0)$ auf $\vec x=\begin{pmatrix}1\\3\end{pmatrix}+\lambda\cdot\begin{pmatrix}3\\-1\end{pmatrix}$?
++ Nein, oben ist $\lambda=2$, unten $\lambda=3$
+- Ja, denn $\lambda=2$ passt in der oberen Zeile
+- Ja, denn $\lambda=3$ passt in der unteren Zeile
+! Beide Zeilen müssen denselben Wert ergeben.
+P# $P(-3 \mid 8)$ liegt auf $\vec x=\begin{pmatrix}1\\2\end{pmatrix}+\lambda\cdot\begin{pmatrix}-2\\3\end{pmatrix}$. Wie gross ist $\lambda$? :: 2 ! $1-2\lambda=-3$ und $2+3\lambda=8$.
+P# Ein Punkt mit der $x$-Koordinate $10$ liegt auf $\vec x=\begin{pmatrix}2\\1\end{pmatrix}+\lambda\cdot\begin{pmatrix}4\\5\end{pmatrix}$. Wie gross ist $y$? :: 11 ! $2+4\lambda=10$ gibt $\lambda=2$, also $y=1+10$.
+W Für $\lambda=0$ erhältst du den Punkt zum Stützvektor. :: $0\cdot\vec u$ ist der Nullvektor.
+W Eine Gerade hat unendlich viele Parametergleichungen. :: Jeder Punkt der Geraden darf Stützpunkt sein.
+F Der Richtungsvektor muss im Ursprung beginnen und auf der Geraden enden. :: Das gilt für den Stützvektor. Der Richtungsvektor gibt nur die Richtung an.
+F $\lambda$ darf nur positiv sein. :: Negative Werte liefern die Punkte auf der anderen Seite.
+C Der Ortsvektor eines bekannten Punktes der Geraden heisst ___. :: Stützvektor :: Er führt vom Ursprung zur Geraden. Gesucht ist nicht der Richtungsvektor.
+O Bringe die Schritte in Ordnung: Parametergleichung aus zwei Punkten :: die Punkte $A$ und $B$ notieren :: $\overrightarrow{AB}$ als Richtungsvektor berechnen :: $\overrightarrow{OA}$ als Stützvektor einsetzen und die Gleichung schreiben
+Z Welcher Punkt liegt auf $\vec x=\begin{pmatrix}3\\0\end{pmatrix}+\lambda\cdot\begin{pmatrix}-1\\2\end{pmatrix}$?
++ $(1 \mid 4)$
+- $(4 \mid 2)$
+- $(-1 \mid 2)$
+! Für $\lambda=2$: $3-2=1$ und $0+4=4$.
+X Welche Gleichung beschreibt die Gerade durch $A(-1 \mid 4)$ und $B(2 \mid -2)$?
++ $\vec x=\begin{pmatrix}2\\-2\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\-2\end{pmatrix}$
+- $\vec x=\begin{pmatrix}-1\\4\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\2\end{pmatrix}$
+- $\vec x=\begin{pmatrix}3\\-6\end{pmatrix}+\lambda\cdot\begin{pmatrix}-1\\4\end{pmatrix}$
+! $\overrightarrow{AB}=\begin{pmatrix}3\\-6\end{pmatrix}=3\cdot\begin{pmatrix}1\\-2\end{pmatrix}$, Stützpunkt ist hier $B$.
+X $P(5 \mid p)$ liegt auf $\vec x=\begin{pmatrix}-1\\3\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\-1\end{pmatrix}$. Wie gross ist $p$?
++ $0$
+- $6$
+- $3$
+! $-1+2\lambda=5$ gibt $\lambda=3$, dann $3-3=0$.
+X Was beschreibt $\vec x=\begin{pmatrix}0\\0\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\1\end{pmatrix}$?
++ die Gerade $y=x$
+- den Punkt $(1 \mid 1)$
+- die Strecke vom Ursprung zu $(1 \mid 1)$
+! $\lambda$ durchläuft alle reellen Zahlen, darum entsteht eine ganze Gerade.
+X Welche Gleichung beschreibt dieselbe Gerade wie $\vec x=\begin{pmatrix}1\\1\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\3\end{pmatrix}$?
++ $\vec x=\begin{pmatrix}3\\4\end{pmatrix}+\lambda\cdot\begin{pmatrix}-2\\-3\end{pmatrix}$
+- $\vec x=\begin{pmatrix}3\\4\end{pmatrix}+\lambda\cdot\begin{pmatrix}3\\2\end{pmatrix}$
+- $\vec x=\begin{pmatrix}2\\3\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\1\end{pmatrix}$
+! $(3 \mid 4)$ erreichst du mit $\lambda=1$, und $\begin{pmatrix}-2\\-3\end{pmatrix}$ ist ein Vielfaches der Richtung.
+FIG 1.1 0 :: Jeder Wert von $\lambda$ gehört zu genau einem Punkt der Geraden. Der Punkt $C$ gehört zu $\lambda=-\frac12$, du gehst von $A$ aus also rückwärts.
+TPL 1:t1 1:t2
+
+== Steigung und Richtungsvektor
+FROM 1 2 3 4
+HOOK Der Richtungsvektor ist schon ein fertiges Steigungsdreieck.
+GOAL Du bestimmst die Steigung aus Richtungsvektor oder Punkten und wechselst zwischen $y=mx+q$ und Parametergleichung.
+T Die **Steigung** $m$ sagt, wie viel es pro Schritt nach rechts hinaufgeht. Aus dem Richtungsvektor $\begin{pmatrix}u_1\\u_2\end{pmatrix}$ liest du sie ab: $m=\frac{u_2}{u_1}$, also unten durch oben.
+T Umgekehrt gehört zur Steigung $m$ der Richtungsvektor $\begin{pmatrix}1\\m\end{pmatrix}$. Bei einem Bruch wie $m=\frac25$ nimmst du bequemer $\begin{pmatrix}5\\2\end{pmatrix}$: Nenner nach oben, Zähler nach unten.
+T In $y=mx+q$ ist $q$ der **$y$-Achsenabschnitt** (manchmal heisst er auch $n$). Dort schneidet die Gerade die $y$-Achse. Ist $u_1=0$, verläuft die Gerade senkrecht. Sie hat keine Steigung und die Gleichung $x=c$.
+K $m=\frac{u_2}{u_1}=\frac{y_B-y_A}{x_B-x_A}$
+K Aus $m$ wird der Richtungsvektor $\begin{pmatrix}1\\m\end{pmatrix}$.
+K Senkrechte Gerade: keine Steigung, Gleichung $x=c$.
+E Steigung :: $\vec u=\begin{pmatrix}4\\1\end{pmatrix}$ gibt $m=\frac14$: 4 nach rechts, 1 nach oben.
+D Steigung :: Höhenunterschied geteilt durch den waagrechten Unterschied zwischen zwei Punkten
+D $y$-Achsenabschnitt :: $y$-Wert, bei dem eine Gerade die $y$-Achse schneidet, geschrieben $q$
+D Steigungswinkel :: Winkel der Geraden zur $x$-Achse; es gilt $m=\tan\alpha$
+M Steigung :: m=\frac{u_2}{u_1}=\frac{y_B-y_A}{x_B-x_A} :: Gilt, wenn der Nenner nicht null ist.
+M Steigungsform :: y=mx+q :: $m$ ist die Steigung, $q$ der $y$-Achsenabschnitt.
+B Von der Parametergleichung zu $y=mx+q$ :: Schreibe $\vec x=\begin{pmatrix}2\\3\end{pmatrix}+\lambda\cdot\begin{pmatrix}5\\2\end{pmatrix}$ in der Form $y=mx+q$. :: $y=\frac25x+\frac{11}{5}$
+B> Steigung aus dem Richtungsvektor. :: m=\tfrac25
+B> Den Punkt $(2 \mid 3)$ in $y=mx+q$ einsetzen. :: 3=\tfrac25\cdot 2+q
+B> Nach $q$ auflösen. :: q=3-\tfrac45=\tfrac{11}{5}
+S Unten durch oben
+N $\vec u=\begin{pmatrix}3\\-6\end{pmatrix}$: Auf 3 Schritte nach rechts geht es 6 hinunter. Also $m=\frac{-6}{3}=-2$. Die Gerade **fällt**.
+N Zu $m=\tan\alpha$ gehört der Steigungswinkel. Bei $m=1$ ist $\alpha=45^\circ$.
+Q Welche Steigung hat eine Gerade mit dem Richtungsvektor $\begin{pmatrix}-4\\3\end{pmatrix}$?
++ $-\frac34$
+- $\frac34$
+- $-\frac43$
+! $m=\frac{3}{-4}$: unten durch oben.
+P# Welche Steigung hat die Gerade durch $A(-1 \mid 1)$ und $B(2 \mid 7)$? :: 2 ! $\frac{7-1}{2-(-1)}=\frac63$.
+P Welcher Richtungsvektor passt zur Steigung $m=-\frac23$?
++ $\begin{pmatrix}3\\-2\end{pmatrix}$
+- $\begin{pmatrix}2\\-3\end{pmatrix}$
+- $\begin{pmatrix}-2\\3\end{pmatrix}$
+! Nenner oben, Zähler unten: 3 nach rechts, 2 nach unten.
+S Hin und zurück
+N Aus $y=3x-4$ wird eine Parametergleichung: Der Punkt auf der $y$-Achse ist $(0 \mid -4)$, die Richtung $\begin{pmatrix}1\\3\end{pmatrix}$. Also $\vec x=\begin{pmatrix}0\\-4\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\3\end{pmatrix}$.
+N $\vec x=\begin{pmatrix}5\\1\end{pmatrix}+\lambda\cdot\begin{pmatrix}0\\2\end{pmatrix}$ hat keine Steigung. Alle Punkte haben $x=5$. Die Gleichung heisst einfach **$x=5$**.
+Q Welche Parametergleichung gehört zu $y=-\frac12x+3$?
++ $\vec x=\begin{pmatrix}0\\3\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\-1\end{pmatrix}$
+- $\vec x=\begin{pmatrix}0\\3\end{pmatrix}+\lambda\cdot\begin{pmatrix}-1\\2\end{pmatrix}$
+- $\vec x=\begin{pmatrix}3\\0\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\-1\end{pmatrix}$
+! Der $y$-Achsenabschnitt liegt bei $(0 \mid 3)$, die Richtung ist 2 nach rechts und 1 nach unten.
+P# $\vec x=\begin{pmatrix}1\\6\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\-2\end{pmatrix}$ in der Form $y=mx+q$: Wie gross ist $q$? :: 8 ! $m=-2$ und $6=-2\cdot 1+q$.
+P# Eine Gerade hat die Steigung $4$ und geht durch $P(-1 \mid 1)$. Wie gross ist $q$? :: 5 ! $1=4\cdot(-1)+q$.
+W Waagrechte Geraden haben die Steigung $0$. :: $\vec u=\begin{pmatrix}1\\0\end{pmatrix}$ gibt $m=\frac01=0$.
+W $\begin{pmatrix}1\\2\end{pmatrix}$ und $\begin{pmatrix}-3\\-6\end{pmatrix}$ gehören zur selben Steigung. :: Beide ergeben $m=2$.
+F Eine senkrechte Gerade hat die Steigung $0$. :: Sie hat gar keine Steigung, denn du müsstest durch null teilen.
+F Der Richtungsvektor $\begin{pmatrix}2\\5\end{pmatrix}$ ergibt $m=\frac25$. :: Es ist umgekehrt: $m=\frac52$.
+C Die Steigung ist der Tangens des ___. :: Steigungswinkels :: Gemeint ist der Winkel zur x-Achse.
+Z Welche Steigung hat $\vec x=\begin{pmatrix}7\\1\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\8\end{pmatrix}$?
++ $4$
+- $\frac14$
+- $\frac17$
+! $\frac82=4$. Der Stützvektor spielt für die Steigung keine Rolle.
+X Welche Gleichung hat die Gerade durch $A(1 \mid 1)$ und $B(3 \mid 5)$?
++ $y=2x-1$
+- $y=2x+1$
+- $y=\frac12x+\frac12$
+! $m=\frac42=2$ und $1=2\cdot 1+q$ gibt $q=-1$.
+X Welcher Vektor ist Richtungsvektor von $y=\frac34x-2$?
++ $\begin{pmatrix}4\\3\end{pmatrix}$
+- $\begin{pmatrix}3\\4\end{pmatrix}$
+- $\begin{pmatrix}4\\-2\end{pmatrix}$
+! 4 nach rechts, 3 nach oben.
+X Wie lautet $\vec x=\begin{pmatrix}-2\\4\end{pmatrix}+\lambda\cdot\begin{pmatrix}0\\1\end{pmatrix}$ ohne Parameter?
++ $x=-2$
+- $y=4$
+- $y=-2x+4$
+! Die Gerade ist senkrecht, $x$ bleibt immer $-2$.
+X Eine Gerade hat den Steigungswinkel $45^\circ$ und geht durch $(0 \mid -3)$. Wie lautet sie?
++ $y=x-3$
+- $y=45x-3$
+- $y=-3x+1$
+! $\tan 45^\circ=1$.
+TPL 1:t3 1:t5 1:t4 1:h3
+
+== Normalenvektor und Normalenform
+FROM 1
+HOOK Statt der Richtung der Geraden gibst du an, was senkrecht auf ihr steht.
+GOAL Du bestimmst einen Normalenvektor und stellst die Normalenform und die Koordinatenform auf.
+T Ein **Normalenvektor** $\vec n$ steht senkrecht auf der Geraden. Du findest ihn aus dem Richtungsvektor: Zahlen vertauschen, ein Vorzeichen wechseln. Aus $\vec u=\begin{pmatrix}5\\2\end{pmatrix}$ wird $\vec n=\begin{pmatrix}-2\\5\end{pmatrix}$.
+T Ist $P$ ein Punkt der Geraden, liegt $X$ genau dann auf ihr, wenn $\overrightarrow{PX}$ senkrecht auf $\vec n$ steht. Das ergibt die **Normalenform**: $\vec n\cdot(\vec x-\vec p)=0$.
+T Rechnest du das Skalarprodukt aus, entsteht die **Koordinatenform** $ax+by=c$. Vor $x$ und $y$ stehen die Komponenten von $\vec n$. Rechts steht $c=\vec n\cdot\vec p$.
+K $\vec n\perp\vec u$: vertauschen, ein Minus.
+K In $ax+by=c$ ist $\vec n=\begin{pmatrix}a\\b\end{pmatrix}$.
+K $c$ findest du, indem du einen Punkt einsetzt.
+E Ablesen :: $3x-4y=7$ hat den Normalenvektor $\begin{pmatrix}3\\-4\end{pmatrix}$ und zum Beispiel den Richtungsvektor $\begin{pmatrix}4\\3\end{pmatrix}$.
+D Normalenvektor :: Vektor, der senkrecht auf einer Geraden steht
+D Normalenform :: Geradengleichung $\vec n\cdot(\vec x-\vec p)=0$
+D Koordinatenform :: Geradengleichung $ax+by=c$ ohne Vektoren
+M Normalenform :: \vec n\cdot(\vec x-\vec p)=0 :: $\vec p$ ist der Ortsvektor eines Punktes der Geraden.
+M Koordinatenform :: ax+by=c :: $\begin{pmatrix}a\\b\end{pmatrix}$ ist ein Normalenvektor, $c=\vec n\cdot\vec p$.
+B Normalenform aufstellen :: Die Gerade geht durch $P(2 \mid 3)$ und hat die Steigung $\frac25$. :: $-2x+5y=11$
+B> Richtungsvektor aus der Steigung. :: \vec u=\begin{pmatrix}5\\2\end{pmatrix}
+B> Normalenvektor: vertauschen, ein Minus. :: \vec n=\begin{pmatrix}-2\\5\end{pmatrix}
+B> Normalenform aufschreiben. :: \begin{pmatrix}-2\\5\end{pmatrix}\cdot\left(\vec x-\begin{pmatrix}2\\3\end{pmatrix}\right)=0
+B> $c$ berechnen und die Koordinatenform notieren. :: c=-2\cdot 2+5\cdot 3=11\ \Rightarrow\ -2x+5y=11
+S Senkrecht zur Geraden
+N Zu $\vec u=\begin{pmatrix}2\\3\end{pmatrix}$ passt $\vec n=\begin{pmatrix}3\\-2\end{pmatrix}$. Probe: $2\cdot 3+3\cdot(-2)=0$.
+N Auch $\begin{pmatrix}-3\\2\end{pmatrix}$ oder $\begin{pmatrix}6\\-4\end{pmatrix}$ sind Normalenvektoren. **Jedes Vielfache** ausser dem Nullvektor ist erlaubt.
+Q Welcher Vektor ist ein Normalenvektor der Geraden $\vec x=\begin{pmatrix}1\\4\end{pmatrix}+\lambda\cdot\begin{pmatrix}7\\-2\end{pmatrix}$?
++ $\begin{pmatrix}2\\7\end{pmatrix}$
+- $\begin{pmatrix}-2\\7\end{pmatrix}$
+- $\begin{pmatrix}4\\-1\end{pmatrix}$
+! $7\cdot 2+(-2)\cdot 7=0$.
+P# $\begin{pmatrix}3\\t\end{pmatrix}$ ist Normalenvektor einer Geraden mit dem Richtungsvektor $\begin{pmatrix}4\\-6\end{pmatrix}$. Wie gross ist $t$? :: 2 ! $12-6t=0$.
+S Gleichung aufstellen und ablesen
+N Gerade durch $P(1 \mid -2)$ mit $\vec n=\begin{pmatrix}3\\4\end{pmatrix}$: $3x+4y=c$ mit $c=3\cdot 1+4\cdot(-2)=-5$. Also $3x+4y=-5$.
+N Die **Punktprobe** ist hier einfach: Koordinaten einsetzen. $(5 \mid -5)$ liegt darauf, denn $15-20=-5$.
+Q Welche Gleichung hat die Gerade durch $P(2 \mid 1)$ mit $\vec n=\begin{pmatrix}5\\-3\end{pmatrix}$?
++ $5x-3y=7$
+- $5x-3y=13$
+- $2x+y=7$
+! $c=5\cdot 2-3\cdot 1=7$.
+P# Eine Gerade durch $P(-1 \mid 4)$ hat $\vec n=\begin{pmatrix}2\\3\end{pmatrix}$. Wie gross ist $c$ in $2x+3y=c$? :: 10 ! $-2+12=10$.
+P Welcher Punkt liegt auf $4x-y=6$?
++ $(2 \mid 2)$
+- $(2 \mid -2)$
+- $(4 \mid -1)$
+! $4\cdot 2-2=6$.
+W $2x+y=3$ und $4x+2y=6$ beschreiben dieselbe Gerade. :: Die zweite Gleichung ist das Doppelte der ersten.
+W Eine Gerade der Ebene hat unendlich viele Normalenvektoren. :: Alle Vielfachen ausser dem Nullvektor.
+F In $2x-5y=1$ ist $\begin{pmatrix}2\\5\end{pmatrix}$ ein Normalenvektor. :: Das Vorzeichen gehört dazu: $\begin{pmatrix}2\\-5\end{pmatrix}$.
+F In $ax+by=c$ ist $\begin{pmatrix}a\\b\end{pmatrix}$ ein Richtungsvektor. :: Es ist ein Normalenvektor, er steht senkrecht auf der Geraden.
+C Das Skalarprodukt von Richtungsvektor und Normalenvektor ist immer ___. :: 0 :: Die beiden stehen senkrecht aufeinander.
+Z Welchen Richtungsvektor hat $x+3y=9$?
++ $\begin{pmatrix}3\\-1\end{pmatrix}$
+- $\begin{pmatrix}1\\3\end{pmatrix}$
+- $\begin{pmatrix}3\\1\end{pmatrix}$
+! Senkrecht zu $\begin{pmatrix}1\\3\end{pmatrix}$: $3-3=0$.
+X Die Gerade durch $P(0 \mid 5)$ mit $\vec n=\begin{pmatrix}2\\-1\end{pmatrix}$ hat die Gleichung
++ $2x-y=-5$
+- $2x-y=5$
+- $2x+y=5$
+! $c=2\cdot 0-5=-5$.
+X Die Gerade $\vec x=\begin{pmatrix}3\\1\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\2\end{pmatrix}$ hat in Koordinatenform die Gleichung
++ $2x-y=5$
+- $x+2y=5$
+- $2x+y=7$
+! $\vec n=\begin{pmatrix}2\\-1\end{pmatrix}$ und $c=6-1=5$.
+X Was ist die Normalenform der Geraden durch $(4 \mid -1)$ senkrecht zu $\begin{pmatrix}1\\6\end{pmatrix}$?
++ $\begin{pmatrix}1\\6\end{pmatrix}\cdot\left(\vec x-\begin{pmatrix}4\\-1\end{pmatrix}\right)=0$
+- $\begin{pmatrix}4\\-1\end{pmatrix}\cdot\left(\vec x-\begin{pmatrix}1\\6\end{pmatrix}\right)=0$
+- $\begin{pmatrix}-6\\1\end{pmatrix}\cdot\left(\vec x-\begin{pmatrix}4\\-1\end{pmatrix}\right)=0$
+! Der Vektor senkrecht zur Geraden ist direkt der Normalenvektor.
+X Für welches $k$ liegt $(k \mid 2)$ auf $3x-4y=1$?
++ $k=3$
+- $k=-\frac73$
+- $k=\frac12$
+! $3k-8=1$, also $3k=9$.
+FIG 2.4 intro
+FIG 2.2 1
+TPL 2:t6
+
+== Zwischen den Formen wechseln
+FROM 1 2
+HOOK Jede Form hat ihre Stärke. Wer wechseln kann, wählt die bequemste.
+GOAL Du wandelst Parametergleichung, Koordinatenform und Steigungsform ineinander um.
+T Von der Parametergleichung zur Koordinatenform: $\vec n$ aus $\vec u$ bilden und einen Punkt einsetzen. Zurück: einen Punkt suchen, der die Gleichung erfüllt, und aus $\vec n$ einen Richtungsvektor bilden.
+T Von $ax+by=c$ zur **Steigungsform** löst du nach $y$ auf. Dabei zeigt sich: Die Steigung ist $m=-\frac ab$.
+T Einen Punkt findest du am schnellsten mit $x=0$ oder $y=0$. Das sind die Schnittpunkte mit den Achsen.
+K $m=-\frac ab$ für $ax+by=c$ mit $b\neq 0$
+K Punkt suchen: $x=0$ oder $y=0$ einsetzen.
+E Nach $y$ auflösen :: $2x+3y=6\ \Rightarrow\ y=-\frac23x+2$
+D Steigungsform :: Geradengleichung $y=mx+q$
+D Achsenschnittpunkt :: gemeinsamer Punkt der Geraden mit der $x$- oder der $y$-Achse
+D umwandeln :: dieselbe Gerade in einer anderen Form schreiben
+M Steigung aus der Koordinatenform :: m=-\frac ab :: Gilt für $ax+by=c$ mit $b\neq 0$.
+B Von der Koordinatenform zur Parametergleichung :: Schreibe $3x-2y=12$ als Parametergleichung. :: $\vec x=\begin{pmatrix}4\\0\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\3\end{pmatrix}$
+B> Einen Punkt suchen, zum Beispiel mit $y=0$. :: 3x=12\ \Rightarrow\ P(4 \mid 0)
+B> Normalenvektor ablesen. :: \vec n=\begin{pmatrix}3\\-2\end{pmatrix}
+B> Daraus einen Richtungsvektor bilden. :: \vec u=\begin{pmatrix}2\\3\end{pmatrix}
+B> Gleichung schreiben. :: \vec x=\begin{pmatrix}4\\0\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\3\end{pmatrix}
+S Zur Koordinatenform
+N $\vec x=\begin{pmatrix}1\\5\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\-3\end{pmatrix}$: $\vec n=\begin{pmatrix}3\\2\end{pmatrix}$ und $c=3\cdot 1+2\cdot 5=13$. Also $3x+2y=13$.
+N Kontrolle mit einem zweiten Punkt: $\lambda=1$ gibt $(3 \mid 2)$, und $9+4=13$ **stimmt**.
+Q Welche Koordinatenform gehört zu $\vec x=\begin{pmatrix}0\\2\end{pmatrix}+\lambda\cdot\begin{pmatrix}4\\1\end{pmatrix}$?
++ $x-4y=-8$
+- $4x+y=2$
+- $x+4y=8$
+! $\vec n=\begin{pmatrix}1\\-4\end{pmatrix}$ und $c=0-8=-8$.
+P# $y=\frac12x+3$ wird zu $x-2y=c$. Wie gross ist $c$? :: -6 ! Mal $2$: $2y=x+6$, also $x-2y=-6$.
+S Zur Steigungsform
+N $4x+2y=10$: $2y=-4x+10$, also $y=-2x+5$. Die Steigung ist $-\frac42=-2$.
+N Teile **jeden Summanden** durch den Faktor vor $y$, auch die Zahl ohne $x$.
+Q Welche Steigung hat $3x-6y=5$?
++ $\frac12$
+- $-\frac12$
+- $3$
+! $m=-\frac{3}{-6}=\frac12$.
+P# Wo schneidet $5x+2y=20$ die $x$-Achse? Gib den $x$-Wert an. :: 4 ! Setze $y=0$: $5x=20$.
+P# Welchen $y$-Achsenabschnitt hat $5x+2y=20$? :: 10 ! Setze $x=0$: $2y=20$.
+W Zwei Geraden mit demselben Normalenvektor haben dieselbe Richtung. :: Beide stehen senkrecht auf demselben Vektor.
+W $x=4$ ist die Koordinatenform einer senkrechten Geraden. :: $a=1$, $b=0$, $c=4$.
+F $2x+5y=10$ hat die Steigung $\frac25$. :: Es ist $-\frac25$.
+F Aus $3y=6x+9$ folgt $y=2x+9$. :: Auch die $9$ wird durch $3$ geteilt: $y=2x+3$.
+C Den Schnittpunkt mit der y-Achse findest du, wenn du für x den Wert ___ einsetzt. :: 0 :: Auf der y-Achse ist man weder links noch rechts.
+O Bringe die Schritte in Ordnung: von der Parametergleichung zur Koordinatenform :: den Richtungsvektor ablesen :: daraus einen Normalenvektor bilden :: die Komponenten vor $x$ und $y$ schreiben :: den Stützpunkt einsetzen und $c$ berechnen
+Z Welche Steigungsform hat $x+2y=8$?
++ $y=-\frac12x+4$
+- $y=-x+8$
+- $y=\frac12x+4$
+! $2y=-x+8$, dann alles durch $2$.
+X Welche Koordinatenform hat $y=-3x+2$?
++ $3x+y=2$
+- $3x-y=2$
+- $x+3y=2$
+! $3x$ auf beiden Seiten addieren.
+X Welche Gleichung gehört zur Geraden durch $A(2 \mid 0)$ und $B(0 \mid 3)$?
++ $3x+2y=6$
+- $2x+3y=6$
+- $3x-2y=6$
+! Beide Punkte einsetzen: $6+0=6$ und $0+6=6$.
+X Welche Parametergleichung gehört zu $2x-y=4$?
++ $\vec x=\begin{pmatrix}2\\0\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\2\end{pmatrix}$
+- $\vec x=\begin{pmatrix}2\\0\end{pmatrix}+\lambda\cdot\begin{pmatrix}2\\-1\end{pmatrix}$
+- $\vec x=\begin{pmatrix}0\\4\end{pmatrix}+\lambda\cdot\begin{pmatrix}1\\2\end{pmatrix}$
+! $(2 \mid 0)$ erfüllt die Gleichung, und $\begin{pmatrix}1\\2\end{pmatrix}$ steht senkrecht auf $\begin{pmatrix}2\\-1\end{pmatrix}$.
+X Welche Gerade ist parallel zu $4x-2y=1$?
++ $y=2x+7$
+- $y=-2x+7$
+- $y=\frac12x+7$
+! $m=-\frac{4}{-2}=2$.
+TPL 2:t7 2:t8 2:t9

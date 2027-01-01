@@ -1,0 +1,254 @@
+# Punkte, Geraden und Ebenen zeichnen | ✏️
+SUM Punkte, Geraden und Ebenen im räumlichen Koordinatensystem zeichnen und dafür Spurpunkte, Achsenschnittpunkte und Spurgeraden berechnen.
+SRC Serlo – Zeichnen im 3D-Koordinatensystem | https://de.serlo.org/mathe/2043/zeichnen-im-3d-koordinatensystem
+SRC Serlo – Spurpunkte einer Geraden | https://de.serlo.org/mathe/252007/spurpunkte-einer-geraden
+SRC Serlo – Spurpunkte einer Ebene | https://de.serlo.org/mathe/252040/spurpunkte-einer-ebene
+SRC Serlo – Spurgeraden einer Ebene | https://de.serlo.org/mathe/252049/spurgeraden-einer-ebene
+LIC CC BY-SA 4.0
+
+== Punkte im Raum zeichnen
+FROM 1
+HOOK Das Blatt ist flach, der Raum nicht. Mit einer schrägen Achse klappt es trotzdem.
+GOAL Du zeichnest ein räumliches Koordinatensystem und trägst Punkte darin ein.
+T Auf Häuschenpapier zeichnest du die **$x_2$-Achse** nach rechts und die **$x_3$-Achse** nach oben. Eine Einheit sind je zwei Häuschen, also 1 cm. Die **$x_1$-Achse** zeigt schräg nach links unten. Sie kommt auf dich zu.
+T Auf der $x_1$-Achse ist eine Einheit die **Diagonale eines Häuschens**. So wirkt das Bild räumlich: Was auf dich zukommt, wird verkürzt gezeichnet.
+T Für $P(a \mid b \mid c)$ gehst du vom Ursprung aus: $a$ Einheiten schräg, $b$ nach rechts, $c$ nach oben. Bei negativen Zahlen gehst du in die Gegenrichtung. Zeichne den Weg mit ein, sonst sieht man nicht, wo der Punkt im Raum liegt.
+K $x_1$ schräg nach vorne, $x_2$ nach rechts, $x_3$ nach oben.
+K Einheit: $x_1$ eine Häuschendiagonale, $x_2$ und $x_3$ zwei Häuschen.
+K Reihenfolge: schräg, rechts, hoch.
+E Weg zum Punkt :: $A(2 \mid 3 \mid 4)$: 2 Diagonalen nach links unten, 6 Häuschen nach rechts, 8 Häuschen nach oben.
+D Schrägbild :: flache Zeichnung eines räumlichen Gegenstands, bei der eine Richtung schräg und verkürzt ist
+D Koordinatenebene :: Ebene, die zwei der drei Achsen enthält, zum Beispiel die $x_1x_2$-Ebene
+D Spiegelung an einer Koordinatenebene :: der Punkt wechselt auf die andere Seite; eine Koordinate ändert ihr Vorzeichen
+M Koordinatenebenen :: x_3=0,\quad x_1=0,\quad x_2=0 :: Der Reihe nach die $x_1x_2$-, die $x_2x_3$- und die $x_1x_3$-Ebene.
+B Wo landet der Punkt auf dem Blatt? :: Zeichne $P(2 \mid 3 \mid 1)$. Wie viele Häuschen rechts und über dem Ursprung liegt er auf dem Papier? :: $4$ nach rechts, $0$ nach oben
+B> Zwei Diagonalen: 2 Häuschen nach links und 2 nach unten. :: (-2 \mid -2)
+B> Drei Einheiten nach rechts sind 6 Häuschen. :: (-2+6 \mid -2)=(4 \mid -2)
+B> Eine Einheit nach oben sind 2 Häuschen. :: (4 \mid -2+2)=(4 \mid 0)
+S Schräg, rechts, hoch
+N $C(-2 \mid 1 \mid 3)$: Die negative $x_1$-Koordinate führt **nach rechts oben**, vom Betrachter weg. Dann 1 Einheit nach rechts und 3 nach oben.
+N Ein Punkt mit $x_3=0$ liegt am Boden, also in der $x_1x_2$-Ebene. Ein Punkt mit $x_1=0$ liegt in der Ebene des Papiers.
+Q Du zeichnest $P(1 \mid 4 \mid 2)$ in der Reihenfolge $x_1$, $x_2$, $x_3$. Was ist der zweite Schritt?
++ 4 Einheiten nach rechts
+- 4 Einheiten nach oben
+- 2 Einheiten nach rechts
+! Zuerst schräg ($x_1$), dann rechts ($x_2$), dann hoch ($x_3$).
+P# Eine Einheit auf der $x_2$-Achse sind zwei Häuschen. Wie viele Häuschen gehst du bei $P(0 \mid 5 \mid 1)$ nach rechts? :: 10 ! 5 Einheiten zu je zwei Häuschen.
+P In welcher Ebene liegt $Q(3 \mid 0 \mid 5)$?
++ in der $x_1x_3$-Ebene
+- in der $x_1x_2$-Ebene
+- in der $x_2x_3$-Ebene
+! Die zweite Koordinate ist null.
+S Ein Bild, viele Punkte
+N $(0 \mid 0 \mid 0)$ und $(2 \mid 1 \mid 1)$ landen auf **derselben Stelle** des Blattes: zwei Diagonalen links unten, zwei Häuschen rechts, zwei hoch. Im Raum sind es aber zwei verschiedene Punkte.
+N Darum kannst du aus einer Zeichnung ohne Hilfslinien keine Koordinaten ablesen. Der gezeichnete Weg oder ein Hilfsquader macht die Lage klar.
+Q Warum zeichnest du im räumlichen Koordinatensystem den Weg zum Punkt mit ein?
++ Ohne ihn ist die Lage im Raum nicht klar
+- Ohne ihn wird der Punkt zu gross
+- Ohne ihn stimmt die Einheit nicht
+! Verschiedene Punkte im Raum können auf dieselbe Stelle des Blattes fallen.
+P $P(2 \mid 3 \mid 4)$ wird an der $x_1x_2$-Ebene gespiegelt. Wo liegt der Bildpunkt?
++ $(2 \mid 3 \mid -4)$
+- $(-2 \mid -3 \mid 4)$
+- $(3 \mid 2 \mid 4)$
+! Die Höhe wechselt das Vorzeichen, der Ort am Boden bleibt.
+P# Du zeichnest $P(4 \mid 1 \mid 5)$ ($x_1$: eine Häuschendiagonale pro Einheit, $x_2$ und $x_3$: zwei Häuschen). Wie viele Häuschen höher als der Ursprung liegt er auf dem Papier? :: 6 ! 4 nach unten, dann 10 nach oben.
+W Alle Punkte der $x_3$-Achse haben die Form $(0 \mid 0 \mid c)$. :: Man geht weder schräg noch nach rechts.
+W Zwei verschiedene Punkte im Raum können auf dem Blatt zusammenfallen. :: Eine Zeichnung hat nur zwei Richtungen.
+F Im Schrägbild ist die Einheit auf allen drei Achsen gleich lang gezeichnet. :: Die $x_1$-Achse wird verkürzt.
+F $P(1 \mid 2 \mid 0)$ liegt auf der $x_3$-Achse. :: Er liegt am Boden, in der $x_1x_2$-Ebene.
+C Im räumlichen Koordinatensystem zeigt die x3-Achse auf dem Blatt nach ___. :: oben :: Sie gibt die Höhe an.
+O Bringe die Schritte zum Zeichnen von $P(a \mid b \mid c)$ in Ordnung :: im Ursprung beginnen :: $a$ Einheiten schräg entlang der $x_1$-Achse gehen :: $b$ Einheiten nach rechts gehen :: $c$ Einheiten nach oben gehen und den Punkt markieren
+Z Welcher Punkt liegt auf der $x_2$-Achse?
++ $(0 \mid -3 \mid 0)$
+- $(0 \mid 1 \mid 1)$
+- $(2 \mid 0 \mid 0)$
+! Nur die zweite Koordinate ist nicht null.
+X Wohin zeigt die $x_1$-Achse in der Zeichnung eines räumlichen Koordinatensystems?
++ schräg nach links unten
+- waagrecht nach rechts
+- senkrecht nach oben
+! Sie kommt auf den Betrachter zu.
+X Welcher Punkt liegt in der $x_2x_3$-Ebene?
++ $(0 \mid 4 \mid -1)$
+- $(4 \mid 0 \mid -1)$
+- $(4 \mid -1 \mid 0)$
+! Dort ist $x_1=0$.
+X $P(1 \mid -2 \mid 3)$ wird an der $x_1x_3$-Ebene gespiegelt. Wo liegt der Bildpunkt?
++ $(1 \mid 2 \mid 3)$
+- $(-1 \mid -2 \mid -3)$
+- $(1 \mid -2 \mid -3)$
+! In dieser Ebene ist $x_2=0$. Also wechselt die zweite Koordinate ihr Vorzeichen.
+X Gezeichnet wird mit einer Häuschendiagonale pro Einheit auf $x_1$ und zwei Häuschen auf $x_2$ und $x_3$. Welche zwei Punkte fallen auf dem Blatt zusammen?
++ $(0 \mid 0 \mid 0)$ und $(2 \mid 1 \mid 1)$
+- $(0 \mid 0 \mid 0)$ und $(1 \mid 1 \mid 1)$
+- $(0 \mid 0 \mid 0)$ und $(1 \mid 2 \mid 2)$
+! Zwei Diagonalen nach links unten sind je zwei Häuschen. Eine Einheit rechts und hoch gleicht das genau aus.
+FIG 1.1 0 :: Der Weg zu $A(2 \mid 3 \mid 4)$: zuerst $2$ schräg nach vorne, dann $3$ nach rechts, dann $4$ nach oben.
+FIG 1.2 0
+TPL 1:t1
+
+== Geraden zeichnen mit Spurpunkten
+FROM 2 1
+HOOK Wo eine Gerade durch Boden und Wände stösst, siehst du am besten, wie sie im Raum liegt.
+GOAL Du berechnest die Spurpunkte einer Geraden und zeichnest sie damit.
+T Zum Zeichnen einer Geraden genügen zwei ihrer Punkte. Besonders anschaulich sind die **Spurpunkte**. Dort durchstösst die Gerade die Koordinatenebenen.
+T $S_{12}$ liegt in der $x_1x_2$-Ebene, also ist dort $x_3=0$. Du setzt die dritte Zeile der Geraden gleich null, berechnest $\lambda$ und setzt es ein. Für $S_{23}$ ist $x_1=0$, für $S_{13}$ ist $x_2=0$. In Aufgaben heisst der Parameter oft $t$, und Vektoren stehen in einer Zeile: $(1,\,2,\,4)$.
+T Eine Gerade hat bis zu drei Spurpunkte. Ist sie parallel zu einer Koordinatenebene, fehlt der zugehörige Spurpunkt. Sichtbar ist sie vor allem dort, wo alle Koordinaten positiv sind. Den Rest zeichnet man gestrichelt.
+K Spurpunkt: fehlende Koordinate null setzen.
+K $S_{12}$: $x_3=0$. $S_{13}$: $x_2=0$. $S_{23}$: $x_1=0$.
+E Spurpunkt :: $\vec x=\begin{pmatrix}1\\2\\4\end{pmatrix}+\lambda\begin{pmatrix}1\\1\\-2\end{pmatrix}$: $4-2\lambda=0$, $\lambda=2$, also $S_{12}(3 \mid 4 \mid 0)$
+D Spurpunkt einer Geraden :: Schnittpunkt der Geraden mit einer Koordinatenebene
+D $S_{12}$ :: Spurpunkt in der $x_1x_2$-Ebene; dort ist $x_3=0$
+D durchstossen :: eine Ebene in genau einem Punkt schneiden
+M Bedingung für S12 :: a_3+\lambda\cdot u_3=0 :: Die dritte Zeile der Geraden wird null gesetzt.
+B Alle Spurpunkte :: Bestimme die Spurpunkte von $\vec x=\begin{pmatrix}1\\2\\4\end{pmatrix}+\lambda\begin{pmatrix}1\\1\\-2\end{pmatrix}$. :: $S_{12}(3 \mid 4 \mid 0)$, $S_{13}(-1 \mid 0 \mid 8)$, $S_{23}(0 \mid 1 \mid 6)$
+B> Dritte Zeile null setzen. :: 4-2\lambda=0\ \Rightarrow\ \lambda=2\ \Rightarrow\ S_{12}(3 \mid 4 \mid 0)
+B> Zweite Zeile null setzen. :: 2+\lambda=0\ \Rightarrow\ \lambda=-2\ \Rightarrow\ S_{13}(-1 \mid 0 \mid 8)
+B> Erste Zeile null setzen. :: 1+\lambda=0\ \Rightarrow\ \lambda=-1\ \Rightarrow\ S_{23}(0 \mid 1 \mid 6)
+S Eine Koordinate wird null
+N $\vec x=\begin{pmatrix}6\\0\\3\end{pmatrix}+\lambda\begin{pmatrix}-2\\1\\-1\end{pmatrix}$: Für $S_{12}$ ist $3-\lambda=0$, also $\lambda=3$ und $S_{12}(0 \mid 3 \mid 0)$.
+N Dieser Punkt hat auch $x_1=0$. Er ist zugleich $S_{23}$. Die Gerade trifft hier die **$x_2$-Achse**.
+Q Welche Bedingung gilt für den Spurpunkt $S_{13}$?
++ $x_2=0$
+- $x_1=0$ und $x_3=0$
+- $x_1=x_3$
+! Die Ziffer, die fehlt, zeigt die Koordinate, die null ist.
+P# $\vec x=\begin{pmatrix}2\\5\\6\end{pmatrix}+\lambda\begin{pmatrix}1\\-1\\-3\end{pmatrix}$: Für welches $\lambda$ erreichst du $S_{12}$? :: 2 ! $6-3\lambda=0$.
+P# Welche zweite Koordinate hat der Spurpunkt $S_{12}$ von $\vec x=\begin{pmatrix}2\\5\\6\end{pmatrix}+\lambda\begin{pmatrix}1\\-1\\-3\end{pmatrix}$? :: 3 ! $6-3\lambda=0$ gibt $\lambda=2$, dann $5-2=3$. Der Punkt ist $(4 \mid 3 \mid 0)$.
+S Besondere Lagen
+N $\vec x=\begin{pmatrix}1\\2\\5\end{pmatrix}+\lambda\begin{pmatrix}1\\3\\0\end{pmatrix}$: Die Höhe ist immer $5$. Die Gerade ist **parallel** zur $x_1x_2$-Ebene und hat keinen Punkt $S_{12}$.
+N Zum Zeichnen trägst du zwei Spurpunkte mit ihren Wegen ein und verbindest sie mit dem Lineal über beide Punkte hinaus.
+Q Welche Gerade hat keinen Spurpunkt $S_{23}$?
++ $\vec x=\begin{pmatrix}4\\1\\1\end{pmatrix}+\lambda\begin{pmatrix}0\\2\\1\end{pmatrix}$
+- $\vec x=\begin{pmatrix}4\\1\\1\end{pmatrix}+\lambda\begin{pmatrix}2\\0\\1\end{pmatrix}$
+- $\vec x=\begin{pmatrix}4\\1\\1\end{pmatrix}+\lambda\begin{pmatrix}2\\1\\0\end{pmatrix}$
+! $x_1$ bleibt immer $4$ und wird nie null.
+P Eine Gerade hat die Richtung $\begin{pmatrix}0\\0\\1\end{pmatrix}$ und geht durch $(2 \mid 3 \mid 1)$. Wie viele Spurpunkte hat sie?
++ einen
+- zwei
+- drei
+! Nur $S_{12}(2 \mid 3 \mid 0)$. Die ersten beiden Koordinaten werden nie null.
+P Eine Gerade geht durch den Ursprung und liegt in keiner Koordinatenebene. Was gilt für ihre Spurpunkte?
++ Alle fallen im Ursprung zusammen
+- Sie hat gar keine Spurpunkte
+- Sie hat drei verschiedene Spurpunkte
+! Im Ursprung sind alle drei Koordinaten null.
+W Zwei verschiedene Punkte genügen, um eine Gerade zu zeichnen. :: Durch sie geht genau eine Gerade.
+W Eine Gerade kann höchstens drei Spurpunkte haben, wenn sie in keiner Koordinatenebene liegt. :: Es gibt drei Koordinatenebenen, jede wird höchstens einmal durchstossen.
+F Beim Spurpunkt $S_{12}$ einer Geraden ist immer $x_1=0$ und $x_2=0$. :: In der $x_1x_2$-Ebene ist $x_3=0$.
+F Jede Gerade im Raum hat genau drei Spurpunkte. :: Parallele Lagen haben weniger, und Spurpunkte können zusammenfallen.
+C Der Punkt, in dem eine Gerade eine Koordinatenebene trifft, heisst ___. :: Spurpunkt :: Mit zwei solchen Punkten kannst du die Gerade zeichnen.
+O Bringe die Schritte zum Spurpunkt $S_{12}$ in Ordnung :: die dritte Zeile der Geraden gleich null setzen :: nach $\lambda$ auflösen :: $\lambda$ in die Gerade einsetzen :: den Punkt mit $x_3=0$ notieren
+Z Ein Spurpunkt ist $(0 \mid 4 \mid 2)$. Welcher ist es?
++ $S_{23}$
+- $S_{12}$
+- $S_{13}$
+! $x_1=0$, also liegt er in der $x_2x_3$-Ebene.
+X Wo liegt $S_{12}$ von $\vec x=\begin{pmatrix}0\\1\\3\end{pmatrix}+\lambda\begin{pmatrix}2\\1\\-1\end{pmatrix}$?
++ $(6 \mid 4 \mid 0)$
+- $(0 \mid 1 \mid 0)$
+- $(-6 \mid -2 \mid 0)$
+! $3-\lambda=0$, also $\lambda=3$.
+X Wo liegt $S_{23}$ von $\vec x=\begin{pmatrix}4\\0\\1\end{pmatrix}+\lambda\begin{pmatrix}-2\\3\\1\end{pmatrix}$?
++ $(0 \mid 6 \mid 3)$
+- $(0 \mid 0 \mid 1)$
+- $(0 \mid -6 \mid -1)$
+! $4-2\lambda=0$, also $\lambda=2$.
+X Welche Gerade ist parallel zur $x_1x_3$-Ebene?
++ $\vec x=\begin{pmatrix}1\\5\\1\end{pmatrix}+\lambda\begin{pmatrix}2\\0\\3\end{pmatrix}$
+- $\vec x=\begin{pmatrix}1\\0\\1\end{pmatrix}+\lambda\begin{pmatrix}2\\5\\3\end{pmatrix}$
+- $\vec x=\begin{pmatrix}1\\5\\1\end{pmatrix}+\lambda\begin{pmatrix}0\\2\\0\end{pmatrix}$
+! $x_2$ bleibt immer $5$.
+X Eine Gerade hat $S_{12}(3 \mid 0 \mid 0)$ und $S_{23}(0 \mid 0 \mid 6)$. Wo verläuft sie?
++ in der $x_1x_3$-Ebene
+- in der $x_1x_2$-Ebene
+- durch den Ursprung
+! Beide Punkte haben $x_2=0$, also hat es jeder Punkt der Geraden.
+FIG 2.1 0 :: Die Gerade beginnt in $(1 \mid 2 \mid 4)$ und sinkt pro Schritt um $2$. Nach zwei Schritten durchstösst sie den Boden in $S_{12}(3 \mid 4 \mid 0)$. :: Laserstrahl => Gerade
+TPL 2:t1 2:t2 2:t3 2:h3
+
+== Ebenen zeichnen
+FROM 3 4
+HOOK Eine Ebene hört nirgends auf. Gezeichnet wird das Stück zwischen den Achsen.
+GOAL Du berechnest die Achsenschnittpunkte und Spurgeraden einer Ebene und zeichnest sie.
+T Eine Ebene kannst du auch ohne Parameter schreiben: $ax_1+bx_2+cx_3=d$. Das ist die **Koordinatenform**. Ein Punkt liegt in der Ebene, wenn seine Koordinaten die Gleichung erfüllen.
+T Die Schnittpunkte mit den Achsen heissen **Spurpunkte der Ebene**: $S_1$, $S_2$, $S_3$. Auf der $x_1$-Achse sind $x_2$ und $x_3$ null. Also setzt du beide null und löst nach $x_1$ auf.
+T Verbindest du die Spurpunkte, erhältst du die **Spurgeraden**. Darin schneidet die Ebene die Koordinatenebenen. Das entstehende Dreieck zeigt die Lage der Ebene.
+T Ist die Ebene in Parameterform gegeben, setzt du zwei Zeilen null, löst nach $\lambda$ und $\mu$ (oder $t$ und $s$) auf und setzt ein.
+K Zwei Koordinaten null setzen ergibt einen Spurpunkt.
+K Spurgeraden verbinden die Spurpunkte.
+K Fehlt eine Variable in der Gleichung, ist die Ebene parallel zu dieser Achse.
+E Spurpunkte :: $2x_1+3x_2+x_3=6$: $S_1(3 \mid 0 \mid 0)$, $S_2(0 \mid 2 \mid 0)$, $S_3(0 \mid 0 \mid 6)$
+D Koordinatenform der Ebene :: Ebenengleichung $ax_1+bx_2+cx_3=d$ ohne Parameter
+D Spurpunkt einer Ebene :: Schnittpunkt der Ebene mit einer Koordinatenachse
+D Spurgerade :: Schnittgerade der Ebene mit einer Koordinatenebene
+M Koordinatenform :: ax_1+bx_2+cx_3=d :: Nicht alle drei Zahlen $a$, $b$, $c$ sind null.
+M Spurpunkt auf der x1-Achse :: x_2=x_3=0\ \Rightarrow\ x_1=\frac da :: Gilt für $a\neq 0$.
+B Ebene in Parameterform zeichnen :: Bestimme $S_3$ von $\vec x=\begin{pmatrix}1\\0\\2\end{pmatrix}+\lambda\begin{pmatrix}1\\1\\0\end{pmatrix}+\mu\begin{pmatrix}0\\1\\-1\end{pmatrix}$. :: $S_3(0 \mid 0 \mid 1)$
+B> Erste Zeile null setzen. :: 1+\lambda=0\ \Rightarrow\ \lambda=-1
+B> Zweite Zeile null setzen. :: \lambda+\mu=0\ \Rightarrow\ \mu=1
+B> In die dritte Zeile einsetzen. :: x_3=2-1=1
+B> Spurpunkt notieren. :: S_3(0 \mid 0 \mid 1)
+S Drei Punkte, ein Dreieck
+N $x_1+2x_2+2x_3=8$: $S_1(8 \mid 0 \mid 0)$, $S_2(0 \mid 4 \mid 0)$, $S_3(0 \mid 0 \mid 4)$. Zeichne die drei Punkte auf den Achsen ein und verbinde sie.
+N Die **Spurgerade** in der $x_1x_2$-Ebene geht durch $S_1$ und $S_2$. Ihre Gleichung findest du mit $x_3=0$: $x_1+2x_2=8$.
+Q Wo schneidet $3x_1-x_2+2x_3=12$ die $x_2$-Achse?
++ in $(0 \mid -12 \mid 0)$
+- in $(0 \mid 12 \mid 0)$
+- in $(4 \mid 0 \mid 6)$
+! $x_1=x_3=0$: $-x_2=12$.
+P# Welche dritte Koordinate hat $S_3$ bei $5x_1+2x_2+4x_3=20$? :: 5 ! $4x_3=20$.
+P Eine Ebene hat die Spurpunkte $S_1$, $S_2$, $S_3$ auf den Achsen. Welche davon verbindet die Spurgerade in der $x_2x_3$-Ebene?
++ $S_2$ und $S_3$
+- $S_1$ und $S_2$
+- $S_1$ und $S_3$
+! Beide Punkte haben $x_1=0$.
+S Besondere Ebenen
+N $2x_1+x_2=4$ enthält kein $x_3$. Die Ebene hat keinen Punkt auf der $x_3$-Achse und ist **parallel zur $x_3$-Achse**. Sie steht wie eine Wand.
+N $x_3=3$ enthält weder $x_1$ noch $x_2$. Das ist eine waagrechte Ebene auf der Höhe $3$, parallel zum Boden.
+N Ist $d=0$, geht die Ebene durch den Ursprung. Alle Spurpunkte fallen dort zusammen. Zum Zeichnen nimmst du dann zwei Spurgeraden.
+Q Wie liegt die Ebene $x_2+3x_3=6$?
++ parallel zur $x_1$-Achse
+- parallel zur $x_2x_3$-Ebene
+- durch den Ursprung
+! $x_1$ fehlt in der Gleichung.
+P Was beschreibt $x_1=0$ im Raum?
++ die $x_2x_3$-Ebene
+- die $x_1$-Achse
+- nur den Ursprung
+! Alle Punkte mit erster Koordinate null, die anderen sind frei.
+P# Die Ebene mit $S_1(3 \mid 0 \mid 0)$, $S_2(0 \mid 6 \mid 0)$, $S_3(0 \mid 0 \mid 2)$ hat die Gleichung $2x_1+x_2+kx_3=6$. Wie gross ist $k$? :: 3 ! $S_3$ einsetzen: $2k=6$.
+W Eine Ebene mit $d=0$ geht durch den Ursprung. :: $(0 \mid 0 \mid 0)$ erfüllt die Gleichung.
+W Zwei Spurgeraden treffen sich auf einer Koordinatenachse, wenn es dort einen Spurpunkt gibt. :: Zum Beispiel gehören zu $S_1$ zwei Spurgeraden.
+F Jede Ebene hat drei verschiedene Spurpunkte. :: Parallele Ebenen zu einer Achse haben weniger.
+F $x_1+x_2=5$ beschreibt im Raum eine Gerade. :: Es ist eine Ebene, denn $x_3$ ist frei wählbar.
+C Die Schnittgerade einer Ebene mit einer Koordinatenebene heisst ___. :: Spurgerade :: Wie beim Spurpunkt, aber als Linie.
+O Bringe die Schritte zum Zeichnen einer Ebene in Ordnung :: für jede Achse die anderen zwei Koordinaten null setzen :: die Spurpunkte berechnen :: die Punkte auf den Achsen eintragen :: sie zu einem Dreieck verbinden
+Z Welchen Spurpunkt hat $4x_1+x_2+2x_3=8$ auf der $x_1$-Achse?
++ $(2 \mid 0 \mid 0)$
+- $(8 \mid 0 \mid 0)$
+- $(4 \mid 0 \mid 0)$
+! $4x_1=8$.
+X Welche Ebene hat die Spurpunkte $(2 \mid 0 \mid 0)$, $(0 \mid 5 \mid 0)$, $(0 \mid 0 \mid 10)$?
++ $5x_1+2x_2+x_3=10$
+- $2x_1+5x_2+10x_3=10$
+- $x_1+x_2+x_3=17$
+! Einsetzen: $5\cdot 2=10$, $2\cdot 5=10$, $10=10$.
+X Welche Ebene ist parallel zur $x_1x_2$-Ebene?
++ $x_3=-2$
+- $x_1+x_2=3$
+- $x_1=4$
+! Nur die Höhe ist festgelegt.
+X Welche Gleichung hat die Spurgerade von $3x_1+2x_2-x_3=6$ in der $x_1x_2$-Ebene?
++ $3x_1+2x_2=6$
+- $3x_1-x_3=6$
+- $2x_2-x_3=6$
+! Dort ist $x_3=0$.
+X Wie viele Spurpunkte hat die Ebene $x_1+2x_3=4$?
++ zwei
+- einen
+- drei
+! $S_1(4 \mid 0 \mid 0)$ und $S_3(0 \mid 0 \mid 2)$. $x_2$ fehlt, sie ist parallel zur $x_2$-Achse.
+FIG 2.2 0 :: Die Ebene mit den Spurpunkten $S_1(7 \mid 0 \mid 0)$, $S_2(0 \mid 6 \mid 0)$ und $S_3(0 \mid 0 \mid 8)$. Die Seiten des Dreiecks liegen auf den Spurgeraden.
+TPL 2:t4 2:t5 2:h2
