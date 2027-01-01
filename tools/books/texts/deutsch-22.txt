@@ -1,0 +1,79 @@
+# Ein Werk im Gesamtwerk einordnen | 📚
+SUM Schaffensphasen erkennen und ein Werk am Beispiel von Goethe, Schiller und Keller mit den anderen Werken vergleichen.
+SRC Wikipedia – Sturm und Drang | https://de.wikipedia.org/wiki/Sturm_und_Drang
+SRC Wikipedia – Weimarer Klassik | https://de.wikipedia.org/wiki/Weimarer_Klassik
+SRC Wikipedia – Deutschsprachige Literatur | https://de.wikipedia.org/wiki/Deutschsprachige_Literatur
+SRC Wikipedia – Schweizer Literatur | https://de.wikipedia.org/wiki/Schweizer_Literatur
+LIC CC BY-SA 4.0
+
+== Das einzelne Werk und das Gesamtwerk
+FROM 1 2 3 4
+HOOK Der gleiche Goethe schrieb einen wilden Ritter und eine beherrschte Priesterin. Dazwischen liegen Jahre.
+GOAL Du kannst ein Werk in die Schaffensphasen seines Autors einordnen und mit anderen Werken vergleichen.
+T **Gesamtwerk.** Alles, was ein Autor oder eine Autorin geschrieben hat, heisst Gesamtwerk oder **Œuvre**. Viele Gesamtwerke teilt man in **Phasen**: Frühwerk, mittlere Zeit, Spätwerk. Die Grenzen sind Hilfslinien, keine Mauern.
+T **Beispiel Goethe und Schiller.** In ihrer Jugend schrieben beide leidenschaftlich und gegen Regeln: Goethe den «Götz» (1773) und den «Werther» (1774), Schiller «Die Räuber» (1781). Später suchten beide Mass, Harmonie und strenge Form: Goethe in «Iphigenie auf Tauris», Schiller in «Wallenstein» und «Wilhelm Tell».
+T **Vergleichen.** Frage: Welche Themen kehren wieder? Was ist neu? Ist das Werk typisch oder eine Ausnahme? So schrieb Gottfried Keller den Roman «Der grüne Heinrich» und die Novellensammlung «Die Leute von Seldwyla»: verschiedene Formen vom gleichen Autor.
+K Ordne ein mit drei Fragen: Wann im Leben? Was kehrt wieder? Was ist anders?
+E Frühwerk :: Schillers «Die Räuber» (1781), voll Auflehnung
+E Spätere Phase :: Schillers «Wilhelm Tell», klar gebaut und in gleichmässigen Versen
+E Wiederkehrendes Thema :: Freiheit beschäftigt Schiller im frühen und im späten Drama.
+D Gesamtwerk :: alle Werke eines Autors oder einer Autorin zusammen, auch Œuvre
+D Frühwerk :: Werke aus der ersten Schaffenszeit
+D Spätwerk :: Werke aus der letzten Schaffenszeit
+D Schaffensphase :: Zeitabschnitt, in dem die Werke gemeinsame Merkmale haben
+W Der junge Goethe gehört zum Sturm und Drang, der spätere zur Klassik. :: «Götz» und «Werther» stehen am Anfang, «Iphigenie» in der klassischen Zeit.
+W Ein Werk kann im Gesamtwerk eine Ausnahme sein. :: Auch das ist eine gute Einordnung, wenn du es begründest.
+F Ein Autor gehört sein Leben lang zu genau einer Epoche. :: Goethe und Schiller zeigen, dass sich das Schreiben stark verändern kann.
+F Das Gesamtwerk umfasst nur die berühmten Bücher. :: Es umfasst alle Werke, auch unbekannte.
+C Die Werke aus der ersten Schaffenszeit nennt man ___. :: Frühwerk :: Das Gegenteil heisst Spätwerk.
+O Ein Werk im Gesamtwerk einordnen :: Entstehungszeit und Phase nennen :: Ein Thema nennen, das in anderen Werken wiederkehrt :: Sagen, was hier anders ist :: Das Werk als typisch oder als Ausnahme einschätzen
+S Zwei Phasen, ein Autor
+N Goethes «Götz» hält sich nicht an strenge Regeln: viele Orte, derbe Sprache, ein Held gegen die Ordnung. Das ist die Phase der **Auflehnung**. In «Iphigenie auf Tauris» löst die Heldin den Konflikt mit Menschlichkeit, in gleichmässigen Versen. Das ist die Phase der **Harmonie**.
+Q Ein Stück von Goethe hat viele Schauplätze und derbe Sprache. Zu welcher Phase passt das?
++ Zu seiner frühen Zeit
+- Zu seiner klassischen Zeit
+- Zu keiner seiner Phasen
+! Regelbruch und Kraftsprache sind Merkmale des Sturm und Drang, also der Jugend.
+P Was unterscheidet «Iphigenie auf Tauris» von «Götz»?
++ Sie hat eine strenge, ausgeglichene Form.
+- Sie stammt nicht von Goethe.
+- Sie ist ein Roman, kein Drama.
+! Beide sind Dramen von Goethe. Die Form und die Haltung haben sich verändert.
+P Welches Werk gehört zu Schillers Frühwerk?
+- Wilhelm Tell
++ Die Räuber
+- Wallenstein
+! «Die Räuber» erschienen 1781. Die anderen zwei sind aus der klassischen Zeit.
+S Was bleibt, was ändert sich?
+N In «Die Räuber» kämpft ein Einzelner wütend gegen die Gesellschaft. In «Wilhelm Tell» befreien sich Menschen von einem Gewaltherrscher. Das Thema **Freiheit** kehrt wieder. Der **Ton** ist anders. Genau diese Mischung aus Gleichem und Neuem sollst du nennen.
+Q Welches Thema verbindet «Die Räuber» und «Wilhelm Tell»?
++ Freiheit
+- Seefahrt
+- Kindheit
+! In beiden Dramen wehren sich Menschen gegen Zwang, auf verschiedene Weise.
+G Ein Abschnitt im Schreiben, in dem Werke gemeinsame Merkmale haben, heisst Schaffens___. :: phase | phasen :: Auch der Mond hat vier davon. ! Zum Beispiel die Sturm-und-Drang-Phase bei Goethe.
+Z Welche Aussage ordnet ein Werk ins Gesamtwerk ein?
++ «Wie in ihren anderen Romanen steht eine Aussenseiterin im Zentrum.»
+- «Der Roman hat dreihundert Seiten und ist in Kapitel geteilt.»
+- «Die Hauptfigur trägt im zweiten Kapitel einen roten Mantel.»
+! Nur hier wird mit anderen Werken verglichen.
+X Was bedeutet «Œuvre»?
++ Gesamtwerk
+- Erstausgabe
+- Lebenslauf
+! Das französische Wort heisst «Werk» und meint hier alle Werke zusammen.
+X Warum passen Goethe und Schiller nicht nur zu einer einzigen Epoche?
++ Ihr Schreiben hat sich stark verändert.
+- Ihre Werke sind alle verloren gegangen.
+- Sie schrieben nur ein Werk pro Person.
+! Vom Sturm und Drang der Jugend führte der Weg zur Klassik.
+X Welche Frage hilft beim Einordnen ins Gesamtwerk?
+- Wer hat das Titelbild gemalt?
++ Welche Themen kehren wieder?
+- Wie viele Kommas hat der Text?
+! Wiederkehrende Themen zeigen die Verbindung zwischen den Werken.
+X Gottfried Keller schrieb «Der grüne Heinrich» und «Die Leute von Seldwyla». Was zeigt das?
++ Ein Autor kann mehrere Formen nutzen.
+- Ein Autor bleibt immer bei einer Form.
+- Novellen und Romane sind das Gleiche.
+! Das eine ist ein Roman, das andere eine Sammlung von Novellen.

@@ -1,1 +1,3166 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Werke in Epochen einordnen","emoji":"📚","summary":"Wie du ein literarisches Werk mit seiner Zeit, ihrem Denken und den literarischen Epochen verbindest.","sources":[{"kind":"url","name":"Epoche (Literatur) – Wikipedia","url":"https://de.wikipedia.org/wiki/Literaturepoche"},{"kind":"url","name":"Karlsbader Beschlüsse – Wikipedia","url":"https://de.wikipedia.org/wiki/Karlsbader_Beschl%C3%BCsse"},{"kind":"url","name":"Märzrevolution – Wikipedia","url":"https://de.wikipedia.org/wiki/M%C3%A4rzrevolution"},{"kind":"url","name":"Naturalismus (Literatur) – Wikipedia","url":"https://de.wikipedia.org/wiki/Naturalismus_(Literatur)"},{"kind":"url","name":"Weimarer Klassik – Wikipedia","url":"https://de.wikipedia.org/wiki/Weimarer_Klassik"},{"kind":"url","name":"Historismus – Historisches Lexikon der Schweiz","url":"https://hls-dhs-dss.ch/de/articles/011185/"},{"kind":"url","name":"Aufklärung Epoche – Studyflix","url":"https://studyflix.de/deutsch/aufklarung-epoche-3524"}]},"groups":[{"title":"Literatur und ihre Zeit","blocks":[{"title":"Ein Werk in seine Epoche einordnen","emoji":"🕰️","lernziele":["deutsch-23"],"sources":[{"source":1,"location":"Begriff; Probleme der Periodisierung; Epochen der deutschen Literatur"}],"overview":["Eine **literarische Epoche** ist ein Abschnitt der Literaturgeschichte. Das Wort kommt vom griechischen «epoché», also «Einschnitt». Werke aus derselben Zeit teilen oft Stil, Form und Themen.","Epochen sind ein **Hilfsmittel** zum Ordnen. Sie sind keine Naturgesetze. Oft wurden sie erst später benannt, etwa der Barock. Andere gaben sich selbst einen Namen, etwa der Expressionismus.","Epochen hängen am **Zeitgeschehen**. Der Dreissigjährige Krieg prägt den Barock. Die Karlsbader Beschlüsse von 1819 drängen das Biedermeier ins Private. Der Erste Weltkrieg prägt den Expressionismus.","Auch **Denkströmungen** wirken: Vernunftglaube in der Aufklärung, Positivismus und Darwin im Naturalismus, Marxismus in der DDR-Literatur. Wer ein Werk einordnet, verbindet also Text, Zeit und Ideen.","Grenzen sind **unscharf**. Epochen überlappen sich, etwa Biedermeier und Vormärz (beide bis 1848). Ein Autor kann mehreren Epochen angehören: Goethe steht im Sturm und Drang und in der Weimarer Klassik."],"intro":{"hook":"Ein Gedicht über Totenköpfe und Vergänglichkeit, mitten im Krieg geschrieben. Zufall? Nein – das ist Barock.","why":"An der Matura sollst du jedes Werk nicht nur verstehen, sondern auch in seine Zeit stellen. Das zeigt, dass du Literatur als Antwort auf ihre Epoche liest.","goals":["Du kannst erklären, was eine literarische Epoche ist und wo ihre Grenzen liegen.","Du kannst typische Merkmale wichtiger Epochen einem Werk zuordnen.","Du kannst ein Werk mit dem Zeitgeschehen und dem Denken seiner Zeit verbinden."]},"keyPoints":["Epoche = Abschnitt der Literaturgeschichte mit gemeinsamen Merkmalen in Stil, Form und Thema.","Epochenbegriffe sind Ordnungshilfen, keine festen Gesetze; die Grenzen sind fliessend.","Historische Ereignisse markieren oft Epochengrenzen: Dreissigjähriger Krieg, 1819, 1848, Erster Weltkrieg, 1933, 1945.","Denkströmungen prägen Epochen: Vernunft (Aufklärung), Positivismus und Milieutheorie (Naturalismus), Idealismus (Klassik).","Einordnen heisst: Merkmale im Text finden und sie mit Zeit und Ideen begründen.","Epochen überlappen sich, und ein Autor kann mehreren Epochen angehören (z. B. Goethe, Schiller)."],"examples":[{"concept":"Barock (1600–1720)","example":"Andreas Gryphius schreibt Sonette über Vergänglichkeit. Hintergrund: Dreissigjähriger Krieg. Motive: Vanitas und Memento mori."},{"concept":"Sturm und Drang (1765–1785)","example":"Junge Autoren wie Goethe und Schiller stellen das Gefühl über die Vernunft. Sie feiern das Genie und brechen Regeln – ein Jugendprotest."},{"concept":"Naturalismus (1880–1900)","example":"Gerhart Hauptmann zeigt Armut in der Grossstadt, oft im Dialekt. Dahinter stehen Positivismus, Evolutionstheorie und Milieutheorie."},{"concept":"Trümmerliteratur (1945–ca. 1960)","example":"Wolfgang Borchert schreibt nach dem Krieg knappe Kurzgeschichten. Thema ist die Erfahrung der Katastrophe."}],"story":{"title":"Das Archiv der durcheinandergeratenen Bücher","setting":"Du hilfst in einer Bibliothek. Ein Regal ist umgefallen. Nun musst du jedes Werk der richtigen Epoche zuordnen.","ending":"Das Regal steht wieder. Du hast nicht geraten, sondern jedes Werk mit Merkmalen und Zeit begründet. Genau das will die Matura sehen.","scenes":[{"heading":"Was ist eine Epoche?","narration":["Bevor du aufräumst, erklärt die Bibliothekarin das System. Eine **literarische Epoche** ist ein Abschnitt der Literaturgeschichte mit ähnlichen Themen und Formen. Das Wort kommt vom griechischen «epoché» und heisst «Einschnitt».","Epochen sind ein **heuristisches Hilfsmittel**: Sie geben Orientierung, haben aber keine festen Grenzen. Sie folgen nicht wie Naturgesetze zwangsläufig aufeinander und überlappen sich oft."],"challenge":{"prompt":"Ein Buch von 1796 zeigt Merkmale von zwei Epochen. Was sagst du dazu?","options":["Das ist möglich, denn Epochen überlappen sich.","Das ist ein Fehler, denn jedes Jahr hat eine Epoche.","Das ist unwichtig, denn Epochen sind reine Erfindung."],"answer":0,"explain":"Epochen sind Ordnungshilfen mit unscharfen Grenzen. Ein Werk kann auf der Schwelle stehen.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Epochen haben keine festen Grenzen, geben aber Orientierung. Man nennt sie darum ein ___ Hilfsmittel.","answers":["heuristisches","heuristisch"],"hint":"Fremdwort mit h, verwandt mit «Heureka» (ich habe es gefunden).","explain":"Heuristisch heisst: nützlich zum Finden und Ordnen, aber kein Naturgesetz."}]},{"heading":"Namen und Schwellen","narration":["Der Name «Barock» kam erst später auf. «Expressionismus» sagten dagegen schon die Zeitgenossen.","Grosse Ereignisse dienen oft als Grenze. Ein neuer Stil beginnt aber nicht immer genau dann, wenn sich die Politik ändert. Den Übergang zwischen zwei Epochen kann man sich als Schwelle denken: Der Philosoph Hans Blumenberg prägte dafür das Wort **Epochenschwelle**."],"challenge":{"prompt":"Warum passt das Bild der Schwelle zum Übergang zwischen zwei Epochen?","options":["Hinter der Schwelle ist das Alte sofort verschwunden.","Jede Schwelle steht für einen Krieg oder eine Revolution.","Auf der Schwelle berühren sich Altes und Neues."],"answer":2,"explain":"Ein Übergang ist kein Schnitt an einem Tag. Eine Zeit lang gibt es alte und neue Merkmale nebeneinander."},"practice":[{"type":"choice","prompt":"«1848 war Revolution, also schrieben ab 1849 alle Autoren realistisch.» Was ist daran falsch?","options":["1848 gab es im deutschen Raum keine Revolution.","Ein neuer Stil beginnt nicht genau mit einem politischen Ereignis.","Der Realismus gehört in die Zeit um 1800.","Politische Ereignisse haben mit Literatur nie etwas zu tun."],"answer":1,"explain":"Ereignisse dienen als grobe Grenze. Der Übergang ist eine Schwelle, kein Schalter."}]},{"heading":"Der Totenkopf auf dem Umschlag","narration":["Du hältst Sonette von Andreas Gryphius in der Hand.","Sie handeln von **Vergänglichkeit**. Alles Irdische sei eitel und vergehe.","Im Vorwort steht: geschrieben in Kriegszeiten, im 17. Jahrhundert.","Gryphius lebte von 1616 bis 1664. Der Krieg begann 1618, als er ein Kleinkind war, und endete 1648 mit dem Westfälischen Frieden. Seine Verse lieben **scharfe Gegensätze**: heute und morgen, Pracht und Asche, Leben und Tod."],"challenge":{"prompt":"In welche Epoche gehört das Werk?","options":["Romantik","Barock","Realismus"],"answer":1,"explain":"Sonett, Vanitas-Motiv und der Dreissigjährige Krieg weisen klar auf den Barock (1600–1720)."},"practice":[{"type":"gap","prompt":"Der Dichter Andreas ___ schrieb im 17. Jahrhundert Sonette über Krieg und Vergänglichkeit.","answers":["Gryphius"],"hint":"Sein Name beginnt mit G und klingt lateinisch.","explain":"Gryphius (1616–1664) erlebte den Dreissigjährigen Krieg. Er ist ein typischer Dichter des Barock."},{"type":"number","prompt":"Gryphius wurde 1616 geboren. Der Dreissigjährige Krieg endete 1648 mit dem Westfälischen Frieden. Wie alt war Gryphius in diesem Jahr (ganze Zahl, 1648 minus Geburtsjahr)?","kind":"number","exprs":["1648-1616"],"vars":[],"explain":"1648 − 1616 = 32. Fast seine ganze Jugend war Kriegszeit, das prägt seine Gedichte."}]},{"heading":"Der Ruf nach Vernunft","narration":["Das nächste Buch stammt von Gotthold Ephraim Lessing.","Es wirbt für Toleranz und kritisiert Vorurteile.","Die Figuren sollen mit Verstand handeln, nicht aus Aberglauben.","Daneben steht ein Briefroman voller Tränen und Freundschaft. Er gehört zur **Empfindsamkeit**. Sie betont im selben Jahrhundert das Gefühl. Sie ergänzt die Aufklärung und bekämpft sie nicht."],"challenge":{"prompt":"Welche Denkströmung prägt dieses Werk vor allem?","options":["Vernunft und Toleranz der Aufklärung","Sehnsucht und Traum der Romantik","Ich-Zerfall des Expressionismus"],"answer":0,"explain":"Lessing gehört zur Aufklärung (1720–1800). Vernunft, Toleranz und Kritik an Vorurteilen sind ihre Kernideen."},"practice":[{"type":"gap","prompt":"Ein Briefroman voller Tränen und Freundschaft aus dem 18. Jahrhundert ergänzt die Aufklärung um das Gefühl. Diese Strömung heisst ___.","answers":["Empfindsamkeit","die Empfindsamkeit"],"hint":"Das Wort «empfinden» steckt darin.","explain":"Die Empfindsamkeit bekämpft die Vernunft nicht, sie ergänzt sie um das Gefühl."},{"type":"choice","prompt":"Eine Fabel von 1760 zeigt einen Esel, der alles glaubt, was der Fuchs sagt, und darum verliert. Welche Lehre passt zur Aufklärung?","options":["Folge deinem Gefühl, dann gehst du nie fehl.","Alles ist eitel, auch der Esel wird sterben.","Prüfe selbst, was man dir sagt.","Die Herkunft bestimmt, was aus einem wird."],"answer":2,"explain":"Selbst denken statt blind glauben ist Aufklärung. Die anderen Lehren passen zu Sturm und Drang, Barock und Naturalismus."}]},{"heading":"Nacht, Sehnsucht, Fragment","narration":["Ein Band von Novalis liegt am Boden.","Es geht um **Sehnsucht**, Nacht und Traum.","Manche Texte brechen mitten im Gedanken ab – bewusst als **Fragment**.","Auf dem Rücken klebt ein Hinweis: Diese Strömung begann kurz vor 1800. Sie blickt lieber auf **Mittelalter**, Märchen und Traum als auf die Antike.","Ein Roman von Hermann Hesse steckt dazwischen. Man nennt Hesse oft «romantisch». Das beschreibt aber nur seine Art zu schreiben. Er lebte im 20. Jahrhundert und gehört nicht zur Epoche um 1800."],"challenge":{"prompt":"Wohin stellst du den Band?","options":["Weimarer Klassik","Naturalismus","Romantik"],"answer":2,"explain":"Sehnsucht, Nacht, Traum und das Fragment sind typisch für die Romantik (ca. 1795–1835), eine Gegenbewegung zu Aufklärung und Klassik."},"practice":[{"type":"gap","prompt":"Der Dichter der Romantik, der über Nacht und Sehnsucht schrieb und Fragmente liebte, nannte sich ___.","answers":["Novalis"],"hint":"Ein Künstlername mit N.","explain":"Novalis schrieb um 1800. Das Fragment ist eine typische Form der Romantik."},{"type":"choice","prompt":"Ein Lied von 2015 erzählt von Sehnsucht und Mondnacht. Darf man es zur Epoche der Romantik zählen?","options":["Ja, denn die Merkmale stimmen genau überein.","Ja, denn die Romantik dauert bis heute an.","Nein, denn Sehnsucht ist ein Merkmal der Klassik.","Nein, es wirkt romantisch, gehört aber nicht in die Zeit um 1800."],"answer":3,"explain":"«Romantisch» kann eine Art zu schreiben beschreiben. Die Epoche dauerte etwa von 1795 bis 1835."}]},{"heading":"Rückzug ins Private","narration":["Zwei Bücher aus den 1830er Jahren liegen aufeinander. Das eine lobt Haus, Garten und stille Genügsamkeit. Das andere verspottet die Fürsten.","Zwei Daten helfen dir. 1815 endet der **Wiener Kongress**, das Biedermeier beginnt. 1819 verschärften die **Karlsbader Beschlüsse** Zensur und Überwachung. Viele Menschen zogen sich darum ins Private zurück: Das ist das **Biedermeier**, unpolitisch und still."],"challenge":{"prompt":"Ein Gedicht von 1832 beschreibt zufrieden den Sonntag in der Stube. Wohin gehört es am ehesten?","options":["Zum Vormärz","Zum Realismus","Zum Biedermeier"],"answer":2,"explain":"Rückzug ins Private und Genügsamkeit sind Merkmale des Biedermeier. Der Vormärz wäre politisch und kämpferisch.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Die Beschlüsse von 1819, die Zensur und Überwachung verschärften, heissen ___ Beschlüsse.","answers":["Karlsbader"],"hint":"Benannt nach einem Kurort in Böhmen.","explain":"Die einen zogen sich danach ins Private zurück (Biedermeier), die anderen protestierten (Vormärz)."}]},{"heading":"Spott gegen die Zensur","narration":["Andere wehrten sich. Der **Vormärz** und das Junge Deutschland greifen die Zensur offen an. 1827 erscheint Heines «Buch der Lieder».","Beide Strömungen, Biedermeier und Vormärz, enden mit der Revolution von **1848**. Das Jahr allein entscheidet also nichts, erst die Merkmale."],"challenge":{"prompt":"Ein Gedicht stammt von 1840. Warum weisst du damit noch nicht, ob es zum Vormärz gehört?","options":["Zur gleichen Zeit gab es auch das Biedermeier.","Der Vormärz begann erst nach 1848.","Die Zensur verbot damals alle Jahreszahlen."],"answer":0,"explain":"Beide Strömungen laufen nebeneinander bis 1848. Erst die Merkmale zeigen, ob ein Text politisch oder still ist."},"practice":[]},{"heading":"Der Realismus","narration":["Dahinter steht das nächste Fach: Fontane, Keller und Storm gehören zum **Realismus** (1850–1890). Sie zeigen die bürgerliche Welt wirklichkeitsnah, oft mit **Symbolen** aus Dingen."],"challenge":{"prompt":"Welche Szene passt am besten zum Realismus?","options":["Ein Ritter sucht im Traum eine Wunderblume.","Ein Händler zählt am Abend besorgt seine Kasse.","Ein Dichter ruft zum Sturz des Fürsten auf."],"answer":1,"explain":"Der Händler gehört zur bürgerlichen Welt, und die Szene ist wirklichkeitsnah. Der Ritter wäre romantisch, der Aufruf Vormärz."},"practice":[{"type":"choice","prompt":"Ein Text von 1870 zeigt eine Bauernfamilie. Ein morscher Zaun steht dabei für den Zerfall der Ehe. Welche Epoche passt?","options":["Realismus","Biedermeier","Expressionismus","Romantik"],"answer":0,"explain":"Wirklichkeitsnahe Darstellung mit Dingen als Symbolen ist typisch für den Realismus (1850–1890)."}]},{"heading":"Stimmen aus dem Hinterhof","narration":["Jetzt ein Drama von Gerhart Hauptmann.","Die Figuren sprechen Dialekt. Sie leben arm in der Stadt.","Ihr Schicksal scheint von Herkunft und Umfeld bestimmt.","Der Naturalismus denkt wie die Naturwissenschaft: Er stützt sich auf den **Positivismus**, der nur Beobachtbares gelten lässt, und auf Darwins Evolutionstheorie. Der Alltag wird darum fast Sekunde für Sekunde abgebildet.","Die **Milieutheorie** sagt: Herkunft und Umfeld bestimmen den Menschen."],"challenge":{"prompt":"Welche Begründung für die Einordnung ist am stärksten?","options":["Es ist ein Drama in Prosa, also Sturm und Drang.","Dialekt, Armut und Milieu verweisen auf den Naturalismus.","Die Kritik an sozialen Missständen zeigt klar den Vormärz."],"answer":1,"explain":"Der Naturalismus (1880–1900) zeigt soziales Elend realitätsnah und beruht auf Milieutheorie und Positivismus. Die Gattung allein sagt nichts über die Epoche."},"practice":[{"type":"gap","prompt":"Die Naturalisten stützten sich auf die Evolutionstheorie des Naturforschers Charles ___.","answers":["Darwin"],"hint":"Er reiste mit dem Schiff «Beagle».","explain":"Mit Darwin und dem Positivismus dachte der Naturalismus wie eine Naturwissenschaft."},{"type":"choice","prompt":"Welcher Satz drückt die Milieutheorie aus?","options":["«Wer will, kann jederzeit ein neues Leben anfangen.»","«Er säuft, weil er im Elend unter Säufern gross wurde.»","«Das Schicksal liegt allein in Gottes Hand.»","«Der geniale Mensch schafft sich seine Regeln selbst.»"],"answer":1,"explain":"Herkunft und Umfeld bestimmen den Menschen. Freier Wille, Gott oder Genie spielen dabei keine Rolle."}]},{"heading":"Das 20. Jahrhundert","narration":["Das unterste Brett. Ein Gedichtband von 1911: **Expressionismus** (1910–1925). Typisch sind die Grossstadt, der Zerfall des Ichs und die Stimmung vom Ende der Welt. Dazu kommen neue Wörter (**Neologismen**) und «Reihungsstil», das heisst: Kurze Bilder folgen unverbunden aufeinander.","Daneben Brecht, Döblin und Kästner: Literatur der **Weimarer Republik** (1918–1933). Typisch sind nüchterne **Sachlichkeit**, die **Montage** aus Zeitungstexten und Schlagern und Brechts **episches Theater**, das zum Mitdenken zwingt.","Zuletzt dünne Hefte auf schlechtem Papier. Nach 1945 schreiben Heimkehrer über zerbombte Städte, in kahler, karger Sprache. Man nennt das **Trümmer-** oder Nachkriegsliteratur. Oft wählen sie die knappe **Kurzgeschichte**."],"challenge":{"prompt":"Ein Roman von 1929 klebt Reklame, Schlagzeilen und Strassenlärm nüchtern aneinander. Wohin damit?","options":["Zum Expressionismus","Zur Weimarer Republik","Zur Trümmerliteratur"],"answer":1,"explain":"Montage und Sachlichkeit sind typisch für die Weimarer Republik. Der Expressionismus wäre ekstatisch, die Trümmerliteratur beginnt erst 1945.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Brecht wollte, dass das Publikum mitdenkt, statt nur mitzufühlen. Seine Theaterform heisst ___ Theater.","answers":["episches","das epische","epische"],"hint":"Das Adjektiv ist mit «Epik» verwandt.","explain":"Das epische Theater gehört zur Literatur der Weimarer Republik."},{"type":"choice","prompt":"Ein Gedicht enthält das Wort «Weltgrau», das es vorher nicht gab. Wie heisst so eine Wortneubildung?","options":["Alliteration","Montage","Neologismus","Anapher"],"answer":2,"explain":"Neologismen sind neue Wörter. Im Expressionismus sind sie häufig. Eine Montage setzt fertige Textstücke zusammen."}]},{"heading":"Lücken im untersten Brett","narration":["Im untersten Brett klaffen Lücken. Um 1890 beginnt die **Moderne**: Viele Autoren wenden sich vom blossen Abbilden ab. Ab etwa 1915 zertrümmert der **Dadaismus** die Sprache zu Unsinn und Lauten.","Zwischen 1933 und 1945 trennen sich die Wege. Die einen fliehen und schreiben im **Exil**. Andere bleiben im Land und grenzen sich innerlich vom Regime ab: Das nennt man **innere Emigration**.","Nach 1945 misstrauen Wolfgang **Borchert** und Heinrich **Böll** den grossen Worten, denn die Nazis hatten sie missbraucht. Sie schreiben knapp und schlicht. Ihr Vorbild für die Kurzgeschichte ist die amerikanische **Short Story**."],"challenge":{"prompt":"Ein Dichter lebt 1938 weiter in Berlin. Er lehnt das Regime ab, sagt es aber nicht offen. Wozu zählst du ihn?","options":["Zur inneren Emigration","Zum Exil","Zur Trümmerliteratur"],"answer":0,"explain":"Er ist im Land geblieben und hat sich innerlich abgegrenzt. Ins Exil ging, wer floh.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Wer im nationalsozialistischen Deutschland blieb und sich nur innerlich vom Regime abgrenzte, gehört zur inneren ___.","answers":["Emigration"],"hint":"Eigentlich heisst das Wort «Auswanderung».","explain":"Das Gegenstück ist das Exil: Diese Autoren verliessen das Land."},{"type":"choice","prompt":"Warum schrieben Borchert und Böll nach 1945 so knapp und schlicht?","options":["Sie wollten die Sprache zu Unsinn und Lauten zertrümmern.","Sie ahmten den feierlichen Ton der Weimarer Klassik nach.","Sie durften wegen der Zensur keine langen Texte schreiben.","Sie misstrauten grossen Worten, weil die Nazis sie missbraucht hatten."],"answer":3,"explain":"Die karge Sprache ist eine Antwort auf die Propaganda. Unsinn und Laute gehören zum Dadaismus."}]},{"heading":"Ein Autor, zwei Fächer","narration":["Zum Schluss: zwei Werke von Goethe. Das eine feiert das **Genie** und bricht Regeln. Das andere orientiert sich an der Antike und am Ideal der **Humanität**.","Die Bibliothekarin mahnt: Jahr, berühmter Name oder ein feierlicher Ton genügen nicht als Begründung. Am besten verbindest du Motive, Form und Zeitbezug."],"challenge":{"prompt":"Was machst du mit den beiden Werken?","options":["Beide zur Weimarer Klassik, weil Goethe dazugehört.","Das erste zum Sturm und Drang, das zweite zur Weimarer Klassik.","Beide zur Aufklärung, weil sie im 18. Jahrhundert entstanden."],"answer":1,"explain":"Ein Autor kann mehreren Epochen angehören. Massgebend sind die Merkmale des einzelnen Werks."},"practice":[{"type":"choice","prompt":"Welche Begründung für «Goethes ‹Werther› gehört zum Sturm und Drang» ist am stärksten?","options":["Das Gefühl steht über der Vernunft, die Form ist der Briefroman, und er erschien 1774.","Er ist von Goethe, und Goethe war Stürmer und Dränger.","Er erschien 1774, und alles aus diesem Jahr ist Sturm und Drang.","Er klingt feierlich und ist sehr berühmt."],"answer":0,"explain":"Motiv, Form und Zeitbezug zusammen überzeugen. Name, Jahr oder Ton allein genügen nicht."}]},{"heading":"Goethes Leben als Streifen","narration":["Sie legt dir Goethes Leben als Streifen hin. Geboren 1749. «Götz» 1773 und «Werther» 1774: Sturm und Drang.","1786 reist er nach **Italien**, die Klassik beginnt. Mit Schillers Tod **1805** endet sie. «Faust I» erscheint 1808, 1832 stirbt Goethe."],"challenge":{"prompt":"Goethes «Iphigenie» erschien 1787. Warum rechnest du mit einem klassischen Werk?","options":["Schiller war kurz zuvor gestorben.","«Faust I» lag schon gedruckt vor.","Goethe war kurz zuvor nach Italien gereist."],"answer":2,"explain":"Mit der Italienreise 1786 beginnt die Klassik. Schiller starb erst 1805, «Faust I» erschien 1808."},"practice":[{"type":"number","prompt":"Goethes Italienreise gilt als Beginn der Weimarer Klassik. In welchem Jahr brach er auf?","kind":"number","exprs":["1786"],"vars":[],"explain":"1786 beginnt die Klassik, 1805 endet sie mit Schillers Tod."}]},{"heading":"Zwei Generationen","narration":["Lessing, geboren 1729, war also **zwanzig Jahre älter** als Goethe.","Der Sturm und Drang dauerte nur etwa zwanzig Jahre, von **1765 bis 1785**. Auch Schillers «Die Räuber» gehören dazu."],"challenge":{"prompt":"Der Sturm und Drang war eine Bewegung der Jungen. Wie alt war Lessing, als sie begann?","options":["etwa 16 Jahre","etwa 36 Jahre","etwa 56 Jahre"],"answer":1,"explain":"1765 minus 1729 ergibt 36. Lessing gehörte zur älteren Generation, Goethe war damals erst 16."},"practice":[]}]},"terms":[{"term":"Literarische Epoche","definition":"Abschnitt der Literaturgeschichte, dessen Werke gemeinsame stilistische und formale Merkmale haben."},{"term":"Epochenschwelle","definition":"Übergang, an dem eine Epoche von der nächsten abgegrenzt wird (Begriff von Hans Blumenberg)."},{"term":"Vanitas","definition":"Barockes Motiv der Vergänglichkeit und Nichtigkeit alles Irdischen."},{"term":"Milieutheorie","definition":"Annahme, dass Herkunft und Umfeld den Menschen bestimmen; prägend für den Naturalismus."},{"term":"Genie-Ideal","definition":"Leitbild des Sturm und Drang: Der schöpferische Mensch folgt seinem Gefühl statt festen Regeln."},{"term":"Trümmerliteratur","definition":"Literatur nach 1945, die die Erfahrung von Krieg und Zerstörung verarbeitet, oft in Kurzgeschichten."},{"term":"Innere Emigration","definition":"Haltung von Autoren, die während der NS-Zeit in Deutschland blieben, sich aber innerlich abgrenzten."}],"facts":[{"statement":"Das Wort «Epoche» stammt vom griechischen «epoché» und bedeutet «Einschnitt».","isTrue":true,"explain":"Genau so wird der Begriff hergeleitet."},{"statement":"Epochen folgen nach heutiger Sicht einer zwangsläufigen, gesetzmässigen Abfolge.","isTrue":false,"explain":"Solche starren Schemata gelten heute als kaum vertretbar. Epochen sind Ordnungshilfen."},{"statement":"Der Name «Barock» wurde der Epoche erst nachträglich gegeben.","isTrue":true,"explain":"Der Barock ist eine Fremdbezeichnung; der Expressionismus dagegen wurde schon von Zeitgenossen benannt."},{"statement":"Das Biedermeier ist geprägt von politischem Kampf und offener Kritik an der Zensur.","isTrue":false,"explain":"Das passt zu Junges Deutschland und Vormärz. Das Biedermeier zieht sich ins Private zurück."},{"statement":"Die Empfindsamkeit gilt als Ergänzung zur Aufklärung, nicht als Gegenbewegung.","isTrue":true,"explain":"Sie betont das Gefühl, steht aber neben der Aufklärung statt gegen sie."},{"statement":"Die Romantik orientiert sich vor allem an der Antike und am Ideal der Harmonie.","isTrue":false,"explain":"Die Antike ist Leitbild der Weimarer Klassik. Die Romantik wendet sich eher dem Mittelalter, Märchen und Traum zu."},{"statement":"Der Naturalismus wurde von der Evolutionstheorie und dem Positivismus beeinflusst.","isTrue":true,"explain":"Dazu kommt die Milieutheorie; der Naturalismus radikalisiert den Realismus."},{"statement":"Ästhetische Brüche fallen immer genau mit politischen Ereignissen zusammen.","isTrue":false,"explain":"Epochengrenzen orientieren sich oft an Ereignissen, aber nicht zwingend. Stilwandel und Politik können auseinanderfallen."}],"quiz":[{"question":"Welches historische Ereignis prägt die Literatur des Barock besonders?","options":["Die Französische Revolution","Der Dreissigjährige Krieg","Der Erste Weltkrieg","Der Mauerfall"],"answer":1,"explain":"Der Dreissigjährige Krieg erklärt Motive wie Vergänglichkeit und Memento mori."},{"question":"Welche Merkmale passen zum Expressionismus (1910–1925)?","options":["Rückzug ins Private und Genügsamkeit","Orientierung an der Antike","Ich-Zerfall, Grossstadt und Endzeitstimmung","Dingsymbolik und bürgerliche Einfachheit"],"answer":2,"explain":"Der Expressionismus reagiert auf Krieg und Entfremdung mit Ich-Zerfall, Grossstadtthemen und Ästhetik des Hässlichen."},{"question":"Welche Epoche verbindet man mit Fontane, Keller und Storm?","options":["Realismus","Sturm und Drang","Dadaismus","Barock"],"answer":0,"explain":"Sie sind Vertreter des Realismus (1850–1890)."},{"question":"Warum gilt die Epocheneinteilung als «heuristisches Hilfsmittel»?","options":["Weil sie für jedes Werk eindeutig festgelegt ist","Weil sie sich nur nach Lebensdaten der Autoren richtet","Weil sie nur für Lyrik und Drama zuverlässig gilt","Weil sie Orientierung gibt, ohne feste Grenzen"],"answer":3,"explain":"Epochen helfen beim Ordnen. Ihre Grenzen sind aber unscharf und umstritten."},{"question":"Welche politische Massnahme gilt als Ursache für das Biedermeier?","options":["Die Karlsbader Beschlüsse 1819","Die Märzrevolution von 1848","Die Reichsgründung von 1871","Die Französische Revolution 1789"],"answer":0,"explain":"Die Restaurationspolitik mit den Karlsbader Beschlüssen drängte viele Menschen ins Private."},{"question":"Was kennzeichnet die Literatur der Weimarer Republik (1918–1933)?","options":["Sehnsucht, Nacht und Traumwelten","Sachlichkeit, Montage, episches Theater","Milieutheorie und Sekundenstil","Ekstase, Schrei und Pathos des Weltendes"],"answer":1,"explain":"Autoren wie Brecht, Döblin oder Kästner schreiben sachlich über Grossstadt, Industrie und Arbeitslosigkeit."}],"cloze":[{"sentence":"Die Weimarer Klassik orientiert sich an der ___ und am Ideal der Humanität.","answer":"Antike","hint":"Griechen und Römer"},{"sentence":"Im Naturalismus erklärt die ___, warum Figuren von ihrem Umfeld bestimmt sind.","answer":"Milieutheorie","hint":"Herkunft und Umfeld"},{"sentence":"Der Begriff «Epochenschwelle» stammt von Hans ___.","answer":"Blumenberg","hint":"Philosoph, Nachname"},{"sentence":"Biedermeier sowie Junges Deutschland und Vormärz enden beide im Jahr ___.","answer":"1848","hint":"Märzrevolution"},{"sentence":"Die Nachkriegsliteratur verarbeitet die Katastrophe oft in der knappen Form der ___.","answer":"Kurzgeschichte","hint":"kurze Prosaform, z. B. Borchert"}],"sequences":[{"prompt":"Ordne die Epochen nach ihrem Beginn, vom frühesten zum spätesten.","items":["Barock","Aufklärung","Sturm und Drang","Weimarer Klassik","Realismus","Expressionismus"]}],"exam":[{"question":"Ein Gedicht zeigt Reihungsstil, Neologismen und eine zerfallende Grossstadt kurz vor 1914. Welche Einordnung ist am besten begründet?","options":["Realismus, weil es die soziale Wirklichkeit der Zeit genau abbildet","Expressionismus, weil Reihungsstil und Endzeitstimmung typisch sind","Naturalismus, weil es das Elend der Grossstadt realitätsnah zeigt","Neue Sachlichkeit, weil es die Grossstadt nüchtern beschreibt"],"answer":1,"explain":"Form (Reihungsstil, Neologismen) und Thema (Grossstadt, Endzeit) passen zum Expressionismus (1910–1925)."},{"question":"Du ordnest einen Roman ein, der 1840 erschien und offen Zensur kritisiert. Welche Aussage ist richtig?","options":["Biedermeier, weil 1840 mitten in diesem Zeitraum liegt.","Vormärz, weil die offene Zensurkritik politisch ist.","Realismus, weil der Roman die Wirklichkeit kritisch zeigt.","Romantik, weil der Roman sich gegen die Obrigkeit wendet."],"answer":1,"explain":"Biedermeier und Vormärz überlappen sich zeitlich. Erst die Merkmale entscheiden: Kritik an Zensur ist typisch für den Vormärz."},{"question":"Ein Mitschüler sagt: «Hesse ist Romantiker, also gehört er in die Zeit um 1800.» Was ist falsch?","options":["Nichts, denn Hesse wird zur Frühromantik gezählt.","Hesse gehört zum Naturalismus, nicht zur Romantik.","Er verwechselt das Attribut «romantisch» mit der Epoche.","Die Romantik begann erst um 1900, nicht um 1800."],"answer":2,"explain":"Hesse gilt als (neu)romantisch. Die Epoche Romantik im engen Sinn meint aber etwa 1790–1830."},{"question":"Ein Drama zeigt Arbeiter im Dialekt, genaue Sekunden-Beschreibungen des Alltags und soziales Elend. Welcher Denkhintergrund erklärt es am besten?","options":["Positivismus und Evolutionstheorie","Idealismus und ästhetische Erziehung","Pietismus und Freundschaftskult","Existenzialismus nach 1945"],"answer":0,"explain":"Der Naturalismus übernimmt naturwissenschaftliches Denken (Positivismus, Darwin) und zeigt den Menschen als Produkt seines Milieus."},{"question":"Welche Begründung für die Einordnung eines Werks ist für die Matura am überzeugendsten?","options":["«Das Werk erschien 1800, also gehört es zur Klassik.»","«Der Autor gilt als Klassiker, also ist es Klassik.»","«Motive, Form und Zeitbezug zeigen Merkmale der Epoche.»","«Der ernste, feierliche Ton verweist klar auf die Klassik.»"],"answer":2,"explain":"Eine gute Einordnung verbindet Textmerkmale mit Zeitgeschehen und Denken der Epoche."},{"question":"Ein Text entsteht 1947: kahle Sprache, Heimkehrer, zerstörte Städte. Welche Einordnung passt?","options":["Trümmer- und Nachkriegsliteratur","Dadaismus","Empfindsamkeit","Literatur der Weimarer Republik"],"answer":0,"explain":"Kahlschlag-Sprache und Katastrophenerfahrung nach 1945 kennzeichnen die Trümmerliteratur."}]},{"title":"Denkströmungen und Wendepunkte hinter den Epochen","emoji":"💡","lernziele":["deutsch-23"],"sources":[{"source":7,"location":"Aufklärung: Vernunft, Rationalismus, Kant"},{"source":5,"location":"Zeitraum; Humanität; Antike; ästhetische Erziehung"},{"source":4,"location":"Weltanschauliche Grundlagen; Arno Holz; Sekundenstil"},{"source":6,"location":"Begriff und Merkmale"},{"source":2,"location":"Anlass; Inhalt; Folgen; Aufhebung"},{"source":3,"location":"Ursachen; Märzforderungen; Nationalversammlung; Scheitern"},{"source":1,"location":"Epochen der deutschen Literatur"}],"overview":["Epochen sind keine Liste zum Auswendiglernen. Hinter jeder steht eine **Leitidee**: eine Antwort auf die Frage, was der Mensch ist und was er soll.","**Aufklärung** (ca. 1720–1800): Im Zentrum steht die **Vernunft**. Der **Rationalismus** sagt: Wissen entsteht durch Denken, nicht erst durch Erfahrung. Kant fasst es 1784 so: Aufklärung ist der Ausgang aus der selbstverschuldeten Unmündigkeit. Leitspruch: «Sapere aude!» – Habe Mut, dich deines eigenen Verstandes zu bedienen.","**Weimarer Klassik** (eng 1794–1805, weit 1786–1832): Leitbild ist die **Humanität**. Kunst soll Vollkommenheit und Harmonie zeigen, vor allem zwischen Vernunft und Gefühl. Das ist **Idealismus**: Die Kunst zeigt den Menschen, wie er sein könnte. Vorbild ist die Antike. Nach dem Terror der Französischen Revolution setzt die Klassik auf Erziehung statt Umsturz.","**Naturalismus** (ab ca. 1880): Der **Positivismus** (Auguste Comte) vertraut nur dem, was Naturwissenschaft beobachten und messen kann. Daraus folgt die **Milieutheorie**: Der Mensch ist ein Produkt von Vererbung, Zeit und Umwelt. Das nennt man **Determinismus**. Darwin und Taine stützen dieses Bild.","**Historismus** (ab ca. 1850): In Kunst und Architektur greift man auf **historische Stile** zurück, etwa Gotik oder Renaissance. Ziel ist ein eigener Stil fürs 19. Jahrhundert. Gegen diesen Stilmix protestiert später die Wiener Moderne.","Zwei Daten musst du kennen. **1819 Karlsbader Beschlüsse**: Metternich setzt im Deutschen Bund Zensur und Überwachung durch. **1848 Märzrevolution**: Bürger fordern Pressefreiheit, Grundrechte und einen Nationalstaat. Zwischen diesen Daten liegen Biedermeier und Vormärz."],"intro":{"hook":"Warum flüchtet das Biedermeier ins Wohnzimmer, während der Vormärz auf die Barrikaden will? Beide reagieren auf dieselbe Zensur von 1819.","why":"Wer die Idee hinter einer Epoche kennt, muss Merkmale nicht auswendig lernen. Er kann sie herleiten und eine Einordnung an der Matura begründen.","goals":["Du kannst Rationalismus, Idealismus, Positivismus, Milieutheorie und Historismus in je einem Satz erklären.","Du kannst jede Denkströmung einer Epoche zuordnen.","Du kannst erklären, was 1819 und 1848 geschah und warum diese Daten Epochengrenzen markieren."]},"keyPoints":["Aufklärung: Vernunft als Massstab; Rationalismus = Wissen entsteht durch Denken. Kant: «Sapere aude!»","Weimarer Klassik: Humanitätsideal, Harmonie von Vernunft und Gefühl, Antike als Vorbild, Erziehung durch Kunst.","Naturalismus: Positivismus (nur Beobachtbares zählt) und Milieutheorie (Herkunft und Umwelt bestimmen den Menschen).","Historismus: Rückgriff auf historische Stile in Kunst und Architektur ab ca. 1850; auch Stilpluralismus oder Eklektizismus genannt.","1819 Karlsbader Beschlüsse: Pressezensur, Universitätsaufsicht, Verbot der Burschenschaften, Verfolgung von «Demagogen».","1848 Märzrevolution: Forderungen nach Pressefreiheit und Nationalparlament; Nationalversammlung in der Paulskirche; 1849 niedergeschlagen."],"examples":[{"concept":"Vernunft in der Aufklärung","example":"Lessing kritisiert Vorurteile und wirbt für Toleranz. Die Figuren sollen mit Verstand handeln – ganz im Sinn von Kants «Sapere aude!»."},{"concept":"Humanitätsideal der Klassik","example":"Goethes «Iphigenie auf Tauris» (gedruckt 1787): Der Konflikt wird durch Wahrheit und Menschlichkeit gelöst. Die Sprache gilt als Ausgleich von Vernunft und Gefühl."},{"concept":"Milieutheorie im Naturalismus","example":"Hauptmanns «Die Weber» (1892) zeigt Fabrikweber als tragische Figuren. Ihr Elend kommt nicht aus Charakterschwäche, sondern aus ihren Lebensumständen."},{"concept":"Positivismus als Kunstprogramm","example":"Arno Holz: Kunst = Natur − x. Das x sind die Mittel des Künstlers. Es soll so klein wie möglich sein. Daraus entsteht der Sekundenstil mit Dialekt, Stottern und Pausen."},{"concept":"Zensur von 1819","example":"Schriften unter zwanzig Bogen (etwa 320 Seiten) mussten vor dem Druck zur Zensur. Verfolgt wurden etwa Georg Büchner und Hoffmann von Fallersleben."},{"concept":"Wendepunkt 1848","example":"Die Februarrevolution in Paris löst Aufstände in Deutschland aus. Am 18. Mai 1848 tritt die Nationalversammlung in der Frankfurter Paulskirche zusammen. Im Juli 1849 ist die Revolution niedergeschlagen."}],"story":{"title":"Die Zeitmaschine im Lesesaal","setting":"Du findest in der Schulbibliothek eine Zeitmaschine. Sie hält immer dort an, wo sich das Denken verändert. Du musst jedes Mal erkennen, welche Idee gerade herrscht.","ending":"Zurück im Lesesaal siehst du die Epochen anders: nicht als Schubladen, sondern als Antworten auf Ideen und Ereignisse. So kannst du jede Einordnung begründen.","scenes":[{"heading":"Königsberg, 1784","narration":["Ein Professor liest dir einen Aufsatz vor. Er heisst Immanuel Kant.","Aufklärung sei der Ausgang aus der selbstverschuldeten Unmündigkeit. Selbstverschuldet sei sie, wenn es nicht am Verstand fehlt, sondern am Mut.","Sein Leitspruch: «Sapere aude!»","Hinter dieser Zeit steht eine Denkschule. Der **Rationalismus** setzt auf das Denken. Wissen entsteht durch Vernunft, die Erfahrung kommt erst an zweiter Stelle.","Das Gegenstück heisst **Empirismus**: Alles Wissen beginnt mit der Erfahrung, also mit dem, was wir sehen, hören und messen."],"challenge":{"prompt":"Welche Denkhaltung vertritt Kant hier?","options":["Den Mut, selbst mit dem eigenen Verstand zu denken","Das Vertrauen auf Gefühl und Genie statt auf Regeln","Die Überzeugung, dass Umwelt den Menschen bestimmt"],"answer":0,"explain":"Das ist der Kern der Aufklärung: Vernunft statt blinder Autorität. Gefühl und Genie gehören zum Sturm und Drang, die Umwelt zum Naturalismus."},"practice":[{"type":"gap","prompt":"Alles Wissen beginnt mit der Erfahrung, also mit Sehen, Hören und Messen. Diese Denkschule heisst ___.","answers":["Empirismus","der Empirismus"],"hint":"Das Gegenstück zum Rationalismus.","explain":"Der Rationalismus setzt zuerst auf das Denken, der Empirismus auf die Erfahrung."},{"type":"choice","prompt":"Wer ist nach Kant selbstverschuldet unmündig?","options":["Ein Kind, das noch nicht lesen und rechnen kann","Eine Gefangene, der man alle Bücher verbietet","Ein Mann, der selbst denken könnte, sich aber nicht traut","Ein Forscher, der sich bei einem Versuch irrt"],"answer":2,"explain":"Selbstverschuldet heisst: Es fehlt nicht am Verstand, sondern am Mut, ihn zu gebrauchen."}]},{"heading":"Weimar, 1795","narration":["Du sitzt bei Goethe und Schiller am Tisch.","Sie haben den Terror der Französischen Revolution erlebt. Gewalt, sagen sie, bringt keine Freiheit.","Schiller will die Menschen durch Kunst erziehen. Vorbild ist die Antike: «edle Einfalt, stille Grösse».","Hinter der Weimarer Klassik steht der **Idealismus**: Die Kunst zeigt den Menschen nicht, wie er ist, sondern wie er sein könnte.","1789 hatten viele deutsche Dichter die Revolution noch begeistert begrüsst. Dann kam 1793 und 1794 der Terror, Tausende starben unter der Guillotine. Viele wandten sich ab. In ihren Dramen zeigen die Klassiker nun lieber einen Menschen im Einklang mit sich selbst."],"challenge":{"prompt":"Welches Ziel verfolgt die Weimarer Klassik?","options":["Die Wirklichkeit so genau wie ein Protokoll abbilden","Den Menschen durch Kunst zur Humanität erziehen","Die Obrigkeit offen angreifen und zum Umsturz rufen"],"answer":1,"explain":"Die Klassik setzt auf ästhetische Erziehung und das Humanitätsideal. Sie sucht Harmonie von Vernunft und Gefühl statt Umsturz."},"practice":[{"type":"gap","prompt":"Die Weimarer Klassik zeigt den Menschen, wie er sein könnte. Die Denkrichtung dahinter heisst ___.","answers":["Idealismus","der Idealismus"],"hint":"Das Wort «Ideal» steckt darin.","explain":"Der Idealismus zeigt das Ideal, nicht den Alltag."},{"type":"choice","prompt":"Ein deutscher Dichter jubelt 1789 über die Revolution in Paris, 1795 lehnt er sie ab. Was erklärt den Wandel am besten?","options":["Die Karlsbader Beschlüsse verboten ihm die Zustimmung.","Der Terror von 1793 und 1794 mit Tausenden Toten schreckte ihn ab.","Der Wiener Kongress stellte die alte Ordnung wieder her.","Die Milieutheorie zeigte ihm, dass niemand frei ist."],"answer":1,"explain":"Der Terror enttäuschte viele. 1815, 1819 und die Milieutheorie kamen erst später."}]},{"heading":"Karlsbad, August 1819","narration":["Ein Student hat den Schriftsteller August von Kotzebue ermordet. Die Fürsten fürchten eine Revolution. Metternich lädt Minister nach Karlsbad. Am 20. September 1819 nimmt der Deutsche Bund die Beschlüsse an.","Dahinter steht der **Wiener Kongress** von 1815. Die Fürsten wollten die alte Ordnung zurück, das heisst **Restauration**. Enttäuscht waren vor allem die Studenten in den **Burschenschaften**. Sie forderten Freiheit und ein geeintes Deutschland."],"challenge":{"prompt":"Warum waren die Burschenschaften für die Fürsten gefährlich?","options":["Ihre Ziele passten nicht zur alten Ordnung.","Sie verlangten die Rückkehr zur alten Ordnung.","Sie wollten Deutschland in kleine Staaten teilen."],"answer":0,"explain":"Freiheit und ein geeintes Deutschland hätten den Fürsten Macht genommen. Restauration war das Gegenteil."},"practice":[{"type":"gap","prompt":"Nach 1815 wollten die Fürsten die alte Ordnung wiederherstellen. Dieses Ziel nennt man ___.","answers":["Restauration","die Restauration"],"hint":"So heisst auch das Wiederherstellen alter Gemälde.","explain":"Der Wiener Kongress steht für die Restauration. Die Burschenschaften forderten dagegen Freiheit und Einheit."}]},{"heading":"Zwanzig Bogen","narration":["Burschenschaften werden verboten. Universitäten werden überwacht. Bücher unter zwanzig Bogen müssen vor dem Druck zur **Zensur**.","Warum gerade zwanzig Bogen? Das sind **320 Seiten**. Dünne Schriften und Zeitungen sind billig und erreichen viele Leute. Darum prüfte man sie schon vor dem Druck."],"challenge":{"prompt":"Ein Verleger plant 1820 ein gelehrtes Buch mit 400 Seiten. Muss es vor dem Druck zur Zensur?","options":["Ja, denn jedes Buch musste zuerst zur Zensur.","Ja, denn dicke Bücher galten als gefährlicher.","Nein, denn es liegt über der Grenze von zwanzig Bogen."],"answer":2,"explain":"Zwanzig Bogen sind 320 Seiten. Vor dem Druck geprüft wurden die dünneren Schriften, weil sie viele Leute erreichten."},"practice":[{"type":"number","prompt":"Ab 1819 kamen Schriften unter 20 Bogen vor dem Druck zur Zensur. Ein Bogen hat 16 Seiten. Ein Autor plant 12 Bogen. Wie viele Seiten müsste er mindestens dazuschreiben, um die Grenze von 20 Bogen zu erreichen?","kind":"number","exprs":["(20-12)*16"],"vars":[],"explain":"20 − 12 = 8 Bogen, 8 · 16 = 128 Seiten. Dicke Bücher waren teuer und erreichten weniger Leute, darum prüfte man sie nicht vor dem Druck."}]},{"heading":"Verstummen oder protestieren","narration":["Das Klima ist überall dasselbe, die Antworten sind verschieden: Die einen **verstummen**, die anderen **protestieren**. So kann im selben Jahr Unpolitisches und Kämpferisches erscheinen."],"challenge":{"prompt":"Wie reagiert die Literatur des Biedermeier auf dieses Klima?","options":["Sie greift die Zensur offen an und ruft zum Kampf auf.","Sie feiert die Antike als Vorbild für einen neuen Staat.","Sie zieht sich ins Private und ins Idyllische zurück."],"answer":2,"explain":"Das Biedermeier weicht ins Private aus. Offene politische Kritik ist typisch für Junges Deutschland und Vormärz."},"practice":[]},{"heading":"Frankfurt, 18. Mai 1848","narration":["In Paris wurde im Februar der König gestürzt. Nun brennt es auch im Deutschen Bund.","Die Menschen fordern Pressefreiheit, Geschworenengerichte und ein deutsches Parlament.","Du siehst, wie die **Nationalversammlung** in der **Paulskirche** zusammentritt. Die **Karlsbader Beschlüsse** sind seit dem 2. April aufgehoben.","Die Zeitmaschine zeigt dir auch das Ende. Bis Juli 1849 schlagen preussische und österreichische Truppen die Revolution nieder. Ein deutscher Nationalstaat entsteht noch nicht.","Zuerst geben die Fürsten nach, aus Angst. Dann gewinnen sie ihre Macht zurück. 1849 bietet das Parlament dem preussischen König die Kaiserkrone an, doch er lehnt ab. Erst 1871 entsteht das Deutsche Reich."],"challenge":{"prompt":"Warum gilt 1848 als Epochengrenze?","options":["Weil die Märzrevolution die Zeit von Zensur und Vormärz beendet","Weil in diesem Jahr der Dreissigjährige Krieg zu Ende geht","Weil Goethe in diesem Jahr seine Italienreise antritt"],"answer":0,"explain":"Die Märzrevolution beendet die Phase, die 1819 mit den Karlsbader Beschlüssen begann. Biedermeier und Vormärz enden um 1848."},"practice":[{"type":"number","prompt":"Die Revolution von 1848 brachte keinen deutschen Nationalstaat. In welchem Jahr entstand das Deutsche Reich?","kind":"number","exprs":["1871"],"vars":[],"explain":"Erst 1871, also 23 Jahre nach der Märzrevolution, entstand das Deutsche Reich."},{"type":"choice","prompt":"Welche Reihenfolge der Ereignisse von 1848/49 stimmt?","options":["Nationalversammlung – Sturz des Königs in Paris – Ablehnung der Kaiserkrone – Niederschlagung","Ablehnung der Kaiserkrone – Nationalversammlung – Sturz des Königs in Paris – Niederschlagung","Sturz des Königs in Paris – Nationalversammlung – Ablehnung der Kaiserkrone – Niederschlagung","Sturz des Königs in Paris – Niederschlagung – Nationalversammlung – Ablehnung der Kaiserkrone"],"answer":2,"explain":"Februar 1848 Paris, Mai 1848 Paulskirche, 1849 lehnt der preussische König ab, bis Juli 1849 siegen die Truppen der Fürsten."}]},{"heading":"Eine Grossstadt, um 1890","narration":["Du gehst durch eine neue Prachtstrasse. Ein Gebäude sieht aus wie eine gotische Kirche, das nächste wie ein Renaissance-Palast.","Ein Architekt erklärt: Wir greifen auf historische Stile zurück und machen daraus den Stil unseres Jahrhunderts.","Junge Künstler finden das veraltet. Sie wollen etwas völlig Neues.","1897 gründen sie die **Wiener Secession**, gegen das ständige Nachahmen vergangener Stile."],"challenge":{"prompt":"Welche Strömung siehst du hier?","options":["Positivismus","Historismus","Rationalismus"],"answer":1,"explain":"Der Historismus greift ab ca. 1850 auf ältere Stile zurück. Man nennt ihn auch Stilpluralismus oder Eklektizismus."},"practice":[{"type":"gap","prompt":"1897 gründeten junge Künstler eine Vereinigung gegen das Nachahmen alter Stile. Sie heisst Wiener ___.","answers":["Secession","Sezession"],"hint":"Das Wort bedeutet «Abspaltung».","explain":"Die Wiener Secession wollte etwas völlig Neues statt Historismus."},{"type":"choice","prompt":"Welches Gebäude passt zum Historismus?","options":["Ein Bahnhof von 1885 mit gotischen Spitzbogen und Türmen","Eine gotische Kirche aus dem Jahr 1280","Ein schlichter Würfel aus Glas und Stahl von 1930","Ein griechischer Tempel aus der Antike"],"answer":0,"explain":"Der Historismus greift im 19. Jahrhundert auf ältere Stile zurück. Die Kirche von 1280 ist echte Gotik."}]},{"heading":"Berlin, 1893","narration":["Im Theater sprechen die Figuren Dialekt. Sie stottern, brechen Sätze ab. Die Weber hungern. Der Autor zeigt: Sie sind nicht schlecht, ihr **Umfeld** macht sie so.","Der Naturalismus schreibt Sprache wie ein Protokoll mit, samt Dialekt und Pausen. Das heisst **Sekundenstil**."],"challenge":{"prompt":"Warum lässt der Autor seine Figuren stottern und Sätze abbrechen?","options":["Das Publikum soll über die Weber lachen.","Es soll klingen, wie Menschen wirklich reden.","So passen die Sätze besser in das Versmass."],"answer":1,"explain":"Der Naturalismus will die Wirklichkeit genau festhalten, auch Pausen und Fehler beim Sprechen."},"practice":[{"type":"choice","prompt":"Welche Regieanweisung passt am besten zum Naturalismus?","options":["«Ein Gott schwebt herab und spricht in Versen.»","«Hustet, wischt den Tisch ab, setzt zweimal an, spricht dann leise im Dialekt.»","«Die Bühne ist leer, eine Stimme ruft sinnlose Silben.»","«Iphigenie steht ruhig im Hain, edel und gefasst.»"],"answer":1,"explain":"Pausen, Dialekt und kleinste Handlungen werden wie im Protokoll festgehalten: Sekundenstil."}]},{"heading":"Nur was man beobachten kann","narration":["Ein Zuschauer sagt: Nur was die Wissenschaft beobachten kann, zählt.","Diese Haltung heisst **Positivismus**. Begründet hat sie der Franzose Auguste Comte. Sie vertraut der **Beobachtung**, nicht dem reinen Nachdenken."],"challenge":{"prompt":"Welches Denken steckt hinter diesem Stück?","options":["Idealismus: Der Mensch wird so gezeigt, wie er sein soll.","Rationalismus: Wissen entsteht durch reines Denken.","Positivismus und Milieutheorie: Umwelt bestimmt den Menschen."],"answer":2,"explain":"Hauptmanns «Die Weber» ist naturalistisch. Positivismus und Milieutheorie sehen den Menschen als Produkt von Vererbung und Umwelt."},"practice":[]},{"heading":"Die Formel von Arno Holz","narration":["Der Dichter **Arno Holz** fasst das Ziel in eine Formel: Kunst = Natur − x. Das x sind die Mittel, mit denen der Künstler darstellt. Je kleiner x ist, desto näher kommt die Kunst der **Wirklichkeit**."],"challenge":{"prompt":"Ein Foto und ein Bild aus drei groben Strichen zeigen denselben Baum. Wo ist x kleiner?","options":["Beim Foto","Beim Bild aus drei Strichen","Bei beiden gleich"],"answer":0,"explain":"Das Foto kommt der Natur viel näher. Bei den drei Strichen fehlt fast alles, x ist also gross."},"practice":[{"type":"gap","prompt":"Arno Holz fasste das Ziel des Naturalismus in eine Formel: Kunst = ___ − x.","answers":["Natur","die Natur"],"hint":"Sie steckt im Namen der Epoche.","explain":"Je kleiner das x, desto näher kommt die Kunst der Wirklichkeit."}]},{"heading":"Hinter der Bühne","narration":["Nach der Vorstellung sprichst du mit dem Autor. Sein Stück geht auf ein wirkliches Ereignis zurück, den Aufstand der schlesischen Weber von **1844**. Er hat dafür Berichte gelesen und mit alten Leuten gesprochen.","Andere Naturalisten gehen selbst in die armen Quartiere und schreiben auf, was sie sehen und hören. Sie arbeiten fast wie Forscher.","«Kann der Mensch denn nichts ändern?», fragst du. Viele hier denken streng: Vererbung und Umfeld legen fest, was einer tut. Einen freien Willen gibt es kaum. Diese Lehre heisst **Determinismus**."],"challenge":{"prompt":"Eine Figur sagt: «Ich musste so werden, mein Vater trank auch.» Welche Lehre steckt dahinter?","options":["Der Determinismus","Der Idealismus","Der Rationalismus"],"answer":0,"explain":"Vererbung und Umfeld bestimmen das Leben, nicht der freie Wille. Das ist Determinismus.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Vererbung und Umfeld legen fest, was ein Mensch tut. Nach dem Determinismus gibt es also kaum einen freien ___.","answers":["Willen","Wille","freien Willen"],"hint":"Damit entscheidet man sich.","explain":"Determinismus heisst: Alles ist durch Ursachen festgelegt."},{"type":"choice","prompt":"Welcher Satz einer Figur widerspricht dem Determinismus?","options":["«In unserer Gasse wird jeder zum Dieb.»","«Ich habe die Wut von meiner Mutter geerbt.»","«Aus dem Elend kommt keiner heraus.»","«Mein Vater trank, aber ich habe mich dagegen entschieden.»"],"answer":3,"explain":"Die Figur beruft sich auf eine freie Entscheidung. Die anderen Sätze führen alles auf Umfeld oder Vererbung zurück."}]}]},"terms":[{"term":"Rationalismus","definition":"Denkrichtung, nach der Wissen durch Vernunft entsteht; das Denken zählt mehr als die Erfahrung. Prägt die Aufklärung."},{"term":"Sapere aude","definition":"Lateinischer Leitspruch der Aufklärung bei Kant: «Habe Mut, dich deines eigenen Verstandes zu bedienen!»"},{"term":"Humanitätsideal","definition":"Leitbild der Weimarer Klassik: der vollkommene, harmonische Mensch, in dem Vernunft und Gefühl im Gleichgewicht sind."},{"term":"Idealismus","definition":"Haltung, die den Menschen und die Welt nach einem Ideal zeigt, also so, wie sie sein sollen. Gegenpol zur genauen Abbildung des Naturalismus."},{"term":"Ästhetische Erziehung","definition":"Schillers Programm: Kunst und Literatur erziehen den Menschen zur Humanität und bereiten so gesellschaftliche Veränderung vor."},{"term":"Positivismus","definition":"Auf Auguste Comte zurückgehende Auffassung, dass nur das sicher erkannt werden kann, was die Naturwissenschaften beobachten. Grundlage des Naturalismus."},{"term":"Determinismus","definition":"Annahme, dass Charakter und Schicksal eines Menschen durch Vererbung, Zeit und Milieu festgelegt sind."},{"term":"Holz' Formel $\\text{Kunst} = \\text{Natur} - x$","definition":"Programm von Arno Holz für den Naturalismus: $x$ steht für die Darstellungsmittel des Künstlers. Je kleiner $x$, desto näher kommt Kunst der Natur."},{"term":"Historismus","definition":"Strömung in Kunst und Architektur ab ca. 1850, die auf historische Stile zurückgreift (z. B. Gotik, Renaissance), um einen eigenen Stil fürs 19. Jahrhundert zu schaffen."},{"term":"Karlsbader Beschlüsse","definition":"1819 von Metternich durchgesetzte Gesetze des Deutschen Bundes: Pressezensur, Universitätsaufsicht, Verbot der Burschenschaften, Verfolgung von Oppositionellen. 1848 aufgehoben."},{"term":"Märzrevolution","definition":"Revolution im Deutschen Bund von März 1848 bis Juli 1849 für Freiheitsrechte und nationale Einheit; brachte die Frankfurter Nationalversammlung, wurde aber niedergeschlagen."}],"facts":[{"statement":"Der Rationalismus gibt dem Denken einen höheren Stellenwert als der Erfahrung.","isTrue":true,"explain":"Er geht davon aus, dass Wissen durch Vernunft entsteht."},{"statement":"Kants «Sapere aude!» ist der Leitspruch der Weimarer Klassik.","isTrue":false,"explain":"«Sapere aude!» ist der Wahlspruch der Aufklärung (Kant, 1784)."},{"statement":"Die Weimarer Klassik sucht die Harmonie von Vernunft und Gefühl.","isTrue":true,"explain":"Damit grenzt sie sich vom Sturm und Drang ab, der das Gefühl über die Vernunft stellt."},{"statement":"Die Weimarer Klassik begrüsste den Terror der Französischen Revolution als Weg zur Freiheit.","isTrue":false,"explain":"Der Terror war eine Erfahrung des Scheiterns. Die Klassik setzt auf Erziehung statt gewaltsamen Umsturz."},{"statement":"Nach der Milieutheorie bestimmen Herkunft und Umwelt den Menschen.","isTrue":true,"explain":"Das ist die Grundlage naturalistischer Figuren."},{"statement":"Im Positivismus zählt vor allem, was man durch reines Nachdenken erkennen kann.","isTrue":false,"explain":"Das wäre Rationalismus. Der Positivismus vertraut dem, was die Naturwissenschaften beobachten."},{"statement":"Anlass der Karlsbader Beschlüsse war der Mord an August von Kotzebue.","isTrue":true,"explain":"Der Student Karl Ludwig Sand ermordete Kotzebue am 23. März 1819; die Fürsten fürchteten eine Revolution."},{"statement":"Die Karlsbader Beschlüsse wurden schon 1830 wieder aufgehoben.","isTrue":false,"explain":"Sie galten bis zur Revolution: Der Bundestag hob sie am 2. April 1848 auf."},{"statement":"Die Frankfurter Nationalversammlung tagte in der Paulskirche.","isTrue":true,"explain":"Sie trat am 18. Mai 1848 dort zusammen."},{"statement":"Der Historismus wollte alte Stile möglichst exakt kopieren, ohne Neues zu schaffen.","isTrue":false,"explain":"Er wollte aus dem Rückgriff auf alte Stile einen eigenen Stil für das 19. Jahrhundert gewinnen."}],"quiz":[{"question":"Welche Idee steht im Zentrum der Aufklärung?","options":["Die Vernunft des einzelnen Menschen","Die Sehnsucht nach dem Unendlichen","Die Bestimmung durch das Milieu","Die Nachahmung historischer Stile"],"answer":0,"explain":"Die Aufklärung (ca. 1720–1800) stellt die Vernunft in den Mittelpunkt."},{"question":"Woran orientiert sich die Weimarer Klassik als Vorbild?","options":["Am Mittelalter und an Volksmärchen","An der Grossstadt und ihrer Technik","An der griechischen Antike","An der Barockdichtung des Krieges"],"answer":2,"explain":"Winckelmanns Bild der Antike («edle Einfalt, stille Grösse») ist eine Grundlage der Klassik."},{"question":"Wer gilt als Begründer des Positivismus, auf den sich der Naturalismus stützt?","options":["Immanuel Kant","Auguste Comte","Johann J. Winckelmann","Klemens von Metternich"],"answer":1,"explain":"Auguste Comte steht für den Positivismus; Kant für die Aufklärung, Winckelmann für das Antikebild, Metternich für die Restauration."},{"question":"Was bedeutet das x in Arno Holz' Formel Kunst = Natur − x?","options":["Die Zahl der Figuren im Drama","Die Zeit, die das Werk erzählt","Die Gefühle des Publikums","Die Darstellungsmittel des Künstlers"],"answer":3,"explain":"x steht für die Mittel der Wiedergabe. Es soll so klein wie möglich sein."},{"question":"Was schrieben die Karlsbader Beschlüsse 1819 unter anderem vor?","options":["Vorzensur für Schriften unter zwanzig Bogen","Freie Wahlen zu einem deutschen Parlament","Allgemeine Schulpflicht für alle Kinder","Abschaffung des Deutschen Bundes"],"answer":0,"explain":"Kürzere Schriften (unter ca. 320 Seiten) mussten vor dem Druck zur Zensur; dazu kamen Universitätsaufsicht und Verbot der Burschenschaften."},{"question":"Welches Ereignis löste 1848 die Aufstände im Deutschen Bund aus?","options":["Der Mord an August von Kotzebue","Die Februarrevolution in Paris","Das Ende des Dreissigjährigen Kriegs","Goethes Tod in Weimar"],"answer":1,"explain":"Der Sturz von Louis Philippe in Paris im Februar 1848 gab den Anstoss."},{"question":"Welche Strömung bezeichnet den Rückgriff auf historische Stile in der Architektur ab ca. 1850?","options":["Rationalismus","Idealismus","Historismus","Naturalismus"],"answer":2,"explain":"Der Historismus belebt ältere Stile wie Gotik und Renaissance wieder."}],"cloze":[{"sentence":"Kant nennt Aufklärung den Ausgang aus der selbstverschuldeten ___.","answer":"Unmündigkeit","hint":"Gegenteil von mündig"},{"sentence":"Das Leitbild der Weimarer Klassik ist das Ideal der ___.","answer":"Humanität","hint":"Menschlichkeit"},{"sentence":"Nach dem ___ zählt nur, was die Naturwissenschaften beobachten können.","answer":"Positivismus","hint":"Auguste Comte"},{"sentence":"Die Karlsbader Beschlüsse wurden im Jahr ___ gefasst.","answer":"1819","hint":"Im selben Jahr wurde Kotzebue ermordet"},{"sentence":"1848 trat die Nationalversammlung in der Frankfurter ___ zusammen.","answer":"Paulskirche","hint":"Ein Kirchengebäude"},{"sentence":"Der ___ greift in Kunst und Architektur auf ältere Stile zurück.","answer":"Historismus","hint":"Von «Historie»"}],"sequences":[{"prompt":"Ordne die Ereignisse und Strömungen zeitlich, vom frühesten zum spätesten.","items":["Kants Aufsatz «Was ist Aufklärung?»","Zusammenarbeit von Goethe und Schiller in Weimar","Karlsbader Beschlüsse","Märzrevolution","Hauptmanns «Die Weber»"]}],"exam":[{"question":"Eine Figur handelt nur aus Not und Gewohnheit ihres Milieus; der Text bildet ihre Sprache mit Dialekt und Pausen ab. Welche Begründung für die Einordnung ist am stärksten?","options":["Naturalismus, weil Milieutheorie und Sekundenstil vorliegen","Aufklärung, weil die Figur vernünftig ihre Lage erkennt","Klassik, weil die Figur nach Harmonie im Leben strebt","Vormärz, weil Dialekt politische Kritik an Zensur ist"],"answer":0,"explain":"Bestimmung durch das Milieu und protokollartige Sprache sind die beiden Kennzeichen des Naturalismus."},{"question":"Worin unterscheiden sich Rationalismus und Positivismus am deutlichsten?","options":["Beide halten das Gefühl für die wichtigste Quelle von Wissen.","Rationalismus setzt auf Denken, Positivismus auf Beobachtung.","Rationalismus setzt auf Beobachtung, Positivismus auf Denken.","Beide lehnen jede wissenschaftliche Erkenntnis entschieden ab."],"answer":1,"explain":"Der Rationalismus stellt das Denken über die Erfahrung; der Positivismus vertraut dem naturwissenschaftlich Beobachtbaren."},{"question":"Warum setzt die Weimarer Klassik auf Erziehung durch Kunst statt auf Umsturz?","options":["Weil sie die Ideale der Aufklärung ganz ablehnte","Weil Goethe und Schiller die Zensur von 1819 fürchteten","Weil der Terror der Revolution Gewalt als Weg diskreditierte","Weil der Positivismus Kunst nur als Abbild zuliess"],"answer":2,"explain":"Die Klassik reagiert auf die Jakobinerherrschaft: Sie sucht einen allmählichen Weg zu den Idealen der Aufklärung. 1819 liegt nach der engen Klassik (1794–1805)."},{"question":"Ein Text von 1835 verklärt das stille Familienglück, ein anderer von 1835 greift Fürsten und Zensur an. Was erklärt diesen Gegensatz am besten?","options":["Beide reagieren auf das Klima nach 1819: Rückzug bzw. Protest.","Der erste ist Naturalismus, der zweite Weimarer Klassik.","Beide folgen dem Historismus, der ältere Stile nachahmt.","Der Gegensatz zeigt, dass 1835 keine Zensur mehr galt."],"answer":0,"explain":"Biedermeier (Rückzug) und Vormärz (Protest) überlappen sich. Beide antworten auf die Zensur der Karlsbader Beschlüsse, die bis 1848 galten."},{"question":"Welche Aussage zur Märzrevolution ist richtig?","options":["Sie führte 1848 zu einem dauerhaften deutschen Nationalstaat.","Sie wurde von preussischen und österreichischen Truppen beendet.","Sie begann mit dem Mord an Kotzebue im Jahr 1819.","Sie richtete sich vor allem gegen den Historismus."],"answer":1,"explain":"Bis Juli 1849 wurde die Revolution niedergeschlagen; Rastatt fiel am 23. Juli 1849. Danach folgte die Reaktionsära."},{"question":"Was verlangten die Märzforderungen von 1848 unter anderem?","options":["Strengere Zensur und Aufsicht über die Universitäten","Rückkehr zu den Stilen von Gotik und Renaissance","Pressefreiheit und ein gesamtdeutsches Parlament","Verbot aller Burschenschaften und Turnplätze"],"answer":2,"explain":"Kern der Märzforderungen: Volksbewaffnung, Pressefreiheit, Geschworenengerichte und ein deutsches Parlament. Zensur und Verbote stammen aus den Karlsbader Beschlüssen."},{"question":"Die Wiener Secession (1897) stellte sich gegen den Historismus. Was lehnte sie damit ab?","options":["Die genaue Abbildung von Armut und Dialekt","Den Rückgriff auf vergangene Stile","Die Zensur durch die Karlsbader Beschlüsse","Den Glauben an Vernunft und Toleranz"],"answer":1,"explain":"Der Historismus belebte ältere Stile wieder; die Moderne wollte einen neuen, eigenen Ausdruck."},{"question":"Welches Paar aus Denkströmung und Epoche ist falsch?","options":["Rationalismus – Aufklärung","Humanitätsideal – Weimarer Klassik","Milieutheorie – Naturalismus","Positivismus – Weimarer Klassik"],"answer":3,"explain":"Der Positivismus prägt den Naturalismus, nicht die Klassik. Die Klassik ist idealistisch: Sie zeigt den Menschen, wie er sein soll."},{"question":"Weshalb nennen viele Darstellungen 1848 als Ende von Biedermeier und Vormärz?","options":["Weil die Märzrevolution das Zensursystem von 1819 vorerst beendete","Weil Goethe in diesem Jahr starb und die Klassik so endete","Weil Zola in diesem Jahr den Naturalismus begründete","Weil in diesem Jahr die Wiener Secession gegründet wurde"],"answer":0,"explain":"Der Bundestag hob die Karlsbader Beschlüsse am 2. April 1848 auf. Goethe starb 1832, Zolas Programmschrift erschien 1880, die Secession entstand 1897."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Epochen vom Barock bis heute",
+  "emoji": "🕰️",
+  "summary": "Vierzehn Schritte durch die deutschsprachige Literatur: Zeit, Lebensgefühl, Merkmale und wichtige Werke jeder Epoche.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Deutschsprachige Literatur",
+    "url": "https://de.wikipedia.org/wiki/Deutschsprachige_Literatur"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Barockliteratur",
+    "url": "https://de.wikipedia.org/wiki/Barockliteratur"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Aufklärung (Literatur)",
+    "url": "https://de.wikipedia.org/wiki/Aufkl%C3%A4rung_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Empfindsamkeit",
+    "url": "https://de.wikipedia.org/wiki/Empfindsamkeit"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Sturm und Drang",
+    "url": "https://de.wikipedia.org/wiki/Sturm_und_Drang"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Weimarer Klassik",
+    "url": "https://de.wikipedia.org/wiki/Weimarer_Klassik"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Deutsche Romantik",
+    "url": "https://de.wikipedia.org/wiki/Deutsche_Romantik"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Biedermeier",
+    "url": "https://de.wikipedia.org/wiki/Biedermeier"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Vormärz",
+    "url": "https://de.wikipedia.org/wiki/Vorm%C3%A4rz"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Naturalismus (Literatur)",
+    "url": "https://de.wikipedia.org/wiki/Naturalismus_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Expressionismus (Literatur)",
+    "url": "https://de.wikipedia.org/wiki/Expressionismus_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Neue Sachlichkeit (Literatur)",
+    "url": "https://de.wikipedia.org/wiki/Neue_Sachlichkeit_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Exilliteratur",
+    "url": "https://de.wikipedia.org/wiki/Exilliteratur"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Trümmerliteratur",
+    "url": "https://de.wikipedia.org/wiki/Tr%C3%BCmmerliteratur"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Gruppe 47",
+    "url": "https://de.wikipedia.org/wiki/Gruppe_47"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Epochen vom Barock bis heute",
+   "blocks": [
+    {
+     "title": "Epochen: eine Landkarte der Zeit",
+     "lernziele": [
+      "deutsch-23"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Was eine Epoche ist.** Werke aus der gleichen Zeit haben oft ähnliche Themen, Formen und Werte. Solche Zeiträume nennt man **Epochen**. Kleinere Richtungen, die gleichzeitig nebeneinander bestehen, nennt man **Strömungen**.",
+      "**Die Reihenfolge.** Barock (17. Jh.), Aufklärung (18. Jh.), Sturm und Drang, Weimarer Klassik, Romantik, Biedermeier und Vormärz (bis 1848), Realismus, Naturalismus, Moderne mit Expressionismus, Neue Sachlichkeit, Exil (1933–1945), Nachkriegszeit, Gegenwart.",
+      "**Vorsicht.** Die Namen und Grenzen hat man meistens erst später festgelegt. Epochen überlappen sich, und viele Werke passen nur teilweise. Kleist, Hölderlin und Jean Paul stehen zum Beispiel zwischen Klassik und Romantik."
+     ],
+     "intro": {
+      "hook": "Vierhundert Jahre Literatur passen auf eine Karte. Du musst nur wissen, wo die grossen Wegweiser stehen.",
+      "why": "",
+      "goals": [
+       "Du kannst die wichtigsten Epochen ordnen und weisst, wie man mit Epochennamen vorsichtig umgeht."
+      ]
+     },
+     "keyPoints": [
+      "Ein Epochenname ist ein Werkzeug zum Ordnen. Belege die Zuordnung immer mit Merkmalen aus dem Werk."
+     ],
+     "examples": [
+      {
+       "concept": "Gleichzeitig, aber verschieden",
+       "example": "Biedermeier und Vormärz liegen in denselben Jahrzehnten."
+      },
+      {
+       "concept": "Zwischen den Epochen",
+       "example": "Heinrich von Kleist"
+      },
+      {
+       "concept": "Gute Formulierung",
+       "example": "«Das Werk zeigt typische Merkmale der Romantik, zum Beispiel …»"
+      }
+     ],
+     "story": {
+      "title": "Epochen: eine Landkarte der Zeit",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Die Wegweiser setzen",
+        "narration": [
+         "Merke dir zuerst vier feste Punkte. Um **1650** Barock, um **1750** Aufklärung, um **1800** Klassik und Romantik, um **1910** Expressionismus. Alles andere kannst du dazwischen einordnen. Der Realismus liegt zum Beispiel in der zweiten Hälfte des 19. Jahrhunderts."
+        ],
+        "challenge": {
+         "prompt": "Ein Werk stammt von 1650. Welche Epoche kommt in Frage?",
+         "options": [
+          "Romantik",
+          "Barock",
+          "Realismus"
+         ],
+         "answer": 1,
+         "explain": "Um 1650 ist Barockzeit. Romantik und Realismus gehören ins 19. Jahrhundert."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welche Epoche liegt zwischen Aufklärung und Realismus?",
+          "options": [
+           "Barock",
+           "Expressionismus",
+           "Romantik"
+          ],
+          "answer": 2,
+          "explain": "Die Romantik liegt um 1800 bis etwa 1835."
+         },
+         {
+          "type": "choice",
+          "prompt": "Welche Epoche ist die jüngste?",
+          "options": [
+           "Weimarer Klassik",
+           "Naturalismus",
+           "Neue Sachlichkeit"
+          ],
+          "answer": 2,
+          "explain": "Die Neue Sachlichkeit gehört in die Zeit der Weimarer Republik, 1919 bis 1933."
+         }
+        ]
+       },
+       {
+        "heading": "Vorsichtig zuordnen",
+        "narration": [
+         "Ein Gedicht von 1800 handelt von Sehnsucht und Nacht. Das Jahr allein beweist noch nichts, denn um 1800 gibt es **Klassik und Romantik** zugleich. Die **Merkmale** Sehnsucht und Nacht sprechen für die Romantik. Datum plus Merkmale ergeben eine gute Einordnung."
+        ],
+        "challenge": {
+         "prompt": "Warum genügt das Jahr 1800 nicht für die Einordnung eines Werks?",
+         "options": [
+          "Damals gab es mehrere Richtungen zugleich.",
+          "Damals wurde kaum etwas geschrieben.",
+          "Damals hatte kein Werk einen Autor."
+         ],
+         "answer": 0,
+         "explain": "Klassik und Romantik bestanden nebeneinander. Erst die Merkmale entscheiden."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welche Formulierung ist am besten?",
+          "options": [
+           "«Die Sehnsucht nach der Ferne ist typisch romantisch.»",
+           "«Alles aus dieser Zeit ist romantisch.»",
+           "«Der Autor hat beschlossen, Romantiker zu sein.»"
+          ],
+          "answer": 0,
+          "explain": "Hier wird ein Merkmal genannt und mit der Epoche verbunden."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Epoche",
+       "definition": "Zeitraum, in dem viele Werke gemeinsame Merkmale zeigen"
+      },
+      {
+       "term": "Strömung",
+       "definition": "Richtung in der Literatur, die neben anderen gleichzeitig bestehen kann"
+      },
+      {
+       "term": "Zeitgeist",
+       "definition": "Denken und Lebensgefühl, das viele Menschen einer Zeit teilen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Epochen können sich überlappen.",
+       "isTrue": true,
+       "explain": "Die Romantik beginnt, während die Klassik noch andauert."
+      },
+      {
+       "statement": "Ein Werk kann Merkmale mehrerer Epochen haben.",
+       "isTrue": true,
+       "explain": "Darum braucht jede Zuordnung Gründe aus dem Text."
+      },
+      {
+       "statement": "Die Autoren haben ihre Epoche immer selbst benannt.",
+       "isTrue": false,
+       "explain": "Viele Namen entstanden erst später in der Literaturgeschichte."
+      },
+      {
+       "statement": "Alle Werke aus dem gleichen Jahr gehören zur gleichen Epoche.",
+       "isTrue": false,
+       "explain": "Biedermeier und Vormärz zeigen, dass es gleichzeitig verschiedene Richtungen gibt."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist eine literarische Epoche?",
+       "options": [
+        "Das Geburtsjahr eines berühmten Autors",
+        "Eine Sammlung aller Werke eines einzigen Autors",
+        "Ein Zeitraum mit gemeinsamen Merkmalen vieler Werke"
+       ],
+       "answer": 2,
+       "explain": "Entscheidend sind gemeinsame Themen, Formen und Werte."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Mehrere Richtungen, die gleichzeitig bestehen, nennt man ___.",
+       "answer": "Strömungen",
+       "hint": "Das Wort passt auch zu Wasser."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Epochen in der richtigen Folge",
+       "items": [
+        "Barock",
+        "Aufklärung",
+        "Romantik",
+        "Realismus",
+        "Expressionismus",
+        "Exilliteratur"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Welche zwei Richtungen bestanden gleichzeitig vor 1848?",
+       "options": [
+        "Barock und Naturalismus",
+        "Aufklärung und Exilliteratur",
+        "Biedermeier und Vormärz"
+       ],
+       "answer": 2,
+       "explain": "Beide liegen in der ersten Hälfte des 19. Jahrhunderts."
+      },
+      {
+       "question": "Welcher Autor wird zwischen Klassik und Romantik eingeordnet?",
+       "options": [
+        "Andreas Gryphius",
+        "Gerhart Hauptmann",
+        "Heinrich von Kleist"
+       ],
+       "answer": 2,
+       "explain": "Gryphius gehört zum Barock, Hauptmann zum Naturalismus."
+      },
+      {
+       "question": "Welche Reihenfolge der Epochen stimmt?",
+       "options": [
+        "Romantik, Aufklärung, Barock",
+        "Aufklärung, Romantik, Naturalismus",
+        "Realismus, Klassik, Aufklärung"
+       ],
+       "answer": 1,
+       "explain": "Aufklärung 18. Jh., Romantik um 1800, Naturalismus ab etwa 1880."
+      },
+      {
+       "question": "Worauf stützt sich eine gute Zuordnung zu einer Epoche?",
+       "options": [
+        "Nur auf den Titel des Werks",
+        "Auf den Geschmack der Lesenden",
+        "Auf Merkmale im Werk und die Zeit"
+       ],
+       "answer": 2,
+       "explain": "Beides zusammen ergibt eine begründete Einordnung."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Barock: Alles ist vergänglich",
+     "lernziele": [
+      "deutsch-23"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Wikipedia – Barockliteratur, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Die Zeit.** Der Barock dauert ungefähr von 1600 bis 1720. Der **Dreissigjährige Krieg** (1618–1648) verwüstet grosse Gebiete. Zugleich feiern die Fürstenhöfe prächtige Feste.",
+      "**Das Lebensgefühl.** Drei lateinische Formeln fassen es zusammen: **vanitas** (alles ist vergänglich), **memento mori** (denk an den Tod) und **carpe diem** (nutze den Tag). Menschen sehen das kurze Diesseits vor dem ewigen Jenseits.",
+      "**Die Form.** Man liebt strenge Formen und starke Gegensätze, zum Beispiel im Sonett. Der lange Vers der Zeit, der **Alexandriner**, hat in der Mitte einen Einschnitt. So stehen Gegensätze in den zwei Hälften einander gegenüber. Martin Opitz gab 1624 im «Buch von der Deutschen Poeterey» Regeln für deutsche Dichtung.",
+      "**Werke.** Andreas Gryphius: «Es ist alles eitel», «Tränen des Vaterlandes» (1636). Hans Jakob Christoffel von Grimmelshausen: «Der abenteuerliche Simplicissimus» (1668), ein Schelmenroman über den Krieg."
+     ],
+     "intro": {
+      "hook": "Dreissig Jahre Krieg, Hunger und Pest. Wie schreibt man da über das Leben?",
+      "why": "",
+      "goals": [
+       "Du kennst Zeit, Lebensgefühl, Merkmale und Werke des Barock."
+      ]
+     },
+     "keyPoints": [
+      "Barock heisst: Krieg und Pracht, Lebenslust und Tod, und das in strenger Form voller Gegensätze."
+     ],
+     "examples": [
+      {
+       "concept": "Vanitas bei Gryphius",
+       "example": "«Du siehst, wohin du siehst, nur Eitelkeit auf Erden.» («Es ist alles eitel»)"
+      },
+      {
+       "concept": "Schelmenroman",
+       "example": "Der einfache Simplicissimus erlebt den Krieg von unten."
+      },
+      {
+       "concept": "Carpe diem",
+       "example": "«Heute wollen wir singen, morgen sind wir Staub.» (erfunden)"
+      }
+     ],
+     "story": {
+      "title": "Barock: Alles ist vergänglich",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Glanz und Asche",
+        "narration": [
+         "Gryphius schreibt: «Du siehst, wohin du siehst, nur **Eitelkeit** auf Erden.» Was heute gebaut wird, kann morgen zerstört sein. Er hat den Krieg selbst erlebt. **Eitelkeit** meint hier, dass nichts auf der Welt Bestand hat."
+        ],
+        "challenge": {
+         "prompt": "Was meint Gryphius mit «nur Eitelkeit auf Erden»?",
+         "options": [
+          "Alle Menschen sind eingebildet.",
+          "Nichts Irdisches hat Bestand.",
+          "Die Erde ist besonders schön."
+         ],
+         "answer": 1,
+         "explain": "Im Barock bedeutet «eitel» nichtig und vergänglich."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Ein Gemälde zeigt Blumen, Goldmünzen und einen Totenkopf. Welcher barocke Gedanke steckt dahinter?",
+          "options": [
+           "memento mori",
+           "Die Lust auf Reisen",
+           "Der Glaube an den Fortschritt"
+          ],
+          "answer": 0,
+          "explain": "Der Totenkopf erinnert zwischen schönen Dingen an den Tod."
+         }
+        ]
+       },
+       {
+        "heading": "Gegensätze in strenger Form",
+        "narration": [
+         "Der barocke Vers hat oft zwei Hälften: Was blüht | wird welken. Was lacht | wird weinen. Diese **Antithetik** zeigt eine zerrissene Welt: **Diesseits** gegen **Jenseits**, Lust gegen Tod. Die strenge Form gibt dem Chaos eine Ordnung."
+        ],
+        "challenge": {
+         "prompt": "Warum passt ein Vers mit Einschnitt in der Mitte gut zum Barock?",
+         "options": [
+          "Er macht das Gedicht möglichst kurz.",
+          "Er erlaubt es, ohne Regeln zu schreiben.",
+          "Er stellt Gegensätze einander gegenüber."
+         ],
+         "answer": 2,
+         "explain": "Jede Vershälfte trägt eine Seite, zum Beispiel Leben und Tod."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welches Werk ist ein Roman über den Dreissigjährigen Krieg?",
+          "options": [
+           "Es ist alles eitel",
+           "Der abenteuerliche Simplicissimus",
+           "Nathan der Weise"
+          ],
+          "answer": 1,
+          "explain": "Grimmelshausens Roman erschien 1668. «Es ist alles eitel» ist ein Gedicht, «Nathan der Weise» ein späteres Drama."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "vanitas",
+       "definition": "lateinisch für Eitelkeit: Alles Irdische ist vergänglich"
+      },
+      {
+       "term": "memento mori",
+       "definition": "lateinisch: Denk daran, dass du sterben musst"
+      },
+      {
+       "term": "carpe diem",
+       "definition": "lateinisch: Nutze den Tag"
+      },
+      {
+       "term": "Alexandriner",
+       "definition": "langer Vers mit sechs betonten Silben und einem Einschnitt in der Mitte"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Eitel» bedeutet im Barock «vergänglich, nichtig».",
+       "isTrue": true,
+       "explain": "Gemeint ist nicht ein Mensch, der gern in den Spiegel schaut."
+      },
+      {
+       "statement": "Der Dreissigjährige Krieg prägt viele Werke des Barock.",
+       "isTrue": true,
+       "explain": "«Tränen des Vaterlandes» und «Simplicissimus» handeln davon."
+      },
+      {
+       "statement": "Barockdichter schrieben ohne feste Regeln.",
+       "isTrue": false,
+       "explain": "Strenge Formen wie das Sonett waren gerade typisch."
+      },
+      {
+       "statement": "Carpe diem bedeutet «Denk an den Tod».",
+       "isTrue": false,
+       "explain": "Das heisst memento mori. Carpe diem heisst «Nutze den Tag»."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Merkmale passen zum Barock?",
+       "options": [
+        "Technik, Grossstadt, Zeitungssprache",
+        "Kindheit, Mundart, offener Schluss",
+        "Vergänglichkeit, Gegensätze, strenge Form"
+       ],
+       "answer": 2,
+       "explain": "Krieg, Tod und die Ordnung der Form prägen die Zeit."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Der Gedanke, dass alles Irdische vergänglich ist, heisst ___.",
+       "answer": "vanitas",
+       "hint": "Das englische Wort «vanity» ist damit verwandt."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Was regelte Martin Opitz 1624 in seinem Buch?",
+       "options": [
+        "Wie man einen Krieg beendet",
+        "Wie man Bibeln druckt",
+        "Wie man auf Deutsch dichten soll"
+       ],
+       "answer": 2,
+       "explain": "Das «Buch von der Deutschen Poeterey» gab der deutschen Dichtung Regeln."
+      },
+      {
+       "question": "Welche Übersetzung stimmt?",
+       "options": [
+        "memento mori: Nutze den Tag",
+        "carpe diem: Nutze den Tag",
+        "vanitas: Denk an den Tod"
+       ],
+       "answer": 1,
+       "explain": "Memento mori heisst «Denk an den Tod», vanitas «Eitelkeit»."
+      },
+      {
+       "question": "Ein Gedicht nennt Ruhm, Schönheit und Reichtum und sagt am Ende: alles Staub. Zu welcher Epoche passt es am besten?",
+       "options": [
+        "Realismus",
+        "Barock",
+        "Neue Sachlichkeit"
+       ],
+       "answer": 1,
+       "explain": "Die Vergänglichkeit alles Irdischen ist das grosse Thema des Barock."
+      },
+      {
+       "question": "Wer schrieb «Tränen des Vaterlandes»?",
+       "options": [
+        "Andreas Gryphius",
+        "Martin Opitz",
+        "Gotthold Ephraim Lessing"
+       ],
+       "answer": 0,
+       "explain": "Gryphius beklagt darin 1636 das Elend des Krieges."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Aufklärung und Empfindsamkeit",
+     "lernziele": [
+      "deutsch-23"
+     ],
+     "sources": [
+      {
+       "source": 3,
+       "location": "Wikipedia – Aufklärung (Literatur), CC BY-SA 4.0"
+      },
+      {
+       "source": 4,
+       "location": "Wikipedia – Empfindsamkeit, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Die Zeit.** Die Aufklärung prägt das 18. Jahrhundert, ungefähr von 1720 bis 1800. Das **Bürgertum** wird stärker und liest mehr: Bücher, Zeitschriften, Fabeln.",
+      "**Die Ideen.** Die **Vernunft** soll alles prüfen, auch Kirche und Herrscher. Der Mensch ist lernfähig und soll erzogen werden. Dazu gehört **Toleranz** zwischen den Religionen. Literatur soll nützen und erfreuen.",
+      "**Werke.** Gotthold Ephraim Lessing: «Minna von Barnhelm» (1767), «Emilia Galotti» (1772), «Nathan der Weise» (1779). Christian Fürchtegott Gellert schrieb beliebte Fabeln.",
+      "**Empfindsamkeit** (ungefähr 1740–1790). Neben der Vernunft zählt das Gefühl: Freundschaft, Rührung, inneres Erleben. Beliebt sind Briefromane, zum Beispiel von Sophie von La Roche, und die Lyrik von Friedrich Gottlieb Klopstock."
+     ],
+     "intro": {
+      "hook": "Nicht glauben, weil es jemand befiehlt, sondern selbst denken: Das war damals neu und mutig.",
+      "why": "",
+      "goals": [
+       "Du kennst die Ziele der Aufklärung, ihre Werke und die Empfindsamkeit als Gegenstück."
+      ]
+     },
+     "keyPoints": [
+      "Aufklärung: Vernunft, Erziehung, Toleranz. Die Empfindsamkeit ergänzt sie durch das Gefühl."
+     ],
+     "examples": [
+      {
+       "concept": "Toleranz",
+       "example": "«Nathan der Weise»: Ein jüdischer Kaufmann wirbt für die Achtung aller Religionen."
+      },
+      {
+       "concept": "Lehre in kurzer Form",
+       "example": "Die Fabel zeigt an Tieren, wie Menschen handeln sollen."
+      },
+      {
+       "concept": "Gefühl in Briefen",
+       "example": "Im Briefroman erzählen Figuren direkt von ihrem Inneren."
+      }
+     ],
+     "story": {
+      "title": "Aufklärung und Empfindsamkeit",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Der Mut, selbst zu denken",
+        "narration": [
+         "Im Zentrum steht die **Vernunft**. Eine Regel gilt nicht, weil sie alt ist, sondern weil sie überzeugt. Auf der Bühne zeigt Lessing das in «Nathan der Weise»: Nicht die Herkunft macht einen Menschen gut, sondern sein **Handeln**. Das Ziel ist **Toleranz**."
+        ],
+        "challenge": {
+         "prompt": "Welche Botschaft passt zu Lessings «Nathan der Weise»?",
+         "options": [
+          "Menschen sollen jeder Autorität ohne Fragen gehorchen.",
+          "Menschen sollen die Natur mehr lieben als die Vernunft.",
+          "Menschen sollen einander trotz verschiedener Religion achten."
+         ],
+         "answer": 2,
+         "explain": "Das Drama von 1779 wirbt für Toleranz zwischen den Religionen."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Warum war die Fabel in der Aufklärung beliebt?",
+          "options": [
+           "Sie lehrt etwas in kurzer Form.",
+           "Sie zeigt den Krieg sehr genau.",
+           "Sie hat kein verständliches Ende."
+          ],
+          "answer": 0,
+          "explain": "Eine Geschichte mit Lehre passt zum Ziel, die Menschen zu erziehen."
+         },
+         {
+          "type": "choice",
+          "prompt": "Ein Stück fragt: «Darf ein Fürst tun, was er will?» Welche Haltung der Aufklärung zeigt sich?",
+          "options": [
+           "Todessehnsucht",
+           "Kritik an der Macht",
+           "Flucht in die Märchenwelt"
+          ],
+          "answer": 1,
+          "explain": "Auch Herrscher müssen sich vor der Vernunft rechtfertigen."
+         }
+        ]
+       },
+       {
+        "heading": "Auch das Herz zählt",
+        "narration": [
+         "Nicht alle fanden die Vernunft genug. In der **Empfindsamkeit** weint man gemeinsam, schreibt lange Briefe und pflegt Freundschaften. Das ist kein Kampf gegen die Aufklärung: Das **Gefühl** soll den Menschen ebenso besser machen."
+        ],
+        "challenge": {
+         "prompt": "Welche Form passt besonders gut zur Empfindsamkeit?",
+         "options": [
+          "Der Gesetzestext",
+          "Der Briefroman",
+          "Der Kriegsbericht"
+         ],
+         "answer": 1,
+         "explain": "In Briefen sprechen Figuren unmittelbar von ihren Gefühlen."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Die Strömung des 18. Jahrhunderts, die Gefühl, Freundschaft und Rührung betont, heisst ___.",
+          "answers": [
+           "Empfindsamkeit",
+           "empfindsamkeit"
+          ],
+          "hint": "Im Wort steckt «empfinden».",
+          "explain": "Sie ergänzt die Vernunft der Aufklärung durch das Gefühl."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Aufklärung",
+       "definition": "Bewegung des 18. Jahrhunderts, die auf Vernunft und eigenes Denken setzt"
+      },
+      {
+       "term": "Toleranz",
+       "definition": "Achtung vor Menschen mit anderem Glauben oder anderer Meinung"
+      },
+      {
+       "term": "Empfindsamkeit",
+       "definition": "Strömung des 18. Jahrhunderts, die Gefühl und Freundschaft betont"
+      },
+      {
+       "term": "Fabel",
+       "definition": "kurze lehrhafte Erzählung, in der oft Tiere wie Menschen handeln"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die Literatur der Aufklärung will auch erziehen.",
+       "isTrue": true,
+       "explain": "Fabeln und Dramen sollen zu besserem Handeln anregen."
+      },
+      {
+       "statement": "Die Empfindsamkeit liegt zeitlich innerhalb der Aufklärungszeit.",
+       "isTrue": true,
+       "explain": "Gefühl und Vernunft ergänzen sich im gleichen Jahrhundert."
+      },
+      {
+       "statement": "In «Nathan der Weise» gewinnt eine Religion über die anderen.",
+       "isTrue": false,
+       "explain": "Das Stück wirbt dafür, dass die Religionen einander achten."
+      },
+      {
+       "statement": "Aufklärer verlangten blinden Gehorsam.",
+       "isTrue": false,
+       "explain": "Sie forderten, alles mit der eigenen Vernunft zu prüfen."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welches Schlagwort passt zur Aufklärung?",
+       "options": [
+        "Vernunft",
+        "Vergänglichkeit",
+        "Traum"
+       ],
+       "answer": 0,
+       "explain": "Vergänglichkeit ist barock, der Traum spielt in der Romantik eine grosse Rolle."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Achtung vor anderen Religionen heisst ___.",
+       "answer": "Toleranz",
+       "hint": "Das lateinische Verb dazu heisst «ertragen, dulden»."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Welches Werk stammt von Lessing?",
+       "options": [
+        "Emilia Galotti",
+        "Simplicissimus",
+        "Die Räuber"
+       ],
+       "answer": 0,
+       "explain": "«Emilia Galotti» erschien 1772. «Simplicissimus» ist von Grimmelshausen, «Die Räuber» von Schiller."
+      },
+      {
+       "question": "Welche Gesellschaftsschicht wird im 18. Jahrhundert zum wichtigen Publikum?",
+       "options": [
+        "Die Ritter",
+        "Die Fabrikarbeiter",
+        "Das Bürgertum"
+       ],
+       "answer": 2,
+       "explain": "Das Bürgertum las Zeitschriften, Romane und Fabeln."
+      },
+      {
+       "question": "Was soll Literatur nach Meinung der Aufklärung leisten?",
+       "options": [
+        "Nur den König unterhalten",
+        "Nützen und erfreuen",
+        "Die Vernunft ausschalten"
+       ],
+       "answer": 1,
+       "explain": "Lehre und Vergnügen sollen zusammenkommen."
+      },
+      {
+       "question": "Wann war die Zeit der Aufklärung ungefähr?",
+       "options": [
+        "1600 bis 1650",
+        "1850 bis 1890",
+        "1720 bis 1800"
+       ],
+       "answer": 2,
+       "explain": "Sie prägt das 18. Jahrhundert."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Sturm und Drang: das Herz gegen die Regeln",
+     "lernziele": [
+      "deutsch-23"
+     ],
+     "sources": [
+      {
+       "source": 5,
+       "location": "Wikipedia – Sturm und Drang, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Die Zeit.** Ungefähr 1765 bis 1785. Die Autoren sind meistens zwischen zwanzig und dreissig. Der Name stammt von einem Drama von Friedrich Maximilian Klinger (1776).",
+      "**Die Haltung.** Im Zentrum steht das **Genie**: ein Mensch, der aus sich selbst schafft und keine Regeln braucht. Wichtig sind Gefühl, **Natur** und Freiheit, der Gegner ist jede Autorität, die den Einzelnen einengt. Vorbild ist Shakespeare.",
+      "**Die Sprache.** Ausrufe, halbe Sätze und Kraftausdrücke zeigen die Erregung. Im Drama wechseln Orte und Zeiten frei.",
+      "**Werke.** Johann Wolfgang Goethe: «Götz von Berlichingen» (1773), «Die Leiden des jungen Werthers» (1774), das Gedicht «Prometheus». Friedrich Schiller: «Die Räuber» (1781), «Kabale und Liebe» (1784). Jakob Michael Reinhold Lenz: «Der Hofmeister» (1774)."
+     ],
+     "intro": {
+      "hook": "Junge Autoren haben genug von Regeln. Sie wollen fühlen, schreien und frei sein.",
+      "why": "",
+      "goals": [
+       "Du kennst Zeit, Haltung, Sprache und Werke des Sturm und Drang."
+      ]
+     },
+     "keyPoints": [
+      "Sturm und Drang: Gefühl, Genie und Natur gegen Regeln und Autorität."
+     ],
+     "examples": [
+      {
+       "concept": "Auflehnung gegen die Götter",
+       "example": "«Ich kenne nichts Ärmer’s / Unter der Sonn’ als euch Götter» (Goethe, «Prometheus»)"
+      },
+      {
+       "concept": "Gefühl ohne Mass",
+       "example": "Werther zerbricht an seiner Liebe."
+      },
+      {
+       "concept": "Sprache der Erregung",
+       "example": "«Ha! Und du – du wagst es!» (erfunden)"
+      }
+     ],
+     "story": {
+      "title": "Sturm und Drang: das Herz gegen die Regeln",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Trotz gegen den Himmel",
+        "narration": [
+         "In Goethes «Prometheus» redet der Titan Prometheus, eine Gestalt der griechischen Sage, mit dem höchsten Gott Zeus: «Ich kenne nichts **Ärmer’s** / Unter der Sonn’ als euch Götter». Er bittet nicht, er **spottet**. Geholfen hat ihm nur das eigene Herz, darum dankt er keinem Gott. So klingt das **Genie**."
+        ],
+        "challenge": {
+         "prompt": "In Goethes «Prometheus» heisst es: «Ich kenne nichts Ärmer’s / Unter der Sonn’ als euch Götter». Was ist daran typisch für den Sturm und Drang?",
+         "options": [
+          "Ein Einzelner lehnt sich gegen die Autorität auf.",
+          "Ein Einzelner bittet demütig um Vergebung.",
+          "Ein Einzelner denkt ruhig über sein Geld nach."
+         ],
+         "answer": 0,
+         "explain": "Wer die Götter arm nennt, verweigert ihnen jede Ehrfurcht."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welcher Satz klingt am meisten nach Sturm und Drang?",
+          "options": [
+           "«Nach genauer Prüfung stimme ich dem Vorschlag zu.»",
+           "«Frei will ich sein! Frei – oder sterben!»",
+           "«Der Zug kam um acht Uhr an, es regnete leicht.»"
+          ],
+          "answer": 1,
+          "explain": "Ausruf, abgebrochener Satz und grosses Gefühl sind typisch. Alle drei Sätze sind erfunden."
+         }
+        ]
+       },
+       {
+        "heading": "Werther und die Räuber",
+        "narration": [
+         "Werther schreibt Briefe voller Natur und **Gefühl**, bis ihn die Liebe zerstört. In Schillers «Die Räuber» führt Karl Moor eine Räuberbande gegen eine ungerechte Ordnung an. Beide Helden sind **gross im Fühlen** und scheitern an der Welt."
+        ],
+        "challenge": {
+         "prompt": "Was verbindet Werther und Karl Moor aus «Die Räuber»?",
+         "options": [
+          "Sie geraten mit ihrem starken Gefühl in Konflikt mit der Welt.",
+          "Sie lösen ihre Probleme durch ruhige Vernunft.",
+          "Sie leben glücklich und angepasst am Hof."
+         ],
+         "answer": 0,
+         "explain": "Beide fügen sich nicht ein und scheitern daran."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Woher hat der Sturm und Drang seinen Namen?",
+          "options": [
+           "Von einem Gemälde",
+           "Von einem Theaterstück",
+           "Von einem Unwetter"
+          ],
+          "answer": 1,
+          "explain": "Klingers Drama von 1776 trug diesen Titel."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Genie",
+       "definition": "Mensch, der aus eigener Kraft schafft und sich keinen Regeln unterwirft"
+      },
+      {
+       "term": "Sturm und Drang",
+       "definition": "Jugendbewegung in der Literatur, ungefähr 1765 bis 1785"
+      },
+      {
+       "term": "Autorität",
+       "definition": "Person oder Einrichtung, die Gehorsam verlangt"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Shakespeare war für die Stürmer und Dränger ein Vorbild.",
+       "isTrue": true,
+       "explain": "Seine Dramen halten sich nicht an die strengen Theaterregeln."
+      },
+      {
+       "statement": "«Werther» ist ein Werk über überwältigendes Gefühl.",
+       "isTrue": true,
+       "explain": "Die Hauptfigur leidet an einer unerfüllten Liebe."
+      },
+      {
+       "statement": "Das Genie befolgt die Regeln besonders genau.",
+       "isTrue": false,
+       "explain": "Das Genie schafft aus sich selbst und braucht keine Regeln."
+      },
+      {
+       "statement": "Sturm und Drang war eine Bewegung älterer Gelehrter.",
+       "isTrue": false,
+       "explain": "Getragen wurde sie vor allem von jungen Autoren."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Begriffe gehören zum Sturm und Drang?",
+       "options": [
+        "Vanitas, Jenseits, Alexandriner",
+        "Reportage, Alltag, Angestellte",
+        "Genie, Gefühl, Natur"
+       ],
+       "answer": 2,
+       "explain": "Die Begriffe um Vergänglichkeit sind barock, Reportage gehört zur Neuen Sachlichkeit."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Ein Mensch, der aus sich selbst schafft und keine Regeln braucht, heisst im Sturm und Drang ___.",
+       "answer": "Genie",
+       "hint": "Man nennt heute auch sehr begabte Menschen so."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Welches Werk gehört zum Sturm und Drang?",
+       "options": [
+        "Götz von Berlichingen",
+        "Nathan der Weise",
+        "Der Schimmelreiter"
+       ],
+       "answer": 0,
+       "explain": "Goethes «Götz» von 1773 bricht mit den strengen Theaterregeln."
+      },
+      {
+       "question": "Wogegen richtet sich der Sturm und Drang?",
+       "options": [
+        "Gegen Natur und Gefühl",
+        "Gegen Shakespeare und das Theater",
+        "Gegen starre Regeln und Autoritäten"
+       ],
+       "answer": 2,
+       "explain": "Natur, Gefühl und Shakespeare werden gerade verehrt."
+      },
+      {
+       "question": "Ein Drama von 1775 springt frei zwischen Orten, und die Figuren fluchen. Wie ordnest du es ein?",
+       "options": [
+        "Sturm und Drang",
+        "Weimarer Klassik",
+        "Barock"
+       ],
+       "answer": 0,
+       "explain": "Lose Form und Kraftsprache passen zu den Jahren um 1775."
+      },
+      {
+       "question": "Wer schrieb «Kabale und Liebe»?",
+       "options": [
+        "Friedrich Schiller",
+        "Jakob Michael Reinhold Lenz",
+        "Friedrich Gottlieb Klopstock"
+       ],
+       "answer": 0,
+       "explain": "Das Drama von 1784 gehört zu Schillers frühen Werken."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Weimarer Klassik: Mass und Menschlichkeit",
+     "lernziele": [
+      "deutsch-23"
+     ],
+     "sources": [
+      {
+       "source": 6,
+       "location": "Wikipedia – Weimarer Klassik, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Die Zeit.** Man rechnet sie oft von Goethes Italienreise 1786 bis zu seinem Tod 1832. Im engeren Sinn meint man die Zusammenarbeit von **Goethe und Schiller** von 1794 bis 1805. Auch Wieland und Herder wirkten in Weimar.",
+      "**Der Hintergrund.** Die **Französische Revolution** begann 1789 mit Hoffnung und führte zum Terror. Schiller zog daraus den Schluss: Der Mensch muss zuerst innerlich reifen. Helfen soll dabei die Kunst, das nennt man **ästhetische Erziehung**.",
+      "**Die Ideale.** **Humanität**, Harmonie, Mass. Vernunft und Gefühl sollen im Gleichgewicht sein. Vorbild ist die griechische Antike, die Johann Joachim Winckelmann mit «edle Einfalt» und «stille Grösse» beschrieb. Die Form ist klar und streng.",
+      "**Werke.** Goethe: «Iphigenie auf Tauris». Schiller: «Wallenstein», «Wilhelm Tell», die Ballade «Die Bürgschaft»."
+     ],
+     "intro": {
+      "hook": "In Frankreich rollen Köpfe. In Weimar fragt man, wie der Mensch ohne Gewalt besser werden kann.",
+      "why": "",
+      "goals": [
+       "Du kennst Zeit, Ideale, Formen und Werke der Weimarer Klassik."
+      ]
+     },
+     "keyPoints": [
+      "Klassik: Ausgleich von Vernunft und Gefühl, Vorbild Antike, Ziel Menschlichkeit, strenge Form."
+     ],
+     "examples": [
+      {
+       "concept": "Ideal in einem Satz",
+       "example": "«Edel sei der Mensch, / Hilfreich und gut!» (Goethe, «Das Göttliche»)"
+      },
+      {
+       "concept": "Lösung ohne Gewalt",
+       "example": "Iphigenie überzeugt durch Wahrheit und Menschlichkeit."
+      },
+      {
+       "concept": "Treue als Wert",
+       "example": "«Die Bürgschaft»: Ein Freund steht für den anderen ein."
+      }
+     ],
+     "story": {
+      "title": "Weimarer Klassik: Mass und Menschlichkeit",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Edel, hilfreich, gut",
+        "narration": [
+         "Goethe schreibt in «Das Göttliche»: «**Edel** sei der Mensch, / **Hilfreich** und **gut**!» Das ist eine Forderung: Der Mensch kann sich selbst zum Guten bilden. Es braucht dafür weder Drohung noch Strafe, sondern **Humanität**."
+        ],
+        "challenge": {
+         "prompt": "Was drückt «Edel sei der Mensch, hilfreich und gut!» aus?",
+         "options": [
+          "Ein Ideal, nach dem der Mensch streben soll",
+          "Ein Lob auf den Adel und seine Vorrechte",
+          "Ein Spott über Menschen, die helfen"
+         ],
+         "answer": 0,
+         "explain": "«Edel» meint hier die innere Haltung, nicht den Stand."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Iphigenie sagt dem König die Wahrheit, statt ihn zu betrügen. Welches klassische Ideal zeigt sie?",
+          "options": [
+           "Menschlichkeit und Aufrichtigkeit",
+           "Rache und Masslosigkeit",
+           "Spott und Gleichgültigkeit"
+          ],
+          "answer": 0,
+          "explain": "Sie vertraut darauf, dass auch der andere menschlich handeln kann."
+         }
+        ]
+       },
+       {
+        "heading": "Nach der Revolution",
+        "narration": [
+         "1789 ruft man in Paris nach Freiheit, wenige Jahre später herrscht der **Terror**. Schiller fragt: Sind die Menschen für die Freiheit schon bereit? Seine Antwort: Zuerst muss die **Kunst** sie bilden. Im Spiel mit dem Schönen lernen sie, Gefühl und Vernunft zu **versöhnen**."
+        ],
+        "challenge": {
+         "prompt": "Warum setzte Schiller auf die Kunst?",
+         "options": [
+          "Sie soll den Menschen für die Freiheit reifen lassen.",
+          "Sie soll den Menschen von der Politik ablenken.",
+          "Sie soll den Menschen zum Kampf anstacheln."
+         ],
+         "answer": 0,
+         "explain": "Das ist die Idee der ästhetischen Erziehung."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welches Ereignis prägte das Denken der Klassik besonders?",
+          "options": [
+           "Der Dreissigjährige Krieg",
+           "Der Erste Weltkrieg",
+           "Die Französische Revolution"
+          ],
+          "answer": 2,
+          "explain": "Hoffnung und Terror der Revolution fielen in diese Zeit."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Humanität",
+       "definition": "Menschlichkeit: Achtung vor der Würde jedes Menschen"
+      },
+      {
+       "term": "ästhetische Erziehung",
+       "definition": "Schillers Idee, dass Kunst den Menschen innerlich reifen lässt"
+      },
+      {
+       "term": "Antike",
+       "definition": "griechisches und römisches Altertum, Vorbild der Klassik"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die Klassik sucht das Gleichgewicht von Vernunft und Gefühl.",
+       "isTrue": true,
+       "explain": "Weder kalter Verstand noch masslose Leidenschaft soll herrschen."
+      },
+      {
+       "statement": "Die griechische Antike war ein Vorbild der Klassik.",
+       "isTrue": true,
+       "explain": "Man bewunderte Einfachheit, Mass und Ruhe ihrer Kunst."
+      },
+      {
+       "statement": "Goethe und Schiller wollten die Gesellschaft durch Terror ändern.",
+       "isTrue": false,
+       "explain": "Der Terror in Frankreich schreckte sie ab. Sie setzten auf innere Bildung."
+      },
+      {
+       "statement": "Klassische Dramen haben eine möglichst wilde Sprache.",
+       "isTrue": false,
+       "explain": "Die Sprache ist gebunden, klar und beherrscht."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Beschreibung passt zur Weimarer Klassik?",
+       "options": [
+        "Traum, Nacht, offene Form",
+        "Harmonie, Antike, strenge Form",
+        "Auflehnung, Kraftwort, Regelbruch"
+       ],
+       "answer": 1,
+       "explain": "Traum und Nacht gehören zur Romantik, Auflehnung zum Sturm und Drang."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Das Ideal der Menschlichkeit heisst in der Klassik ___.",
+       "answer": "Humanität",
+       "hint": "Das Fremdwort kommt vom lateinischen «humanus»."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Wer arbeitete von 1794 bis 1805 eng zusammen?",
+       "options": [
+        "Lessing und Gellert",
+        "Gryphius und Opitz",
+        "Goethe und Schiller"
+       ],
+       "answer": 2,
+       "explain": "Schillers Tod 1805 beendete diese Zusammenarbeit."
+      },
+      {
+       "question": "Was fanden die Klassiker in der Antike?",
+       "options": [
+        "Ein Vorbild für Mass und Schönheit",
+        "Ein Beispiel für Regellosigkeit",
+        "Ein Muster für Reportagen"
+       ],
+       "answer": 0,
+       "explain": "«Edle Einfalt» und «stille Grösse» waren die Stichworte dazu."
+      },
+      {
+       "question": "Welches Werk gehört zur Weimarer Klassik?",
+       "options": [
+        "Die Räuber",
+        "Iphigenie auf Tauris",
+        "Minna von Barnhelm"
+       ],
+       "answer": 1,
+       "explain": "«Die Räuber» gehört zum Sturm und Drang, «Minna von Barnhelm» zur Aufklärung."
+      },
+      {
+       "question": "Wie unterscheidet sich die Klassik vom Sturm und Drang?",
+       "options": [
+        "Sie zügelt das Gefühl durch das Mass.",
+        "Sie lehnt die Kunst grundsätzlich ab.",
+        "Sie kennt nur das Gefühl."
+       ],
+       "answer": 0,
+       "explain": "In der Klassik sollen Gefühl und Vernunft im Gleichgewicht sein."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Romantik: Sehnsucht und Nacht",
+     "lernziele": [
+      "deutsch-23"
+     ],
+     "sources": [
+      {
+       "source": 7,
+       "location": "Wikipedia – Deutsche Romantik, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Die Zeit.** Ungefähr 1796 bis 1835. Man spricht von Gruppen in Jena (Novalis, Brüder Schlegel, Tieck) und Heidelberg (Arnim, Brentano) und von der Spätromantik (Eichendorff, E. T. A. Hoffmann).",
+      "**Die Themen.** **Sehnsucht**, Ferne und Wandern, **Natur** und Nacht, Traum, Mittelalter, Märchen und Volkslied. Das Zeichen der Sehnsucht ist die **Blaue Blume** von Novalis. Es gibt auch eine dunkle Seite: Wahnsinn und Unheimliches.",
+      "**Die Form.** Die Gattungen dürfen sich mischen: Gedichte im Roman, Musik in der Erzählung. Das **Fragment**, also das Unfertige, ist erlaubt. In der **romantischen Ironie** zerstört der Text seine eigene Illusion.",
+      "**Werke.** Joseph von Eichendorff: «Aus dem Leben eines Taugenichts». E. T. A. Hoffmann: «Der Sandmann». Die «Kinder- und Hausmärchen» der Brüder Grimm und die Liedersammlung «Des Knaben Wunderhorn» von Arnim und Brentano."
+     ],
+     "intro": {
+      "hook": "Hinter der sichtbaren Welt liegt eine zweite. Man erreicht sie im Traum, im Märchen, im Gedicht.",
+      "why": "",
+      "goals": [
+       "Du kennst Zeit, Themen, Formen und Werke der Romantik."
+      ]
+     },
+     "keyPoints": [
+      "Romantik: Sehnsucht nach dem Unendlichen, in Natur, Traum und Märchen, in offener Form."
+     ],
+     "examples": [
+      {
+       "concept": "Zauber in den Dingen",
+       "example": "«Schläft ein Lied in allen Dingen» (Eichendorff, «Wünschelrute»)"
+      },
+      {
+       "concept": "Nachtseite",
+       "example": "«Der Sandmann»: Kindheitsangst wird zu Wahn."
+      },
+      {
+       "concept": "Volkspoesie",
+       "example": "«Des Knaben Wunderhorn», eine Sammlung alter Lieder"
+      }
+     ],
+     "story": {
+      "title": "Romantik: Sehnsucht und Nacht",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Das Lied in den Dingen",
+        "narration": [
+         "Eichendorffs «Wünschelrute» lautet: «Schläft ein **Lied** in allen Dingen, / Die da träumen fort und fort, / Und die Welt hebt an zu **singen**, / Triffst du nur das **Zauberwort**.» In allem steckt ein Geheimnis. Die Dichtung kann es wecken."
+        ],
+        "challenge": {
+         "prompt": "«Und die Welt hebt an zu singen, triffst du nur das Zauberwort.» Was traut Eichendorff der Dichtung zu?",
+         "options": [
+          "Sie weckt das Verborgene in der Welt.",
+          "Sie beweist die Gesetze der Natur.",
+          "Sie warnt vor Zauberei und Musik."
+         ],
+         "answer": 0,
+         "explain": "Das richtige Wort bringt das schlafende Lied der Dinge zum Klingen."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welches Motiv passt zu einem romantischen Gedicht?",
+          "options": [
+           "Ein Angestellter zählt Geld im Büro.",
+           "Ein Wanderer hört nachts ein fernes Horn.",
+           "Ein Forscher misst die Länge einer Strasse."
+          ],
+          "answer": 1,
+          "explain": "Nacht, Ferne und Klang wecken Sehnsucht."
+         }
+        ]
+       },
+       {
+        "heading": "Die Nachtseite",
+        "narration": [
+         "Nicht alles ist Mondschein. In Hoffmanns «Der Sandmann» verfolgt die Hauptfigur Nathanael eine **Angst aus der Kindheit**. Man weiss nicht sicher, was wirklich geschieht und was er sich einbildet. Diese **Unsicherheit** macht die Geschichte unheimlich."
+        ],
+        "challenge": {
+         "prompt": "Warum wirkt «Der Sandmann» unheimlich?",
+         "options": [
+          "Die Geschichte erklärt jedes Ereignis wissenschaftlich.",
+          "Die Geschichte spielt nur bei hellem Tag.",
+          "Wirklichkeit und Einbildung lassen sich nicht trennen."
+         ],
+         "answer": 2,
+         "explain": "Wahrnehmung und Wahn gehen ineinander über."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Ein Roman enthält Lieder, Briefe und ein Märchen und bleibt am Ende offen. Warum ist das romantisch?",
+          "options": [
+           "Weil nur kurze Texte romantisch sind",
+           "Weil Gattungen gemischt werden",
+           "Weil strenge Regeln befolgt werden"
+          ],
+          "answer": 1,
+          "explain": "Mischung und offene Form sind typisch für die Romantik."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Blaue Blume",
+       "definition": "Symbol der Romantik für die Sehnsucht nach dem Unerreichbaren"
+      },
+      {
+       "term": "Fragment",
+       "definition": "Text, der mit Absicht unfertig oder offen bleibt"
+      },
+      {
+       "term": "romantische Ironie",
+       "definition": "Ein Text macht sich selbst als erfunden erkennbar und bricht die Illusion"
+      },
+      {
+       "term": "Nachtseite",
+       "definition": "die dunkle Seite der Romantik mit Angst, Wahnsinn und Unheimlichem"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die Romantik interessiert sich für Märchen und Volkslieder.",
+       "isTrue": true,
+       "explain": "Die Brüder Grimm sammelten Märchen, Arnim und Brentano Lieder."
+      },
+      {
+       "statement": "Romantische Texte können unheimlich sein.",
+       "isTrue": true,
+       "explain": "Hoffmanns «Der Sandmann» zeigt die Nachtseite."
+      },
+      {
+       "statement": "In der Literatur heisst «romantisch» einfach «mit Kerzen und Liebe».",
+       "isTrue": false,
+       "explain": "Gemeint ist eine Epoche mit Sehnsucht, Traum, Natur und Geheimnis."
+      },
+      {
+       "statement": "Romantiker trennten die Gattungen streng.",
+       "isTrue": false,
+       "explain": "Sie mischten Gedicht, Erzählung und Musik gern."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Wer sammelte «Des Knaben Wunderhorn»?",
+       "options": [
+        "Goethe und Schiller",
+        "Jacob und Wilhelm Grimm",
+        "Arnim und Brentano"
+       ],
+       "answer": 2,
+       "explain": "Die Brüder Grimm sammelten Märchen, Arnim und Brentano Lieder."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Das Symbol der romantischen Sehnsucht ist die Blaue ___.",
+       "answer": "Blume",
+       "hint": "Man findet sie auf einer Wiese."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Wofür steht die Blaue Blume?",
+       "options": [
+        "Für den Sieg der Vernunft",
+        "Für die Sehnsucht nach dem Unerreichbaren",
+        "Für die Armut der Arbeiter"
+       ],
+       "answer": 1,
+       "explain": "Das Symbol stammt von Novalis."
+      },
+      {
+       "question": "Welches Werk ist romantisch?",
+       "options": [
+        "Emilia Galotti",
+        "Der Hofmeister",
+        "Aus dem Leben eines Taugenichts"
+       ],
+       "answer": 2,
+       "explain": "Eichendorffs Taugenichts zieht singend in die Ferne."
+      },
+      {
+       "question": "Welche Zeit bewunderten viele Romantiker?",
+       "options": [
+        "Das Zeitalter der Maschinen",
+        "Das Mittelalter",
+        "Die Zukunft"
+       ],
+       "answer": 1,
+       "explain": "Sie sahen darin eine Welt voller Glauben, Lieder und Geheimnisse."
+      },
+      {
+       "question": "Ein Erzähler sagt mitten in der Geschichte: «Das habe ich mir übrigens nur ausgedacht.» Wie heisst dieses Verfahren in der Romantik?",
+       "options": [
+        "memento mori",
+        "romantische Ironie",
+        "ästhetische Erziehung"
+       ],
+       "answer": 1,
+       "explain": "Der Text bricht seine eigene Illusion."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Biedermeier und Vormärz",
+     "lernziele": [
+      "deutsch-23"
+     ],
+     "sources": [
+      {
+       "source": 8,
+       "location": "Wikipedia – Biedermeier, CC BY-SA 4.0"
+      },
+      {
+       "source": 9,
+       "location": "Wikipedia – Vormärz, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Die Zeit.** Nach dem **Wiener Kongress** 1815 stellen die Fürsten die alte Ordnung wieder her. Die Karlsbader Beschlüsse von 1819 bringen strenge **Zensur**. 1848 bricht die **Märzrevolution** aus. Davor liegen Biedermeier und Vormärz.",
+      "**Biedermeier.** Rückzug ins Private: Familie, Heimat, Natur, Ordnung und stille Trauer. Annette von Droste-Hülshoff: «Die Judenbuche» (1842). Adalbert Stifter: «Bunte Steine». Auch Eduard Mörike und Franz Grillparzer rechnet man oft dazu.",
+      "**Vormärz.** Literatur soll die Politik verändern: Freiheit, Einheit, Gerechtigkeit. Heinrich Heine: «Deutschland. Ein Wintermärchen». Georg Büchner: «Woyzeck» und die Flugschrift «Der Hessische Landbote». Zur Gruppe «Junges Deutschland» gehörten politische Autoren, deren Schriften verboten wurden."
+     ],
+     "intro": {
+      "hook": "Gleiche Zeit, gleiche Zensur, zwei Antworten: Die einen ziehen die Vorhänge zu, die anderen schreiben Flugblätter.",
+      "why": "",
+      "goals": [
+       "Du kannst Biedermeier und Vormärz unterscheiden und beide aus der gleichen Zeit erklären."
+      ]
+     },
+     "keyPoints": [
+      "Beide Richtungen reagieren auf Zensur und Unfreiheit: das Biedermeier mit Rückzug, der Vormärz mit Protest."
+     ],
+     "examples": [
+      {
+       "concept": "Ruf des Vormärz",
+       "example": "«Friede den Hütten! Krieg den Palästen!» (Büchner, «Der Hessische Landbote»)"
+      },
+      {
+       "concept": "Heimweh und Sorge",
+       "example": "«Denk ich an Deutschland in der Nacht, / Dann bin ich um den Schlaf gebracht» (Heine, «Nachtgedanken»)"
+      },
+      {
+       "concept": "Biedermeier",
+       "example": "Das Kleine und Stille in Natur und Haus wird wichtig."
+      }
+     ],
+     "story": {
+      "title": "Biedermeier und Vormärz",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Zwei Antworten auf ein Verbot",
+        "narration": [
+         "Stell dir vor, jeder Zeitungsartikel wird vor dem Druck geprüft. Eine Autorin schreibt nun über Garten und Familie: **Rückzug**. Ein Autor lässt seine Flugschrift heimlich drucken: **Protest**. Beide leben unter der gleichen **Zensur**."
+        ],
+        "challenge": {
+         "prompt": "«Friede den Hütten! Krieg den Palästen!» Zu welcher Richtung gehört dieser Aufruf?",
+         "options": [
+          "Zum Vormärz",
+          "Zum Biedermeier",
+          "Zum Barock"
+         ],
+         "answer": 0,
+         "explain": "Der Ruf stellt Arme gegen Reiche. Er steht in Büchners Flugschrift «Der Hessische Landbote»."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Ein Text von 1835 beschreibt liebevoll einen stillen Abend in der Stube. Was passt?",
+          "options": [
+           "Biedermeier",
+           "Vormärz",
+           "Sturm und Drang"
+          ],
+          "answer": 0,
+          "explain": "Das Private und Geborgene ist typisch für das Biedermeier."
+         }
+        ]
+       },
+       {
+        "heading": "Denken an Deutschland",
+        "narration": [
+         "Heine lebt in Paris und schreibt: «Denk ich an **Deutschland** in der Nacht, / Dann bin ich um den **Schlaf** gebracht». Er vermisst die Mutter und die Heimat. Viele Deutsche hören in den Versen auch die Sorge um ein **unfreies Land**."
+        ],
+        "challenge": {
+         "prompt": "Warum lebte Heine seit 1831 in Paris?",
+         "options": [
+          "Seine Familie besass dort ein grosses Schloss.",
+          "Seine Texte waren in Deutschland politisch unerwünscht.",
+          "Seine Sprache war von Geburt an Französisch."
+         ],
+         "answer": 1,
+         "explain": "Zensur und politischer Druck trieben mehrere Autoren ins Ausland."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welches Werk zeigt einen einfachen Soldaten, der an Armut und Demütigung zerbricht?",
+          "options": [
+           "Wilhelm Tell",
+           "Woyzeck",
+           "Bunte Steine"
+          ],
+          "answer": 1,
+          "explain": "Büchner macht einen Menschen ganz unten zur Hauptfigur."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Zensur",
+       "definition": "staatliche Kontrolle und Verbot von Texten"
+      },
+      {
+       "term": "Biedermeier",
+       "definition": "Zeit von 1815 bis 1848, geprägt vom Rückzug ins Private"
+      },
+      {
+       "term": "Vormärz",
+       "definition": "politische Literatur vor der Märzrevolution von 1848"
+      },
+      {
+       "term": "Restauration",
+       "definition": "Wiederherstellung der alten Fürstenordnung nach 1815"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Biedermeier und Vormärz liegen in der gleichen Zeit.",
+       "isTrue": true,
+       "explain": "Beide gehören in die Jahrzehnte vor 1848."
+      },
+      {
+       "statement": "Heine und Büchner mussten ihre Heimat verlassen.",
+       "isTrue": true,
+       "explain": "Heine ging 1831 nach Paris, Büchner floh 1835."
+      },
+      {
+       "statement": "Der Vormärz heisst so, weil die Werke im Frühling spielen.",
+       "isTrue": false,
+       "explain": "Gemeint ist die Zeit vor der Revolution im März 1848."
+      },
+      {
+       "statement": "Die Dichter des Biedermeier riefen zum Aufstand auf.",
+       "isTrue": false,
+       "explain": "Typisch für das Biedermeier ist der Rückzug ins Private."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welches Ereignis beendet die Zeit von Biedermeier und Vormärz?",
+       "options": [
+        "Der Wiener Kongress 1815",
+        "Der Kriegsausbruch 1914",
+        "Die Märzrevolution 1848"
+       ],
+       "answer": 2,
+       "explain": "Der Wiener Kongress steht am Anfang dieser Zeit."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Staatliches Verbieten und Kontrollieren von Texten heisst ___.",
+       "answer": "Zensur",
+       "hint": "Das Wort klingt wie eine Schulnote."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Was ist die gemeinsame Ursache von Rückzug und Protest vor 1848?",
+       "options": [
+        "Ein Mangel an Papier",
+        "Ein Verbot des Theaters",
+        "Unfreiheit und Zensur"
+       ],
+       "answer": 2,
+       "explain": "Die Fürsten unterdrückten nach 1815 politische Freiheit."
+      },
+      {
+       "question": "Wer schrieb «Die Judenbuche»?",
+       "options": [
+        "Heinrich Heine",
+        "Annette von Droste-Hülshoff",
+        "Georg Büchner"
+       ],
+       "answer": 1,
+       "explain": "Die Erzählung erschien 1842."
+      },
+      {
+       "question": "Was wollten die Autoren des Vormärz?",
+       "options": [
+        "Die Politik mit Literatur verändern",
+        "Die alte Ordnung schützen",
+        "Nur noch über Blumen schreiben"
+       ],
+       "answer": 0,
+       "explain": "Sie forderten Freiheit und Gerechtigkeit."
+      },
+      {
+       "question": "Was geschah 1819 mit den Karlsbader Beschlüssen?",
+       "options": [
+        "Die Pressefreiheit wurde eingeführt.",
+        "Das Biedermeier wurde verboten.",
+        "Die Zensur wurde verschärft."
+       ],
+       "answer": 2,
+       "explain": "Die Fürsten wollten freiheitliche Schriften unterdrücken."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Realismus: die Welt, ein wenig verklärt",
+     "lernziele": [
+      "deutsch-23"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Die Zeit.** Ungefähr 1848 bis 1890. Nach der gescheiterten Revolution wenden sich die Autoren dem bürgerlichen Alltag zu. Man nennt die Epoche **poetischer** oder **bürgerlicher Realismus**.",
+      "**Die Haltung.** Die Wirklichkeit wird glaubwürdig dargestellt, aber nicht einfach abgebildet. Die Dichtung wählt aus und verschönert ein wenig, das nennt man **Verklärung**. Das Hässliche und grosses Elend bleiben eher am Rand. **Humor** schafft Abstand zu den Schwächen der Menschen.",
+      "**Die Themen.** Der einzelne Mensch in Familie, Dorf und Gesellschaft: Ehre, Ehe, Besitz, Heimat. Die beliebte Form ist die Novelle.",
+      "**Werke.** Gottfried Keller: «Der grüne Heinrich», «Die Leute von Seldwyla». Theodor Storm: «Der Schimmelreiter» (1888). Theodor Fontane: «Effi Briest». Conrad Ferdinand Meyer: «Das Amulett»."
+     ],
+     "intro": {
+      "hook": "Die Revolution ist gescheitert. Jetzt schaut die Literatur genau hin, aber mit Nachsicht.",
+      "why": "",
+      "goals": [
+       "Du kennst Zeit, Merkmale und Werke des poetischen Realismus."
+      ]
+     },
+     "keyPoints": [
+      "Realismus: Alltag und Gesellschaft glaubwürdig, aber ausgewählt, mit Humor und leichter Verklärung."
+     ],
+     "examples": [
+      {
+       "concept": "Gesellschaft und Ehe",
+       "example": "«Effi Briest»: Eine junge Frau zerbricht an den Regeln ihrer Gesellschaft."
+      },
+      {
+       "concept": "Mensch und Natur",
+       "example": "«Der Schimmelreiter»: Ein Deichgraf kämpft gegen Meer und Aberglauben."
+      },
+      {
+       "concept": "Humor",
+       "example": "Die Bürger von Kellers erfundenem Ort Seldwyla machen viele Dummheiten."
+      }
+     ],
+     "story": {
+      "title": "Realismus: die Welt, ein wenig verklärt",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Genau, aber nicht grob",
+        "narration": [
+         "Ein erfundenes Beispiel: Eine Familie verliert ihr Geld. Ein Realist erzählt von den Blicken der Nachbarn, vom alten Sofa und vom Stolz des Vaters, mit feinem **Humor**. Hunger und Schmutz deutet er nur an. Das ist **Verklärung**: wahr, aber **gemildert**."
+        ],
+        "challenge": {
+         "prompt": "Woran erkennst du die Verklärung in einer realistischen Erzählung?",
+         "options": [
+          "Das Schlimmste wird nur angedeutet.",
+          "Das Schlimmste wird genau ausgemalt.",
+          "Die Geschichte spielt im Märchenland."
+         ],
+         "answer": 0,
+         "explain": "Die Wirklichkeit bleibt erkennbar, aber die Härten werden gemildert."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Warum ist Humor im Realismus wichtig?",
+          "options": [
+           "Er ersetzt die ganze Handlung.",
+           "Er schafft Abstand zu menschlichen Schwächen.",
+           "Er zeigt, dass alles erfunden ist."
+          ],
+          "answer": 1,
+          "explain": "Mit Humor sieht man Fehler klar, ohne die Figuren zu verurteilen."
+         }
+        ]
+       },
+       {
+        "heading": "Der Einzelne und die anderen",
+        "narration": [
+         "Effi Briest heiratet jung einen älteren Mann. Jahre später wird eine frühere Affäre entdeckt. Ihr Mann handelt nach den **Regeln der Gesellschaft**, obwohl er selbst daran zweifelt. Fontane zeigt, wie **Ehre** und Konvention Menschen zerstören."
+        ],
+        "challenge": {
+         "prompt": "Welcher Konflikt ist in «Effi Briest» zentral?",
+         "options": [
+          "Das persönliche Glück gegen die Regeln der Gesellschaft",
+          "Der Kampf eines Ritters gegen einen grausamen König",
+          "Die Suche eines Dichters nach der Blauen Blume"
+         ],
+         "answer": 0,
+         "explain": "Ehre und Konvention zählen mehr als das Glück der Menschen."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welches Werk spielt an der Küste und handelt von einem Deichgrafen?",
+          "options": [
+           "Effi Briest",
+           "Der Schimmelreiter",
+           "Der grüne Heinrich"
+          ],
+          "answer": 1,
+          "explain": "Storms Novelle von 1888 erzählt von Hauke Haien."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "poetischer Realismus",
+       "definition": "deutschsprachige Literatur von etwa 1848 bis 1890 über den bürgerlichen Alltag"
+      },
+      {
+       "term": "Verklärung",
+       "definition": "Darstellung, die Wirklichkeit auswählt und etwas schöner zeigt"
+      },
+      {
+       "term": "Bürgertum im Realismus",
+       "definition": "die mittlere Gesellschaftsschicht, deren Leben im Zentrum steht"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Der poetische Realismus bildet die Welt nicht einfach ab.",
+       "isTrue": true,
+       "explain": "Er wählt aus und verklärt."
+      },
+      {
+       "statement": "Zwei wichtige Autoren des Realismus kommen aus der Schweiz.",
+       "isTrue": true,
+       "explain": "Gottfried Keller und Conrad Ferdinand Meyer stammen aus Zürich."
+      },
+      {
+       "statement": "Im Realismus spielen vor allem Götter und Ritter die Hauptrollen.",
+       "isTrue": false,
+       "explain": "Im Zentrum stehen Menschen aus dem bürgerlichen Alltag."
+      },
+      {
+       "statement": "Der Realismus zeigt Elend und Hässliches möglichst ungeschönt.",
+       "isTrue": false,
+       "explain": "Das tut erst der Naturalismus."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Wann war der poetische Realismus ungefähr?",
+       "options": [
+        "1848 bis 1890",
+        "1720 bis 1800",
+        "1910 bis 1925"
+       ],
+       "answer": 0,
+       "explain": "Er beginnt nach der gescheiterten Revolution von 1848."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Wenn Wirklichkeit ausgewählt und etwas schöner gezeigt wird, spricht man von ___.",
+       "answer": "Verklärung",
+       "hint": "Im Wort steckt «klar»."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Wer schrieb «Die Leute von Seldwyla»?",
+       "options": [
+        "Gottfried Keller",
+        "Theodor Storm",
+        "Theodor Fontane"
+       ],
+       "answer": 0,
+       "explain": "Seldwyla ist ein erfundener Ort des Zürchers Keller."
+      },
+      {
+       "question": "Welche Form war im Realismus besonders beliebt?",
+       "options": [
+        "Die Novelle",
+        "Die Flugschrift",
+        "Das barocke Sonett"
+       ],
+       "answer": 0,
+       "explain": "Storm, Keller und Meyer schrieben viele Novellen."
+      },
+      {
+       "question": "Was unterscheidet den Realismus von der Romantik?",
+       "options": [
+        "Er wendet sich dem Alltag zu.",
+        "Er erzählt nur von der Nacht.",
+        "Er mischt alle Gattungen."
+       ],
+       "answer": 0,
+       "explain": "Statt Traum und Wunder stehen Gesellschaft und Familie im Zentrum."
+      },
+      {
+       "question": "Was bedeutet «Verklärung»?",
+       "options": [
+        "Der Text erklärt ein Fremdwort.",
+        "Die Wahrheit wird ganz verschwiegen.",
+        "Die Wirklichkeit wird gemildert gezeigt."
+       ],
+       "answer": 2,
+       "explain": "Die Welt bleibt erkennbar, aber das Härteste tritt zurück."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Naturalismus: das Elend ungeschönt",
+     "lernziele": [
+      "deutsch-23"
+     ],
+     "sources": [
+      {
+       "source": 10,
+       "location": "Wikipedia – Naturalismus (Literatur), CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Die Zeit.** Ungefähr 1880 bis 1900. Fabriken, schnell wachsende Städte und Armut prägen das Leben. Die **Naturwissenschaften** haben grossen Erfolg, und die Literatur will ebenso genau beobachten.",
+      "**Das Menschenbild.** Der Mensch ist nicht frei. **Vererbung**, **Milieu** (soziale Umgebung) und Zeit bestimmen ihn. Das heisst **Determinismus**. Hauptfiguren sind nun Arbeiter, Trinker, arme Familien.",
+      "**Die Sprache.** Figuren reden, wie man wirklich redet: Dialekt, Stammeln, halbe Sätze. Im **Sekundenstil** wird ein Vorgang fast so langsam erzählt, wie er abläuft. Arno Holz fasste das Ziel in eine Formel: «Kunst = Natur − x». Das x, also die Abweichung, soll möglichst klein sein.",
+      "**Werke.** Gerhart Hauptmann: «Vor Sonnenaufgang» (1889), «Die Weber» (1892), «Bahnwärter Thiel». Arno Holz und Johannes Schlaf: «Die Familie Selicke» (1890)."
+     ],
+     "intro": {
+      "hook": "Kunst soll so genau sein wie eine Messung. Auch wenn es stinkt und wehtut.",
+      "why": "",
+      "goals": [
+       "Du kennst Zeit, Menschenbild, Sprache und Werke des Naturalismus."
+      ]
+     },
+     "keyPoints": [
+      "Naturalismus: genaue Abbildung, soziale Not, Mensch als Produkt von Vererbung und Milieu."
+     ],
+     "examples": [
+      {
+       "concept": "Gruppe als Held",
+       "example": "«Die Weber»: Hungernde Weber erheben sich gegen die Fabrikanten."
+      },
+      {
+       "concept": "Sprache",
+       "example": "Figuren sprechen Dialekt statt Bühnendeutsch."
+      },
+      {
+       "concept": "Sekundenstil",
+       "example": "«Ein Tropfen. Noch einer. Dann nichts.» (erfunden)"
+      }
+     ],
+     "story": {
+      "title": "Naturalismus: das Elend ungeschönt",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Die Formel",
+        "narration": [
+         "«Kunst = Natur − **x**» schrieb Arno Holz. Stell dir eine Zeichnung eines Gesichts vor. Ganz genau wie das Gesicht ist sie nie: Dieser Unterschied ist das **x**. Die Kunst soll es möglichst **klein** halten, also sehr genau abbilden."
+        ],
+        "challenge": {
+         "prompt": "Was fordert die Formel «Kunst = Natur − x»?",
+         "options": [
+          "Kunst soll der Natur möglichst gleichen.",
+          "Kunst soll möglichst wenig Natur zeigen.",
+          "Kunst soll nur von Mathematik handeln."
+         ],
+         "answer": 0,
+         "explain": "Das x ist die Abweichung. Je kleiner sie ist, desto näher kommt die Kunst der Natur."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was wäre typischer Sekundenstil?",
+          "options": [
+           "Zehn Jahre werden in einem Satz erzählt.",
+           "Der Erzähler erklärt die Moral.",
+           "Jedes Ticken, jeder Atemzug wird genannt."
+          ],
+          "answer": 2,
+          "explain": "Der Vorgang wird beinahe in Echtzeit erzählt."
+         }
+        ]
+       },
+       {
+        "heading": "Wer ist schuld?",
+        "narration": [
+         "Ein Kind wächst mit einem trinkenden Vater in einem feuchten Keller auf und beginnt selbst zu trinken. Ein Moralist sagt: «Selber schuld.» Ein Naturalist fragt nach **Vererbung** und **Milieu**. Das ist **Determinismus**, und es ist auch eine Anklage gegen die Zustände."
+        ],
+        "challenge": {
+         "prompt": "Wie erklärt ein naturalistisches Drama den Absturz eines Trinkers?",
+         "options": [
+          "Durch Herkunft und Umgebung",
+          "Durch den Zorn der Götter",
+          "Durch seinen freien Entschluss"
+         ],
+         "answer": 0,
+         "explain": "Vererbung und Milieu sind die Ursachen, nicht Götter oder freier Wille."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was ist neu an «Die Weber»?",
+          "options": [
+           "Eine ganze Gruppe steht im Zentrum.",
+           "Die Hauptfigur ist ein König.",
+           "Das Stück hat keine Sprache."
+          ],
+          "answer": 0,
+          "explain": "Nicht ein einzelner Held, sondern die Masse der Armen trägt die Handlung."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Determinismus",
+       "definition": "Lehre, dass der Mensch durch Ursachen bestimmt und nicht frei ist"
+      },
+      {
+       "term": "Milieu",
+       "definition": "soziale Umgebung, in der ein Mensch aufwächst und lebt"
+      },
+      {
+       "term": "Sekundenstil",
+       "definition": "Erzählweise, die einen Vorgang fast in Echtzeit wiedergibt"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Im Naturalismus dürfen Figuren Dialekt sprechen.",
+       "isTrue": true,
+       "explain": "So klingt die Sprache wie im wirklichen Leben."
+      },
+      {
+       "statement": "Der Naturalismus geht weiter als der poetische Realismus.",
+       "isTrue": true,
+       "explain": "Er zeigt Elend und Hässliches ungeschönt."
+      },
+      {
+       "statement": "Im Naturalismus ist jeder Mensch ganz frei in seinen Entscheidungen.",
+       "isTrue": false,
+       "explain": "Vererbung, Milieu und Zeit bestimmen ihn."
+      },
+      {
+       "statement": "Hauptmanns «Die Weber» handelt vom Leben am Königshof.",
+       "isTrue": false,
+       "explain": "Das Drama zeigt arme Weber und ihren Aufstand."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Begriffe gehören zum Naturalismus?",
+       "options": [
+        "Harmonie, Antike, Mass",
+        "Milieu, Vererbung, Dialekt",
+        "Blaue Blume, Traum, Ironie"
+       ],
+       "answer": 1,
+       "explain": "Harmonie und Antike gehören zur Klassik, Traum und Blaue Blume zur Romantik."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die soziale Umgebung eines Menschen heisst im Naturalismus ___.",
+       "answer": "Milieu",
+       "hint": "Ein französisches Wort, wörtlich «Mitte»."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Wer schrieb «Bahnwärter Thiel»?",
+       "options": [
+        "Gerhart Hauptmann",
+        "Theodor Fontane",
+        "Arno Holz"
+       ],
+       "answer": 0,
+       "explain": "Hauptmann ist der bekannteste Autor des deutschen Naturalismus."
+      },
+      {
+       "question": "Was unterscheidet Naturalismus und poetischen Realismus?",
+       "options": [
+        "Der Naturalismus meidet arme Figuren.",
+        "Der Naturalismus schreibt nur in Versen.",
+        "Der Naturalismus verklärt nicht."
+       ],
+       "answer": 2,
+       "explain": "Er zeigt Not und Hässliches direkt."
+      },
+      {
+       "question": "Was heisst «Determinismus»?",
+       "options": [
+        "Der Mensch ist frei von allen Ursachen.",
+        "Der Mensch kann die Zukunft sehen.",
+        "Der Mensch ist durch Ursachen bestimmt."
+       ],
+       "answer": 2,
+       "explain": "Im Naturalismus sind das vor allem Vererbung und Milieu."
+      },
+      {
+       "question": "Welche Wissenschaften waren Vorbild für den Naturalismus?",
+       "options": [
+        "Die Sprachen der Antike",
+        "Die Lehren der Kirche",
+        "Die Naturwissenschaften"
+       ],
+       "answer": 2,
+       "explain": "Genaues Beobachten sollte auch für die Kunst gelten."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Jahrhundertwende und Expressionismus",
+     "lernziele": [
+      "deutsch-23"
+     ],
+     "sources": [
+      {
+       "source": 11,
+       "location": "Wikipedia – Expressionismus (Literatur), CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Um 1900.** Gegen den Naturalismus entstehen neue Richtungen. Der **Impressionismus** hält flüchtige Sinneseindrücke fest. Der **Symbolismus** sucht Schönheit und Andeutung (Stefan George, Hugo von Hofmannsthal, Rainer Maria Rilke). In der **Wiener Moderne** erforscht Arthur Schnitzler die Seele, zur gleichen Zeit wie Sigmund Freud.",
+      "**Expressionismus** (ungefähr 1910–1925). Junge Autoren drücken aus, was innen brennt: Angst, Wut, Hoffnung auf einen neuen Menschen. Themen sind **Grossstadt**, Weltende, Krieg, Wahnsinn, der Streit mit den Vätern.",
+      "**Die Form.** Der **Reihungsstil** stellt lose Bilder nebeneinander, als geschähe alles zugleich. Man zeigt auch das Hässliche: Verfall, Krankheit, Leichen. Die Sprache verkürzt und verzerrt.",
+      "**Werke.** Jakob van Hoddis: «Weltende» (1911). Georg Heym und Georg Trakl («Grodek»). Gottfried Benn: «Morgue» (1912). Auch Franz Kafkas «Die Verwandlung» wird manchmal dazugezählt, steht aber für sich."
+     ],
+     "intro": {
+      "hook": "Um 1900 wankt alles: das Ich, die Sprache, die Welt. Zehn Jahre später schreit man es heraus.",
+      "why": "",
+      "goals": [
+       "Du kennst die Strömungen um 1900 und Merkmale und Werke des Expressionismus."
+      ]
+     },
+     "keyPoints": [
+      "Expressionismus: Ausdruck innerer Not in zerrissenen Bildern von Stadt, Krieg und Untergang."
+     ],
+     "examples": [
+      {
+       "concept": "Reihungsstil",
+       "example": "«Dem Bürger fliegt vom spitzen Kopf der Hut, / In allen Lüften hallt es wie Geschrei.» (van Hoddis, «Weltende»)"
+      },
+      {
+       "concept": "Symbolismus",
+       "example": "Rilkes Gedicht «Der Panther»: Ein Tier steht für ein gefangenes Leben."
+      },
+      {
+       "concept": "Wiener Moderne",
+       "example": "Schnitzlers «Lieutenant Gustl» (1900) zeigt nur die Gedanken einer Figur."
+      }
+     ],
+     "story": {
+      "title": "Jahrhundertwende und Expressionismus",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Der Hut fliegt, die Welt geht unter",
+        "narration": [
+         "«Dem Bürger fliegt vom spitzen Kopf der **Hut**, / In allen Lüften hallt es wie **Geschrei**.» So beginnt «Weltende» von van Hoddis. Kleines und Schreckliches stehen **nebeneinander**, als wäre beides gleich wichtig. Das wirkt komisch und bedrohlich zugleich."
+        ],
+        "challenge": {
+         "prompt": "«Dem Bürger fliegt vom spitzen Kopf der Hut, / In allen Lüften hallt es wie Geschrei.» Was ist daran expressionistisch?",
+         "options": [
+          "Lose Bilder zeigen eine Welt aus den Fugen.",
+          "Genaue Masse zeigen eine geordnete Welt.",
+          "Lange Sätze erklären die Ursache des Sturms."
+         ],
+         "answer": 0,
+         "explain": "Die Bilder stehen ohne Erklärung nebeneinander. Das ist der Reihungsstil."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Ein Gedicht von 1912 zeigt eine Stadt als brüllendes Ungeheuer. Welche Strömung passt?",
+          "options": [
+           "Expressionismus",
+           "Biedermeier",
+           "Weimarer Klassik"
+          ],
+          "answer": 0,
+          "explain": "Grossstadt als Bedrohung und verzerrte Bilder sind typisch expressionistisch."
+         }
+        ]
+       },
+       {
+        "heading": "Eindruck oder Ausdruck?",
+        "narration": [
+         "Ein Maler malt das Licht auf dem See, genau wie es gerade flimmert: **Impression**, ein Eindruck von aussen. Ein anderer malt den See blutrot, weil er Angst hat: **Expression**, ein Ausdruck von innen. Bei Texten ist es gleich."
+        ],
+        "challenge": {
+         "prompt": "Ein Text beschreibt nur, wie Licht und Geräusche eines Nachmittags wirken. Wozu passt er eher?",
+         "options": [
+          "Zum Expressionismus",
+          "Zum Vormärz",
+          "Zum Impressionismus"
+         ],
+         "answer": 2,
+         "explain": "Flüchtige Sinneseindrücke stehen im Zentrum."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Wofür interessierte sich die Wiener Moderne besonders?",
+          "options": [
+           "Für das Leben der Ritter",
+           "Für Regeln der Landwirtschaft",
+           "Für das Innere des Menschen"
+          ],
+          "answer": 2,
+          "explain": "Träume, Triebe und verborgene Gedanken rückten in den Blick."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Impressionismus",
+       "definition": "Strömung um 1900, die flüchtige Sinneseindrücke festhält"
+      },
+      {
+       "term": "Expressionismus",
+       "definition": "Strömung von etwa 1910 bis 1925, die inneres Erleben übersteigert ausdrückt"
+      },
+      {
+       "term": "Reihungsstil",
+       "definition": "lose aneinandergestellte Bilder ohne erkennbaren Zusammenhang"
+      },
+      {
+       "term": "Wiener Moderne",
+       "definition": "Literatur in Wien um 1900, die das Innere des Menschen erforscht"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Im Expressionismus gilt auch das Hässliche als Stoff für Gedichte.",
+       "isTrue": true,
+       "explain": "Benns «Morgue» spielt zum Beispiel im Leichenhaus."
+      },
+      {
+       "statement": "Viele Expressionisten ahnten oder erlebten den Ersten Weltkrieg.",
+       "isTrue": true,
+       "explain": "Georg Trakls «Grodek» ist nach einem Schlachtort benannt."
+      },
+      {
+       "statement": "Impressionismus und Expressionismus sind zwei Wörter für das Gleiche.",
+       "isTrue": false,
+       "explain": "Der eine hält Eindrücke von aussen fest, der andere drückt Inneres aus."
+      },
+      {
+       "statement": "Der Expressionismus sucht Ruhe und klassisches Mass.",
+       "isTrue": false,
+       "explain": "Er sucht Übersteigerung, Bruch und Aufschrei."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welches Werk gehört zum Expressionismus?",
+       "options": [
+        "Die Weber",
+        "Weltende",
+        "Effi Briest"
+       ],
+       "answer": 1,
+       "explain": "«Die Weber» ist naturalistisch, «Effi Briest» realistisch."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Lose aneinandergestellte Bilder nennt man ___.",
+       "answer": "Reihungsstil",
+       "hint": "Die Bilder stehen hintereinander wie Leute beim Warten."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Welche Themen sind typisch expressionistisch?",
+       "options": [
+        "Familie, Garten, Ordnung",
+        "Grossstadt, Krieg, Untergang",
+        "Antike, Mass, Harmonie"
+       ],
+       "answer": 1,
+       "explain": "Garten und Ordnung passen zum Biedermeier, Antike zur Klassik."
+      },
+      {
+       "question": "Wer schrieb «Lieutenant Gustl»?",
+       "options": [
+        "Arthur Schnitzler",
+        "Georg Trakl",
+        "Stefan George"
+       ],
+       "answer": 0,
+       "explain": "Die Novelle von 1900 gehört zur Wiener Moderne."
+      },
+      {
+       "question": "Was bewirkt der Reihungsstil?",
+       "options": [
+        "Alles scheint gleichzeitig zu geschehen.",
+        "Die Welt wirkt geordnet.",
+        "Die Handlung wird logisch erklärt."
+       ],
+       "answer": 0,
+       "explain": "Die Bilder stehen lose nebeneinander, ohne Ursache und Folge."
+      },
+      {
+       "question": "Wie steht Kafka zum Expressionismus?",
+       "options": [
+        "Er wird teilweise dazugezählt, steht aber für sich.",
+        "Er hat die Strömung als Gegner bekämpft und verboten.",
+        "Er lebte hundert Jahre vor dieser Strömung."
+       ],
+       "answer": 0,
+       "explain": "Seine Werke passen in keine Schublade ganz."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Weimarer Republik: sachlich und modern",
+     "lernziele": [
+      "deutsch-23"
+     ],
+     "sources": [
+      {
+       "source": 12,
+       "location": "Wikipedia – Neue Sachlichkeit (Literatur), CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Die Zeit.** In der **Weimarer Republik** (1919–1933) gibt es Demokratie, Radio, Kino und Reklame, aber auch Inflation und Arbeitslosigkeit.",
+      "**Neue Sachlichkeit.** Man schreibt **nüchtern**, genau und verständlich, oft wie in einer **Reportage**. Hauptfiguren sind Angestellte, Arbeitslose, junge Frauen in der Grossstadt, Soldaten. Joseph Roth schrieb 1927, das Wichtigste sei «das Beobachtete».",
+      "**Werke.** Erich Maria Remarque: «Im Westen nichts Neues» (1929). Hans Fallada: «Kleiner Mann – was nun?» (1932). Irmgard Keun: «Das kunstseidene Mädchen» (1932). Erich Kästner: «Fabian» (1931).",
+      "**Der moderne Roman.** Andere suchen neue Formen. Alfred Döblins «Berlin Alexanderplatz» (1929) klebt Zeitungstexte, Lieder und Reklame ein: **Montage**. Dazu kommen Thomas Manns «Der Zauberberg» (1924) und Kafkas «Der Process» (1925)."
+     ],
+     "intro": {
+      "hook": "Nach dem Krieg will niemand mehr Pathos. Gefragt sind Fakten, Tempo, Alltag.",
+      "why": "",
+      "goals": [
+       "Du kennst die Neue Sachlichkeit und wichtige moderne Romane der Zeit von 1919 bis 1933."
+      ]
+     },
+     "keyPoints": [
+      "Neue Sachlichkeit beobachtet nüchtern den Alltag. Der moderne Roman zeigt mit neuen Formen eine unübersichtliche Welt."
+     ],
+     "examples": [
+      {
+       "concept": "Nüchterner Ton",
+       "example": "«Er verlor die Stelle. Es war Dienstag.» (erfunden)"
+      },
+      {
+       "concept": "Kleine Leute",
+       "example": "«Kleiner Mann – was nun?»: ein junges Paar in der Wirtschaftskrise"
+      },
+      {
+       "concept": "Montage",
+       "example": "In «Berlin Alexanderplatz» stehen Werbesprüche mitten im Erzähltext."
+      }
+     ],
+     "story": {
+      "title": "Weimarer Republik: sachlich und modern",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Ohne Pathos",
+        "narration": [
+         "Vergleiche zwei erfundene Sätze zum Krieg. A: «O Menschheit, blutender Stern!» B: «Um sechs Uhr kam Suppe. Drei Teller blieben voll.» A ist **expressionistisch** laut. B ist **neusachlich**: Nur Beobachtung, und gerade die drei vollen Teller sagen alles."
+        ],
+        "challenge": {
+         "prompt": "Was verrät «Drei Teller blieben voll» in einem neusachlichen Text über den Krieg?",
+         "options": [
+          "Drei Soldaten sind nicht zurückgekommen.",
+          "Drei Soldaten mögen keine Suppe.",
+          "Drei Köche haben falsch gezählt."
+         ],
+         "answer": 0,
+         "explain": "Der Text nennt den Tod nicht. Die nüchterne Beobachtung lässt ihn erkennen."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welche Figur passt in einen Roman der Neuen Sachlichkeit?",
+          "options": [
+           "Ein Ritter, der eine Prinzessin aus dem Turm befreit",
+           "Ein Wanderer, der dem Klang eines Horns folgt",
+           "Eine Sekretärin in Berlin, die ihre Stelle verliert"
+          ],
+          "answer": 2,
+          "explain": "Der moderne Alltag der Angestellten ist typisch."
+         }
+        ]
+       },
+       {
+        "heading": "Die Stadt spricht mit",
+        "narration": [
+         "In «Berlin Alexanderplatz» kommt Franz Biberkopf aus dem Gefängnis in die lärmende Stadt. Döblin **montiert** Schlagzeilen, Lieder und Werbung in die Erzählung. So hörst du die **Grossstadt**, wie sie auf die Figur einprasselt: viel, schnell, durcheinander."
+        ],
+        "challenge": {
+         "prompt": "Was bewirkt die Montage in «Berlin Alexanderplatz»?",
+         "options": [
+          "Man vergisst, dass der Roman in Berlin spielt.",
+          "Man erkennt die Ordnung auf dem Land.",
+          "Man erlebt das Durcheinander der Grossstadt."
+         ],
+         "answer": 2,
+         "explain": "Die fremden Textstücke machen Lärm und Tempo hörbar."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Wer schrieb «Das kunstseidene Mädchen»?",
+          "options": [
+           "Irmgard Keun",
+           "Erich Kästner",
+           "Hans Fallada"
+          ],
+          "answer": 0,
+          "explain": "Der Roman von 1932 erzählt von einer jungen Frau, die in Berlin ein besseres Leben sucht."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Neue Sachlichkeit",
+       "definition": "nüchterne, genaue Literatur der 1920er-Jahre über den Alltag"
+      },
+      {
+       "term": "Montage",
+       "definition": "Zusammenfügen fremder Textstücke wie Zeitung, Lied oder Reklame"
+      },
+      {
+       "term": "Reportage",
+       "definition": "Bericht aus eigener Beobachtung vor Ort"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die Neue Sachlichkeit reagiert auf das Pathos des Expressionismus.",
+       "isTrue": true,
+       "explain": "Statt Aufschrei will man genaue Beobachtung."
+      },
+      {
+       "statement": "«Im Westen nichts Neues» handelt vom Ersten Weltkrieg.",
+       "isTrue": true,
+       "explain": "Ein junger Soldat erzählt vom Alltag an der Front."
+      },
+      {
+       "statement": "Neusachliche Romane spielen meistens an Königshöfen.",
+       "isTrue": false,
+       "explain": "Sie erzählen von Angestellten, Arbeitslosen und Soldaten."
+      },
+      {
+       "statement": "Eine Montage erfindet alle Textteile neu.",
+       "isTrue": false,
+       "explain": "Sie fügt vorhandenes Material wie Zeitungstexte ein."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Wie schreibt die Neue Sachlichkeit?",
+       "options": [
+        "nüchtern und genau",
+        "feierlich und dunkel",
+        "verträumt und märchenhaft"
+       ],
+       "answer": 0,
+       "explain": "Sie beobachtet wie in einer Reportage."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Das Einfügen fremder Texte wie Reklame in einen Roman heisst ___.",
+       "answer": "Montage",
+       "hint": "Das Wort kennt man auch aus der Werkstatt."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Wann war die Weimarer Republik?",
+       "options": [
+        "1919 bis 1933",
+        "1871 bis 1918",
+        "1945 bis 1949"
+       ],
+       "answer": 0,
+       "explain": "Sie endete mit der Machtübernahme der Nationalsozialisten."
+      },
+      {
+       "question": "Welcher Roman zeigt den Ersten Weltkrieg aus der Sicht eines einfachen Soldaten?",
+       "options": [
+        "Der Zauberberg",
+        "Im Westen nichts Neues",
+        "Fabian"
+       ],
+       "answer": 1,
+       "explain": "Remarques Roman erschien 1929."
+      },
+      {
+       "question": "Welche Technik fügt Zeitungsausschnitte in einen Roman ein?",
+       "options": [
+        "Verklärung",
+        "Montage",
+        "Sekundenstil"
+       ],
+       "answer": 1,
+       "explain": "Montage setzt fremde Stücke zusammen."
+      },
+      {
+       "question": "Was unterscheidet die Neue Sachlichkeit vom Expressionismus?",
+       "options": [
+        "Sie lehnt die Grossstadt als Thema ab.",
+        "Sie schreibt nur über die Antike.",
+        "Sie beobachtet, statt zu schreien."
+       ],
+       "answer": 2,
+       "explain": "Der Ton wird kühl und genau. Die Grossstadt bleibt ein Thema."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Exilliteratur: Schreiben auf der Flucht",
+     "lernziele": [
+      "deutsch-23"
+     ],
+     "sources": [
+      {
+       "source": 13,
+       "location": "Wikipedia – Exilliteratur, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Der Auslöser.** 1933 übernehmen die Nationalsozialisten die Macht. Am **10. Mai 1933** werden in vielen deutschen Städten Bücher verbrannt. Jüdische und politisch unerwünschte Autoren werden verfolgt.",
+      "**Das Exil.** Rund 1500 Autorinnen und Autoren fliehen, zum Beispiel nach Frankreich, in die Schweiz, nach Schweden, in die USA oder nach Mexiko. Sie verlieren Heimat, Publikum und oft ihre **Sprache** als Arbeitsmittel. Verlage wie Querido in Amsterdam und der Europa Verlag in Zürich drucken ihre Werke.",
+      "**Werke.** Anna Seghers: «Das siebte Kreuz» und «Transit». Stefan Zweig: «Schachnovelle» (1942). Auch Bertolt Brecht, Heinrich Mann und Thomas Mann schrieben im Exil.",
+      "**Innere Emigration.** So nennt man die Haltung von Autoren, die in Deutschland blieben, das Regime innerlich ablehnten und oft nur versteckt Kritik übten."
+     ],
+     "intro": {
+      "hook": "1933 brennen Bücher auf offenen Plätzen. Wer sie geschrieben hat, muss fliehen.",
+      "why": "",
+      "goals": [
+       "Du kennst die Lage der Autoren von 1933 bis 1945 und wichtige Werke des Exils."
+      ]
+     },
+     "keyPoints": [
+      "Exilliteratur verbindet kein gemeinsamer Stil, sondern eine gemeinsame Lage: Flucht, Verlust und Widerstand."
+     ],
+     "examples": [
+      {
+       "concept": "Flucht als Thema",
+       "example": "«Transit»: Menschen warten in Marseille auf Papiere für die Ausreise."
+      },
+      {
+       "concept": "Terror und Hilfe",
+       "example": "«Das siebte Kreuz»: Sieben Häftlinge fliehen aus einem Lager."
+      },
+      {
+       "concept": "Geist gegen Gewalt",
+       "example": "«Schachnovelle»: Ein Häftling rettet sich mit Schach vor der Leere."
+      }
+     ],
+     "story": {
+      "title": "Exilliteratur: Schreiben auf der Flucht",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Was man verliert",
+        "narration": [
+         "Stell dir vor, du schreibst Romane und musst über Nacht in ein Land, dessen Sprache du kaum kannst. Deine Leser sind zu Hause, dein **Verlag** ist verboten. Für Schreibende heisst Exil auch: Das **Werkzeug Sprache** passt nicht mehr zum Alltag."
+        ],
+        "challenge": {
+         "prompt": "Warum traf das Exil Schreibende besonders hart?",
+         "options": [
+          "Sie verloren ihr Publikum und ihre Sprachumgebung.",
+          "Sie durften im Ausland kein Papier mehr kaufen.",
+          "Sie mussten sofort in einer Fabrik arbeiten."
+         ],
+         "answer": 0,
+         "explain": "Wer von der deutschen Sprache lebt, braucht Lesende, die sie verstehen."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Ein Autor bleibt 1936 in Deutschland und schreibt historische Erzählungen mit versteckter Kritik. Wie nennt man das?",
+          "options": [
+           "Innere Emigration",
+           "Exilliteratur",
+           "Neue Sachlichkeit"
+          ],
+          "answer": 0,
+          "explain": "Er verlässt das Land nicht, lehnt das Regime aber innerlich ab."
+         }
+        ]
+       },
+       {
+        "heading": "Flucht als Stoff",
+        "narration": [
+         "In «Transit» von Anna Seghers sitzen Flüchtlinge 1940/41 in Marseille fest. Für jede Ausreise braucht man Stempel, und jeder Stempel läuft ab, bevor der nächste da ist. Das **Warten** selbst wird zum Thema. Die Autorin war selbst auf der **Flucht**."
+        ],
+        "challenge": {
+         "prompt": "Was ist in «Transit» das zentrale Problem der Figuren?",
+         "options": [
+          "Sie wollen in Marseille ein Theater gründen.",
+          "Sie kommen ohne gültige Papiere nicht weg.",
+          "Sie suchen einen verborgenen Schatz im Hafen."
+         ],
+         "answer": 1,
+         "explain": "Die Ausreise hängt an Papieren, die ständig ablaufen."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welches Datum gehört zu den Bücherverbrennungen?",
+          "options": [
+           "10. Mai 1933",
+           "1. August 1914",
+           "8. Mai 1945"
+          ],
+          "answer": 0,
+          "explain": "Wenige Monate nach der Machtübernahme brannten die Bücher."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Exil",
+       "definition": "erzwungener Aufenthalt in einem fremden Land"
+      },
+      {
+       "term": "Exilliteratur",
+       "definition": "Werke von Autoren, die nach 1933 aus dem deutschen Machtbereich fliehen mussten"
+      },
+      {
+       "term": "innere Emigration",
+       "definition": "innere Ablehnung des Regimes, ohne das Land zu verlassen"
+      },
+      {
+       "term": "Bücherverbrennung",
+       "definition": "öffentliche Vernichtung unerwünschter Bücher am 10. Mai 1933"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die Exilliteratur hat keinen einheitlichen Stil.",
+       "isTrue": true,
+       "explain": "Gemeinsam ist den Autoren die Lage, nicht die Schreibweise."
+      },
+      {
+       "statement": "Auch Zürich war ein Ort für verbotene Literatur.",
+       "isTrue": true,
+       "explain": "Der Europa Verlag druckte dort Werke von Verfolgten."
+      },
+      {
+       "statement": "Innere Emigration bedeutet, nach Amerika zu fliehen.",
+       "isTrue": false,
+       "explain": "Man bleibt im Land und zieht sich innerlich zurück."
+      },
+      {
+       "statement": "Im Exil konnten die Autoren leicht weiterarbeiten wie vorher.",
+       "isTrue": false,
+       "explain": "Viele verloren Publikum, Einkommen und Sprachumgebung."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was verbindet die Werke der Exilliteratur?",
+       "options": [
+        "Der gleiche Versbau",
+        "Ein gemeinsamer Verleger",
+        "Die Lage der Autoren"
+       ],
+       "answer": 2,
+       "explain": "Flucht und Verfolgung verbinden sie, nicht ein gemeinsamer Stil."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Werke von Autoren, die vor den Nationalsozialisten fliehen mussten, nennt man ___.",
+       "answer": "Exilliteratur",
+       "hint": "Der erste Teil des Worts bezeichnet den erzwungenen Aufenthalt in der Fremde."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Wer schrieb «Das siebte Kreuz»?",
+       "options": [
+        "Anna Seghers",
+        "Irmgard Keun",
+        "Christa Wolf"
+       ],
+       "answer": 0,
+       "explain": "Der Roman erzählt von der Flucht aus einem Konzentrationslager."
+      },
+      {
+       "question": "Welcher Verlag druckte Exilliteratur in Amsterdam?",
+       "options": [
+        "Europa Verlag",
+        "Reclam",
+        "Querido"
+       ],
+       "answer": 2,
+       "explain": "Der Europa Verlag war in Zürich."
+      },
+      {
+       "question": "Warum mussten so viele Autoren nach 1933 fliehen?",
+       "options": [
+        "Sie wurden aus rassistischen oder politischen Gründen verfolgt.",
+        "Es gab in Deutschland keine Druckereien.",
+        "Sie wollten die Wärme des Südens geniessen."
+       ],
+       "answer": 0,
+       "explain": "Jüdische Herkunft oder politische Haltung genügten für die Verfolgung."
+      },
+      {
+       "question": "Was geschieht in der «Schachnovelle» von Stefan Zweig?",
+       "options": [
+        "Ein König verliert sein Land an einen Bauern.",
+        "Ein Kind gewinnt ein Turnier in Zürich.",
+        "Ein Gefangener hält sich mit Schach geistig am Leben."
+       ],
+       "answer": 2,
+       "explain": "Die Isolation durch die Gestapo treibt ihn ins Spiel gegen sich selbst."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Nach 1945: Trümmer und Neuanfang",
+     "lernziele": [
+      "deutsch-23"
+     ],
+     "sources": [
+      {
+       "source": 14,
+       "location": "Wikipedia – Trümmerliteratur, CC BY-SA 4.0"
+      },
+      {
+       "source": 15,
+       "location": "Wikipedia – Gruppe 47, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Trümmerliteratur.** Ungefähr 1945 bis 1950. Themen sind Kriegsheimkehrer, Hunger, zerstörte Städte und Schuld. Die Sprache ist **karg**, ohne grosse Worte, denn diese hatte die Propaganda missbraucht. Man sprach auch von **Kahlschlag**. Wolfgang Borchert: «Draussen vor der Tür», dazu Kurzgeschichten. Auch Heinrich Böll und Günter Eich gehören dazu.",
+      "**Gruppe 47.** Hans Werner Richter lud ab 1947 Autoren zu Treffen ein. Man las neue Texte vor und kritisierte sie sofort. Die Gruppe wurde sehr einflussreich und tagte bis 1967.",
+      "**Abrechnung und Erinnerung.** Paul Celans Gedicht «Todesfuge» erinnert an den Mord an den Juden. Günter Grass' Roman «Die Blechtrommel» (1959) blickt auf die Zeit der Nationalsozialisten zurück.",
+      "**Aus der Schweiz.** Max Frisch: «Stiller» (1954), «Homo faber». Friedrich Dürrenmatt: «Der Besuch der alten Dame» (1956), «Die Physiker» (1962). Sie fragen nach Identität, Schuld und Verantwortung."
+     ],
+     "intro": {
+      "hook": "Die Städte liegen in Schutt, und auch die Sprache ist beschädigt. Wie fängt man neu an?",
+      "why": "",
+      "goals": [
+       "Du kennst die Trümmerliteratur, die Gruppe 47 und wichtige Werke der 1950er- und 1960er-Jahre."
+      ]
+     },
+     "keyPoints": [
+      "Nach 1945 sucht die Literatur eine ehrliche Sprache und fragt nach Schuld."
+     ],
+     "examples": [
+      {
+       "concept": "Heimkehrer",
+       "example": "«Draussen vor der Tür»: Beckmann kommt aus dem Krieg, und überall sind die Türen zu."
+      },
+      {
+       "concept": "Verantwortung der Wissenschaft",
+       "example": "«Die Physiker»: Was geschieht, wenn gefährliches Wissen in falsche Hände kommt?"
+      },
+      {
+       "concept": "Käufliche Moral",
+       "example": "«Der Besuch der alten Dame»: Ein ganzer Ort wird mit Geld verführt."
+      }
+     ],
+     "story": {
+      "title": "Nach 1945: Trümmer und Neuanfang",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Draussen",
+        "narration": [
+         "In Borcherts Stück kommt Beckmann aus Krieg und Gefangenschaft nach Hamburg. Seine Frau hat einen anderen, sein Kind ist tot. Er klopft überall an und bleibt **draussen**. Viele Menschen erkannten darin ihre eigene **Heimkehr**."
+        ],
+        "challenge": {
+         "prompt": "Warum heisst Borcherts Stück «Draussen vor der Tür»?",
+         "options": [
+          "Der Heimkehrer findet nirgends mehr Einlass.",
+          "Die Figuren feiern ein Fest im Garten.",
+          "Das Theater hatte damals kein Dach."
+         ],
+         "answer": 0,
+         "explain": "Die verschlossene Tür ist ein Bild für die Gesellschaft ohne Platz für ihn."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welcher erfundene Satz passt zur Trümmerliteratur?",
+          "options": [
+           "«Des Vaterlandes Ruhm erstrahlte ewig hell!»",
+           "«Er hatte noch ein Brot. Das teilten sie.»",
+           "«Die Elfe schwebte durch den Silberwald.»"
+          ],
+          "answer": 1,
+          "explain": "Die Sprache ist karg, und es geht ums Überleben."
+         }
+        ]
+       },
+       {
+        "heading": "Fragen an alle",
+        "narration": [
+         "Dürrenmatts alte Dame bietet ihrer verarmten Heimatstadt viel Geld für den **Tod** eines Mannes. Zuerst sind alle empört. Dann kaufen sie auf Kredit ein. Das Stück fragt: Wie fest ist deine **Moral**, wenn du arm bist?"
+        ],
+        "challenge": {
+         "prompt": "Was zeigt «Der Besuch der alten Dame»?",
+         "options": [
+          "Wie eine Grossmutter ihre Enkel erzieht",
+          "Wie Geld die Moral einer Gemeinschaft zersetzt",
+          "Wie ein Ort durch Fleiss reich wird"
+         ],
+         "answer": 1,
+         "explain": "Aus Empörung wird Schritt für Schritt Zustimmung."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was geschah an den Treffen der Gruppe 47?",
+          "options": [
+           "Autoren stimmten über Gesetze ab.",
+           "Autoren übersetzten gemeinsam die Bibel.",
+           "Autoren lasen vor und wurden sofort kritisiert."
+          ],
+          "answer": 2,
+          "explain": "Der Text wurde gelesen und gleich von den anderen beurteilt."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Trümmerliteratur",
+       "definition": "Literatur direkt nach 1945 über Krieg, Heimkehr und Zerstörung"
+      },
+      {
+       "term": "Kahlschlag",
+       "definition": "radikaler Neuanfang mit einer einfachen, schmucklosen Sprache"
+      },
+      {
+       "term": "Heimkehrer",
+       "definition": "Soldat, der aus dem Krieg zurückkommt und oft keinen Platz mehr findet"
+      },
+      {
+       "term": "Gruppe 47",
+       "definition": "Treffen deutschsprachiger Autoren von 1947 bis 1967"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die karge Sprache nach 1945 war eine bewusste Entscheidung.",
+       "isTrue": true,
+       "explain": "Grosse Worte waren durch die Propaganda verdorben."
+      },
+      {
+       "statement": "Grass schrieb «Die Blechtrommel».",
+       "isTrue": true,
+       "explain": "Der Roman erschien 1959."
+      },
+      {
+       "statement": "Die Gruppe 47 war eine politische Partei.",
+       "isTrue": false,
+       "explain": "Sie war ein loser Kreis von Schreibenden und Kritikern."
+      },
+      {
+       "statement": "Trümmerliteratur schildert vor allem Siege und Helden.",
+       "isTrue": false,
+       "explain": "Sie zeigt Heimkehrer, Hunger und Schuld."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Themen passen zur Trümmerliteratur?",
+       "options": [
+        "Wandern, Nacht, Sehnsucht",
+        "Hofleben, Jagd, Mode",
+        "Heimkehr, Hunger, Schuld"
+       ],
+       "answer": 2,
+       "explain": "Direkt nach dem Krieg schrieb man über das, was vor Augen lag."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die einfache, schmucklose Sprache des Neuanfangs nannte man ___.",
+       "answer": "Kahlschlag",
+       "hint": "In der Forstwirtschaft heisst so das Fällen aller Bäume."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Warum misstrauten Autoren nach 1945 grossen Worten?",
+       "options": [
+        "Die Druckereien verlangten mehr Geld dafür.",
+        "Die Propaganda hatte sie missbraucht.",
+        "Sie waren im Wörterbuch verboten worden."
+       ],
+       "answer": 1,
+       "explain": "Wörter wie «Heldentod» klangen nach Lüge."
+      },
+      {
+       "question": "Wer schrieb «Homo faber»?",
+       "options": [
+        "Max Frisch",
+        "Heinrich Böll",
+        "Günter Grass"
+       ],
+       "answer": 0,
+       "explain": "Der Roman des Schweizers handelt von einem Techniker, der an seinem Weltbild scheitert."
+      },
+      {
+       "question": "Welches Werk handelt von der Verantwortung der Wissenschaft?",
+       "options": [
+        "Die Physiker",
+        "Die Blechtrommel",
+        "Todesfuge"
+       ],
+       "answer": 0,
+       "explain": "Dürrenmatts Stück von 1962 entstand in der Zeit der Atombombe."
+      },
+      {
+       "question": "Woran erinnert Paul Celans «Todesfuge»?",
+       "options": [
+        "An den Dreissigjährigen Krieg",
+        "An den Mord an den Juden",
+        "An die Märzrevolution"
+       ],
+       "answer": 1,
+       "explain": "Das Gedicht gehört zu den wichtigsten Texten über die Vernichtungslager."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Von den 1960er-Jahren bis zur Gegenwart",
+     "lernziele": [
+      "deutsch-23"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Literatur der DDR.** In Ostdeutschland sollte Literatur dem Sozialismus dienen, und es gab Zensur. Viele schrieben trotzdem kritisch: Jurek Becker, «Jakob der Lügner» (1969), Ulrich Plenzdorf, «Die neuen Leiden des jungen W.», Christa Wolf.",
+      "**Im Westen.** Um 1968 wird die Literatur politisch. In den 1970er-Jahren folgt die **Neue Subjektivität**: Das eigene Leben steht im Zentrum. Aus Österreich kommen wichtige Stimmen wie Ingeborg Bachmann, Thomas Bernhard, Peter Handke und Elfriede Jelinek, die 2004 den Nobelpreis erhielt.",
+      "**Postmoderne.** Romane spielen mit alten Stoffen und Gattungen. Patrick Süskinds «Das Parfum» (1985) ist Krimi und historischer Roman zugleich. Christoph Ransmayr nimmt in «Die letzte Welt» (1988) den antiken Dichter Ovid auf.",
+      "**Seit 1990.** Themen sind Erinnerung (Bernhard Schlink, «Der Vorleser», 1995), Konsum und Jugend in der **Popliteratur** (Christian Kracht, «Faserland») und das Leben zwischen Kulturen (Emine Sevgi Özdamar). Bekannt sind auch Juli Zeh und Daniel Kehlmann."
+     ],
+     "intro": {
+      "hook": "Heute gibt es keine einzige grosse Richtung mehr, sondern viele Stimmen nebeneinander.",
+      "why": "",
+      "goals": [
+       "Du kennst wichtige Entwicklungen seit den 1960er-Jahren mit Beispielen aus mehreren Ländern."
+      ]
+     },
+     "keyPoints": [
+      "Die Gegenwart hat keinen gemeinsamen Stil. Typisch sind Vielfalt, Erinnerung und das Spiel mit alten Formen."
+     ],
+     "examples": [
+      {
+       "concept": "Spiel mit alten Texten",
+       "example": "«Die neuen Leiden des jungen W.» antwortet auf Goethes «Werther»."
+      },
+      {
+       "concept": "Erinnerung und Schuld",
+       "example": "«Der Vorleser» fragt, wie die Nachgeborenen mit den Tätern umgehen."
+      },
+      {
+       "concept": "Zwischen Kulturen",
+       "example": "Emine Sevgi Özdamar erzählt von Istanbul und Berlin."
+      }
+     ],
+     "story": {
+      "title": "Von den 1960er-Jahren bis zur Gegenwart",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Werther in der DDR",
+        "narration": [
+         "Plenzdorfs Held Edgar trägt Jeans, lebt in einer Gartenlaube und findet ein altes Buch ohne Titelblatt. Es ist Goethes **«Werther»**. Er zitiert daraus und merkt, dass die alten Gefühle auf sein Leben passen. Ein alter **Stoff** bekommt eine neue **Stimme**."
+        ],
+        "challenge": {
+         "prompt": "Warum heisst Plenzdorfs Werk «Die neuen Leiden des jungen W.»?",
+         "options": [
+          "Es ist eine ärztliche Schrift über Jugendliche.",
+          "Es überträgt Goethes «Werther» in die DDR.",
+          "Es erzählt Goethes eigene Jugend nach."
+         ],
+         "answer": 1,
+         "explain": "Der Titel spielt auf «Die Leiden des jungen Werthers» an."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Ein heutiger Roman mischt Krimi, Märchen und E-Mails. Welcher Begriff passt?",
+          "options": [
+           "Postmoderne",
+           "Barock",
+           "Sekundenstil"
+          ],
+          "answer": 0,
+          "explain": "Das Spiel mit verschiedenen Formen ist ein Merkmal der Postmoderne."
+         }
+        ]
+       },
+       {
+        "heading": "Viele Stimmen",
+        "narration": [
+         "Im Regal von heute stehen nebeneinander: ein Roman über die **Schuld** der Eltern, eine Geschichte voller Markennamen, ein Buch über das Leben in **zwei Sprachen**. Kein Name fasst das alles. Darum beschreibst du bei neuen Werken besser die **Themen und Formen** als eine Epoche."
+        ],
+        "challenge": {
+         "prompt": "Wie ordnest du einen Roman von heute am besten ein?",
+         "options": [
+          "Ich beschreibe seine Themen und Formen.",
+          "Ich gebe ihm den nächsten alten Epochennamen.",
+          "Ich verzichte auf jede Einordnung."
+         ],
+         "answer": 0,
+         "explain": "Für die Gegenwart gibt es keinen gemeinsamen Epochenstil."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welches Werk fragt nach dem Umgang mit Schuld aus der NS-Zeit?",
+          "options": [
+           "Faserland",
+           "Der Vorleser",
+           "Die letzte Welt"
+          ],
+          "answer": 1,
+          "explain": "Schlinks Roman von 1995 erzählt von einem jungen Mann und einer früheren KZ-Aufseherin."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Postmoderne",
+       "definition": "Schreibweise, die mit alten Formen und Stoffen spielt und sie mischt"
+      },
+      {
+       "term": "Neue Subjektivität",
+       "definition": "Strömung der 1970er-Jahre, die das eigene Erleben ins Zentrum stellt"
+      },
+      {
+       "term": "Popliteratur",
+       "definition": "Literatur über Marken, Musik und Lebensgefühl der Jugend"
+      },
+      {
+       "term": "Pluralität",
+       "definition": "Nebeneinander vieler Stile und Stimmen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Autoren in der DDR mussten mit Zensur rechnen.",
+       "isTrue": true,
+       "explain": "Der Staat prüfte, was gedruckt werden durfte."
+      },
+      {
+       "statement": "Postmoderne Romane mischen oft mehrere Gattungen.",
+       "isTrue": true,
+       "explain": "«Das Parfum» ist zum Beispiel Krimi und historischer Roman."
+      },
+      {
+       "statement": "Seit 1990 schreiben alle im gleichen Stil.",
+       "isTrue": false,
+       "explain": "Gerade die Vielfalt ist typisch."
+      },
+      {
+       "statement": "Deutschsprachige Literatur stammt nur von Menschen, die mit Deutsch aufgewachsen sind.",
+       "isTrue": false,
+       "explain": "Emine Sevgi Özdamar wurde in der Türkei geboren und schreibt auf Deutsch."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Wer erhielt 2004 den Nobelpreis für Literatur?",
+       "options": [
+        "Elfriede Jelinek",
+        "Christa Wolf",
+        "Ingeborg Bachmann"
+       ],
+       "answer": 0,
+       "explain": "Die Österreicherin schreibt Romane und Theaterstücke."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Das Nebeneinander vieler Stile in der Gegenwart heisst ___.",
+       "answer": "Pluralität",
+       "hint": "Im Fremdwort steckt «Plural»."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Was stand in der Neuen Subjektivität im Zentrum?",
+       "options": [
+        "Das eigene Erleben",
+        "Der Bau von Maschinen",
+        "Die Regeln der Antike"
+       ],
+       "answer": 0,
+       "explain": "Nach der politischen Zeit um 1968 wandte man sich dem Persönlichen zu."
+      },
+      {
+       "question": "Wer schrieb «Jakob der Lügner»?",
+       "options": [
+        "Patrick Süskind",
+        "Daniel Kehlmann",
+        "Jurek Becker"
+       ],
+       "answer": 2,
+       "explain": "Der Roman von 1969 spielt in einem Ghetto: Jakob erfindet gute Nachrichten."
+      },
+      {
+       "question": "Woran erkennst du Popliteratur?",
+       "options": [
+        "An Marken, Musik und Lebensgefühl",
+        "An Alexandrinern und Totenköpfen",
+        "An Deichen und Spukgeschichten"
+       ],
+       "answer": 0,
+       "explain": "Sie beschreibt die Oberfläche der Konsumwelt."
+      },
+      {
+       "question": "Was ist postmodern an «Das Parfum»?",
+       "options": [
+        "Der Roman spielt mit mehreren Gattungen.",
+        "Der Roman ist streng in fünf Akte geteilt.",
+        "Der Roman wurde im 18. Jahrhundert geschrieben."
+       ],
+       "answer": 0,
+       "explain": "Er spielt im 18. Jahrhundert, erschien aber 1985 und mischt Krimi und historischen Roman."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

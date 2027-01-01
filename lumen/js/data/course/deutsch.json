@@ -14,7 +14,7 @@
   "deutsch-03": {
    "level": 2,
    "after": [],
-   "minutes": 102
+   "minutes": 64
   },
   "deutsch-04": {
    "level": 2,
@@ -132,7 +132,7 @@
   "deutsch-24": {
    "level": 2,
    "after": [],
-   "minutes": 62
+   "minutes": 72
   },
   "deutsch-28": {
    "level": 3,
@@ -141,7 +141,7 @@
     "deutsch-03",
     "deutsch-19"
    ],
-   "minutes": 64,
+   "minutes": 37,
    "prep": [
     2
    ]
@@ -151,7 +151,7 @@
    "after": [
     "deutsch-28"
    ],
-   "minutes": 31
+   "minutes": 24
   },
   "deutsch-30": {
    "level": 3,
@@ -159,7 +159,7 @@
     "deutsch-28",
     "deutsch-03"
    ],
-   "minutes": 29
+   "minutes": 24
   },
   "deutsch-31": {
    "level": 4,
@@ -174,7 +174,7 @@
     "deutsch-24",
     "deutsch-28"
    ],
-   "minutes": 32
+   "minutes": 36
   },
   "deutsch-33": {
    "level": 4,
@@ -182,7 +182,7 @@
     "deutsch-29",
     "deutsch-32"
    ],
-   "minutes": 48
+   "minutes": 47
   },
   "deutsch-17": {
    "level": 3,
@@ -190,7 +190,7 @@
     "deutsch-28",
     "deutsch-19"
    ],
-   "minutes": 37
+   "minutes": 25
   },
   "deutsch-18": {
    "level": 4,
@@ -199,7 +199,7 @@
     "deutsch-29",
     "deutsch-31"
    ],
-   "minutes": 42
+   "minutes": 31
   },
   "deutsch-25": {
    "level": 3,
@@ -207,14 +207,14 @@
     "deutsch-19",
     "deutsch-20"
    ],
-   "minutes": 26
+   "minutes": 24
   },
   "deutsch-22": {
    "level": 3,
    "after": [
     "deutsch-25"
    ],
-   "minutes": 40
+   "minutes": 12
   },
   "deutsch-23": {
    "level": 4,
@@ -222,7 +222,7 @@
     "deutsch-19",
     "deutsch-24"
    ],
-   "minutes": 116,
+   "minutes": 211,
    "prep": [
     2
    ]
@@ -234,7 +234,7 @@
     "deutsch-33",
     "deutsch-20"
    ],
-   "minutes": 49
+   "minutes": 46
   },
   "deutsch-27": {
    "level": 5,
@@ -244,7 +244,7 @@
     "deutsch-19",
     "deutsch-24"
    ],
-   "minutes": 71
+   "minutes": 35
   },
   "deutsch-21": {
    "level": 4,
@@ -252,7 +252,7 @@
     "deutsch-33",
     "deutsch-24"
    ],
-   "minutes": 40
+   "minutes": 31
   },
   "deutsch-34": {
    "level": 4,
@@ -261,7 +261,7 @@
     "deutsch-20",
     "deutsch-24"
    ],
-   "minutes": 37
+   "minutes": 30
   },
   "deutsch-36": {
    "level": 3,
@@ -269,7 +269,7 @@
     "deutsch-23",
     "deutsch-19"
    ],
-   "minutes": 133
+   "minutes": 36
   },
   "deutsch-35": {
    "level": 5,
@@ -279,7 +279,7 @@
     "deutsch-23",
     "deutsch-20"
    ],
-   "minutes": 52
+   "minutes": 37
   }
  }
 }

@@ -1,1 +1,495 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Textanalyse: Inhalt, Themen und Motive erfassen","emoji":"📚","summary":"Wie du den Inhalt eines Textes gliederst, die Kernaussage findest und Thema, Stoff und Motiv sauber unterscheidest.","sources":[{"kind":"url","name":"Textanalyse – Studyflix","url":"https://studyflix.de/deutsch/textanalyse-2747"},{"kind":"url","name":"Motiv (Literatur) – Wikipedia","url":"https://de.wikipedia.org/wiki/Motiv_(Literatur)"}]},"groups":[{"title":"Inhalt, Themen und Motive","blocks":[{"title":"Das Wesentliche eines Textes herausarbeiten","emoji":"🔎","lernziele":["deutsch-29"],"sources":[{"source":1,"location":"Vorgehen, Hauptteil: Inhalt"},{"source":2,"location":"Definition, Abgrenzung, Motivtypen"}],"overview":["Eine Textanalyse untersucht **Inhalt, Sprache und Struktur** eines Textes. Danach wertest du die Ergebnisse aus. Sie ist die Grundlage für eine Interpretation. Gedeutet wird in der Analyse streng genommen noch nicht.","Zuerst liest du den Text mehrmals. Du markierst Auffälliges und machst Randnotizen. Dann teilst du ihn in **Sinnabschnitte** ein. Daraus formulierst du die **Kernaussage** in ein bis zwei Sätzen.","Im Hauptteil gibst du den Inhalt **knapp in eigenen Worten** wieder. Dabei helfen dir Kernaussage und Sinnabschnitte. Gibt es Figuren, charakterisierst du sie kurz: wichtige Eigenschaften und Beziehungen.","Ein **Motiv** ist ein kleiner inhaltlicher Baustein, zum Beispiel die feindlichen Brüder. Das **Thema** ist abstrakter als ein Motiv. Der **Stoff** verbindet Motive zu einer Handlung mit festen Figuren.","Motive sind unterschiedlich wichtig. Ein **Kernmotiv** zieht sich durch den ganzen Text. Ein Randmotiv schmückt nur aus. Ein **Leitmotiv** wiederholt sich systematisch und gibt dem Text Struktur."],"intro":{"hook":"Stell dir vor, du müsstest einen ganzen Roman in zwei Sätzen erzählen. Genau das verlangt die Kernaussage.","why":"Wer das Wesentliche sicher erfasst, hat das Fundament für jede Analyse und Interpretation an der Matura.","goals":["Du kannst einen Text in Sinnabschnitte gliedern und die Kernaussage in ein bis zwei Sätzen formulieren.","Du kannst Thema, Stoff und Motiv voneinander unterscheiden.","Du kannst Kernmotiv, Randmotiv und Leitmotiv in einem Text erkennen."]},"keyPoints":["Textanalyse = Inhalt, Sprache und Struktur untersuchen, dann auswerten. Die Deutung folgt erst in der Interpretation.","Vorgehen: mehrmals lesen, markieren, Sinnabschnitte bilden, Kernaussage in 1–2 Sätzen.","Inhalt im Hauptteil knapp und in eigenen Worten wiedergeben, vom Allgemeinen zum Detail.","Motiv = kleine stoffliche Einheit ohne feste Figuren und ohne festen Handlungsverlauf.","Thema ist abstrakter als ein Motiv; der Stoff verknüpft Motive zu einer Handlung mit bestimmten Figuren.","Kernmotiv durchzieht den ganzen Text, Randmotiv schmückt aus, Leitmotiv ordnet durch systematische Wiederholung."],"examples":[{"concept":"Motiv der feindlichen Brüder","example":"Es taucht bei Kain und Abel, bei Romulus und Remus und in Schillers «Die Räuber» auf. Die Figuren wechseln, der Baustein bleibt."},{"concept":"Motiv: das ans Licht kommende Verbrechen","example":"Es reicht von Sophokles' «König Ödipus» über Hartmanns «Gregorius» bis zu Dostojewskis «Schuld und Sühne»."},{"concept":"Thema, Typus, Motiv","example":"Eifersucht ist ein Thema. Der eifersüchtige Ehemann ist ein Typus. Der betrogene Ehemann ist ein Motiv. Die Grenzen sind fliessend."},{"concept":"Randmotiv","example":"In Fontanes «Der Stechlin» ist das Motiv der ungleichen Geschwister nur ein Nebenmotiv."}],"story":{"title":"Prüfung um 8 Uhr","setting":"Du sitzt in der Deutschprüfung. Vor dir liegt eine Kurzgeschichte. Die Uhr tickt.","ending":"Du gibst ab. Deine Analyse hat ein klares Fundament: gegliederter Inhalt, Kernaussage, Thema und Motive.","scenes":[{"heading":"Der erste Blick","narration":["Die Geschichte ist zwei Seiten lang. Du hast drei Stunden Zeit.","Plane etwa ein Drittel der Zeit für die Vorbereitung ein.","Die Aufgabe heisst «Textanalyse». Eine Textanalyse untersucht Inhalt, Sprache und Struktur und wertet die Ergebnisse aus. Gedeutet wird streng genommen erst später, in der Interpretation."],"challenge":{"prompt":"Womit beginnst du?","options":["Sofort die Einleitung schreiben","Den Text mehrmals lesen und markieren","Möglichst viele Stilmittel sammeln und auflisten"],"answer":1,"explain":"Zuerst mehrfach lesen und Auffälliges markieren. Erst dann gliedern und schreiben."},"practice":[{"type":"number","prompt":"Du hast vier Stunden für eine Textanalyse. Wie viele Minuten davon gehören etwa in die Vorbereitung? Rechne mit rund einem Drittel.","kind":"number","exprs":["240/3"],"vars":[],"explain":"Ein Drittel der Zeit ist Vorbereitung: 240 : 3 = 80 Minuten."},{"type":"choice","prompt":"Welcher Satz ist Analyse und noch keine Interpretation?","options":["Der Text will uns vor falschem Stolz warnen.","Der Text hat drei Teile und fast nur kurze Sätze.","Das Schweigen am Ende steht für die Schuld des Vaters."],"answer":1,"explain":"Die Analyse untersucht Inhalt, Sprache und Struktur. Die beiden anderen Sätze deuten schon."}]},{"heading":"Der Text in Stücken","narration":["Die Geschichte hat drei Teile: Ein Junge streitet mit seinem Bruder. Er verlässt das Haus. Er kehrt nachts zurück und schweigt.","Diese Teile willst du festhalten."],"challenge":{"prompt":"Wie nennt man diese inhaltlichen Einheiten?","options":["Strophen","Leitmotive","Sinnabschnitte"],"answer":2,"explain":"Sinnabschnitte gliedern den Inhalt. Aus ihnen formulierst du die Kernaussage."},"practice":[{"type":"gap","prompt":"Ein Stück Text, das inhaltlich zusammengehört, heisst ___.","answers":["Sinnabschnitt","Sinnabschnitte","Sinneinheit"],"hint":"Zusammengesetztes Wort: Bedeutung + Teil","explain":"Mit solchen Abschnitten hältst du den Aufbau des Inhalts fest."},{"type":"choice","prompt":"Wo setzt du die Grenze zwischen zwei Sinnabschnitten?","options":["Nach jeweils zehn Zeilen","Vor jedem neuen Stilmittel","Wo die Handlung eine neue Wendung nimmt"],"answer":2,"explain":"Sinnabschnitte richten sich nach dem Inhalt, nicht nach der Länge oder nach der Sprache."}]},{"heading":"Alles in zwei Sätzen","narration":["Nun brauchst du die Kernaussage.","Du hast drei Entwürfe auf dem Notizblatt."],"challenge":{"prompt":"Welcher Entwurf passt am besten?","options":["Ein Streit zwischen Brüdern führt zur Entfremdung, die auch die Rückkehr nicht auflöst.","Zuerst streiten sie, dann geht er, dann regnet es, dann kommt er heim, dann schweigt er, dann ist es Nacht.","Der Autor verwendet viele Metaphern und kurze Sätze."],"answer":0,"explain":"Die Kernaussage fasst das Wesentliche in ein bis zwei Sätzen. Sie ist keine Aufzählung und keine Sprachanalyse."},"practice":[{"type":"gap","prompt":"Das Wesentliche eines Textes in ein bis zwei Sätzen nennt man ___.","answers":["Kernaussage","die Kernaussage","Hauptaussage"],"hint":"Im ersten Teil des Worts steckt das Innerste einer Frucht.","explain":"Du formulierst sie aus den Sinnabschnitten. Sie zählt nicht alles auf."},{"type":"choice","prompt":"Eine Frau verkauft das Klavier ihrer toten Mutter. Am Abend summt sie deren Lied und weint. Welche Kernaussage passt am besten?","options":["Eine Frau trennt sich von einem Erbstück, doch die Trauer bleibt.","Eine Frau verkauft ein Klavier, geht heim, summt und weint dann.","Der Text ist traurig und benutzt einfache, kurze Sätze."],"answer":0,"explain":"Die erste Fassung nennt das Wesentliche. Die zweite zählt auf, die dritte beschreibt die Sprache."}]},{"heading":"Der Hauptteil beginnt","narration":["Mit der Kernaussage im Kopf schreibst du los. Zuerst gibst du den Inhalt knapp und in eigenen Worten wieder. Die Sinnabschnitte sind dein Gerüst.","Du gehst vom Allgemeinen zum Detail: erst das Ganze, dann die Figuren mit ihren wichtigsten Eigenschaften und Beziehungen, dann einzelne sprachliche Auffälligkeiten."],"challenge":{"prompt":"Womit fängst du den Hauptteil also an?","options":["Mit einer auffälligen Metapher in Zeile 14","Mit dem Schlusssatz des letzten Abschnitts","Mit einem kurzen Überblick über die Handlung"],"answer":2,"explain":"Der Überblick kommt zuerst. Eine einzelne Metapher ist ein Detail und folgt später.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Im Hauptteil gibst du den Inhalt knapp wieder, und zwar nicht abgeschrieben, sondern in ___ Worten.","answers":["eigenen","deinen eigenen"],"hint":"Nicht die Worte des Autors","explain":"So zeigst du, dass du den Text verstanden hast."},{"type":"choice","prompt":"Du hast im Hauptteil den Überblick über die Handlung gegeben. Was folgt als Nächstes?","options":["Eine einzelne auffällige Metapher","Die Figuren mit Eigenschaften und Beziehungen","Dein Urteil, ob dir der Text gefällt"],"answer":1,"explain":"Du gehst vom Allgemeinen zum Detail: Handlung, dann Figuren, dann sprachliche Einzelheiten."}]},{"heading":"Thema oder Motiv?","narration":["Dir fällt auf: Zwei Brüder stehen sich feindlich gegenüber.","Das kennst du von Kain und Abel.","Ein Motiv hat keine festen Figuren, darum wandert es von Werk zu Werk. Der **Stoff** verbindet Motive zu einer Handlung mit festen Figuren, etwa der Ödipus-Stoff.","Das **Thema** ist abstrakter: Es ist die Idee dahinter, hier vielleicht «Rivalität».","Ein Dreischritt zum Merken: «Habgier» ist ein Thema. «Der Geizhals» ist ein **Typus**, also eine Art Mensch. «Der bestohlene Geizhals» ist ein Motiv, denn darin steckt schon eine Situation."],"challenge":{"prompt":"Was sind die feindlichen Brüder?","options":["Ein Stoff mit festen Figuren","Ein Motiv","Eine Textsorte"],"answer":1,"explain":"Die feindlichen Brüder sind ein Motiv: ein konkreter Baustein, der in vielen Werken mit wechselnden Figuren auftaucht."},"practice":[{"type":"gap","prompt":"«Der Geizhals» ist eine Art Mensch, aber noch keine Situation. So etwas nennt man einen ___.","answers":["Typus","Typ"],"hint":"Kurzes Wort mit T","explain":"Thema: Habgier. Typus: der Geizhals. Motiv: der bestohlene Geizhals, denn darin steckt eine Situation."},{"type":"choice","prompt":"«Verbotene Liebe zwischen Kindern verfeindeter Familien» kommt in vielen Werken mit immer anderen Figuren vor. Was ist das?","options":["Ein Stoff","Ein Typus","Ein Motiv","Ein Thema"],"answer":2,"explain":"Es ist eine konkrete Situation ohne feste Figuren. Ein Stoff hätte feste Figuren, ein Thema wäre abstrakt, etwa «Liebe»."}]},{"heading":"Wichtig oder nebensächlich?","narration":["Nicht jedes Motiv wiegt gleich viel. Ein **Kernmotiv** zieht sich durch den ganzen Text. Ein **Randmotiv** schmückt nur aus.","Ein **blindes Motiv** stört sogar: Es bringt die Handlung nicht weiter und unterbricht den Fluss.","Ob etwas ein Motiv ist, hängt von seiner **Funktion** ab. Hochmut ist in Hoffmanns «Kater Murr» nur ein Charakterzug. Im «Faust I» trägt er die Handlung und wird zum Motiv.","Auch Gedichte haben Motive. Kehrt ein Bild immer wieder, etwa eine Blume, kann es sich zum Motiv verdichten."],"challenge":{"prompt":"Im Haus der Brüder hängen hübsche Vorhänge. Sie geben etwas Stimmung, mehr nicht. Was sind sie?","options":["Ein Kernmotiv","Ein Randmotiv","Ein Stoff"],"answer":1,"explain":"Die Vorhänge schmücken die Szene nur aus. Das Kernmotiv ist der Bruderstreit.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Hochmut kann ein blosser Charakterzug sein oder ein Motiv. Das hängt davon ab, welche ___ er im Text hat.","answers":["Funktion","Rolle","Aufgabe","Bedeutung"],"hint":"Was leistet er für die Handlung?","explain":"In Hoffmanns «Kater Murr» ist Hochmut nur ein Charakterzug. Im «Faust I» trägt er die Handlung."},{"type":"choice","prompt":"In einer Novelle lenkt Eifersucht jede Entscheidung. An der Wand hängt ein hübsches Bild, das Stimmung schafft. Welche Zuordnung stimmt?","options":["Eifersucht ist Kernmotiv, das Bild ist Randmotiv.","Eifersucht ist Randmotiv, das Bild ist Kernmotiv.","Eifersucht ist blindes Motiv, das Bild ist Stoff."],"answer":0,"explain":"Das Kernmotiv zieht sich durch den ganzen Text. Das Randmotiv schmückt nur aus."}]},{"heading":"Die Uhr im Flur","narration":["Eine tickende Uhr wird fünfmal erwähnt. Jedes Mal ruft sie die Stimmung des Streits zurück.","Sie ordnet den Text wie ein Refrain."],"challenge":{"prompt":"Wie nennst du dieses Motiv?","options":["Blindes Motiv","Randmotiv","Leitmotiv"],"answer":2,"explain":"Ein Leitmotiv wirkt durch systematische Wiederholung ordnend und ruft oft eine frühere Stimmung wach."},"practice":[{"type":"gap","prompt":"Ein Leitmotiv kehrt planvoll wieder und ordnet den Text. Darum vergleicht man es mit dem ___ eines Lieds.","answers":["Refrain","Kehrreim"],"hint":"Der Teil, den alle mitsingen","explain":"Beide wirken durch systematische Wiederholung."},{"type":"choice","prompt":"Ein roter Schal taucht vor jedem Abschied auf. Welcher Satz beschreibt dieses Leitmotiv am besten?","options":["Er schmückt die Szene aus und hat sonst keine Aufgabe.","Er gliedert den Text und weckt jedes Mal die Abschiedsstimmung.","Er stört den Fluss, weil er immer wieder vorkommt."],"answer":1,"explain":"Ein Leitmotiv ordnet durch Wiederholung und ruft eine frühere Stimmung wach. Bloss schmücken würde ein Randmotiv."}]}]},"terms":[{"term":"Textanalyse","definition":"Untersuchung von Inhalt, Sprache und Struktur eines Textes mit anschliessender Auswertung; Grundlage der Interpretation."},{"term":"Sinnabschnitt","definition":"Inhaltliche Einheit eines Textes; hilft beim Gliedern und beim Finden der Kernaussage."},{"term":"Kernaussage","definition":"Das Wesentliche eines Textes, formuliert in ein bis zwei Sätzen."},{"term":"Motiv","definition":"Kleine stoffliche Einheit mit inhaltlichem oder situativem Kern, ohne feste Figuren und ohne festen Handlungsverlauf."},{"term":"Thema","definition":"Abstrakter als ein Motiv; zum Beispiel Eifersucht."},{"term":"Stoff","definition":"Verbindet Motive zu einer Handlung und ist an bestimmte Figuren gebunden."},{"term":"Leitmotiv","definition":"Motiv mit stark ordnender Wirkung durch systematische Wiederholung; ruft oft eine frühere Stimmung wach."}],"facts":[{"statement":"Die Kernaussage wird in ein bis zwei Sätzen formuliert.","isTrue":true,"explain":"So empfiehlt es Studyflix nach dem Bilden der Sinnabschnitte."},{"statement":"In der Textanalyse wird der Text schon ausführlich gedeutet.","isTrue":false,"explain":"Streng genommen findet die Deutung erst in der Interpretation statt."},{"statement":"Ein Thema ist abstrakter als ein Motiv.","isTrue":true,"explain":"Das Motiv hat konkretere Ausprägungen."},{"statement":"Ein Motiv ist immer an bestimmte Figuren gebunden.","isTrue":false,"explain":"An Figuren gebunden ist der Stoff. Das Motiv hat keine festen Figuren."},{"statement":"Ein Kernmotiv zieht sich durch den ganzen Text.","isTrue":true,"explain":"Im Gegensatz zum Randmotiv, das nur ausschmückt."},{"statement":"Ein Randmotiv trägt die gesamte Handlung.","isTrue":false,"explain":"Ein Randmotiv (Neben- oder Füllmotiv) hat eine schmückende Funktion."},{"statement":"Bei der Inhaltswiedergabe gibst du den Text knapp in eigenen Worten wieder.","isTrue":true,"explain":"Kernaussage und Sinnabschnitte dienen dabei als Gerüst."},{"statement":"Ein blindes Motiv ist für die Handlung besonders wichtig.","isTrue":false,"explain":"Ein blindes Motiv stört den Textfluss und ist für die Handlung belanglos."}],"quiz":[{"question":"Was untersucht eine Textanalyse?","options":["Nur die Biografie des Autors","Inhalt, Sprache und Struktur","Nur die Stilmittel","Nur die Epoche"],"answer":1,"explain":"Inhalt, Sprache und Struktur werden untersucht und danach ausgewertet."},{"question":"Was tust du direkt nach dem Bilden der Sinnabschnitte?","options":["Den Schluss schreiben","Zitate auswendig lernen","Die Kernaussage formulieren","Die Epoche bestimmen"],"answer":2,"explain":"Aus den Sinnabschnitten formulierst du die Kernaussage."},{"question":"Was unterscheidet den Stoff vom Motiv?","options":["Der Stoff ist an bestimmte Figuren gebunden","Der Stoff ist kleiner als das Motiv","Der Stoff kommt nur in Gedichten vor","Es gibt keinen Unterschied"],"answer":0,"explain":"Der Stoff verbindet Motive zu einer Handlung mit festen Figuren."},{"question":"Welches ist ein Beispiel für das Motiv der feindlichen Brüder?","options":["Ödipus","Kain und Abel","Prometheus","Der Stechlin"],"answer":1,"explain":"Kain und Abel, Romulus und Remus, Schillers «Die Räuber»."},{"question":"Was kennzeichnet ein Leitmotiv?","options":["Es kommt nur einmal vor","Es stört den Textfluss","Es ist rein dekorativ","Es kehrt ordnend wieder"],"answer":3,"explain":"Das Leitmotiv wirkt ordnend und ruft oft frühere Stimmungen wach."},{"question":"In welcher Reihenfolge arbeitest du im Hauptteil?","options":["Vom Detail zum Allgemeinen","Vom Allgemeinen zum Detail","Zufällig","Nur Details"],"answer":1,"explain":"Erst den Inhalt zusammenfassen, dann zu sprachlichen Details übergehen."}],"cloze":[{"sentence":"Die Kernaussage formulierst du in ein bis ___ Sätzen.","answer":"zwei","hint":"Eine kleine Zahl"},{"sentence":"Zuerst gliederst du den Text in ___.","answer":"Sinnabschnitte","hint":"Inhaltliche Einheiten"},{"sentence":"Ein ___ ist abstrakter als ein Motiv.","answer":"Thema","hint":"Zum Beispiel Eifersucht"},{"sentence":"Ein ___ zieht sich durch den ganzen Text.","answer":"Kernmotiv","hint":"Auch Hauptmotiv genannt"},{"sentence":"Der ___ verbindet Motive zu einer Handlung mit festen Figuren.","answer":"Stoff","hint":"Grösser als ein Motiv"}],"sequences":[{"prompt":"Bringe die Schritte zum Erfassen des Inhalts in die richtige Reihenfolge.","items":["Text mehrmals lesen und markieren","Text in Sinnabschnitte gliedern","Kernaussage in 1–2 Sätzen formulieren","Inhalt im Hauptteil knapp wiedergeben"]}],"exam":[{"question":"Eine Schülerin schreibt als Kernaussage: «Der Text hat viele Adjektive und kurze Sätze.» Was ist das Problem?","options":["Die Aussage ist zu kurz geraten","Sie beschreibt Sprache statt Inhalt","Sie enthält kein Zitat als Textbeleg","Sie nennt den Autor nicht"],"answer":1,"explain":"Die Kernaussage erfasst das Wesentliche des Inhalts. Sprache wird separat analysiert."},{"question":"In einem Roman steht Hochmut als Charakterzug einer Figur. In einem anderen Werk wird Hochmut zum tragenden Baustein. Was zeigt das?","options":["Hochmut ist immer ein Stoff","Motiv ist eine Frage der Funktion","Motive gibt es nur in Dramen","Charakterzüge sind immer Leitmotive"],"answer":1,"explain":"Wikipedia nennt Hochmut: bei Hoffmanns «Kater Murr» ein Charakterzug, im «Faust I» ein Motiv."},{"question":"Eine Geschichte erwähnt einmal kurz einen Brunnen, der nichts zur Handlung beiträgt und den Fluss stört. Wie bezeichnest du ihn am genauesten?","options":["Kernmotiv","Leitmotiv","Blindes Motiv","Stoff"],"answer":2,"explain":"Ein blindes Motiv stört den Textfluss und ist für die Handlung belanglos."},{"question":"Welche Zuordnung ist korrekt: Eifersucht – eifersüchtiger Ehemann – betrogener Ehemann?","options":["Thema – Typus – Motiv","Motiv – Thema – Stoff","Stoff – Motiv – Thema","Typus – Stoff – Thema"],"answer":0,"explain":"Eifersucht ist das Thema, der eifersüchtige Ehemann ein Typus, der betrogene Ehemann ein Motiv."},{"question":"In einem Gedicht kehrt das Bild der Rose immer wieder und wird zum festen Baustein. Was trifft zu?","options":["In der Lyrik gibt es grundsätzlich keine Motive","Ein Bild kann sich zum Motiv verdichten","Die Rose ist zwingend ein Stoff","Wiederkehrende Bilder sind Randmotive"],"answer":1,"explain":"Bei Rilke und Celan sind die Rosen Bilder, die zu Motiven geworden sind."},{"question":"Du hast drei Stunden für eine Textanalyse. Was ist sinnvoll?","options":["Sofort losschreiben, um Zeit zu sparen","Die Vorbereitung auf zehn Minuten kürzen","Den Schluss zuerst fertigschreiben","Etwa eine Stunde vorbereiten"],"answer":3,"explain":"Etwa ein Drittel der Zeit gehört der Vorbereitung."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Inhalt, Themen und Motive erfassen",
+  "emoji": "🎯",
+  "summary": "Den Kern eines Textes in einen Satz bringen und Thema, Motiv und Leitmotiv sicher unterscheiden.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Motiv (Literatur)",
+    "url": "https://de.wikipedia.org/wiki/Motiv_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Leitmotiv",
+    "url": "https://de.wikipedia.org/wiki/Leitmotiv"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Stoff (Literatur)",
+    "url": "https://de.wikipedia.org/wiki/Stoff_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Gedichtinterpretation",
+    "url": "https://de.wikipedia.org/wiki/Gedichtinterpretation"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Inhalt, Themen und Motive erfassen",
+   "blocks": [
+    {
+     "title": "Den Kern eines Textes finden",
+     "lernziele": [
+      "deutsch-29"
+     ],
+     "sources": [
+      {
+       "source": 4,
+       "location": "Wikipedia – Gedichtinterpretation, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Motiv (Literatur), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Abschnitte bilden.** Teile den Ausschnitt dort, wo etwas wechselt: Ort, Zeit, Figur, Stimmung oder Gedanke. Gib jedem Abschnitt eine Überschrift aus wenigen Wörtern.",
+      "**Wichtig oder nebensächlich?** Mache die **Weglassprobe** für den Inhalt: Würde der Text ohne diese Stelle etwas anderes bedeuten? Wenn ja, ist sie wichtig.",
+      "**Der Kernsatz.** Er sagt, **was geschieht** und **worum es dabei geht**: «Ein Sohn kehrt heim (Geschehen), und niemand erkennt ihn mehr (Entfremdung).» So verbindest du Inhalt und Thema."
+     ],
+     "intro": {
+      "hook": "Kannst du einen Text in einem einzigen Satz zusammenfassen? Dann hast du ihn verstanden.",
+      "why": "",
+      "goals": [
+       "Du kannst Wichtiges von Nebensächlichem trennen und den Kern eines Textes formulieren."
+      ]
+     },
+     "keyPoints": [
+      "Abschnitte, Überschriften, Kernsatz: So kommst du in drei Schritten zum Wesentlichen."
+     ],
+     "examples": [
+      {
+       "concept": "Abschnittsgrenze",
+       "example": "«Am nächsten Morgen …»: Hier wechselt die Zeit."
+      },
+      {
+       "concept": "Überschrift",
+       "example": "«Das Warten», «Der Brief», «Die Abreise»"
+      },
+      {
+       "concept": "Kernsatz",
+       "example": "«Zwei alte Freunde streiten um ein Spiel und merken, dass sie sich fremd geworden sind.»"
+      }
+     ],
+     "story": {
+      "title": "Den Kern eines Textes finden",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Was darf weg?",
+        "narration": [
+         "Erfunden: «Martha stellte zwei Teller auf den Tisch. Der eine hatte einen blauen Rand. Dann erinnerte sie sich und **räumte einen weg**.» Der blaue Rand darf weg. Das Wegräumen nicht: Es zeigt, dass **jemand fehlt**. Darum geht es hier."
+        ],
+        "challenge": {
+         "prompt": "Martha deckt für zwei, erinnert sich und räumt einen Teller weg. Was ist der Kern der Stelle?",
+         "options": [
+          "Martha besitzt schönes Geschirr.",
+          "Martha vermisst einen Menschen.",
+          "Martha kocht heute nichts."
+         ],
+         "answer": 1,
+         "explain": "Die Gewohnheit verrät, dass jemand nicht mehr da ist."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "In welcher Zeile beginnt wohl ein neuer Sinnabschnitt?",
+          "options": [
+           "«Sie trank den Kaffee und las weiter.»",
+           "«Drei Tage später lag ein Brief vor der Tür.»",
+           "«Der Kaffee war heiss und stark.»"
+          ],
+          "answer": 1,
+          "explain": "Zeit und Situation wechseln."
+         }
+        ]
+       },
+       {
+        "heading": "Der eine Satz",
+        "narration": [
+         "Ein Text erzählt von einem Mädchen, das am Bahnhof jeden Tag auf den Vater wartet. Nur das Geschehen: «Ein Mädchen wartet am Bahnhof.» Nur das Thema: «Hoffnung.» Der **Kernsatz** verbindet beides: «Ein Mädchen wartet täglich auf den Vater und gibt die **Hoffnung** nicht auf.»"
+        ],
+        "challenge": {
+         "prompt": "Welcher Satz verbindet Geschehen und Thema?",
+         "options": [
+          "«Ein Junge lügt aus Liebe und verliert das Vertrauen der Mutter.»",
+          "«Ein Junge kommt nach Hause und redet in der Küche mit der Mutter.»",
+          "«Es geht ganz allgemein um Liebe und auch ein wenig um Vertrauen.»"
+         ],
+         "answer": 0,
+         "explain": "Hier erfährt man, was geschieht und worum es geht."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Jemand fasst zusammen: «Zuerst steht er auf, dann isst er, dann geht er, dann regnet es.» Was fehlt?",
+          "options": [
+           "Die genaue Uhrzeit",
+           "Das Wesentliche",
+           "Ein weiteres Ereignis"
+          ],
+          "answer": 1,
+          "explain": "Die Aufzählung sagt nicht, worum es im Text geht."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Kernsatz",
+       "definition": "ein Satz, der Geschehen und Thema eines Textes verbindet"
+      },
+      {
+       "term": "Sinnabschnitt",
+       "definition": "Teil eines Textes, der inhaltlich zusammengehört"
+      },
+      {
+       "term": "Nebensächliches",
+       "definition": "Einzelheiten, ohne die der Sinn des Textes gleich bliebe"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Ein neuer Abschnitt kann mit einem Wechsel der Stimmung beginnen.",
+       "isTrue": true,
+       "explain": "Auch ohne Ortswechsel verändert sich dann etwas."
+      },
+      {
+       "statement": "Der Kernsatz enthält mehr als nur das Geschehen.",
+       "isTrue": true,
+       "explain": "Er sagt auch, worum es dabei geht."
+      },
+      {
+       "statement": "Eine Einzelheit ist nie wichtig.",
+       "isTrue": false,
+       "explain": "Ein zerrissener Brief kann alles entscheiden."
+      },
+      {
+       "statement": "Je länger die Zusammenfassung, desto genauer der Kern.",
+       "isTrue": false,
+       "explain": "Der Kern zeigt sich gerade, wenn du kürzt."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Wo setzt du die Grenze zwischen zwei Sinnabschnitten?",
+       "options": [
+        "Wo Ort, Zeit oder Gedanke wechselt",
+        "Nach jeweils genau zehn Zeilen",
+        "Bei jedem langen Wort"
+       ],
+       "answer": 0,
+       "explain": "Entscheidend ist der Inhalt, nicht die Länge."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Ein Textteil, der inhaltlich zusammengehört, heisst ___.",
+       "answer": "Sinnabschnitt",
+       "hint": "Zusammengesetzt aus «Sinn» und einem Wort für Teil."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Vom Text zum Kernsatz",
+       "items": [
+        "Den Text ganz lesen",
+        "In Sinnabschnitte teilen",
+        "Jedem Abschnitt eine Überschrift geben",
+        "Geschehen und Thema in einen Satz fassen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Woran merkst du, dass eine Einzelheit wichtig ist?",
+       "options": [
+        "Sie steht im Text immer ganz zuoberst.",
+        "Ohne sie hätte der Text einen anderen Sinn.",
+        "Sie besteht aus besonders vielen Wörtern."
+       ],
+       "answer": 1,
+       "explain": "Das ist die Weglassprobe für den Inhalt."
+      },
+      {
+       "question": "Was gehört in einen Kernsatz?",
+       "options": [
+        "Nur der Titel und der Autor",
+        "Geschehen und Thema",
+        "Möglichst alle Nebenfiguren"
+       ],
+       "answer": 1,
+       "explain": "Beides zusammen trifft das Wesentliche."
+      },
+      {
+       "question": "Ein Text zeigt einen Mann, der alte Briefe verbrennt und dabei weint. Welche Überschrift trifft den Kern?",
+       "options": [
+        "«Abschied»",
+        "«Das Feuerzeug»",
+        "«Ein Dienstag»"
+       ],
+       "answer": 0,
+       "explain": "Das Verbrennen und Weinen zeigen, dass er etwas hinter sich lässt."
+      },
+      {
+       "question": "Wozu gibst du Abschnitten Überschriften?",
+       "options": [
+        "Du machst den Text für andere länger.",
+        "Du ersetzt damit das Lesen des Textes.",
+        "Du zwingst dich, das Wichtige zu benennen."
+       ],
+       "answer": 2,
+       "explain": "Eine kurze Überschrift gelingt nur, wenn du den Abschnitt verstanden hast."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Thema, Motiv und Leitmotiv",
+     "lernziele": [
+      "deutsch-29"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Motiv (Literatur), CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Leitmotiv, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Stoff (Literatur), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Thema.** Das Thema ist die **abstrakte** Grundidee: Schuld, Freiheit, Liebe, Macht. Man kann es nicht sehen oder anfassen.",
+      "**Motiv.** Ein Motiv ist ein **konkreter** Baustein, der in vielen Werken vorkommt: der Heimkehrer, die feindlichen Brüder, der Doppelgänger, die Nacht. Es ist nicht an bestimmte Namen gebunden. Das unterscheidet es vom Stoff: Faust ist ein Stoff, der Teufelspakt ein Motiv.",
+      "**Leitmotiv.** Kehrt ein Gegenstand, ein Satz, eine Farbe oder ein Klang im gleichen Werk immer wieder, heisst das **Leitmotiv**. Es verbindet Stellen und ruft frühere Stimmungen wach.",
+      "**Gewicht.** Ein **Zentralmotiv** trägt die Handlung, ein **Nebenmotiv** schmückt oder ergänzt. Ein **blindes Motiv** lenkt ab und bleibt ohne Folgen."
+     ],
+     "intro": {
+      "hook": "Ein verschlossenes Fenster auf Seite 3, auf Seite 50 und auf der letzten Seite. Zufall? Kaum.",
+      "why": "",
+      "goals": [
+       "Du kannst Thema und Motiv unterscheiden und ein Leitmotiv erkennen und deuten."
+      ]
+     },
+     "keyPoints": [
+      "Thema ist abstrakt, Motiv ist konkret, Leitmotiv kehrt im gleichen Werk wieder."
+     ],
+     "examples": [
+      {
+       "concept": "Thema",
+       "example": "Schuld"
+      },
+      {
+       "concept": "Motiv",
+       "example": "feindliche Brüder, zum Beispiel in Schillers «Die Räuber»"
+      },
+      {
+       "concept": "Leitmotiv",
+       "example": "Ein Lied, das vor jedem Abschied erklingt"
+      }
+     ],
+     "story": {
+      "title": "Thema, Motiv und Leitmotiv",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Abstrakt oder konkret?",
+        "narration": [
+         "Mache den Test: Kann man es **malen**? Zwei Brüder, die sich bekämpfen: ja, das ist ein **Motiv**. Hass: nein, das ist ein **Thema**. Meistens gehören beide zusammen: Das Motiv der **feindlichen Brüder** macht das Thema **Neid** sichtbar."
+        ],
+        "challenge": {
+         "prompt": "Welche Zuordnung von Motiv und Thema stimmt?",
+         "options": [
+          "Motiv: Entfremdung, Thema: der Heimkehrer",
+          "Motiv: Einsamkeit, Thema: das leere Haus",
+          "Motiv: der Heimkehrer, Thema: Entfremdung"
+         ],
+         "answer": 2,
+         "explain": "Den Heimkehrer kann man sich bildlich vorstellen, die Entfremdung ist eine Idee."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welches ist ein Motiv?",
+          "options": [
+           "Gerechtigkeit",
+           "Wahrheit",
+           "Die verbotene Liebe zweier Kinder aus verfeindeten Familien"
+          ],
+          "answer": 2,
+          "explain": "Das ist eine konkrete Lage, die in vielen Werken vorkommt. Die anderen Wörter sind Themen."
+         },
+         {
+          "type": "choice",
+          "prompt": "«Faust» ist ein Stoff, der «Teufelspakt» ein Motiv. Warum?",
+          "options": [
+           "Der Teufelspakt ist nicht an einen Namen gebunden.",
+           "Der Teufelspakt ist viel älter als jedes Buch.",
+           "Der Teufelspakt kommt nur in Gedichten vor."
+          ],
+          "answer": 0,
+          "explain": "Jede Figur kann einen Pakt mit dem Teufel schliessen. Zum Stoff gehören feste Figuren und ein Verlauf."
+         }
+        ]
+       },
+       {
+        "heading": "Das Lied, das wiederkommt",
+        "narration": [
+         "Erfunden: Auf Seite 5 pfeift der Vater ein **Lied** und geht weg. Auf Seite 60 pfeift es ein Fremder, und die Tochter erstarrt. Am Schluss pfeift sie es **selbst**. Dreimal das gleiche Lied, dreimal eine neue Bedeutung: Verlust, Angst, Versöhnung."
+        ],
+        "challenge": {
+         "prompt": "Ein Lied erklingt beim Abschied des Vaters, später bei einem Fremden, zuletzt bei der Tochter selbst. Was ist es?",
+         "options": [
+          "Ein blindes Motiv",
+          "Eine Ständeklausel",
+          "Ein Leitmotiv"
+         ],
+         "answer": 2,
+         "explain": "Es kehrt wieder, verbindet die Stellen und trägt Bedeutung."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "In einem Krimi liegt ein Schlüssel auffällig auf dem Tisch und spielt danach nie mehr eine Rolle. Das ist ein ___ Motiv.",
+          "answers": [
+           "blindes",
+           "blind"
+          ],
+          "hint": "Gesucht ist ein Adjektiv für «ohne Sicht».",
+          "explain": "Es lenkt ab und bleibt ohne Folgen."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Thema",
+       "definition": "abstrakte Grundidee eines Werks"
+      },
+      {
+       "term": "Motiv",
+       "definition": "konkreter, in vielen Werken wiederkehrender Baustein einer Handlung"
+      },
+      {
+       "term": "Leitmotiv",
+       "definition": "Element, das im gleichen Werk immer wieder auftaucht und Bedeutung trägt"
+      },
+      {
+       "term": "blindes Motiv",
+       "definition": "Element, das Erwartungen weckt, aber ohne Folgen bleibt"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Das gleiche Motiv kann in sehr verschiedenen Werken stehen.",
+       "isTrue": true,
+       "explain": "Heimkehrer gibt es in alten Sagen und nach 1945."
+      },
+      {
+       "statement": "Auch eine Farbe kann ein Leitmotiv sein.",
+       "isTrue": true,
+       "explain": "Entscheidend ist, dass sie bedeutungsvoll wiederkehrt."
+      },
+      {
+       "statement": "«Freiheit» ist ein typisches Motiv.",
+       "isTrue": false,
+       "explain": "Freiheit ist abstrakt, also ein Thema. Ein Motiv dazu wäre die Flucht."
+      },
+      {
+       "statement": "Jedes Wort, das zweimal vorkommt, ist ein Leitmotiv.",
+       "isTrue": false,
+       "explain": "Ein Leitmotiv trägt Bedeutung und verbindet Stellen."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist der Unterschied zwischen Thema und Motiv?",
+       "options": [
+        "Das Thema ist kurz, das Motiv lang.",
+        "Das Thema ist abstrakt, das Motiv konkret.",
+        "Das Thema ist alt, das Motiv neu."
+       ],
+       "answer": 1,
+       "explain": "Themen sind Ideen, Motive sind Bausteine, die man sich vorstellen kann."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Ein konkreter Baustein wie «der Doppelgänger» heisst ___.",
+       "answer": "Motiv",
+       "hint": "Die Polizei sucht bei einer Tat ein Wort mit gleichem Klang."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Welches Motiv kommt in Schillers «Die Räuber» vor?",
+       "options": [
+        "Der Doppelgänger",
+        "Der Teufelspakt",
+        "Feindliche Brüder"
+       ],
+       "answer": 2,
+       "explain": "Karl und Franz Moor sind Brüder und Gegner."
+      },
+      {
+       "question": "Was leistet ein Leitmotiv?",
+       "options": [
+        "Es verbindet Stellen eines Werks.",
+        "Es erklärt die schwierigen Wörter.",
+        "Es beendet jedes Kapitel."
+       ],
+       "answer": 0,
+       "explain": "Man erinnert sich an frühere Stellen und ihre Stimmung."
+      },
+      {
+       "question": "Welches Wort bezeichnet ein Thema?",
+       "options": [
+        "Vergänglichkeit",
+        "Gewitter",
+        "Spiegel"
+       ],
+       "answer": 0,
+       "explain": "Gewitter und Spiegel sind konkret und könnten Motive sein."
+      },
+      {
+       "question": "Welches Motiv ist typisch für Nachkriegstexte von 1945 bis 1950?",
+       "options": [
+        "Die Blaue Blume",
+        "Der Räuberhauptmann",
+        "Der Heimkehrer"
+       ],
+       "answer": 2,
+       "explain": "Viele Soldaten kamen in ein Leben zurück, in dem kein Platz mehr für sie war."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

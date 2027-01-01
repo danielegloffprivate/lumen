@@ -1,1 +1,508 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Fragen an literarische Werke beantworten","emoji":"📚","summary":"Wie du Fragen zu Thema, Epoche, Psychologie, Stil und Geschichte eines Werks gezielt und mit Belegen beantwortest.","sources":[{"kind":"url","name":"Interpretation literarischer Texte – Studyflix","url":"https://studyflix.de/deutsch/interpretation-literarischer-texte-5687"},{"kind":"url","name":"Literaturtheorie – Wikipedia","url":"https://de.wikipedia.org/wiki/Literaturtheorie"}]},"groups":[{"title":"Textanalyse: Werke unter verschiedenen Aspekten befragen","blocks":[{"title":"Ein Werk aus vielen Blickwinkeln befragen","emoji":"🔍","lernziele":["deutsch-35"],"sources":[{"source":1,"location":"Wie schreibe ich die Interpretation eines literarischen Textes?"},{"source":2,"location":"Typologie"}],"overview":["Eine Interpretation sucht die **Kernaussage** eines Textes. Sie geht weiter als eine Inhaltsangabe. Sie fragt nach Inhalt, Sprache, Wirkung und der möglichen Absicht des Autors.","Die **Analyse** ist die Vorarbeit. Sie beschreibt Inhalt und Sprache, deutet aber noch nicht. Erst die Interpretation erklärt, was das Beschriebene bedeutet.","Fragen an ein Werk kommen aus verschiedenen Richtungen. Die Literaturtheorie ordnet sie grob in vier Gruppen: **Text**, **Autor**, **Leser** und **Kontext**.","Fragen zur Psyche des Autors oder seiner Biografie gehören zu den autororientierten Ansätzen. Fragen nach Geschichte und Gesellschaft gehören zu den **kontextorientierten** Ansätzen. Sie sehen Texte als Ausdruck historischer und sozialer Zusammenhänge.","Jede Antwort braucht einen **Beleg** am Text. Zitate stehen wörtlich in Anführungszeichen, mit Zeilenangabe und möglichst kurz."],"intro":{"hook":"Ein Text ist wie ein Haus mit vielen Fenstern. Durch jedes Fenster siehst du einen anderen Raum: Thema, Epoche, Psyche, Stil, Geschichte.","why":"In der Matura bekommst du nicht nur «Interpretiere!», sondern gezielte Fragen zu einem Aspekt. Wer weiss, welches Fenster gemeint ist, antwortet präzise statt nur nachzuerzählen.","goals":["Du kannst erkennen, welcher Blickwinkel in einer Frage gemeint ist.","Du kannst eine Deutungshypothese formulieren und am Text belegen.","Du kannst Stilmittel nach dem Muster Mittel → Wirkung → Bedeutung deuten."]},"keyPoints":["Analyse beschreibt Inhalt und Sprache, Interpretation deutet sie.","Die Deutungshypothese fasst den Hauptgedanken des Textes und die vermutete Absicht des Autors zusammen.","Stilmittel nie nur aufzählen: immer Mittel → Wirkung → Bedeutung.","Autororientierte Fragen zielen auf Biografie und Psychologie des Autors.","Kontextorientierte Fragen sehen den Text als Ausdruck seiner historischen und sozialen Zeit.","Jede Behauptung wird mit einem kurzen, wörtlichen Zitat samt Zeilenangabe belegt."],"examples":[{"concept":"Thematischer Aspekt","example":"Die Frage «Worum geht es im Kern?» beantwortest du mit deiner Deutungshypothese, gestützt durch Textstellen."},{"concept":"Biografischer / psychologischer Aspekt","example":"Zu Kafkas «Die Verwandlung» kann man in der Einleitung auf Kafkas Konflikt mit seinem Vater als Hintergrund verweisen."},{"concept":"Stilistischer Aspekt","example":"Du findest ein sprachliches Bild (Mittel), beschreibst, was es beim Leser auslöst (Wirkung), und erklärst, was es für die Aussage des Textes heisst (Bedeutung)."},{"concept":"Gattungsmerkmale","example":"Bei Epik fragst du nach Erzähler und Erzählform, bei Lyrik nach lyrischem Ich und Versmass, bei Dramatik nach Figurenkonstellation, Dialog und Monolog."}],"story":{"title":"Die Prüfungsfragen","setting":"Du sitzt in der Deutsch-Matura. Vor dir liegt ein Werk und ein Blatt mit fünf Fragen.","ending":"Du hast jede Frage dem richtigen Blickwinkel zugeordnet und jede Antwort belegt. So sieht eine starke Textanalyse aus.","scenes":[{"heading":"Analyse oder Deutung?","narration":["Frage 1 lautet: «Beschreiben Sie die sprachliche Gestaltung der ersten Strophe.»","Du notierst Bilder, Klang und Versmass.","Du denkst an zwei Schritte. Der erste beschreibt, was da ist. Das ist die **Analyse**. Der zweite, die **Interpretation**, baut darauf auf. Sie ist mehr als eine Inhaltsangabe: Sie sucht die Kernaussage und erklärt die Bedeutung."],"challenge":{"prompt":"Was verlangt diese Frage vor allem?","options":["Eine Beschreibung von Inhalt und Sprache","Eine persönliche Wertung des Gedichts","Eine Nacherzählung der Handlung"],"answer":0,"explain":"«Beschreiben» zielt auf die Analyse. Sie untersucht Inhalt und Sprache, ohne schon zu deuten."},"practice":[{"type":"gap","prompt":"Eine Aufgabe lautet: «Erklären Sie, was das Ende des Gedichts bedeutet.» Beschreiben allein genügt nicht. Verlangt ist eine ___.","answers":["Interpretation","Deutung"],"hint":"Der zweite Schritt, der auf der Analyse aufbaut","explain":"Die Analyse beschreibt, was da ist. Die Interpretation erklärt die Bedeutung."},{"type":"choice","prompt":"Welcher Satz bleibt bei der reinen Analyse?","options":["Das Meer steht für die Sehnsucht des Sprechers.","Die Strophe hat vier Verse und drei Bilder aus der Natur.","Das Gedicht will uns zur Ruhe mahnen."],"answer":1,"explain":"Der erste Befund beschreibt nur. Die anderen Sätze erklären schon eine Bedeutung."}]},{"heading":"Die Kernaussage","narration":["Frage 2: «Welche Haltung des Autors wird im Text deutlich?»","Du hast nach dem genauen Lesen einen Hauptgedanken im Kopf. Noch ist er nur eine Vermutung, du musst ihn erst am Text zeigen."],"challenge":{"prompt":"Wie startest du deine Antwort am besten?","options":["Mit einer Liste aller Stilmittel des Textes","Mit einer Deutungshypothese, die du belegst","Mit einer Nacherzählung der ganzen Handlung"],"answer":1,"explain":"Die Deutungshypothese fasst Hauptgedanken und vermutete Absicht zusammen. Danach folgen die Belege."},"practice":[{"type":"gap","prompt":"Am Anfang deiner Interpretation fasst du Hauptgedanken und vermutete Absicht zusammen. Dieser Satz heisst ___.","answers":["Deutungshypothese","Interpretationshypothese","Hypothese"],"hint":"Eine Vermutung, die du später belegst","explain":"Sie gibt der Antwort eine Richtung. Danach musst du sie am Text belegen."},{"type":"choice","prompt":"Die Frage lautet: «Welche Haltung zum Krieg zeigt der Text?» Welcher erste Satz startet am besten?","options":["Der Text hat vier Absätze und handelt vom Krieg.","Der Krieg war schon immer ein wichtiges Thema.","Der Text zeigt den Krieg vermutlich als sinnloses Opfer."],"answer":2,"explain":"Der Satz beantwortet die Frage mit einer Vermutung, die du belegen kannst."}]},{"heading":"So baust du die Antwort","narration":["Du skizzierst den Aufbau. Die Einleitung nennt die Eckdaten, fasst den Inhalt kurz zusammen und führt zur Deutungshypothese hin. Im Hauptteil folgen die Belege.","Der Schluss zieht ein Fazit aus den Kernpunkten. Eine eigene Wertung ist möglich, in Prüfungen aber oft nicht nötig. Neues kommt hier nicht mehr.","Zitiere wörtlich, in Anführungszeichen, möglichst kurz und mit Zeilenangabe. Du schreibst im **Präsens**, sachlich und objektiv."],"challenge":{"prompt":"Welcher Satz ist sauber gebaut?","options":["Das Ich fühlte sich irgendwie verloren.","Das Ich nennt sich «ein Blatt im Wind» (Z. 7).","Das Ich sagt in Zeile 7 etwas über ein Blatt."],"answer":1,"explain":"Er steht im Präsens und bringt ein kurzes, wörtliches Zitat mit Zeilenangabe.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"In einer Interpretation führt die Einleitung zur Deutungshypothese hin. Im Hauptteil folgen dann die ___ aus dem Text.","answers":["Belege","Beleg","Zitate","Textbelege","Beweise","Textstellen"],"hint":"Damit stützt du deine Vermutung.","explain":"Ohne Textstellen bleibt die Hypothese eine blosse Behauptung."},{"type":"choice","prompt":"Welcher Satz zitiert sauber?","options":["Die Stadt wirkt «wie ausgestorben» (Z. 4).","Die Stadt wirkte wie ausgestorben, steht im Text.","Die Stadt wirkt sehr «leer und tot» (irgendwo am Anfang)."],"answer":0,"explain":"Nötig sind Präsens, wörtliches Zitat in Anführungszeichen und Zeilenangabe."}]},{"heading":"Ein auffälliges Bild","narration":["Im Text steht ein starkes sprachliches Bild.","Frage 3: «Untersuchen Sie die Funktion der Bildsprache.»"],"challenge":{"prompt":"Welche Antwort ist vollständig?","options":["Ich nenne das Stilmittel und beschreibe seine Wirkung.","Ich nenne das Stilmittel und zitiere die passende Textstelle.","Ich nenne Mittel, Wirkung und Bedeutung für die Aussage."],"answer":2,"explain":"Stilmittel zählen erst, wenn du Mittel, Wirkung und Bedeutung verbindest."},"practice":[{"type":"gap","prompt":"Ein Stilmittel untersuchst du in drei Schritten: Mittel, ___, Bedeutung für die Aussage.","answers":["Wirkung","die Wirkung"],"hint":"Was löst das Mittel beim Lesen aus?","explain":"Erst nennst du das Mittel, dann seine Wirkung, dann verbindest du beides mit der Aussage."},{"type":"choice","prompt":"«Die Metapher ‹Käfig› (Z. 5) lässt das Büro eng und bedrückend wirken.» Was fehlt noch?","options":["Welches Stilmittel in der Zeile steht","Was das Bild für die Aussage des Textes bedeutet","Welche Wirkung das Bild beim Lesen hat"],"answer":1,"explain":"Mittel und Wirkung sind genannt. Es fehlt etwa: Die Figur fühlt sich in ihrer Arbeit unfrei."}]},{"heading":"Welche Gattung?","narration":["Du fragst dich: Worauf achte ich überhaupt? Das hängt von der Gattung ab. Bei der **Lyrik** achtest du auf das lyrische Ich, Versmass, Strophen, Klang und Bilder.","Bei der **Epik** fragst du nach Erzähler, Erzählform und Erzählperspektive. Beim **Drama** untersuchst du die Figuren, ihre Konstellation, Dialog und Monolog."],"challenge":{"prompt":"Du sollst einen Roman untersuchen. Womit beginnst du sinnvoll?","options":["Mit der Frage, wer erzählt","Mit dem Schema der Reime","Mit den Regieanweisungen"],"answer":0,"explain":"Ein Roman gehört zur Epik. Dort ist der Erzähler das wichtigste Element.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"In einem Gedicht steht: «Ich ging allein durch die Nacht.» Das sprechende Ich ist nicht der Dichter, sondern das ___.","answers":["lyrische Ich","lyrisches Ich"],"hint":"Zwei Wörter; das erste passt zur Gattung Lyrik.","explain":"Bei der Lyrik untersuchst du diese Stimme, dazu Versmass, Strophen, Klang und Bilder."},{"type":"choice","prompt":"Welche Frage passt zur Epik, aber nicht zum Drama?","options":["Wie stehen die Figuren zueinander?","Was verrät die Figur in ihrem Monolog?","In welcher Erzählform steht der Text?"],"answer":2,"explain":"Erzähler und Erzählform gehören zur Epik. Konstellation und Monolog untersuchst du beim Drama."}]},{"heading":"Der Blick hinter den Text","narration":["Frage 4 fragt nach dem Verhältnis der Hauptfigur zu ihrem Vater.","Du weisst: Der Autor hatte selbst einen Konflikt mit seinem Vater.","Auch die **Psychoanalyse** als Methode zählt hierher, denn sie sucht im Werk nach unbewussten Wünschen seines Verfassers.","Vorsicht: Das Leben des Autors darf ein Hinweis sein. Beweisen musst du die Deutung aber am Text."],"challenge":{"prompt":"Zu welcher Gruppe von Ansätzen gehört dieser Blick?","options":["Leserorientiert (rezeptionsästhetisch)","Autororientiert (biografisch-psychologisch)","Textorientiert (werkimmanent-strukturalistisch)"],"answer":1,"explain":"Biografische und psychologische Ansätze stellen die Autorperson ins Zentrum. Sie gehören zu den autororientierten Theorien."},"practice":[{"type":"gap","prompt":"Eine Methode sucht im Werk nach unbewussten Wünschen seines Verfassers. Sie heisst ___.","answers":["Psychoanalyse","psychoanalytische Methode","psychoanalytisch","Psychoanalytik"],"hint":"Sigmund Freud begründete sie.","explain":"Sie schaut auf die Person des Verfassers und zählt darum zu den autororientierten Ansätzen."},{"type":"choice","prompt":"Eine Dichterin verlor früh ihre Schwester. Wie nutzt du das richtig für ein Gedicht über Abschied?","options":["Als Hinweis, den du an Textstellen prüfst","Als Beweis, dass die Schwester gemeint ist","Gar nicht, denn das Leben ist immer egal"],"answer":0,"explain":"Das Leben kann eine Spur geben. Beweisen musst du die Deutung am Text."}]},{"heading":"Die Zeit des Werks","narration":["Frage 5: «Inwiefern spiegelt der Text die gesellschaftlichen Verhältnisse seiner Entstehungszeit?»","Du denkst an die Epoche und an die soziale Lage damals.","Beispiele sind die marxistische Literaturtheorie, die nach Klassen und Besitz fragt, und der New Historicism, der Literatur neben andere Zeugnisse ihrer Zeit stellt."],"challenge":{"prompt":"Welcher Ansatz passt hier?","options":["Kontextorientiert","Autororientiert","Gattungstheoretisch"],"answer":0,"explain":"Kontextorientierte Ansätze sehen Texte als Ausdruck historischer und sozialer Zusammenhänge."},"practice":[{"type":"gap","prompt":"Eine Literaturtheorie fragt vor allem nach Klassen und Besitz. Man nennt sie die ___ Literaturtheorie.","answers":["marxistische","marxistisch"],"hint":"Nach dem Denker Karl M.","explain":"Sie liest Texte im Zusammenhang der Gesellschaft und ist kontextorientiert."},{"type":"choice","prompt":"Eine Forscherin liest ein Drama neben Gerichtsakten und Briefen aus denselben Jahren. Welcher Ansatz ist das?","options":["Psychoanalyse","New Historicism","Biografischer Ansatz"],"answer":1,"explain":"Der New Historicism stellt Literatur neben andere Zeugnisse ihrer Zeit. Er ist kontextorientiert."}]},{"heading":"Das ganze Haus","narration":["Du hast Autor und Kontext gesehen. Die Literaturtheorie kennt noch zwei weitere Fenster.","**Textorientiert**: Der Text gilt als eigenständiges Gebilde. Gefragt wird, wie er gebaut ist und was ihn zu Literatur macht, nicht nach Autor oder Gesellschaft. Der **Russische Formalismus**, die erste Schule der modernen Literaturtheorie, begann damit ab 1915.","**Leserorientiert**: Hier zählt, wie Literatur auf Lesende wirkt und wie sie den Sinn mitgestalten. Das bekannteste Beispiel ist die **Rezeptionsästhetik**.","Das sehr genaue Lesen, Wort für Wort, heisst **Close Reading**. Es bleibt ganz beim Text und ist deshalb ebenfalls textorientiert."],"challenge":{"prompt":"Eine Forscherin untersucht, warum Jugendliche heute anders über ein altes Stück lachen als das Publikum von damals. Welches Fenster ist das?","options":["Textorientiert","Autororientiert","Leserorientiert"],"answer":2,"explain":"Sie fragt nach der Wirkung auf verschiedene Lesergruppen. Das ist der Blick auf die Lesenden.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Das sehr genaue Lesen eines Textes, Wort für Wort, nennt man mit dem englischen Begriff ___.","answers":["Close Reading","Closereading"],"hint":"«Nahes» Lesen","explain":"Es bleibt ganz beim Text und ist deshalb textorientiert."},{"type":"choice","prompt":"Ein Forscher untersucht nur Klang, Satzbau und Aufbau eines Gedichts. Autor und Epoche lässt er bewusst weg. Wie arbeitet er?","options":["Leserorientiert","Autororientiert","Textorientiert","Kontextorientiert"],"answer":2,"explain":"Er behandelt den Text als eigenständiges Gebilde, wie der Russische Formalismus."}]}]},"terms":[{"term":"Interpretation","definition":"Herausarbeiten von Kernaussage und Bedeutung eines Textes, über die Inhaltsangabe hinaus."},{"term":"Textanalyse","definition":"Untersuchung von Inhalt, Sprache und Struktur ohne Deutung; Grundlage der Interpretation."},{"term":"Deutungshypothese","definition":"Kurz gefasster Hauptgedanke eines Textes samt vermuteter Absicht des Autors; wird am Text überprüft und belegt."},{"term":"Textorientierte Theorien","definition":"Ansätze, die den Text als eigenständiges Gebilde betrachten, z. B. Hermeneutik oder Close Reading."},{"term":"Autororientierte Theorien","definition":"Ansätze, die Autorperson und Absichten ins Zentrum stellen, z. B. biografisch, psychologisch, psychoanalytisch."},{"term":"Kontextorientierte Theorien","definition":"Ansätze, die Texte als Ausdruck historischer und sozialer Zusammenhänge lesen, z. B. New Historicism oder Gender-Analyse."},{"term":"Rezeptionsästhetik","definition":"Leserorientierter Ansatz, der nach der Wirkung von Literatur fragt."}],"facts":[{"statement":"Eine Textanalyse deutet den Text noch nicht, sondern beschreibt Inhalt und Sprache.","isTrue":true,"explain":"Die Analyse ist die Grundlage; gedeutet wird erst in der Interpretation."},{"statement":"Eine Interpretation ist im Kern eine ausführliche Inhaltsangabe.","isTrue":false,"explain":"Sie geht über die Inhaltsangabe hinaus und sucht Kernaussage und Bedeutung."},{"statement":"Stilmittel sollen nach dem Muster Mittel → Wirkung → Bedeutung gedeutet werden.","isTrue":true,"explain":"Eine blosse Aufzählung reicht nicht."},{"statement":"Psychoanalytische Ansätze gehören zu den leserorientierten Theorien.","isTrue":false,"explain":"Sie zählen zu den autororientierten Theorien."},{"statement":"Kontextorientierte Theorien lesen Texte als Ausdruck historischer und sozialer Zusammenhänge.","isTrue":true,"explain":"Beispiele sind marxistische Literaturtheorie oder New Historicism."},{"statement":"Zitate sollen möglichst lang sein, damit der Zusammenhang klar wird.","isTrue":false,"explain":"Zitate stehen wörtlich mit Zeilenangabe und sind möglichst kurz."},{"statement":"Eine Interpretation wird im Präteritum geschrieben.","isTrue":false,"explain":"Sie wird im Präsens verfasst, sachlich und objektiv."},{"statement":"Der Russische Formalismus gilt als erste Schule der modernen Literaturtheorie und entstand ab 1915.","isTrue":true,"explain":"Er fragte nach der Literarizität von Texten."}],"quiz":[{"question":"Was enthält die Einleitung einer Interpretation?","options":["Eckdaten und eine ausführliche Nacherzählung des ganzen Textes","Eckdaten, kurze Inhaltsangabe und Hinführung zur Deutungshypothese","Eckdaten, eine persönliche Wertung und eine Liste der Stilmittel","Eckdaten, der Lebenslauf des Autors und erste ausführliche Textbelege"],"answer":1,"explain":"Die Einleitung nennt die Eckdaten, fasst kurz zusammen und führt zur Deutungshypothese."},{"question":"Welches Merkmal untersuchst du typischerweise bei Lyrik?","options":["Figurenkonstellation","Erzählform","Versmass und lyrisches Ich","Monolog"],"answer":2,"explain":"Bei Lyrik stehen lyrisches Ich, Versmass, Strophen, Klang und Bilder im Fokus."},{"question":"Eine Frage zielt auf das Verhältnis von Werk und Biografie des Autors. Welcher Ansatz ist gemeint?","options":["Kontextorientiert","Leserorientiert","Textorientiert","Autororientiert"],"answer":3,"explain":"Biografische und psychologische Ansätze sind autororientiert."},{"question":"Was ist eine Deutungshypothese?","options":["Der Hauptgedanke des Textes samt vermuteter Absicht","Eine knappe Zusammenfassung der Handlung des Textes","Ein zentrales Zitat, das die Aussage des Textes trägt","Die abschliessende Bewertung des Textes im Schluss"],"answer":0,"explain":"Sie bündelt die Kernaussage und wird anschliessend belegt."},{"question":"Welcher Ansatz fragt nach der Wirkung von Literatur auf Lesende?","options":["New Historicism","Rezeptionsästhetik","Biografischer Ansatz","Formalismus"],"answer":1,"explain":"Die Rezeptionsästhetik gehört zu den leserorientierten Theorien."},{"question":"Was gehört in den Schluss einer Interpretation?","options":["Neue Textbelege, die im Hauptteil noch fehlten","Eine erneute Inhaltsangabe des ganzen Textes","Ein Fazit der Kernpunkte, eventuell eine Wertung","Die Biografie des Autors als Erklärung des Textes"],"answer":2,"explain":"Der Schluss fasst zusammen; eine Wertung ist möglich, in Prüfungen genügt oft die Zusammenfassung."}],"cloze":[{"sentence":"Die ___ beschreibt Inhalt und Sprache, deutet sie aber noch nicht.","answer":"Analyse","hint":"Vorarbeit zur Interpretation"},{"sentence":"Stilmittel deutest du nach dem Muster Mittel → Wirkung → ___.","answer":"Bedeutung","hint":"Was heisst es für die Aussage?"},{"sentence":"Kontextorientierte Theorien sehen Texte als Ausdruck ___ und sozialer Zusammenhänge.","answer":"historischer","hint":"Bezug zur Zeit"},{"sentence":"Eine Interpretation schreibst du im ___.","answer":"Präsens","hint":"Zeitform"},{"sentence":"Biografische und psychologische Ansätze gehören zu den ___ Theorien.","answer":"autororientierten","hint":"Wer steht im Zentrum?"}],"sequences":[{"prompt":"Bringe die Arbeitsschritte einer Interpretation in die richtige Reihenfolge.","items":["Text lesen und verstehen, Deutungshypothese bilden","Erkenntnisse auswerten und gliedern, Belegstellen notieren","Interpretation schreiben: Einleitung, Hauptteil, Schluss","Text auf Rechtschreibung, Grammatik und Sinn prüfen"]}],"exam":[{"question":"Aufgabe: «Zeigen Sie, wie die Sprache die Isolation der Hauptfigur verdeutlicht.» Welche Antwort erfüllt die Aufgabe am besten?","options":["Alle Stilmittel des Textes auflisten und benennen","Die Handlungsschritte nacherzählen, in denen die Figur allein bleibt","Sprachliche Mittel zitieren, Wirkung zeigen, auf Isolation beziehen","Die Isolation aus der Biografie des Autors erklären"],"answer":2,"explain":"Die Frage verlangt die Verbindung von Mittel, Wirkung und Bedeutung, belegt am Text."},{"question":"Ein Schüler schreibt: «Der Autor hatte Streit mit seinem Vater, also handelt der Text davon.» Was ist das Problem?","options":["Biografische Bezüge sind in Interpretationen grundsätzlich verboten.","Die Deutung stützt sich nur auf die Biografie statt auf den Text.","Er hätte zuerst die Epoche statt die Biografie nennen müssen.","Der Streit mit dem Vater ist als Thema zu privat für Literatur."],"answer":1,"explain":"Biografischer Hintergrund ist zulässig, aber jede Deutung muss am Text belegt werden."},{"question":"Welche Frage ist kontextorientiert?","options":["Welche Wirkung hat der Kreuzreim in der zweiten Strophe?","Wie ist die Figurenkonstellation im Drama genau aufgebaut?","Welche persönlichen Erlebnisse verarbeitet der Autor im Werk?","Wie spiegeln sich soziale Verhältnisse der Entstehungszeit?"],"answer":3,"explain":"Kontextorientierte Ansätze fragen nach historischen und sozialen Zusammenhängen."},{"question":"Du interpretierst ein Drama. Welche Untersuchungsaspekte sind am typischsten?","options":["Figuren, Konstellation, Dialog und Monolog","Versmass, Reimschema und Strophenform","Erzähler, Erzählform und Erzählperspektive","Lebenslauf und Briefwechsel des Autors"],"answer":0,"explain":"Für Dramatik nennt die Quelle Figuren, Konstellationen, Dialog und Monolog."},{"question":"Wie zitierst du korrekt in einer Interpretation?","options":["Sinngemäss in eigenen Worten, ohne Zeilenangabe","Ganze Absätze, damit der Zusammenhang erhalten bleibt","Wörtlich in Anführungszeichen, kurz, mit Zeilenangabe","Nur im Schluss, um die Deutung zusammenzufassen"],"answer":2,"explain":"Kurze, wörtliche Zitate mit Zeilenangabe stützen die Behauptungen."},{"question":"Eine Interpretation fragt: «Ist der Text als eigenständiges Gebilde stimmig gebaut?» Welcher Ansatz steckt dahinter?","options":["Kontextorientiert","Textorientiert","Leserorientiert","Autororientiert"],"answer":1,"explain":"Textorientierte Theorien betrachten den Text als eigenständiges Gebilde, unabhängig von sozialen Bedingungen."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Typische Prüfungsfragen beantworten",
+  "emoji": "🎓",
+  "summary": "Die Art einer Frage erkennen und in wenigen Sätzen mit These, Beleg und Zusammenhang antworten.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Gedichtinterpretation",
+    "url": "https://de.wikipedia.org/wiki/Gedichtinterpretation"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Hermeneutik",
+    "url": "https://de.wikipedia.org/wiki/Hermeneutik"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Deutschsprachige Literatur",
+    "url": "https://de.wikipedia.org/wiki/Deutschsprachige_Literatur"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Innerer Monolog",
+    "url": "https://de.wikipedia.org/wiki/Innerer_Monolog"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Typische Prüfungsfragen beantworten",
+   "blocks": [
+    {
+     "title": "Sechs Arten von Fragen",
+     "lernziele": [
+      "deutsch-35"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Gedichtinterpretation, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      },
+      {
+       "source": 4,
+       "location": "Wikipedia – Innerer Monolog, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Thematisch:** Worum geht es? Nutze Thema und Motiv. **Stilistisch:** Wie ist es gemacht? Nutze Sprache, Perspektive und Form.",
+      "**Literaturgeschichtlich:** Wozu gehört es? Nutze Epoche, Gattung und Merkmale. **Historisch:** Was geschah damals? Nutze Ereignisse und gesellschaftliche Zustände.",
+      "**Psychologisch:** Warum handelt die Figur so? Nutze Gefühle, Konflikte und verborgene Wünsche. **Philosophisch:** Welche Grundfrage stellt das Werk? Nutze Ideen wie Freiheit, Schuld, Gerechtigkeit.",
+      "**Signalwörter.** «Warum tut sie das?» ist psychologisch. «Mit welchen Mitteln …?» ist stilistisch. «Inwiefern typisch für …?» ist literaturgeschichtlich."
+     ],
+     "intro": {
+      "hook": "Hinter fast jeder Prüfungsfrage steckt eine von sechs Grundfragen. Wer sie erkennt, ist halb am Ziel.",
+      "why": "",
+      "goals": [
+       "Du kannst erkennen, worauf eine Frage zielt, und die passenden Werkzeuge wählen."
+      ]
+     },
+     "keyPoints": [
+      "Bestimme zuerst die Art der Frage, und hole dann das passende Werkzeug."
+     ],
+     "examples": [
+      {
+       "concept": "Psychologisch",
+       "example": "«Warum kehrt er trotz allem zu ihr zurück?»"
+      },
+      {
+       "concept": "Stilistisch",
+       "example": "«Wie erzeugt der Autor Spannung?»"
+      },
+      {
+       "concept": "Philosophisch",
+       "example": "«Ist die Hauptfigur frei in ihrer Entscheidung?»"
+      }
+     ],
+     "story": {
+      "title": "Sechs Arten von Fragen",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Ein Werk, sechs Fragen",
+        "narration": [
+         "Nimm «Effi Briest». **Thematisch**: Welche Rolle spielt die Ehre? **Historisch**: Welche Rechte hatten Frauen um 1890? **Psychologisch**: Warum fühlt sich Effi allein? **Stilistisch**: Was verraten die Gespräche nur zwischen den Zeilen? Das Buch bleibt gleich, das **Werkzeug** wechselt."
+        ],
+        "challenge": {
+         "prompt": "«Welche Rechte hatten verheiratete Frauen zur Zeit von ‹Effi Briest›?» Welche Art von Frage ist das?",
+         "options": [
+          "stilistisch",
+          "historisch",
+          "psychologisch"
+         ],
+         "answer": 1,
+         "explain": "Gefragt ist nach den Zuständen der damaligen Gesellschaft."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "«Mit welchen sprachlichen Mitteln wird die Kälte des Vaters gezeigt?» Was ist verlangt?",
+          "options": [
+           "Merkmale der Sprache mit Wirkung",
+           "Eine Liste der wichtigsten Ereignisse",
+           "Der Lebenslauf des Autors"
+          ],
+          "answer": 0,
+          "explain": "«Mit welchen Mitteln» ist das Signal für eine stilistische Frage."
+         },
+         {
+          "type": "choice",
+          "prompt": "«Kann ein Mensch schuldig sein, der nicht anders konnte?» Welche Art von Frage ist das?",
+          "options": [
+           "historisch",
+           "philosophisch",
+           "stilistisch"
+          ],
+          "answer": 1,
+          "explain": "Es geht um eine Grundfrage von Schuld und Freiheit."
+         }
+        ]
+       },
+       {
+        "heading": "In die Figur hinein",
+        "narration": [
+         "Um 1900 entdeckt man das **Unbewusste**. Zur gleichen Zeit schreibt Schnitzler Figuren, die sich selbst belügen. Bei psychologischen Fragen suchst du genau das: Was **sagt** die Figur, was **tut** sie, und wo passt beides nicht zusammen? In der Lücke liegt die **Antwort**."
+        ],
+        "challenge": {
+         "prompt": "Eine Figur sagt «Er ist mir egal» und liest nachts seine Briefe. Wie beantwortest du die Frage nach ihren Gefühlen?",
+         "options": [
+          "Ihr Verhalten widerlegt ihre Worte.",
+          "Ihre Worte beweisen ihre Gleichgültigkeit.",
+          "Ihre Gefühle gehören nicht in die Analyse."
+         ],
+         "answer": 0,
+         "explain": "Der Widerspruch zwischen Reden und Handeln verrät, was sie verdrängt."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "«Inwiefern ist ‹Die Weber› ein typisches Werk des Naturalismus?» Welche Antwort trifft die Art der Frage?",
+          "options": [
+           "Merkmale der Epoche am Werk zeigen",
+           "Den Charakter des Autors beschreiben",
+           "Die eigene Meinung zum Stück sagen"
+          ],
+          "answer": 0,
+          "explain": "Die Frage ist literaturgeschichtlich."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "literaturgeschichtlich",
+       "definition": "auf Epoche, Strömung und Gattung bezogen"
+      },
+      {
+       "term": "psychologisch",
+       "definition": "auf das Innere einer Figur bezogen: Gefühle, Gründe, Konflikte"
+      },
+      {
+       "term": "stilistisch",
+       "definition": "auf Sprache und Machart bezogen"
+      },
+      {
+       "term": "Signalwort",
+       "definition": "Wort in der Frage, das verrät, was verlangt ist"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Eine Frage kann zwei Seiten zugleich haben.",
+       "isTrue": true,
+       "explain": "«Warum schweigt sie, und wie zeigt es der Text?» ist psychologisch und stilistisch."
+      },
+      {
+       "statement": "«Inwiefern ist das Werk typisch romantisch?» verlangt Merkmale der Epoche.",
+       "isTrue": true,
+       "explain": "Du vergleichst das Werk mit dem, was du über die Romantik weisst."
+      },
+      {
+       "statement": "Auf die Frage «Mit welchen Mitteln?» erzählt man den Inhalt nach.",
+       "isTrue": false,
+       "explain": "Verlangt sind sprachliche und erzählerische Mittel."
+      },
+      {
+       "statement": "Psychologische Fragen zielen auf das Leben des Autors.",
+       "isTrue": false,
+       "explain": "Sie zielen auf das Innere der Figuren."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "«Warum lügt er seine beste Freundin an?» Welche Art von Frage ist das?",
+       "options": [
+        "psychologisch",
+        "literaturgeschichtlich",
+        "stilistisch"
+       ],
+       "answer": 0,
+       "explain": "Gesucht ist der innere Grund."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Frage «Warum handelt die Figur so?» ist eine ___ Frage.",
+       "answer": "psychologische",
+       "hint": "Die Wissenschaft vom Erleben und Verhalten hilft hier."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Welches Signal zeigt eine literaturgeschichtliche Frage?",
+       "options": [
+        "«Inwiefern typisch für die Epoche?»",
+        "«Warum weint sie in dieser Szene?»",
+        "«Wie wirkt der kurze Satz?»"
+       ],
+       "answer": 0,
+       "explain": "Das Werk soll mit den Merkmalen seiner Zeit verglichen werden."
+      },
+      {
+       "question": "Welche Frage ist thematisch?",
+       "options": [
+        "Wie lang sind die Sätze?",
+        "Welche Rolle spielt das Geld im Werk?",
+        "Wer regierte damals in Preussen?"
+       ],
+       "answer": 1,
+       "explain": "Gefragt ist nach einer Grundidee des Werks."
+      },
+      {
+       "question": "Welches Werkzeug passt zur Frage «Wie entsteht hier Nähe zur Figur?»",
+       "options": [
+        "Erzählperspektive",
+        "Zeittafel der Kriege",
+        "Liste der Nobelpreise"
+       ],
+       "answer": 0,
+       "explain": "Nähe entsteht durch Innensicht, erlebte Rede oder inneren Monolog."
+      },
+      {
+       "question": "Wie gehst du mit «Warum schweigt sie, und wie zeigt es der Text?» um?",
+       "options": [
+        "Ich beantworte nur den leichteren Teil.",
+        "Ich beantworte beide Teile der Frage.",
+        "Ich stelle eine ganz andere Frage."
+       ],
+       "answer": 1,
+       "explain": "Der erste Teil ist psychologisch, der zweite stilistisch."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Eine Antwort bauen",
+     "lernziele": [
+      "deutsch-35"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Wikipedia – Hermeneutik, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Gedichtinterpretation, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Vier Schritte.** 1 **These**: ein klarer Antwortsatz. 2 **Begründung**: warum du das meinst. 3 **Beleg**: eine Stelle aus dem Werk, auch in eigenen Worten. 4 **Zusammenhang**: Verbindung zum ganzen Werk, zur Zeit oder zu einem anderen Werk.",
+      "**Genau auf die Frage.** Nimm ein Wort der Frage in deinen ersten Satz auf. So merkst du selbst, ob du antwortest oder ausweichst.",
+      "**Wenn du unsicher bist.** Trenne sauber: «Sicher ist …, ich vermute …». Mehrere Deutungen sind oft möglich. Gut ist, wer sie abwägt. Erfinde nie eine Textstelle."
+     ],
+     "intro": {
+      "hook": "Wer sofort losredet, verläuft sich. Drei Sekunden Denken sparen dir drei Minuten.",
+      "why": "",
+      "goals": [
+       "Du kannst eine Frage mit These, Begründung, Beleg und Zusammenhang beantworten."
+      ]
+     },
+     "keyPoints": [
+      "These, Begründung, Beleg, Zusammenhang, und im ersten Satz ein Wort aus der Frage."
+     ],
+     "examples": [
+      {
+       "concept": "Frage",
+       "example": "«Ist Nathan ein Held?»"
+      },
+      {
+       "concept": "These mit Wort aus der Frage",
+       "example": "«Nathan ist ein Held, aber einer ohne Waffe.»"
+      },
+      {
+       "concept": "Ehrliche Unsicherheit",
+       "example": "«Die genaue Stelle weiss ich nicht mehr, aber im Gespräch mit dem Sultan …»"
+      }
+     ],
+     "story": {
+      "title": "Eine Antwort bauen",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Ist Nathan ein Held?",
+        "narration": [
+         "**These**: «Nathan ist ein Held ohne Waffe.» **Begründung**: «Er besiegt niemanden, er überzeugt.» **Beleg**: «Er antwortet auf die gefährliche Frage des Sultans mit der Erzählung von den drei Ringen.» **Zusammenhang**: «Das passt zur Aufklärung, die auf Vernunft und Toleranz setzt.»"
+        ],
+        "challenge": {
+         "prompt": "«Er antwortet auf die Frage des Sultans mit der Erzählung von den drei Ringen.» Welcher Schritt der Antwort ist das?",
+         "options": [
+          "Die These",
+          "Der Beleg",
+          "Der Zusammenhang"
+         ],
+         "answer": 1,
+         "explain": "Hier wird eine bestimmte Stelle aus dem Werk genannt."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Frage: «Welche Rolle spielt die Natur im Werther?» Welcher Anfang ist am besten?",
+          "options": [
+           "«Werther ist ein Buch von Goethe.»",
+           "«Die Natur spiegelt Werthers Stimmung.»",
+           "«Ich finde Bücher über Gefühle spannend.»"
+          ],
+          "answer": 1,
+          "explain": "Der Satz nimmt ein Wort der Frage auf und gibt eine klare Antwort."
+         },
+         {
+          "type": "choice",
+          "prompt": "Was leistet der Satz «Das passt zur Aufklärung, die auf Toleranz setzt» in einer Antwort über Nathan?",
+          "options": [
+           "Er stellt einen Zusammenhang her.",
+           "Er ist eine erfundene Textstelle.",
+           "Er wiederholt nur die Frage."
+          ],
+          "answer": 0,
+          "explain": "Werk und Epoche werden verbunden."
+         }
+        ]
+       },
+       {
+        "heading": "Wenn du es nicht sicher weisst",
+        "narration": [
+         "Die Expertin fragt: «Warum verlässt er am Ende die Stadt?» Du bist unsicher. Sag: «**Sicher** ist, dass er nach dem Streit geht. **Ich vermute**, dass er sich schämt, denn er meidet vorher schon alle Blicke. Man könnte es auch als Flucht lesen.» Das ist **Abwägen**, kein Versagen."
+        ],
+        "challenge": {
+         "prompt": "Was macht die Antwort «Sicher ist …, ich vermute …, man könnte auch …» gut?",
+         "options": [
+          "Sie vermeidet jede Aussage.",
+          "Sie erfindet neue Textstellen.",
+          "Sie trennt Wissen und Vermutung."
+         ],
+         "answer": 2,
+         "explain": "Man erkennt, was belegt ist und was Deutung ist."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Du hast den Namen einer Nebenfigur vergessen. Was tust du?",
+          "options": [
+           "Ich erfinde rasch einen passenden Namen.",
+           "Ich nenne ihre Rolle, zum Beispiel «der Arzt».",
+           "Ich breche die Antwort sofort ab."
+          ],
+          "answer": 1,
+          "explain": "Mit der Rolle versteht jeder, wen du meinst."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "These",
+       "definition": "klarer Antwortsatz, der danach begründet wird"
+      },
+      {
+       "term": "Begründung",
+       "definition": "Erklärung, warum die These zutrifft"
+      },
+      {
+       "term": "abwägen",
+       "definition": "mehrere Deutungen vergleichen und gewichten"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Man darf zwei mögliche Deutungen nennen.",
+       "isTrue": true,
+       "explain": "Wer sie abwägt, zeigt Verständnis."
+      },
+      {
+       "statement": "Ein Beleg darf auch in eigenen Worten wiedergegeben werden.",
+       "isTrue": true,
+       "explain": "Im Gespräch kannst du eine Szene kurz beschreiben."
+      },
+      {
+       "statement": "Wenn man eine Stelle vergessen hat, erfindet man ein Zitat.",
+       "isTrue": false,
+       "explain": "Sag ehrlich, was du noch weisst."
+      },
+      {
+       "statement": "Eine lange Antwort ist immer besser als eine kurze.",
+       "isTrue": false,
+       "explain": "Entscheidend ist, dass sie die Frage trifft."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was gehört in den ersten Satz einer Antwort?",
+       "options": [
+        "Eine klare These zur Frage",
+        "Eine Entschuldigung",
+        "Eine lange Nacherzählung"
+       ],
+       "answer": 0,
+       "explain": "Danach folgen Begründung, Beleg und Zusammenhang."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Der klare Antwortsatz am Anfang heisst ___.",
+       "answer": "These",
+       "hint": "Ein griechisches Fremdwort, das mit «T» beginnt."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Eine Prüfungsfrage beantworten",
+       "items": [
+        "Die Art der Frage erkennen",
+        "Eine These formulieren",
+        "Die These begründen",
+        "Einen Beleg aus dem Werk nennen",
+        "Den Zusammenhang herstellen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "In welcher Reihenfolge baust du eine Antwort auf?",
+       "options": [
+        "Zusammenhang, Entschuldigung, These, Lob",
+        "These, Begründung, Beleg, Zusammenhang",
+        "Beleg, Nacherzählung, Frage, Schluss"
+       ],
+       "answer": 1,
+       "explain": "So ist die Antwort von Anfang an klar."
+      },
+      {
+       "question": "Frage: «Ist die Mutter schuldig?» Welche Antwort trifft die Frage?",
+       "options": [
+        "«Die Mutter ist vierzig und wohnt auf dem Land.»",
+        "«Die Mutter ist mitschuldig, weil sie geschwiegen hat.»",
+        "«Schuld ist ein schwieriges Wort mit langer Geschichte.»"
+       ],
+       "answer": 1,
+       "explain": "These und Begründung stehen in einem Satz."
+      },
+      {
+       "question": "Was heisst «abwägen» bei zwei Deutungen?",
+       "options": [
+        "Gründe für beide vergleichen",
+        "Die längere von beiden wählen",
+        "Beide schnell wieder vergessen"
+       ],
+       "answer": 0,
+       "explain": "Danach kannst du sagen, welche dich mehr überzeugt."
+      },
+      {
+       "question": "Warum nimmst du ein Wort der Frage in die Antwort auf?",
+       "options": [
+        "Es ersetzt den Beleg.",
+        "Es hält dich beim Thema.",
+        "Es macht die Antwort länger."
+       ],
+       "answer": 1,
+       "explain": "So merkst du sofort, wenn du ausweichst."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,471 @@
+# Grammatik und Satzbau | 🧩
+SUM Die wichtigsten Regeln: Wortarten, Fälle, Satzglieder, Zeiten, Konjunktiv und die Stellung des Verbs.
+SRC Wikipedia – Wortart | https://de.wikipedia.org/wiki/Wortart
+SRC Wikipedia – Kasus | https://de.wikipedia.org/wiki/Kasus
+SRC Wikipedia – Deutsche Grammatik | https://de.wikipedia.org/wiki/Deutsche_Grammatik
+SRC Wikipedia – Satzglied | https://de.wikipedia.org/wiki/Satzglied
+SRC Wikipedia – Konjunktiv im Deutschen | https://de.wikipedia.org/wiki/Konjunktiv_im_Deutschen
+SRC Wikipedia – Indirekte Rede | https://de.wikipedia.org/wiki/Indirekte_Rede
+SRC Wikipedia – Nebensatz | https://de.wikipedia.org/wiki/Nebensatz
+LIC CC BY-SA 4.0
+
+== Wortarten erkennen
+FROM 1 3
+HOOK Jedes Wort gehört zu einer Gruppe. Wer die Gruppen kennt, versteht jede andere Grammatikregel schneller.
+GOAL Du kannst die Wortarten unterscheiden und sagen, welche ihre Form verändern.
+T **Veränderliche Wörter.** Nomen, Verb, Adjektiv, Artikel und Pronomen passen ihre Form an den Satz an: «das Haus, die Häuser», «ich gehe, du gehst». Nomen, Adjektive, Artikel und Pronomen werden **dekliniert** (nach Fall, Zahl und Geschlecht), Verben werden **konjugiert** (nach Person, Zahl, Zeit und Modus).
+T **Unveränderliche Wörter.** Adverb («gestern, dort»), Präposition («mit, trotz»), Konjunktion («und, weil»), Partikel («sehr, ja») und Interjektion («oh!») haben immer die gleiche Form.
+T **Aufgabe im Satz.** Die Form allein genügt nicht immer. «Das» ist in «das Buch» ein Artikel, in «Das stimmt» ein Pronomen. Schau deshalb immer, was ein Wort in seinem Satz tut.
+K Prüfe zuerst: Kann das Wort seine Form ändern? Dann frage, welche Aufgabe es im Satz hat.
+E Adjektiv vor dem Nomen wird dekliniert :: ein kalter Winter, mit kaltem Wasser
+E Adverb bleibt immer gleich :: Sie wohnt dort. Alle wohnen dort.
+E Konjunktion verbindet Sätze :: Ich bleibe, weil es regnet.
+D deklinieren :: Nomen, Artikel, Pronomen und Adjektive nach Fall, Zahl und Geschlecht verändern
+D konjugieren :: Verben nach Person, Zahl, Zeit und Modus verändern
+D Präposition :: unveränderliches Verhältniswort wie «mit», «auf» oder «trotz», das den Fall bestimmt
+D Pronomen :: Wort, das ein Nomen ersetzt oder begleitet, etwa «sie», «dieser» oder «mein»
+W Verben werden konjugiert, Nomen werden dekliniert. :: Verben richten sich nach Person und Zeit, Nomen nach Fall und Zahl.
+W Präpositionen haben immer die gleiche Form. :: «Mit» bleibt «mit», egal welches Nomen folgt.
+F Ein Adverb wie «gestern» hat eine eigene Form für die Mehrzahl. :: Adverbien sind unveränderlich, darum gibt es keine Mehrzahl.
+F Das Wort «das» ist in jedem Satz ein Artikel. :: In «Das stimmt» steht es allein und ist ein Pronomen.
+C Verben werden ___, zum Beispiel: ich gehe, du gehst. :: konjugiert :: Das Fachwort beginnt mit «k» und meint das Verändern nach Person und Zeit.
+S Kann sich das Wort verändern?
+N Nimm den Satz «Der alte Hund schläft heute hier.» Setze ihn in die Mehrzahl: «Die alten Hunde schlafen heute hier.» Vier Wörter haben sich geändert, zwei nicht. «Heute» und «hier» sind **Adverbien**, und die sind **unveränderlich**.
+Q Warum bleiben «heute» und «hier» in der Mehrzahl gleich?
++ Weil sie Adverbien sind
+- Weil sie am Satzende stehen
+- Weil sie Adjektive sind
+! Adverbien sind unveränderlich. Der Platz im Satz spielt dafür keine Rolle.
+P Welches Wort im Satz «Trotz der Kälte lachte das kleine Kind» ist unveränderlich?
++ Trotz
+- lachte
+- kleine
+- Kind
+! «Trotz» ist eine Präposition. Die anderen drei haben auch andere Formen: lacht, kleiner, Kinder.
+G Im Satz «Sie kauft einen roten Mantel» ist «roten» ein ___. :: Adjektiv | adjektiv :: Die Wortart nennt eine Eigenschaft. ! «Roten» beschreibt den Mantel und ist dekliniert, also ein Adjektiv.
+S Die Aufgabe im Satz entscheidet
+N Gleiche Wörter können verschiedene Aufgaben haben. In «Mein Bruder kommt» **begleitet** «mein» ein Nomen. In «Er kommt» **ersetzt** «er» das Nomen ganz. Beides sind Pronomen, weil sie auf ein Nomen bezogen sind. «Der» vor «Bruder» wäre dagegen ein **Artikel**.
+Q Was ist «das» im Satz «Das habe ich nicht gewusst»?
++ Ein Pronomen
+- Ein Artikel
+- Eine Konjunktion
+! Nach «das» folgt kein Nomen. Es steht für eine ganze Aussage und ist darum ein Pronomen.
+P Welche Wortart hat «weil» im Satz «Ich gehe, weil ich müde bin»?
+- Präposition
++ Konjunktion
+- Adverb
+! «Weil» verbindet zwei Sätze. Das ist die Aufgabe einer Konjunktion.
+Z Welche Gruppe enthält nur veränderliche Wortarten?
++ Nomen, Verb, Adjektiv
+- Nomen, Adverb, Artikel
+- Verb, Präposition, Pronomen
+! Adverb und Präposition sind unveränderlich, darum fallen die anderen Gruppen weg.
+X Welche Angaben braucht man, um ein Nomen zu deklinieren?
++ Fall, Zahl und Geschlecht
+- Person, Zeit und Modus
+- Ort, Zeit und Grund
+! Person, Zeit und Modus gehören zum Verb. Ort, Zeit und Grund sind Umstände im Satz.
+X In welchem Satz ist «die» ein Artikel?
++ Die Türe klemmt.
+- Die kenne ich nicht.
+- Die hat recht.
+! Ein Artikel begleitet ein Nomen. Hier ist es «Türe».
+X Welches Wort ist eine Präposition?
+- bald
++ wegen
+- und
+- müde
+! «Wegen» steht vor einem Nomen und bestimmt dessen Fall: wegen des Wetters.
+X Was geschieht im Wechsel von «du liest» zu «wir lasen»?
++ Das Verb wird konjugiert.
+- Das Nomen wird dekliniert.
+- Das Adverb wird angepasst.
+! «Lesen» ist ein Verb. Person, Zahl und Zeit ändern sich.
+
+== Die vier Fälle
+FROM 2 3
+HOOK «Wegen dem Regen» oder «wegen des Regens»? Der Fall eines Nomens folgt klaren Regeln.
+GOAL Du kannst den Fall eines Nomens bestimmen und nach Verben und Präpositionen den richtigen Fall setzen.
+T **Die Fragen.** Nominativ: wer oder was? Genitiv: wessen? Dativ: wem? Akkusativ: wen oder was? In «Die Frau gibt ihrem Bruder den Hut ihres Mannes» kommen alle vier vor.
+T **Wer bestimmt den Fall?** Das **Verb** verlangt einen Fall: jemandem helfen (Dativ), jemanden unterstützen (Akkusativ). Auch die **Präposition** verlangt einen: trotz und wegen stehen in geschriebenen Texten am sichersten mit Genitiv (trotz auch mit Dativ, vor allem in der Schweiz), mit und bei mit Dativ, für und ohne mit Akkusativ.
+T **Wechselpräpositionen.** Neun Präpositionen können zwei Fälle haben, zum Beispiel in, an, auf, unter. Fragst du «wo?», folgt der Dativ: «im Garten». Fragst du «wohin?», folgt der Akkusativ: «in den Garten».
+K Suche das Verb oder die Präposition, die den Fall verlangt, und stelle dann die Frage: wer, wessen, wem oder wen?
+E Dativ nach dem Verb :: Ich helfe dem Nachbarn.
+E Genitiv nach der Präposition :: wegen des Regens
+E Wechselpräposition :: Sie sitzt auf der Bank. Sie setzt sich auf die Bank.
+D Kasus :: der grammatische Fall: Nominativ, Genitiv, Dativ oder Akkusativ
+D Wechselpräposition :: Präposition mit Dativ für den Ort und Akkusativ für die Richtung
+D Akkusativ :: der vierte Fall, erfragt mit «wen oder was?»
+W Nach «mit» folgt immer der Dativ. :: Es heisst «mit dem Zug», «mit meiner Tante».
+W «Wohin?» verlangt bei «in» den Akkusativ. :: Ich gehe in den Wald: Das ist eine Richtung.
+F Das Verb «helfen» verlangt den Akkusativ. :: Man hilft jemandem. Das ist der Dativ.
+F In «der Hut ihres Mannes» steht «ihres Mannes» im Dativ. :: Die Frage heisst «wessen Hut?», also Genitiv.
+C Die Bank steht im Garten: Nach «wo?» folgt der ___. :: Dativ :: Es ist der Fall, den man mit «wem?» erfragt.
+O Den Fall eines Nomens bestimmen :: Suche, wovon das Nomen abhängt: Verb oder Präposition :: Stelle die Frage: wer, wessen, wem oder wen? :: Nenne den Fall und prüfe die Endung des Artikels
+S Was verlangt das Verb?
+N Zwei Verben können fast das Gleiche heissen und doch verschiedene Fälle fordern. «Ich unterstütze **den** Verein», aber «Ich helfe **dem** Verein». Lerne darum ein Verb immer zusammen mit «jemandem» oder «jemanden».
+Q In welchem Fall steht «dem Verein» in «Ich helfe dem Verein»?
++ Im Dativ
+- Im Akkusativ
+- Im Nominativ
+! Die Frage heisst «Wem helfe ich?». Das ist der Dativ.
+P In welchem Satz steht nach «danken» der richtige Fall?
++ Sie dankt ihrem Lehrer.
+- Sie dankt ihren Lehrer.
+- Sie dankt ihres Lehrers.
+! Man dankt jemandem, also steht der Dativ.
+P In welchem Fall steht «der Brief» in «Gestern kam endlich der Brief»?
+- Im Akkusativ
++ Im Nominativ
+- Im Dativ
+! Wer oder was kam? Der Brief. Er ist das Subjekt, auch wenn er hinten steht.
+S Wo oder wohin?
+N «Die Katze springt auf **dem** Tisch» heisst: Sie ist schon oben und hüpft dort. «Die Katze springt auf **den** Tisch» heisst: Sie ist erst unterwegs nach oben. Ein einziger Buchstabe ändert hier die Bedeutung.
+Q Was bedeutet «Wir fahren in die Stadt»?
++ Die Stadt ist das Ziel.
+- Wir sind schon dort unterwegs.
+- Wir verlassen die Stadt.
+! «In die Stadt» ist Akkusativ und antwortet auf «wohin?».
+P Ergänze richtig: «Das Bild hängt an …»
++ der Wand
+- die Wand
+- den Wand
+! Wo hängt es? Der Ort verlangt den Dativ: an der Wand.
+G Setze den richtigen Artikel ein: «Er legt das Buch auf ___ Tisch.» :: den :: Frage «wohin legt er es?» ! Die Richtung verlangt den Akkusativ: auf den Tisch.
+Z Welche Form passt nach «trotz» in die geschriebene Standardsprache?
++ trotz des Verbots
+- trotz den Verbot
+- trotz das Verbot
+! «Trotz» steht mit Genitiv, in der Schweiz auch mit Dativ: trotz dem Verbot. Der Akkusativ ist immer falsch.
+X Bestimme den Fall von «den Kindern» in «Der Clown gefällt den Kindern».
++ Dativ
+- Akkusativ
+- Genitiv
+- Nominativ
+! Wem gefällt der Clown? Den Kindern. «Den» ist hier Dativ Mehrzahl.
+X In welchem Satz steht nach «für» der richtige Fall?
++ Für meinen Vater ist das wichtig.
+- Für meinem Vater ist das wichtig.
+- Für mein Vater ist das wichtig.
+! «Für» verlangt immer den Akkusativ.
+X Warum heisst es «Ich gehe in die Schule», aber «Ich bin in der Schule»?
++ Einmal Richtung, einmal Ort
+- Einmal Gegenwart, einmal Zukunft
+- Einmal Mehrzahl, einmal Einzahl
+! «Wohin?» verlangt den Akkusativ, «wo?» den Dativ.
+X In welchem Satz steht ein Genitiv?
++ Das Dach des Hauses ist neu.
+- Ich gebe dem Haus einen Namen.
+- Das Haus hat ein neues Dach.
+! Wessen Dach? Des Hauses. Das ist der Genitiv.
+
+== Satzglieder finden
+FROM 4 3
+HOOK Ein Satz besteht aus Bausteinen, die du wie Klötze verschieben kannst.
+GOAL Du kannst einen Satz in Satzglieder zerlegen und Subjekt, Objekt und Adverbial bestimmen.
+T **Die Umstellprobe.** Was du als Ganzes vor das gebeugte Verb stellen kannst, ist **ein** Satzglied. «Hans baut im Wald eine Hütte.» – «Im Wald baut Hans eine Hütte.» Also ist «im Wald» ein Satzglied.
+T **Die Arten.** Das **Subjekt** steht im Nominativ und bestimmt die Form des Verbs. Das **Objekt** steht in dem Fall, den das Verb verlangt. Das **Adverbial** nennt Umstände: wo, wann, warum, wie. Das **Prädikativ** steht bei sein, werden oder bleiben: «Sie wird Ärztin.»
+T **Was kein Satzglied ist.** Ein **Attribut** ist nur ein Teil eines Satzglieds: «eine **riesige** Hütte». Auch das Prädikat, also die Verbteile, zählt man meistens nicht dazu. Von ihm hängen die Satzglieder ab. Ein ganzer **Nebensatz** kann dagegen ein Satzglied sein: «**Weil es regnet**, bleibe ich.»
+K Umstellen zeigt die Grenzen der Satzglieder, Fragen zeigt ihre Art.
+E Umstellprobe :: Eine Hütte baut Hans im Wald.
+E Adverbial der Zeit :: Wann? Am Abend las sie Briefe.
+E Attribut im Satzglied :: der Mann mit dem Hut
+D Satzglied :: Wortgruppe, die als Ganzes vor das gebeugte Verb verschoben werden kann
+D Subjekt :: Satzglied im Nominativ, nach dem sich das gebeugte Verb richtet
+D Adverbial :: Satzglied für Umstände wie Ort, Zeit, Grund oder Art und Weise
+D Attribut :: nähere Bestimmung innerhalb eines Satzglieds, allein nicht verschiebbar
+W Das Subjekt steht immer im Nominativ. :: Man fragt «wer oder was?».
+W Ein Nebensatz kann die Aufgabe eines Satzglieds übernehmen. :: «Obwohl er müde war, las er» hat vorne einen ganzen Nebensatz.
+F Jedes einzelne Wort ist ein eigenes Satzglied. :: «Eine riesige Hütte» ist ein einziges Satzglied aus drei Wörtern.
+F Das Subjekt steht immer am Satzanfang. :: In «Morgen kommt Anna» steht es nach dem Verb.
+C Was du ganz vor das gebeugte Verb stellen kannst, ist ein ___. :: Satzglied :: Gesucht ist der Name für einen Baustein des Satzes.
+O Einen Satz zerlegen :: Finde das gebeugte Verb :: Stelle andere Wortgruppen vor das Verb :: Markiere die Gruppen, die zusammenbleiben :: Frage nach jeder Gruppe: wer, wem, wen, wo, wann?
+S Verschieben statt raten
+N Nimm «Der Gärtner giesst am Morgen die Rosen im Park.» Du kannst sagen: «Am Morgen giesst der Gärtner …» oder «Die Rosen im Park giesst der Gärtner am Morgen.» Bleibt eine Gruppe beim **Umstellen** zusammen, ist sie **ein Satzglied**.
+Q Welche Gruppe ist in «Meine kleine Schwester singt jeden Tag» ein ganzes Satzglied?
++ meine kleine Schwester
+- kleine Schwester
+- Schwester singt
+! Man kann nur «meine kleine Schwester» als Ganzes vor das Verb setzen.
+P Wie viele Satzglieder hat «Am Montag schreibt Lena ihrer Tante einen Brief»? Das Prädikat zählt nicht.
+- Drei
++ Vier
+- Fünf
+- Acht
+! Am Montag / Lena / ihrer Tante / einen Brief: Jede Gruppe lässt sich nach vorne stellen.
+P Was ist «riesige» in «Hans baut eine riesige Hütte»?
++ Ein Attribut
+- Ein Objekt
+- Ein Adverbial
+! «Riesige» lässt sich nicht allein verschieben. Es gehört zur Hütte.
+S Die Art bestimmen
+N Jetzt fragst du. «Lena schreibt ihrer Tante einen Brief.» **Wer** schreibt? Lena: Subjekt. **Wem**? Ihrer Tante: Dativobjekt. **Was**? Einen Brief: Akkusativobjekt. «Am Montag» antwortet auf **wann** und ist ein Adverbial.
+Q Was ist «wegen des Regens» in «Wegen des Regens fällt das Spiel aus»?
++ Ein Adverbial
+- Ein Subjekt
+- Ein Objekt
+! Man fragt «warum?». Ein Grund ist ein Umstand, also ein Adverbial.
+P Welches Satzglied ist «den ganzen Tag» in «Sie arbeitete den ganzen Tag»?
++ Ein Adverbial der Zeit
+- Ein Akkusativobjekt
+- Das Subjekt des Satzes
+! Man fragt «wie lange?», nicht «wen oder was?». Darum ist es kein Objekt.
+Z Wonach richtet sich die Form des gebeugten Verbs?
++ Nach dem Subjekt
+- Nach dem Objekt
+- Nach dem Attribut
+! «Der Freund baut» wird zu «Die Freunde bauen».
+X Was ist das Subjekt in «Dem Kind schmeckt die Suppe»?
++ die Suppe
+- dem Kind
+- schmeckt
+! Wer oder was schmeckt? Die Suppe. «Dem Kind» ist ein Dativobjekt.
+X Womit findest du am sichersten heraus, welche Wörter zusammen ein Satzglied bilden?
++ Mit der Umstellprobe
+- Mit dem Zählen der Wörter
+- Mit dem Setzen ins Präteritum
+! Nur das Verschieben zeigt, welche Wörter zusammenbleiben.
+X Was ist «Lehrer» in «Mein Onkel wurde Lehrer»?
+- Akkusativobjekt
+- Dativobjekt
++ Prädikativ
+! Nach «werden» steht ein Prädikativ im gleichen Fall wie das Subjekt.
+X In welchem Satz steht ein Adverbial am Anfang?
++ Dort wartet ein Taxi.
+- Ein Taxi wartet dort.
+- Mir fehlt ein Taxi.
+! «Dort» antwortet auf «wo?». «Mir» ist ein Objekt.
+
+== Die Zeitformen des Verbs
+FROM 3
+HOOK Wer eine Geschichte nacherzählt und mitten im Satz die Zeit wechselt, verwirrt alle.
+GOAL Du kannst die sechs Zeitformen bilden, unterscheiden und Vorzeitigkeit richtig ausdrücken.
+T **Sechs Formen.** Präsens: ich gehe. Präteritum: ich ging. Perfekt: ich bin gegangen. Plusquamperfekt: ich war gegangen. Futur I: ich werde gehen. Futur II: ich werde gegangen sein.
+T **Gebrauch.** Geschriebene Erzählungen stehen meistens im **Präteritum**, mündlich erzählt man eher im **Perfekt**. Über den Inhalt eines Buches schreibst du im **Präsens**.
+T **Vorzeitigkeit.** Was noch früher geschah, steht eine Stufe zurück. Präsens → Perfekt: «Er isst, weil er gekocht hat.» Präteritum → Plusquamperfekt: «Er ass, nachdem er gekocht hatte.»
+K Wähle eine Grundzeit und bleibe dabei. Nur was früher geschah, rückt eine Stufe zurück.
+E Präteritum mit Plusquamperfekt :: Sie lachte, weil sie gewonnen hatte.
+E Präsens mit Perfekt :: Sie lacht, weil sie gewonnen hat.
+E Futur II als Vermutung :: Er wird den Zug verpasst haben.
+D Präteritum :: einfache Vergangenheit: ich ging, sie lachte
+D Plusquamperfekt :: Zeitform für Vorzeitigkeit in der Vergangenheit: ich hatte gelesen
+D Partizip II :: Verbform für Perfekt und Passiv: gegangen, gelesen, gemacht
+D Vorzeitigkeit :: Ein Ereignis liegt vor einem anderen, schon genannten Ereignis
+W Zum Präteritum gehört das Plusquamperfekt, wenn etwas früher geschah. :: «Nachdem sie gegessen hatte, schlief sie ein.»
+W Das Perfekt wird mit «haben» oder «sein» gebildet. :: Ich habe gelesen, ich bin gegangen.
+F Der Inhalt eines Romans wird im Präteritum zusammengefasst. :: Zusammenfassungen und Deutungen stehen im Präsens.
+F Das Futur I drückt immer Vergangenes aus. :: «Ich werde gehen» blickt nach vorn oder drückt eine Vermutung aus.
+C Nachdem er den Brief gelesen ___, weinte er. :: hatte :: Setze das Hilfsverb für das Plusquamperfekt ein.
+S Was geschah zuerst?
+N «Als wir ankamen, begann der Film.» Beides geschieht zur gleichen Zeit. «Als wir ankamen, **hatte** der Film schon **begonnen**.» Der Anfang liegt früher. Das **Plusquamperfekt** zeigt, dass ihr den Anfang verpasst habt.
+Q Was sagt «Als ich kam, war sie schon gegangen»?
++ Wir haben uns verpasst.
+- Sie ging bei meiner Ankunft los.
+- Sie ging erst nach meiner Ankunft.
+! «War gegangen» ist Plusquamperfekt: Das Gehen liegt vor dem Kommen.
+P Welcher Satz drückt die Vorzeitigkeit richtig aus?
++ Nachdem es geregnet hatte, glänzte die Strasse.
+- Nachdem es regnete, hat die Strasse geglänzt.
+- Nachdem es regnet, hatte die Strasse geglänzt.
+! Hauptsatz im Präteritum, das Frühere im Plusquamperfekt.
+G Setze «schreiben» ins Präteritum: «Gestern ___ sie drei Briefe.» :: schrieb :: Der Vokal im Stamm ändert sich zu «ie». ! Starkes Verb: schreiben, schrieb, geschrieben.
+S Die Zeit beim Schreiben über Bücher
+N Ein Roman erzählt: «Er verliess die Stadt.» Du schreibst darüber: «Er **verlässt** die Stadt, weil er sich schuldig fühlt.» Die Geschichte steht im Buch für immer fest. Darum schreibst du im **Präsens**, Früheres im **Perfekt**.
+Q Welcher Satz passt in eine Zusammenfassung?
++ Die Heldin flieht, weil man sie verraten hat.
+- Die Heldin floh, weil man sie verraten hat.
+- Die Heldin war geflohen, weil man sie verriet.
+! Grundzeit Präsens, Früheres im Perfekt. Das ist das Paar «flieht … verraten hat».
+P Welche Zeitform ist «sie wird gelacht haben»?
+- Futur I
++ Futur II
+- Plusquamperfekt
+! «Werden» plus Partizip II plus «haben» ergibt das Futur II.
+Z Welche Reihe zeigt Präsens, Präteritum, Perfekt in dieser Ordnung?
++ ich rufe, ich rief, ich habe gerufen
+- ich rufe, ich habe gerufen, ich rief
+- ich rief, ich rufe, ich hatte gerufen
+! Präteritum ist die einteilige Form «rief», Perfekt hat ein Hilfsverb im Präsens.
+X Welche Zeitform ist «wir hatten gewartet»?
++ Plusquamperfekt
+- Präteritum
+- Perfekt
+- Futur II
+! Das Hilfsverb steht im Präteritum und dazu kommt ein Partizip II.
+X Welche Grundzeit ist beim Interpretieren üblich?
++ Präsens
+- Präteritum
+- Plusquamperfekt
+! Man schreibt über das, was im Text steht, im Präsens.
+X Welcher Satz ist in der Zeitenfolge falsch?
++ Nachdem sie ankam, hatte sie geschlafen.
+- Nachdem sie angekommen war, schlief sie.
+- Nachdem sie angekommen ist, schläft sie.
+! Das Ankommen ist früher und müsste deshalb eine Stufe weiter zurück stehen.
+X Bilde das Perfekt von «Er bleibt».
++ Er ist geblieben.
+- Er hat geblieben.
+- Er war geblieben.
+! «Bleiben» bildet das Perfekt mit «sein». «War geblieben» ist Plusquamperfekt.
+
+== Konjunktiv und indirekte Rede
+FROM 5 6
+HOOK Eine kleine Verbform zeigt: Das behaupte nicht ich, das hat ein anderer gesagt.
+GOAL Du kannst fremde Aussagen mit dem Konjunktiv I wiedergeben und Unwirkliches mit dem Konjunktiv II ausdrücken.
+T **Konjunktiv I.** Man bildet ihn aus dem Stamm des Infinitivs: er habe, sie gehe, er komme, sie sei. Er zeigt, dass du etwas **wiedergibst**: Der Zeuge sagt, er **habe** nichts gesehen.
+T **Konjunktiv II.** Man bildet ihn aus dem Präteritum, oft mit Umlaut: käme, hätte, wäre, ginge. Er zeigt etwas **Unwirkliches**, einen Wunsch oder Höflichkeit: «Wenn ich Zeit hätte, käme ich.» Klingt die Form altmodisch, hilft «würde» + Infinitiv.
+T **Ersatzregel.** Oft sieht der Konjunktiv I gleich aus wie der Indikativ: «sie sagen, sie haben Zeit». Dann nimmt man den Konjunktiv II: «sie sagen, sie **hätten** Zeit».
+T **Die Umformung.** Die Anführungszeichen fallen weg, die Person passt sich an: «Ich komme» wird zu: Er sagt, **er** komme. Die Zeitform richtet sich nach dem Zeitpunkt der Aussage, nicht nach dem Einleitungssatz.
+K Konjunktiv I gibt fremde Rede wieder. Sieht er aus wie der Indikativ, springt der Konjunktiv II ein.
+E Frage in indirekter Rede :: Sie fragt, ob er Zeit habe.
+E Vergangenes wiedergeben :: Er sagt, er habe alles verloren.
+E Unwirkliche Bedingung :: Wenn sie fliegen könnte, wäre sie schon da.
+D Indikativ :: Modus der Wirklichkeit: er hat, sie kommt
+D Konjunktiv I :: Modus der indirekten Rede, gebildet vom Infinitivstamm: er habe, sie komme
+D Konjunktiv II :: Modus für Unwirkliches, gebildet vom Präteritum: er hätte, sie käme
+D Modus :: Aussageweise des Verbs: Indikativ, Konjunktiv oder Imperativ
+W «Er sei krank» ist Konjunktiv I. :: «Sei» kommt vom Infinitiv «sein» und gibt eine fremde Aussage wieder.
+W In der indirekten Rede fallen die Anführungszeichen weg. :: Der Konjunktiv zeigt statt ihrer, dass jemand anders spricht.
+F «Sie käme» ist Konjunktiv I. :: «Käme» kommt vom Präteritum «kam», das ist Konjunktiv II.
+F Steht der Einleitungssatz in der Vergangenheit, muss auch die indirekte Rede ins Plusquamperfekt. :: Es heisst «Er sagte, er sei müde», wenn er damals gerade müde war.
+C Der Lehrer sagt, die Prüfung ___ verschoben. :: sei :: Konjunktiv I von «sein», dritte Person Einzahl.
+O Direkte in indirekte Rede umformen :: Anführungszeichen weglassen :: Person anpassen: aus «ich» wird «er» oder «sie» :: Verb in den Konjunktiv I setzen :: Prüfen: Sieht die Form aus wie der Indikativ? Dann Konjunktiv II nehmen
+S Eine Aussage wiedergeben
+N Die Bürgermeisterin sagt: «Ich habe keine Zeit.» Du berichtest: Sie sagt, sie **habe** keine Zeit. So bleibst du neutral: Du sagst nicht, ob es stimmt. «Sie hätte keine Zeit» ist hier unnötig, denn **«habe»** ist schon klar als Konjunktiv erkennbar.
+Q Wie gibst du «Ich bin unschuldig» neutral wieder?
++ Er sagt, er sei unschuldig.
+- Er sagt, ich sei unschuldig.
+- Er sagt, er war unschuldig.
+! Aus «ich» wird «er», aus «bin» wird der Konjunktiv I «sei».
+P Gib die Frage «Kommst du?» indirekt wieder.
++ Sie fragt, ob er komme.
+- Sie fragt, ob er gekommen.
+- Sie fragt, kommst du.
+! Entscheidungsfragen leitet man mit «ob» ein, das Verb steht im Konjunktiv I.
+G Ergänze den Konjunktiv I: «Sie behauptet, sie ___ (haben) ihn nie gesehen.» :: habe :: Nicht «hat», sondern die Form, die fremde Rede anzeigt. ! «Habe» ist Konjunktiv I und damit klar als fremde Aussage erkennbar.
+S Wenn der Ersatz nötig ist
+N «Die Nachbarn sagen: Wir kommen.» Im Konjunktiv I heisst es «sie kommen», genau wie im **Indikativ**. Man hört keinen Unterschied. Also nimmst du den **Konjunktiv II**: Die Nachbarn sagen, sie **kämen**.
+Q Warum schreibt man «Die Eltern sagen, sie hätten Hunger»?
++ Konjunktiv I und Indikativ wären gleich.
+- Der Hunger der Eltern ist nur gespielt.
+- In der Mehrzahl gibt es kein Präsens.
+! «Sie haben» wäre beides. «Hätten» macht die indirekte Rede sichtbar.
+P Welche Form passt: «Die Kinder sagen, sie … müde.»
++ seien
+- sind
+- waren
+! «Sie seien» unterscheidet sich vom Indikativ «sie sind», darum genügt hier der Konjunktiv I.
+S Was wäre, wenn
+N Beim **Konjunktiv II** geht es nicht um fremde Rede, sondern um eine gedachte Welt. «Wenn ich reich **wäre**, **kaufte** ich ein Schiff.» Die Form «kaufte» sieht aus wie das Präteritum, darum sagt man meistens: «**würde** ich ein Schiff kaufen».
+Q Was drückt «Wäre ich doch zu Hause!» aus?
++ Einen Wunsch, der nicht erfüllt ist
+- Eine Aussage von jemand anderem
+- Einen Bericht über gestern
+! Der Konjunktiv II zeigt: Die Person ist gerade nicht zu Hause.
+P Welcher Satz zeigt eine unwirkliche Bedingung?
+- Wenn es regnet, bleibe ich.
++ Wenn es regnete, bliebe ich.
+- Er sagt, es regne.
+! «Regnete» und «bliebe» sind Konjunktiv II. Es regnet also nicht wirklich.
+Z Welche Form ist Konjunktiv I?
++ sie gehe
+- sie ginge
+- sie ging
+- sie geht
+! «Gehe» kommt vom Infinitivstamm «geh-» mit der Endung -e.
+X Wovon leitet man den Konjunktiv II ab?
++ Vom Präteritum
+- Vom Infinitiv
+- Vom Partizip II
+! kam → käme, hatte → hätte, war → wäre.
+X Welche indirekte Rede ist richtig? Direkt: Tim sagt: «Ich kann schwimmen.»
++ Tim sagt, er könne schwimmen.
+- Tim sagt, ich könne schwimmen.
+- Tim sagt, er konnte schwimmen.
+! Person anpassen und Konjunktiv I «könne» setzen.
+X Wozu dient der Konjunktiv in «Könnten Sie mir helfen?»?
++ Er macht die Bitte höflich.
+- Er gibt fremde Rede wieder.
+- Er stellt die Bitte in die Zukunft.
+! Der Konjunktiv II klingt zurückhaltender als «Helfen Sie mir!».
+X In welchem Satz braucht es den Ersatz durch den Konjunktiv II?
++ Sie sagen, sie … keine Zeit.
+- Er sagt, er … keine Zeit.
+- Sie sagt, sie … müde.
+! In der Mehrzahl ist «sie haben» gleich wie der Indikativ, also «sie hätten».
+
+== Hauptsatz, Nebensatz und der Platz des Verbs
+FROM 7 3
+HOOK Im Deutschen verrät der Platz des Verbs, welche Art Satz du vor dir hast.
+GOAL Du kannst Haupt- und Nebensatz am Verb erkennen und Nebensätze richtig einleiten.
+T **Der Platz des Verbs.** Im Aussagesatz steht das gebeugte Verb an **zweiter** Stelle: «Heute **regnet** es.» Im eingeleiteten Nebensatz steht es am **Ende**: «…, weil es heute **regnet**.»
+T **Die Einleitung.** Ein Nebensatz beginnt oft mit einer Konjunktion (dass, ob, weil, obwohl, wenn), einem Relativpronomen (der, die, das) oder einem Fragewort (wer, wo). Er kann nicht allein stehen, er hängt von einem anderen Satz ab.
+T **Die Bedeutung.** Adverbialsätze nennen Umstände: **kausal** (Grund: weil), **konzessiv** (Gegengrund: obwohl), **konditional** (Bedingung: wenn, falls), **temporal** (Zeit: nachdem), **final** (Zweck: damit), **konsekutiv** (Folge: sodass).
+K Zweite Stelle heisst Hauptsatz, Ende heisst Nebensatz. Die Konjunktion zeigt, wie die Gedanken zusammenhängen.
+E Kausal :: Er bleibt, weil er müde ist.
+E Konzessiv :: Er geht, obwohl er müde ist.
+E Final :: Er schläft, damit er fit wird.
+D Nebensatz :: abhängiger Satz, in dem das gebeugte Verb meistens am Ende steht
+D konzessiv :: einräumend: nennt einen Gegengrund, der nichts verhindert, mit «obwohl»
+D konditional :: nennt eine Bedingung, mit «wenn» oder «falls»
+D final :: nennt einen Zweck oder eine Absicht, mit «damit»
+W Nach «weil» steht das gebeugte Verb in der Schriftsprache am Ende. :: «Weil» leitet einen Nebensatz ein.
+W «Denn» leitet einen Hauptsatz ein. :: «…, denn er ist müde»: Das Verb steht nicht am Ende.
+F Der Nebensatz steht immer nach dem Hauptsatz. :: Er kann auch vorne oder in der Mitte stehen.
+F «Obwohl» nennt den Grund für eine Handlung. :: «Obwohl» nennt einen Gegengrund, einen Grund nennt «weil».
+C Ein Nebensatz mit «obwohl» heisst ___. :: konzessiv :: Das Fachwort kommt von «Konzession», also Zugeständnis.
+S Das Verb suchen
+N «Ich esse nichts. Ich habe Hunger.» Verbinde die Sätze: «Ich esse nichts, **obwohl** ich Hunger **habe**.» Das Verb wandert ans **Ende**. Steht der Nebensatz vorne, folgt danach sofort das Verb des Hauptsatzes: «Obwohl ich Hunger habe, **esse** ich nichts.»
+Q Warum steht in «Obwohl ich Hunger habe, esse ich nichts» das Wort «esse» gleich nach dem Komma?
++ Der Nebensatz füllt die erste Stelle.
+- Nach jedem Komma folgt ein Verb.
+- Der Hauptsatz ist hier eine Frage.
+! Der ganze Nebensatz zählt als erstes Glied, also kommt das Verb an zweiter Stelle.
+P Welcher Satz ist in der Schriftsprache richtig?
++ Ich bleibe, weil ich krank bin.
+- Ich bleibe, weil ich bin krank.
+- Ich bleibe, weil krank ich bin.
+! Nach «weil» steht das gebeugte Verb am Ende.
+P Welcher Teil ist der Nebensatz in «Wir fragen uns, wo er wohnt»?
+- Wir fragen uns
++ wo er wohnt
+- Es gibt hier keinen
+! «Wo» leitet ein und «wohnt» steht am Ende.
+S Der Zusammenhang der Gedanken
+N «Der Held lügt, **weil** er Angst hat.» – «Der Held lügt, **damit** sie ihm glaubt.» Einmal steht ein **Grund**, einmal eine **Absicht**. Wer die Konjunktion genau wählt, denkt auch genauer.
+Q Was drückt «damit» in «Sie spart, damit sie reisen kann» aus?
++ Einen Zweck
+- Einen Gegengrund
+- Eine Bedingung
+! Das Reisen ist das Ziel des Sparens. Der Nebensatz ist final.
+P Ergänze sinnvoll: «Er gewann, … er verletzt war.»
++ obwohl
+- weil
+- damit
+! Eine Verletzung spricht gegen den Sieg. Der Gegengrund braucht «obwohl».
+G «Falls du Zeit hast, komm vorbei» enthält einen Nebensatz der Bedingung. Das Fachwort heisst ___. :: konditional :: Denke an das englische Wort «condition». ! «Falls» und «wenn» nennen eine Bedingung, also konditional.
+Z Woran erkennst du einen eingeleiteten Nebensatz am besten?
++ Das gebeugte Verb steht am Ende.
+- Er ist kürzer als der Hauptsatz.
+- Er beginnt mit einem Nomen.
+! Länge und erstes Wort helfen nicht sicher, der Platz des Verbs schon.
+X In welchem Satz ist der Nebensatz kausal?
++ Sie lacht, weil er stolpert.
+- Sie lacht, wenn er stolpert.
+- Sie lacht, obwohl er stolpert.
+! Kausal heisst begründend, und das leistet «weil».
+X An welcher Stelle steht das gebeugte Verb im Aussagesatz?
+- An erster
++ An zweiter
+- An letzter
+! «Gestern kam er»: Vor dem Verb steht genau ein Satzglied.
+X Welcher Satz verbindet «Es regnet» und «Wir wandern» als Gegensatz?
++ Wir wandern, obwohl es regnet.
+- Wir wandern, weil es regnet.
+- Wir wandern, sodass es regnet.
+! «Obwohl» räumt ein Hindernis ein, das nicht stoppt.
+X Was ist falsch an «Ich weiss, dass er hat recht»?
++ Die Stellung von «hat»
+- Das Wort «dass»
+- Der Fall von «er»
+! Im Nebensatz mit «dass» gehört «hat» ans Ende: dass er recht hat.
