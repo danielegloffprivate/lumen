@@ -25,6 +25,7 @@ One text per Lernziel, named like it (mathematik-02.txt). LaTeX as it is, no dou
     FIG 1.2 intro :: caption             (drawing of the lesson that is there now: block.number, then intro or a scene from 0;
                                           without a caption it keeps its own; a third part changes words inside the
                                           drawing: FIG 1.2 0 :: caption :: Schatz => Lösung; Baum => Punkt). They go to <text>.figs.json for tools/books/merge.py
+                                         ~1:t1 keeps general formulas like \\frac{Q}{t} as letters
     FIG {json}                           (a new drawing, format in tools/figures/FORMAT.md, with its scene)
     TPL {json}                           (a new one, schema in lumen/js/core/schema.js)
 """
@@ -44,6 +45,12 @@ def old_pack(lz):
 
 
 def blocks_of(pack): return [b for g in pack['groups'] for b in g['blocks']]
+
+
+def letters(t):
+    """Keeps \\frac{Q}{t} as letters. Without this the app puts the numbers of the task there, also in a general formula."""
+    only = lambda x: re.sub(r'\\[dt]?frac(\{(?:[^{}]|\{[^{}]*\})*\}){2}', lambda m: re.sub(r'^(\\[dt]?frac)\{([A-Za-z])\}', r'\1{\2\\,}', re.sub(r'(?<=\})\{([A-Za-z])\}$', r'{\1\\,}', m[0])), x)
+    return {**t, 'hint': only(t.get('hint', '')), 'steps': [only(x) for x in t.get('steps', [])]}
 
 
 def expr_spec(text):
@@ -144,11 +151,12 @@ def read(path):
                 except ValueError as e: errors.append(f'line {no}: {e}'); continue
                 b['math']['hard' if t.get('difficulty') == 3 and str(t.get('id', '')).startswith('h') else 'templates'].append(t); continue
             for ref in s.split():
-                n, _, i = ref.partition(':')
+                n, _, i = ref.lstrip('~').partition(':')
                 try:
                     m = old[int(n) - 1]['math']
                     kind = 'hard' if i.startswith('h') else 'templates'
-                    b['math'][kind].append(next(t for t in m.get(kind, []) if t['id'] == i))
+                    t = next(t for t in m.get(kind, []) if t['id'] == i)
+                    b['math'][kind].append(letters(t) if ref[0] == '~' else t)
                 except (ValueError, IndexError, StopIteration): errors.append(f'line {no}: no number task {ref}')
         else: errors.append(f'line {no}: {line[:60]}')
 

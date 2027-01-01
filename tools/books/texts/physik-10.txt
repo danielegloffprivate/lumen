@@ -1,0 +1,277 @@
+# Kraft und Newton-Axiome | 🏹
+SUM Kräfte als Pfeile addieren und zerlegen und mit den drei Newton-Axiomen erklären, wie sich Körper bewegen.
+SRC Grund-Wissen – Mechanische Kräfte | https://www.grund-wissen.de/physik/mechanik/dynamik/mechanische-kraefte.html
+SRC Grund-Wissen – Zusammenwirken mehrerer Kräfte | https://www.grund-wissen.de/physik/mechanik/dynamik/zusammenwirken-mehrerer-kraefte.html
+LIC CC BY-NC-SA 3.0
+
+== Die Kraft als Pfeil
+FROM 1 2
+HOOK Zwei Leute ziehen mit je $100\ \mathrm{N}$ an einer Kiste. Vielleicht passiert gar nichts.
+GOAL Du zeichnest Kräfte als Pfeile und bestimmst die Resultierende.
+T Eine **Kraft** siehst du nur an ihrer Wirkung: Sie verformt einen Körper oder ändert seine Geschwindigkeit, also Tempo oder Richtung. Ihre Einheit ist das Newton, $1\ \mathrm{N}=1\ \frac{\mathrm{kg\,m}}{\mathrm{s^2}}$.
+T Die Kraft ist ein **Vektor**. Zu ihr gehören der Betrag (Länge des Pfeils), die Richtung und der Angriffspunkt, also die Stelle, an der sie wirkt.
+T Wirken mehrere Kräfte auf einen Körper, ersetzt du sie durch eine einzige: die **Resultierende** $\vec F_{res}=\vec F_1+\vec F_2+\ldots$ Dazu hängst du die Pfeile aneinander. Ist die Resultierende null, herrscht Kräftegleichgewicht.
+K Kraft: Betrag, Richtung, Angriffspunkt.
+K Gleiche Richtung: addieren. Gegenrichtung: subtrahieren. Rechter Winkel: Pythagoras.
+E Rechter Winkel :: $3\ \mathrm{N}$ nach Osten und $4\ \mathrm{N}$ nach Norden: $F_{res}=\sqrt{3^2+4^2}=5\ \mathrm{N}$, nicht $7\ \mathrm{N}$
+D Kraft :: Ursache einer Verformung oder einer Änderung der Geschwindigkeit; Vektor, Einheit Newton
+D Angriffspunkt :: Stelle, an der eine Kraft auf den Körper wirkt
+D Resultierende :: einzelne Kraft, die gleich wirkt wie alle Kräfte zusammen
+D Kräftegleichgewicht :: Zustand, in dem die Resultierende null ist
+M Resultierende :: \vec F_{res}=\vec F_1+\vec F_2+\ldots :: Pfeile aneinanderhängen, vom Anfang zum Schluss zeichnen.
+M Zwei senkrechte Kräfte :: F_{res}=\sqrt{F_1^2+F_2^2} :: Die Resultierende ist die Diagonale des Rechtecks.
+S Auf einer Linie
+N Ziehen $50\ \mathrm{N}$ nach links und $30\ \mathrm{N}$ nach rechts, bleibt eine **Resultierende** von $20\ \mathrm{N}$ nach links.
+Q# Auf eine Kiste wirken $80\ \mathrm{N}$ und $40\ \mathrm{N}$ nach rechts und $50\ \mathrm{N}$ nach links. Wie gross ist der Betrag der Resultierenden in N? :: 70 ! $80+40-50=70$, nach rechts.
+P Was gehört nicht zur vollständigen Angabe einer Kraft?
++ die Farbe des Pfeils
+- die Richtung
+- der Angriffspunkt
+! Betrag, Richtung und Angriffspunkt legen die Kraft fest.
+S Im rechten Winkel und schräg
+N Bei zwei beliebigen Richtungen zeichnest du ein **Parallelogramm** aus beiden Pfeilen. Die Diagonale ist die Resultierende. Bei einem rechten Winkel wird daraus ein Rechteck.
+Q# Eine Kraft von $60\ \mathrm{N}$ zieht nach Osten, eine von $80\ \mathrm{N}$ nach Norden. Wie gross ist $F_{res}$ in N? :: 100 ! $\sqrt{3600+6400}=100$.
+P Zwei Kräfte haben je $10\ \mathrm{N}$. Welcher Wert ist für die Resultierende unmöglich?
++ $25\ \mathrm{N}$
+- $0\ \mathrm{N}$
+- $14\ \mathrm{N}$
+! Höchstens $20\ \mathrm{N}$ bei gleicher Richtung, mindestens $0$ bei Gegenrichtung.
+W Zwei gleich grosse Kräfte können sich aufheben. :: Wenn sie am selben Körper genau entgegengesetzt wirken.
+W Eine Kraft kann die Richtung einer Bewegung ändern, ohne das Tempo zu ändern. :: Zum Beispiel auf einer Kreisbahn.
+F $3\ \mathrm{N}$ und $4\ \mathrm{N}$ ergeben zusammen immer $7\ \mathrm{N}$. :: Nur bei gleicher Richtung.
+F Kraft misst man in Kilogramm. :: In Newton.
+C Ist die Resultierende null, herrscht ___. :: Kräftegleichgewicht | Gleichgewicht :: Alle Kräfte heben sich auf.
+Z Woran erkennst du eine Kraft?
++ an Verformung oder Geschwindigkeitsänderung
+- an jeder Art von Bewegung eines Körpers
+- an der Masse und dem Volumen des Körpers
+! Eine gleichförmige Bewegung braucht keine Kraft.
+X $12\ \mathrm{N}$ nach oben und $5\ \mathrm{N}$ nach rechts. Wie gross ist die Resultierende?
++ $13\ \mathrm{N}$
+- $17\ \mathrm{N}$
+- $7\ \mathrm{N}$
+! $\sqrt{144+25}=13$.
+X Ein Pfeil von $2\ \mathrm{cm}$ steht für $50\ \mathrm{N}$. Wie lang ist der Pfeil für $125\ \mathrm{N}$?
++ $5\ \mathrm{cm}$
+- $2{,}5\ \mathrm{cm}$
+- $6{,}25\ \mathrm{cm}$
+! $125:50=2{,}5$, mal $2\ \mathrm{cm}$.
+X Zwei Kräfte $F_1$ und $F_2$ ergeben zusammen höchstens $30\ \mathrm{N}$ und mindestens $10\ \mathrm{N}$. Wie gross sind sie?
++ $20\ \mathrm{N}$ und $10\ \mathrm{N}$
+- $15\ \mathrm{N}$ und $15\ \mathrm{N}$
+- $30\ \mathrm{N}$ und $10\ \mathrm{N}$
+! Summe $30$, Differenz $10$.
+X Auf einen Körper wirken $5\ \mathrm{N}$ nach links, $5\ \mathrm{N}$ nach rechts und $2\ \mathrm{N}$ nach oben. Wie gross ist die Resultierende?
++ $2\ \mathrm{N}$ nach oben
+- $12\ \mathrm{N}$ nach oben
+- $0\ \mathrm{N}$
+! Links und rechts heben sich auf.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+TPL 1:t1 1:t2 1:t3 1:t5
+
+== Schräge Kräfte zerlegen
+FROM 2
+HOOK Je steiler du an der Schlittenschnur ziehst, desto weniger bringt es nach vorn.
+GOAL Du zerlegst eine schräge Kraft mit Sinus und Kosinus in zwei Teile.
+T Eine schräge Kraft kannst du durch zwei Kräfte ersetzen, die senkrecht aufeinander stehen, zum Beispiel einen waagrechten und einen senkrechten Teil. Zusammen ergeben sie wieder die ursprüngliche Kraft.
+T Dafür brauchst du das **rechtwinklige Dreieck**. Die längste Seite heisst Hypotenuse, hier die Kraft $F$. Die Seite, die am Winkel $\alpha$ anliegt, heisst Ankathete. Die Seite gegenüber heisst Gegenkathete.
+T **Kosinus** ist Ankathete durch Hypotenuse, **Sinus** ist Gegenkathete durch Hypotenuse. Beide sind reine Zahlen zwischen $0$ und $1$, die der Taschenrechner kennt (Modus DEG für Grad). Misst du $\alpha$ zum Boden, gilt $F_x=F\cdot\cos\alpha$ und $F_y=F\cdot\sin\alpha$.
+K Anliegend: Kosinus. Gegenüber: Sinus.
+K $\sin 30°=0{,}5$ und $\cos 60°=0{,}5$ sind gute Kontrollwerte.
+E Schlitten :: $F=50\ \mathrm{N}$ unter $30°$: waagrecht $50\cdot\cos 30°\approx 43{,}3\ \mathrm{N}$, senkrecht $50\cdot\sin 30°=25\ \mathrm{N}$
+D Hypotenuse :: längste Seite im rechtwinkligen Dreieck, gegenüber dem rechten Winkel
+D Ankathete :: kurze Seite, die am betrachteten Winkel anliegt
+D Gegenkathete :: kurze Seite, die dem betrachteten Winkel gegenüberliegt
+D Komponente :: Teil einer Kraft in einer gewählten Richtung
+M Sinus :: \sin\alpha=\frac{\text{Gegenkathete}}{\text{Hypotenuse}} :: Gegenüber durch längste Seite.
+M Kosinus :: \cos\alpha=\frac{\text{Ankathete}}{\text{Hypotenuse}} :: Anliegend durch längste Seite.
+M Kraft zerlegen :: F_x=F\cdot\cos\alpha,\quad F_y=F\cdot\sin\alpha :: $\alpha$ ist der Winkel zur waagrechten Richtung.
+B Seil am Wagen :: Ein Seil zieht mit $200\ \mathrm{N}$ unter $60°$ zum Boden. Wie gross sind die beiden Teile? :: waagrecht $100\ \mathrm{N}$, senkrecht $\approx 173\ \mathrm{N}$
+B> Waagrecht liegt am Winkel an: Kosinus. :: F_x=200\cdot\cos 60°=200\cdot 0{,}5=100
+B> Senkrecht liegt gegenüber: Sinus. :: F_y=200\cdot\sin 60°\approx 200\cdot 0{,}866=173{,}2
+B> Kontrolle mit Pythagoras. :: \sqrt{100^2+173{,}2^2}\approx 200
+S Sinus und Kosinus
+N Ein Winkel legt die Form des Dreiecks fest, nicht die Grösse. Darum ist das **Verhältnis** der Seiten immer gleich. Bei $30°$ ist die Gegenkathete immer halb so lang wie die Hypotenuse.
+N Suchst du den Winkel, nimmst du die Umkehrtaste: Aus $\sin\alpha=0{,}5$ wird mit $\sin^{-1}$ der Winkel $30°$.
+Q# Die Hypotenuse ist $8\ \mathrm{cm}$ lang, $\alpha=30°$. Wie lang ist die Gegenkathete in cm? :: 4 ! $8\cdot\sin 30°=8\cdot 0{,}5=4$.
+P Welche Seite berechnest du mit $F\cdot\cos\alpha$?
++ die Ankathete
+- die Gegenkathete
+- die Hypotenuse
+! Kosinus gehört zur anliegenden Seite.
+S Eine Kraft zerlegen
+N Je flacher das Seil, desto grösser ist der Teil **nach vorn**. Bei $0°$ zieht die ganze Kraft nach vorn, bei $90°$ nichts davon.
+Q# Du ziehst mit $120\ \mathrm{N}$ unter $60°$ zum Boden. Wie gross ist der waagrechte Teil in N? :: 60 ! $120\cdot\cos 60°=120\cdot 0{,}5$.
+P# Ein Seil zieht mit $80\ \mathrm{N}$ unter $30°$ zum Boden. Wie gross ist der senkrechte Teil in N? :: 40 ! $80\cdot\sin 30°=40$.
+W Die beiden Teile dürfen zusammengezählt grösser sein als $F$. :: $43{,}3+25>50$. Erst Pythagoras ergibt wieder $F$.
+W Bei $45°$ sind beide Teile gleich gross. :: $\sin 45°=\cos 45°\approx 0{,}707$.
+F Ein Teil einer zerlegten Kraft kann grösser sein als die Kraft selbst, wenn beide senkrecht stehen. :: Die Hypotenuse ist die längste Seite.
+F Der waagrechte Teil ist immer $F\cdot\cos\alpha$, egal wo $\alpha$ liegt. :: Nur wenn $\alpha$ zur Waagrechten gemessen wird.
+C Gegenkathete durch Hypotenuse heisst ___. :: Sinus | sin :: Das Gegenstück zum Kosinus.
+Z Wie wird der Teil einer Zugkraft nach vorn grösser?
++ das Seil flacher halten
+- das Seil steiler halten
+- das Seil kürzer machen
+! Bei kleinem $\alpha$ ist $\cos\alpha$ nahe bei $1$. Ein kürzeres Seil wird eher steiler.
+X $F=40\ \mathrm{N}$ unter $30°$ zur Waagrechten. Wie gross ist der senkrechte Teil?
++ $20\ \mathrm{N}$
+- $34{,}6\ \mathrm{N}$
+- $80\ \mathrm{N}$
+! $40\cdot\sin 30°$. Der waagrechte Teil ist $34{,}6\ \mathrm{N}$.
+X Der waagrechte Teil ist $30\ \mathrm{N}$, der senkrechte $40\ \mathrm{N}$. Wie gross ist die ganze Kraft?
++ $50\ \mathrm{N}$
+- $70\ \mathrm{N}$
+- $35\ \mathrm{N}$
+! $\sqrt{900+1600}$.
+X Welches $\alpha$ gehört zu $\sin\alpha=0{,}5$ (spitzer Winkel)?
++ $30°$
+- $60°$
+- $45°$
+! Bei $60°$ ist der Kosinus $0{,}5$.
+X Der Winkel $\beta=20°$ ist zur Senkrechten gemessen. Wie gross ist der waagrechte Teil von $F$?
++ $F\cdot\sin 20°$
+- $F\cdot\cos 20°$
+- $F\cdot\sin 70°$
+! Waagrecht liegt dem Winkel $\beta$ gegenüber. $\sin 70°$ ist gleich $\cos 20°$ und gehört zur Senkrechten.
+FIG 3.0 intro
+FIG 3.4 0
+FIG 3.2 1
+TPL 3:t1 3:t2 3:t3 3:h1
+
+== Trägheitsgesetz und Grundgesetz
+FROM 1
+HOOK Was braucht es, damit etwas in Bewegung bleibt? Nichts.
+GOAL Du formulierst das erste und zweite Newton-Axiom und rechnest mit $F=m\cdot a$.
+T **1. Axiom, Trägheitsgesetz:** Ein Körper bleibt in Ruhe oder bewegt sich gleichförmig geradeaus, solange die Resultierende aller Kräfte null ist. Dass im Alltag alles stehen bleibt, liegt an der Reibung.
+T **2. Axiom, Grundgesetz der Dynamik:** Wirkt eine Resultierende, wird der Körper beschleunigt, und zwar in Richtung dieser Kraft: $\vec F_{res}=m\cdot\vec a$. Grössere Kraft heisst mehr Beschleunigung, grössere Masse heisst weniger.
+T In die Formel gehört immer die **Resultierende**, nicht irgendeine einzelne Kraft.
+K Keine Resultierende: $\vec v$ bleibt gleich. Resultierende: $\vec v$ ändert sich.
+K $F_{res}=m\cdot a$, $a=\frac{F_{res}}{m}$, $m=\frac{F_{res}}{a}$
+E Kiste schieben :: $50\ \mathrm{kg}$, Schub $200\ \mathrm{N}$, Reibung $50\ \mathrm{N}$: $a=\frac{200-50}{50}=3\ \mathrm{m/s^2}$
+D Trägheitsgesetz :: ohne resultierende Kraft bleibt die Geschwindigkeit konstant
+D Grundgesetz der Dynamik :: $\vec F_{res}=m\cdot\vec a$
+D Newton :: Kraft, die $1\ \mathrm{kg}$ mit $1\ \mathrm{m/s^2}$ beschleunigt
+M Grundgesetz :: \vec F_{res}=m\cdot\vec a :: Kraft und Beschleunigung zeigen in dieselbe Richtung.
+B Last am Seil :: Ein Kran beschleunigt eine Last von $100\ \mathrm{kg}$ mit $2\ \mathrm{m/s^2}$ nach oben. Wie gross ist die Seilkraft? Die Erde zieht mit $F_G=m\cdot g$, $g=9{,}81\ \mathrm{m/s^2}$. :: $1181\ \mathrm{N}$
+B> Resultierende nach oben: Seil minus Gewicht. :: F_S-F_G=m\cdot a
+B> Nach der Seilkraft auflösen. :: F_S=m\cdot g+m\cdot a=m\,(g+a)
+B> Einsetzen. :: F_S=100\cdot(9{,}81+2)=1181
+S Ohne Resultierende
+N Beim Bremsen rutscht das Handy auf dem Sitz nach vorn. Keine Kraft schiebt es: Es behält einfach seine **Geschwindigkeit**, während das Auto langsamer wird.
+Q Ein Auto fährt mit konstanten $80\ \mathrm{km/h}$ geradeaus. Was gilt für die Kräfte?
++ Die Resultierende ist null
+- Die Resultierende zeigt nach vorn
+- Es wirken überhaupt keine Kräfte
+! Der Antrieb ist genau so gross wie alle Widerstände zusammen.
+P Du sitzt im Bus, er fährt an. Warum drückt dich der Sitz nach vorn?
++ Er muss dich beschleunigen, du bist träge
+- Er gleicht eine Kraft aus, die dich nach hinten zieht
+- Er verhindert, dass dein Gewicht kleiner wird
+! Ohne diese Kraft bliebst du zurück. Eine Kraft nach hinten gibt es nicht.
+S Mit Resultierender
+N Ein Newton ist klein: etwa die Gewichtskraft einer Tafel Schokolade. Halbierst du die Masse, **verdoppelt** sich die Beschleunigung bei gleicher Kraft.
+Q# Ein Auto mit $1200\ \mathrm{kg}$ soll mit $2{,}5\ \mathrm{m/s^2}$ beschleunigen. Wie gross ist die Resultierende in N? :: 1200*2.5 ! $1200\cdot 2{,}5=3000$.
+P# Auf einen Wagen mit $50\ \mathrm{kg}$ wirken $90\ \mathrm{N}$ nach vorn und $15\ \mathrm{N}$ nach hinten. Wie gross ist $a$ in $\mathrm{m/s^2}$? :: 75/50 ! $F_{res}=75\ \mathrm{N}$, geteilt durch $50$.
+P# Ein Ball mit $0{,}4\ \mathrm{kg}$ wird in $0{,}1\ \mathrm{s}$ von $0$ auf $20\ \mathrm{m/s}$ gebracht. Wie gross ist die mittlere Kraft in N? :: 0.4*200 ! $a=\frac{20}{0{,}1}=200\ \mathrm{m/s^2}$.
+W Ein Körper ohne Reibung im All fliegt mit ausgeschaltetem Motor weiter. :: Ohne Resultierende bleibt $\vec v$ gleich.
+W Doppelte Masse bei gleicher Kraft gibt die halbe Beschleunigung. :: $a=\frac{F}{m}$.
+F Ein Körper bewegt sich nur, solange eine Kraft auf ihn wirkt. :: Eine Kraft braucht es nur für eine Änderung der Geschwindigkeit.
+F Die Beschleunigung zeigt immer in Fahrtrichtung. :: Sie zeigt in Richtung der Resultierenden, beim Bremsen also nach hinten.
+C In $F=m\cdot a$ steht $F$ für die ___ aller Kräfte. :: Resultierende | Summe | Vektorsumme :: Nicht für eine einzelne Kraft.
+Z Ein Körper hat $a=0$. Was weisst du sicher?
++ Die Resultierende ist null
+- Der Körper steht still
+- Es wirkt keine Kraft
+! Er kann sich auch gleichförmig bewegen, und die Kräfte können sich aufheben.
+X $F_{res}=12\ \mathrm{N}$, $a=3\ \mathrm{m/s^2}$. Wie gross ist die Masse?
++ $4\ \mathrm{kg}$
+- $36\ \mathrm{kg}$
+- $0{,}25\ \mathrm{kg}$
+! $m=\frac{F}{a}$.
+X Ein Velo ($80\ \mathrm{kg}$ mit Fahrer) bremst mit $2\ \mathrm{m/s^2}$. Was gilt für die Resultierende?
++ $160\ \mathrm{N}$ nach hinten
+- $160\ \mathrm{N}$ nach vorn
+- $40\ \mathrm{N}$ nach hinten
+! $80\cdot 2=160$, gegen die Fahrtrichtung.
+X Welches Beispiel passt zum 1. Axiom?
++ Ein Puck gleitet auf glattem Eis gleich schnell weiter
+- Ein Stein fällt und wird immer schneller
+- Ein Auto fährt mit gleichem Tempo durch eine Kurve
+! Nur beim Puck bleibt $\vec v$ konstant.
+X Ein Lift mit $500\ \mathrm{kg}$ hängt an einem Seil mit der Seilkraft $5905\ \mathrm{N}$. Wie gross ist $a$? ($g=9{,}81\ \mathrm{m/s^2}$)
++ $2\ \mathrm{m/s^2}$ nach oben
+- $11{,}81\ \mathrm{m/s^2}$ nach oben
+- $2\ \mathrm{m/s^2}$ nach unten
+! $F_G=4905\ \mathrm{N}$, also $F_{res}=1000\ \mathrm{N}$ nach oben.
+FIG 2.0 intro
+FIG 2.1 1
+TPL 2:t1 2:t2 2:t3 2:t4 2:t5 2:t6 2:h3
+
+== Kraft und Gegenkraft
+FROM 1
+HOOK Du ziehst die Erde genau so stark an wie sie dich. Warum merkt sie nichts davon?
+GOAL Du formulierst das dritte Newton-Axiom und unterscheidest es vom Kräftegleichgewicht.
+T **3. Axiom, Wechselwirkungsgesetz:** Übt Körper A eine Kraft auf Körper B aus, dann übt B gleichzeitig eine gleich grosse, entgegengesetzte Kraft auf A aus. Kurz: **actio gleich reactio**, $\vec F_{A\to B}=-\vec F_{B\to A}$.
+T Diese beiden Kräfte wirken auf **verschiedene Körper**. Darum heben sie sich nie auf. Jede kann ihren Körper beschleunigen. Der leichtere wird dabei stärker beschleunigt.
+T Beim Kräftegleichgewicht dagegen wirken zwei Kräfte auf **denselben Körper**. Ein Buch liegt still auf dem Tisch, weil die Gewichtskraft und die Kraft des Tisches auf das Buch sich aufheben.
+K Actio und reactio: gleich gross, entgegengesetzt, an zwei Körpern.
+K Gleichgewicht: gleich gross, entgegengesetzt, an einem Körper.
+E Gehen :: Dein Fuss drückt den Boden nach hinten. Der Boden drückt dich nach vorn.
+D Wechselwirkungsgesetz :: Kräfte treten immer paarweise an zwei Körpern auf
+D actio :: die eine der beiden Kräfte eines Kraftpaars
+D reactio :: die gleich grosse Gegenkraft am anderen Körper
+M Wechselwirkung :: \vec F_{A\to B}=-\vec F_{B\to A} :: Gleicher Betrag, entgegengesetzte Richtung.
+S Das richtige Paar finden
+N Tausche im Satz die beiden Körper: «Die Erde zieht den Apfel an» wird zu «Der Apfel zieht die Erde an». Das ist das **Kraftpaar**.
+Q Ein Buch liegt auf dem Tisch. Was ist die Gegenkraft zur Gewichtskraft des Buchs?
++ Das Buch zieht die Erde an
+- Der Tisch drückt das Buch hinauf
+- Das Buch drückt auf den Tisch
+! Körper tauschen: Erde zieht Buch, Buch zieht Erde.
+P Eine Rakete stösst Gas nach hinten aus. Was treibt sie an?
++ Das Gas drückt die Rakete nach vorn
+- Das Gas stösst sich an der Luft ab
+- Der Boden drückt sie während des Flugs
+! Darum funktioniert sie auch im leeren Weltraum.
+S Gleich grosse Kraft, verschiedene Wirkung
+N Zwei Personen auf Schlittschuhen stossen sich ab. Auf beide wirkt **dieselbe Kraft**. Wer weniger Masse hat, wird stärker beschleunigt.
+Q# Zwei Personen mit $50\ \mathrm{kg}$ und $75\ \mathrm{kg}$ stossen sich auf dem Eis mit $150\ \mathrm{N}$ ab. Wie gross ist die Beschleunigung der leichteren in $\mathrm{m/s^2}$? :: 150/50 ! $a=\frac{150}{50}=3$. Die schwerere hat nur $2\ \mathrm{m/s^2}$.
+P Ein Lastwagen stösst mit einem Kleinwagen zusammen. Welche Kraft ist grösser?
++ Beide sind gleich gross
+- Die Kraft auf den Kleinwagen
+- Die Kraft auf den Lastwagen
+! Der Kleinwagen wird aber stärker beschleunigt, weil seine Masse kleiner ist.
+W Auch ein Tisch, der stillsteht, übt eine Kraft aus. :: Er drückt das Buch mit genau der nötigen Kraft nach oben.
+W Die Mondanziehung auf die Erde ist so gross wie die Erdanziehung auf den Mond. :: Actio gleich reactio.
+F Actio und reactio heben sich auf, darum kann sich nichts bewegen. :: Sie wirken auf verschiedene Körper.
+F Der stärkere Körper übt die grössere Kraft aus. :: Beide Kräfte sind immer gleich gross.
+C Actio und reactio wirken auf zwei ___ Körper. :: verschiedene | unterschiedliche :: Sonst wäre es ein Gleichgewicht.
+Z Du drückst mit $30\ \mathrm{N}$ gegen eine Wand. Mit welcher Kraft drückt die Wand gegen dich?
++ mit $30\ \mathrm{N}$
+- mit $0\ \mathrm{N}$
+- mit mehr als $30\ \mathrm{N}$
+! Immer gleich gross, auch wenn sich nichts bewegt.
+X Welche zwei Kräfte sind ein Paar nach dem 3. Axiom?
++ Hand zieht Seil, Seil zieht Hand
+- Erde zieht Lampe, Seil hält Lampe
+- Motor treibt Auto, Luft bremst Auto
+! Die anderen Paare wirken beide auf denselben Körper.
+X Warum bewegt sich die Erde kaum, wenn du hochspringst?
++ Ihre Masse ist riesig, also ist $a$ winzig
+- Auf sie wirkt eine viel kleinere Kraft
+- Auf sie wirkt gar keine Kraft
+! Die Kraft ist gleich gross wie die auf dich.
+X Eine Lampe hängt ruhig an der Decke. Welche Kräfte halten sie im Gleichgewicht?
++ Gewichtskraft und Seilkraft auf die Lampe
+- Gewichtskraft auf die Lampe und Kraft der Lampe auf die Erde
+- Seilkraft auf die Lampe und Kraft der Lampe auf das Seil
+! Für ein Gleichgewicht müssen beide auf die Lampe wirken.
+X Zwei Wagen ($1\ \mathrm{kg}$ und $4\ \mathrm{kg}$) stossen sich mit einer Feder ab. Wie verhalten sich die Beschleunigungen?
++ Der leichte hat die vierfache
+- Der schwere hat die vierfache
+- Beide haben dieselbe
+! Gleiche Kraft, $a=\frac{F}{m}$.
+FIG 2.5 0
+FIG 1.3 intro :: Zwei gleich lange Pfeile an derselben Kiste: Das ist ein Gleichgewicht, kein Kraftpaar nach dem 3. Axiom.

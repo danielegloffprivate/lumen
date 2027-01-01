@@ -1,0 +1,153 @@
+# Gewicht, Feder, Normalkraft, Reibung | 🧲
+SUM Gewichtskraft, Federkraft, Normalkraft und Reibungskraft einzeichnen und berechnen.
+SRC Grund-Wissen – Arten mechanischer Kräfte | https://www.grund-wissen.de/physik/mechanik/dynamik/arten-mechanischer-kraefte.html
+LIC CC BY-NC-SA 3.0
+
+== Gewichtskraft und Federkraft
+FROM 1
+HOOK Eine Feder macht aus einer unsichtbaren Kraft eine Länge, die du messen kannst.
+GOAL Du berechnest Gewichtskraft, Federkraft und Federkonstante.
+T Die **Gewichtskraft** $F_G=m\cdot g$ zeigt immer senkrecht nach unten, zum Erdmittelpunkt. Auf der Erde ist $g=9{,}81\ \mathrm{N/kg}$. Dieselbe Zahl ist die Fallbeschleunigung, denn $1\ \mathrm{N/kg}=1\ \mathrm{m/s^2}$. Zeichne den Pfeil ab dem Schwerpunkt, also etwa ab der Mitte.
+T Dehnst du eine Feder, zieht sie zurück. Die **Federkraft** ist proportional zur Verlängerung: $F=D\cdot s$ (Gesetz von Hooke). $s$ ist die Änderung der Länge, nicht die ganze Länge. $D$ heisst Federkonstante und sagt, wie hart die Feder ist, in N/m.
+T Hängt ein Körper ruhig an der Feder, sind Federkraft und Gewichtskraft gleich gross: $D\cdot s=m\cdot g$. Das Gesetz gilt nur, solange die Feder nicht überdehnt wird.
+K $F_G=m\cdot g$, immer nach unten.
+K $F=D\cdot s$ mit $s$ in Metern, Richtung zurück zur Ruhelage.
+E Hängende Last :: $m=0{,}5\ \mathrm{kg}$, $D=100\ \mathrm{N/m}$: $s=\frac{0{,}5\cdot 9{,}81}{100}\ \mathrm{m}\approx 0{,}049\ \mathrm{m}=4{,}9\ \mathrm{cm}$
+D Gewichtskraft :: Anziehung durch die Erde, $F_G=m\cdot g$
+D Federkonstante :: Kraft pro Meter Verlängerung, Zeichen $D$, Einheit N/m
+D Gesetz von Hooke :: Federkraft und Verlängerung sind proportional
+D Ruhelage :: Lage der Feder ohne äussere Kraft
+M Gewichtskraft :: F_G=m\cdot g :: $g=9{,}81\ \mathrm{N/kg}$ auf der Erde.
+M Federkraft :: F=D\cdot s :: $s$ ist die Dehnung oder Stauchung in Metern.
+B Federkonstante bestimmen :: Eine Feder ist unbelastet $12\ \mathrm{cm}$ lang. Mit $6\ \mathrm{N}$ ist sie $15\ \mathrm{cm}$ lang. Wie gross ist $D$? :: $200\ \mathrm{N/m}$
+B> Verlängerung in Metern. :: s=15\ \mathrm{cm}-12\ \mathrm{cm}=3\ \mathrm{cm}=0{,}03\ \mathrm{m}
+B> Nach $D$ auflösen und einsetzen. :: D=\frac{F}{s}=\frac{6}{0{,}03}=200
+S Gewichtskraft
+N Auch wenn ein Körper auf einer Rampe liegt oder durch die Luft fliegt: $F_G$ zeigt **senkrecht nach unten**, nie schräg.
+Q# Wie gross ist die Gewichtskraft von $2\ \mathrm{kg}$ Mehl in N? Nimm $g=9{,}81\ \mathrm{N/kg}$. :: 2*9.81 ! $2\cdot 9{,}81=19{,}62$.
+P Ein Klotz liegt auf einer schrägen Rampe. Wohin zeigt die Gewichtskraft?
++ senkrecht nach unten
+- die Rampe hinunter
+- senkrecht auf die Rampe
+! Die Richtung zur Erde ändert sich nicht mit der Unterlage.
+S Federkraft
+N Doppelte Last, doppelte Verlängerung. Im Diagramm $F$ gegen $s$ ist das eine Gerade durch den Ursprung, und ihre **Steigung ist $D$**. Eine harte Feder gibt eine steile Gerade.
+Q# Eine Feder mit $D=250\ \mathrm{N/m}$ wird um $4\ \mathrm{cm}$ gedehnt. Wie gross ist die Federkraft in N? :: 250*0.04 ! $250\cdot 0{,}04=10$.
+P# Eine Kraft von $3\ \mathrm{N}$ dehnt eine Feder um $6\ \mathrm{cm}$. Wie gross ist $D$ in N/m? :: 3/0.06 ! $3:0{,}06=50$.
+P Feder A hat $D=100\ \mathrm{N/m}$, Feder B $D=300\ \mathrm{N/m}$. An beiden hängt dieselbe Last. Was gilt?
++ A dehnt sich dreimal so weit wie B
+- B dehnt sich dreimal so weit wie A
+- Beide dehnen sich gleich weit
+! $s=\frac{F}{D}$: Die weiche Feder gibt mehr nach.
+W Eine zusammengedrückte Feder drückt zurück zur Ruhelage. :: Die Federkraft wirkt immer gegen die Auslenkung.
+W Auf dem Mond dehnt dieselbe Masse eine Feder weniger. :: $g$ ist kleiner, also auch $F_G$.
+F In $F=D\cdot s$ ist $s$ die ganze Länge der Feder. :: Nur die Verlängerung oder Stauchung.
+F $F=D\cdot s$ gilt für jede beliebig starke Dehnung. :: Überdehnte Federn bleiben verformt.
+C Die Einheit der Federkonstante ist Newton pro ___. :: Meter | m :: Kraft durch Länge.
+Z Was bedeutet $D=400\ \mathrm{N/m}$?
++ $4\ \mathrm{N}$ für jeden Zentimeter Dehnung
+- $400\ \mathrm{N}$ für jeden Zentimeter Dehnung
+- Die Feder hält höchstens $400\ \mathrm{N}$ aus
+! $400\ \mathrm{N}$ pro $100\ \mathrm{cm}$.
+X Mit $2\ \mathrm{N}$ ist eine Feder $14\ \mathrm{cm}$ lang, mit $4\ \mathrm{N}$ sind es $18\ \mathrm{cm}$. Wie lang ist sie ohne Last?
++ $10\ \mathrm{cm}$
+- $7\ \mathrm{cm}$
+- $12\ \mathrm{cm}$
+! Pro $2\ \mathrm{N}$ kommen $4\ \mathrm{cm}$ dazu, also $14-4=10$.
+X Ein Körper mit $3\ \mathrm{kg}$ hängt ruhig an einer Feder. Wie gross ist die Federkraft ($g=9{,}81\ \mathrm{N/kg}$)?
++ $29{,}43\ \mathrm{N}$
+- $3\ \mathrm{N}$
+- $0\ \mathrm{N}$
+! Sie ist gleich gross wie die Gewichtskraft.
+X Wie ändert sich die Dehnung, wenn du die Masse an der Feder verdreifachst?
++ dreimal so gross
+- neunmal so gross
+- gleich gross
+! $s$ ist proportional zu $F_G$ und damit zu $m$.
+X Wo liegt im $F$-$s$-Diagramm die härtere Feder?
++ auf der steileren Geraden
+- auf der flacheren Geraden
+- auf einer gebogenen Linie
+! Mehr Kraft für dieselbe Dehnung.
+FIG 1.0 intro
+FIG 1.1 0
+TPL 1:t1
+TPL {"id": "t2", "title": "Federkraft", "skill": "Hookesches Gesetz: Kraft", "difficulty": 1, "text": "Eine Feder mit $D = {D}\\,\\mathrm{N/m}$ wird um ${s}\\,\\mathrm{ cm}$ gedehnt. Wie gross ist die Federkraft in N?", "params": [{"name": "D", "min": 10, "max": 300, "step": 10, "exclude": []}, {"name": "s", "min": 1, "max": 20, "step": 1, "exclude": []}], "derived": [{"name": "F", "expr": "D*s/100"}], "constraints": [], "answers": [{"label": "F", "kind": "number", "exprs": ["D*s/100"], "vars": [], "display": "{F}\\,\\mathrm{ N}"}], "hint": "Rechne die Dehnung zuerst in Meter um.", "steps": ["$s = {s}\\,\\mathrm{ cm} = {=s/100}\\,\\mathrm{ m}$", "$F = D \\cdot s = {D} \\cdot {=s/100} = {F}\\,\\mathrm{ N}$"]}
+TPL {"id": "t3", "title": "Federkonstante", "skill": "Hookesches Gesetz: Federkonstante", "difficulty": 2, "text": "Eine Kraft von ${F}\\,\\mathrm{ N}$ dehnt eine Feder um ${s}\\,\\mathrm{ cm}$. Bestimme die Federkonstante in N/m.", "params": [{"name": "F", "min": 1, "max": 20, "step": 1, "exclude": []}, {"name": "s", "min": 2, "max": 20, "step": 1, "exclude": []}], "derived": [{"name": "D", "expr": "100*F/s"}], "constraints": ["isint(D)"], "answers": [{"label": "D", "kind": "number", "exprs": ["100*F/s"], "vars": [], "display": "{D}\\,\\mathrm{N/m}"}], "hint": "Stelle $F = D \\cdot s$ nach $D$ um.", "steps": ["$s = {s}\\,\\mathrm{ cm} = {=s/100}\\,\\mathrm{ m}$", "$D = \\frac{F\\,}{s\\,} = \\frac{{F}}{{=s/100}} = {D}\\,\\mathrm{N/m}$"]}
+TPL {"id": "t4", "title": "Dehnung durch ein Gewicht", "skill": "Gewichtskraft und Hookesches Gesetz kombinieren", "difficulty": 3, "text": "Ein Körper mit ${m}\\,\\mathrm{ g}$ hängt ruhig an einer Feder mit $D = {D}\\,\\mathrm{N/m}$. Um wie viele cm ist die Feder gedehnt? ($g = 9.81\\,\\mathrm{m/s^2}$, auf 2 Dezimalen)", "params": [{"name": "m", "min": 100, "max": 1000, "step": 100, "exclude": []}, {"name": "D", "min": 20, "max": 200, "step": 10, "exclude": []}], "derived": [{"name": "FG", "expr": "m/1000*9.81"}, {"name": "x", "expr": "FG/D*100"}], "constraints": [], "answers": [{"label": "s", "kind": "number", "exprs": ["round(m/1000*9.81/D*100, 2)"], "vars": [], "display": "{=round(x, 2)}\\,\\mathrm{ cm}"}], "hint": "Im Ruhezustand ist die Federkraft gleich der Gewichtskraft.", "steps": ["$m = {m}\\,\\mathrm{ g} = {=m/1000}\\,\\mathrm{ kg}$", "$F_G = {=m/1000} \\cdot 9.81 = {=round(FG, 4)}\\,\\mathrm{ N}$", "Ruhe: $F = F_G$", "$s = \\frac{F}{D\\,} = \\frac{{=round(FG, 4)}}{{D}} \\approx {=round(x/100, 4)}\\,\\mathrm{ m} \\approx {=round(x, 2)}\\,\\mathrm{ cm}$"]}
+TPL 1:h1
+
+== Normalkraft und Reibungskraft
+FROM 1
+HOOK Die schwere Kiste klemmt zuerst. Einmal in Bewegung, geht es plötzlich leichter.
+GOAL Du berechnest Normalkraft, Haftreibung und Gleitreibung auf ebenem Boden.
+T Jede Unterlage drückt den Körper, der auf ihr liegt, von sich weg. Diese **Normalkraft** $F_N$ steht immer senkrecht auf der Fläche. Auf ebenem Boden, ohne weitere senkrechte Kräfte, ist $F_N=m\cdot g$.
+T Die **Reibungskraft** wirkt entlang der Berührungsfläche und gegen das Rutschen. Sie ist proportional zur Normalkraft: $F_R=\mu\cdot F_N$. Die Reibungszahl $\mu$ (Mü) hängt von den beiden Oberflächen ab, nicht von der Grösse der Fläche.
+T Bei **Haftreibung** rutscht noch nichts. Sie ist so gross, wie gerade nötig, aber höchstens $\mu_H\cdot F_N$. Rutscht der Körper, wirkt die **Gleitreibung** $\mu_G\cdot F_N$. Sie ist kleiner, denn $\mu_G<\mu_H$.
+K Normalkraft: senkrecht zur Fläche. Reibung: parallel zur Fläche.
+K Haftreibung hat einen Höchstwert, Gleitreibung einen festen Wert.
+E Holz auf Holz :: $\mu_H=0{,}5$, $\mu_G=0{,}3$, $F_N=100\ \mathrm{N}$: losreissen mit mehr als $50\ \mathrm{N}$, weiterschieben mit $30\ \mathrm{N}$
+D Normalkraft :: Kraft der Unterlage auf den Körper, senkrecht zur Fläche
+D Haftreibung :: Reibung zwischen Körpern, die noch nicht gegeneinander rutschen
+D Gleitreibung :: Reibung zwischen Körpern, die gegeneinander rutschen
+D Reibungszahl :: Verhältnis von Reibungskraft zu Normalkraft, ohne Einheit
+M Normalkraft auf ebenem Boden :: F_N=m\cdot g :: Nur wenn sonst nichts nach oben oder unten wirkt.
+M Gleitreibung :: F_R=\mu_G\cdot F_N :: Gegen die Bewegung gerichtet.
+M Haftreibung :: F_H\leq\mu_H\cdot F_N :: Der Höchstwert, bevor es rutscht.
+B Kiste schieben :: Eine Kiste mit $40\ \mathrm{kg}$ steht auf ebenem Boden, $\mu_H=0{,}5$ und $\mu_G=0{,}4$ ($g=9{,}81\ \mathrm{N/kg}$). Welche Kraft braucht es, um sie in Bewegung zu bringen, und welche, um sie gleich schnell zu halten? :: gut $196\ \mathrm{N}$, dann $157\ \mathrm{N}$
+B> Normalkraft. :: F_N=40\cdot 9{,}81=392{,}4
+B> Grösste Haftreibung. :: 0{,}5\cdot 392{,}4=196{,}2
+B> Gleitreibung. :: 0{,}4\cdot 392{,}4\approx 157{,}0
+S Die Normalkraft
+N Ziehst du schräg nach oben oder drückst du von oben auf die Kiste, **ändert sich $F_N$**: Alle senkrechten Kräfte zusammen müssen null ergeben. Mit $300\ \mathrm{N}$ Gewicht und $50\ \mathrm{N}$ Zug nach oben ist $F_N=250\ \mathrm{N}$.
+Q# Auf einem $10\ \mathrm{kg}$ schweren Karton liegt ein zweiter mit $5\ \mathrm{kg}$. Wie gross ist die Normalkraft des Bodens auf den unteren, in N? Nimm $g=9{,}81\ \mathrm{N/kg}$. :: 15*9.81 ! $15\cdot 9{,}81=147{,}15$.
+P Du drückst eine Kiste mit $80\ \mathrm{N}$ senkrecht gegen den Boden. Ihre Gewichtskraft ist $200\ \mathrm{N}$. Wie gross ist $F_N$?
++ $280\ \mathrm{N}$
+- $200\ \mathrm{N}$
+- $120\ \mathrm{N}$
+! Der Boden muss beides auffangen.
+S Die Reibung
+N Ziehst du nur mit $20\ \mathrm{N}$ und die Kiste steht noch, dann ist die **Haftreibung** genau $20\ \mathrm{N}$. Sie passt sich an, bis der Höchstwert erreicht ist.
+N Reibung bremst nicht nur: Ohne Haftreibung könntest du nicht gehen, und Räder würden durchdrehen.
+Q# Ein Schlitten drückt mit $F_N=500\ \mathrm{N}$ auf den Schnee, $\mu_G=0{,}05$. Wie gross ist die Gleitreibung in N? :: 500*0.05 ! $0{,}05\cdot 500=25$.
+P# Um eine Kiste mit $F_N=150\ \mathrm{N}$ gleichförmig zu ziehen, brauchst du $45\ \mathrm{N}$. Wie gross ist $\mu_G$? :: 45/150 ! $45:150=0{,}3$.
+P Eine Kiste hat $\mu_H\cdot F_N=100\ \mathrm{N}$. Du ziehst mit $60\ \mathrm{N}$. Wie gross ist die Haftreibung?
++ $60\ \mathrm{N}$
+- $100\ \mathrm{N}$
+- $40\ \mathrm{N}$
+! Die Kiste ruht, also heben sich Zug und Reibung auf.
+W Auf ebenem Boden hängt die nötige Zugkraft bei gleicher Masse nicht von der Auflagefläche ab. :: In $F_R=\mu F_N$ kommt die Fläche nicht vor.
+W Losreissen braucht mehr Kraft als Weiterziehen. :: $\mu_H$ ist grösser als $\mu_G$.
+F Die Normalkraft ist immer gleich der Gewichtskraft. :: Nicht auf einer Rampe und nicht, wenn jemand zusätzlich drückt oder zieht.
+F Die Haftreibung ist immer $\mu_H\cdot F_N$. :: Das ist nur ihr Höchstwert.
+C Die Normalkraft steht ___ auf der Unterlage. :: senkrecht | rechtwinklig :: «Normal» heisst hier «im rechten Winkel».
+Z Warum bremst ein Auto mit blockierten Rädern schlechter?
++ weil Gleitreibung kleiner ist als Haftreibung
+- weil die Normalkraft dabei kleiner wird
+- weil die Reibungszahl dann null ist
+! Blockierte Räder rutschen, rollende haften.
+X Eine Kiste ($30\ \mathrm{kg}$) gleitet auf ebenem Boden mit $\mu_G=0{,}2$. Wie gross ist $F_R$ ($g=9{,}81\ \mathrm{N/kg}$)?
++ $58{,}86\ \mathrm{N}$
+- $6\ \mathrm{N}$
+- $294{,}3\ \mathrm{N}$
+! $0{,}2\cdot 30\cdot 9{,}81$.
+X Eine Kiste gleitet auf ebenem Boden. Nun wird sie so beladen, dass sie doppelt so schwer ist. Wie ändert sich die Gleitreibung?
++ doppelt so gross
+- viermal so gross
+- gleich gross
+! $F_N$ verdoppelt sich, $\mu$ bleibt.
+X Welche Einheit hat die Reibungszahl?
++ keine
+- Newton
+- Newton pro Meter
+! Kraft durch Kraft.
+X Eine Kiste auf ebenem Boden wird mit $90\ \mathrm{N}$ gezogen und fährt mit konstantem Tempo. Wie gross ist die Reibung?
++ $90\ \mathrm{N}$
+- kleiner als $90\ \mathrm{N}$
+- grösser als $90\ \mathrm{N}$
+! Konstantes Tempo heisst Kräftegleichgewicht.
+FIG 2.2 0 :: Die Erde zieht die Kiste mit $m\cdot g$ nach unten, der Boden drückt sie gleich stark nach oben. Beide Kräfte wirken auf die Kiste und heben sich auf.
+FIG 2.5 1
+TPL {"id": "t1", "title": "Normalkraft waagrecht", "skill": "Normalkraft auf waagrechter Fläche", "difficulty": 1, "text": "Ein Körper mit ${m}\\,\\mathrm{ kg}$ ruht auf waagrechtem Boden. Wie gross ist die Normalkraft in N?", "params": [{"name": "m", "min": 1, "max": 50, "step": 1, "exclude": []}], "derived": [{"name": "FN", "expr": "m*9.81"}], "constraints": [], "answers": [{"label": "F_N", "kind": "number", "exprs": ["m*9.81"], "vars": [], "display": "{FN}\\,\\mathrm{ N}"}], "hint": "Auf waagrechtem Boden ist $F_N = F_G$.", "steps": ["$F_N = F_G = m \\cdot g$", "$F_N = {m} \\cdot 9.81 = {=round(FN, 2)}\\,\\mathrm{ N}$"]}
+TPL {"id": "t2", "title": "Reibung waagrecht", "skill": "Reibungskraft berechnen", "difficulty": 1, "text": "Eine Kiste mit ${m}\\,\\mathrm{ kg}$ wird über waagrechten Boden gezogen, Reibungszahl $\\mu = {mu}$. Berechne die Reibungskraft in N (auf 2 Dezimalen).", "params": [{"name": "m", "min": 2, "max": 40, "step": 1, "exclude": []}, {"name": "mu", "min": 0.1, "max": 0.9, "step": 0.1, "exclude": []}], "derived": [{"name": "FN", "expr": "m*9.81"}, {"name": "FR", "expr": "mu*m*9.81"}], "constraints": [], "answers": [{"label": "F_R", "kind": "number", "exprs": ["round(mu*m*9.81, 2)"], "vars": [], "display": "{=round(FR, 2)}\\,\\mathrm{ N}"}], "hint": "Zuerst die Normalkraft, dann $F_R = \\mu \\cdot F_N$.", "steps": ["$F_N = {m} \\cdot 9.81 = {=round(FN, 2)}\\,\\mathrm{ N}$", "$F_R = {mu} \\cdot {=round(FN, 2)} \\approx {=round(FR, 2)}\\,\\mathrm{ N}$"]}
+TPL 2:h3

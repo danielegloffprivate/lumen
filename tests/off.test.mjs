@@ -52,7 +52,7 @@ test('the plan works when a subject has lessons for some or none of its Lernziel
   assert.ok(plan.ready && plan.today.target > 0 && plan.today.target <= 300);
   const topics = await db.all('topics');
   assert.ok(topics.some((t) => t.found?.option === 'geographie'));
-  assert.ok(!topics.some((t) => t.found?.option === 'physik'));
+  assert.deepEqual(topics.filter((t) => t.found && !index.packs[t.found.option]?.[t.found.lz]), [], 'nothing that is off');
 });
 
 test('pages of a book can be added to a lesson from a free source, without touching it', () => {

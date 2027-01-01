@@ -1,0 +1,145 @@
+# Mechanische Arbeit | 🏋️
+SUM Die Arbeit einer Kraft längs eines Wegs berechnen, auch schräg, und Hub-, Beschleunigungs- und Reibungsarbeit bestimmen.
+SRC Grund-Wissen – Mechanische Arbeit | https://www.grund-wissen.de/physik/mechanik/arbeit-leistung-energie/arbeit.html
+LIC CC BY-NC-SA 3.0
+
+== Arbeit: Kraft mal Weg
+FROM 1
+HOOK Eine Stunde lang eine Kiste halten macht müde. Physikalisch hast du an ihr nichts gearbeitet.
+GOAL Du berechnest die Arbeit einer Kraft, auch wenn sie schräg zum Weg wirkt.
+T **Arbeit** wird verrichtet, wenn eine Kraft einen Körper entlang eines Wegs verschiebt. Zeigen Kraft und Weg in dieselbe Richtung, ist $W=F\cdot s$. Die Einheit ist das Joule: $1\ \mathrm{J}=1\ \mathrm{N\,m}$.
+T Wirkt die Kraft schräg unter dem Winkel $\alpha$ zum Weg, zählt nur ihr Teil **in Wegrichtung**: $W=F\cdot s\cdot\cos\alpha$. Steht die Kraft senkrecht zum Weg, ist die Arbeit null.
+T Zeigt die Kraft gegen den Weg, wie beim Bremsen, ist ihre Arbeit negativ: Sie nimmt dem Körper Energie weg. Im Diagramm $F$ gegen $s$ ist die Arbeit die **Fläche** unter der Linie. Das gilt auch, wenn sich die Kraft unterwegs ändert.
+K $W=F\cdot s\cdot\cos\alpha$, mit $\alpha$ zwischen Kraft und Weg.
+K Kein Weg oder rechter Winkel: keine Arbeit.
+E Koffer tragen :: Du trägst einen Koffer waagrecht durch die Halle. Deine Kraft zeigt nach oben, der Weg zur Seite: $W=0$.
+D Arbeit :: Kraft in Wegrichtung mal Weg, Einheit Joule
+D Joule :: Arbeit, wenn $1\ \mathrm{N}$ entlang von $1\ \mathrm{m}$ wirkt
+D Arbeitsdiagramm :: Diagramm mit $F$ gegen $s$; die Fläche unter der Linie ist die Arbeit
+M Arbeit in Wegrichtung :: W=F\cdot s :: Kraft und Weg zeigen in dieselbe Richtung.
+M Arbeit allgemein :: W=F\cdot s\cdot\cos\alpha :: $\alpha$ liegt zwischen Kraft und Weg.
+B Schlitten ziehen :: Du ziehst einen Schlitten $200\ \mathrm{m}$ weit mit $50\ \mathrm{N}$. Die Schnur bildet mit dem Boden $30°$. Wie gross ist die Arbeit? :: $\approx 8660\ \mathrm{J}=8{,}66\ \mathrm{kJ}$
+B> Kraft in Wegrichtung. :: 50\cdot\cos 30°\approx 43{,}3
+B> Mal den Weg. :: W\approx 43{,}3\cdot 200=8660
+S Kraft und Weg gleich gerichtet
+N Nicht jede Anstrengung ist Arbeit im Sinn der Physik. Hältst du eine Kiste nur fest, ist der **Weg null** und damit auch $W$.
+Q# Du schiebst einen Schrank mit $150\ \mathrm{N}$ um $4\ \mathrm{m}$. Wie gross ist die Arbeit in J? :: 600 ! $150\cdot 4=600$.
+P# Für $900\ \mathrm{J}$ hast du mit $60\ \mathrm{N}$ geschoben. Wie weit in m? :: 15 ! $s=\frac{W}{F}=\frac{900}{60}$.
+S Schräg und gegen den Weg
+N Kontrolle mit Grenzfällen: $\cos 0°=1$ gibt die volle Arbeit, $\cos 90°=0$ gibt **keine**, $\cos 180°=-1$ gibt negative Arbeit.
+Q# Ein Seil zieht mit $100\ \mathrm{N}$ unter $60°$ zum Weg. Der Weg ist $20\ \mathrm{m}$. Wie gross ist die Arbeit in J? :: 1000 ! $100\cdot 20\cdot 0{,}5=1000$.
+P Welche Arbeit verrichtet die Zentripetalkraft bei einer gleichförmigen Kreisbewegung?
++ keine
+- positive Arbeit
+- negative Arbeit
+! Sie steht immer senkrecht zum Weg.
+S Veränderliche Kraft
+N Steigt die Kraft gleichmässig von null bis $F$, ist die Fläche ein **Dreieck**: $W=\frac12 F\cdot s$.
+Q# Eine Kraft beträgt auf den ersten $3\ \mathrm{m}$ genau $20\ \mathrm{N}$, auf den nächsten $2\ \mathrm{m}$ genau $50\ \mathrm{N}$. Wie gross ist die ganze Arbeit in J? :: 20*3+50*2 ! Zwei Rechtecke: $60+100=160$.
+P# Eine Kraft wächst gleichmässig von $0$ auf $40\ \mathrm{N}$, während der Weg von $0$ auf $0{,}5\ \mathrm{m}$ geht. Wie gross ist die Arbeit in J? :: 10 ! Dreieck: $\frac12\cdot 0{,}5\cdot 40$.
+W Die Arbeit ist ein Skalar. :: Sie hat ein Vorzeichen, aber keine Richtung im Raum.
+W Halbe Kraft auf doppeltem Weg ergibt dieselbe Arbeit. :: $\frac F2\cdot 2s=F\cdot s$.
+F Wer eine Kiste eine Minute lang still hält, verrichtet an ihr Arbeit. :: Der Weg ist null.
+F Die Reibung verrichtet an einem rutschenden Körper positive Arbeit. :: Sie zeigt gegen den Weg, die Arbeit ist negativ.
+C Steht die Kraft senkrecht zum Weg, ist die Arbeit ___. :: null | 0 :: $\cos 90°$.
+Z Bei welchem Winkel zwischen Kraft und Weg ist die Arbeit am grössten?
++ $0°$
+- $45°$
+- $90°$
+! $\cos 0°=1$.
+X $F=80\ \mathrm{N}$, $s=50\ \mathrm{m}$, $\alpha=60°$. Wie gross ist $W$?
++ $2000\ \mathrm{J}$
+- $4000\ \mathrm{J}$
+- $3464\ \mathrm{J}$
+! $\cos 60°=0{,}5$.
+X Eine Bremskraft von $500\ \mathrm{N}$ wirkt auf $10\ \mathrm{m}$ gegen die Fahrt. Welche Arbeit verrichtet sie?
++ $-5000\ \mathrm{J}$
+- $+5000\ \mathrm{J}$
+- $0\ \mathrm{J}$
+! $\cos 180°=-1$.
+X Was entspricht $1\ \mathrm{J}$?
++ $1\ \frac{\mathrm{kg\,m^2}}{\mathrm{s^2}}$
+- $1\ \frac{\mathrm{kg\,m}}{\mathrm{s^2}}$
+- $1\ \frac{\mathrm{N}}{\mathrm{m}}$
+! Newton mal Meter.
+X Im $F$-$s$-Diagramm liegt ein Trapez mit $F$ von $10\ \mathrm{N}$ bis $30\ \mathrm{N}$ über $4\ \mathrm{m}$. Wie gross ist die Arbeit?
++ $80\ \mathrm{J}$
+- $120\ \mathrm{J}$
+- $40\ \mathrm{J}$
+! Mittlere Kraft $20\ \mathrm{N}$ mal $4\ \mathrm{m}$.
+FIG 1.0 0
+FIG 1.1 1
+TPL 1:t1 1:t2 1:h1 1:h3
+
+== Hub-, Beschleunigungs- und Reibungsarbeit
+FROM 1
+HOOK Treppe oder Rampe: Die Hubarbeit ist genau gleich gross.
+GOAL Du berechnest die Arbeit beim Heben, Beschleunigen und Reiben.
+T **Hubarbeit:** Hebst du einen Körper langsam um die Höhe $h$, brauchst du die Kraft $m\cdot g$. Also ist $W=m\cdot g\cdot h$. Nur die Höhe zählt, nicht der Weg, den du dabei nimmst.
+T **Beschleunigungsarbeit:** Die Kraft $F=m\cdot a$ wirkt längs der Strecke $s$. Aus $v^2=2\,a\,s$ folgt für den Start aus der Ruhe $W=m\cdot a\cdot s=\frac12 m v^2$. Die Arbeit hängt also nur von Masse und Endtempo ab.
+T **Reibungsarbeit:** Gegen die Gleitreibung brauchst du $W=F_R\cdot s=\mu\cdot F_N\cdot s$. Diese Arbeit erwärmt die Flächen. Hier zählt der ganze Weg: Ein Umweg kostet mehr.
+K Heben: $m g h$. Beschleunigen aus der Ruhe: $\frac12 m v^2$. Reiben: $\mu F_N s$.
+K Beim Heben zählt nur die Höhe, beim Reiben der ganze Weg.
+E Rucksack :: $12\ \mathrm{kg}$ um $5\ \mathrm{m}$ heben: $W=12\cdot 9{,}81\cdot 5\ \mathrm{J}=588{,}6\ \mathrm{J}$
+D Hubarbeit :: Arbeit, um einen Körper gegen die Gewichtskraft zu heben
+D Beschleunigungsarbeit :: Arbeit, um einen Körper schneller zu machen
+D Reibungsarbeit :: Arbeit gegen die Reibungskraft; sie wird zu Wärme
+M Hubarbeit :: W=m\cdot g\cdot h :: $h$ ist der Höhenunterschied.
+M Beschleunigungsarbeit :: W=m\cdot a\cdot s=\frac12\,m\,v^2 :: Start aus der Ruhe, Endtempo $v$.
+M Reibungsarbeit :: W=\mu\cdot F_N\cdot s :: $s$ ist der ganze Weg.
+B Schneller werden :: Ein Auto ($1000\ \mathrm{kg}$) beschleunigt von $10\ \mathrm{m/s}$ auf $20\ \mathrm{m/s}$. Welche Beschleunigungsarbeit braucht es? :: $150\,000\ \mathrm{J}=150\ \mathrm{kJ}$
+B> Arbeit bis zum Endtempo. :: \frac12\cdot 1000\cdot 20^2=200\,000
+B> Schon vorhanden beim Anfangstempo. :: \frac12\cdot 1000\cdot 10^2=50\,000
+B> Differenz bilden. :: W=200\,000-50\,000=150\,000
+S Heben
+N Auf der Rampe brauchst du ohne Reibung weniger Kraft, aber einen längeren Weg. Das Produkt ist **gleich gross** wie beim senkrechten Heben.
+Q# Du trägst eine $10\ \mathrm{kg}$ schwere Kiste $6\ \mathrm{m}$ höher. Wie gross ist die Hubarbeit in J? Nimm $g=9{,}81\ \mathrm{m/s^2}$. :: 10*9.81*6 ! $10\cdot 9{,}81\cdot 6=588{,}6$.
+P Zwei gleich schwere Personen gehen auf denselben Berg, eine steil, eine auf langen Kehren. Was gilt für die Hubarbeit?
++ gleich gross
+- auf dem langen Weg grösser
+- auf dem steilen Weg grösser
+! Der Höhenunterschied ist derselbe.
+S Beschleunigen
+N Doppeltes Endtempo braucht die **vierfache** Arbeit, denn $v$ steht im Quadrat.
+Q# Ein Wagen mit $4\ \mathrm{kg}$ wird aus der Ruhe auf $5\ \mathrm{m/s}$ gebracht. Wie gross ist die Beschleunigungsarbeit in J? :: 0.5*4*25 ! $\frac12\cdot 4\cdot 25=50$.
+P# Ein Körper ($2\ \mathrm{kg}$) wird von $3\ \mathrm{m/s}$ auf $5\ \mathrm{m/s}$ beschleunigt. Wie gross ist die Arbeit in J? :: 25-9 ! $\frac12\cdot 2\cdot(25-9)=16$.
+S Reiben
+N Willst du eine Kiste nur gleichförmig schieben, geht die ganze Arbeit in die Reibung. Wird sie auch noch schneller, kommt die Beschleunigungsarbeit **dazu**.
+Q# Eine Kiste mit $F_N=200\ \mathrm{N}$ wird $8\ \mathrm{m}$ weit geschoben, $\mu_G=0{,}25$. Wie gross ist die Reibungsarbeit in J? :: 0.25*200*8 ! $F_R=50\ \mathrm{N}$, mal $8\ \mathrm{m}$ gibt $400$.
+P Du schiebst eine Kiste auf einem doppelt so langen Umweg. Wie ändert sich die Reibungsarbeit?
++ Sie verdoppelt sich
+- Sie bleibt gleich
+- Sie vervierfacht sich
+! $W=F_R\cdot s$.
+W Auf einer reibungsfreien Rampe braucht es weniger Kraft, aber gleich viel Arbeit wie beim senkrechten Heben. :: Kleinere Kraft, längerer Weg.
+W Reibungsarbeit wird zu Wärme. :: Reibe die Hände, dann spürst du es.
+F Von $0$ auf $50\ \mathrm{km/h}$ braucht gleich viel Arbeit wie von $50$ auf $100\ \mathrm{km/h}$. :: Das zweite braucht dreimal so viel, weil $v^2$ zählt.
+F Die Hubarbeit hängt davon ab, wie lang der Weg nach oben ist. :: Nur der Höhenunterschied zählt.
+C Die Arbeit $W=m\cdot g\cdot h$ heisst ___. :: Hubarbeit :: Hier zählt nur der Höhenunterschied.
+Z Welche Arbeit hängt vom gewählten Weg ab?
++ die Reibungsarbeit
+- die Hubarbeit
+- keine von beiden
+! Jeder Meter Rutschen kostet.
+X Wie gross ist die Hubarbeit für $50\ \mathrm{kg}$ und $2\ \mathrm{m}$ ($g=9{,}81\ \mathrm{m/s^2}$)?
++ $981\ \mathrm{J}$
+- $100\ \mathrm{J}$
+- $490{,}5\ \mathrm{J}$
+! $50\cdot 9{,}81\cdot 2$.
+X Ein Velo samt Fahrerin ($80\ \mathrm{kg}$) fährt aus der Ruhe auf $10\ \mathrm{m/s}$. Wie gross ist die Beschleunigungsarbeit?
++ $4000\ \mathrm{J}$
+- $8000\ \mathrm{J}$
+- $400\ \mathrm{J}$
+! $\frac12\cdot 80\cdot 100$.
+X Eine Kiste wird mit $120\ \mathrm{N}$ über $5\ \mathrm{m}$ geschoben, die Reibung beträgt $80\ \mathrm{N}$. Wie viel wird zu Beschleunigungsarbeit?
++ $200\ \mathrm{J}$
+- $400\ \mathrm{J}$
+- $600\ \mathrm{J}$
+! $600\ \mathrm{J}$ hineingesteckt, $400\ \mathrm{J}$ an die Reibung.
+X Mit $W=1000\ \mathrm{J}$ hebst du einen Körper um $4\ \mathrm{m}$. Wie gross ist seine Gewichtskraft?
++ $250\ \mathrm{N}$
+- $4000\ \mathrm{N}$
+- $25\ \mathrm{N}$
+! $F_G=\frac{W}{h}$.
+FIG 1.2 0
+TPL 1:t3 1:t4 1:t5 1:t6 1:t7 1:h2 1:h4

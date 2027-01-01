@@ -1,0 +1,165 @@
+# Alle Kräfte am Körper einzeichnen | ✏️
+SUM Einen Körper freischneiden, alle Kräfte als Pfeile einzeichnen und benennen und die Gewichtskraft an der Rampe zerlegen.
+SRC Grund-Wissen – Mechanische Kräfte | https://www.grund-wissen.de/physik/mechanik/dynamik/mechanische-kraefte.html
+SRC Grund-Wissen – Arten mechanischer Kräfte | https://www.grund-wissen.de/physik/mechanik/dynamik/arten-mechanischer-kraefte.html
+SRC Grund-Wissen – Zusammenwirken mehrerer Kräfte | https://www.grund-wissen.de/physik/mechanik/dynamik/zusammenwirken-mehrerer-kraefte.html
+SRC Grund-Wissen – Schiefe Ebenen | https://www.grund-wissen.de/physik/mechanik/kraftwandler-und-getriebe/schiefe-ebene.html
+LIC CC BY-NC-SA 3.0
+
+== Den Körper freischneiden
+FROM 1 2 3
+HOOK Fast jede Mechanikaufgabe ist halb gelöst, wenn die Skizze stimmt.
+GOAL Du zeichnest alle Kräfte auf einen Körper ein und benennst sie.
+T **Freischneiden** heisst: Du denkst dir die ganze Umgebung weg und zeichnest nur den einen Körper. Alles, was ihn vorher berührt oder anzieht, ersetzt du durch einen Kraftpfeil **am Körper**.
+T Gehe der Reihe nach vor. Zuerst die Gewichtskraft $\vec F_G$, sie ist immer da. Dann jede Berührungsstelle: Eine Fläche gibt eine Normalkraft $\vec F_N$ und vielleicht eine Reibungskraft $\vec F_R$. Ein Seil zieht mit der Seilkraft $\vec F_S$ in Seilrichtung. Eine Feder zieht oder drückt. Luft und Wasser bremsen.
+T Kontrolliere am Schluss mit der Bewegung: Ruht der Körper oder fährt er gleichförmig geradeaus, müssen sich alle Pfeile aufheben. Wird er beschleunigt, bleibt eine Resultierende in Richtung von $\vec a$ übrig.
+K Nur Kräfte auf den Körper zeichnen, nicht Kräfte, die er selbst ausübt.
+K Zum Rechnen brauchst du: $F_G=m\cdot g$, Reibung $F_R=\mu\cdot F_N$, Federkraft $F=D\cdot s$ mit der Dehnung $s$ in Metern.
+K Zu jeder Kraft gehört ein anderer Körper, der sie ausübt. Findest du keinen, gibt es die Kraft nicht.
+E Lampe am Kabel :: $\vec F_G$ nach unten (Erde), $\vec F_S$ nach oben (Kabel), beide gleich lang
+D freischneiden :: einen Körper allein zeichnen und die Umgebung durch Kräfte ersetzen
+D Seilkraft :: Zugkraft eines Seils auf den Körper, immer in Seilrichtung
+D Berührungskraft :: Kraft, die nur bei Kontakt wirkt, zum Beispiel Normalkraft oder Reibung
+M Gleichgewicht :: \vec F_1+\vec F_2+\ldots=\vec 0 :: Gilt bei Ruhe und bei gleichförmiger Bewegung geradeaus.
+B Kiste am Seil :: Eine Kiste wird mit konstantem Tempo an einem waagrechten Seil über den Boden gezogen. Welche Kräfte wirken auf sie, und wie lang sind die Pfeile? :: $F_N=F_G$ und $F_S=F_R$
+B> Erde: nach unten. :: \vec F_G
+B> Boden: senkrecht nach oben und gegen die Bewegung. :: \vec F_N,\ \vec F_R
+B> Seil: nach vorn. :: \vec F_S
+B> Konstantes Tempo: Die Pfeile heben sich paarweise auf. :: F_N=F_G,\quad F_S=F_R
+S Der Reihe nach suchen
+N Frage dich bei jedem Pfeil: **Wer übt diese Kraft aus?** Bei $\vec F_G$ ist es die Erde, bei $\vec F_N$ die Unterlage, bei $\vec F_S$ das Seil.
+N Ein geworfener Ball in der Luft berührt nur noch die Luft. Ohne Luftwiderstand wirkt nur $\vec F_G$. Eine «Wurfkraft» gibt es nach dem Loslassen nicht mehr.
+Q Welche Kräfte wirken auf ein Buch, das ruhig auf dem Tisch liegt?
++ Gewichtskraft und Normalkraft
+- nur die Gewichtskraft
+- Gewichtskraft, Normalkraft und Reibung
+! Eine Reibung gibt es nicht, weil nichts das Buch zur Seite zieht.
+P Ein Ball fliegt nach dem Wurf schräg nach oben (ohne Luftwiderstand). Welche Kräfte wirken?
++ nur die Gewichtskraft
+- Gewichtskraft und Wurfkraft
+- nur die Wurfkraft
+! Er fliegt wegen seiner Trägheit weiter, nicht wegen einer Kraft.
+S Die Längen festlegen
+N Die Pfeile sollen im **richtigen Verhältnis** stehen. Wähle einen Massstab, zum Beispiel $1\ \mathrm{cm}$ für $10\ \mathrm{N}$.
+N Zieht ein senkrechtes Seil mit $30\ \mathrm{N}$ an einem Klotz mit $F_G=50\ \mathrm{N}$, der am Boden bleibt, dann trägt der Boden den Rest: $F_N=20\ \mathrm{N}$.
+Q# Ein Klotz mit $F_G=80\ \mathrm{N}$ steht am Boden. Eine senkrechte Feder zieht ihn mit $25\ \mathrm{N}$ nach oben. Wie gross ist $F_N$ in N? :: 55 ! $F_N=80-25=55$.
+P Eine Kiste wird nach rechts immer schneller gezogen. Wie sind die waagrechten Pfeile?
++ Seilkraft länger als Reibung
+- Seilkraft gleich lang wie Reibung
+- Reibung länger als Seilkraft
+! Es bleibt eine Resultierende nach rechts.
+P# Eine Lampe mit $2\ \mathrm{kg}$ hängt ruhig an einem Kabel. Wie gross ist die Seilkraft in N? Nimm $g=9{,}81\ \mathrm{N/kg}$. :: 2*9.81 ! Gleich gross wie die Gewichtskraft: $19{,}62$.
+W Die Gewichtskraft wirkt auf jeden Körper in Erdnähe, auch in der Luft. :: Die Erde zieht ohne Berührung.
+W Ein Seil kann nur ziehen, nicht schieben. :: Darum zeigt die Seilkraft immer vom Körper weg.
+F Auf ein Auto mit konstantem Tempo wirkt eine Resultierende nach vorn. :: Antrieb und Widerstand heben sich auf.
+F Schneidest du eine Kiste frei, gehört in ihre Skizze auch der Druck der Kiste auf den Boden. :: Diese Kraft wirkt auf den Boden, nicht auf die Kiste.
+C Einen Körper allein mit allen Kräften zeichnen heisst ___. :: freischneiden | Freischneiden :: Du denkst dir die Umgebung weg und ersetzt sie durch Pfeile.
+O Ordne das Vorgehen beim Freischneiden :: nur den Körper zeichnen :: Gewichtskraft einzeichnen :: an jeder Berührungsstelle die Kräfte ergänzen :: Pfeillängen mit der Bewegung kontrollieren
+Z Welche Kraft fehlt? Ein Schlitten wird auf Schnee mit konstantem Tempo gezogen. Eingezeichnet sind $\vec F_G$, $\vec F_N$ und $\vec F_S$ nach vorn.
++ die Reibungskraft nach hinten
+- eine Trägheitskraft nach vorn
+- eine Bewegungskraft nach vorn
+! Ohne sie gäbe es kein Gleichgewicht.
+X Ein Auto bremst auf ebener Strasse. Welche waagrechte Kraft ist am grössten?
++ die Bremskraft der Strasse nach hinten
+- die Kraft der Bewegung nach vorn
+- beide waagrechten Kräfte sind gleich gross
+! Eine «Kraft der Bewegung» gibt es nicht.
+X Ein Bild hängt an einem einzigen senkrechten Faden. Wie sind die Pfeile?
++ gleich lang, entgegengesetzt
+- Seilkraft länger als Gewichtskraft
+- Gewichtskraft länger als Seilkraft
+! Es hängt ruhig.
+X Ein Fallschirmspringer sinkt mit konstantem Tempo. Was gilt?
++ Luftwiderstand gleich Gewichtskraft
+- Luftwiderstand kleiner als Gewichtskraft
+- Luftwiderstand gleich null
+! Konstantes Tempo heisst Gleichgewicht.
+X Welche Kraft gehört nicht in die Skizze einer Kiste auf dem Boden?
++ Kraft der Kiste auf den Boden
+- Kraft des Bodens auf die Kiste
+- Kraft der Erde auf die Kiste
+! Sie wirkt auf den Boden.
+FIG 1.0 intro
+FIG 1.1 0
+TPL 1:t1
+TPL {"id": "t2", "title": "Federkraft", "skill": "Federkraft berechnen", "difficulty": 1, "text": "Eine Feder mit $D = {D}\\ \\text{N/m}$ wird um ${c}$ cm gedehnt. Wie gross ist die Federkraft in N?", "params": [{"name": "D", "min": 50, "max": 500, "step": 50, "exclude": []}, {"name": "c", "min": 1, "max": 10, "step": 1, "exclude": []}], "derived": [{"name": "s", "expr": "c/100"}, {"name": "F", "expr": "D*c/100"}], "constraints": [], "answers": [{"label": "F", "kind": "number", "exprs": ["F"], "vars": [], "display": "{F}"}], "hint": "Rechne zuerst die Dehnung in Meter um.", "steps": ["$s = {c}\\ \\text{cm} = {s}\\ \\text{m}$.", "$F = D \\cdot s = {D} \\cdot {s} = {F}\\ \\text{N}$."]}
+TPL 1:t3
+TPL {"id": "h1", "title": "Kiste an der senkrechten Feder", "skill": "Normalkraft bei zusätzlicher Kraft nach oben", "difficulty": 3, "text": "Eine Kiste (${mk}\\,\\mathrm{kg}$) steht auf waagrechtem Boden. An ihr zieht eine senkrechte Feder ($D = {dd}\\,\\mathrm{N/m}$) nach oben. Die Feder ist um ${se}\\,\\mathrm{cm}$ gedehnt, die Kiste bleibt am Boden ($g = 9{,}81\\,\\mathrm{m/s^2}$). a) Wie gross ist die Normalkraft auf die Kiste? b) Jemand zieht die Kiste zusätzlich waagrecht mit konstantem Tempo. Die Feder bleibt dabei senkrecht und gleich gedehnt, die Reibungszahl ist $\\mu = {mu}$. Wie gross ist diese waagrechte Kraft? c) Um wie viele cm müsste die Feder gedehnt sein, damit die Kiste gerade vom Boden abhebt? Rechne mit ungerundeten Zwischenwerten und gib die Ergebnisse auf 2 Dezimalen an.", "params": [{"name": "mk", "min": 2, "max": 9, "step": 0.5}, {"name": "dd", "min": 200, "max": 800, "step": 50}, {"name": "se", "min": 2, "max": 8, "step": 0.5}, {"name": "mu", "min": 0.2, "max": 0.6, "step": 0.05}], "derived": [{"name": "gg", "expr": "mk*9.81"}, {"name": "ff", "expr": "dd*se/100"}, {"name": "nn", "expr": "gg-ff"}], "constraints": ["ff < 0.8*gg", "ff > 0.2*gg"], "answers": [{"label": "a) Normalkraft in N", "kind": "number", "exprs": ["nn"], "vars": [], "display": ""}, {"label": "b) waagrechte Kraft in N", "kind": "number", "exprs": ["mu*nn"], "vars": [], "display": ""}, {"label": "c) Dehnung in cm", "kind": "number", "exprs": ["100*gg/dd"], "vars": [], "display": ""}], "hint": "Senkrecht wirken drei Kräfte auf die Kiste: Gewicht, Federkraft und Normalkraft. Ihre Summe ist null.", "steps": ["Gewichtskraft: $F_G = {mk} \\cdot 9{,}81 \\approx {=round(gg,2)}\\,\\mathrm{N}$ nach unten.", "Federkraft: $F_D = D \\cdot s = {dd} \\cdot {=se/100} = {=round(ff,2)}\\,\\mathrm{N}$ nach oben.", "a) Gleichgewicht: $F_N + F_D = F_G$, also $F_N \\approx {=round(gg,2)} - {=round(ff,2)} \\approx {=round(nn,2)}\\,\\mathrm{N}$.", "b) Konstantes Tempo: Die Zugkraft ist so gross wie die Reibung. $F = \\mu F_N = {mu} \\cdot {=round(nn,2)} \\approx {=round(mu*nn,2)}\\,\\mathrm{N}$. Hier zählt die Normalkraft, nicht das Gewicht.", "c) Beim Abheben gibt es keinen Kontakt mehr: $F_N = 0$. Die Feder trägt das ganze Gewicht, $D \\cdot s = F_G$.", "$s = \\frac{{=round(gg,2)}}{ {dd}} \\approx {=round(gg/dd,4)}\\,\\mathrm{m} \\approx {=round(100*gg/dd,2)}\\,\\mathrm{cm}$."]}
+
+== Kräfte an der schiefen Ebene
+FROM 3 4
+HOOK Auf der Rampe zieht dieselbe Last plötzlich in zwei Richtungen gleichzeitig.
+GOAL Du zerlegst die Gewichtskraft an einer Rampe und entscheidest, ob ein Körper rutscht.
+T Auf einer schiefen Ebene mit Neigungswinkel $\alpha$ zeigt die Gewichtskraft weiter senkrecht nach unten. Du zerlegst sie in einen Teil **parallel** zur Rampe und einen Teil **senkrecht** zur Rampe.
+T Der parallele Teil heisst **Hangabtriebskraft**: $F_H=F_G\cdot\sin\alpha$. Er zieht den Körper die Rampe hinunter. Der senkrechte Teil ist $F_G\cdot\cos\alpha$. Genau so stark drückt die Rampe zurück, also ist $F_N=F_G\cdot\cos\alpha$.
+T Die Reibung zeigt gegen das Rutschen, beim ruhenden Körper also die Rampe hinauf. Er bleibt liegen, wenn $F_H$ nicht grösser ist als die grösste Haftreibung $\mu\cdot F_N$.
+K Parallel: Sinus. Senkrecht: Kosinus.
+K Steilere Rampe: $F_H$ wächst, $F_N$ schrumpft.
+E $30°$ und $F_G=100\ \mathrm{N}$ :: $F_H=100\cdot 0{,}5=50\ \mathrm{N}$, $F_N=100\cdot 0{,}866\approx 86{,}6\ \mathrm{N}$
+D schiefe Ebene :: gerade Fläche, die um einen Winkel $\alpha$ gegen die Waagrechte geneigt ist
+D Hangabtriebskraft :: Teil der Gewichtskraft parallel zur schiefen Ebene
+D Neigungswinkel :: Winkel zwischen schiefer Ebene und Waagrechter
+M Hangabtriebskraft :: F_H=m\cdot g\cdot\sin\alpha :: Zieht die Ebene hinunter.
+M Normalkraft :: F_N=m\cdot g\cdot\cos\alpha :: Senkrecht zur Ebene, ohne weitere Kräfte.
+B Bleibt die Kiste liegen? :: Eine Kiste mit $20\ \mathrm{kg}$ liegt auf einer Rampe mit $\alpha=25°$, $\mu_H=0{,}5$ ($g=9{,}81\ \mathrm{m/s^2}$). Rutscht sie? :: Nein, $F_H\approx 82{,}9\ \mathrm{N}$ ist kleiner als $88{,}9\ \mathrm{N}$.
+B> Gewichtskraft. :: F_G=20\cdot 9{,}81=196{,}2
+B> Parallel zur Rampe. :: F_H=196{,}2\cdot\sin 25°\approx 82{,}9
+B> Senkrecht zur Rampe. :: F_N=196{,}2\cdot\cos 25°\approx 177{,}8
+B> Grösste Haftreibung vergleichen. :: 0{,}5\cdot 177{,}8=88{,}9>82{,}9
+S Zerlegen
+N Der Winkel $\alpha$ der Rampe kommt zwischen $\vec F_G$ und dem **senkrechten Teil** wieder vor. Kontrolle: Bei $\alpha=0°$ ist $F_H=0$ und $F_N=F_G$, bei $\alpha=90°$ ist es umgekehrt.
+Q# Ein Klotz mit $F_G=60\ \mathrm{N}$ liegt auf einer Rampe mit $\alpha=30°$. Wie gross ist $F_H$ in N? :: 30 ! $60\cdot\sin 30°=60\cdot 0{,}5$.
+P# Auf einer Rampe mit $\alpha=60°$ liegt ein Körper mit $F_G=200\ \mathrm{N}$. Wie gross ist $F_N$ in N? :: 100 ! $200\cdot\cos 60°=200\cdot 0{,}5$.
+P Was passiert mit $F_N$, wenn du die Rampe steiler stellst?
++ $F_N$ wird kleiner
+- $F_N$ wird grösser
+- $F_N$ bleibt gleich
+! $\cos\alpha$ nimmt ab.
+S Rutscht er oder nicht?
+N Gerade beim Rutschbeginn ist $F_G\sin\alpha=\mu_H F_G\cos\alpha$. Die Gewichtskraft kürzt sich: **Ob etwas rutscht, hängt nicht von der Masse ab**, nur von $\mu_H$ und $\alpha$.
+Q Ein Klotz hat $F_H=40\ \mathrm{N}$ und $F_N=70\ \mathrm{N}$, $\mu_H=0{,}5$. Was passiert?
++ Er rutscht, denn $40>35$
+- Er bleibt liegen, denn $40<70$
+- Er bleibt liegen, denn $35<40$
+! Die grösste Haftreibung ist $0{,}5\cdot 70=35\ \mathrm{N}$.
+P# Ein Klotz ruht auf einer Rampe. Seine Hangabtriebskraft ist $12\ \mathrm{N}$, $\mu_H\cdot F_N=20\ \mathrm{N}$. Wie gross ist die Haftreibung in N? :: 12 ! Sie hält genau das Gleichgewicht, $20\ \mathrm{N}$ ist nur der Höchstwert.
+P Wohin zeigt die Reibung auf einen Klotz, der die Rampe hinaufgestossen wurde und noch hinaufgleitet?
++ die Rampe hinunter
+- die Rampe hinauf
+- senkrecht zur Rampe
+! Gleitreibung zeigt gegen die Bewegung.
+W Auf einer Rampe ist die Normalkraft kleiner als die Gewichtskraft. :: $\cos\alpha<1$ für $\alpha>0°$.
+W Ohne Reibung ist die Beschleunigung auf der Rampe $g\cdot\sin\alpha$. :: $a=\frac{F_H}{m}$.
+F Ein schwererer Klotz aus demselben Material beginnt schon bei kleinerem Winkel zu rutschen. :: Die Masse kürzt sich weg.
+F Die Gewichtskraft zeigt auf der Rampe senkrecht zur Rampe. :: Sie zeigt zur Erde, nur ein Teil zeigt senkrecht zur Rampe.
+C Der Teil der Gewichtskraft parallel zur Rampe heisst ___. :: Hangabtriebskraft | Hangabtrieb :: Das Zeichen ist $F_H$.
+Z Welche Kräfte wirken auf eine ruhende Kiste auf der Rampe?
++ $F_G$, $F_N$ und Haftreibung
+- $F_G$, $F_H$, $F_N$ und Haftreibung
+- $F_H$ und Gleitreibung
+! $F_H$ ist kein zusätzlicher Pfeil, sondern ein Teil von $F_G$.
+X $m=10\ \mathrm{kg}$, $\alpha=30°$, $g=9{,}81\ \mathrm{m/s^2}$: Wie gross ist $F_H$?
++ $49{,}05\ \mathrm{N}$
+- $84{,}96\ \mathrm{N}$
+- $98{,}1\ \mathrm{N}$
+! $98{,}1\cdot\sin 30°$. $84{,}96\ \mathrm{N}$ ist die Normalkraft.
+X Wie gross ist die Beschleunigung auf einer reibungsfreien Rampe mit $30°$?
++ etwa $4{,}9\ \mathrm{m/s^2}$
+- etwa $8{,}5\ \mathrm{m/s^2}$
+- etwa $9{,}8\ \mathrm{m/s^2}$
+! $9{,}81\cdot\sin 30°$.
+X Mit welcher Kraft parallel zur reibungsfreien Rampe hältst du einen Wagen mit $F_G=500\ \mathrm{N}$ und $\sin\alpha=0{,}2$ fest?
++ $100\ \mathrm{N}$
+- $500\ \mathrm{N}$
+- $490\ \mathrm{N}$
+! Genau so gross wie $F_H$.
+X Warum rutscht ein Körper auf einer steileren Rampe eher?
++ $F_H$ wächst und die grösste Haftreibung sinkt
+- Die Gewichtskraft des Körpers nimmt zu
+- Die Reibungszahl wird mit dem Winkel kleiner
+! $\sin\alpha$ wächst, $\cos\alpha$ sinkt.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.2 1
+TPL 2:t4 2:t5 2:t6 2:h2 2:h3

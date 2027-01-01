@@ -80,7 +80,7 @@ X Welchen Radius hat $x^2+y^2-4y=0$?
 - $0$
 ! $x^2+(y-2)^2=4$.
 FIG 1.1 0
-TPL 1:t1 1:t2 1:t3 1:h1
+TPL 1:t1 ~1:t2 1:t3 ~1:h1
 
 == Tangente in einem Kreispunkt
 FROM 1

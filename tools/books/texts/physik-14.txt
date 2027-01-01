@@ -1,0 +1,149 @@
+# Impuls und Impulserhaltung | 🎱
+SUM Den Impuls als Vektor berechnen, mit dem Kraftstoss verbinden und Stösse auf einer Geraden mit dem Erhaltungssatz lösen.
+SRC Grund-Wissen – Impuls und Drehimpuls | https://www.grund-wissen.de/physik/mechanik/impuls-und-drehimpuls.html
+LIC CC BY-NC-SA 3.0
+
+== Impuls und Kraftstoss
+FROM 1
+HOOK Ein Velo mit $30\ \mathrm{km/h}$ hältst du vielleicht auf. Einen Lastwagen mit $30\ \mathrm{km/h}$ nicht.
+GOAL Du berechnest den Impuls mit Vorzeichen und die Kraft, die ihn ändert.
+T Der **Impuls** ist Masse mal Geschwindigkeit: $\vec p=m\cdot\vec v$. Er ist ein Vektor und zeigt in dieselbe Richtung wie $\vec v$. Die Einheit ist $\frac{\mathrm{kg\,m}}{\mathrm{s}}$, das ist dasselbe wie $\mathrm{N\,s}$.
+T Auf einer Geraden genügt ein **Vorzeichen**: Du wählst eine positive Richtung, zum Beispiel nach rechts. Wer nach links fährt, hat einen negativen Impuls.
+T Nur eine Kraft ändert den Impuls. Wirkt $F$ während der Zeit $\Delta t$, gilt $F\cdot\Delta t=\Delta p$. Dieses Produkt heisst **Kraftstoss**. Dauert das Abbremsen länger, ist die Kraft kleiner. So schützen Airbag, Helm und Knautschzone.
+K $p=m\cdot v$, mit Vorzeichen.
+K $F\cdot\Delta t=\Delta p$: lange Zeit, kleine Kraft.
+E Umkehren :: Ein Ball ($0{,}2\ \mathrm{kg}$) kommt mit $+10\ \mathrm{m/s}$ und prallt mit $-10\ \mathrm{m/s}$ zurück: $\Delta p=-2-2=-4\ \mathrm{N\,s}$
+D Impuls :: Masse mal Geschwindigkeit, ein Vektor
+D Kraftstoss :: Kraft mal Zeit, gleich der Impulsänderung
+D Impulsänderung :: Impuls nachher minus Impuls vorher
+M Impuls :: \vec p=m\cdot\vec v :: Gleiche Richtung wie die Geschwindigkeit.
+M Kraftstoss :: F\cdot\Delta t=\Delta p=m\cdot\Delta v :: Folgt aus $F=m\cdot a$ und $a=\frac{\Delta v}{\Delta t}$.
+B Mit und ohne Airbag :: Ein Kopf ($5\ \mathrm{kg}$) wird von $15\ \mathrm{m/s}$ auf null abgebremst, ohne Airbag in $0{,}005\ \mathrm{s}$, mit Airbag in $0{,}1\ \mathrm{s}$. Wie gross ist die mittlere Kraft? :: $15\,000\ \mathrm{N}$ gegen $750\ \mathrm{N}$
+B> Impulsänderung (Betrag). :: \Delta p=5\cdot 15=75
+B> Ohne Airbag. :: F=\frac{75}{0{,}005}=15\,000
+B> Mit Airbag. :: F=\frac{75}{0{,}1}=750
+S Impuls mit Richtung
+N Ein schwerer, langsamer Körper kann denselben Impuls haben wie ein leichter, schneller: $1000\ \mathrm{kg}$ mit $1\ \mathrm{m/s}$ oder $50\ \mathrm{kg}$ mit $20\ \mathrm{m/s}$. **Halte das Vorzeichen** von $v$ fest, bevor du rechnest.
+Q# Rechts ist positiv. Ein Wagen mit $4\ \mathrm{kg}$ fährt mit $3\ \mathrm{m/s}$ nach links. Wie gross ist sein Impuls in $\mathrm{kg\,m/s}$? :: -12 ! $4\cdot(-3)=-12$.
+P Zwei gleich schwere Wagen fahren gleich schnell aufeinander zu. Wie gross ist der gesamte Impuls?
++ null
+- doppelt so gross wie der eines Wagens
+- so gross wie der eines Wagens
+! Die Impulse haben entgegengesetzte Vorzeichen.
+S Impuls ändern
+N Springst du von einer Mauer, gehst du in die **Knie**. Die Impulsänderung bleibt gleich, aber sie dauert länger, also ist die Kraft kleiner.
+Q# Eine Kraft von $40\ \mathrm{N}$ wirkt $3\ \mathrm{s}$ lang auf einen Wagen. Um wie viele $\mathrm{N\,s}$ ändert sich sein Impuls? :: 120 ! $40\cdot 3=120$.
+P# Ein Ball mit $0{,}4\ \mathrm{kg}$ wird aus der Ruhe auf $25\ \mathrm{m/s}$ geschossen. Der Kontakt dauert $0{,}02\ \mathrm{s}$. Wie gross ist die mittlere Kraft in N? :: 0.4*25/0.02 ! $\Delta p=10\ \mathrm{N\,s}$, geteilt durch $0{,}02$ gibt $500$.
+P Warum nützt eine Knautschzone?
++ Sie verlängert die Bremszeit
+- Sie verkleinert die Impulsänderung
+- Sie vergrössert die Masse
+! Die Impulsänderung ist durch Masse und Tempo gegeben.
+W Ein ruhender Körper hat den Impuls null. :: $v=0$.
+W $1\ \mathrm{N\,s}=1\ \frac{\mathrm{kg\,m}}{\mathrm{s}}$ :: $\mathrm{N}=\frac{\mathrm{kg\,m}}{\mathrm{s^2}}$, mal Sekunde.
+F Der Impuls ist ein Skalar. :: Er hat eine Richtung, die von $\vec v$.
+F Prallt ein Ball gleich schnell zurück, hat sich sein Impuls nicht geändert. :: Das Vorzeichen dreht, die Änderung ist $2mv$.
+C Kraft mal Zeit heisst ___. :: Kraftstoss :: Er ist gleich der Impulsänderung.
+Z Wer hat den grössten Impuls?
++ Auto: $1000\ \mathrm{kg}$ mit $5\ \mathrm{m/s}$
+- Läufer: $80\ \mathrm{kg}$ mit $8\ \mathrm{m/s}$
+- Geschoss: $0{,}01\ \mathrm{kg}$ mit $800\ \mathrm{m/s}$
+! $5000$, $640$ und $8\ \mathrm{kg\,m/s}$.
+X Ein Zug ($300\,000\ \mathrm{kg}$) mit $2\ \mathrm{m/s}$ wird in $60\ \mathrm{s}$ gestoppt. Wie gross ist die Bremskraft?
++ $10\,000\ \mathrm{N}$
+- $600\,000\ \mathrm{N}$
+- $2\,500\ \mathrm{N}$
+! $\frac{600\,000}{60}$.
+X Ein Ball ($0{,}5\ \mathrm{kg}$) trifft mit $6\ \mathrm{m/s}$ auf die Wand und kommt mit $4\ \mathrm{m/s}$ zurück. Wie gross ist der Betrag von $\Delta p$?
++ $5\ \mathrm{N\,s}$
+- $1\ \mathrm{N\,s}$
+- $3\ \mathrm{N\,s}$
+! $0{,}5\cdot(-4-6)=-5$.
+X In welche Richtung zeigt der Impuls?
++ in Richtung der Geschwindigkeit
+- in Richtung der Gewichtskraft
+- immer in Richtung der Resultierenden
+! Die Resultierende gibt nur die Richtung der Änderung an.
+X Bei gleicher Impulsänderung dauert ein Stoss zehnmal so lang. Wie ändert sich die mittlere Kraft?
++ auf einen Zehntel
+- auf das Zehnfache
+- gar nicht
+! $F=\frac{\Delta p}{\Delta t}$.
+FIG 1.3 0
+FIG 1.4 1
+TPL 1:t1 1:t2 1:t3
+
+== Stösse und Rückstoss berechnen
+FROM 1
+HOOK Impuls geht beim Zusammenstoss nicht verloren. Er wechselt nur den Besitzer.
+GOAL Du berechnest mit dem Impulserhaltungssatz Geschwindigkeiten nach Stoss oder Abstossen.
+T Stossen zwei Körper zusammen, üben sie nach dem 3. Newton-Axiom gleich grosse, entgegengesetzte Kräfte gleich lang aufeinander aus. Was der eine an Impuls gewinnt, verliert der andere. Der gesamte Impuls bleibt gleich: der **Impulserhaltungssatz**.
+T Auf einer Geraden heisst das $m_1v_1+m_2v_2=m_1u_1+m_2u_2$. Dabei sind $v$ die Geschwindigkeiten vorher und $u$ nachher, alle mit Vorzeichen. Der Satz gilt, wenn keine äussere resultierende Kraft wirkt, also zum Beispiel ohne Reibung.
+T Drei Fälle: Beim **elastischen Stoss** federn die Körper zurück, und die Bewegungsenergie bleibt erhalten. Beim **vollständig unelastischen Stoss** bleiben sie zusammen und haben danach dieselbe Geschwindigkeit $u$. Beim **Rückstoss** ruhen beide zuerst und stossen sich ab: Die Impulse nachher heben sich auf.
+K Impulssumme vorher = Impulssumme nachher.
+K Zusammenbleiben: $u=\frac{m_1v_1+m_2v_2}{m_1+m_2}$
+K Der Impuls bleibt bei jedem Stoss erhalten, die Bewegungsenergie nur beim elastischen.
+E Zusammenkoppeln :: $1\ \mathrm{kg}$ mit $6\ \mathrm{m/s}$ trifft ruhende $2\ \mathrm{kg}$: $u=\frac{6}{3}\ \mathrm{m/s}=2\ \mathrm{m/s}$
+D Impulserhaltungssatz :: ohne äussere Kraft bleibt der gesamte Impuls gleich
+D elastischer Stoss :: Stoss, bei dem die Bewegungsenergie erhalten bleibt
+D unelastischer Stoss :: Stoss, bei dem ein Teil der Bewegungsenergie in Verformung und Wärme übergeht
+D Rückstoss :: Bewegung eines Körpers in die Gegenrichtung, wenn er etwas wegstösst
+M Impulserhaltung :: m_1v_1+m_2v_2=m_1u_1+m_2u_2 :: Links vorher, rechts nachher.
+M Vollständig unelastisch :: u=\frac{m_1v_1+m_2v_2}{m_1+m_2} :: Beide Körper bleiben zusammen.
+M Rückstoss aus der Ruhe :: m_1u_1=-m_2u_2 :: Gleich grosse, entgegengesetzte Impulse.
+B Frontal zusammen :: Wagen 1 ($2\ \mathrm{kg}$) fährt mit $5\ \mathrm{m/s}$ nach rechts, Wagen 2 ($3\ \mathrm{kg}$) mit $4\ \mathrm{m/s}$ nach links. Sie bleiben aneinander hängen. Wie bewegen sie sich? :: $0{,}4\ \mathrm{m/s}$ nach links
+B> Rechts positiv wählen. :: v_1=+5,\quad v_2=-4
+B> Impuls vorher. :: 2\cdot 5+3\cdot(-4)=10-12=-2
+B> Durch die ganze Masse teilen. :: u=\frac{-2}{5}=-0{,}4
+S Sie bleiben zusammen
+N Zwei Eisenbahnwagen koppeln zusammen. Nachher bewegt sich **mehr Masse**, also wird es langsamer. Der Impuls bleibt gleich.
+Q# Ein Wagen mit $3\ \mathrm{kg}$ und $4\ \mathrm{m/s}$ trifft einen ruhenden mit $1\ \mathrm{kg}$. Sie bleiben zusammen. Wie gross ist $u$ in m/s? :: 12/4 ! $\frac{3\cdot 4+0}{3+1}=3$.
+P# Wagen 1 ($4\ \mathrm{kg}$) fährt mit $3\ \mathrm{m/s}$ nach rechts (positiv), Wagen 2 ($2\ \mathrm{kg}$) mit $9\ \mathrm{m/s}$ nach links. Sie bleiben zusammen. Wie gross ist $u$ in m/s (mit Vorzeichen)? :: (12-18)/6 ! $\frac{12-18}{6}=-1$.
+S Abstossen und zurückprallen
+N Ein Boot fährt rückwärts, wenn du nach vorn ans Ufer springst. Vorher war der Impuls null, nachher auch: **deiner und der des Boots heben sich auf**.
+Q# Eine Person ($60\ \mathrm{kg}$) springt mit $2\ \mathrm{m/s}$ von einem ruhenden Boot ($120\ \mathrm{kg}$). Wie schnell (Betrag, in m/s) bewegt sich das Boot? :: 60*2/120 ! $120\cdot u=60\cdot 2$, also $u=1$.
+P# Kugel A ($2\ \mathrm{kg}$, $6\ \mathrm{m/s}$) trifft die ruhende Kugel B ($4\ \mathrm{kg}$). Danach hat A $-2\ \mathrm{m/s}$. Wie gross ist $u_B$ in m/s? :: (12+4)/4 ! $12=2\cdot(-2)+4u_B$, also $u_B=\frac{16}{4}=4$.
+P Was bleibt bei jedem Stoss ohne äussere Kraft erhalten?
++ der gesamte Impuls
+- die gesamte Bewegungsenergie
+- der Impuls jedes Körpers
+! Bei unelastischen Stössen geht Bewegungsenergie in Wärme und Verformung über.
+W Zwei Körper können mit Impuls aufeinander zufahren und nach dem Stoss beide stillstehen. :: Wenn ihre Impulse gleich gross und entgegengesetzt waren.
+W Eine Rakete wird durch den Rückstoss ihres Gases angetrieben. :: Gas nach hinten, Rakete nach vorn.
+F Bleiben zwei Körper nach dem Stoss zusammen, geht Impuls verloren. :: Verloren geht nur Bewegungsenergie.
+F Beim Abstossen aus der Ruhe sind beide Körper danach gleich schnell. :: Gleich gross sind die Impulse. Der leichtere ist schneller.
+C Stossen zwei Körper und bleiben aneinander haften, heisst der Stoss vollständig ___. :: unelastisch | inelastisch :: Ein Teil der Bewegungsenergie geht dabei in Wärme und Verformung über.
+O Ordne das Vorgehen :: positive Richtung wählen :: Impulse vorher mit Vorzeichen addieren :: gleich dem Impuls nachher setzen :: nach der gesuchten Geschwindigkeit auflösen
+Z Zwei gleiche Wagen, einer ruht, der andere kommt mit $v$. Sie koppeln zusammen. Wie schnell sind sie?
++ $\frac{v}{2}$
+- $v$
+- $2v$
+! $mv=2m\cdot u$.
+X $m_1=5\ \mathrm{kg}$, $v_1=2\ \mathrm{m/s}$, $m_2=5\ \mathrm{kg}$, $v_2=-2\ \mathrm{m/s}$, vollständig unelastisch. Wie gross ist $u$?
++ $0\ \mathrm{m/s}$
+- $2\ \mathrm{m/s}$
+- $4\ \mathrm{m/s}$
+! Die Impulssumme ist null.
+X Ein Gewehr ($4\ \mathrm{kg}$) schiesst eine Kugel ($0{,}01\ \mathrm{kg}$) mit $800\ \mathrm{m/s}$ ab. Wie schnell ist der Rückstoss?
++ $2\ \mathrm{m/s}$
+- $0{,}5\ \mathrm{m/s}$
+- $200\ \mathrm{m/s}$
+! $\frac{0{,}01\cdot 800}{4}$.
+X Unter welcher Bedingung gilt der Impulserhaltungssatz?
++ wenn keine äussere Resultierende wirkt
+- nur wenn der Stoss elastisch ist
+- nur wenn beide Massen gleich sind
+! Die Kräfte zwischen den Körpern stören nicht, sie heben sich paarweise auf.
+X $2\ \mathrm{kg}$ mit $3\ \mathrm{m/s}$ treffen ruhende $1\ \mathrm{kg}$. Danach hat der erste Körper $1\ \mathrm{m/s}$. Wie schnell ist der zweite?
++ $4\ \mathrm{m/s}$
+- $2\ \mathrm{m/s}$
+- $5\ \mathrm{m/s}$
+! $6=2+1\cdot u_2$.
+FIG 1.0 intro
+FIG 1.2 0
+FIG 1.1 1
+TPL 1:t4
+TPL {"id": "t2", "title": "Vollständig unelastischer Stoss", "skill": "gemeinsame Geschwindigkeit", "difficulty": 2, "text": "Wagen 1 ($m_1 = {m1}$ kg, $v_1 = {v1}$ m/s) stösst auf den ruhenden Wagen 2 ($m_2 = {m2}$ kg). Sie bleiben zusammen. Berechne die gemeinsame Geschwindigkeit in m/s.", "params": [{"name": "m1", "min": 1, "max": 10, "step": 1, "exclude": []}, {"name": "m2", "min": 1, "max": 10, "step": 1, "exclude": []}, {"name": "u", "min": 1, "max": 8, "step": 1, "exclude": []}], "derived": [{"name": "v1", "expr": "(m1+m2)*u/m1"}, {"name": "p", "expr": "m1*v1"}, {"name": "M", "expr": "m1+m2"}], "constraints": ["isint(v1)", "v1 <= 30"], "answers": [{"label": "u", "kind": "number", "exprs": ["u"], "vars": [], "display": "{u}"}], "hint": "Gesamtimpuls vorher durch die Gesamtmasse teilen.", "steps": ["$p = {m1} \\cdot {v1} + {m2} \\cdot 0 = {p}$ kg·m/s", "$u = \\frac{p\\,}{m_1 + m_2} = \\frac{ {p} }{ {M} } = {u}$ m/s"]}
+TPL 1:t6
+TPL {"id": "t4", "title": "Unbekannte Geschwindigkeit nach dem Stoss", "skill": "Impulserhaltung auflösen", "difficulty": 3, "text": "Kugel A ($m_A = {mA}$ kg, $v_A = {vA}$ m/s) trifft die ruhende Kugel B ($m_B = {mB}$ kg). Danach hat A die Geschwindigkeit $u_A = {uA}$ m/s. Berechne $u_B$ in m/s.", "params": [{"name": "mA", "min": 1, "max": 6, "step": 1, "exclude": []}, {"name": "mB", "min": 1, "max": 6, "step": 1, "exclude": []}, {"name": "vA", "min": 2, "max": 12, "step": 1, "exclude": []}, {"name": "uA", "min": -4, "max": 4, "step": 1, "exclude": []}], "derived": [{"name": "pv", "expr": "mA*vA"}, {"name": "pa", "expr": "mA*uA"}, {"name": "uB", "expr": "(mA*vA - mA*uA)/mB"}], "constraints": ["isint(uB)", "uA < vA", "uB >= uA", "uB <= vA + uA"], "answers": [{"label": "u_B", "kind": "number", "exprs": ["uB"], "vars": [], "display": "{uB}"}], "hint": "Setze Gesamtimpuls vorher gleich Gesamtimpuls nachher.", "steps": ["$m_A v_A + 0 = m_A u_A + m_B u_B$", "${mA} \\cdot {vA} = {mA} \\cdot ({uA}) + {mB}\\,u_B$", "${pv} = {pa} + {mB}\\,u_B$", "$u_B = \\frac{ {pv} - ({pa}) }{ {mB} } = {uB}$ m/s"]}
+TPL 1:h4

@@ -1,0 +1,212 @@
+# Exakt rechnen oder abschätzen? | 🎯
+SUM Exakte Werte, Messwerte und Abschätzungen auseinanderhalten und unbekannte Zahlen mit einfachen Annahmen abschätzen.
+SRC Grund-Wissen – Einleitung | https://www.grund-wissen.de/physik/einleitung.html
+SRC Serlo – Geltende Ziffern | https://de.serlo.org/mathe/1923/geltende-ziffern
+LIC CC BY-NC-SA 3.0
+
+== Exakt, gemessen, geschätzt
+FROM 1
+HOOK $\pi$, $3{,}14$ und «etwa drei»: Alle drei können richtig sein. Es kommt auf die Frage an.
+GOAL Du sagst, ob eine Zahl exakt, gemessen oder geschätzt ist, und gibst sie passend an.
+T **Exakt** ist eine Zahl, wenn sie gezählt oder festgelegt ist: $4$ Räder, $60$ Sekunden pro Minute. Auch $\sqrt{2}$ und $2\pi$ sind exakt, solange du sie nicht rundest.
+T Ein **Messwert** ist nie ganz genau. Es gibt systematische Fehler, zum Beispiel eine falsch eingestellte Waage, und zufällige Fehler, zum Beispiel beim Ablesen. Die Rechnung mit Messwerten führst du sauber aus und rundest am Schluss auf sinnvoll viele Stellen.
+T Bei einer **Abschätzung** kennst du die Ausgangswerte nur ungefähr. Du rechnest mit runden Zahlen. Das Resultat sagt dir nur die Grössenordnung, und du schreibst «etwa» oder $\approx$.
+K Exakt: gezählt, festgelegt oder nicht gerundet. Gemessen: mit Unsicherheit. Geschätzt: nur die Grössenordnung.
+K Zufällige Fehler werden kleiner, wenn du oft misst. Systematische nicht.
+E Drei Antworten auf dieselbe Frage :: Umfang eines Kreises mit Radius $5\ \mathrm{cm}$: exakt $10\pi\ \mathrm{cm}$, gerundet $31{,}4\ \mathrm{cm}$, geschätzt etwa $30\ \mathrm{cm}$
+D Messwert :: Zahl mit Einheit aus einer Messung, immer mit einer Unsicherheit
+D systematischer Fehler :: Abweichung, die bei jeder Messung gleich auftritt
+D zufälliger Fehler :: Abweichung, die bei jeder Messung anders ausfällt
+D Abschätzung :: Rechnung mit groben Annahmen für eine ungefähre Antwort
+M Messwert :: x=\text{Messwert}\pm\text{Unsicherheit} :: $(2{,}4\pm 0{,}1)\ \mathrm{m}$ heisst: zwischen $2{,}3\ \mathrm{m}$ und $2{,}5\ \mathrm{m}$.
+S Was für eine Zahl ist das?
+N «Eine Woche hat $7$ Tage» ist **festgelegt**. «Der Tisch ist $1{,}52\ \mathrm{m}$ lang» ist **gemessen**. «In der Stadt leben etwa $400\,000$ Leute» ist für deine Rechnung eine grobe Annahme.
+Q Welche Angabe ist exakt?
++ Ein Würfel hat $6$ Flächen
+- Das Zimmer ist $3{,}20\ \mathrm{m}$ breit
+- Ein Apfel wiegt $150\ \mathrm{g}$
+! Flächen zählst du. Breite und Masse misst oder schätzt du.
+P Eine Küchenwaage zeigt leer schon $20\ \mathrm{g}$ an. Was für ein Fehler ist das?
++ ein systematischer Fehler
+- ein zufälliger Fehler
+- ein Rundungsfehler
+! Er tritt bei jeder Wägung gleich auf. Mehrmals wägen hilft nicht.
+S Welche Genauigkeit braucht es?
+N Für den Einkauf reicht die **Abschätzung**: $4\cdot 5$ Franken sind etwa $20$ Franken. An der Kasse zählt die genaue Rechnung: $4\cdot 4{,}85=19{,}40$ Franken.
+N Eine Abschätzung ist auch eine gute **Kontrolle**. $19{,}8\cdot 5{,}1$ muss ungefähr $20\cdot 5=100$ geben. Zeigt der Rechner $1009{,}8$, hast du dich vertippt.
+Q Wie gross ist $48{,}7\cdot 20{,}9$ ungefähr?
++ etwa $1000$
+- etwa $100$
+- etwa $10\,000$
+! $50\cdot 20=1000$. Genau sind es $1017{,}83$.
+P# Die Länge ist $(8{,}2\pm 0{,}3)\ \mathrm{m}$. Wie viele Meter ist sie höchstens? :: 8.5 ! $8{,}2+0{,}3=8{,}5$.
+P Die Aufgabe verlangt ein exaktes Resultat. Welche Antwort passt?
++ $x=\sqrt{2}$
+- $x=1{,}41$
+- $x\approx 1{,}414$
+! Jede gerundete Dezimalzahl ist nur ungefähr gleich $\sqrt{2}$.
+W $60$ Sekunden pro Minute ist ein exakter Wert. :: Er ist festgelegt, nicht gemessen.
+W Eine Überschlagsrechnung hilft, Tippfehler zu finden. :: Liegt das Resultat um einen Faktor $10$ daneben, merkst du es sofort.
+F Mit einem besseren Gerät wird ein Messwert exakt. :: Die Unsicherheit wird kleiner, aber nie null.
+F $\pi=3{,}14$ ist der exakte Wert. :: $3{,}14$ ist gerundet.
+C Ein Fehler, der bei jeder Messung gleich auftritt, heisst ___. :: systematisch | systematischer Fehler :: Das Gegenteil von zufällig.
+Z Welcher Fehler wird kleiner, wenn du zehnmal misst und den Durchschnitt nimmst?
++ der zufällige
+- der systematische
+- beide gleich stark
+! Zufällige Abweichungen nach oben und unten gleichen sich aus.
+X Was ist $5\sqrt{3}$ für eine Angabe?
++ exakt
+- gerundet
+- geschätzt
+! Erst $8{,}66$ wäre gerundet.
+X Du willst wissen, ob $100$ Franken für $12$ Hefte zu $6{,}90$ Franken reichen. Was ist sinnvoll?
++ Abschätzen: $12\cdot 7=84$, also ja
+- Exakt auf den Rappen rechnen
+- Mehrmals rechnen und mitteln
+! Für Ja oder Nein reicht die grobe Rechnung, sie rundet sogar nach oben.
+X Ein Rechner zeigt für $61\cdot 0{,}52$ den Wert $317{,}2$. Was sagt die Abschätzung?
++ falsch, es müssen etwa $30$ sein
+- richtig, denn $60\cdot 5=300$
+- falsch, es müssen etwa $3$ sein
+! $60\cdot 0{,}5=30$. Genau sind es $31{,}72$.
+X Eine Stoppuhr wird immer $0{,}2\ \mathrm{s}$ zu spät gestartet. Die gemessenen Zeiten sind …
++ immer zu kurz
+- immer zu lang
+- mal zu kurz, mal zu lang
+! Der Fehler ist systematisch, die ersten $0{,}2\ \mathrm{s}$ fehlen jedes Mal.
+
+== Rechnen mit Messwerten
+FROM 2 @ Serlo – Geltende Ziffern, CC BY-SA 4.0
+HOOK Genau rechnen und genau wissen sind zwei verschiedene Dinge.
+GOAL Du rechnest mit Messwerten genau und rundest das Resultat erst am Schluss.
+T Auch mit Messwerten rechnest du **exakt nach Formel**: $\pi$ mit der Taste, Zwischenresultate ungerundet. Ungenau sind nur die Ausgangswerte.
+T Am Schluss rundest du. Bei Produkten und Quotienten bestimmt die Angabe mit den wenigsten signifikanten Stellen, bei Summen und Differenzen die Angabe mit den wenigsten Nachkommastellen.
+T Rundest du zu früh, wächst der Fehler. Das ist keine Abschätzung, sondern einfach ungenau.
+K Ungerundet rechnen, am Schluss einmal runden.
+K Das Resultat ist nie genauer als die ungenauste Angabe.
+E Zu früh gerundet :: $(4{,}4\ \mathrm{cm})^2\cdot 3{,}0\ \mathrm{cm}=58{,}08\ \mathrm{cm^3}\approx 58\ \mathrm{cm^3}$. Mit $4\ \mathrm{cm}$ gerechnet kommen nur $48\ \mathrm{cm^3}$ heraus.
+D Zwischenresultat :: Zahl, mit der du noch weiterrechnest; sie bleibt ungerundet
+D Schlussresultat :: Antwort am Ende; hier wird gerundet
+D exakter Faktor :: gezählte oder festgelegte Zahl in einer Formel, zum Beispiel die $2$ in $2\pi r$
+M Kreisumfang :: U=2\pi r :: $2$ und $\pi$ sind exakt, $r$ ist gemessen.
+B Kreisfläche :: Ein Radius wird zu $r=3{,}7\ \mathrm{cm}$ gemessen. Wie gross ist $A=\pi r^2$? :: $A\approx 43\ \mathrm{cm^2}$
+B> Ungerundet rechnen. :: A=\pi\cdot 3{,}7^2=43{,}008\ldots
+B> Stellen zählen: $3{,}7$ hat zwei, $\pi$ ist exakt. :: \text{zwei Stellen}
+B> Runden. :: A\approx 43\ \mathrm{cm^2}
+S Erst rechnen, dann runden
+N Umfang mit $r=17{,}5\ \mathrm{cm}$: Der Rechner zeigt $109{,}955\ldots$ Der Radius hat drei Stellen, also schreibst du **$110\ \mathrm{cm}$**, besser $1{,}10\cdot 10^2\ \mathrm{cm}$.
+Q# Ein Rechteck misst $4{,}2\ \mathrm{cm}$ mal $11{,}5\ \mathrm{cm}$. Wie viele $\mathrm{cm^2}$ gibst du an (sinnvoll gerundet)? :: 48 ! $4{,}2\cdot 11{,}5=48{,}3$. Zwei Stellen sind gesichert.
+P# Du legst genau $3$ Bretter von je $1{,}25\ \mathrm{m}$ hintereinander. Wie lang ist die Reihe in Metern (drei Stellen)? :: 3.75 ! Die $3$ ist gezählt und damit exakt.
+P Jemand rechnet $2{,}46\cdot 2{,}46$ und rundet vorher auf $2{,}5$. Was passiert?
++ Das Resultat wird etwas zu gross
+- Das Resultat bleibt genau gleich
+- Das Resultat wird etwas zu klein
+! $2{,}5^2=6{,}25$, richtig sind $6{,}05$.
+W Die Zahl $2$ in $U=2\pi r$ beschränkt die Stellen nicht. :: Sie ist exakt.
+W Ein Resultat mit zwei Stellen kann aus einer exakten Rechnung stammen. :: Gerundet wird, weil die Messwerte nicht mehr hergeben.
+F Mehr Ziffern im Resultat machen es genauer. :: Ziffern ohne Messung dahinter sind wertlos.
+F Zwischenresultate gibst du immer auf zwei Stellen gerundet ein. :: Rechne mit allen Stellen weiter.
+C Gerundet wird erst am ___. :: Schluss | Ende :: Nicht schon bei den Zwischenresultaten.
+Z Zwei Strecken: $12\ \mathrm{m}$ und $1{,}234\ \mathrm{m}$. Wie gibst du die Summe an?
++ $13\ \mathrm{m}$
+- $13{,}234\ \mathrm{m}$
+- $13{,}2\ \mathrm{m}$
+! Von $12$ kennst du keine Nachkommastelle.
+X $9{,}6\ \mathrm{g}$ haben ein Volumen von $3{,}55\ \mathrm{cm^3}$. Welche Angabe für $\frac{m}{V}$ in $\mathrm{g/cm^3}$ ist sinnvoll?
++ $2{,}7$
+- $2{,}70$
+- $2{,}704$
+! $9{,}6$ hat zwei Stellen.
+X Warum rundest du Zwischenresultate nicht?
++ Rundungsfehler würden sich verstärken
+- Der Rechner kann das nicht
+- Es gäbe zu viele Stellen
+! Jeder gerundete Wert trägt seinen Fehler weiter.
+X Was ist in $s=\frac{1}{2}at^2$ exakt?
++ $\frac{1}{2}$
+- $a$
+- $t$
+! $a$ und $t$ sind Messwerte.
+X $150{,}5\ \mathrm{cm}-148{,}2\ \mathrm{cm}$: Wie viele signifikante Stellen hat die Differenz?
++ zwei
+- vier
+- drei
+! $2{,}3\ \mathrm{cm}$. Bei Differenzen zählen die Nachkommastellen.
+FIG 2.0 0
+FIG 2.1 intro
+TPL {"id": "t1", "title": "Produkt runden", "skill": "Multiplikation mit Messwerten", "difficulty": 1, "text": "Ein Rechteck misst ${a}$ cm × ${b}$ cm (Messwerte). Berechne die Fläche in cm², sinnvoll gerundet.", "params": [{"name": "a", "min": 1.1, "max": 9.9, "step": 0.1, "exclude": [2, 3, 4, 5, 6, 7, 8, 9]}, {"name": "b", "min": 10.1, "max": 19.9, "step": 0.1, "exclude": []}], "derived": [{"name": "P", "expr": "a*b"}, {"name": "R", "expr": "round(P, 0)"}], "constraints": ["P >= 10", "P < 99.5", "abs(b - round(b)) > 0.01"], "answers": [{"label": "A", "kind": "number", "exprs": ["R"], "vars": [], "display": "{R}"}], "hint": "Welcher Faktor hat die wenigsten signifikanten Stellen?", "steps": ["Exakt rechnen: ${a} \\cdot {b} = {P}$.", "${a}$ hat 2 signifikante Stellen, ${b}$ hat 3: das Resultat bekommt 2.", "Auf 2 signifikante Stellen runden: $A \\approx {R}\\ \\text{cm}^2$."]}
+TPL {"id": "t2", "title": "Summe runden", "skill": "Addition mit Messwerten", "difficulty": 1, "text": "Addiere die Messwerte ${a}$ m und ${b}$ m und runde sinnvoll.", "params": [{"name": "a", "min": 1.01, "max": 9.99, "step": 0.01, "exclude": []}, {"name": "b", "min": 10.1, "max": 19.9, "step": 0.1, "exclude": []}], "derived": [{"name": "S", "expr": "a+b"}, {"name": "R", "expr": "round(S, 1)"}], "constraints": ["abs(R - round(R)) > 0.01", "abs(b - round(b)) > 0.01", "abs(10*a - round(10*a)) > 0.01"], "answers": [{"label": "Summe", "kind": "number", "exprs": ["R"], "vars": [], "display": "{R}"}], "hint": "Welcher Wert hat die wenigsten Nachkommastellen?", "steps": ["Exakt addieren: ${a} + {b} = {S}$.", "${b}$ hat nur 1 Nachkommastelle.", "Auf 1 Nachkommastelle runden: ${R}$ m."]}
+TPL 2:t6 2:h3
+
+== Abschätzen wie Enrico Fermi
+FROM 1
+HOOK Wie viele Atemzüge machst du an einem Tag? Du weisst es nicht, aber du kannst es ausrechnen.
+GOAL Du zerlegst eine Frage in kleine Annahmen und bestimmst die Grössenordnung.
+T Eine **Fermi-Abschätzung** heisst nach dem Physiker Enrico Fermi. Du zerlegst eine grosse Frage in kleine Teile, die du einzeln schätzen kannst, und multiplizierst oder dividierst die Teile.
+T Beispiel Atemzüge: etwa $15$ pro Minute, $60$ Minuten pro Stunde, $24$ Stunden. Das gibt $15\cdot 60\cdot 24=21\,600$, also rund $20\,000$.
+T Wie gut das ist, zeigen **Schranken**: Rechne einmal mit eher kleinen und einmal mit eher grossen Annahmen. Die Wahrheit liegt vermutlich dazwischen. Wichtig ist die Grössenordnung, also die nächste Zehnerpotenz, nicht die genaue Zahl.
+K Zerlegen, schätzen, runde Zahlen nehmen, rechnen, Resultat grob runden.
+K Untere und obere Schranke zeigen, wie sicher die Abschätzung ist.
+E Herzschläge in einem Jahr :: $70\cdot 60\cdot 24\cdot 365\approx 37$ Millionen, also rund $4\cdot 10^7$
+D Fermi-Abschätzung :: ungefähre Antwort aus einer Kette einfacher Annahmen
+D Grössenordnung :: nächste Zehnerpotenz einer Zahl, zum Beispiel $10^4$ für $12\,000$
+D untere Schranke :: Wert, der sicher nicht zu gross ist
+D obere Schranke :: Wert, der sicher nicht zu klein ist
+B Wasser für eine Stadt :: Wie viele Liter Trinkwasser braucht eine Stadt mit $200\,000$ Menschen pro Jahr im Haushalt? Annahme: $150$ Liter pro Person und Tag. :: rund $10^{10}$ Liter
+B> Verbrauch pro Tag. :: 200\,000\cdot 150=30\,000\,000
+B> Mal $365$, gerundet $400$ Tage. :: 30\,000\,000\cdot 400=12\,000\,000\,000
+B> Grössenordnung angeben. :: \approx 10^{10}\ \text{Liter}
+S Die Frage zerlegen
+N Wie viele Coiffeure braucht eine Stadt mit $100\,000$ Menschen? Annahmen: $6$ Haarschnitte pro Person und Jahr gibt $600\,000$ Schnitte. Ein Coiffeur schafft $10$ am Tag an $200$ Tagen, also $2000$ im Jahr.
+N **Teilen**: $600\,000:2000=300$ Coiffeure. Es können auch $200$ oder $500$ sein, aber kaum $10$ oder $10\,000$.
+Q# Wie viele Haarschnitte braucht es pro Jahr für $50\,000$ Menschen mit je $6$ Schnitten? :: 50000*6 ! $50\,000\cdot 6=300\,000$.
+P# Eine Seite hat $40$ Zeilen zu $10$ Wörtern, ein Buch hat $300$ Seiten. Wie viele Wörter sind das nach dieser Annahme? :: 40*10*300 ! $400$ Wörter pro Seite, mal $300$.
+P Welche Annahme brauchst du für die Zahl der Coiffeure nicht?
++ den Preis pro Schnitt
+- die Anzahl Einwohner
+- die Dauer eines Schnitts
+! Der Preis ändert nichts daran, wie viele Schnitte ein Coiffeur schafft.
+S Zwischen zwei Schranken
+N Schätzt du $4$ bis $8$ Schnitte pro Jahr, liegt die Zahl der Coiffeure zwischen $200$ und $400$. Beide Werte haben dieselbe **Grössenordnung**.
+Q# Ein Tram fasst $100$ bis $200$ Personen und fährt $80$-mal am Tag, immer voll. Wie viele Personen pro Tag sind die obere Schranke? :: 200*80 ! $200\cdot 80=16\,000$. Die untere Schranke ist $8000$.
+P Was ist eine ehrliche Antwort nach einer Fermi-Abschätzung?
++ rund $300$
+- genau $312$
+- $312{,}5$
+! Die Annahmen sind grob, viele Ziffern täuschen Genauigkeit vor.
+W Fehler in den Annahmen können sich teilweise ausgleichen. :: Die eine Annahme ist zu gross, die andere zu klein.
+W $8000$ und $12\,000$ haben dieselbe Grössenordnung. :: Beide liegen nahe bei $10^4$.
+F Bei einer Abschätzung sind viele Nachkommastellen nützlich. :: Nur die Grössenordnung ist gesichert.
+F Ohne genaue Daten kann man gar nichts aussagen. :: Einfache Annahmen führen oft zur richtigen Zehnerpotenz.
+C Der Wert, der sicher nicht zu klein ist, heisst ___ Schranke. :: obere :: Du bekommst sie mit eher grossen Annahmen.
+O Ordne die Schritte einer Fermi-Abschätzung :: Frage in Teilfragen zerlegen :: jede Teilfrage grob schätzen :: die Werte verrechnen :: das Resultat auf die Grössenordnung runden
+Z Welche Frage löst du am besten mit einer Abschätzung?
++ Wie viele Brote isst die Schweiz pro Tag?
+- Wie viele Ecken hat ein Würfel?
+- Wie lang ist die Hypotenuse zu $3$ und $4$?
+! Die anderen beiden haben eine exakte Antwort.
+X Ein Mensch macht $6000$ Schritte am Tag. Wie viele sind es in $80$ Jahren ungefähr?
++ $2\cdot 10^8$
+- $5\cdot 10^5$
+- $2\cdot 10^{10}$
+! $6000\cdot 365\cdot 80\approx 1{,}75\cdot 10^8$.
+X Was sagt eine Fermi-Abschätzung zuverlässig?
++ die Grössenordnung
+- den exakten Wert
+- die ersten drei Stellen
+! Die Annahmen sind dafür zu grob.
+X Wie findest du die untere Schranke einer Anzahl, die du als Produkt berechnest?
++ überall eher kleine Werte einsetzen
+- den Durchschnitt aller Werte nehmen
+- das Resultat durch zehn teilen
+! Kleine Faktoren geben ein kleines Produkt.
+X Grob geschätzt: Wie viele Sekunden hat ein Jahr?
++ $3\cdot 10^7$
+- $3\cdot 10^5$
+- $3\cdot 10^9$
+! $60\cdot 60\cdot 24\cdot 365=31\,536\,000$.
+FIG 1.0 intro
+TPL 1:t1 1:t2
+TPL {"id": "t3", "title": "Schranken angeben", "skill": "Untere und obere Schranke", "difficulty": 2, "text": "Es gibt ${H}$ Haushalte. Mindestens jeder ${k2}$. und höchstens jeder ${k1}$. Haushalt hat ein Klavier (1 Stimmung/Jahr). Ein Stimmer schafft ${p}$ Stimmungen pro Jahr. Gib die untere und die obere Schranke für die Zahl der Stimmer an.", "params": [{"name": "j", "min": 1, "max": 4, "step": 1, "exclude": []}, {"name": "k1", "min": 10, "max": 20, "step": 10, "exclude": []}, {"name": "f", "min": 2, "max": 4, "step": 2, "exclude": []}, {"name": "q", "min": 4, "max": 8, "step": 4, "exclude": []}], "derived": [{"name": "H", "expr": "j*800000"}, {"name": "k2", "expr": "k1*f"}, {"name": "p", "expr": "q*100"}, {"name": "U", "expr": "H/k2/p"}, {"name": "O", "expr": "H/k1/p"}], "constraints": [], "answers": [{"label": "untere Schranke", "kind": "number", "exprs": ["U"], "vars": [], "display": "{U}"}, {"label": "obere Schranke", "kind": "number", "exprs": ["O"], "vars": [], "display": "{O}"}], "hint": "Die untere Schranke nimmt den kleinsten Anteil (jeder ${k2}$. Haushalt).", "steps": ["Untere Schranke: ${H} / {k2} / {p} = {U}$.", "Obere Schranke: ${H} / {k1} / {p} = {O}$."]}
+TPL 1:h1 1:h2 1:h3

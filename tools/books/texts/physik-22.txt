@@ -1,0 +1,145 @@
+# Gravitation und Satellitenbahnen | 🛰️
+SUM Die Anziehung zwischen Massen berechnen und daraus Tempo, Umlaufzeit und Massen auf Kreisbahnen bestimmen.
+SRC Grund-Wissen – Arten mechanischer Kräfte | https://www.grund-wissen.de/physik/mechanik/dynamik/arten-mechanischer-kraefte.html
+LIC CC BY-NC-SA 3.0
+
+== Das Gravitationsgesetz
+FROM 1
+HOOK Auch du ziehst deinen Sitznachbarn an. Mit weniger als einem Millionstel Newton.
+GOAL Du berechnest die Gravitationskraft und erklärst, woher $g$ kommt.
+T Alle Massen ziehen sich gegenseitig an. Newtons **Gravitationsgesetz** lautet $F=G\cdot\frac{m_1\cdot m_2}{r^2}$. $r$ ist der Abstand der Mittelpunkte. $G=6{,}67\cdot 10^{-11}\ \frac{\mathrm{m^3}}{\mathrm{kg\,s^2}}$ ist die Gravitationskonstante, überall gleich gross.
+T $G$ ist winzig. Darum spürst du die Anziehung nur, wenn eine Masse riesig ist. Der Abstand steht im Quadrat: Doppelter Abstand ergibt **ein Viertel der Kraft**.
+T Auf der Erdoberfläche ist die Gravitationskraft nichts anderes als die Gewichtskraft: $m\cdot g=G\cdot\frac{M\cdot m}{R^2}$. Die Masse $m$ kürzt sich, also ist $g=\frac{G\cdot M}{R^2}$. So kann man mit $g$ und dem Erdradius $R$ die Masse $M$ der Erde berechnen.
+K $F=G\frac{m_1m_2}{r^2}$, $r$ zwischen den Mittelpunkten.
+K $g=\frac{GM}{R^2}$
+E Zwei Personen :: je $70\ \mathrm{kg}$, Abstand $1\ \mathrm{m}$: $F=6{,}67\cdot 10^{-11}\cdot 4900\ \mathrm{N}\approx 3{,}3\cdot 10^{-7}\ \mathrm{N}$
+D Gravitation :: gegenseitige Anziehung aller Massen
+D Gravitationskonstante :: Naturkonstante $G=6{,}67\cdot 10^{-11}\ \mathrm{m^3/(kg\,s^2)}$
+D Fallbeschleunigung :: Beschleunigung durch die Gravitation an einem Ort, auf der Erdoberfläche $g=\frac{GM}{R^2}$
+M Gravitationsgesetz :: F=G\cdot\frac{m_1\cdot m_2}{r^2} :: Beide Körper spüren gleich viel Kraft.
+M Fallbeschleunigung :: g=\frac{G\cdot M}{R^2} :: $M$, $R$: Masse und Radius des Himmelskörpers.
+B Die Erde wägen :: Wie gross ist die Masse der Erde? $g=9{,}81\ \mathrm{m/s^2}$, $R=6{,}371\cdot 10^6\ \mathrm{m}$, $G=6{,}67\cdot 10^{-11}\ \frac{\mathrm{m^3}}{\mathrm{kg\,s^2}}$ :: $\approx 5{,}97\cdot 10^{24}\ \mathrm{kg}$
+B> Nach $M$ auflösen. :: M=\frac{g\cdot R^2}{G}
+B> Radius quadrieren. :: R^2\approx 4{,}059\cdot 10^{13}
+B> Einsetzen. :: M=\frac{9{,}81\cdot 4{,}059\cdot 10^{13}}{6{,}67\cdot 10^{-11}}\approx 5{,}97\cdot 10^{24}
+S Masse und Abstand
+N Miss $r$ immer **vom Mittelpunkt** aus. Stehst du auf der Erde, ist $r$ nicht null, sondern der Erdradius.
+Q# Der Abstand zweier Himmelskörper wird dreimal so gross. Auf welchen Bruchteil sinkt die Kraft? (Bruch) :: 1/9 ! $\frac{1}{3^2}$.
+P Die Erde zieht den Mond an. Wie stark zieht der Mond die Erde an?
++ gleich stark
+- schwächer, weil er leichter ist
+- gar nicht
+! Actio gleich reactio. Im Gesetz kommen beide Massen gleich vor.
+P Beide Massen werden verdoppelt, der Abstand auch. Was passiert mit der Kraft?
++ Sie bleibt gleich
+- Sie verdoppelt sich
+- Sie halbiert sich
+! Faktor $\frac{2\cdot 2}{2^2}=1$.
+S Woher g kommt
+N Ein Satellit in $400\ \mathrm{km}$ Höhe spürt noch etwa $89\ \%$ von $g$. Er ist **nicht** ausserhalb der Gravitation, er fällt nur ständig um die Erde herum.
+Q# In welchem Abstand vom Erdmittelpunkt, in Erdradien, ist die Fallbeschleunigung nur noch ein Viertel von $g$? :: 2 ! $\frac{1}{2^2}=\frac14$.
+P# Ein Planet hat die doppelte Masse der Erde und denselben Radius. Wie gross ist seine Fallbeschleunigung in $\mathrm{m/s^2}$? Nimm für die Erde $g=9{,}81\ \mathrm{m/s^2}$. :: 2*9.81 ! Doppelt so gross: $19{,}62$.
+W Die Gravitationskraft wirkt auch durch leeren Raum. :: So hält die Sonne die Planeten.
+W Auf einem hohen Berg ist $g$ ein klein wenig kleiner. :: Der Abstand zum Erdmittelpunkt ist grösser.
+F In einer Raumstation gibt es keine Gravitation mehr. :: In $400\ \mathrm{km}$ Höhe sind es noch fast $90\ \%$. Alles fällt dort gemeinsam.
+F Doppelter Abstand ergibt die halbe Kraft. :: Nur ein Viertel.
+C Im Gravitationsgesetz steht der Abstand im ___. :: Quadrat | Quadrat im Nenner :: Darum zählt der doppelte Abstand vierfach.
+Z Warum spürst du die Anziehung eines Hauses nicht?
++ Die Gravitationskonstante ist winzig
+- Häuser haben keine Gravitation
+- Nur runde Körper ziehen an
+! Erst die Masse eines Planeten gibt eine spürbare Kraft.
+X Zwei Körper ziehen sich mit $36\ \mathrm{N}$ an. Der Abstand wird halbiert. Wie gross ist die Kraft?
++ $144\ \mathrm{N}$
+- $72\ \mathrm{N}$
+- $18\ \mathrm{N}$
+! Halber Abstand, vierfache Kraft.
+X Ein Planet hat die Erdmasse, aber den halben Erdradius. Wie gross ist seine Fallbeschleunigung?
++ viermal so gross wie $g$
+- doppelt so gross wie $g$
+- halb so gross wie $g$
+! $R$ steht im Quadrat unter dem Bruch.
+X Ein Satellit fliegt einen Erdradius über der Oberfläche. Wie gross ist $r$?
++ zwei Erdradien
+- ein Erdradius
+- ein halber Erdradius
+! Ab dem Mittelpunkt messen.
+X Was brauchst du, um aus $g$ die Masse eines Planeten zu berechnen?
++ seinen Radius und $G$
+- seine Dichte und $G$
+- seinen Abstand zur Sonne
+! $M=\frac{gR^2}{G}$. Die Dichte allein genügt nicht.
+
+== Kreisbahnen um Erde und Planeten
+FROM 1
+HOOK Ein Satellit braucht keinen Motor. Er fällt ständig, aber immer an der Erde vorbei.
+GOAL Du berechnest Tempo und Umlaufzeit eines Satelliten und die Masse eines Himmelskörpers.
+T Auf der Kreisbahn liefert die Gravitation die Zentripetalkraft: $\frac{m v^2}{r}=G\cdot\frac{M m}{r^2}$. Die Satellitenmasse $m$ kürzt sich, und es folgt $v=\sqrt{\frac{G M}{r}}$. $M$ ist die Masse des Körpers in der Mitte.
+T Der **Bahnradius** ist $r=R+h$: Radius des Himmelskörpers plus Höhe über der Oberfläche. Je weiter aussen, desto langsamer fliegt der Satellit.
+T Für die Umlaufzeit setzt du $v=\frac{2\pi r}{T}$ ein und bekommst $T^2=\frac{4\pi^2 r^3}{G M}$. Umgekehrt gibt das die Masse in der Mitte: $M=\frac{4\pi^2 r^3}{G\,T^2}$. So wägt man Planeten mit ihren Monden. Für die Erde merkst du dir das Produkt $GM=3{,}986\cdot 10^{14}\ \mathrm{m^3/s^2}$.
+K $v=\sqrt{\frac{GM}{r}}$ mit $r=R+h$
+K Weiter aussen: langsamer und längere Umlaufzeit.
+E Raumstation :: $h=400\ \mathrm{km}$, $r=6{,}771\cdot 10^6\ \mathrm{m}$: $v=\sqrt{\frac{3{,}986\cdot 10^{14}}{6{,}771\cdot 10^6}}\ \mathrm{m/s}\approx 7{,}67\ \mathrm{km/s}$
+D Bahnradius :: Abstand vom Mittelpunkt des Zentralkörpers zum Satelliten
+D Zentralkörper :: Himmelskörper in der Mitte der Bahn
+D Umlaufzeit :: Zeit für einen ganzen Umlauf
+M Ansatz Kreisbahn :: \frac{m v^2}{r}=G\cdot\frac{M m}{r^2} :: Zentripetalkraft gleich Gravitationskraft.
+M Bahntempo :: v=\sqrt{\frac{G M}{r}} :: Hängt nicht von der Satellitenmasse ab.
+M Masse des Zentralkörpers :: M=\frac{4\pi^2 r^3}{G\,T^2} :: $T$ in Sekunden, $r$ in Metern.
+B Umlaufzeit der Raumstation :: Die Station fliegt auf $r=6{,}771\cdot 10^6\ \mathrm{m}$ mit $v=7{,}67\cdot 10^3\ \mathrm{m/s}$. Wie lange dauert ein Umlauf? :: $\approx 92\ \mathrm{min}$
+B> Umfang der Bahn. :: 2\pi r\approx 4{,}254\cdot 10^7
+B> Durch das Tempo teilen. :: T=\frac{4{,}254\cdot 10^7}{7{,}67\cdot 10^3}\approx 5547
+B> In Minuten. :: \frac{5547}{60}\approx 92
+S Kräfte auf der Bahn
+N Auf den Satelliten wirkt nur **eine Kraft**: die Gravitation. Sie zieht ihn ständig von der geraden Linie weg. Ohne sie flöge er tangential davon.
+Q Ein Satellit auf einer Kreisbahn wird durch einen doppelt so schweren ersetzt, bei gleichem Radius. Wie schnell fliegt er?
++ gleich schnell
+- doppelt so schnell
+- halb so schnell
+! Die Masse des Satelliten kürzt sich.
+P# Die Erde hat den Radius $6371\ \mathrm{km}$. Ein Satellit fliegt $629\ \mathrm{km}$ über dem Boden. Wie gross ist sein Bahnradius in km? :: 7000 ! $r=R+h$.
+S Tempo, Umlaufzeit, Masse
+N Aus $v\sim\frac{1}{\sqrt r}$ folgt: Auf vierfachem Radius fliegt ein Satellit **halb so schnell**. Der Weg ist viermal so lang, also dauert ein Umlauf achtmal so lang.
+Q# Satellit A hat $v=6\ \mathrm{km/s}$. Satellit B kreist um denselben Planeten auf vierfachem Bahnradius. Wie schnell ist B in km/s? :: 3 ! $\frac{6}{\sqrt 4}$.
+P Zwei Planeten haben Monde auf gleich grossen Bahnen. Der Mond von A braucht weniger Zeit pro Umlauf. Was gilt?
++ A hat die grössere Masse
+- B hat die grössere Masse
+- Beide Planeten sind gleich schwer
+! $M=\frac{4\pi^2r^3}{GT^2}$: kleines $T$, grosses $M$.
+P# Ein Satellit hat $r=10^7\ \mathrm{m}$. Nimm $GM=4\cdot 10^{14}\ \mathrm{m^3/s^2}$. Wie gross ist $v$ in m/s? Runde auf ganze m/s. :: sqrt(4*10^7) ! $\sqrt{4\cdot 10^7}\approx 6325$.
+W Ein Satellit auf tiefer Bahn ist schneller als einer weiter aussen. :: $v=\sqrt{\frac{GM}{r}}$.
+W Mit Bahnradius und Umlaufzeit eines Mondes kann man die Masse seines Planeten bestimmen. :: $M=\frac{4\pi^2r^3}{GT^2}$.
+F Ein Satellit braucht dauernd Antrieb, damit er nicht stehen bleibt. :: Ohne Luftwiderstand behält er sein Tempo.
+F Mit Radius und Umlaufzeit des Mondes findet man die Masse des Mondes. :: Man findet die Masse der Erde, die Mondmasse kürzt sich.
+C Die Zentripetalkraft eines Satelliten wird von der ___ geliefert. :: Gravitation | Gravitationskraft :: Die Anziehung durch den Zentralkörper.
+Z Welcher Radius gehört in $v=\sqrt{\frac{GM}{r}}$?
++ Radius des Himmelskörpers plus Flughöhe
+- nur die Flughöhe über dem Boden
+- nur der Radius des Himmelskörpers
+! Gemessen ab dem Mittelpunkt.
+X Auf neunfachem Radius: Wie ändert sich das Bahntempo?
++ auf einen Drittel
+- auf einen Neuntel
+- auf das Dreifache
+! $\frac{1}{\sqrt 9}$.
+X Um welchen Faktor wächst die Umlaufzeit, wenn der Bahnradius viermal so gross wird?
++ $8$
+- $4$
+- $16$
+! $T^2\sim r^3$, $\sqrt{64}=8$.
+X Ein Satellit soll tiefer und weiterhin auf einer Kreisbahn fliegen. Was gilt auf der neuen Bahn?
++ Er ist schneller, $T$ ist kürzer
+- Er ist langsamer, $T$ ist länger
+- Er ist schneller, $T$ ist länger
+! Mehr Anziehung, kürzerer Weg.
+X Was passiert, wenn die Gravitation plötzlich wegfiele?
++ Der Satellit flöge tangential geradeaus
+- Der Satellit flöge radial nach aussen
+- Der Satellit fiele auf die Erde
+! Trägheitsgesetz.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.5 1
+TPL {"id": "t1", "title": "Bahngeschwindigkeit aus der Höhe", "skill": "v = sqrt(GM/r) mit r = R + h", "difficulty": 1, "text": "Ein Satellit kreist in $h = {h}\\mathrm{\\,km}$ Höhe um die Erde ($R = 6371\\mathrm{\\,km}$, $GM = 3.986\\cdot10^{14}\\,\\mathrm{m^3/s^2}$). Berechne $v$ in km/s auf zwei Dezimalen.", "params": [{"name": "h", "min": 200, "max": 2000, "step": 100, "exclude": []}], "derived": [{"name": "r", "expr": "6371+h"}, {"name": "v", "expr": "round(sqrt(3.986*10^14/(r*1000))/1000, 2)"}], "constraints": [], "answers": [{"label": "v (km/s)", "kind": "number", "exprs": ["v"], "vars": [], "display": "{v}"}], "hint": "Zuerst $r = R + h$ bilden und in Meter umrechnen.", "steps": ["$r = 6371\\mathrm{\\,km} + {h}\\mathrm{\\,km} = {r}\\mathrm{\\,km}$", "$v = \\sqrt{\\frac{GM}{r\\,}} = \\sqrt{\\frac{3.986\\cdot10^{14}}{{r}\\cdot 10^3}}\\,\\mathrm{m/s}$", "$v \\approx {v}\\,\\mathrm{km/s}$"]}
+TPL {"id": "t2", "title": "Umlaufzeit aus der Höhe", "skill": "T = 2*pi*sqrt(r^3/GM)", "difficulty": 2, "text": "Ein Satellit kreist in $h = {h}\\mathrm{\\,km}$ Höhe um die Erde ($R = 6371\\mathrm{\\,km}$, $GM = 3.986\\cdot10^{14}\\,\\mathrm{m^3/s^2}$). Berechne die Umlaufzeit in Minuten auf eine Dezimale.", "params": [{"name": "h", "min": 200, "max": 1000, "step": 50, "exclude": []}], "derived": [{"name": "r", "expr": "6371+h"}, {"name": "T", "expr": "round(2*pi*sqrt((r*1000)^3/(3.986*10^14))/60, 1)"}], "constraints": [], "answers": [{"label": "T (min)", "kind": "number", "exprs": ["T"], "vars": [], "display": "{T}"}], "hint": "$r = R + h$ in Metern, dann $T = 2\\pi\\sqrt{r^3/GM}$.", "steps": ["$r = 6371\\mathrm{\\,km} + {h}\\mathrm{\\,km} = {r}\\mathrm{\\,km}$", "Aus $\\frac{mv^2}{r\\,} = \\frac{GMm}{r^2}$ und $v = \\frac{2\\pi r}{T\\,}$ folgt $T = 2\\pi\\sqrt{\\frac{r^3}{GM}}$.", "$T = 2\\pi\\sqrt{\\frac{({r}\\cdot10^3)^3}{3.986\\cdot10^{14}}}\\mathrm{\\,s}$; durch 60 teilen", "$T \\approx {T}\\mathrm{\\,min}$"]}
+TPL 1:t4 1:t5 1:t6 1:t7 1:h3

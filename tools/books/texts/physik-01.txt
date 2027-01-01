@@ -1,0 +1,159 @@
+# SI-Grundgrössen und ihre Einheiten | 📏
+SUM Die sieben Grundgrössen des SI kennen und die wichtigsten Einheiten aus Mechanik, Wärme, Elektrizität, Optik, Wellen und Atomkern daraus aufbauen.
+SRC Grund-Wissen – Einleitung | https://www.grund-wissen.de/physik/einleitung.html
+SRC Grund-Wissen – Tabellen | https://www.grund-wissen.de/physik/tabellen.html
+SRC Grund-Wissen – Radioaktivität | https://www.grund-wissen.de/physik/atomphysik/radioaktivitaet.html
+LIC CC BY-NC-SA 3.0
+
+== Die sieben Grundgrössen
+FROM 1
+HOOK Sieben Einheiten genügen, um alles zu messen, was in der Physik vorkommt.
+GOAL Du nennst die sieben SI-Grundgrössen mit Einheit und Zeichen.
+T Eine **physikalische Grösse** ist etwas Messbares, zum Beispiel eine Länge oder eine Masse. Sie besteht immer aus einem Zahlenwert und einer Einheit: $m=5\ \mathrm{kg}$ heisst $5$ mal ein Kilogramm.
+T Das **SI** (Système international d'unités) legt sieben Grundgrössen fest: Länge, Zeit, Masse, Temperatur, Stromstärke, Lichtstärke und Stoffmenge. Ihre Einheiten sind Meter (m), Sekunde (s), Kilogramm (kg), Kelvin (K), Ampere (A), Candela (cd) und Mol (mol).
+T Alle anderen Einheiten entstehen aus diesen sieben, indem du sie multiplizierst oder dividierst.
+K Grösse = Zahlenwert mal Einheit. Eine Zahl ohne Einheit ist keine Antwort.
+K Grundeinheiten: m, s, kg, K, A, cd, mol.
+E Welche Grundgrössen wo vorkommen :: Mechanik: m, s, kg. Wärme: dazu K und mol. Elektrizität: dazu A. Optik: dazu cd.
+D physikalische Grösse :: messbare Eigenschaft, angegeben als Zahlenwert mal Einheit
+D SI :: internationales Einheitensystem mit sieben Grundeinheiten
+D Kelvin :: SI-Grundeinheit der Temperatur, Zeichen K
+D Mol :: SI-Grundeinheit der Stoffmenge, Zeichen mol
+M Grösse :: \text{Grösse}=\text{Zahlenwert}\cdot\text{Einheit} :: Das Malzeichen lässt man weg: $5\ \mathrm{kg}$.
+S Grösse und Einheit auseinanderhalten
+N Für die Grösse steht ein **Formelzeichen**, für die Einheit ein Einheitenzeichen. In $m=5\ \mathrm{kg}$ ist $m$ die Masse und kg die Einheit.
+N Vorsicht bei gleichen Buchstaben: In $s=3\ \mathrm{m}$ ist $s$ der Weg und m die Einheit Meter.
+Q Was ist in $t=12\ \mathrm{s}$ die Einheit?
++ $\mathrm{s}$
+- $t$
+- $12$
+! $t$ ist das Formelzeichen der Zeit, $12$ der Zahlenwert und s die Sekunde.
+G Die SI-Grundeinheit der Masse ist das ___. :: Kilogramm | kg :: Sie enthält als einzige Grundeinheit schon einen Vorsatz. ! Nicht das Gramm, sondern das Kilogramm ist Grundeinheit.
+S Die sieben zuordnen
+N Länge in **m**, Zeit in **s**, Masse in **kg**: Damit kommt die ganze Mechanik aus.
+N Für die Wärmelehre brauchst du Temperatur (K) und Stoffmenge (mol), für die Elektrizität die Stromstärke (A), für das Licht die Lichtstärke (cd).
+Q Welche Grösse misst man in Ampere?
++ die Stromstärke
+- die elektrische Spannung
+- die elektrische Ladung
+! Spannung (Volt) und Ladung (Coulomb) haben zusammengesetzte Einheiten.
+P Was ist eine SI-Grundeinheit?
++ Kelvin
+- Newton
+- Liter
+! Newton und Liter lassen sich aus kg, m und s zusammensetzen.
+P Welche Grösse gehört zur Einheit Candela?
++ Lichtstärke
+- Stoffmenge
+- Temperatur
+! Candela (cd) ist die Einheit der Lichtstärke.
+W Das Kilogramm ist die Grundeinheit der Masse, nicht das Gramm. :: Nur das Kilogramm steht auf der Liste der sieben Grundeinheiten.
+W Die Angabe «Länge $=7$» ist unvollständig. :: Es fehlt die Einheit: $7$ Meter oder $7$ Kilometer?
+F Grad Celsius ist die SI-Grundeinheit der Temperatur. :: Das ist das Kelvin.
+F Das Volt ist eine der sieben Grundeinheiten. :: Im Bereich Elektrizität ist es das Ampere.
+C Die Stoffmenge misst man in ___. :: Mol :: Auch die Chemie braucht diese Einheit.
+Z Welche Reihe enthält nur SI-Grundeinheiten?
++ m, kg, s, A
+- m, g, s, V
+- km, kg, h, K
+! Gramm, Volt, Kilometer und Stunde gehören nicht dazu.
+X Wie viele Grundeinheiten hat das SI?
++ sieben
+- drei
+- zehn
+! m, s, kg, K, A, cd, mol.
+X In welcher Zeile passt alles zusammen?
++ Temperatur: Kelvin, K
+- Stoffmenge: Candela, cd
+- Stromstärke: Ampere, As
+! Stoffmenge: mol. Das Zeichen für Ampere ist A.
+X Was bedeutet $m$ in der Gleichung $m=80\ \mathrm{kg}$?
++ die Masse
+- den Meter
+- das Mol
+! Links steht das Formelzeichen der Grösse, rechts die Einheit.
+X Welche drei Grundeinheiten genügen für die Mechanik?
++ m, kg, s
+- m, N, s
+- kg, A, s
+! Newton ist schon zusammengesetzt, Ampere gehört zur Elektrizität.
+
+== Zusammengesetzte Einheiten aus allen Gebieten
+FROM 1 2 3
+HOOK Newton, Joule, Volt, Becquerel: Diese Namen sind nur Abkürzungen.
+GOAL Du nennst zu den wichtigsten Grössen jedes Gebiets die Einheit und führst sie auf Grundeinheiten zurück.
+T Aus den Grundeinheiten entstehen **abgeleitete Einheiten**. Für die Geschwindigkeit teilst du Weg durch Zeit, also hat sie die Einheit $\frac{\mathrm{m}}{\mathrm{s}}$. Oft benützte Einheiten haben einen eigenen Namen.
+T **Mechanik:** Kraft in Newton, $1\ \mathrm{N}=1\ \frac{\mathrm{kg\,m}}{\mathrm{s^2}}$. Energie in Joule, $1\ \mathrm{J}=1\ \mathrm{N\,m}$. Leistung in Watt, $1\ \mathrm{W}=1\ \frac{\mathrm{J}}{\mathrm{s}}$. Druck in Pascal, $1\ \mathrm{Pa}=1\ \frac{\mathrm{N}}{\mathrm{m^2}}$. **Wärme:** Temperatur in Kelvin, Wärme ist Energie und hat die Einheit Joule.
+T **Elektrizität:** Ladung in Coulomb, $1\ \mathrm{C}=1\ \mathrm{A\,s}$. Spannung in Volt, $1\ \mathrm{V}=1\ \frac{\mathrm{J}}{\mathrm{C}}$. Widerstand in Ohm, $1\ \Omega=1\ \frac{\mathrm{V}}{\mathrm{A}}$.
+T **Optik und Wellen:** Wellenlänge in Meter, Frequenz in Hertz, $1\ \mathrm{Hz}=\frac{1}{\mathrm{s}}$. **Atomkern:** Aktivität in Becquerel, $1\ \mathrm{Bq}=\frac{1}{\mathrm{s}}$, also ein Zerfall pro Sekunde. Energien im Atom gibt man oft in Elektronenvolt (eV) an.
+K Die Einheit folgt aus der Formel: Setze für jede Grösse ihre Einheit ein.
+K $\mathrm{N}=\frac{\mathrm{kg\,m}}{\mathrm{s^2}}$, $\mathrm{J}=\mathrm{N\,m}$, $\mathrm{W}=\frac{\mathrm{J}}{\mathrm{s}}$, $\mathrm{C}=\mathrm{A\,s}$, $\mathrm{Hz}=\frac{1}{\mathrm{s}}$.
+E Joule in Grundeinheiten :: $1\ \mathrm{J}=1\ \mathrm{N}\cdot\mathrm{m}=1\ \frac{\mathrm{kg\,m^2}}{\mathrm{s^2}}$
+D abgeleitete Einheit :: Produkt oder Quotient von Grundeinheiten
+D Newton :: Einheit der Kraft, $1\ \frac{\mathrm{kg\,m}}{\mathrm{s^2}}$
+D Coulomb :: Einheit der elektrischen Ladung, $1\ \mathrm{A\,s}$
+D Hertz :: Einheit der Frequenz, $\frac{1}{\mathrm{s}}$
+D Becquerel :: Einheit der Aktivität, ein Zerfall pro Sekunde
+M Newton :: 1\ \mathrm{N}=1\ \frac{\mathrm{kg}\cdot\mathrm{m}}{\mathrm{s}^2} :: Kraft ist Masse mal Beschleunigung.
+M Coulomb :: 1\ \mathrm{C}=1\ \mathrm{A}\cdot\mathrm{s} :: Ladung ist Stromstärke mal Zeit.
+M Joule :: 1\ \mathrm{J}=1\ \mathrm{N}\cdot\mathrm{m} :: Energie ist Kraft mal Weg.
+B Watt in Grundeinheiten :: Drücke $1\ \mathrm{W}$ durch kg, m und s aus. :: $1\ \mathrm{W}=1\ \frac{\mathrm{kg\,m^2}}{\mathrm{s^3}}$
+B> Mit der Definition beginnen. :: 1\ \mathrm{W}=1\ \frac{\mathrm{J}}{\mathrm{s}}
+B> Joule ersetzen. :: 1\ \mathrm{J}=1\ \mathrm{N}\cdot\mathrm{m}=1\ \frac{\mathrm{kg}\cdot\mathrm{m}^2}{\mathrm{s}^2}
+B> Noch durch die Sekunde teilen. :: 1\ \mathrm{W}=1\ \frac{\mathrm{kg}\cdot\mathrm{m}^2}{\mathrm{s}^3}
+S Mechanik und Wärme
+N Die **Kraft** berechnest du als Masse mal Beschleunigung. Einheiten einsetzen: $\mathrm{kg}\cdot\frac{\mathrm{m}}{\mathrm{s^2}}$. Das nennt man ein Newton.
+N Für die **Energie** gibt es überall dieselbe Einheit Joule, egal ob es um Bewegung, Wärme oder Strom geht.
+Q Was ist ein Pascal?
++ $1\ \frac{\mathrm{N}}{\mathrm{m^2}}$
+- $1\ \mathrm{N\,m}$
+- $1\ \frac{\mathrm{N}}{\mathrm{m}}$
+! Druck ist Kraft pro Fläche.
+P In welcher Einheit gibst du eine Wärmemenge an?
++ in Joule
+- in Kelvin
+- in Grad Celsius
+! Wärme ist Energie. Kelvin und Grad Celsius gehören zur Temperatur.
+S Elektrizität, Wellen und Atomkern
+N Fliessen $2\ \mathrm{A}$ während $30\ \mathrm{s}$, sind das $2\cdot 30=60\ \mathrm{A\,s}=60\ \mathrm{C}$ **Ladung**.
+N Hertz und Becquerel sind beide $\frac{1}{\mathrm{s}}$. Hertz braucht man für regelmässige Vorgänge wie Schwingungen, **Becquerel** für zufällige Zerfälle.
+Q# Ein Strom von $3\ \mathrm{A}$ fliesst $20\ \mathrm{s}$ lang. Wie viele Coulomb sind das? :: 3*20 ! $3\ \mathrm{A}\cdot 20\ \mathrm{s}=60\ \mathrm{C}$.
+P Was misst man in Becquerel?
++ die Aktivität einer radioaktiven Probe
+- die Energie eines ausgesandten Teilchens
+- die Frequenz einer Lichtwelle
+! Ein Becquerel heisst ein Zerfall pro Sekunde.
+P# Eine Saite schwingt $880$-mal in $2\ \mathrm{s}$. Wie gross ist die Frequenz in Hertz? :: 880/2 ! Schwingungen pro Sekunde: $880:2=440$.
+W Ein Volt ist ein Joule pro Coulomb. :: Spannung ist Energie pro Ladung.
+W Die Wellenlänge von Licht gibt man in einer Längeneinheit an. :: Meist in Nanometern, das sind Milliardstelmeter.
+F $1\ \mathrm{J}=1\ \frac{\mathrm{N}}{\mathrm{m}}$ :: Kraft mal Weg, also $\mathrm{N\,m}$.
+F Ein Watt ist ein Joule mal eine Sekunde. :: Leistung ist Energie pro Zeit: $\frac{\mathrm{J}}{\mathrm{s}}$.
+C Die Frequenz misst man in ___. :: Hertz | Hz :: Die Einheit bedeutet «pro Sekunde».
+Z Welche Zuordnung stimmt?
++ Widerstand: Ohm
+- Leistung: Joule
+- Ladung: Ampere
+! Leistung: Watt. Ladung: Coulomb.
+X Was ergibt $\mathrm{kg}\cdot\frac{\mathrm{m}}{\mathrm{s^2}}$?
++ Newton
+- Joule
+- Watt
+! Masse mal Beschleunigung ist eine Kraft.
+X Welche Einheit gehört zum Gebiet Atomkern?
++ Becquerel
+- Pascal
+- Candela
+! Pascal: Druck. Candela: Lichtstärke.
+X Wie drückst du $1\ \mathrm{C}$ durch Grundeinheiten aus?
++ $1\ \mathrm{A\,s}$
+- $1\ \frac{\mathrm{A}}{\mathrm{s}}$
+- $1\ \frac{\mathrm{V}}{\mathrm{A}}$
+! Ladung ist Stromstärke mal Zeit. $\frac{\mathrm{V}}{\mathrm{A}}$ ist ein Ohm.
+X Welche Einheit steht für $\frac{\mathrm{J}}{\mathrm{s}}$?
++ Watt
+- Newton
+- Volt
+! Energie pro Zeit ist Leistung.
+FIG 2.0 0
+FIG 1.0 intro
+TPL 2:t6

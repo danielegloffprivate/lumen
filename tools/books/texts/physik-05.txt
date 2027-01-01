@@ -1,0 +1,225 @@
+# Ort, Geschwindigkeit, Beschleunigung | 🚴
+SUM Ort, mittlere und momentane Geschwindigkeit sowie Beschleunigung als Zahl und als Pfeil beschreiben.
+SRC Grund-Wissen – Bewegungen mit konstanter Geschwindigkeit | https://www.grund-wissen.de/physik/mechanik/kinematik/bewegungen-mit-konstanter-geschwindigkeit.html
+SRC Grund-Wissen – Bewegungen mit konstanter Beschleunigung | https://www.grund-wissen.de/physik/mechanik/kinematik/bewegungen-mit-konstanter-beschleunigung.html
+SRC Grund-Wissen – Raumkurve und Massenpunkt | https://www.grund-wissen.de/physik/mechanik/kinematik/raumkurve-und-massenpunkt.html
+SRC Grund-Wissen – Kreisförmige Bewegungen | https://www.grund-wissen.de/physik/mechanik/kinematik/kreisfoermige-bewegungen.html
+LIC CC BY-NC-SA 3.0
+
+== Ort, Weg und mittlere Geschwindigkeit
+FROM 1 3
+HOOK Ein Zug fährt an dir vorbei. Im Zug sitzt jemand still. Oder bewegt er sich doch?
+GOAL Du berechnest die mittlere Geschwindigkeit aus Ort und Zeit.
+T Bewegung heisst: Der **Ort** ändert sich gegenüber einem festen Bezugspunkt. Auf einer geraden Strecke genügt eine Zahl $s$ mit Vorzeichen, zum Beispiel $s=300\ \mathrm{m}$ rechts vom Nullpunkt oder $s=-20\ \mathrm{m}$ links davon. Die Ausdehnung des Körpers lässt du weg und denkst ihn dir als Punkt.
+T Das Zeichen $\Delta$ (Delta) heisst «Änderung»: $\Delta s=s_2-s_1$ und $\Delta t=t_2-t_1$, immer Ende minus Anfang.
+T Die **mittlere Geschwindigkeit** ist Ortsänderung durch Zeit: $\bar v=\frac{\Delta s}{\Delta t}$. Der Strich bedeutet Mittelwert. Bei mehreren Abschnitten in dieselbe Richtung teilst du die ganze Strecke durch die ganze Zeit.
+K $\bar v=\frac{\Delta s}{\Delta t}$, Einheit m/s.
+K Ganze Strecke durch ganze Zeit, nicht Mittelwert der Geschwindigkeiten.
+E Rückwärts :: Von $s_1=50\ \mathrm{m}$ nach $s_2=20\ \mathrm{m}$ in $10\ \mathrm{s}$: $\bar v=\frac{-30\ \mathrm{m}}{10\ \mathrm{s}}=-3\ \mathrm{m/s}$
+D Ort :: Lage eines Körpers gegenüber einem festen Nullpunkt
+D Bezugssystem :: Standpunkt mit Koordinaten, von dem aus du eine Bewegung beschreibst
+D mittlere Geschwindigkeit :: Ortsänderung geteilt durch die Zeit dafür
+D Massenpunkt :: Körper, den man sich auf einen Punkt verkleinert denkt
+M Mittlere Geschwindigkeit :: \bar v=\frac{\Delta s}{\Delta t}=\frac{s_2-s_1}{t_2-t_1} :: Ende minus Anfang, oben und unten.
+B Gleiche Strecken, verschiedene Geschwindigkeiten :: Du fährst $60\ \mathrm{km}$ mit $60\ \mathrm{km/h}$ und $60\ \mathrm{km}$ mit $30\ \mathrm{km/h}$. Wie gross ist $\bar v$? :: $\bar v=40\ \mathrm{km/h}$
+B> Zeit für jedes Stück. :: t_1=\frac{60}{60}\ \mathrm{h}=1\ \mathrm{h},\quad t_2=\frac{60}{30}\ \mathrm{h}=2\ \mathrm{h}
+B> Ganze Strecke durch ganze Zeit. :: \bar v=\frac{120\ \mathrm{km}}{3\ \mathrm{h}}=40\ \frac{\mathrm{km}}{\mathrm{h}}
+S Ort und Änderung
+N Der Nullpunkt ist frei wählbar. Darum ist der Ort allein noch keine Strecke. Erst die **Änderung** $\Delta s$ sagt, wie weit du gekommen bist.
+N Ein negatives $\bar v$ bedeutet: Die Bewegung geht gegen die gewählte positive Richtung.
+Q# Ein Läufer ist bei $t_1=5\ \mathrm{s}$ am Ort $20\ \mathrm{m}$ und bei $t_2=15\ \mathrm{s}$ am Ort $80\ \mathrm{m}$. Wie gross ist $\bar v$ in m/s? :: 60/10 ! $\Delta s=60\ \mathrm{m}$ und $\Delta t=10\ \mathrm{s}$.
+P# Ein Aufzug fährt in $8\ \mathrm{s}$ von $24\ \mathrm{m}$ auf $4\ \mathrm{m}$ Höhe. Wie gross ist $\bar v$ in m/s (mit Vorzeichen, nach oben positiv)? :: -20/8 ! $\Delta s=4-24=-20$, also $-2{,}5$.
+S Mehrere Abschnitte
+N Fährst du je eine Stunde mit $40$ und $80\ \mathrm{km/h}$, sind das $120\ \mathrm{km}$ in $2\ \mathrm{h}$, also $60\ \mathrm{km/h}$. Bei **gleichen Zeiten** ist der Mittelwert richtig, bei gleichen Strecken nicht.
+Q Du fährst $30\ \mathrm{km}$ mit $30\ \mathrm{km/h}$ und $30\ \mathrm{km}$ mit $60\ \mathrm{km/h}$. Wie gross ist $\bar v$?
++ $40\ \mathrm{km/h}$
+- $45\ \mathrm{km/h}$
+- $50\ \mathrm{km/h}$
+! $60\ \mathrm{km}$ in $1{,}5\ \mathrm{h}$. Für das langsame Stück brauchst du länger.
+P# Du gehst $600\ \mathrm{m}$ in $400\ \mathrm{s}$, wartest $100\ \mathrm{s}$ und gehst weitere $300\ \mathrm{m}$ in $100\ \mathrm{s}$ in dieselbe Richtung. Wie gross ist $\bar v$ in m/s? :: 900/600 ! Auch die Wartezeit zählt: $900\ \mathrm{m}$ in $600\ \mathrm{s}$.
+W Ob etwas ruht, hängt vom Bezugssystem ab. :: Im Zug sitzt du still, für jemanden am Bahndamm nicht.
+W Eine mittlere Geschwindigkeit kann negativ sein. :: Dann geht es gegen die positive Richtung.
+F $\Delta s$ heisst Anfangsort minus Endort. :: Umgekehrt: Ende minus Anfang.
+F Die mittlere Geschwindigkeit ist immer der Mittelwert der einzelnen Geschwindigkeiten. :: Das gilt nur bei gleich langen Zeiten.
+C Das Zeichen $\Delta$ bedeutet ___. :: Änderung | Differenz | Unterschied :: Ende minus Anfang.
+Z Ein Velo fährt $12\ \mathrm{km}$ in $40$ Minuten. Wie gross ist $\bar v$?
++ $18\ \mathrm{km/h}$
+- $30\ \mathrm{km/h}$
+- $8\ \mathrm{km/h}$
+! $12\ \mathrm{km}:\frac{2}{3}\ \mathrm{h}=18\ \mathrm{km/h}$.
+X Von $s=-10\ \mathrm{m}$ nach $s=30\ \mathrm{m}$ in $8\ \mathrm{s}$: Wie gross ist $\bar v$?
++ $5\ \mathrm{m/s}$
+- $2{,}5\ \mathrm{m/s}$
+- $3{,}75\ \mathrm{m/s}$
+! $\Delta s=30-(-10)=40\ \mathrm{m}$.
+X Ein Läufer läuft genau eine Runde und ist wieder am Start. Wie gross ist $\Delta s$ zwischen Anfangs- und Endort?
++ null
+- eine Rundenlänge
+- eine halbe Rundenlänge
+! Anfangs- und Endort sind gleich. Der zurückgelegte Weg ist trotzdem eine Runde.
+X Was brauchst du, um einen Ort anzugeben?
++ einen Bezugspunkt
+- eine Geschwindigkeit
+- eine Uhr
+! Ohne Nullpunkt sagt $s=5\ \mathrm{m}$ nichts.
+X Hinweg $20\ \mathrm{km/h}$, Rückweg gleich lang mit $5\ \mathrm{km/h}$. Wie gross ist das Durchschnittstempo?
++ $8\ \mathrm{km/h}$
+- $12{,}5\ \mathrm{km/h}$
+- $10\ \mathrm{km/h}$
+! Zum Beispiel je $20\ \mathrm{km}$: $40\ \mathrm{km}$ in $1+4=5\ \mathrm{h}$.
+TPL 1:t3 1:t4 4:t1 1:h2
+
+== Momentane Geschwindigkeit und Beschleunigung
+FROM 1 2
+HOOK Der Tacho zeigt nicht den Durchschnitt deiner Fahrt, sondern genau jetzt.
+GOAL Du unterscheidest mittlere und momentane Geschwindigkeit und berechnest eine Beschleunigung.
+T Die **momentane Geschwindigkeit** $v$ gilt für einen einzigen Zeitpunkt. Du bekommst sie, wenn du die mittlere Geschwindigkeit über ein immer kürzeres Zeitstück $\Delta t$ berechnest. Die Werte nähern sich dann einer festen Zahl. Das ist, was der Tacho anzeigt.
+T Die **Beschleunigung** sagt, wie schnell sich die Geschwindigkeit ändert: $\bar a=\frac{\Delta v}{\Delta t}$. Ihre Einheit ist $\frac{\mathrm{m/s}}{\mathrm{s}}=\frac{\mathrm{m}}{\mathrm{s^2}}$. Mit $a=2\ \mathrm{m/s^2}$ nimmt $v$ in jeder Sekunde um $2\ \mathrm{m/s}$ zu.
+T Auch hier gibt es beides: $\bar a$ ist die mittlere Beschleunigung über eine Zeitspanne, $a$ die momentane über ein sehr kurzes Zeitstück. Beim Bremsen in positiver Richtung ist $a$ negativ.
+K Mittelwert: über eine Zeitspanne. Momentanwert: $\Delta t$ wird sehr klein.
+K $\bar a=\frac{\Delta v}{\Delta t}$. Vorher km/h in m/s umrechnen.
+E Anfahren :: Von $0$ auf $20\ \mathrm{m/s}$ in $8\ \mathrm{s}$: $\bar a=\frac{20}{8}\ \mathrm{m/s^2}=2{,}5\ \mathrm{m/s^2}$
+D momentane Geschwindigkeit :: Geschwindigkeit in einem einzigen Zeitpunkt
+D Beschleunigung :: Änderung der Geschwindigkeit pro Zeit
+D Grenzwert :: Zahl, der sich die Werte immer mehr nähern, hier für immer kleineres $\Delta t$
+M Mittlere Beschleunigung :: \bar a=\frac{\Delta v}{\Delta t}=\frac{v_2-v_1}{t_2-t_1} :: Endgeschwindigkeit minus Anfangsgeschwindigkeit, durch die Zeit.
+M Momentane Geschwindigkeit :: v=\lim_{\Delta t\to 0}\frac{\Delta s}{\Delta t} :: Lies: Grenzwert, wenn $\Delta t$ gegen null geht.
+B Dem Momentanwert näherkommen :: Ein Wagen rollt so, dass $s=t^2$ gilt ($s$ in m, $t$ in s). Wie schnell ist er genau bei $t=3\ \mathrm{s}$? :: $v=6\ \mathrm{m/s}$
+B> Eine Sekunde lang, von 3 s bis 4 s. :: \frac{16-9}{1}=7
+B> Nur eine Zehntelsekunde. :: \frac{3{,}1^2-9}{0{,}1}=\frac{0{,}61}{0{,}1}=6{,}1
+B> Nur eine Hundertstelsekunde. :: \frac{3{,}01^2-9}{0{,}01}=6{,}01
+B> Die Werte nähern sich 6. :: v=6\ \frac{\mathrm{m}}{\mathrm{s}}
+S Der Momentanwert
+N Im Beispiel kam für $s=t^2$ bei $t=3\ \mathrm{s}$ der Wert $6$ heraus. Allgemein liefert dieselbe Rechnung für $s=k\cdot t^2$ den Wert **$v=2\cdot k\cdot t$**. Das nennt man ableiten.
+N Kontrolle: $k=1$ und $t=3$ gibt $2\cdot 1\cdot 3=6$.
+Q# Für einen Wagen gilt $s=t^2$ (in m und s). Wie gross ist $\bar v$ in m/s zwischen $t=1\ \mathrm{s}$ und $t=3\ \mathrm{s}$? :: (9-1)/2 ! $\frac{9-1}{3-1}=4$.
+P# Für einen Wagen gilt $s=t^2$ ($s$ in m, $t$ in s). Wie gross ist die momentane Geschwindigkeit bei $t=5\ \mathrm{s}$ in m/s? :: 2*5 ! $v=2\cdot 1\cdot 5=10$.
+P Was zeigt ein Tacho an?
++ die momentane Geschwindigkeit
+- die mittlere Geschwindigkeit
+- die momentane Beschleunigung
+! Er misst über ein sehr kurzes Zeitstück.
+S Beschleunigung berechnen
+N Ein Auto fährt $30\ \mathrm{m/s}$ und steht $6\ \mathrm{s}$ später. Dann ist $\bar a=\frac{0-30}{6}=-5\ \mathrm{m/s^2}$. Das **Minus** zeigt das Abbremsen.
+N $a$ sagt nichts darüber, wie schnell etwas ist. Ein Flugzeug mit konstant $900\ \mathrm{km/h}$ geradeaus hat $a=0$.
+Q# Ein Velo wird in $4\ \mathrm{s}$ von $2\ \mathrm{m/s}$ auf $8\ \mathrm{m/s}$ schneller. Wie gross ist $\bar a$ in $\mathrm{m/s^2}$? :: 6/4 ! $\Delta v=6\ \mathrm{m/s}$, geteilt durch $4\ \mathrm{s}$.
+P# Ein Auto beschleunigt in $10\ \mathrm{s}$ aus dem Stand auf $108\ \mathrm{km/h}$. Wie gross ist $\bar a$ in $\mathrm{m/s^2}$? :: 108/3.6/10 ! $108\ \mathrm{km/h}=30\ \mathrm{m/s}$, also $30:10=3$.
+W $a=3\ \mathrm{m/s^2}$ heisst: In jeder Sekunde kommen $3\ \mathrm{m/s}$ dazu. :: Das ist genau die Bedeutung von m/s pro Sekunde.
+W Wer konstant geradeaus fährt, hat die Beschleunigung null. :: $\Delta v=0$.
+F Eine grosse Geschwindigkeit bedeutet eine grosse Beschleunigung. :: Es zählt nur die Änderung von $v$.
+F $a=-2\ \mathrm{m/s^2}$ heisst immer, dass ein Körper bremst. :: Fährt er rückwärts ($v<0$), wird er dadurch schneller.
+C Die Einheit der Beschleunigung ist Meter pro ___. :: Sekunde im Quadrat | Quadratsekunde | Sekunde hoch zwei :: Geschwindigkeit nochmals durch Zeit.
+Z Auf $10\ \mathrm{km}$ brauchst du $10$ Minuten, der Blitzer misst $85\ \mathrm{km/h}$. Was stimmt?
++ Der Blitzer misst etwa den Momentanwert
+- Die Messung muss falsch sein
+- Der Blitzer misst den Mittelwert der Fahrt
+! Der Durchschnitt ist $60\ \mathrm{km/h}$, an einer Stelle darf es mehr sein.
+X Ein Zug bremst in $20\ \mathrm{s}$ von $25$ auf $15\ \mathrm{m/s}$. Wie gross ist $\bar a$?
++ $-0{,}5\ \mathrm{m/s^2}$
+- $0{,}5\ \mathrm{m/s^2}$
+- $-2\ \mathrm{m/s^2}$
+! $\frac{15-25}{20}$.
+X Wie erhältst du die momentane aus der mittleren Geschwindigkeit?
++ $\Delta t$ immer kleiner machen
+- $\Delta t$ immer grösser machen
+- den Mittelwert verdoppeln
+! Übrig bleibt der Grenzwert.
+X Ein Auto beschleunigt mit $2\ \mathrm{m/s^2}$. Nach welcher Zeit ist es $6\ \mathrm{m/s}$ schneller?
++ nach $3\ \mathrm{s}$
+- nach $12\ \mathrm{s}$
+- nach $4\ \mathrm{s}$
+! $\Delta t=\frac{\Delta v}{a}=\frac{6}{2}\ \mathrm{s}$.
+X Für $s=4t^2$ (m, s): Wie gross ist $v$ bei $t=2\ \mathrm{s}$?
++ $16\ \mathrm{m/s}$
+- $8\ \mathrm{m/s}$
+- $32\ \mathrm{m/s}$
+! $v=2\cdot 4\cdot 2=16$. Der Mittelwert von $0$ bis $2\ \mathrm{s}$ wäre nur $8$.
+FIG 4.0 intro
+FIG 2.3 1
+TPL 2:t1 2:t2 2:t3 2:t5 4:t2 4:t3 4:t4 2:h1
+
+== Ort, Geschwindigkeit und Beschleunigung als Pfeile
+FROM 1 3 4
+HOOK Drei Autos verlassen die Kreuzung, alle mit $50\ \mathrm{km/h}$. Nachher sind sie weit auseinander.
+GOAL Du rechnest mit Vektoren und erklärst, warum auch eine Kurve eine Beschleunigung ist.
+T Ein **Skalar** ist eine Grösse, für die eine Zahl mit Einheit genügt: Masse, Zeit, Temperatur, Tempo. Ein **Vektor** hat zusätzlich eine Richtung: Ort, Geschwindigkeit, Beschleunigung, Kraft. Man zeichnet ihn als Pfeil und schreibt ihn mit einem kleinen Pfeil: $\vec v$.
+T In der Ebene schreibst du einen Vektor mit zwei Zahlen, den **Komponenten**: $\vec r=\begin{pmatrix}3\\4\end{pmatrix}\ \mathrm{m}$ heisst $3\ \mathrm{m}$ nach rechts und $4\ \mathrm{m}$ nach oben. Addieren und subtrahieren machst du Zeile für Zeile. Die Länge des Pfeils heisst **Betrag**, nach Pythagoras $|\vec r|=\sqrt{3^2+4^2}=5\ \mathrm{m}$.
+T Die Definitionen bleiben gleich: $\vec v=\frac{\Delta\vec r}{\Delta t}$ und $\vec a=\frac{\Delta\vec v}{\Delta t}$, für den Momentanwert mit sehr kleinem $\Delta t$. Die momentane Geschwindigkeit liegt immer **tangential**, also in Richtung der Bahn. Ändert sich nur die Richtung von $\vec v$, ist das auch eine Beschleunigung.
+K Skalar: Zahl und Einheit. Vektor: dazu eine Richtung.
+K Betrag: $|\vec v|=\sqrt{v_x^2+v_y^2}$. Das ist das Tempo.
+K In jeder Kurve ist $\vec a\neq\vec 0$, auch bei gleichem Tempo.
+E Verschiebung :: Von $A(1 \mid 2)$ nach $B(4 \mid 6)$: $\Delta\vec r=\begin{pmatrix}4-1\\6-2\end{pmatrix}=\begin{pmatrix}3\\4\end{pmatrix}$
+D Ortsvektor :: Pfeil vom Nullpunkt zum Ort des Körpers, Zeichen $\vec r$
+D Skalar :: Grösse ohne Richtung, zum Beispiel Masse oder Zeit
+D Vektor :: Grösse mit Betrag und Richtung, zum Beispiel Geschwindigkeit
+D Betrag :: Länge eines Vektorpfeils, nie negativ
+D tangential :: in Richtung der Bahn; der Pfeil berührt die Kurve nur
+M Betrag :: |\vec v|=\sqrt{v_x^2+v_y^2} :: Die Komponenten sind die Katheten, der Pfeil ist die Hypotenuse.
+M Geschwindigkeit als Vektor :: \vec v=\frac{\Delta\vec r}{\Delta t} :: Jede Komponente wird durch die Zeit geteilt.
+M Beschleunigung als Vektor :: \vec a=\frac{\Delta\vec v}{\Delta t} :: $\Delta\vec v=\vec v_2-\vec v_1$, Zeile für Zeile.
+B Beschleunigung in der Kurve :: Ein Auto fährt zuerst mit $12\ \mathrm{m/s}$ nach Osten und $3\ \mathrm{s}$ später mit $9\ \mathrm{m/s}$ nach Norden. Wie gross ist der Betrag der mittleren Beschleunigung? :: $5\ \mathrm{m/s^2}$
+B> Vektoren aufschreiben (Osten, Norden). :: \vec v_1=\begin{pmatrix}12\\0\end{pmatrix},\quad \vec v_2=\begin{pmatrix}0\\9\end{pmatrix}
+B> Ende minus Anfang. :: \Delta\vec v=\begin{pmatrix}0-12\\9-0\end{pmatrix}=\begin{pmatrix}-12\\9\end{pmatrix}
+B> Durch die Zeit teilen. :: \vec a=\begin{pmatrix}-4\\3\end{pmatrix}\ \frac{\mathrm{m}}{\mathrm{s}^2}
+B> Betrag berechnen. :: |\vec a|=\sqrt{(-4)^2+3^2}=5\ \frac{\mathrm{m}}{\mathrm{s}^2}
+S Komponenten und Betrag
+N Zwei Vektoren sind nur gleich, wenn **Betrag und Richtung** übereinstimmen. $\begin{pmatrix}3\\4\end{pmatrix}$ und $\begin{pmatrix}4\\3\end{pmatrix}$ sind gleich lang, aber verschieden.
+N Ein Minus in einer Komponente bedeutet nach links oder nach unten.
+Q# Wie gross ist der Betrag von $\vec v=\begin{pmatrix}6\\-8\end{pmatrix}\ \mathrm{m/s}$ in m/s? :: 10 ! $\sqrt{36+64}=10$.
+P Ein Ball ist bei $(2 \mid 1)$ und $2\ \mathrm{s}$ später bei $(8 \mid 5)$, in Metern. Wie gross ist $\vec v$ in m/s?
++ $\begin{pmatrix}3\\2\end{pmatrix}$
+- $\begin{pmatrix}6\\4\end{pmatrix}$
+- $\begin{pmatrix}4\\2{,}5\end{pmatrix}$
+! $\Delta\vec r=\begin{pmatrix}6\\4\end{pmatrix}$, durch $2$ geteilt.
+P Welche Grösse ist ein Skalar?
++ die Masse
+- die Kraft
+- die Beschleunigung
+! Masse hat keine Richtung.
+S Die Richtung ändert sich
+N Fährst du mit konstant $30\ \mathrm{km/h}$ im Kreis, bleibt der Betrag gleich, aber der Pfeil $\vec v$ dreht sich. Also ist $\Delta\vec v\neq\vec 0$: Die Bewegung ist **beschleunigt**.
+N Zeigt $\vec a$ in Fahrtrichtung, wirst du schneller. Zeigt $\vec a$ dagegen, wirst du langsamer. Steht $\vec a$ quer, fährst du eine Kurve.
+Q Ein Auto fährt mit konstantem Tempo durch eine Kurve. Was gilt?
++ $\vec v$ ändert sich, $|\vec v|$ nicht
+- weder $\vec v$ noch $|\vec v|$ ändern sich
+- $|\vec v|$ ändert sich, $\vec v$ nicht
+! Die Richtung gehört zum Vektor.
+P Wohin zeigt die momentane Geschwindigkeit auf einer Kreisbahn?
++ entlang der Tangente
+- zum Mittelpunkt
+- vom Mittelpunkt weg
+! Liesse man den Körper los, flöge er in dieser Richtung weiter.
+W Zwei Autos mit $50\ \mathrm{km/h}$ können verschiedene Geschwindigkeitsvektoren haben. :: Wenn sie in verschiedene Richtungen fahren.
+W Der Betrag eines Vektors ist nie negativ. :: Er ist eine Länge.
+F Bei konstantem Tempo ist die Beschleunigung immer null. :: In einer Kurve ändert sich die Richtung von $\vec v$.
+F $\left|\begin{pmatrix}3\\4\end{pmatrix}\right|=7$ :: Nicht addieren, sondern Pythagoras: $\sqrt{9+16}=5$.
+C Eine Grösse mit Betrag und Richtung heisst ___. :: Vektor :: Man zeichnet sie als Pfeil.
+Z Was ist $\begin{pmatrix}5\\-1\end{pmatrix}-\begin{pmatrix}2\\3\end{pmatrix}$?
++ $\begin{pmatrix}3\\-4\end{pmatrix}$
+- $\begin{pmatrix}3\\2\end{pmatrix}$
+- $\begin{pmatrix}7\\2\end{pmatrix}$
+! Zeile für Zeile: $5-2=3$ und $-1-3=-4$.
+X Welche Reihe enthält nur Vektoren?
++ Ort, Geschwindigkeit, Kraft
+- Kraft, Masse, Zeit
+- Geschwindigkeit, Temperatur, Ort
+! Masse, Zeit und Temperatur sind Skalare.
+X $\vec v$ ändert sich in $2\ \mathrm{s}$ von $\begin{pmatrix}4\\0\end{pmatrix}$ auf $\begin{pmatrix}4\\6\end{pmatrix}$ (m/s). Wie gross ist $|\vec a|$?
++ $3\ \mathrm{m/s^2}$
+- $6\ \mathrm{m/s^2}$
+- $2\ \mathrm{m/s^2}$
+! $\Delta\vec v=\begin{pmatrix}0\\6\end{pmatrix}$, geteilt durch $2\ \mathrm{s}$.
+X Die Beschleunigung zeigt genau gegen die Geschwindigkeit. Was passiert?
++ Der Körper wird langsamer
+- Der Körper fährt eine Kurve
+- Der Körper wird schneller
+! Für eine Kurve müsste ein Teil von $\vec a$ quer stehen.
+X Du gehst $6\ \mathrm{m}$ nach Osten und $8\ \mathrm{m}$ nach Norden. Wie gross ist der Betrag deiner Verschiebung?
++ $10\ \mathrm{m}$
+- $14\ \mathrm{m}$
+- $2\ \mathrm{m}$
+! $\sqrt{6^2+8^2}=10$. Der Weg ist $14\ \mathrm{m}$ lang.
+FIG 1.0 intro
+FIG 3.2 0
+FIG 1.3 1
+TPL 1:t5 2:t4 3:t1 3:t2 3:t3 3:t4 1:h1

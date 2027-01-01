@@ -1,0 +1,215 @@
+# Einheiten und signifikante Stellen | 🧮
+SUM Mit Einheiten rechnen, Formeln mit Einheiten prüfen und Resultate mit sinnvoll vielen Stellen angeben.
+SRC Grund-Wissen – Einleitung | https://www.grund-wissen.de/physik/einleitung.html
+SRC Serlo – Geltende Ziffern | https://de.serlo.org/mathe/1923/geltende-ziffern
+LIC CC BY-NC-SA 3.0
+
+== Mit Einheiten rechnen und umrechnen
+FROM 1
+HOOK $2\ \mathrm{km}$ plus $300\ \mathrm{m}$ sind nicht $302$. Aber was sonst?
+GOAL Du rechnest Längen, Flächen, Volumen und Geschwindigkeiten in andere Einheiten um.
+T Addieren und subtrahieren darfst du nur Grössen mit **derselben Einheit**. Rechne darum zuerst um: $2\ \mathrm{km}+300\ \mathrm{m}=2000\ \mathrm{m}+300\ \mathrm{m}=2300\ \mathrm{m}$.
+T Multiplizieren und dividieren darfst du immer. Du rechnest die Zahlen und die Einheiten getrennt: $\frac{12\ \mathrm{m}}{4\ \mathrm{s}}=3\ \frac{\mathrm{m}}{\mathrm{s}}$.
+T Bei Flächen und Volumen musst du den Umrechnungsfaktor **mitpotenzieren**: $1\ \mathrm{m^2}=(100\ \mathrm{cm})^2=10\,000\ \mathrm{cm^2}$ und $1\ \mathrm{m^3}=(100\ \mathrm{cm})^3=1\,000\,000\ \mathrm{cm^3}$.
+K Vor dem Addieren auf dieselbe Einheit bringen.
+K Von km/h nach m/s: durch $3{,}6$ teilen. Von m/s nach km/h: mal $3{,}6$.
+K Fläche: Faktor im Quadrat. Volumen: Faktor hoch drei.
+E Geschwindigkeit :: $72\ \mathrm{km/h}=\frac{72\,000\ \mathrm{m}}{3600\ \mathrm{s}}=20\ \mathrm{m/s}$
+D Umrechnungsfaktor :: Zahl, mit der du beim Wechsel der Einheit multiplizierst
+D Quadratmeter :: Fläche eines Quadrats mit Seite $1\ \mathrm{m}$
+D Liter :: Volumen $1\ \mathrm{dm^3}=1000\ \mathrm{cm^3}$
+M Geschwindigkeit umrechnen :: 1\ \frac{\mathrm{m}}{\mathrm{s}}=3{,}6\ \frac{\mathrm{km}}{\mathrm{h}} :: $3600\ \mathrm{m}$ in einer Stunde sind $3{,}6\ \mathrm{km}$.
+B Von km/h nach m/s :: Rechne $90\ \mathrm{km/h}$ in m/s um. :: $25\ \mathrm{m/s}$
+B> Kilometer und Stunde ersetzen. :: 90\ \frac{\mathrm{km}}{\mathrm{h}}=\frac{90\cdot 1000\ \mathrm{m}}{3600\ \mathrm{s}}
+B> Kürzen: 1000 durch 3600 ist 1 durch 3,6. :: \frac{90}{3{,}6}\ \frac{\mathrm{m}}{\mathrm{s}}=25\ \frac{\mathrm{m}}{\mathrm{s}}
+S Längen und Geschwindigkeiten
+N Ein Kilometer hat $1000$ Meter, eine Stunde $3600$ Sekunden. Darum gilt $36\ \mathrm{km/h}=10\ \mathrm{m/s}$. Die Zahl in m/s ist **immer kleiner** als die in km/h.
+Q# Wie viele Meter sind $4\ \mathrm{km}+50\ \mathrm{m}$? :: 4050 ! $4000\ \mathrm{m}+50\ \mathrm{m}$.
+P# Rechne $54\ \mathrm{km/h}$ in m/s um. :: 54/3.6 ! $54:3{,}6=15$.
+P# Rechne $5\ \mathrm{m/s}$ in km/h um. :: 5*3.6 ! $5\cdot 3{,}6=18$.
+S Flächen und Volumen
+N Ein Quadrat mit Seite $1\ \mathrm{m}$ hat auf jeder Seite $100\ \mathrm{cm}$. Hinein passen $100\cdot 100$ kleine Quadrate. Der Faktor kommt also **zweimal** vor.
+N Beim Würfel kommt er dreimal vor. Umgekehrt ist $1\ \mathrm{cm^3}=\frac{1}{1\,000\,000}\ \mathrm{m^3}$.
+Q Wie viele $\mathrm{mm^2}$ sind $1\ \mathrm{cm^2}$?
++ $100$
+- $10$
+- $1000$
+! $(10\ \mathrm{mm})^2=100\ \mathrm{mm^2}$.
+P# Wie viele $\mathrm{cm^2}$ sind $0{,}5\ \mathrm{m^2}$? :: 0.5*10000 ! $0{,}5\cdot 10\,000=5000$.
+P# Wie viele Liter sind $2\ \mathrm{m^3}$? :: 2000 ! $1\ \mathrm{m^3}=(10\ \mathrm{dm})^3=1000\ \mathrm{dm^3}$.
+W $3\ \mathrm{m}\cdot 2\ \mathrm{m}=6\ \mathrm{m^2}$ :: Auch die Einheiten werden multipliziert.
+W $100\ \mathrm{km/h}$ sind weniger als $30\ \mathrm{m/s}$. :: $100:3{,}6\approx 27{,}8$.
+F $1\ \mathrm{km^2}=1000\ \mathrm{m^2}$ :: $(1000\ \mathrm{m})^2=1\,000\,000\ \mathrm{m^2}$.
+F $5\ \mathrm{kg}+2\ \mathrm{m}=7\ \mathrm{kg\,m}$ :: Masse und Länge kann man nicht addieren.
+C Um m/s in km/h umzurechnen, multiplizierst du mit ___. :: 3,6 | 3.6 :: $3600$ geteilt durch $1000$.
+Z Ein Auto fährt $30\ \mathrm{m/s}$. Ist das auf der Autobahn (Limite $120\ \mathrm{km/h}$) erlaubt?
++ Ja, das sind $108\ \mathrm{km/h}$
+- Nein, das sind $130\ \mathrm{km/h}$
+- Ja, das sind $83\ \mathrm{km/h}$
+! $30\cdot 3{,}6=108$.
+X Was ergibt $1{,}2\ \mathrm{m}+30\ \mathrm{cm}$?
++ $1{,}5\ \mathrm{m}$
+- $31{,}2\ \mathrm{m}$
+- $4{,}2\ \mathrm{m}$
+! $30\ \mathrm{cm}=0{,}3\ \mathrm{m}$.
+X Wie viele $\mathrm{cm^3}$ hat ein Würfel mit Kante $2\ \mathrm{m}$?
++ $8\,000\,000$
+- $800$
+- $80\,000$
+! $(200\ \mathrm{cm})^3=8\,000\,000\ \mathrm{cm^3}$.
+X Wie viel sind $126\ \mathrm{km/h}$?
++ $35\ \mathrm{m/s}$
+- $453{,}6\ \mathrm{m/s}$
+- $12{,}6\ \mathrm{m/s}$
+! $126:3{,}6=35$.
+X Was darfst du nicht rechnen?
++ $3\ \mathrm{m}+2\ \mathrm{s}$
+- $3\ \mathrm{m}:2\ \mathrm{s}$
+- $3\ \mathrm{m}\cdot 2\ \mathrm{s}$
+! Verschiedene Grössen kann man multiplizieren und dividieren, aber nicht addieren.
+FIG 1.0 intro
+FIG 1.1 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:h2
+
+== Formeln mit Einheiten prüfen
+FROM 1
+HOOK Ein kurzer Blick auf die Einheiten findet die Hälfte aller Formelfehler.
+GOAL Du prüfst mit den Einheiten, ob eine Formel stimmen kann.
+T Die **Dimension** einer Grösse sagt, welcher Art sie ist: Länge, Zeit, Masse oder eine Mischung davon. $5\ \mathrm{km}$ und $3\ \mathrm{cm}$ haben dieselbe Dimension «Länge», obwohl die Einheiten verschieden sind.
+T In jeder richtigen Formel haben beide Seiten dieselbe Dimension. Das prüfst du, indem du für jede Grösse die SI-Einheit einsetzt und kürzt. Das heisst **Einheitenkontrolle**.
+T Passen die Einheiten nicht, ist die Formel sicher falsch. Passen sie, kann trotzdem noch eine Zahl wie $\frac{1}{2}$ fehlen, denn reine Zahlen haben keine Einheit.
+K Beide Seiten einer Formel haben dieselbe Einheit.
+K Falsche Einheit heisst falsche Formel. Richtige Einheit ist noch kein Beweis.
+E Weg aus $v$ und $t$ :: $s=v\cdot t$: $\frac{\mathrm{m}}{\mathrm{s}}\cdot\mathrm{s}=\mathrm{m}$. Das passt zu einer Länge.
+D Dimension :: Art einer Grösse, zum Beispiel Länge oder Länge pro Zeit
+D Einheitenkontrolle :: Einheiten in eine Formel einsetzen und beide Seiten vergleichen
+D dimensionslos :: ohne Einheit, zum Beispiel $\pi$ oder ein Verhältnis zweier Längen
+M Einheit der Beschleunigung :: [a]=\frac{\mathrm{m/s}}{\mathrm{s}}=\frac{\mathrm{m}}{\mathrm{s}^2} :: Die eckige Klammer bedeutet «Einheit von».
+B Stimmt die Formel? :: Jemand schreibt für die Energie $E=m\cdot v$. Kann das sein? Energie hat die Einheit $\mathrm{J}=\frac{\mathrm{kg\,m^2}}{\mathrm{s^2}}$. :: Nein, $m\cdot v$ ist keine Energie.
+B> Einheiten von rechts einsetzen. :: [m\cdot v]=\mathrm{kg}\cdot\frac{\mathrm{m}}{\mathrm{s}}
+B> Mit der Einheit von links vergleichen. :: \frac{\mathrm{kg}\cdot\mathrm{m}}{\mathrm{s}}\neq\frac{\mathrm{kg}\cdot\mathrm{m}^2}{\mathrm{s}^2}
+B> Mit $v^2$ passt es. :: [m\cdot v^2]=\frac{\mathrm{kg}\cdot\mathrm{m}^2}{\mathrm{s}^2}
+S Einheiten einsetzen und kürzen
+N Du weisst nicht mehr, ob $t=\frac{s}{v}$ oder $t=\frac{v}{s}$ gilt? Setze ein: $\frac{\mathrm{m}}{\mathrm{m/s}}=\mathrm{s}$. Das ist eine **Zeit**, also stimmt die erste Formel.
+N Durch einen Bruch teilst du, indem du mit dem Kehrwert multiplizierst: $\mathrm{m}\cdot\frac{\mathrm{s}}{\mathrm{m}}=\mathrm{s}$.
+Q Welche Einheit hat $\frac{v}{t}$?
++ $\frac{\mathrm{m}}{\mathrm{s^2}}$
+- $\mathrm{m}$
+- $\frac{\mathrm{m^2}}{\mathrm{s}}$
+! $\frac{\mathrm{m}}{\mathrm{s}}:\mathrm{s}=\frac{\mathrm{m}}{\mathrm{s^2}}$.
+P Welcher Term kann eine Länge sein? ($a$ ist eine Beschleunigung, $t$ eine Zeit.)
++ $a\cdot t^2$
+- $a\cdot t$
+- $\frac{a}{t}$
+! $\frac{\mathrm{m}}{\mathrm{s^2}}\cdot\mathrm{s^2}=\mathrm{m}$.
+S Was die Kontrolle nicht sieht
+N $A=\pi r^2$ und $A=r^2$ haben beide die Einheit $\mathrm{m^2}$. Die **Zahl** $\pi$ fällt bei der Kontrolle nicht auf.
+Q Die Einheiten einer Formel stimmen links und rechts überein. Was folgt?
++ Die Formel kann richtig sein
+- Die Formel ist sicher richtig
+- Die Formel gilt nur in SI-Einheiten
+! Ein fehlender Zahlenfaktor bleibt unentdeckt.
+P# In $s=k\cdot t^x$ ist $s$ ein Weg, $t$ eine Zeit und $k$ hat die Einheit $\frac{\mathrm{m}}{\mathrm{s^3}}$. Wie gross muss $x$ sein? :: 3 ! $\frac{\mathrm{m}}{\mathrm{s^3}}\cdot\mathrm{s^3}=\mathrm{m}$.
+W $2\ \mathrm{h}$ und $7\ \mathrm{s}$ haben dieselbe Dimension. :: Beides sind Zeiten.
+W Ein Verhältnis zweier Massen hat keine Einheit. :: Kilogramm durch Kilogramm kürzt sich.
+F $V=\pi r^2$ kann das Volumen einer Kugel sein. :: $r^2$ gibt Quadratmeter, ein Volumen braucht Kubikmeter.
+F Stimmt die Einheit, stimmt auch jeder Zahlenfaktor. :: Zahlen wie $\frac{1}{2}$ haben keine Einheit und fallen nicht auf.
+C Meter geteilt durch Meter pro Sekunde ergibt die Einheit ___. :: Sekunde | s | Sekunden :: Weg durch Geschwindigkeit.
+Z Welche Formel für die Dichte $\rho$ (Einheit $\mathrm{kg/m^3}$) ist möglich?
++ $\rho=\frac{m}{V}$
+- $\rho=m\cdot V$
+- $\rho=\frac{V}{m}$
+! Kilogramm durch Kubikmeter.
+X Welche Einheit hat $\frac{v^2}{r}$, wenn $r$ eine Länge ist?
++ $\frac{\mathrm{m}}{\mathrm{s^2}}$
+- $\frac{\mathrm{m^2}}{\mathrm{s^2}}$
+- $\frac{1}{\mathrm{s}}$
+! $\frac{\mathrm{m^2}}{\mathrm{s^2}}:\mathrm{m}$.
+X Welche Formel für eine Geschwindigkeit ist sicher falsch?
++ $v=a\cdot t^2$
+- $v=2\cdot a\cdot t$
+- $v=\frac{s}{t}$
+! $a\cdot t^2$ hat die Einheit Meter. Bei $2at$ passt die Einheit, auch wenn die Zahl $2$ falsch sein kann.
+X Welche Dimension hat $\frac{\mathrm{Volumen}}{\mathrm{Fläche}}$?
++ Länge
+- Fläche
+- keine
+! $\frac{\mathrm{m^3}}{\mathrm{m^2}}=\mathrm{m}$.
+X Was heisst «dimensionslos»?
++ ohne Einheit
+- sehr klein
+- nicht messbar
+! Zum Beispiel $\pi$ oder ein Verhältnis gleicher Grössen.
+TPL 1:t6
+
+== Signifikante Stellen
+FROM 2 @ Serlo – Geltende Ziffern, CC BY-SA 4.0
+HOOK Der Taschenrechner zeigt zehn Ziffern. Die meisten davon sind nichts wert.
+GOAL Du zählst signifikante Stellen und rundest Resultate passend.
+T **Signifikante Stellen** sind die Ziffern einer Zahl, die etwas über die Genauigkeit sagen. Man nennt sie auch geltende Ziffern. Du zählst ab der ersten Ziffer, die nicht null ist, bis zur letzten angegebenen Ziffer. Das Komma spielt keine Rolle.
+T Nullen am Anfang zählen nicht, Nullen dazwischen und am Ende nach dem Komma schon: $0{,}0205$ hat $3$ Stellen, $15{,}0$ hat auch $3$. Bei einer Zahl mit Zehnerpotenz zählt nur der Teil davor.
+T Beim Multiplizieren und Dividieren rundest du das Resultat auf so viele Stellen, wie die **ungenauste Angabe** hat. Beim Addieren und Subtrahieren zählt die Angabe mit den wenigsten Nachkommastellen. Runde immer erst am Schluss.
+K Zählen ab der ersten Ziffer, die nicht null ist.
+K Mal und geteilt: wenigste signifikante Stellen. Plus und minus: wenigste Nachkommastellen.
+K Erst das Schlussresultat runden.
+E Fläche :: $3{,}21\ \mathrm{m}\cdot 2{,}4\ \mathrm{m}=7{,}704\ \mathrm{m^2}\approx 7{,}7\ \mathrm{m^2}$, denn $2{,}4$ hat nur zwei Stellen.
+D signifikante Stellen :: Ziffern ab der ersten von null verschiedenen bis zur letzten angegebenen
+D Endnull :: Null am Schluss nach dem Komma; sie zählt, weil sie gemessen wurde
+D Rundungsfehler :: Abweichung, die durch das Runden entsteht
+B Geschwindigkeit mit sinnvollen Stellen :: Ein Wagen fährt $12{,}5\ \mathrm{m}$ in $3{,}4\ \mathrm{s}$. Gib die Geschwindigkeit an. :: $v\approx 3{,}7\ \mathrm{m/s}$
+B> Ausrechnen. :: \frac{12{,}5}{3{,}4}=3{,}676\ldots
+B> Stellen zählen: $12{,}5$ hat drei, $3{,}4$ hat zwei. :: \text{kleinere Anzahl: }2
+B> Auf zwei Stellen runden. :: v\approx 3{,}7\ \frac{\mathrm{m}}{\mathrm{s}}
+S Stellen zählen
+N $0{,}0040$: Die Nullen vorne zählen nicht. Ab der $4$ sind es zwei Ziffern, also **zwei Stellen**.
+N Bei $4500\ \mathrm{m}$ bleibt offen, ob die Nullen gemessen sind. Klar wird es mit einer Zehnerpotenz: $4{,}5\cdot 10^3\ \mathrm{m}$ hat zwei Stellen, $4{,}500\cdot 10^3\ \mathrm{m}$ hat vier.
+Q# Wie viele signifikante Stellen hat $0{,}0307$? :: 3 ! Gezählt werden $3$, $0$ und $7$.
+P# Wie viele signifikante Stellen hat $20{,}50$? :: 4 ! Zwischennull und Endnull zählen.
+P# Runde $0{,}04672$ auf zwei signifikante Stellen. :: 0.047 ! Die ersten zwei Ziffern sind $4$ und $6$, danach kommt eine $7$: aufrunden.
+S Resultate runden
+N $12{,}4\ \mathrm{m}+3{,}256\ \mathrm{m}=15{,}656\ \mathrm{m}$. Von $12{,}4$ kennst du nur **eine Nachkommastelle**, also $15{,}7\ \mathrm{m}$.
+N Genau gezählte Zahlen und Faktoren in Formeln, etwa die $2$ in $2r$, sind exakt. Sie beschränken die Stellen nicht.
+Q Wie gibst du $6{,}25\ \mathrm{m}\cdot 1{,}3\ \mathrm{m}$ an?
++ $8{,}1\ \mathrm{m^2}$
+- $8{,}125\ \mathrm{m^2}$
+- $8\ \mathrm{m^2}$
+! $1{,}3$ hat zwei signifikante Stellen.
+P# Addiere die Messwerte $8{,}35\ \mathrm{m}$ und $2{,}1\ \mathrm{m}$ und runde sinnvoll. Wie viele Meter sind es? Gib eine Nachkommastelle an. :: 10.5 ! $10{,}45$ wird auf eine Nachkommastelle zu $10{,}5$ gerundet.
+W $0{,}50\ \mathrm{m}$ ist genauer angegeben als $0{,}5\ \mathrm{m}$. :: Zwei statt eine signifikante Stelle.
+W $4{,}07\cdot 10^{-5}$ hat drei signifikante Stellen. :: Es zählt nur $4{,}07$.
+F $0{,}003$ hat vier signifikante Stellen. :: Nullen am Anfang zählen nicht, es ist eine.
+F Zwischenresultate rundest du am besten sofort. :: So sammeln sich Rundungsfehler. Runde erst am Schluss.
+C Die Zahl $7{,}00$ hat ___ signifikante Stellen. :: 3 | drei :: Endnullen nach dem Komma zählen.
+Z Welche Zahl hat genau zwei signifikante Stellen?
++ $0{,}012$
+- $0{,}102$
+- $1{,}20$
+! Bei $0{,}012$ zählen nur $1$ und $2$. Die anderen haben drei.
+X Runde $73{,}846$ auf drei signifikante Stellen.
++ $73{,}8$
+- $73{,}846$
+- $73{,}85$
+! Nach $7$, $3$, $8$ folgt eine $4$: abrunden.
+X $36{,}0\ \mathrm{m}$ in $7{,}0\ \mathrm{s}$: Wie gibst du $v$ an?
++ $5{,}1\ \mathrm{m/s}$
+- $5{,}14\ \mathrm{m/s}$
+- $5\ \mathrm{m/s}$
+! $7{,}0$ hat zwei Stellen, und $36:7=5{,}142\ldots$
+X Wie viele signifikante Stellen hat $0{,}1002$?
++ $4$
+- $5$
+- $2$
+! Die Null vor dem Komma zählt nicht, die Zwischennullen zählen.
+X Die Waage zeigt $2{,}45\ \mathrm{kg}$, eine andere $0{,}3\ \mathrm{kg}$. Wie gibst du die Summe an?
++ $2{,}8\ \mathrm{kg}$
+- $2{,}75\ \mathrm{kg}$
+- $3\ \mathrm{kg}$
+! Eine Nachkommastelle ist gesichert: $2{,}75\approx 2{,}8$.
+FIG 2.0 intro
+FIG 2.1 1
+TPL {"id": "t1", "title": "Auf signifikante Stellen runden", "skill": "Runden", "difficulty": 1, "text": "Runde $ {x} $ auf 2 signifikante Stellen.", "params": [{"name": "N", "min": 101, "max": 999, "step": 1, "exclude": []}], "derived": [{"name": "x", "expr": "N/10000"}, {"name": "r", "expr": "round(x, 3)"}], "constraints": ["N - 10*floor(N/10) != 5", "N - 10*floor(N/10) != 0", "abs(r*100 - round(r*100)) > 0.01"], "answers": [{"label": "gerundet", "kind": "number", "exprs": ["r"], "vars": [], "display": "{r}"}], "hint": "Führende Nullen zählen nicht; zähle ab der ersten Ziffer, die nicht null ist.", "steps": ["Die Nullen vor der ersten Ziffer ungleich null zählen nicht. Die zwei signifikanten Stellen enden bei der dritten Nachkommastelle.", "Auf 3 Nachkommastellen runden: $ {x} \\approx {r} $."]}
+TPL {"id": "t2", "title": "Addition mit Nachkommastellen", "skill": "Addition", "difficulty": 1, "text": "Addiere die Messwerte $ {a}\\text{\\,m} $ und $ {b}\\text{\\,m} $ mit sinnvoller Genauigkeit.", "params": [{"name": "a", "min": 10.1, "max": 50.9, "step": 0.1, "exclude": []}, {"name": "b", "min": 1.01, "max": 9.99, "step": 0.01, "exclude": []}], "derived": [{"name": "s", "expr": "a+b"}, {"name": "r", "expr": "round(s, 1)"}], "constraints": ["abs(a - round(a)) > 0.01", "abs(10*b - round(10*b)) > 0.01", "abs(s*10 - floor(s*10) - 0.5) > 0.1", "abs(r - round(r)) > 0.01"], "answers": [{"label": "Summe in m", "kind": "number", "exprs": ["r"], "vars": [], "display": "{r}\\text{\\,m}"}], "hint": "Welcher Summand hat die wenigsten Nachkommastellen?", "steps": ["Exakt: $ {a} + {b} = {s} $.", "$ {a} $ hat nur 1 Nachkommastelle, also auf 1 Nachkommastelle runden: $ {r}\\text{\\,m} $."]}
+TPL {"id": "t3", "title": "Multiplikation mit signifikanten Stellen", "skill": "Multiplikation", "difficulty": 2, "text": "Ein Rechteck misst $ {a}\\text{\\,m} $ mal $ {b}\\text{\\,m} $. Gib die Fläche mit sinnvoller Genauigkeit an.", "params": [{"name": "a", "min": 1.01, "max": 9.99, "step": 0.01, "exclude": []}, {"name": "b", "min": 1.1, "max": 9.9, "step": 0.1, "exclude": []}], "derived": [{"name": "P", "expr": "a*b"}, {"name": "k", "expr": "1 - floor(log(P))"}, {"name": "r", "expr": "round(P, k)"}], "constraints": ["abs(10*a - round(10*a)) > 0.01", "abs(b - round(b)) > 0.01", "abs(P*10^k - floor(P*10^k) - 0.5) > 0.05", "abs(r*10^(k-1) - round(r*10^(k-1))) > 0.001"], "answers": [{"label": "A in m²", "kind": "number", "exprs": ["r"], "vars": [], "display": "{r}\\text{\\,m}^2"}], "hint": "Welcher Faktor hat die wenigsten signifikanten Stellen?", "steps": ["Exakt: $ {a} \\cdot {b} = {P} $.", "$ {a} $ hat 3, $ {b} $ hat 2 signifikante Stellen; also 2 signifikante Stellen: $ A \\approx {r}\\text{\\,m}^2 $."]}
+TPL {"id": "t4", "title": "Division mit signifikanten Stellen", "skill": "Division", "difficulty": 2, "text": "Ein Wagen fährt $ {s}\\text{\\,m} $ in $ {t}\\text{\\,s} $. Gib die mittlere Geschwindigkeit mit sinnvoller Genauigkeit an.", "params": [{"name": "s", "min": 10.1, "max": 99.9, "step": 0.1, "exclude": []}, {"name": "t", "min": 11, "max": 99, "step": 1, "exclude": []}], "derived": [{"name": "v", "expr": "s/t"}, {"name": "k", "expr": "1 - floor(log(v))"}, {"name": "r", "expr": "round(v, k)"}], "constraints": ["abs(s - round(s)) > 0.01", "t - 10*floor(t/10) != 0", "abs(v*10^k - floor(v*10^k) - 0.5) > 0.05", "abs(r*10^(k-1) - round(r*10^(k-1))) > 0.001"], "answers": [{"label": "v in m/s", "kind": "number", "exprs": ["r"], "vars": [], "display": "{r}\\text{\\,m/s}"}], "hint": "$v = \\frac{s\\,}{t\\,}$; die Zeit hat nur 2 signifikante Stellen.", "steps": ["Exakt: $ v = \\frac{{s}\\text{\\,m}}{{t}\\text{\\,s}} \\approx {v}\\text{\\,m/s} $.", "$ {s} $ hat 3, $ {t} $ hat 2 signifikante Stellen; auf 2 runden: $ v \\approx {r}\\text{\\,m/s} $."]}
+TPL {"id": "t5", "title": "Exakter Faktor", "skill": "Exakte Zahlen", "difficulty": 2, "text": "Es liegen $ {n} $ gleiche Bretter hintereinander, jedes $ {a}\\text{\\,m} $ lang (gemessen). Wie lang ist die Reihe?", "params": [{"name": "n", "min": 2, "max": 3, "step": 1, "exclude": []}, {"name": "a", "min": 1.01, "max": 3.33, "step": 0.01, "exclude": []}], "derived": [{"name": "L", "expr": "round(n*a, 2)"}], "constraints": ["abs(10*a - round(10*a)) > 0.01", "abs(10*L - round(10*L)) > 0.01"], "answers": [{"label": "L in m", "kind": "number", "exprs": ["L"], "vars": [], "display": "{L}\\text{\\,m}"}], "hint": "Die Anzahl Bretter ist exakt und begrenzt die Genauigkeit nicht.", "steps": ["$ L = {n} \\cdot {a}\\text{\\,m} = {L}\\text{\\,m} $.", "Die Anzahl ist exakt; das Resultat behält die 3 signifikanten Stellen von $ {a} $: $ {L}\\text{\\,m} $."]}
+TPL 2:h2

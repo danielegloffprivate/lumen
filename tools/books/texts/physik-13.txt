@@ -1,0 +1,153 @@
+# Kräfte und Beschleunigung: gerade und im Kreis | 🛝
+SUM Aus allen Kräften die Beschleunigung auf gerader Bahn bestimmen und die Kraft berechnen, die einen Körper auf der Kreisbahn hält.
+SRC Grund-Wissen – Mechanische Kräfte | https://www.grund-wissen.de/physik/mechanik/dynamik/mechanische-kraefte.html
+SRC Grund-Wissen – Arten mechanischer Kräfte | https://www.grund-wissen.de/physik/mechanik/dynamik/arten-mechanischer-kraefte.html
+LIC CC BY-NC-SA 3.0
+
+== Kräfte auf gerader Bahn
+FROM 1 2
+HOOK Fährt der Lift nach oben an, zeigt die Waage ein paar Kilogramm mehr. Deine Masse ist gleich geblieben.
+GOAL Du bestimmst aus den Kräften die Beschleunigung einer geradlinigen Bewegung und umgekehrt.
+T Bei einer **geradlinigen Bewegung** liegen Resultierende und Beschleunigung auf der Bahn. Zeigt $\vec F_{res}$ in Fahrtrichtung, wird der Körper schneller. Zeigt sie dagegen, wird er langsamer. Ist sie null, bleibt $v$ konstant.
+T Das Vorgehen ist immer gleich: alle Kräfte einzeichnen, eine positive Richtung wählen, $F_{res}$ mit Vorzeichen ausrechnen, durch die ganze bewegte Masse teilen.
+T Fällt ein Körper durch die Luft, wächst der Luftwiderstand mit dem Tempo. Die Beschleunigung nimmt ab, bis Luftwiderstand und Gewichtskraft gleich gross sind. Dann fällt er mit konstantem Tempo weiter.
+K Zuerst $F_{res}$, dann $a=\frac{F_{res}}{m}$.
+K $a$ zeigt immer in Richtung von $F_{res}$, nicht unbedingt in Richtung von $v$.
+E Auto :: $m=1500\ \mathrm{kg}$, Antrieb $4000\ \mathrm{N}$, Widerstand $1000\ \mathrm{N}$: $a=\frac{3000}{1500}\ \mathrm{m/s^2}=2\ \mathrm{m/s^2}$
+D Antriebskraft :: Kraft, die ein Fahrzeug vorwärts treibt
+D Fahrwiderstand :: alle bremsenden Kräfte zusammen, vor allem Luft- und Rollwiderstand
+D Grenzgeschwindigkeit :: konstantes Tempo, bei dem der Luftwiderstand die Gewichtskraft aufhebt
+M Mit Antrieb und Widerstand :: a=\frac{F_{An}-F_W}{m} :: Widerstand mit Minus, weil er nach hinten zeigt.
+M Kraft im Lift :: F_N=m\,(g+a) :: $a$ nach oben positiv. Beim Beschleunigen nach unten ist $a$ negativ.
+B Bremsweg aus der Kraft :: Ein Auto ($1200\ \mathrm{kg}$) fährt $20\ \mathrm{m/s}$. Die Bremskraft ist $6000\ \mathrm{N}$. Wie lang ist der Bremsweg? :: $40\ \mathrm{m}$
+B> Beschleunigung aus der Kraft. :: a=\frac{6000}{1200}=5\ \frac{\mathrm{m}}{\mathrm{s}^2}
+B> Bremsweg. :: s=\frac{v_0^2}{2a}=\frac{400}{10}=40\ \mathrm{m}
+S Antrieb, Widerstand, Bremsen
+N Will das Auto sein Tempo nur halten, genügt ein Antrieb **gleich gross wie der Widerstand**. Erst was darüber liegt, beschleunigt.
+Q# Ein Wagen ($800\ \mathrm{kg}$) soll mit $1{,}5\ \mathrm{m/s^2}$ anfahren. Der Widerstand beträgt $300\ \mathrm{N}$. Welche Antriebskraft in N braucht es? :: 800*1.5+300 ! $1200+300=1500$.
+P# Ein Auto mit $1500\ \mathrm{kg}$ bremst in $4\ \mathrm{s}$ von $24\ \mathrm{m/s}$ auf null. Wie gross ist der Betrag der Bremskraft in N? :: 1500*24/4 ! $a=6\ \mathrm{m/s^2}$, mal $1500$ gibt $9000$.
+P Ein Auto fährt vorwärts, die Resultierende zeigt nach hinten. Was passiert?
++ Es wird langsamer
+- Es fährt sofort rückwärts
+- Es fährt gleich schnell weiter
+! $\vec a$ zeigt nach hinten, $v$ nimmt ab.
+S Senkrecht: Lift und freier Fall
+N Im Lift drückt der Boden mit $F_N$ nach oben, die Erde zieht mit $mg$ nach unten: $F_N-mg=m\cdot a$. Beim **Anfahren nach oben** ist $F_N>mg$, bei konstantem Tempo ist $F_N=mg$.
+Q# Eine Person ($60\ \mathrm{kg}$) steht im Lift, der mit $1{,}19\ \mathrm{m/s^2}$ nach oben beschleunigt ($g=9{,}81\ \mathrm{m/s^2}$). Mit welcher Kraft in N drückt der Boden auf sie? :: 60*(9.81+1.19) ! $60\cdot 11=660$.
+P Ein Lift fährt mit konstantem Tempo nach oben. Wie gross ist die Kraft $F_N$ des Bodens auf dich?
++ gleich gross wie die Gewichtskraft
+- grösser als die Gewichtskraft
+- kleiner als die Gewichtskraft
+! Die Richtung spielt keine Rolle, es zählt nur die Beschleunigung.
+P Eine Fallschirmspringerin fällt bei geschlossenem Schirm immer schneller. Was passiert mit ihrer Beschleunigung?
++ Sie nimmt ab
+- Sie nimmt zu
+- Sie bleibt gleich $g$
+! Der Luftwiderstand wächst, die Resultierende wird kleiner.
+W Ein Körper kann sich nach oben bewegen, während die Resultierende nach unten zeigt. :: Zum Beispiel ein hochgeworfener Ball.
+W Bei Grenzgeschwindigkeit ist die Beschleunigung null. :: Gewichtskraft und Luftwiderstand heben sich auf.
+F Um konstant $100\ \mathrm{km/h}$ zu fahren, muss der Antrieb grösser sein als der Widerstand. :: Gleich gross genügt.
+F Bremst ein Lift auf der Fahrt nach oben ab, fühlst du dich schwerer. :: $a$ zeigt nach unten, also $F_N<mg$. Du fühlst dich leichter.
+C Heben sich Luftwiderstand und Gewichtskraft auf, fällt der Körper mit ___ Geschwindigkeit. :: konstanter | gleichbleibender :: Die Resultierende ist null.
+Z Auf einen Schlitten wirken $30\ \mathrm{N}$ nach vorn und $30\ \mathrm{N}$ nach hinten. Er fährt gerade $2\ \mathrm{m/s}$. Was passiert?
++ Er fährt mit $2\ \mathrm{m/s}$ weiter
+- Er bleibt sofort stehen
+- Er wird langsam langsamer
+! $F_{res}=0$.
+X Ein Wagen mit $500\ \mathrm{kg}$ wird mit $900\ \mathrm{N}$ gezogen und mit $400\ \mathrm{N}$ gebremst. Wie gross ist $a$?
++ $1\ \mathrm{m/s^2}$
+- $1{,}8\ \mathrm{m/s^2}$
+- $2{,}6\ \mathrm{m/s^2}$
+! $\frac{900-400}{500}$.
+X Ein Zug ($200\,000\ \mathrm{kg}$) beschleunigt mit $0{,}5\ \mathrm{m/s^2}$ gegen $20\,000\ \mathrm{N}$ Widerstand. Wie gross ist der Antrieb?
++ $120\,000\ \mathrm{N}$
+- $100\,000\ \mathrm{N}$
+- $80\,000\ \mathrm{N}$
+! $100\,000+20\,000$.
+X In welchem Moment zeigt die Waage im Lift zu wenig an?
++ beim Anfahren nach unten
+- beim Anfahren nach oben
+- bei konstanter Fahrt nach unten
+! $a$ zeigt nach unten, $F_N=m(g-|a|)$.
+X Ein Fallkörper ($2\ \mathrm{kg}$) hat gerade $9{,}62\ \mathrm{N}$ Luftwiderstand. Wie gross ist $a$? ($g=9{,}81\ \mathrm{m/s^2}$)
++ $5\ \mathrm{m/s^2}$
+- $9{,}81\ \mathrm{m/s^2}$
+- $14{,}62\ \mathrm{m/s^2}$
+! $\frac{19{,}62-9{,}62}{2}$.
+FIG 1.0 intro
+FIG 1.1 0
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5
+TPL {"id": "h1", "title": "Crashtest mit Airbag", "skill": "Kraft aus Bremszeit und Geschwindigkeitsänderung", "difficulty": 3, "text": "Bei einem Crashtest hat eine Puppe (${mk}\\,\\mathrm{kg}$) das Tempo ${vk}\\,\\mathrm{km/h}$ und wird bis zum Stillstand abgebremst. a) Ohne Airbag dauert das ${ta}\\,\\mathrm{ms}$. Wie gross ist die mittlere Kraft auf die Puppe in kN? b) Mit Airbag soll die mittlere Kraft nur ${fm}\\,\\mathrm{kN}$ betragen. Wie viele Millisekunden muss das Abbremsen dauern? c) Wie gross ist die mittlere Verzögerung mit Airbag, als Vielfaches von $g = 9{,}81\\,\\mathrm{m/s^2}$? Rechne mit ungerundeten Zwischenwerten und gib die Ergebnisse auf 2 Dezimalen an.", "params": [{"name": "mk", "min": 60, "max": 90, "step": 1}, {"name": "vk", "min": 30, "max": 65, "step": 5}, {"name": "ta", "min": 10, "max": 30, "step": 1}, {"name": "fm", "min": 8, "max": 20, "step": 1}], "derived": [{"name": "vm", "expr": "vk/3.6"}, {"name": "fo", "expr": "mk*vm/ta"}, {"name": "tb", "expr": "mk*vm/fm"}], "constraints": ["fo > 1.8*fm", "tb < 160"], "answers": [{"label": "a) Kraft in kN", "kind": "number", "exprs": ["fo"], "vars": [], "display": ""}, {"label": "b) Zeit in ms", "kind": "number", "exprs": ["tb"], "vars": [], "display": ""}, {"label": "c) Vielfaches von g", "kind": "number", "exprs": ["1000*fm/(mk*9.81)"], "vars": [], "display": ""}], "hint": "Die Geschwindigkeit nimmt in beiden Fällen um gleich viel ab. Verwende $F = m \\cdot a$ mit $a = \\frac{\\Delta v}{\\Delta t}$ in SI-Einheiten.", "steps": ["Umrechnen: ${vk}\\,\\mathrm{km/h} \\approx {=round(vm,2)}\\,\\mathrm{m/s}$.", "Masse mal Geschwindigkeitsänderung: $m \\cdot \\Delta v \\approx {mk} \\cdot {=round(vm,2)} \\approx {=round(mk*vm,2)}\\,\\mathrm{kg \\cdot m/s}$.", "a) $F = m \\cdot \\frac{\\Delta v}{\\Delta t} \\approx \\frac{{=round(mk*vm,2)}}{ {=ta/1000}} \\approx {=round(fo*1000,0)}\\,\\mathrm{N} \\approx {=round(fo,2)}\\,\\mathrm{kN}$.", "b) Gleiche Geschwindigkeitsänderung, kleinere Kraft: $\\Delta t = \\frac{m \\cdot \\Delta v}{F} \\approx \\frac{{=round(mk*vm,2)}}{ {=fm*1000}} \\approx {=round(tb/1000,4)}\\,\\mathrm{s} \\approx {=round(tb,2)}\\,\\mathrm{ms}$.", "c) $a = \\frac{F}{m} = \\frac{ {=fm*1000}}{ {mk}} \\approx {=round(1000*fm/mk,2)}\\,\\mathrm{m/s^2}$.", "Verglichen mit $g$: $\\frac{{=round(1000*fm/mk,2)}}{9{,}81} \\approx {=round(1000*fm/(mk*9.81),2)}$. Die Verzögerung ist also etwa das ${=round(1000*fm/(mk*9.81),0)}$-Fache von $g$."]}
+
+== Die Kraft zur Mitte
+FROM 2
+HOOK Lässt du die Schnur los, fliegt der Ball nicht nach aussen, sondern geradeaus.
+GOAL Du benennst und berechnest die Kraft, die einen Körper auf der Kreisbahn hält.
+T Eine gleichförmige Kreisbewegung ist beschleunigt, mit $a=\frac{v^2}{r}$ zum Mittelpunkt. Nach $F=m\cdot a$ braucht es dafür eine Resultierende **zum Mittelpunkt**. Sie heisst **Zentripetalkraft** oder Radialkraft: $F_r=\frac{m\cdot v^2}{r}=m\cdot\omega^2\cdot r$.
+T Die Zentripetalkraft ist keine neue Art von Kraft. Immer übernimmt eine bekannte Kraft diese Rolle: die Seilkraft beim Hammerwurf, die Haftreibung beim Auto in der Kurve, die Gravitation beim Mond.
+T In der Kurve fühlst du dich nach aussen gedrückt. Von aussen gesehen gibt es diese «Fliehkraft» nicht: Du willst wegen der Trägheit geradeaus weiter, und die Autotür drückt dich nach innen.
+K $F_r=\frac{m v^2}{r}=m\omega^2 r$, Richtung zum Mittelpunkt.
+K Fällt sie weg, fliegt der Körper tangential geradeaus weiter.
+E Auto in der Kurve :: $1000\ \mathrm{kg}$, $20\ \mathrm{m/s}$, $r=80\ \mathrm{m}$: $F_r=\frac{1000\cdot 400}{80}\ \mathrm{N}=5000\ \mathrm{N}$, geliefert von der Haftreibung
+D Zentripetalkraft :: Resultierende zum Mittelpunkt, die den Körper auf der Kreisbahn hält
+D Fliehkraft :: Scheinkraft nach aussen, die man nur spürt, wenn man selbst mitfährt
+D Scheinkraft :: scheinbare Kraft im beschleunigten Bezugssystem; kein Körper übt sie aus
+M Zentripetalkraft :: F_r=\frac{m\cdot v^2}{r}=m\cdot\omega^2\cdot r :: Masse mal Zentripetalbeschleunigung.
+B Höchstes Tempo in der Kurve :: Ein Auto fährt auf ebener Strasse durch eine Kurve mit $r=50\ \mathrm{m}$. Die Haftreibungszahl ist $\mu=0{,}8$ ($g=9{,}81\ \mathrm{m/s^2}$). Wie schnell darf es höchstens sein? :: $\approx 19{,}8\ \mathrm{m/s}\approx 71\ \mathrm{km/h}$
+B> Die Haftreibung liefert die Zentripetalkraft. :: \frac{m v^2}{r}=\mu\cdot m\cdot g
+B> Die Masse kürzt sich, nach $v$ auflösen. :: v=\sqrt{\mu\cdot g\cdot r}
+B> Einsetzen. :: v=\sqrt{0{,}8\cdot 9{,}81\cdot 50}=\sqrt{392{,}4}\approx 19{,}8
+S Wer liefert die Kraft?
+N Zeichne nie eine zusätzliche «Zentripetalkraft» neben die anderen Kräfte. Sie ist der Name für die **Resultierende** zum Mittelpunkt.
+Q Welche Kraft hält ein Auto auf ebener Strasse in der Kurve?
++ die Haftreibung der Reifen
+- die Antriebskraft des Motors
+- die Fliehkraft nach aussen
+! Auf Eis fehlt sie, und das Auto rutscht geradeaus.
+P Du sitzt im Auto, es biegt links ab, und du wirst gegen die rechte Tür gedrückt. Was geschieht von aussen gesehen?
++ Die Tür drückt dich nach links in die Kurve
+- Eine Kraft zieht dich nach rechts gegen die Tür
+- Die Gewichtskraft kippt nach rechts
+! Ohne Tür würdest du geradeaus weiterfahren.
+S Berechnen
+N Doppeltes Tempo braucht die **vierfache** Kraft. Darum sind Kurven bei hohem Tempo so heikel.
+Q# Ein Ball ($0{,}5\ \mathrm{kg}$) kreist mit $4\ \mathrm{m/s}$ an einer $2\ \mathrm{m}$ langen Schnur waagrecht im Kreis. Wie gross ist die Zentripetalkraft in N? :: 0.5*16/2 ! $\frac{0{,}5\cdot 16}{2}=4$.
+P# Ein Körper mit $3\ \mathrm{kg}$ kreist mit $\omega=2\ \frac{1}{\mathrm{s}}$ auf $r=1{,}5\ \mathrm{m}$. Wie gross ist $F_r$ in N? :: 3*4*1.5 ! $3\cdot 2^2\cdot 1{,}5=18$.
+P In einer Kurve mit halbem Radius willst du dieselbe Zentripetalkraft haben. Wie muss $v^2$ sein?
++ halb so gross
+- doppelt so gross
+- ein Viertel so gross
+! $F_r=\frac{m v^2}{r}$: Wird $r$ halbiert, muss auch $v^2$ halbiert werden.
+W Bei der gleichförmigen Kreisbewegung ist die Resultierende nicht null. :: Sie zeigt immer zum Mittelpunkt.
+W Ob ein Auto in der Kurve rutscht, hängt auf ebener Strasse nicht von seiner Masse ab. :: In $v=\sqrt{\mu g r}$ kommt $m$ nicht vor.
+F Die Zentripetalkraft macht den Körper schneller. :: Sie steht senkrecht zur Geschwindigkeit und ändert nur die Richtung.
+F Reisst die Schnur, fliegt der Ball vom Mittelpunkt weg nach aussen. :: Er fliegt tangential geradeaus.
+C Die Zentripetalkraft zeigt zum ___ der Kreisbahn. :: Mittelpunkt | Zentrum :: Dorthin führt jeder Radius.
+Z Was liefert die Zentripetalkraft für den Mond?
++ die Anziehung der Erde
+- die Fliehkraft des Mondes
+- der Antrieb des Mondes
+! Der Mond hat keinen Antrieb.
+X $m=900\ \mathrm{kg}$, $v=10\ \mathrm{m/s}$, $r=30\ \mathrm{m}$: Wie gross ist $F_r$?
++ $3000\ \mathrm{N}$
+- $300\ \mathrm{N}$
+- $2700\ \mathrm{N}$
+! $\frac{900\cdot 100}{30}$.
+X Zwei gleiche Körper auf derselben Scheibe, B dreimal so weit aussen wie A. Wie verhalten sich die Kräfte?
++ $F_B=3F_A$
+- $F_B=9F_A$
+- $F_B=\frac{1}{3}F_A$
+! Gleiches $\omega$, also $F=m\omega^2 r$.
+X Eine Schnur hält höchstens $50\ \mathrm{N}$. Ein Körper mit $0{,}5\ \mathrm{kg}$ kreist waagrecht mit $r=1\ \mathrm{m}$. Wie gross darf $v$ höchstens sein?
++ $10\ \mathrm{m/s}$
+- $100\ \mathrm{m/s}$
+- $5\ \mathrm{m/s}$
+! $v=\sqrt{\frac{F r}{m}}=\sqrt{100}$.
+X Was unterscheidet die Kräfte bei geradliniger und bei gleichförmiger Kreisbewegung?
++ Im Kreis steht $F_{res}$ senkrecht auf $\vec v$
+- Im Kreis ist $F_{res}$ immer null
+- Im Kreis zeigt $F_{res}$ in Richtung von $\vec v$
+! Auf gerader Bahn liegt $F_{res}$ längs der Bahn und ändert das Tempo.
+FIG 2.0 intro
+FIG 2.2 0
+TPL 2:t7 2:t8 2:t9 2:t10 2:t11 2:h1

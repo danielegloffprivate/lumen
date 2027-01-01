@@ -1,0 +1,142 @@
+# Kinetische, potenzielle und Spannenergie | 🔋
+SUM Die drei Formen der mechanischen Energie erkennen und berechnen.
+SRC Grund-Wissen – Mechanische Energie | https://www.grund-wissen.de/physik/mechanik/arbeit-leistung-energie/energie.html
+LIC CC BY-NC-SA 3.0
+
+== Bewegungs- und Lageenergie
+FROM 1
+HOOK $100\ \mathrm{km/h}$ statt $50\ \mathrm{km/h}$: doppeltes Tempo, aber vierfache Energie beim Aufprall.
+GOAL Du berechnest kinetische und potenzielle Energie.
+T **Energie** ist gespeicherte Arbeit: die Fähigkeit, Arbeit zu verrichten. Darum hat sie dieselbe Einheit, das Joule. Steckst du Arbeit in einen Körper, steckt sie danach als Energie in ihm.
+T Ein bewegter Körper hat **kinetische Energie** (Bewegungsenergie) $E_{kin}=\frac12 m v^2$. Das ist genau die Arbeit, die ihn aus der Ruhe auf $v$ gebracht hat. Setze $v$ in m/s ein.
+T Ein gehobener Körper hat **potenzielle Energie** (Lageenergie) $E_{pot}=m\cdot g\cdot h$. Die Höhe $h$ misst du ab einem Nullniveau, das du selbst wählst, zum Beispiel dem Boden. Entscheidend ist nur der Unterschied.
+K $E_{kin}=\frac12 m v^2$: doppeltes Tempo, vierfache Energie.
+K $E_{pot}=mgh$: immer das Nullniveau dazusagen.
+E Auto :: $1200\ \mathrm{kg}$ bei $72\ \mathrm{km/h}=20\ \mathrm{m/s}$: $E_{kin}=\frac12\cdot 1200\cdot 400\ \mathrm{J}=240\ \mathrm{kJ}$
+D Energie :: Fähigkeit, Arbeit zu verrichten, Einheit Joule
+D kinetische Energie :: Energie, die ein Körper wegen seiner Bewegung hat
+D potenzielle Energie :: Energie, die ein Körper wegen seiner Lage in der Höhe hat
+D Nullniveau :: selbst gewählte Höhe, bei der $h=0$ ist
+M Kinetische Energie :: E_{kin}=\frac12\,m\,v^2 :: $v$ in m/s, nur $v$ wird quadriert.
+M Potenzielle Energie :: E_{pot}=m\cdot g\cdot h :: $h$ über dem Nullniveau.
+B Tempo aus der Energie :: Ein Ball mit $0{,}5\ \mathrm{kg}$ hat $E_{kin}=36\ \mathrm{J}$. Wie schnell ist er? :: $12\ \mathrm{m/s}$
+B> Mal 2, durch $m$. :: v^2=\frac{2\cdot 36}{0{,}5}=144
+B> Wurzel ziehen. :: v=\sqrt{144}=12
+S Kinetische Energie
+N Quadriere zuerst das Tempo, dann multipliziere. Die **Masse** geht nur einfach ein: doppelte Masse, doppelte Energie.
+Q# Ein Körper mit $6\ \mathrm{kg}$ bewegt sich mit $4\ \mathrm{m/s}$. Wie gross ist $E_{kin}$ in J? :: 0.5*6*16 ! $\frac12\cdot 6\cdot 16=48$.
+P Ein Auto fährt dreimal so schnell. Wie ändert sich $E_{kin}$?
++ neunmal so gross
+- dreimal so gross
+- sechsmal so gross
+! $3^2=9$.
+P# Ein Roller samt Fahrer ($100\ \mathrm{kg}$) fährt $36\ \mathrm{km/h}$. Wie gross ist $E_{kin}$ in J? :: 5000 ! $36\ \mathrm{km/h}=10\ \mathrm{m/s}$, $\frac12\cdot 100\cdot 100$.
+S Potenzielle Energie
+N Auf dem $3\ \mathrm{m}$-Brett hast du gegenüber dem Wasser eine andere $E_{pot}$ als gegenüber dem Beckenboden. Beides ist richtig, solange du bei **einem Nullniveau** bleibst.
+Q# Eine Katze ($4\ \mathrm{kg}$) sitzt $2{,}5\ \mathrm{m}$ über dem Boden. Wie gross ist $E_{pot}$ gegenüber dem Boden in J? Nimm $g=9{,}81\ \mathrm{m/s^2}$. :: 4*9.81*2.5 ! $4\cdot 9{,}81\cdot 2{,}5=98{,}1$.
+P Ein Stein liegt am Grund einer $5\ \mathrm{m}$ tiefen Grube. Das Nullniveau ist der Rand. Wie ist $E_{pot}$?
++ negativ
+- null
+- positiv
+! $h=-5\ \mathrm{m}$.
+W Ein Körper kann gleichzeitig kinetische und potenzielle Energie haben. :: Zum Beispiel ein fliegender Ball.
+W Kinetische Energie ist nie negativ. :: $v^2$ ist nie negativ.
+F Doppeltes Tempo bedeutet doppelte kinetische Energie. :: Vierfache.
+F Die potenzielle Energie hat immer einen festen Wert, egal wo das Nullniveau liegt. :: Sie hängt von dieser Wahl ab, nur der Unterschied nicht.
+C Die Energie der Bewegung heisst ___ Energie. :: kinetische | kinetischer :: Das Gegenstück zur potenziellen Energie.
+Z Welche Einheit hat die Energie?
++ Joule
+- Newton
+- Watt
+! Wie die Arbeit.
+X $m=2\ \mathrm{kg}$, $E_{kin}=25\ \mathrm{J}$. Wie gross ist $v$?
++ $5\ \mathrm{m/s}$
+- $12{,}5\ \mathrm{m/s}$
+- $25\ \mathrm{m/s}$
+! $v^2=\frac{50}{2}=25$.
+X Ein Lastwagen hat die zehnfache Masse eines Autos und fährt halb so schnell. Wie gross ist seine $E_{kin}$ im Vergleich?
++ $2{,}5$-mal so gross
+- $5$-mal so gross
+- $10$-mal so gross
+! $10\cdot\left(\frac12\right)^2=2{,}5$.
+X $3\ \mathrm{kg}$ werden von $2\ \mathrm{m}$ auf $6\ \mathrm{m}$ gehoben. Um wie viel wächst $E_{pot}$ ($g=9{,}81\ \mathrm{m/s^2}$)?
++ $117{,}72\ \mathrm{J}$
+- $176{,}58\ \mathrm{J}$
+- $58{,}86\ \mathrm{J}$
+! $3\cdot 9{,}81\cdot 4$.
+X Was geschieht mit $E_{pot}$ auf einer waagrechten Fahrt?
++ Sie bleibt gleich
+- Sie nimmt zu
+- Sie nimmt ab
+! Die Höhe ändert sich nicht.
+FIG 1.0 0
+TPL 1:t1 1:t2 1:t4
+
+== Spannenergie
+FROM 1
+HOOK Eine Feder doppelt so weit zu spannen kostet viermal so viel Arbeit.
+GOAL Du berechnest die Energie in einer gespannten Feder.
+T Spannst du eine Feder, wächst die Kraft mit der Auslenkung: $F=D\cdot s$. Die Arbeit ist die Fläche unter der Geraden im $F$-$s$-Diagramm, also ein **Dreieck** mit Grundseite $s$ und Höhe $D\cdot s$.
+T Daraus folgt die **Spannenergie** $E_{Spann}=\frac12\cdot s\cdot D s=\frac12 D s^2$. $s$ ist die Dehnung oder Stauchung in Metern, $D$ die Federkonstante in N/m.
+T Spannenergie steckt in jedem elastisch verformten Körper: im gespannten Bogen, im Trampolin, in der Armbrust. Weil $s^2$ zählt, ist es egal, ob du die Feder streckst oder stauchst.
+K $E_{Spann}=\frac12 D s^2$
+K Doppelte Auslenkung: doppelte Kraft, vierfache Energie.
+E Feder :: $D=200\ \mathrm{N/m}$, $s=10\ \mathrm{cm}=0{,}1\ \mathrm{m}$: $E_{Spann}=\frac12\cdot 200\cdot 0{,}01\ \mathrm{J}=1\ \mathrm{J}$
+D Spannenergie :: Energie in einem elastisch verformten Körper
+D Auslenkung :: Dehnung oder Stauchung gegenüber der Länge ohne Kraft
+D elastisch :: nimmt nach der Verformung wieder die alte Form an
+M Spannenergie :: E_{Spann}=\frac12\,D\,s^2 :: $s$ in Metern.
+M Mit der Endkraft :: E_{Spann}=\frac12\,F\cdot s :: Dreiecksfläche, $F$ ist die Kraft am Schluss.
+B Weiter spannen :: Eine Feder mit $D=500\ \mathrm{N/m}$ ist schon um $4\ \mathrm{cm}$ gespannt. Welche Arbeit braucht es bis $10\ \mathrm{cm}$? :: $2{,}1\ \mathrm{J}$
+B> Energie am Schluss. :: \frac12\cdot 500\cdot 0{,}10^2=2{,}5
+B> Energie am Anfang. :: \frac12\cdot 500\cdot 0{,}04^2=0{,}4
+B> Differenz. :: 2{,}5-0{,}4=2{,}1
+S Woher kommt das Halbe?
+N Am Anfang brauchst du fast keine Kraft, am Schluss die grösste. Im Mittel ist es die **halbe Endkraft**. Darum steht $\frac12$ in der Formel.
+Q# Eine Feder braucht am Schluss $60\ \mathrm{N}$ für $0{,}2\ \mathrm{m}$ Dehnung. Wie viel Energie in J steckt in ihr? :: 6 ! $\frac12\cdot 60\cdot 0{,}2=6$.
+P Eine Feder wird dreimal so weit gespannt. Was passiert mit der Spannenergie?
++ Sie wird neunmal so gross
+- Sie wird dreimal so gross
+- Sie wird sechsmal so gross
+! $s^2$ wird $9$-mal so gross.
+S Rechnen mit Federn
+N Der häufigste Fehler sind Zentimeter in der Formel. Rechne zuerst **in Meter** um: $5\ \mathrm{cm}=0{,}05\ \mathrm{m}$.
+Q# $D=800\ \mathrm{N/m}$, $s=5\ \mathrm{cm}$. Wie gross ist $E_{Spann}$ in J? :: 0.5*800*0.05^2 ! $400\cdot 0{,}0025=1$.
+P# In einer Feder mit $D=100\ \mathrm{N/m}$ stecken $2\ \mathrm{J}$. Um wie viele Meter ist sie gespannt? :: 0.2 ! $s^2=\frac{2\cdot 2}{100}=0{,}04$.
+P Welche Energieform steckt im gespannten Bogen, kurz bevor der Pfeil losfliegt?
++ Spannenergie
+- kinetische Energie
+- gar keine Energie
+! Erst beim Loslassen wird daraus Bewegung.
+W Eine gestauchte Feder speichert gleich viel Energie wie eine gleich weit gedehnte. :: $s$ wird quadriert.
+W Bei gleicher Auslenkung speichert die härtere Feder mehr Energie. :: $E_{Spann}$ ist proportional zu $D$.
+F Die Spannenergie ist $F\cdot s$ mit der Endkraft $F$. :: Nur die Hälfte davon, weil die Kraft von null an wächst.
+F Die Spannenergie ist proportional zur Auslenkung. :: Zum Quadrat der Auslenkung. Proportional ist die Kraft.
+C Die Arbeit beim Spannen ist die ___ unter der Geraden im $F$-$s$-Diagramm. :: Fläche | Dreiecksfläche :: Wie bei jeder Arbeit im Arbeitsdiagramm.
+Z Welche Formel gehört zur Spannenergie?
++ $\frac12 D s^2$
+- $D\cdot s$
+- $\frac12 m v^2$
+! $D\cdot s$ ist die Federkraft.
+X $D=50\ \mathrm{N/m}$, $s=20\ \mathrm{cm}$. Wie gross ist $E_{Spann}$?
++ $1\ \mathrm{J}$
+- $2\ \mathrm{J}$
+- $10\,000\ \mathrm{J}$
+! $\frac12\cdot 50\cdot 0{,}04$. Mit Zentimetern käme Unsinn heraus.
+X Eine Feder speichert bei $3\ \mathrm{cm}$ Auslenkung $0{,}5\ \mathrm{J}$. Wie viel bei $6\ \mathrm{cm}$?
++ $2\ \mathrm{J}$
+- $1\ \mathrm{J}$
+- $4\ \mathrm{J}$
+! Vierfach.
+X An zwei Federn wird mit gleicher Kraft gezogen. Welche speichert mehr Energie?
++ die weichere
+- die härtere
+- beide gleich viel
+! $E=\frac12 F s$, und die weichere dehnt sich weiter.
+X Ein Auto steht still auf einem Hügel, eine Feder liegt entspannt daneben. Welche mechanische Energie gibt es (Nullniveau im Tal)?
++ nur potenzielle
+- nur kinetische
+- kinetische und Spannenergie
+! Keine Bewegung, keine Spannung, aber Höhe.
+FIG 1.2 0
+TPL 1:t3 1:h2

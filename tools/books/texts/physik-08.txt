@@ -1,0 +1,145 @@
+# Gleichförmige Kreisbewegung | 🎡
+SUM Periodendauer, Frequenz, Winkelgeschwindigkeit, Bahngeschwindigkeit und die Beschleunigung zur Mitte berechnen.
+SRC Grund-Wissen – Kreisförmige Bewegungen | https://www.grund-wissen.de/physik/mechanik/kinematik/kreisfoermige-bewegungen.html
+LIC CC BY-NC-SA 3.0
+
+== Periodendauer, Frequenz und Winkelgeschwindigkeit
+FROM 1
+HOOK Auf dem Karussell dreht sich jeder gleich oft. Trotzdem fährst du aussen schneller.
+GOAL Du berechnest $T$, $f$, $\omega$ und $v$ und rechnest sie ineinander um.
+T Bei der **gleichförmigen Kreisbewegung** bleibt das Tempo gleich, nur die Richtung ändert sich. Die **Periodendauer** $T$ ist die Zeit für eine Runde. Die **Frequenz** $f$ ist die Anzahl Runden pro Sekunde, mit der Einheit $\mathrm{Hz}=\frac{1}{\mathrm{s}}$. Es gilt $f=\frac{1}{T}$.
+T Winkel misst man hier im **Bogenmass**: Man teilt die Bogenlänge durch den Radius. Der ganze Umfang ist $2\pi r$, also ist ein voller Winkel $2\pi$. Das entspricht $360°$.
+T Die **Winkelgeschwindigkeit** $\omega$ (Omega) sagt, welcher Winkel pro Sekunde dazukommt: $\omega=\frac{2\pi}{T}=2\pi f$. Die **Bahngeschwindigkeit** ist Umfang durch Zeit: $v=\frac{2\pi r}{T}=\omega\cdot r$.
+K $f=\frac{1}{T}$, $\omega=\frac{2\pi}{T}$, $v=\omega\cdot r$
+K Alle Punkte einer Scheibe haben dasselbe $\omega$, aussen ist $v$ grösser.
+E Rad :: $5$ Umdrehungen in $2\ \mathrm{s}$: $f=2{,}5\ \mathrm{Hz}$, $T=0{,}4\ \mathrm{s}$, $\omega=2\pi\cdot 2{,}5\approx 15{,}7\ \frac{1}{\mathrm{s}}$
+D Periodendauer :: Zeit $T$ für einen Umlauf, auch Umlaufdauer
+D Frequenz :: Anzahl Umläufe pro Sekunde, Einheit Hertz
+D Winkelgeschwindigkeit :: überstrichener Winkel im Bogenmass pro Zeit, Einheit $\frac{1}{\mathrm{s}}$
+D Bahngeschwindigkeit :: Tempo längs der Kreisbahn, Einheit m/s
+M Frequenz :: f=\frac{1}{T}=\frac{N}{t} :: $N$ Umläufe in der Zeit $t$.
+M Winkelgeschwindigkeit :: \omega=\frac{\Delta\varphi}{\Delta t}=\frac{2\pi}{T}=2\pi f :: Voller Winkel durch die Zeit für eine Runde.
+M Bahngeschwindigkeit :: v=\frac{2\pi r}{T}=\omega\cdot r :: Umfang durch Umlaufzeit.
+B Waschmaschine :: Eine Trommel mit Radius $25\ \mathrm{cm}$ macht $1200$ Umdrehungen pro Minute. Wie gross sind $f$, $\omega$ und $v$ am Rand? :: $f=20\ \mathrm{Hz}$, $\omega\approx 126\ \frac{1}{\mathrm{s}}$, $v\approx 31{,}4\ \mathrm{m/s}$
+B> Umdrehungen pro Sekunde. :: f=\frac{1200}{60\ \mathrm{s}}=20\ \mathrm{Hz}
+B> Winkelgeschwindigkeit. :: \omega=2\pi\cdot 20\approx 125{,}7\ \tfrac{1}{\mathrm{s}}
+B> Bahngeschwindigkeit, Radius in Metern. :: v=125{,}7\cdot 0{,}25\approx 31{,}4\ \tfrac{\mathrm{m}}{\mathrm{s}}
+S Runden zählen
+N Dauert eine Runde $0{,}2\ \mathrm{s}$, passen $5$ Runden in eine Sekunde. $T$ und $f$ sind **Kehrwerte**: kurze Zeit, grosse Frequenz.
+N «Umdrehungen pro Minute» teilst du durch $60$, um Hertz zu bekommen.
+Q# Ein Ventilator dreht sich $300$-mal pro Minute. Wie gross ist $f$ in Hz? :: 300/60 ! $300:60=5$.
+P# Ein Karussell macht $6$ Runden in $48\ \mathrm{s}$. Wie gross ist $T$ in Sekunden? :: 48/6 ! Eine Runde dauert $48:6=8\ \mathrm{s}$.
+S Winkel und Weg pro Sekunde
+N Zwei Kinder sitzen auf demselben Karussell, eines $2\ \mathrm{m}$, das andere $5\ \mathrm{m}$ von der Achse entfernt. Beide drehen sich **mit gleichem $\omega$**, aber das äussere legt pro Runde $2{,}5$-mal so viel Weg zurück.
+Q# Ein Rad hat $T=0{,}5\ \mathrm{s}$. Wie gross ist $\omega$ in $\frac{1}{\mathrm{s}}$ (zwei Nachkommastellen)? :: 2*pi/0.5 ! $\omega=4\pi\approx 12{,}57$.
+P# Ein Punkt läuft mit $\omega=3\ \frac{1}{\mathrm{s}}$ auf einem Kreis mit $r=4\ \mathrm{m}$. Wie gross ist $v$ in m/s? :: 12 ! $v=\omega\cdot r=3\cdot 4$.
+P Du rückst auf der Drehscheibe von $1\ \mathrm{m}$ auf $2\ \mathrm{m}$ Abstand zur Achse. Was passiert?
++ $v$ verdoppelt sich, $\omega$ bleibt
+- $\omega$ verdoppelt sich, $v$ bleibt
+- $v$ und $\omega$ verdoppeln sich
+! Die Scheibe dreht gleich schnell, der Kreis wird doppelt so gross.
+W Der Sekundenzeiger einer Uhr hat $T=60\ \mathrm{s}$. :: Eine Runde dauert eine Minute.
+W Ein voller Winkel ist im Bogenmass $2\pi$. :: Umfang $2\pi r$ geteilt durch $r$.
+F Je grösser die Frequenz, desto grösser die Periodendauer. :: Umgekehrt: $T=\frac{1}{f}$.
+F Die Spitze und die Mitte eines Uhrzeigers haben dieselbe Bahngeschwindigkeit. :: Dasselbe $\omega$, aber aussen ist $v$ grösser.
+C Die Zeit für einen Umlauf heisst ___. :: Periodendauer | Umlaufdauer | Umlaufzeit | Periode :: Zeichen $T$.
+Z Was ist die Einheit der Frequenz?
++ $\frac{1}{\mathrm{s}}$
+- $\mathrm{s}$
+- $\frac{\mathrm{m}}{\mathrm{s}}$
+! Hertz bedeutet «pro Sekunde».
+X $f=4\ \mathrm{Hz}$. Wie gross ist $T$?
++ $0{,}25\ \mathrm{s}$
+- $4\ \mathrm{s}$
+- $0{,}4\ \mathrm{s}$
+! $T=\frac{1}{4}\ \mathrm{s}$.
+X Ein Velorad ($r=0{,}35\ \mathrm{m}$) hat am Rand $v=7\ \mathrm{m/s}$. Wie gross ist $\omega$?
++ $20\ \frac{1}{\mathrm{s}}$
+- $2{,}45\ \frac{1}{\mathrm{s}}$
+- $0{,}05\ \frac{1}{\mathrm{s}}$
+! $\omega=\frac{v}{r}=\frac{7}{0{,}35}$.
+X Welche Formel ist falsch?
++ $\omega=2\pi T$
+- $\omega=2\pi f$
+- $v=\frac{2\pi r}{T}$
+! Richtig ist $\omega=\frac{2\pi}{T}$.
+X Ein Körper läuft in $10\ \mathrm{s}$ einmal um einen Kreis mit $r=5\ \mathrm{m}$. Wie gross ist $v$?
++ $\approx 3{,}14\ \mathrm{m/s}$
+- $\approx 0{,}5\ \mathrm{m/s}$
+- $\approx 7{,}85\ \mathrm{m/s}$
+! $\frac{2\pi\cdot 5}{10}=\pi$.
+FIG 1.0 intro
+FIG 1.1 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:t7
+
+== Die Beschleunigung zur Mitte
+FROM 1
+HOOK Gleiches Tempo und trotzdem beschleunigt: In jeder Kurve spürst du es.
+GOAL Du erklärst und berechnest die Zentripetalbeschleunigung.
+T Bei der Kreisbewegung dreht sich der Pfeil $\vec v$ laufend. Also ist $\Delta\vec v\neq\vec 0$, und der Körper ist beschleunigt, obwohl sein Tempo gleich bleibt.
+T Diese Beschleunigung heisst **Zentripetalbeschleunigung** oder Radialbeschleunigung. Sie zeigt in jedem Moment **zum Mittelpunkt** des Kreises, steht also senkrecht auf $\vec v$.
+T Ihr Betrag ist $a=\frac{v^2}{r}$. Mit $v=\omega r$ kannst du auch $a=\omega^2\cdot r$ schreiben.
+K $a=\frac{v^2}{r}=\omega^2 r$, Richtung zum Mittelpunkt.
+K Doppeltes Tempo: vierfache Beschleunigung. Doppelter Radius bei gleichem $v$: halbe Beschleunigung.
+E Kurve :: $v=20\ \mathrm{m/s}$, $r=100\ \mathrm{m}$: $a=\frac{400}{100}\ \mathrm{m/s^2}=4\ \mathrm{m/s^2}$
+D Zentripetalbeschleunigung :: Beschleunigung zum Mittelpunkt der Kreisbahn
+D radial :: in Richtung des Radius
+D tangential :: in Richtung der Bahn, senkrecht zum Radius
+M Zentripetalbeschleunigung :: a=\frac{v^2}{r}=\omega^2\cdot r :: Nimm die Form, zu der die Angaben passen.
+B Woher die Formel kommt :: Warum ist $a=\frac{v^2}{r}$? :: $a=\frac{v^2}{r}$
+B> Dreht sich der Radius um einen kleinen Winkel, dreht sich $\vec v$ um denselben. Die beiden Dreiecke sind ähnlich. :: \frac{\Delta v}{v}=\frac{\Delta s}{r}
+B> Nach $\Delta v$ auflösen. :: \Delta v=\frac{v}{r}\cdot\Delta s
+B> Durch $\Delta t$ teilen. :: a=\frac{\Delta v}{\Delta t}=\frac{v}{r}\cdot\frac{\Delta s}{\Delta t}=\frac{v}{r}\cdot v=\frac{v^2}{r}
+S Richtung
+N Die Geschwindigkeit ist **tangential**, die Beschleunigung **radial** nach innen. Fiele die Beschleunigung plötzlich weg, flöge der Körper tangential geradeaus weiter, nicht nach aussen.
+Q Wohin zeigt die Beschleunigung bei einer gleichförmigen Kreisbewegung?
++ zum Mittelpunkt
+- vom Mittelpunkt weg
+- in Fahrtrichtung
+! Sie dreht $\vec v$ nach innen ab.
+P Ein Schlüssel kreist an einer Schnur. Die Schnur reisst. Wie fliegt er (von oben gesehen)?
++ tangential geradeaus
+- radial nach aussen
+- weiter auf der Kreisbahn
+! Ohne Beschleunigung bleibt $\vec v$, wie es gerade ist.
+S Betrag
+N Aus $T$ und $r$ rechnest du zuerst $\omega=\frac{2\pi}{T}$, dann **$a=\omega^2 r$**. Aus $v$ und $r$ nimmst du direkt $\frac{v^2}{r}$.
+Q# Ein Velo fährt mit $6\ \mathrm{m/s}$ durch eine Kurve mit $r=12\ \mathrm{m}$. Wie gross ist $a$ in $\mathrm{m/s^2}$? :: 36/12 ! $\frac{6^2}{12}=3$.
+P# Ein Körper kreist mit $\omega=5\ \frac{1}{\mathrm{s}}$ und $r=0{,}4\ \mathrm{m}$. Wie gross ist $a$ in $\mathrm{m/s^2}$? :: 25*0.4 ! $5^2\cdot 0{,}4=10$.
+P Du fährst durch eine Kurve mit dem dreifachen Tempo. Wie ändert sich $a$?
++ neunmal so gross
+- dreimal so gross
+- gleich gross
+! $v$ steht im Quadrat.
+W Eine gleichförmige Kreisbewegung ist eine beschleunigte Bewegung. :: Die Richtung von $\vec v$ ändert sich.
+W Je enger die Kurve bei gleichem Tempo, desto grösser $a$. :: $r$ steht im Nenner.
+F Die Zentripetalbeschleunigung macht den Körper schneller. :: Sie steht senkrecht auf $\vec v$ und ändert nur die Richtung.
+F Der Vektor der Zentripetalbeschleunigung ist konstant. :: Der Betrag ja, aber die Richtung dreht sich mit.
+C Die Zentripetalbeschleunigung steht ___ auf der Geschwindigkeit. :: senkrecht | rechtwinklig :: Radius und Tangente bilden einen rechten Winkel.
+Z Welcher Winkel liegt zwischen $\vec v$ und $\vec a$ bei der gleichförmigen Kreisbewegung?
++ $90°$
+- $0°$
+- $180°$
+! Tangential und radial.
+X $v=30\ \mathrm{m/s}$, $a=3\ \mathrm{m/s^2}$. Wie gross ist der Kurvenradius?
++ $300\ \mathrm{m}$
+- $10\ \mathrm{m}$
+- $2700\ \mathrm{m}$
+! $r=\frac{v^2}{a}=\frac{900}{3}$.
+X Zwei Punkte derselben Scheibe: B ist doppelt so weit von der Achse entfernt wie A. Was gilt?
++ $a_B=2\cdot a_A$
+- $a_B=\frac{1}{2}\cdot a_A$
+- $a_B=4\cdot a_A$
+! Gleiches $\omega$ und $a=\omega^2 r$.
+X Warum ist $a\neq 0$, obwohl das Tempo konstant ist?
++ weil sich die Richtung ändert
+- weil die Frequenz ansteigt
+- weil der Radius kürzer wird
+! Beschleunigung ist jede Änderung des Vektors $\vec v$.
+X $T=2\pi\ \mathrm{s}$ und $r=3\ \mathrm{m}$. Wie gross ist $a$?
++ $3\ \mathrm{m/s^2}$
+- $9\ \mathrm{m/s^2}$
+- $6\pi\ \mathrm{m/s^2}$
+! $\omega=\frac{2\pi}{2\pi}=1$, also $a=1^2\cdot 3$.
+FIG 1.2 0
+TPL 1:t5 1:t6 1:h1 1:h2

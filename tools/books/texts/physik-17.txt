@@ -1,0 +1,143 @@
+# Energieerhaltung in der Mechanik | 🎢
+SUM Mit dem Energieerhaltungssatz Geschwindigkeiten und Höhen berechnen, mit Federn und mit Reibung.
+SRC Grund-Wissen – Mechanische Energie | https://www.grund-wissen.de/physik/mechanik/arbeit-leistung-energie/energie.html
+LIC CC BY-NC-SA 3.0
+
+== Energie wandelt sich nur um
+FROM 1
+HOOK Wie schnell die Achterbahn unten ist, siehst du allein an der Höhe des Hügels.
+GOAL Du berechnest Tempo und Höhe mit dem Energieerhaltungssatz.
+T **Energieerhaltungssatz:** Energie entsteht nicht und verschwindet nicht, sie wandelt sich nur um. In einem abgeschlossenen System, aus dem keine Energie hinausgeht, bleibt die Summe aller Energien gleich.
+T Ohne Reibung reichen die mechanischen Formen: $E_{pot}+E_{kin}+E_{Spann}$ ist **zu jedem Zeitpunkt gleich gross**. Du vergleichst zwei Zustände, «vorher» und «nachher», und lässt alle Formen weg, die null sind.
+T Fällt ein Körper aus der Ruhe um $h$, gilt $mgh=\frac12 mv^2$. Die Masse kürzt sich: $v=\sqrt{2gh}$. Das gilt auch auf einer reibungsfreien Rutsche, denn die Form der Bahn kommt nicht vor.
+K Summe vorher = Summe nachher.
+K Aus der Ruhe um $h$ tiefer: $v=\sqrt{2gh}$.
+E Sprungturm :: $h=5\ \mathrm{m}$: $v=\sqrt{2\cdot 9{,}81\cdot 5}\ \mathrm{m/s}\approx 9{,}9\ \mathrm{m/s}$
+D Energieerhaltungssatz :: in einem abgeschlossenen System bleibt die gesamte Energie gleich
+D abgeschlossenes System :: Bereich, in den keine Energie hinein- und aus dem keine hinausgeht
+D mechanische Energie :: Summe aus kinetischer, potenzieller und Spannenergie
+M Erhaltung ohne Reibung :: E_{pot,1}+E_{kin,1}=E_{pot,2}+E_{kin,2} :: Zwei Zustände vergleichen.
+M Tempo nach dem Fall :: v=\sqrt{2\,g\,h} :: Start aus der Ruhe, ohne Reibung.
+M Steighöhe :: h=\frac{v^2}{2g} :: Wurf senkrecht nach oben mit $v$.
+B Mit Anfangstempo :: Ein Wagen rollt oben mit $4\ \mathrm{m/s}$ los und ist danach $3\ \mathrm{m}$ tiefer. Wie schnell ist er, ohne Reibung ($g=9{,}81\ \mathrm{m/s^2}$)? :: $\approx 8{,}65\ \mathrm{m/s}$
+B> Ansatz, Nullniveau unten. :: m g h+\frac12 m v_1^2=\frac12 m v_2^2
+B> Masse kürzen, mal 2. :: v_2^2=v_1^2+2 g h
+B> Einsetzen. :: v_2=\sqrt{16+58{,}86}=\sqrt{74{,}86}\approx 8{,}65
+S Umwandeln statt verlieren
+N Beim Pendel ist oben alles potenziell, unten alles kinetisch. Dazwischen ist es **gemischt**, die Summe bleibt.
+Q# Ein Ball hat oben $E_{pot}=50\ \mathrm{J}$ und ruht. Auf halber Höhe: Wie gross ist $E_{kin}$ in J (ohne Luftwiderstand, Nullniveau am Boden)? :: 25 ! Halbe Höhe heisst $E_{pot}=25\ \mathrm{J}$, der Rest ist Bewegung.
+P Wo ist ein Pendel am schnellsten?
++ am tiefsten Punkt
+- an den Umkehrpunkten
+- auf halber Höhe
+! Dort ist $E_{pot}$ am kleinsten, also $E_{kin}$ am grössten.
+S Tempo und Höhe berechnen
+N Schreibe immer zuerst auf, welche Energien es **vorher und nachher** gibt. Erst dann setzt du Formeln ein.
+Q# Ein Ball wird mit $10\ \mathrm{m/s}$ senkrecht nach oben geworfen. Wie hoch steigt er in m? Rechne hier mit $g=10\ \mathrm{m/s^2}$. :: 5 ! $h=\frac{100}{20}=5$.
+P# Ein Schlitten startet aus der Ruhe und ist unten $20\ \mathrm{m}$ tiefer, ohne Reibung. Wie schnell ist er in m/s? Rechne mit $g=10\ \mathrm{m/s^2}$. :: 20 ! $\sqrt{2\cdot 10\cdot 20}=\sqrt{400}$.
+P Zwei Kugeln rollen ohne Reibung aus derselben Höhe, eine auf steiler, eine auf flacher Bahn. Welche ist unten schneller?
++ beide gleich schnell
+- die auf der steilen Bahn
+- die auf der flachen Bahn
+! Nur der Höhenunterschied zählt. Die steile Kugel ist einfach früher unten.
+W Im freien Fall sind leichte und schwere Körper nach gleicher Höhe gleich schnell (ohne Luft). :: Die Masse kürzt sich.
+W Aus der vierfachen Höhe wird das Tempo unten doppelt so gross. :: $v$ wächst mit $\sqrt h$.
+F Fällt ein Ball, geht seine potenzielle Energie verloren. :: Sie wird zu kinetischer Energie.
+F Auf halber Fallhöhe hat ein Körper das halbe Endtempo. :: Er hat die halbe Energie, also $\sqrt{0{,}5}\approx 0{,}71$ des Endtempos.
+C Energie wird nicht verbraucht, sondern nur ___. :: umgewandelt | umgeformt :: Zum Beispiel von Lage in Bewegung.
+O Ordne das Vorgehen :: Nullniveau festlegen :: Energien vorher und nachher aufschreiben :: Summen gleichsetzen :: nach der gesuchten Grösse auflösen
+Z Eine Kugel rollt ohne Reibung aus der Ruhe in ein Tal und auf der anderen Seite hinauf. Wie hoch kommt sie?
++ gleich hoch wie am Start
+- höher als am Start
+- halb so hoch wie am Start
+! Die ganze Energie wird wieder zu $E_{pot}$.
+X Aus welcher Höhe fällt ein Körper, der unten $14\ \mathrm{m/s}$ hat ($g=9{,}8\ \mathrm{m/s^2}$)?
++ $10\ \mathrm{m}$
+- $0{,}7\ \mathrm{m}$
+- $20\ \mathrm{m}$
+! $h=\frac{196}{19{,}6}$.
+X Ein Wagen hat oben $E_{pot}=900\ \mathrm{J}$ und $E_{kin}=100\ \mathrm{J}$. Wie gross ist $E_{kin}$ auf Nullniveau, ohne Reibung?
++ $1000\ \mathrm{J}$
+- $900\ \mathrm{J}$
+- $800\ \mathrm{J}$
+! Beides zusammen.
+X Ein Ball ($1\ \mathrm{kg}$) wird mit $8\ \mathrm{m/s}$ nach oben geworfen. Wie gross ist $E_{pot}$ am höchsten Punkt gegenüber dem Abwurf?
++ $32\ \mathrm{J}$
+- $64\ \mathrm{J}$
+- $0\ \mathrm{J}$
+! $\frac12\cdot 1\cdot 64$.
+X Ein Ball wird vom Balkon gleich schnell nach oben oder nach unten geworfen. Wann trifft er schneller auf (ohne Luft)?
++ in beiden Fällen gleich schnell
+- beim Wurf nach unten
+- beim Wurf nach oben
+! Gleiche Energie am Anfang, gleiche Höhe.
+FIG 1.1 0
+FIG 1.2 intro
+TPL 1:t1 1:t2 1:t4 1:t5 1:t6 1:h1
+
+== Mit Feder und mit Reibung
+FROM 1
+HOOK Der Ball springt jedes Mal weniger hoch. Wohin geht der Rest?
+GOAL Du rechnest mit Spannenergie und mit Energie, die durch Reibung zu Wärme wird.
+T Mit einer Feder kommt eine Form dazu. Schiesst eine Feder einen Ball waagrecht ab, wird Spannenergie zu Bewegung: $\frac12 D s^2=\frac12 m v^2$. Schiesst sie ihn nach oben, wird daraus am höchsten Punkt $m g h$.
+T Mit **Reibung** nimmt die mechanische Energie ab. Der fehlende Teil ist nicht weg, er wird zu Wärme. Er ist so gross wie die Reibungsarbeit $F_R\cdot s$.
+T Der Ansatz heisst dann: mechanische Energie vorher = mechanische Energie nachher + Wärme.
+K $E_{vorher}=E_{nachher}+F_R\cdot s$
+K Bremsen: $\frac12 m v^2=F_R\cdot s$. Darum wächst der Bremsweg mit $v^2$.
+E Bremsen :: Ein Auto mit $E_{kin}=200\,000\ \mathrm{J}$ und $8000\ \mathrm{N}$ Bremskraft: $s=\frac{200\,000}{8000}\ \mathrm{m}=25\ \mathrm{m}$
+D Energieumwandlung :: Übergang von einer Energieform in eine andere
+D Reibungsarbeit :: Reibungskraft mal Weg; so viel mechanische Energie wird zu Wärme
+D innere Energie :: Energie, die im Körper selbst steckt; sie wächst, wenn er sich erwärmt
+M Feder beschleunigt Körper :: \frac12\,D\,s^2=\frac12\,m\,v^2 :: Waagrecht, ohne Reibung.
+M Mit Reibung :: E_{vorher}=E_{nachher}+F_R\cdot s :: Der letzte Teil wird zu Wärme.
+B Rutsche mit Reibung :: Ein Kind ($30\ \mathrm{kg}$) rutscht aus der Ruhe $2\ \mathrm{m}$ tiefer und ist unten $4\ \mathrm{m/s}$ schnell ($g=9{,}81\ \mathrm{m/s^2}$). Wie viel Energie wurde zu Wärme? :: $348{,}6\ \mathrm{J}$
+B> Energie oben. :: m g h=30\cdot 9{,}81\cdot 2=588{,}6
+B> Kinetische Energie unten. :: \frac12\cdot 30\cdot 16=240
+B> Der Rest ist Wärme. :: 588{,}6-240=348{,}6
+S Federn schiessen
+N Bei $\frac12 D s^2=\frac12 m v^2$ fällt das $\frac12$ weg: $v=s\cdot\sqrt{\frac{D}{m}}$. **Doppelt gespannt, doppelt so schnell.**
+Q# Eine Feder mit $8\ \mathrm{J}$ Spannenergie schiesst einen Ball ($1\ \mathrm{kg}$) waagrecht ab, ohne Reibung. Wie schnell wird er in m/s? :: 4 ! $v^2=\frac{2\cdot 8}{1}=16$.
+P# Eine Feder gibt einem Ball mit $F_G=2\ \mathrm{N}$ genau $6\ \mathrm{J}$. Wie hoch steigt er über die Lage der gespannten Feder, in m? :: 3 ! $h=\frac{E}{F_G}=\frac{6}{2}$.
+S Mit Reibung
+N Bei einem Ball, der nach jedem Sprung auf $80\ \%$ der Höhe kommt, sind jedes Mal $20\ \%$ der mechanischen Energie zu **Wärme** geworden.
+Q# Ein Schlitten hat oben $4000\ \mathrm{J}$ und unten noch $2500\ \mathrm{J}$ mechanische Energie. Er fuhr $50\ \mathrm{m}$ weit. Wie gross war die Reibungskraft in N? :: 30 ! $\frac{1500}{50}=30$.
+P Ein Auto fährt doppelt so schnell. Wie ändert sich der Bremsweg bei gleicher Bremskraft?
++ viermal so lang
+- doppelt so lang
+- gleich lang
+! $\frac12 m v^2=F\cdot s$.
+P# Eine Kiste gleitet mit $3\ \mathrm{m/s}$ auf ebenem Boden aus. Sie hat $10\ \mathrm{kg}$, $F_R=15\ \mathrm{N}$. Wie weit kommt sie in m? :: 3 ! $\frac12\cdot 10\cdot 9=45\ \mathrm{J}$, geteilt durch $15\ \mathrm{N}$.
+W Auch mit Reibung bleibt die gesamte Energie erhalten. :: Zählst du die Wärme mit, stimmt die Summe.
+W Beim Trampolin wechseln sich drei Energieformen ab. :: Spann-, kinetische und potenzielle Energie.
+F Mit Reibung gilt der Energieerhaltungssatz nicht mehr. :: Nur die mechanische Energie allein nimmt ab.
+F Ein Ball, der aus $1\ \mathrm{m}$ fällt, kann ohne Anstoss auf $1{,}2\ \mathrm{m}$ zurückspringen. :: Dafür müsste Energie aus dem Nichts kommen.
+C Durch Reibung wird mechanische Energie zu ___. :: Wärme | innerer Energie | Wärmeenergie :: Spürbar an heissen Bremsen.
+Z Ein Ball fällt aus $2\ \mathrm{m}$ und springt auf $1{,}5\ \mathrm{m}$ zurück. Wie viel mechanische Energie ist umgewandelt worden?
++ $25\ \%$
+- $75\ \%$
+- $50\ \%$
+! $\frac{0{,}5}{2}$.
+X $D=400\ \mathrm{N/m}$, $s=0{,}1\ \mathrm{m}$, $m=0{,}04\ \mathrm{kg}$. Wie schnell wird der Ball (waagrecht, reibungsfrei)?
++ $10\ \mathrm{m/s}$
+- $100\ \mathrm{m/s}$
+- $1\ \mathrm{m/s}$
+! $0{,}1\cdot\sqrt{10\,000}=0{,}1\cdot 100$.
+X Ein Skifahrer verliert $12\,000\ \mathrm{J}$ bei $80\ \mathrm{N}$ Reibung. Wie lang war die Strecke?
++ $150\ \mathrm{m}$
+- $15\ \mathrm{m}$
+- $960\ \mathrm{m}$
+! $\frac{12\,000}{80}$.
+X Oben $700\ \mathrm{J}$, Reibungsarbeit $200\ \mathrm{J}$. Wie gross ist $E_{kin}$ unten (Start aus der Ruhe, Nullniveau unten)?
++ $500\ \mathrm{J}$
+- $900\ \mathrm{J}$
+- $700\ \mathrm{J}$
+! Abziehen, was zu Wärme wird.
+X Eine Feder wird dreimal so stark gespannt. Wie ändert sich die Steighöhe des Balls (ohne Reibung, ab der gespannten Lage)?
++ neunmal so hoch
+- dreimal so hoch
+- sechsmal so hoch
+! $mgh=\frac12 D s^2$.
+FIG 1.0 intro
+TPL 1:t3
+TPL {"id": "t2", "title": "Feder schiesst Kugel nach oben", "skill": "1/2 D s^2 = mgh", "difficulty": 3, "text": "Eine Feder mit $D = {D}\\,{\\rm N/m}$ wird um ${s}\\,{\\rm cm}$ gestaucht und schiesst eine Kugel mit ${mg}\\,{\\rm g}$ senkrecht nach oben. Wie hoch in m steigt sie, gemessen ab der Lage mit gestauchter Feder? (ohne Reibung, $g = 9.81\\,{\\rm m/s}^2$)", "params": [{"name": "D", "min": 50, "max": 500, "step": 50, "exclude": []}, {"name": "s", "min": 2, "max": 10, "step": 1, "exclude": []}, {"name": "mg", "min": 10, "max": 100, "step": 10, "exclude": []}], "derived": [{"name": "sm", "expr": "s/100"}, {"name": "m", "expr": "mg/1000"}, {"name": "E", "expr": "0.5*D*sm^2"}], "constraints": [], "answers": [{"label": "h", "kind": "number", "exprs": ["E/(m*9.81)"], "vars": [], "display": ""}], "hint": "Rechne in m und kg um, dann $\\tfrac12 D s^2 = m g h$.", "steps": ["$s = {sm}\\,{\\rm m}$, $m = {m}\\,{\\rm kg}$", "$E_{\\rm spann} = \\tfrac12\\cdot {D}\\cdot {sm}^2\\,{\\rm J} = {=round(E, 4)}\\,{\\rm J}$", "$h = \\dfrac{E_{\\rm spann}}{m g} = \\dfrac{{=round(E, 4)}}{{m}\\cdot 9.81}\\,{\\rm m} \\approx {=round(E/(m*9.81), 2)}\\,{\\rm m}$"]}
+TPL 1:h3

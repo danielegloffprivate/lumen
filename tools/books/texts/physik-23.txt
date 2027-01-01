@@ -1,0 +1,156 @@
+# Keplersche Gesetze | 🪐
+SUM Die drei Gesetze von Kepler erklären und mit dem dritten Umlaufzeiten und Bahnen berechnen.
+SRC Serlo – Die Keplerschen Gesetze | https://de.serlo.org/physik/234551/die-keplerschen-gesetze
+LIC CC BY-SA 4.0
+
+== Die drei Gesetze
+FROM 1
+HOOK Anfang Januar ist die Erde der Sonne am nächsten. Trotzdem ist bei uns Winter.
+GOAL Du beschreibst Planetenbahnen mit den drei Keplerschen Gesetzen.
+T **1. Gesetz:** Die Planeten laufen auf Ellipsen, und die Sonne steht in einem der beiden Brennpunkte. Eine Ellipse ist ein gestreckter Kreis. Für jeden ihrer Punkte ist die Summe der Abstände zu den zwei Brennpunkten gleich. Die halbe längste Achse heisst **grosse Halbachse** $a$.
+T **2. Gesetz:** Die Verbindungslinie von der Sonne zum Planeten überstreicht in gleichen Zeiten gleiche Flächen. In Sonnennähe ist die Linie kurz, also muss der Planet dort **schneller** sein. Der sonnennächste Punkt heisst Perihel, der sonnenfernste Aphel.
+T **3. Gesetz:** Für alle Planeten der Sonne ist $\frac{T^2}{a^3}$ gleich gross. $T$ ist die Umlaufzeit. Vergleichst du zwei Planeten, gilt $\frac{T_1^2}{T_2^2}=\frac{a_1^3}{a_2^3}$. Planeten weit aussen brauchen also viel länger.
+K 1: Ellipse, Sonne im Brennpunkt. 2: gleiche Zeit, gleiche Fläche. 3: $\frac{T^2}{a^3}$ gleich.
+K Nahe an der Sonne schnell, weit weg langsam.
+E Erde :: im Perihel etwa $30{,}3\ \mathrm{km/s}$, im Aphel etwa $29{,}3\ \mathrm{km/s}$. Der Unterschied ist klein, weil die Bahn fast ein Kreis ist. Die Jahreszeiten kommen von der schiefen Erdachse, nicht vom Abstand.
+D Ellipse :: Kurve, bei der die Summe der Abstände zu zwei Brennpunkten gleich bleibt
+D grosse Halbachse :: halbe Länge der längsten Achse einer Ellipse, Zeichen $a$
+D Perihel :: sonnennächster Punkt der Bahn
+D Aphel :: sonnenfernster Punkt der Bahn
+M Drittes Gesetz :: \frac{T_1^2}{T_2^2}=\frac{a_1^3}{a_2^3} :: Gilt für zwei Körper mit demselben Zentralkörper.
+S Ellipse und Sonne
+N Bei einem Kreis fallen die beiden Brennpunkte zusammen. Je weiter sie auseinanderliegen, desto flacher ist die Ellipse. Im **zweiten Brennpunkt** ist nichts, er ist leer.
+Q Wo steht die Sonne bei einer Planetenbahn?
++ in einem der Brennpunkte
+- genau in der Mitte der Ellipse
+- auf der Ellipse selbst
+! Das sagt das 1. Gesetz.
+P# Eine Ellipse ist an der längsten Stelle $10\ \mathrm{cm}$ lang. Wie lang ist die grosse Halbachse in cm? :: 5 ! Die Hälfte.
+S Gleiche Flächen
+N Nahe an der Sonne ist das überstrichene Stück kurz und breit, weit weg lang und schmal. Beide haben **dieselbe Fläche**, wenn die Zeit gleich ist.
+Q Wo bewegt sich ein Komet am schnellsten?
++ im Perihel
+- im Aphel
+- überall gleich schnell
+! Kurze Verbindungslinie, also langer Weg in gleicher Zeit.
+P Ein Planet überstreicht in $10$ Tagen im Perihel die Fläche $F$. Wie gross ist die Fläche in $10$ Tagen im Aphel?
++ auch $F$
+- grösser als $F$
+- kleiner als $F$
+! Gleiche Zeit, gleiche Fläche.
+S Umlaufzeiten vergleichen
+N Die Erde hat von der Sonne den Abstand $1\ \mathrm{AE}$ (astronomische Einheit) und $T=1$ Jahr. Rechnest du in diesen Einheiten, heisst das 3. Gesetz einfach **$T^2=a^3$**.
+Q# Ein Kleinplanet hat $a=4\ \mathrm{AE}$. Wie lange braucht er für einen Umlauf um die Sonne, in Jahren? :: 8 ! $T^2=64$.
+P Der Merkur ist der sonnennächste Planet. Was weisst du nach dem 3. Gesetz?
++ Er hat die kürzeste Umlaufzeit
+- Er hat die längste Umlaufzeit
+- Er hat die grösste Masse
+! Kleines $a$, kleines $T$. Die Masse kommt nicht vor.
+W Ein Kreis ist eine besondere Ellipse. :: Beide Brennpunkte liegen dort am selben Punkt.
+W Im Aphel ist ein Planet am langsamsten. :: Die Verbindungslinie ist dort am längsten.
+F Die Sonne steht im Mittelpunkt der Ellipsen. :: In einem Brennpunkt.
+F Das 2. Gesetz sagt, dass die Planeten gleich schnell fliegen. :: Gleich sind die Flächen, nicht die Wege.
+C Der sonnennächste Punkt einer Bahn heisst ___. :: Perihel :: Der fernste heisst Aphel.
+Z Welches Gesetz vergleicht verschiedene Planeten miteinander?
++ das dritte
+- das erste
+- das zweite
+! Die ersten beiden gelten für eine einzelne Bahn.
+X Was ist für alle Planeten der Sonne gleich gross?
++ $\frac{T^2}{a^3}$
+- $\frac{T}{a}$
+- $\frac{T^3}{a^2}$
+! Zeit im Quadrat, Halbachse hoch drei.
+X $a=9\ \mathrm{AE}$. Wie gross ist $T$?
++ $27$ Jahre
+- $9$ Jahre
+- $81$ Jahre
+! $\sqrt{9^3}=\sqrt{729}$.
+X Warum gibt es bei uns Winter, obwohl die Erde im Januar der Sonne am nächsten ist?
++ Die Jahreszeiten kommen von der schiefen Erdachse
+- Die Erde ist dann schneller und kühlt stärker ab
+- Die Sonne strahlt im Januar weniger
+! Der Abstand ändert sich nur um wenige Prozent.
+X Die Bahn A ist fast kreisrund, die Bahn B eine lange, flache Ellipse. Bei welcher schwankt das Tempo stärker?
++ bei B
+- bei A
+- bei beiden gleich
+! Dort ändert sich der Abstand zur Sonne stark.
+FIG 1.1 0
+FIG 1.2 1
+
+== Mit dem dritten Gesetz rechnen
+FROM 1
+HOOK Ein Satellit, der über dir stillsteht: Dafür gibt es genau eine Höhe.
+GOAL Du berechnest Umlaufzeiten und Bahnradien und begründest das dritte Gesetz bei Kreisbahnen.
+T Kepler fand sein drittes Gesetz durch Beobachten. Mit Newton kannst du es für Kreisbahnen **herleiten**. Die Gravitation liefert die Zentripetalkraft: $\frac{m v^2}{r}=\frac{G M m}{r^2}$. Mit $v=\frac{2\pi r}{T}$ folgt $\frac{T^2}{r^3}=\frac{4\pi^2}{G M}$.
+T Rechts stehen nur Konstanten und die Masse $M$ in der Mitte. Darum ist $\frac{T^2}{r^3}$ für alle Körper gleich, die um **denselben Zentralkörper** kreisen. Für Erdsatelliten ist der Wert ein anderer als für Planeten der Sonne. Bei einem Kreis ist $a=r$.
+T Zum Rechnen: Nach $T$ gesucht ist $T_2=T_1\cdot\sqrt{\left(\frac{a_2}{a_1}\right)^3}$. Nach $a$ gesucht ist $a_2=a_1\cdot\sqrt[3]{\left(\frac{T_2}{T_1}\right)^2}$.
+K $\frac{T^2}{r^3}=\frac{4\pi^2}{GM}$, gleich für denselben Zentralkörper.
+K Zuerst das Verhältnis bilden, dann hoch 3 und Wurzel.
+E Jupiter :: $a=5{,}204\ \mathrm{AE}$: $T=\sqrt{5{,}204^3}$ Jahre $\approx 11{,}9$ Jahre
+D Zentralkörper :: Himmelskörper in der Mitte, um den die anderen kreisen
+D geostationär :: immer über demselben Punkt des Äquators
+D astronomische Einheit :: mittlerer Abstand Erde–Sonne, etwa $150$ Millionen km, kurz AE
+M Drittes Gesetz bei Kreisbahnen :: \frac{T^2}{r^3}=\frac{4\pi^2}{G M} :: $M$ ist die Masse des Zentralkörpers.
+M Umlaufzeit gesucht :: T_2=T_1\cdot\sqrt{\left(\frac{a_2}{a_1}\right)^3} :: Verhältnis hoch 3, dann Quadratwurzel.
+M Halbachse gesucht :: a_2=a_1\cdot\sqrt[3]{\left(\frac{T_2}{T_1}\right)^2} :: Verhältnis im Quadrat, dann dritte Wurzel.
+B Vom Merkur zum Jupiter :: Merkur: $T_1=88$ Tage, $a_1=0{,}387\ \mathrm{AE}$. Jupiter: $a_2=5{,}204\ \mathrm{AE}$. Wie lange braucht Jupiter? :: etwa $4340$ Tage, also knapp $12$ Jahre
+B> Verhältnis der Halbachsen. :: \frac{5{,}204}{0{,}387}\approx 13{,}45
+B> Hoch 3, dann Wurzel. :: \sqrt{13{,}45^3}\approx 49{,}3
+B> Mal die Umlaufzeit des Merkurs. :: 88\cdot 49{,}3\approx 4340
+S Mit Verhältnissen rechnen
+N Kommen im Verhältnis Quadratzahlen vor, geht es im Kopf: $\sqrt{4^3}=8$. Die **Einheit** von $a$ darf irgendeine sein, sie muss nur bei beiden gleich sein.
+Q# Mond A umkreist einen Planeten in $3$ Tagen. Mond B hat den vierfachen Bahnradius. Wie viele Tage braucht B? :: 24 ! $3\cdot\sqrt{4^3}=3\cdot 8$.
+P# Ein Planet der Sonne braucht $8$ Jahre. Wie gross ist seine grosse Halbachse in AE? :: 4 ! $a^3=T^2=64$.
+P Für welche zwei Körper darfst du $\frac{T_1^2}{T_2^2}=\frac{a_1^3}{a_2^3}$ verwenden?
++ Mars und Jupiter
+- Erdmond und Jupiter
+- Mars und Erdmond
+! Beide müssen um denselben Zentralkörper kreisen, hier um die Sonne.
+S Warum es gilt, und der stehende Satellit
+N Ein **geostationärer** Satellit braucht für einen Umlauf genau so lange wie die Erde für eine Drehung, etwa $24$ Stunden. Dazu gehört genau ein Bahnradius: rund $42\,200\ \mathrm{km}$, also etwa $35\,800\ \mathrm{km}$ über dem Äquator.
+Q Warum ist $\frac{T^2}{r^3}$ für alle Erdsatelliten gleich?
++ weil nur die Erdmasse und Konstanten darin stehen
+- weil alle Erdsatelliten gleich schwer sind
+- weil alle Erdsatelliten gleich schnell sind
+! $\frac{4\pi^2}{GM}$. Die Masse des Satelliten kürzt sich.
+P Ein Zentralkörper hat die vierfache Masse eines anderen. Wie ist $T$ bei gleichem Bahnradius?
++ halb so lang
+- viermal so lang
+- ein Viertel so lang
+! $T^2\sim\frac{1}{M}$, also $T\sim\frac{1}{\sqrt M}$.
+W Je weiter aussen ein Planet kreist, desto länger dauert sein Jahr. :: $T$ wächst mit $a$.
+W Das dritte Gesetz gilt auch für die Monde des Jupiters untereinander. :: Alle haben denselben Zentralkörper.
+F Doppelter Bahnradius heisst doppelte Umlaufzeit. :: $\sqrt{2^3}\approx 2{,}8$-fach.
+F Ein geostationärer Satellit kann genau über der Schweiz stehen. :: Seine Bahn muss über dem Äquator liegen, denn ihr Mittelpunkt ist der Erdmittelpunkt.
+C Ein Satellit, der immer über demselben Punkt des Äquators steht, heisst ___. :: geostationär | geostationärer Satellit :: Von der Erde aus scheint er stillzustehen.
+O Ordne die Herleitung :: Zentripetalkraft gleich Gravitationskraft setzen :: Satellitenmasse kürzen :: Tempo durch Umfang pro Umlaufzeit ersetzen :: nach $\frac{T^2}{r^3}$ auflösen
+Z Was gilt, wenn $T$ sich verachtfacht (gleicher Zentralkörper)?
++ $a$ ist viermal so gross
+- $a$ ist achtmal so gross
+- $a$ ist doppelt so gross
+! $\sqrt[3]{8^2}=\sqrt[3]{64}$.
+X Ein Kleinplanet hat $a=2{,}25\ \mathrm{AE}$. Wie gross ist $T$?
++ etwa $3{,}4$ Jahre
+- etwa $2{,}3$ Jahre
+- etwa $11{,}4$ Jahre
+! $\sqrt{2{,}25^3}=1{,}5^3=3{,}375$.
+X Satellit A hat $r=10\,000\ \mathrm{km}$, B $r=40\,000\ \mathrm{km}$, beide um die Erde. Was gilt?
++ $T_B=8\cdot T_A$
+- $T_B=4\cdot T_A$
+- $T_B=64\cdot T_A$
+! $\sqrt{4^3}$.
+X Was steht in $\frac{4\pi^2}{GM}$ für $M$?
++ Masse des Zentralkörpers
+- Masse des Satelliten
+- Summe aller Planetenmassen
+! Die Masse des kreisenden Körpers kürzt sich.
+X Ein Satellit in $400\ \mathrm{km}$ Höhe braucht etwa $92$ Minuten. Warum steht er nicht über einem festen Ort?
++ Die Erde dreht sich viel langsamer
+- Die Erde dreht sich viel schneller
+- Er fliegt nicht um den Erdmittelpunkt
+! Die Erde braucht etwa $24$ Stunden.
+FIG 2.0 intro
+FIG 2.1 0
+TPL 2:t1 2:t2 2:t3 2:t4 2:t5 2:h2

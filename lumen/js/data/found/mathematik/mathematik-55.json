@@ -1432,7 +1432,7 @@
         ],
         "hint": "Gegenkathete und Hypotenuse → Sinus.",
         "steps": [
-         "$\\sin {al}^\\circ = \\frac{a}{{c}}$",
+         "$\\sin {al}^\\circ = \\frac{a\\,}{{c}}$",
          "$a = {c}\\cdot\\sin {al}^\\circ$",
          "$a \\approx {=round(a, 2)}$ cm"
         ]
@@ -1477,7 +1477,7 @@
         ],
         "hint": "Ankathete und Hypotenuse → Kosinus.",
         "steps": [
-         "$\\cos {al}^\\circ = \\frac{b}{{c}}$",
+         "$\\cos {al}^\\circ = \\frac{b\\,}{{c}}$",
          "$b = {c}\\cdot\\cos {al}^\\circ$",
          "$b \\approx {=round(b, 2)}$ cm"
         ]

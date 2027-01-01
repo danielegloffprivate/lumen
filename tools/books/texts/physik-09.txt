@@ -1,0 +1,147 @@
+# Masse und Dichte | ⚖️
+SUM Masse als Trägheit und als Schwere verstehen, von der Gewichtskraft unterscheiden und mit der Dichte rechnen.
+SRC Grund-Wissen – Körpereigenschaften | https://www.grund-wissen.de/physik/mechanik/koerpereigenschaften.html
+SRC Grund-Wissen – Arten mechanischer Kräfte | https://www.grund-wissen.de/physik/mechanik/dynamik/arten-mechanischer-kraefte.html
+LIC CC BY-NC-SA 3.0
+
+== Masse: träge und schwer
+FROM 1 2
+HOOK Auf dem Mond wiegst du sechsmal weniger. Anschieben ist dort trotzdem gleich streng.
+GOAL Du erklärst die Masse als Trägheit und als Schwere und trennst sie von der Gewichtskraft.
+T Jeder Körper hat eine **Masse** $m$, gemessen in Kilogramm. Sie zeigt sich auf zwei Arten.
+T **Trägheit:** Ein Körper widersetzt sich jeder Änderung seiner Geschwindigkeit. Je grösser die Masse, desto mehr Kraft braucht es für dieselbe Beschleunigung. Es gilt $m=\frac{F}{a}$. Kraft misst man in Newton (N).
+T **Schwere:** Ein Körper wird von der Erde angezogen und zieht selbst andere Körper an. Diese Anziehung heisst **Gewichtskraft**: $F_G=m\cdot g$. Auf der Erde ist $g=9{,}81\ \mathrm{N/kg}$, auf dem Mond $1{,}62\ \mathrm{N/kg}$.
+T Träge und schwere Masse sind immer gleich gross. Darum spricht man einfach von der Masse. Sie hängt nicht vom Ort ab, die Gewichtskraft schon.
+K Masse: überall gleich, in kg. Gewichtskraft: hängt vom Ort ab, in N.
+K Träge: widersetzt sich dem Beschleunigen. Schwer: wird angezogen.
+E Am Kraftmesser :: Zeigt er $19{,}62\ \mathrm{N}$, ist die Masse $m=\frac{19{,}62}{9{,}81}\ \mathrm{kg}=2\ \mathrm{kg}$.
+D Masse :: Mass für Trägheit und Schwere eines Körpers, Einheit Kilogramm
+D Trägheit :: Eigenschaft, sich einer Änderung der Geschwindigkeit zu widersetzen
+D Schwere :: Eigenschaft, von anderen Massen angezogen zu werden
+D Gewichtskraft :: Kraft, mit der ein Himmelskörper einen Körper anzieht
+D Ortsfaktor :: Gewichtskraft pro Kilogramm an einem Ort, Zeichen $g$
+M Träge Masse :: m=\frac{F}{a} :: Grosse Kraft für wenig Beschleunigung heisst grosse Masse.
+M Gewichtskraft :: F_G=m\cdot g :: Auf der Erde $g=9{,}81\ \mathrm{N/kg}$.
+S Trägheit
+N Ein leerer Einkaufswagen lässt sich leicht anschieben und leicht stoppen, ein voller nicht. Mit Reibung hat das wenig zu tun: Auch auf reibungsfreien Gleitern braucht die grössere **Masse** mehr Kraft.
+Q# Eine Kraft von $12\ \mathrm{N}$ beschleunigt einen Gleiter mit $3\ \mathrm{m/s^2}$. Wie gross ist seine Masse in kg? :: 12/3 ! $m=\frac{F}{a}=4$.
+P Dieselbe Kraft wirkt auf zwei Wagen. Wagen A wird doppelt so stark beschleunigt wie B. Was gilt?
++ A hat die halbe Masse von B
+- A hat die doppelte Masse von B
+- Beide haben dieselbe Masse
+! Kleinere Masse, grössere Beschleunigung.
+S Schwere und Ort
+N Eine **Balkenwaage** vergleicht zwei Massen und zeigt auf dem Mond dasselbe. Eine Federwaage misst die Gewichtskraft und zeigt dort viel weniger.
+Q# Wie gross ist die Gewichtskraft eines $5\ \mathrm{kg}$ schweren Rucksacks auf der Erde, in Newton? Nimm $g=9{,}81\ \mathrm{N/kg}$. :: 5*9.81 ! $5\cdot 9{,}81=49{,}05$.
+P Du fliegst mit einer $60\ \mathrm{kg}$ schweren Kiste zum Mond. Was ändert sich?
++ nur ihre Gewichtskraft
+- nur ihre Masse
+- Masse und Gewichtskraft
+! Die Masse bleibt $60\ \mathrm{kg}$.
+W In einer Raumstation ist ein schwerer Kasten immer noch träge. :: Die Masse ist dieselbe, Anschieben braucht Kraft.
+W Träge und schwere Masse eines Körpers sind gleich gross. :: Darum fallen auch alle Körper gleich schnell.
+F Die Gewichtskraft misst man in Kilogramm. :: In Newton. Kilogramm ist die Einheit der Masse.
+F Nur bewegte Körper sind träge. :: Auch ein ruhender Körper widersetzt sich dem Anschieben.
+C Auf dem Mond bleibt die ___ eines Körpers gleich. :: Masse :: Nicht die Gewichtskraft.
+Z Was misst eine Balkenwaage, die mit Gewichtsstücken vergleicht?
++ die Masse
+- die Gewichtskraft
+- die Dichte
+! Auf beiden Seiten wirkt dasselbe $g$, es kürzt sich.
+X Ein Körper hat auf einem Planeten mit $g=4\ \mathrm{N/kg}$ die Gewichtskraft $20\ \mathrm{N}$. Wie gross ist seine Masse?
++ $5\ \mathrm{kg}$
+- $80\ \mathrm{kg}$
+- $2\ \mathrm{kg}$
+! $m=\frac{F_G}{g}=\frac{20}{4}$.
+X Welches Beispiel zeigt die Trägheit?
++ Beim Bremsen rutscht ein Paket im Auto nach vorn
+- Ein Apfel fällt vom Baum
+- Ein Gewicht dehnt eine Feder
+! Das Paket behält seine Geschwindigkeit bei. Die anderen Beispiele zeigen die Schwere.
+X Was bedeutet $g=1{,}62\ \mathrm{N/kg}$?
++ An jedem Kilogramm zieht eine Kraft von $1{,}62\ \mathrm{N}$
+- Jeder Körper hat dort die Gewichtskraft $1{,}62\ \mathrm{N}$
+- Jedes Newton entspricht dort $1{,}62\ \mathrm{kg}$
+! Ortsfaktor heisst Gewichtskraft pro Kilogramm.
+X Worin unterscheiden sich Masse und Gewichtskraft?
++ Nur die Gewichtskraft hängt vom Ort ab
+- Nur die Masse hängt vom Ort ab
+- Nur die Einheit ist verschieden
+! Die Masse ist überall gleich, und sie ist ein Skalar, die Gewichtskraft ein Vektor.
+FIG 1.0 intro
+FIG 1.2 1
+TPL 1:t1
+TPL {"id": "t2", "title": "Träge Masse aus Kraft und Beschleunigung", "skill": "m = F / a", "difficulty": 1, "text": "Auf einen Gleiter wirkt $F = {F}\\,{\\rm N}$. Er beschleunigt mit $a = {a}\\,\\frac{{\\rm m}}{{\\rm s}^2}$. Wie gross ist seine träge Masse in kg?", "params": [{"name": "m", "min": 0.5, "max": 5, "step": 0.5, "exclude": []}, {"name": "a", "min": 0.5, "max": 4, "step": 0.5, "exclude": []}], "derived": [{"name": "F", "expr": "round(m*a, 2)"}], "constraints": [], "answers": [{"label": "m", "kind": "number", "exprs": ["m"], "vars": [], "display": "{m}\\,{\\rm kg}"}], "hint": "Bilde den Quotienten $F/a$.", "steps": ["$m_t = \\frac{F\\,}{a\\,}$.", "$m_t = \\frac{{F}}{{a}} = {m}\\,{\\rm kg}$."]}
+TPL 1:t3
+TPL {"id": "t4", "title": "Beschleunigung vorhersagen", "skill": "m = F/a zweimal anwenden", "difficulty": 3, "text": "Bei $F_1 = {F1}\\,{\\rm N}$ beschleunigt ein Gleiter mit $a_1 = {a1}\\,\\frac{{\\rm m}}{{\\rm s}^2}$. Welche Beschleunigung in $\\frac{{\\rm m}}{{\\rm s}^2}$ hat er bei $F_2 = {F2}\\,{\\rm N}$?", "params": [{"name": "m", "min": 0.5, "max": 4, "step": 0.5, "exclude": []}, {"name": "a1", "min": 0.5, "max": 3, "step": 0.5, "exclude": []}, {"name": "k", "min": 2, "max": 4, "step": 1, "exclude": []}], "derived": [{"name": "F1", "expr": "round(m*a1, 2)"}, {"name": "F2", "expr": "round(k*m*a1, 2)"}, {"name": "a2", "expr": "round(k*a1, 2)"}], "constraints": [], "answers": [{"label": "a_2", "kind": "number", "exprs": ["a2"], "vars": [], "display": "{a2}"}], "hint": "Bestimme zuerst die träge Masse $m = F_1/a_1$.", "steps": ["Träge Masse: $m = \\frac{{F1}}{{a1}} = {m}\\,{\\rm kg}$.", "Sie bleibt gleich. $a_2 = \\frac{F_2}{m\\,} = \\frac{{F2}}{{m}} = {a2}\\,\\frac{{\\rm m}}{{\\rm s}^2}$."]}
+TPL 1:h1
+
+== Mit der Dichte arbeiten
+FROM 1
+HOOK Ein Liter Gold wiegt fast zwanzig Kilogramm, ein Liter Luft gut ein Gramm.
+GOAL Du berechnest Dichte, Masse und Volumen und rechnest die Einheiten um.
+T Die **Dichte** $\rho$ (Rho) sagt, wie viel Masse in einem bestimmten Volumen steckt: $\rho=\frac{m}{V}$. Sie gehört zum Stoff, nicht zum Gegenstand: Ein Nagel und ein Träger aus demselben Stahl haben dieselbe Dichte.
+T Die SI-Einheit ist $\frac{\mathrm{kg}}{\mathrm{m^3}}$, oft nimmt man $\frac{\mathrm{g}}{\mathrm{cm^3}}$. Es gilt $1\ \frac{\mathrm{g}}{\mathrm{cm^3}}=1000\ \frac{\mathrm{kg}}{\mathrm{m^3}}$. Das ist gerade die Dichte von Wasser.
+T Das Volumen eines regelmässigen Körpers berechnest du. Bei einem unregelmässigen tauchst du ihn in Wasser: Der Anstieg im Messzylinder ist sein Volumen.
+K $\rho=\frac{m}{V}$, $m=\rho\cdot V$, $V=\frac{m}{\rho}$
+K Von $\mathrm{g/cm^3}$ nach $\mathrm{kg/m^3}$: mal $1000$.
+E Typische Werte in $\mathrm{kg/m^3}$ :: Luft $1{,}29$, Kork $200$, Eis $900$, Wasser $1000$, Aluminium $2700$, Stahl $7800$, Gold $19\,300$
+D Dichte :: Masse pro Volumen eines Stoffs
+D homogen :: überall gleich zusammengesetzt, also mit überall gleicher Dichte
+D mittlere Dichte :: gesamte Masse geteilt durch gesamtes Volumen, auch bei Hohlkörpern
+M Dichte :: \rho=\frac{m}{V} :: $m$ und $V$ in passenden Einheiten: kg und $\mathrm{m^3}$ oder g und $\mathrm{cm^3}$.
+B Woraus ist der Würfel? :: Ein Würfel mit Kante $4\ \mathrm{cm}$ hat die Masse $172{,}8\ \mathrm{g}$. Welcher Stoff kann es sein? :: Aluminium, $\rho=2{,}7\ \mathrm{g/cm^3}$
+B> Volumen. :: V=(4\ \mathrm{cm})^3=64\ \mathrm{cm}^3
+B> Dichte. :: \rho=\frac{172{,}8}{64}=2{,}7\ \frac{\mathrm{g}}{\mathrm{cm}^3}
+B> Umrechnen und vergleichen. :: 2{,}7\ \frac{\mathrm{g}}{\mathrm{cm}^3}=2700\ \frac{\mathrm{kg}}{\mathrm{m}^3}
+S Rechnen und umrechnen
+N Woher kommt der Faktor $1000$? $1\ \mathrm{m^3}$ hat eine Million $\mathrm{cm^3}$. Bei $1\ \mathrm{g}$ pro $\mathrm{cm^3}$ sind das eine Million Gramm, also **$1000\ \mathrm{kg}$**.
+Q# Ein Stein hat $m=390\ \mathrm{g}$ und $V=150\ \mathrm{cm^3}$. Wie gross ist seine Dichte in $\mathrm{g/cm^3}$? :: 390/150 ! $390:150=2{,}6$.
+P# Welche Masse in kg haben $0{,}02\ \mathrm{m^3}$ Stahl mit $\rho=7800\ \mathrm{kg/m^3}$? :: 7800*0.02 ! $7800\cdot 0{,}02=156$.
+P# Welches Volumen in $\mathrm{cm^3}$ haben $54\ \mathrm{g}$ Aluminium mit $\rho=2{,}7\ \mathrm{g/cm^3}$? :: 54/2.7 ! $54:2{,}7=20$.
+S Halbieren, aushöhlen, mischen
+N Schneidest du einen homogenen Körper durch, halbieren sich Masse **und** Volumen. Die Dichte bleibt.
+N Bei gemischten oder hohlen Körpern rechnest du die **mittlere Dichte**: alle Massen zusammen, geteilt durch das ganze Volumen. Die Dichten selbst darfst du nicht einfach mitteln.
+Q Du halbierst alle drei Kanten eines Würfels aus Holz. Was wird aus der Masse?
++ ein Achtel
+- die Hälfte
+- ein Viertel
+! $V$ schrumpft auf $\frac{1}{2}\cdot\frac{1}{2}\cdot\frac{1}{2}=\frac{1}{8}$, die Dichte bleibt.
+P# Ein Körper besteht aus $100\ \mathrm{cm^3}$ Stahl ($7{,}8\ \mathrm{g/cm^3}$) und $300\ \mathrm{cm^3}$ Holz ($0{,}6\ \mathrm{g/cm^3}$). Wie gross ist seine mittlere Dichte in $\mathrm{g/cm^3}$? :: (780+180)/400 ! $\frac{780+180}{400}=2{,}4$.
+W Zwei Ringe aus reinem Gold haben dieselbe Dichte, egal wie gross sie sind. :: Die Dichte gehört zum Stoff.
+W Dehnt sich ein Körper beim Erwärmen aus, sinkt seine Dichte. :: Gleiche Masse in grösserem Volumen.
+F $1\ \mathrm{g/cm^3}=1\ \mathrm{kg/m^3}$ :: Es sind $1000\ \mathrm{kg/m^3}$.
+F Ein Körper mit grosser Masse hat immer eine grosse Dichte. :: Ein Heissluftballon ist schwer, aber sehr gross.
+C Masse geteilt durch Volumen ergibt die ___. :: Dichte :: Zeichen $\rho$.
+Z Wie bestimmst du das Volumen eines unregelmässigen Steins?
++ eintauchen und Anstieg messen
+- wägen und durch $g$ teilen
+- Länge mal Breite mal Höhe
+! Der Stein verdrängt genau sein eigenes Volumen.
+X Wie viel wiegen $2$ Liter eines Öls mit $\rho=900\ \mathrm{kg/m^3}$?
++ $1{,}8\ \mathrm{kg}$
+- $450\ \mathrm{kg}$
+- $18\ \mathrm{kg}$
+! $2\ \mathrm{l}=0{,}002\ \mathrm{m^3}$, mal $900$.
+X Was sind $0{,}79\ \mathrm{g/cm^3}$ in $\mathrm{kg/m^3}$?
++ $790$
+- $0{,}00079$
+- $7{,}9$
+! Mal $1000$.
+X Ein Körper hat doppelt so viel Masse und halb so viel Volumen wie ein anderer. Wie verhält sich seine Dichte?
++ viermal so gross
+- gleich gross
+- doppelt so gross
+! $\frac{2m}{V/2}=4\cdot\frac{m}{V}$.
+X Gleich schwere Kugeln aus Blei und aus Aluminium: Was gilt?
++ Die Bleikugel ist kleiner
+- Die Bleikugel ist grösser
+- Beide sind gleich gross
+! Blei hat die grössere Dichte, also $V=\frac{m}{\rho}$ kleiner.
+FIG 2.0 intro
+FIG 2.3 0
+FIG 2.1 1
+TPL {"id": "t1", "title": "Dichte berechnen", "skill": "rho = m/V", "difficulty": 1, "text": "Ein Körper hat $m = {m}\\,{\\rm g}$ und $V = {V}\\,{\\rm cm}^3$. Berechne die Dichte in $\\frac{{\\rm g}}{{\\rm cm}^3}$.", "params": [{"name": "V", "min": 10, "max": 200, "step": 10, "exclude": []}, {"name": "r", "min": 0.5, "max": 12, "step": 0.5, "exclude": []}], "derived": [{"name": "m", "expr": "round(r*V, 2)"}], "constraints": [], "answers": [{"label": "\\rho", "kind": "number", "exprs": ["r"], "vars": [], "display": "{r}"}], "hint": "Teile die Masse durch das Volumen.", "steps": ["$\\rho = \\frac{m\\,}{V\\,}$.", "$\\rho = \\frac{{m}}{{V}} = {r}\\,\\frac{{\\rm g}}{{\\rm cm}^3}$."]}
+TPL 2:t2 2:t3
+TPL {"id": "t4", "title": "Volumen aus Masse und Dichte", "skill": "V = m/rho", "difficulty": 2, "text": "Ein Körper aus einem Stoff mit $\\rho = {r}\\,\\frac{{\\rm g}}{{\\rm cm}^3}$ hat die Masse $m = {m}\\,{\\rm g}$. Welches Volumen in ${\\rm cm}^3$ hat er?", "params": [{"name": "V", "min": 10, "max": 100, "step": 5, "exclude": []}, {"name": "r", "min": 0.5, "max": 12, "step": 0.5, "exclude": []}], "derived": [{"name": "m", "expr": "round(r*V, 2)"}], "constraints": [], "answers": [{"label": "V", "kind": "number", "exprs": ["V"], "vars": [], "display": "{V}"}], "hint": "Stelle $\\rho = m/V$ nach $V$ um.", "steps": ["$V = \\frac{m\\,}{\\rho}$.", "$V = \\frac{{m}}{{r}} = {V}\\,{\\rm cm}^3$."]}
+TPL 2:t5 2:h1 2:h2

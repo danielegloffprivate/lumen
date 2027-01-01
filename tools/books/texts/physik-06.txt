@@ -1,0 +1,153 @@
+# Bewegungsdiagramme | 📈
+SUM Eine Bewegung in Worten, im Ort-Zeit-, im Geschwindigkeit-Zeit- und im Beschleunigung-Zeit-Diagramm beschreiben und Werte ablesen.
+SRC Grund-Wissen – Bewegungen mit konstanter Geschwindigkeit | https://www.grund-wissen.de/physik/mechanik/kinematik/bewegungen-mit-konstanter-geschwindigkeit.html
+SRC Grund-Wissen – Bewegungen mit konstanter Beschleunigung | https://www.grund-wissen.de/physik/mechanik/kinematik/bewegungen-mit-konstanter-beschleunigung.html
+LIC CC BY-NC-SA 3.0
+
+== Die Form verrät die Bewegung
+FROM 1 2
+HOOK Eine einzige Linie erzählt die ganze Fahrt: losfahren, rollen, anhalten, umkehren.
+GOAL Du erkennst an der Form der drei Diagramme, wie sich ein Körper bewegt.
+T Ein **Bewegungsdiagramm** zeigt eine Grösse über der Zeit. Nach rechts trägst du immer $t$ ab, nach oben den Ort $s$, die Geschwindigkeit $v$ oder die Beschleunigung $a$.
+T **Ruhe:** Die $s$-$t$-Linie ist waagrecht. **Gleichförmige Bewegung** ($v$ konstant): Die $s$-$t$-Linie ist eine schräge Gerade, die $v$-$t$-Linie ist waagrecht, und $a=0$.
+T **Gleichmässig beschleunigte Bewegung** ($a$ konstant): Die $s$-$t$-Linie ist eine Parabel, die $v$-$t$-Linie eine schräge Gerade, die $a$-$t$-Linie waagrecht.
+K Waagrecht im $s$-$t$-Diagramm heisst Stillstand, waagrecht im $v$-$t$-Diagramm heisst gleichbleibende Geschwindigkeit.
+K Je steiler die $s$-$t$-Linie, desto schneller.
+E Fahrt zum Laden und zurück :: $s$-$t$-Linie: schräg hinauf (hinfahren), waagrecht (einkaufen), schräg hinunter bis $s=0$ (heimfahren)
+D gleichförmige Bewegung :: Bewegung mit konstanter Geschwindigkeit auf gerader Bahn
+D gleichmässig beschleunigt :: mit konstanter Beschleunigung
+D $s$-$t$-Diagramm :: zeigt den Ort zu jeder Zeit, nicht die Form der Bahn
+D Parabel :: gebogene Kurve, wie sie zu $s=\frac{1}{2}at^2$ gehört
+S Ort über der Zeit
+N Steigt die Linie, bewegt sich der Körper in positiver Richtung. **Fällt** sie, kommt er zurück. Die Linie ist kein Bild der Strasse: Auch auf flacher Strecke steigt die $s$-$t$-Linie.
+N Biegt sich die Linie nach oben, wird der Körper schneller. Wird sie flacher, bremst er.
+Q Was bedeutet ein waagrechtes Stück im $s$-$t$-Diagramm?
++ Der Körper steht still
+- Der Körper fährt gleich schnell weiter
+- Der Körper fährt auf ebener Strasse
+! Der Ort ändert sich nicht.
+P Zwei Geraden starten im Ursprung. A ist steiler als B. Was gilt?
++ A ist schneller als B
+- A startet vor B
+- A fährt bergauf, B flach
+! Mehr Weg in derselben Zeit.
+S Geschwindigkeit und Beschleunigung über der Zeit
+N Dieselbe Linie bedeutet in jedem Diagramm etwas anderes. Eine schräge Gerade heisst im $s$-$t$-Diagramm «gleich schnell», im $v$-$t$-Diagramm **«immer schneller»**. Lies darum zuerst die Achse.
+N Liegt die $v$-$t$-Linie unter der Zeitachse, fährt der Körper rückwärts. Beim Schnitt mit der Achse ist $v=0$: Er kehrt um.
+Q Im $v$-$t$-Diagramm steigt eine Gerade. Wie sieht das $a$-$t$-Diagramm dazu aus?
++ waagrecht, über der Zeitachse
+- ebenfalls eine steigende Gerade
+- waagrecht, genau auf der Zeitachse
+! $v$ nimmt gleichmässig zu, also ist $a$ konstant und positiv.
+P Ein Auto bremst gleichmässig bis zum Stillstand. Wie verläuft die $v$-$t$-Linie?
++ gerade hinunter bis zur Zeitachse
+- waagrecht auf konstanter Höhe
+- gerade hinauf von null aus
+! $v$ nimmt in jeder Sekunde um denselben Betrag ab.
+P Ein Ball wird senkrecht hochgeworfen (nach oben positiv). Wo liegt die $v$-$t$-Linie, während er fällt?
++ unter der Zeitachse
+- über der Zeitachse
+- auf der Zeitachse
+! Nach unten ist $v$ negativ.
+W Eine fallende $s$-$t$-Gerade heisst: gleich schnell zurück. :: Der Ort nimmt gleichmässig ab.
+W Bei einer gleichförmigen Bewegung liegt die $a$-$t$-Linie auf der Zeitachse. :: $a=0$.
+F Das $s$-$t$-Diagramm zeigt die Form der Strasse. :: Es zeigt, wann der Körper wo ist.
+F Eine waagrechte $v$-$t$-Linie über der Achse bedeutet Stillstand. :: Der Körper fährt mit konstanter Geschwindigkeit.
+C Ist $a$ konstant und nicht null, ist die $s$-$t$-Linie eine ___. :: Parabel :: Keine Gerade, sondern gebogen.
+Z Anfahren, gleich schnell fahren, bremsen: Welche Form hat das $v$-$t$-Diagramm?
++ hinauf, waagrecht, hinunter
+- hinauf, hinunter, waagrecht
+- waagrecht, hinauf, waagrecht
+! Das ergibt ein Trapez.
+X Ein Körper hat konstantes $v>0$. Welche $s$-$t$-Linie passt?
++ eine steigende Gerade
+- eine waagrechte Gerade
+- eine Parabel nach oben
+! Gleiche Zeiten, gleiche Wege.
+X Zwei $s$-$t$-Linien schneiden sich. Was bedeutet das?
++ Beide sind dann am gleichen Ort
+- Beide sind dann gleich schnell
+- Beide haben die gleiche Zeit gebraucht
+! Gleiches $t$ und gleiches $s$: Sie treffen sich.
+X Die $v$-$t$-Linie schneidet die Zeitachse von oben nach unten. Was geschieht?
++ Der Körper kehrt um
+- Der Körper bleibt danach stehen
+- Der Körper ist wieder am Start
+! $v$ wird null und dann negativ.
+X Welche Aussage passt zu einer $s$-$t$-Linie, die immer flacher wird?
++ Der Körper bremst
+- Der Körper wird schneller
+- Der Körper kehrt um
+! Pro Sekunde kommt weniger Weg dazu.
+FIG 1.0 intro
+FIG 1.1 0
+
+== Steigung und Fläche ablesen
+FROM 1 2
+HOOK Steil oder flach, viel oder wenig Fläche: Im Diagramm steckt mehr, als auf den Achsen steht.
+GOAL Du bestimmst $v$, $a$ und den Weg aus einem Diagramm.
+T Die **Steigung** einer Geraden ist Höhenunterschied durch Breite. Im $s$-$t$-Diagramm ist das $\frac{\Delta s}{\Delta t}=v$. Im $v$-$t$-Diagramm ist es $\frac{\Delta v}{\Delta t}=a$. Bei einer gebogenen Linie nimmst du die Steigung der Tangente, also der Geraden, die die Kurve an dieser Stelle berührt.
+T Die **Fläche** zwischen $v$-$t$-Linie und Zeitachse ist der zurückgelegte Weg, denn Höhe mal Breite ist $v\cdot t$. Bei einer schrägen Linie besteht die Fläche aus Dreieck oder Trapez.
+T Genauso ist die Fläche unter der $a$-$t$-Linie die Änderung der Geschwindigkeit: $\Delta v=a\cdot\Delta t$. Flächen unter der Zeitachse zählen negativ.
+K Steigung: von $s$ zu $v$, von $v$ zu $a$.
+K Fläche: von $a$ zu $\Delta v$, von $v$ zu $\Delta s$.
+E Dreieck :: Aus dem Stand in $4\ \mathrm{s}$ auf $6\ \mathrm{m/s}$: Weg $=\frac{1}{2}\cdot 4\cdot 6=12\ \mathrm{m}$
+D Steigung :: Höhenunterschied geteilt durch Breite im Diagramm
+D Steigungsdreieck :: rechtwinkliges Dreieck an der Linie zum Ablesen der Steigung
+D Tangente :: Gerade, die eine Kurve in einem Punkt berührt und dort gleich steil ist
+M Steigung im $s$-$t$-Diagramm :: v=\frac{\Delta s}{\Delta t} :: Zwei gut ablesbare Punkte wählen.
+M Steigung im $v$-$t$-Diagramm :: a=\frac{\Delta v}{\Delta t} :: Fällt die Linie, ist $a$ negativ.
+M Trapezfläche :: \Delta s=\frac{v_1+v_2}{2}\cdot\Delta t :: Mittlere Höhe mal Breite.
+B Fahrt in drei Abschnitten :: Eine Metro wird in $10\ \mathrm{s}$ von $0$ auf $20\ \mathrm{m/s}$ schneller, fährt $30\ \mathrm{s}$ konstant und bremst in $20\ \mathrm{s}$ auf null. Wie lang ist die Strecke? :: $900\ \mathrm{m}$
+B> Dreieck beim Anfahren. :: \frac{1}{2}\cdot 10\cdot 20=100\ \mathrm{m}
+B> Rechteck in der Mitte. :: 30\cdot 20=600\ \mathrm{m}
+B> Dreieck beim Bremsen. :: \frac{1}{2}\cdot 20\cdot 20=200\ \mathrm{m}
+B> Zusammenzählen. :: 100+600+200=900\ \mathrm{m}
+S Steigung
+N Eine $s$-$t$-Gerade geht durch $(2\ \mathrm{s} \mid 5\ \mathrm{m})$ und $(6\ \mathrm{s} \mid 17\ \mathrm{m})$. Die **Steigung** ist $\frac{17-5}{6-2}=3$, also $v=3\ \mathrm{m/s}$.
+Q# Eine $v$-$t$-Gerade geht durch $(0\ \mathrm{s} \mid 4\ \mathrm{m/s})$ und $(5\ \mathrm{s} \mid 14\ \mathrm{m/s})$. Wie gross ist $a$ in $\mathrm{m/s^2}$? :: 10/5 ! $\frac{14-4}{5-0}=2$.
+P# Eine $s$-$t$-Gerade fällt in $8\ \mathrm{s}$ von $40\ \mathrm{m}$ auf $16\ \mathrm{m}$. Wie gross ist $v$ in m/s (mit Vorzeichen)? :: -24/8 ! $\frac{16-40}{8}=-3$.
+P Die $s$-$t$-Linie ist gebogen. Wie findest du $v$ bei $t=3\ \mathrm{s}$?
++ Steigung der Tangente bei $t=3\ \mathrm{s}$
+- Wert $s(3\ \mathrm{s})$ geteilt durch $3\ \mathrm{s}$
+- Fläche unter der Linie bis $t=3\ \mathrm{s}$
+! $s:t$ gäbe nur die mittlere Geschwindigkeit seit dem Start, falls $s(0)=0$.
+S Fläche
+N Steigt $v$ in $6\ \mathrm{s}$ von $2$ auf $8\ \mathrm{m/s}$, ist die Fläche ein **Trapez**: $\frac{2+8}{2}\cdot 6=30$, also $30\ \mathrm{m}$.
+N Kontrolle mit Rechteck und Dreieck: $2\cdot 6+\frac{1}{2}\cdot 6\cdot 6=12+18=30$.
+Q# Ein Velo fährt $12\ \mathrm{s}$ lang mit konstant $7\ \mathrm{m/s}$. Wie gross ist die Fläche unter der $v$-$t$-Linie, also der Weg in Metern? :: 84 ! $12\cdot 7=84$.
+P# Ein Auto bremst in $5\ \mathrm{s}$ gleichmässig von $18\ \mathrm{m/s}$ auf $0$. Wie viele Meter fährt es dabei? :: 0.5*5*18 ! Dreieck: $\frac{1}{2}\cdot 5\cdot 18=45$.
+P# Im $a$-$t$-Diagramm ist $a=3\ \mathrm{m/s^2}$ während $4\ \mathrm{s}$. Um wie viele m/s ändert sich $v$? :: 12 ! Fläche $3\cdot 4=12$.
+W Die Fläche unter der $v$-$t$-Linie hat die Einheit Meter. :: $\frac{\mathrm{m}}{\mathrm{s}}\cdot\mathrm{s}=\mathrm{m}$.
+W Eine fallende $v$-$t$-Gerade bedeutet ein negatives $a$. :: Die Steigung ist negativ.
+F Die Steigung im $v$-$t$-Diagramm ist der Weg. :: Das ist die Beschleunigung. Der Weg ist die Fläche.
+F Der Weg beim Anfahren aus dem Stand ist Endgeschwindigkeit mal Zeit. :: Nur die Hälfte davon, die Fläche ist ein Dreieck.
+C Die Fläche unter der $v$-$t$-Linie ist der zurückgelegte ___. :: Weg | Strecke :: Höhe mal Breite ist $v\cdot t$.
+Z Wie kommst du vom $s$-$t$- zum $v$-$t$-Diagramm?
++ überall die Steigung bestimmen
+- überall die Fläche bestimmen
+- alle Werte durch $t$ teilen
+! Umgekehrt führt die Fläche von $v$ zu $s$.
+X $v$ steigt in $10\ \mathrm{s}$ gleichmässig von $5$ auf $15\ \mathrm{m/s}$. Wie lang ist der Weg?
++ $100\ \mathrm{m}$
+- $150\ \mathrm{m}$
+- $50\ \mathrm{m}$
+! $\frac{5+15}{2}\cdot 10=100$.
+X Eine $v$-$t$-Linie liegt $3\ \mathrm{s}$ lang bei $-2\ \mathrm{m/s}$. Was heisst das?
++ $6\ \mathrm{m}$ zurück
+- $6\ \mathrm{m}$ vorwärts
+- Bremsen mit $2\ \mathrm{m/s^2}$
+! Die Fläche unter der Achse zählt negativ.
+X Die $s$-$t$-Gerade geht durch $(1\ \mathrm{s} \mid 3\ \mathrm{m})$ und $(5\ \mathrm{s} \mid 13\ \mathrm{m})$. Wie gross ist $v$?
++ $2{,}5\ \mathrm{m/s}$
+- $2{,}6\ \mathrm{m/s}$
+- $3{,}2\ \mathrm{m/s}$
+! $\frac{13-3}{5-1}=\frac{10}{4}$. $13:5$ wäre falsch, weil die Gerade nicht im Ursprung beginnt.
+X Aus welchem Diagramm liest du den Weg als Fläche ab?
++ $v$-$t$-Diagramm
+- $s$-$t$-Diagramm
+- $a$-$t$-Diagramm
+! Im $s$-$t$-Diagramm steht der Ort direkt auf der Achse.
+FIG 2.0 intro
+FIG 2.3 1
+TPL 2:t1 2:t2 2:t3 2:t4 2:t5 2:t6 2:h1 2:h2

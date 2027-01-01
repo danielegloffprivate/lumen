@@ -1,0 +1,151 @@
+# Druck und Schweredruck | 🤿
+SUM Druck als Kraft pro Fläche berechnen, Einheiten umrechnen und den Druck in der Tiefe einer Flüssigkeit bestimmen.
+SRC Grund-Wissen – Mechanik der Flüssigkeiten | https://www.grund-wissen.de/physik/mechanik/festkoerper-fluessigkeiten-gase/fluessigkeiten.html
+LIC CC BY-NC-SA 3.0
+
+== Druck: Kraft pro Fläche
+FROM 1
+HOOK Mit Ski sinkst du nicht ein, mit Schuhen schon. Dein Gewicht ist dasselbe.
+GOAL Du berechnest den Druck und rechnest zwischen Pascal und Bar um.
+T Der **Druck** sagt, wie stark eine Kraft auf eine Fläche verteilt ist: $p=\frac{F}{A}$. Dabei ist $F$ die Kraft senkrecht zur Fläche $A$. Gleiche Kraft auf kleinerer Fläche bedeutet grösserer Druck.
+T Die Einheit ist das **Pascal**: $1\ \mathrm{Pa}=1\ \mathrm{N/m^2}$. Das ist sehr wenig. Darum rechnet man im Alltag in Bar: $1\ \mathrm{bar}=100\,000\ \mathrm{Pa}=10^5\ \mathrm{Pa}$. Der Luftdruck am Boden ist etwa $1\ \mathrm{bar}$.
+T Ein Messgerät für Druck heisst Manometer. Das Reifenmanometer zeigt nur, wie viel **über dem Luftdruck** liegt, den Überdruck (auch relativer Druck). Der absolute Druck zählt ab null: Überdruck plus Luftdruck.
+K $p=\frac{F}{A}$, $F=p\cdot A$, $A=\frac{F}{p}$
+K $1\ \mathrm{bar}=10^5\ \mathrm{Pa}$, $1\ \mathrm{cm^2}=10^{-4}\ \mathrm{m^2}$
+E Reissnagel :: $20\ \mathrm{N}$ auf $0{,}1\ \mathrm{mm^2}=10^{-7}\ \mathrm{m^2}$: $p=\frac{20}{10^{-7}}\ \mathrm{Pa}=2\cdot 10^8\ \mathrm{Pa}=2000\ \mathrm{bar}$
+D Druck :: Kraft senkrecht auf eine Fläche, geteilt durch die Fläche
+D Pascal :: ein Newton pro Quadratmeter
+D Überdruck :: Druck, der über dem Luftdruck der Umgebung liegt
+D absoluter Druck :: Druck ab dem Vakuum gezählt, also Überdruck plus Luftdruck
+M Druck :: p=\frac{F}{A} :: $F$ in N, $A$ in m², $p$ in Pa.
+M Absoluter Druck :: p_{abs}=p_{Ü}+p_{Luft} :: $p_{Ü}$ ist der Überdruck.
+B Absatz :: Eine Person mit $F_G=600\ \mathrm{N}$ steht kurz auf einem einzigen Absatz mit $1{,}5\ \mathrm{cm^2}$. Wie gross ist der Druck in bar? :: $40\ \mathrm{bar}$
+B> Fläche in Quadratmetern. :: A=1{,}5\cdot 10^{-4}\ \mathrm{m^2}
+B> Kraft durch Fläche. :: p=\frac{600}{1{,}5\cdot 10^{-4}}=4\cdot 10^6
+B> In Bar umrechnen. :: \frac{4\cdot 10^6}{10^5}=40
+S Kraft und Fläche
+N Ein Messer schneidet, weil die Schneide winzig ist: kleine Fläche, **grosser Druck**. Ein Schneeschuh macht das Gegenteil.
+Q# Eine Kraft von $300\ \mathrm{N}$ wirkt senkrecht auf $0{,}02\ \mathrm{m^2}$. Wie gross ist der Druck in Pa? :: 300/0.02 ! $300:0{,}02=15\,000$.
+P Ein Ziegelstein liegt zuerst flach und steht dann hochkant. Was ändert sich?
++ nur der Druck auf den Boden
+- nur die Kraft auf den Boden
+- Kraft und Druck auf den Boden
+! Das Gewicht bleibt, die Auflagefläche wird kleiner.
+S Einheiten
+N Die häufigste Falle ist die Fläche: $1\ \mathrm{cm^2}$ sind $\frac{1}{10\,000}\ \mathrm{m^2}$, nicht $\frac{1}{100}$. Nützlich ist auch **$1\ \mathrm{bar}=10\ \mathrm{N/cm^2}$**.
+Q# Wie viele Pascal sind $2{,}5\ \mathrm{bar}$? :: 250000 ! $2{,}5\cdot 100\,000$.
+P# Auf $50\ \mathrm{cm^2}$ wirkt ein Druck von $3\ \mathrm{bar}$. Wie gross ist die Kraft in N? :: 300000*0.005 ! $3\cdot 10^5\cdot 0{,}005=1500$.
+P Ein Reifenmanometer zeigt $2\ \mathrm{bar}$, der Luftdruck ist $1\ \mathrm{bar}$. Wie gross ist der absolute Druck im Reifen?
++ $3\ \mathrm{bar}$
+- $2\ \mathrm{bar}$
+- $1\ \mathrm{bar}$
+! Überdruck plus Luftdruck.
+W Halbe Fläche bei gleicher Kraft ergibt den doppelten Druck. :: $p=\frac{F}{A}$.
+W Ein offener, platter Reifen hat innen den Luftdruck. :: Sein Überdruck ist null, der absolute Druck etwa $1\ \mathrm{bar}$.
+F Druck und Kraft sind dasselbe. :: Druck ist Kraft pro Fläche.
+F $1\ \mathrm{cm^2}$ sind $0{,}01\ \mathrm{m^2}$. :: Es sind $0{,}0001\ \mathrm{m^2}$, weil du zweimal durch $100$ teilst.
+C Ein Newton pro Quadratmeter heisst ein ___. :: Pascal | Pa :: $100\,000$ davon sind ein Bar.
+Z Wie machst du den Druck auf den Schnee kleiner?
++ Fläche vergrössern
+- Fläche verkleinern
+- Gewicht vergrössern
+! Darum helfen Ski und Schneeschuhe.
+X $F=800\ \mathrm{N}$, $A=400\ \mathrm{cm^2}$. Wie gross ist $p$?
++ $20\,000\ \mathrm{Pa}$
+- $2\ \mathrm{Pa}$
+- $200\ \mathrm{Pa}$
+! $A=0{,}04\ \mathrm{m^2}$.
+X Welche Fläche braucht es, damit $500\ \mathrm{N}$ nur $2000\ \mathrm{Pa}$ erzeugen?
++ $0{,}25\ \mathrm{m^2}$
+- $4\ \mathrm{m^2}$
+- $0{,}025\ \mathrm{m^2}$
+! $A=\frac{500}{2000}$.
+X Wie viel Bar sind $45\,000\ \mathrm{Pa}$?
++ $0{,}45\ \mathrm{bar}$
+- $4{,}5\ \mathrm{bar}$
+- $45\ \mathrm{bar}$
+! Durch $100\,000$.
+X Ein Würfel wird durch einen gleichartigen mit doppelter Kante ersetzt. Wie ändert sich der Druck auf den Boden?
++ doppelt so gross
+- achtmal so gross
+- gleich gross
+! Achtfaches Gewicht auf vierfacher Fläche.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+TPL {"id": "t1", "title": "Druck aus Kraft und Fläche", "skill": "p = F/A", "difficulty": 1, "text": "Eine Kraft von ${F}\\mathrm{\\,N}$ wirkt senkrecht auf ${A}\\mathrm{\\,m^2}$. Berechne den Druck in Pa.", "params": [{"name": "f", "min": 1, "max": 20, "step": 1, "exclude": []}, {"name": "a", "min": 1, "max": 10, "step": 1, "exclude": []}], "derived": [{"name": "F", "expr": "50*f"}, {"name": "A", "expr": "a/10"}], "constraints": [], "answers": [{"label": "p", "kind": "number", "exprs": ["F/A"], "vars": [], "display": "{=round(F/A, 2)}\\mathrm{\\,Pa}"}], "hint": "Teile die Kraft durch die Fläche.", "steps": ["$p = \\frac{F\\,}{A\\,} = \\frac{{F}\\mathrm{\\,N}}{{A}\\mathrm{\\,m^2}}$", "$p = {=round(F/A, 2)}\\mathrm{\\,Pa}$"]}
+TPL 1:t2 1:t3
+TPL {"id": "t4", "title": "Fläche gesucht", "skill": "A = F/p", "difficulty": 2, "text": "Eine Kraft von ${F}\\mathrm{\\,N}$ soll einen Druck von ${p}\\mathrm{\\,Pa}$ erzeugen. Wie gross muss die Fläche in m² sein?", "params": [{"name": "a", "min": 1, "max": 9, "step": 1, "exclude": []}, {"name": "q", "min": 1, "max": 10, "step": 1, "exclude": []}], "derived": [{"name": "p", "expr": "500*q"}, {"name": "F", "expr": "p*a/10"}], "constraints": [], "answers": [{"label": "A", "kind": "number", "exprs": ["F/p"], "vars": [], "display": "{=F/p}\\mathrm{\\,m^2}"}], "hint": "Stelle $p = F/A$ nach $A$ um.", "steps": ["$A = \\frac{F\\,}{p\\,} = \\frac{{F}\\mathrm{\\,N}}{{p}\\mathrm{\\,Pa}}$", "$A = {=F/p}\\mathrm{\\,m^2}$", "Probe: ${F} / {=F/p} = {p}\\mathrm{\\,Pa}$."]}
+TPL 1:t5 1:h4
+
+== Druck in der Tiefe
+FROM 1
+HOOK In zehn Metern Wassertiefe drückt noch einmal so viel auf dich wie die ganze Lufthülle.
+GOAL Du berechnest den Schweredruck und den Gesamtdruck in einer Flüssigkeit.
+T Eine Flüssigkeit drückt durch ihr eigenes Gewicht. Über einer Fläche $A$ in der Tiefe $h$ steht eine Säule mit dem Volumen $A\cdot h$ und der Masse $\rho\cdot A\cdot h$. Geteilt durch $A$ bleibt der **Schweredruck** $p=\rho\cdot g\cdot h$.
+T Die Fläche hat sich gekürzt. Der Schweredruck hängt also nur von der **Dichte** der Flüssigkeit und der **Tiefe** ab, nicht von der Form des Gefässes oder der Wassermenge. In einer bestimmten Tiefe wirkt er in alle Richtungen gleich stark.
+T Auf der Oberfläche lastet zusätzlich der Luftdruck $p_0$. Der Gesamtdruck ist darum $p=p_0+\rho\cdot g\cdot h$.
+K Schweredruck: $\rho g h$. Gesamtdruck: $p_0+\rho g h$.
+K In Wasser kommt pro $10\ \mathrm{m}$ etwa $1\ \mathrm{bar}$ dazu.
+E $10\ \mathrm{m}$ unter Wasser :: $1000\cdot 9{,}81\cdot 10\ \mathrm{Pa}=98\,100\ \mathrm{Pa}\approx 1\ \mathrm{bar}$, mit Luftdruck also rund $2\ \mathrm{bar}$
+D Schweredruck :: Druck in einer Flüssigkeit durch ihr eigenes Gewicht
+D Gesamtdruck :: Schweredruck plus Druck auf der Oberfläche
+D verbundene Gefässe :: Gefässe, die unten verbunden sind; die Flüssigkeit steht überall gleich hoch
+M Schweredruck :: p=\rho\cdot g\cdot h :: $h$ ist die Tiefe unter der Oberfläche.
+M Gesamtdruck :: p=p_0+\rho\cdot g\cdot h :: $p_0$ ist der Luftdruck auf der Oberfläche.
+B Kraft auf ein Fenster :: Ein Fenster mit $0{,}5\ \mathrm{m^2}$ liegt $4\ \mathrm{m}$ unter Wasser. Welche Kraft übt der Schweredruck aus ($\rho=1000\ \mathrm{kg/m^3}$, $g=9{,}81\ \mathrm{m/s^2}$)? :: $19\,620\ \mathrm{N}$
+B> Schweredruck. :: p=1000\cdot 9{,}81\cdot 4=39\,240
+B> Mal die Fläche. :: F=39\,240\cdot 0{,}5=19\,620
+S Nur Tiefe und Dichte zählen
+N Ein dünnes Rohr und ein breiter See drücken in gleicher Tiefe **gleich stark**. Darum steht das Wasser in verbundenen Gefässen überall gleich hoch.
+Q# Wie gross ist der Schweredruck in $2\ \mathrm{m}$ Wassertiefe in Pa? Nimm $\rho=1000\ \mathrm{kg/m^3}$ und $g=9{,}81\ \mathrm{m/s^2}$. :: 1000*9.81*2 ! $1000\cdot 9{,}81\cdot 2=19\,620$.
+P Ein schmales und ein breites Gefäss sind gleich hoch mit Wasser gefüllt. Wo ist der Druck am Boden grösser?
++ in beiden gleich gross
+- im breiten Gefäss
+- im schmalen Gefäss
+! Gleiche Tiefe, gleiche Dichte.
+S Mit Luftdruck
+N Frage dich zuerst: Ist nur der **Schweredruck** gefragt oder der **Gesamtdruck**? Beim Gesamtdruck startet die Gerade an der Oberfläche schon bei $p_0$.
+Q# Der Luftdruck ist $100\,000\ \mathrm{Pa}$. Wie gross ist der Gesamtdruck in $5\ \mathrm{m}$ Wassertiefe in Pa ($\rho=1000\ \mathrm{kg/m^3}$, $g=9{,}81\ \mathrm{m/s^2}$)? :: 100000+1000*9.81*5 ! $100\,000+49\,050=149\,050$.
+P Du tauchst von $10\ \mathrm{m}$ auf $20\ \mathrm{m}$ Tiefe. Was passiert mit dem Gesamtdruck?
++ Er steigt von etwa $2$ auf etwa $3\ \mathrm{bar}$
+- Er steigt von etwa $2$ auf etwa $4\ \mathrm{bar}$
+- Er steigt von etwa $1$ auf etwa $3\ \mathrm{bar}$
+! Nur der Schweredruck verdoppelt sich, $p_0$ bleibt.
+W In gleicher Tiefe drückt Salzwasser stärker als Süsswasser. :: Seine Dichte ist grösser.
+W Der Druck im Wasser wirkt auch nach oben und zur Seite. :: In einer Tiefe ist er in alle Richtungen gleich gross.
+F Je mehr Wasser in einem Becken ist, desto grösser ist der Druck am Boden, auch bei gleicher Tiefe. :: Nur Tiefe und Dichte zählen.
+F An der Wasseroberfläche ist der Gesamtdruck null. :: Dort herrscht der Luftdruck.
+C In Wasser nimmt der Druck pro $10\ \mathrm{m}$ Tiefe um etwa ein ___ zu. :: Bar | bar :: Gleich viel wie der Luftdruck am Boden.
+Z Was kommt in $p=\rho\cdot g\cdot h$ nicht vor?
++ die Form des Gefässes
+- die Dichte der Flüssigkeit
+- die Tiefe unter der Oberfläche
+! Die Fläche kürzt sich in der Herleitung.
+X Öl mit $\rho=800\ \mathrm{kg/m^3}$, Tiefe $3\ \mathrm{m}$, $g=9{,}81\ \mathrm{m/s^2}$. Wie gross ist der Schweredruck?
++ $23\,544\ \mathrm{Pa}$
+- $29\,430\ \mathrm{Pa}$
+- $2400\ \mathrm{Pa}$
+! $800\cdot 9{,}81\cdot 3$.
+X In welcher Wassertiefe ist der Schweredruck etwa $5\ \mathrm{bar}$?
++ etwa $50\ \mathrm{m}$
+- etwa $5\ \mathrm{m}$
+- etwa $500\ \mathrm{m}$
+! $10\ \mathrm{m}$ pro Bar.
+X In $4\ \mathrm{m}$ Tiefe einer Flüssigkeit misst du $36\,000\ \mathrm{Pa}$ Schweredruck. Wie gross ist die Dichte (mit $g=10\ \mathrm{m/s^2}$)?
++ $900\ \mathrm{kg/m^3}$
+- $9000\ \mathrm{kg/m^3}$
+- $1440\ \mathrm{kg/m^3}$
+! $\rho=\frac{36\,000}{10\cdot 4}$.
+X Warum ist eine Staumauer unten dicker?
++ Der Druck wächst mit der Tiefe
+- Unten ist das Wasser viel dichter
+- Unten wirkt der Luftdruck stärker
+! Wasser lässt sich kaum zusammenpressen, seine Dichte bleibt fast gleich.
+FIG 2.0 intro
+FIG 2.3 0
+FIG 2.2 1
+TPL 2:t6 2:t7
+TPL {"id": "t3", "title": "Tiefe aus dem Schweredruck", "skill": "h = p/(ρg)", "difficulty": 2, "text": "Ein Tauchcomputer zeigt einen Schweredruck von ${p}\\mathrm{\\,Pa}$ an. In welcher Wassertiefe in m ist der Taucher ($\\rho = 1000\\mathrm{\\,kg/m^3}$, $g = 9.81\\mathrm{\\,m/s^2}$)?", "params": [{"name": "h", "min": 1, "max": 40, "step": 1, "exclude": []}], "derived": [{"name": "p", "expr": "9810*h"}], "constraints": [], "answers": [{"label": "h", "kind": "number", "exprs": ["p/9810"], "vars": [], "display": "{h}\\mathrm{\\,m}"}], "hint": "Stelle $p = \\rho g h$ nach $h$ um.", "steps": ["$h = \\frac{p\\,}{\\rho g} = \\frac{{p}}{1000 \\cdot 9.81}\\mathrm{\\,m}$", "$h = \\frac{{p}}{9810}\\mathrm{\\,m} = {h}\\mathrm{\\,m}$"]}
+TPL {"id": "t4", "title": "Dichte bestimmen", "skill": "ρ = p/(gh)", "difficulty": 3, "text": "In ${h}\\mathrm{\\,m}$ Tiefe einer Flüssigkeit misst man einen Schweredruck von ${p}\\mathrm{\\,Pa}$ ($g = 9.81\\mathrm{\\,m/s^2}$). Bestimme die Dichte in kg/m³.", "params": [{"name": "r", "min": 6, "max": 15, "step": 1, "exclude": []}, {"name": "h", "min": 1, "max": 10, "step": 1, "exclude": []}], "derived": [{"name": "rho", "expr": "100*r"}, {"name": "p", "expr": "round(rho*9.81*h, 2)"}], "constraints": [], "answers": [{"label": "rho", "kind": "number", "exprs": ["rho"], "vars": [], "display": "{rho}\\mathrm{\\,kg/m^3}"}], "hint": "Stelle $p = \\rho g h$ nach $\\rho$ um.", "steps": ["$\\rho = \\frac{p\\,}{g h}$", "$g h = 9.81 \\cdot {h} = {=round(9.81*h, 2)}$", "$\\rho = \\frac{{p}}{{=round(9.81*h, 2)}} = {rho}\\mathrm{\\,kg/m^3}$"]}
+TPL 2:t10 2:h1

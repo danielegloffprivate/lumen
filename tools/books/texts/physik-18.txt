@@ -1,0 +1,147 @@
+# Leistung und Wirkungsgrad | ⚙️
+SUM Berechnen, wie schnell Arbeit verrichtet wird und welcher Teil der zugeführten Energie nützlich ankommt.
+SRC Grund-Wissen – Mechanische Leistung | https://www.grund-wissen.de/physik/mechanik/arbeit-leistung-energie/leistung.html
+SRC Grund-Wissen – Wirkungsgrad | https://www.grund-wissen.de/physik/mechanik/arbeit-leistung-energie/wirkungsgrad.html
+LIC CC BY-NC-SA 3.0
+
+== Leistung
+FROM 1
+HOOK Treppe hochgehen oder hochrennen: gleiche Arbeit, andere Leistung.
+GOAL Du berechnest die Leistung aus Arbeit und Zeit oder aus Kraft und Tempo.
+T Die **Leistung** sagt, wie schnell Arbeit verrichtet oder Energie umgewandelt wird: $P=\frac{W}{t}$. Ihre Einheit ist das Watt: $1\ \mathrm{W}=1\ \mathrm{J/s}$.
+T Bewegt eine Kraft einen Körper mit konstantem Tempo, ist $W=F\cdot s$ und $\frac{s}{t}=v$. Daraus folgt $P=F\cdot v$. Die Kraft muss dabei in Fahrtrichtung zeigen.
+T Umgekehrt ist $W=P\cdot t$. Darum ist die **Kilowattstunde** eine Einheit der Energie, nicht der Leistung: $1\ \mathrm{kWh}=1000\ \mathrm{W}\cdot 3600\ \mathrm{s}=3{,}6\cdot 10^6\ \mathrm{J}$.
+K $P=\frac{W}{t}=F\cdot v$
+K kW ist Leistung, kWh ist Energie.
+E Treppe :: $60\ \mathrm{kg}$, $5\ \mathrm{m}$ hoch in $10\ \mathrm{s}$: $P=\frac{60\cdot 9{,}81\cdot 5}{10}\ \mathrm{W}\approx 294\ \mathrm{W}$
+D Leistung :: Arbeit pro Zeit, Einheit Watt
+D Watt :: ein Joule pro Sekunde
+D Kilowattstunde :: Energie bei $1\ \mathrm{kW}$ während einer Stunde, $3{,}6\cdot 10^6\ \mathrm{J}$
+M Leistung :: P=\frac{W}{t} :: Umgestellt: $W=P\cdot t$, $t=\frac{W}{P}$.
+M Mit Kraft und Tempo :: P=F\cdot v :: Bei konstantem $v$, Kraft in Fahrtrichtung.
+M Hubleistung :: P=\frac{m\cdot g\cdot h}{t} :: Arbeit beim Heben geteilt durch die Zeit.
+B Auto auf der Autobahn :: Bei $108\ \mathrm{km/h}$ beträgt der Fahrwiderstand $600\ \mathrm{N}$. Welche Leistung braucht das Auto? :: $18\ \mathrm{kW}$
+B> Tempo in m/s. :: v=\frac{108}{3{,}6}=30
+B> Konstantes Tempo: Antrieb gleich Widerstand. :: P=600\cdot 30=18\,000
+S Arbeit pro Zeit
+N Zwei Personen tragen gleich viel nach oben. Die **Arbeit** ist gleich. Wer nur halb so lang braucht, hat die doppelte Leistung.
+Q# Ein Motor verrichtet in $20\ \mathrm{s}$ eine Arbeit von $3000\ \mathrm{J}$. Wie gross ist die Leistung in W? :: 150 ! $3000:20=150$.
+P# Eine Pumpe mit $500\ \mathrm{W}$ läuft $2$ Minuten. Wie gross ist die Arbeit in J? :: 500*120 ! $500\cdot 120=60\,000$.
+P# Ein Heizlüfter mit $2\ \mathrm{kW}$ läuft $3$ Stunden. Wie viele kWh wandelt er um? :: 6 ! $2\cdot 3=6$.
+S Kraft mal Tempo
+N Bei gleicher Leistung gilt: **viel Kraft, wenig Tempo** oder umgekehrt. Darum schaltest du am Berg in einen kleinen Gang.
+Q# Ein Velofahrer überwindet $25\ \mathrm{N}$ Widerstand mit konstanten $6\ \mathrm{m/s}$. Wie gross ist seine Leistung in W? :: 150 ! $25\cdot 6$.
+P Ein Auto hat eine feste Höchstleistung. Was gilt am Berg, wenn die nötige Kraft grösser wird?
++ Das mögliche Tempo sinkt
+- Das mögliche Tempo steigt
+- Das mögliche Tempo bleibt gleich
+! $v=\frac{P}{F}$.
+W Ein Watt ist ein Joule pro Sekunde. :: $P=\frac{W}{t}$.
+W Mit kleiner Leistung kann man viel Arbeit verrichten, wenn man genug Zeit hat. :: $W=P\cdot t$.
+F Die Kilowattstunde ist eine Einheit der Leistung. :: Sie misst Energie.
+F Wer schneller die Treppe hochrennt, verrichtet mehr Hubarbeit. :: Die Hubarbeit ist gleich, nur die Leistung ist grösser.
+C Die Einheit der Leistung ist das ___. :: Watt | W :: Joule pro Sekunde.
+Z Was sagt die Leistung aus?
++ wie schnell Energie umgewandelt wird
+- wie viel Energie insgesamt vorhanden ist
+- wie gross die Kraft auf einen Körper ist
+! Energie pro Zeit.
+X Ein Kran hebt $F_G=2000\ \mathrm{N}$ in $8\ \mathrm{s}$ um $12\ \mathrm{m}$. Wie gross ist $P$?
++ $3000\ \mathrm{W}$
+- $24\,000\ \mathrm{W}$
+- $1333\ \mathrm{W}$
+! $\frac{24\,000}{8}$.
+X Wie lange braucht ein $400\ \mathrm{W}$-Motor für $10\,000\ \mathrm{J}$?
++ $25\ \mathrm{s}$
+- $40\ \mathrm{s}$
+- $4\ \mathrm{s}$
+! $\frac{10\,000}{400}$.
+X Wie viele Joule sind $0{,}5\ \mathrm{kWh}$?
++ $1{,}8\cdot 10^6\ \mathrm{J}$
+- $500\ \mathrm{J}$
+- $7{,}2\cdot 10^6\ \mathrm{J}$
+! Die Hälfte von $3{,}6\cdot 10^6$.
+X Ein Boot braucht $4\ \mathrm{kW}$ bei $5\ \mathrm{m/s}$. Wie gross ist der Widerstand?
++ $800\ \mathrm{N}$
+- $20\,000\ \mathrm{N}$
+- $0{,}8\ \mathrm{N}$
+! $F=\frac{P}{v}=\frac{4000}{5}$.
+FIG 1.0 intro
+TPL {"id": "t1", "title": "Leistung aus Arbeit und Zeit", "skill": "P = W/t anwenden", "difficulty": 1, "text": "Eine Maschine verrichtet in {t} s die Arbeit {W} J. Berechne die Leistung in W.", "params": [{"name": "W", "min": 100, "max": 3000, "step": 100, "exclude": []}, {"name": "t", "min": 2, "max": 10, "step": 1, "exclude": []}], "derived": [], "constraints": [], "answers": [{"label": "P", "kind": "number", "exprs": ["W/t"], "vars": [], "display": "{=W/t} W"}], "hint": "Arbeit durch Zeit teilen.", "steps": ["$P = \\frac{W\\,}{t\\,}$", "$P = \\frac{ {W}\\,\\mathrm{J} }{ {t}\\,\\mathrm{s} } = {=W/t}\\,\\mathrm{W}$"]}
+TPL 1:t2
+TPL {"id": "t3", "title": "Hubleistung", "skill": "Hubarbeit und Leistung", "difficulty": 2, "text": "Eine Last von {m} kg wird in {t} s um {h} m gehoben ($g = 9.81\\,\\mathrm{m/s^2}$). Berechne die mittlere Leistung in W.", "params": [{"name": "m", "min": 5, "max": 60, "step": 5, "exclude": []}, {"name": "h", "min": 1, "max": 10, "step": 1, "exclude": []}, {"name": "t", "min": 2, "max": 10, "step": 1, "exclude": []}], "derived": [], "constraints": [], "answers": [{"label": "P", "kind": "number", "exprs": ["m*9.81*h/t"], "vars": [], "display": "{=m*9.81*h/t} W"}], "hint": "Zuerst die Hubarbeit $W = m g h$ berechnen.", "steps": ["$W = m g h = {m}\\cdot 9.81\\cdot {h} = {=m*9.81*h}\\,\\mathrm{J}$", "$P = \\frac{W}{t\\,} = \\frac{ {=m*9.81*h} }{ {t} } = {=m*9.81*h/t}\\,\\mathrm{W}$"]}
+TPL {"id": "t4", "title": "Benötigte Zeit", "skill": "P = W/t nach t umstellen", "difficulty": 2, "text": "Ein Motor mit {P} W Leistung soll die Arbeit {W} J verrichten. Wie viele Sekunden braucht er?", "params": [{"name": "P", "min": 100, "max": 2000, "step": 100, "exclude": []}, {"name": "t", "min": 2, "max": 30, "step": 1, "exclude": []}], "derived": [{"name": "W", "expr": "P*t"}], "constraints": [], "answers": [{"label": "t", "kind": "number", "exprs": ["t"], "vars": [], "display": "{t} s"}], "hint": "Formel umstellen: $t = W/P$.", "steps": ["$P = \\frac{W\\,}{t\\,} \\Rightarrow t = \\frac{W\\,}{P\\,}$", "$t = \\frac{ {W} }{ {P} } = {t}\\,\\mathrm{s}$"]}
+TPL 1:t5
+TPL {"id": "t6", "title": "Geschwindigkeit aus Leistung", "skill": "P = F·v nach v umstellen", "difficulty": 3, "text": "Ein Motor liefert {Pk} kW bei einer Antriebskraft von {F} N. Mit welcher konstanten Geschwindigkeit (m/s) fährt das Fahrzeug?", "params": [{"name": "Pk", "min": 10, "max": 120, "step": 10, "exclude": []}, {"name": "F", "min": 1000, "max": 4000, "step": 500, "exclude": []}], "derived": [], "constraints": [], "answers": [{"label": "v", "kind": "number", "exprs": ["Pk*1000/F"], "vars": [], "display": "{=Pk*1000/F} m/s"}], "hint": "In Watt umrechnen, dann $v = P/F$.", "steps": ["$P = {Pk}\\,\\mathrm{kW} = {=Pk*1000}\\,\\mathrm{W}$", "$v = \\frac{P}{F\\,} = \\frac{ {=Pk*1000} }{ {F} } = {=Pk*1000/F}\\,\\mathrm{m/s}$"]}
+TPL 1:h1
+
+== Wirkungsgrad
+FROM 2
+HOOK Eine Glühlampe ist eigentlich eine Heizung, die nebenbei ein bisschen leuchtet.
+GOAL Du berechnest den Wirkungsgrad einer Maschine und mehrerer Maschinen hintereinander.
+T Jede Maschine nimmt Energie auf und gibt nur einen Teil davon in der gewünschten Form ab. Der Rest wird meist durch Reibung zu **Wärme**. Diese Energie ist nicht verschwunden, aber für den Zweck verloren.
+T Der **Wirkungsgrad** ist der nützliche Anteil: $\eta=\frac{W_{ab}}{W_{zu}}$ (Eta). Er hat keine Einheit und liegt zwischen $0$ und $1$, oder in Prozent zwischen $0\ \%$ und $100\ \%$. Mit Leistungen rechnest du genauso: $\eta=\frac{P_{ab}}{P_{zu}}$.
+T Arbeiten mehrere Maschinen hintereinander, **multiplizierst** du ihre Wirkungsgrade: $\eta=\eta_1\cdot\eta_2$. Das Ergebnis ist kleiner als jeder einzelne.
+K $\eta=\frac{\text{nützlich}}{\text{zugeführt}}$, nie über $1$.
+K Hintereinander: multiplizieren, nicht addieren.
+E Motor :: zugeführt $800\ \mathrm{W}$, abgegeben $720\ \mathrm{W}$: $\eta=\frac{720}{800}=0{,}9=90\ \%$, Verlust $80\ \mathrm{W}$
+D Wirkungsgrad :: nützliche Energie geteilt durch zugeführte Energie
+D zugeführte Energie :: alles, was die Maschine aufnimmt
+D Energieverlust :: Teil, der nicht in der gewünschten Form ankommt, meist Wärme
+M Wirkungsgrad :: \eta=\frac{W_{ab}}{W_{zu}}=\frac{P_{ab}}{P_{zu}} :: $ab$: nützlich abgegeben, $zu$: zugeführt.
+M Mehrere hintereinander :: \eta=\eta_1\cdot\eta_2\cdot\ldots :: Als Dezimalzahlen multiplizieren.
+B Seilwinde :: Ein Motor hebt $100\ \mathrm{kg}$ in $5\ \mathrm{s}$ um $4\ \mathrm{m}$. Sein Wirkungsgrad ist $80\ \%$ ($g=9{,}81\ \mathrm{m/s^2}$). Welche Leistung muss man ihm zuführen? :: $981\ \mathrm{W}$
+B> Nützliche Leistung. :: P_{ab}=\frac{100\cdot 9{,}81\cdot 4}{5}=784{,}8
+B> Zugeführt ist mehr: durch $\eta$ teilen. :: P_{zu}=\frac{784{,}8}{0{,}8}=981
+S Nützlich durch zugeführt
+N Suchst du die zugeführte Energie, **teilst** du durch $\eta$, und das Ergebnis muss grösser werden. Suchst du die nützliche, multiplizierst du mit $\eta$.
+Q# Eine Maschine nimmt $500\ \mathrm{J}$ auf und gibt $350\ \mathrm{J}$ nützlich ab. Wie gross ist $\eta$ als Dezimalzahl? :: 0.7 ! $350:500$.
+P# Ein Motor hat $\eta=0{,}8$ und soll $600\ \mathrm{W}$ nützlich abgeben. Wie viele W muss man zuführen? :: 750 ! $600:0{,}8=750$.
+P Eine Lampe nimmt $10\ \mathrm{W}$ auf, $6\ \mathrm{W}$ davon werden zu Wärme. Wie gross ist der Wirkungsgrad für Licht?
++ $40\ \%$
+- $60\ \%$
+- $167\ \%$
+! Nützlich sind $10-6=4\ \mathrm{W}$.
+S Hintereinander
+N Kraftwerk mit $50\ \%$, Leitung mit $90\ \%$: Von $100\ \mathrm{J}$ bleiben zuerst $50\ \mathrm{J}$, dann $90\ \%$ **davon**, also $45\ \mathrm{J}$.
+Q# Zwei Maschinen mit $\eta_1=0{,}8$ und $\eta_2=0{,}5$ arbeiten hintereinander. Wie gross ist der gesamte Wirkungsgrad als Dezimalzahl? :: 0.4 ! $0{,}8\cdot 0{,}5$.
+P Eine zweite Maschine mit $\eta=0{,}9$ wird angehängt. Was passiert mit dem gesamten Wirkungsgrad?
++ Er sinkt
+- Er steigt
+- Er bleibt gleich
+! Mal $0{,}9$ macht kleiner.
+W Ein Wirkungsgrad von $100\ \%$ würde heissen, dass nichts verloren geht. :: In Wirklichkeit gibt es fast immer Verluste.
+W Der Wirkungsgrad hat keine Einheit. :: Joule durch Joule.
+F Mit guter Technik kann der Wirkungsgrad über $1$ steigen. :: Dann entstünde Energie aus dem Nichts.
+F Bei $\eta=0{,}3$ sind $30\ \%$ der Energie verloren. :: $30\ \%$ sind nützlich, $70\ \%$ verloren.
+C Die Wirkungsgrade von Maschinen hintereinander werden ___. :: multipliziert | malgenommen :: $0{,}8$ und $0{,}5$ ergeben $0{,}4$.
+Z Was wird beim Automotor vor allem aus der verlorenen Energie?
++ Wärme
+- Bewegung des Autos
+- gar nichts, sie verschwindet
+! Darum braucht er Kühlung.
+X $\eta=25\ \%$, zugeführt $80\ \mathrm{kJ}$. Wie viel ist nützlich?
++ $20\ \mathrm{kJ}$
+- $60\ \mathrm{kJ}$
+- $320\ \mathrm{kJ}$
+! $0{,}25\cdot 80$.
+X Nützlich $90\ \mathrm{J}$, verloren $30\ \mathrm{J}$. Wie gross ist $\eta$?
++ $75\ \%$
+- $67\ \%$
+- $33\ \%$
+! Zugeführt sind $120\ \mathrm{J}$.
+X Drei Stufen mit je $\eta=0{,}5$ hintereinander ergeben zusammen
++ $0{,}125$
+- $0{,}5$
+- $1{,}5$
+! $0{,}5^3$.
+X Zwei Motoren heben dieselbe Last gleich schnell. A nimmt $500\ \mathrm{W}$ auf, B $600\ \mathrm{W}$. Welcher hat den besseren Wirkungsgrad?
++ Motor A
+- Motor B
+- beide denselben
+! Gleicher Nutzen, weniger Aufwand.
+FIG 2.0 intro
+FIG 2.1 0
+TPL 2:t1 2:t2 2:t3 2:t4 2:t5
+TPL {"id": "t6", "title": "Motor hebt eine Last", "skill": "Hubarbeit, Leistung und Wirkungsgrad kombinieren", "difficulty": 3, "text": "Ein Motor mit Wirkungsgrad {e} % hebt {m} kg in {t} s um {h} m ($g = 9.81\\,\\mathrm{m/s^2}$). Welche Leistung nimmt er auf (in W)?", "params": [{"name": "m", "min": 50, "max": 500, "step": 50, "exclude": []}, {"name": "h", "min": 2, "max": 20, "step": 2, "exclude": []}, {"name": "t", "min": 5, "max": 30, "step": 5, "exclude": []}, {"name": "e", "min": 50, "max": 95, "step": 5, "exclude": []}], "derived": [], "constraints": [], "answers": [{"label": "P_zu", "kind": "number", "exprs": ["m*9.81*h/t/(e/100)"], "vars": [], "display": "{=m*9.81*h/t/(e/100)} W"}], "hint": "Erst Hubarbeit, dann abgegebene Leistung, dann durch $\\eta$ teilen.", "steps": ["$W = m g h = {m}\\cdot 9.81\\cdot {h} = {=m*9.81*h}\\,\\mathrm{J}$", "$P_{ab} = \\frac{W}{t\\,} = {=m*9.81*h/t}\\,\\mathrm{W}$", "$P_{zu} = \\frac{P_{ab}}{\\eta} = \\frac{ {=m*9.81*h/t} }{ {=e/100} } = {=m*9.81*h/t/(e/100)}\\,\\mathrm{W}$"]}
+TPL 2:h1

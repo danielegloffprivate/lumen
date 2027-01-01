@@ -4,7 +4,7 @@
   "physik-01": {
    "level": 1,
    "after": [],
-   "minutes": 82
+   "minutes": 34
   },
   "physik-02": {
    "level": 2,
@@ -12,24 +12,24 @@
     "physik-01",
     "physik-04"
    ],
-   "minutes": 111
+   "minutes": 94
   },
   "physik-03": {
    "level": 2,
    "after": [
     "physik-02"
    ],
-   "minutes": 110
+   "minutes": 72
   },
   "physik-04": {
    "level": 1,
    "after": [],
-   "minutes": 144
+   "minutes": 52
   },
   "physik-05": {
    "level": 1,
    "after": [],
-   "minutes": 202,
+   "minutes": 78,
    "prep": [
     3,
     4
@@ -40,7 +40,7 @@
    "after": [
     "physik-05"
    ],
-   "minutes": 98
+   "minutes": 42
   },
   "physik-07": {
    "level": 3,
@@ -48,21 +48,21 @@
     "physik-05",
     "physik-06"
    ],
-   "minutes": 159
+   "minutes": 111
   },
   "physik-08": {
    "level": 3,
    "after": [
     "physik-05"
    ],
-   "minutes": 73
+   "minutes": 74
   },
   "physik-09": {
    "level": 2,
    "after": [
     "physik-01"
    ],
-   "minutes": 100
+   "minutes": 63
   },
   "physik-10": {
    "level": 3,
@@ -70,14 +70,14 @@
     "physik-05",
     "physik-09"
    ],
-   "minutes": 230
+   "minutes": 122
   },
   "physik-11": {
    "level": 3,
    "after": [
     "physik-10"
    ],
-   "minutes": 144
+   "minutes": 74
   },
   "physik-12": {
    "level": 3,
@@ -86,7 +86,7 @@
     "physik-05",
     "physik-10"
    ],
-   "minutes": 143
+   "minutes": 75
   },
   "physik-13": {
    "level": 4,
@@ -95,7 +95,7 @@
     "physik-07",
     "physik-08"
    ],
-   "minutes": 173
+   "minutes": 93
   },
   "physik-14": {
    "level": 3,
@@ -103,7 +103,7 @@
     "physik-10",
     "physik-05"
    ],
-   "minutes": 78
+   "minutes": 74
   },
   "physik-15": {
    "level": 3,
@@ -111,14 +111,14 @@
     "physik-11",
     "physik-10"
    ],
-   "minutes": 79
+   "minutes": 77
   },
   "physik-16": {
    "level": 3,
    "after": [
     "physik-15"
    ],
-   "minutes": 76
+   "minutes": 73
   },
   "physik-17": {
    "level": 4,
@@ -133,21 +133,21 @@
     "physik-15",
     "physik-28"
    ],
-   "minutes": 132
+   "minutes": 73
   },
   "physik-19": {
    "level": 3,
    "after": [
     "physik-10"
    ],
-   "minutes": 125
+   "minutes": 73
   },
   "physik-20": {
    "level": 3,
    "after": [
     "physik-19"
    ],
-   "minutes": 69
+   "minutes": 73
   },
   "physik-21": {
    "level": 4,
@@ -155,21 +155,21 @@
     "physik-19",
     "physik-09"
    ],
-   "minutes": 170
+   "minutes": 92
   },
   "physik-22": {
    "level": 4,
    "after": [
     "physik-13"
    ],
-   "minutes": 86
+   "minutes": 61
   },
   "physik-23": {
    "level": 4,
    "after": [
     "physik-22"
    ],
-   "minutes": 127
+   "minutes": 64
   },
   "physik-24": {
    "level": 1,

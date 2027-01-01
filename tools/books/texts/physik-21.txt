@@ -1,0 +1,147 @@
+# Auftrieb und Schwimmen | 🛟
+SUM Den Auftrieb mit dem Gesetz von Archimedes berechnen und entscheiden, ob und wie tief ein Körper schwimmt.
+SRC Grund-Wissen – Mechanik der Flüssigkeiten | https://www.grund-wissen.de/physik/mechanik/festkoerper-fluessigkeiten-gase/fluessigkeiten.html
+LIC CC BY-NC-SA 3.0
+
+== Auftrieb unter Wasser
+FROM 1
+HOOK Im Wasser kannst du einen Stein heben, den du an Land kaum bewegst.
+GOAL Du erklärst und berechnest die Auftriebskraft eines ganz eingetauchten Körpers.
+T Tief im Wasser ist der Druck grösser als weiter oben. Auf die Unterseite eines Körpers drückt das Wasser deshalb stärker als auf die Oberseite. Die Differenz ist die **Auftriebskraft** $F_A$, sie zeigt nach oben.
+T Für einen Quader mit Grundfläche $A$ und Höhe $h$ ist der Druckunterschied $\rho_{Fl}\,g\,h$. Also ist $F_A=\rho_{Fl}\cdot g\cdot h\cdot A=\rho_{Fl}\cdot g\cdot V$. Das ist genau das Gewicht der verdrängten Flüssigkeit: das **Gesetz von Archimedes**. Es gilt für jede Form.
+T Hängt ein Körper unter Wasser an einem Kraftmesser, zeigt dieser weniger an: $F=F_G-F_A$. Der Auftrieb hängt von der Flüssigkeit und vom eingetauchten Volumen ab, nicht vom Material des Körpers und nicht von der Tiefe.
+K $F_A=\rho_{Fl}\cdot g\cdot V$, mit der Dichte der Flüssigkeit.
+K Anzeige im Wasser: $F_G-F_A$.
+E Stein am Seil :: $5\ \mathrm{kg}$, $V=2\ \mathrm{dm^3}$: $F_G=49{,}05\ \mathrm{N}$, $F_A=1000\cdot 9{,}81\cdot 0{,}002\ \mathrm{N}=19{,}62\ \mathrm{N}$, Seil $29{,}43\ \mathrm{N}$
+D Auftriebskraft :: Kraft nach oben auf einen Körper in einer Flüssigkeit oder einem Gas
+D Gesetz von Archimedes :: der Auftrieb ist gleich dem Gewicht der verdrängten Flüssigkeit
+D verdrängtes Volumen :: Volumen des Körpers, das in die Flüssigkeit eingetaucht ist
+M Auftriebskraft :: F_A=\rho_{Fl}\cdot g\cdot V :: $\rho_{Fl}$: Dichte der Flüssigkeit, $V$: eingetauchtes Volumen.
+M Anzeige im Wasser :: F=F_G-F_A :: Scheinbares Gewicht.
+B Dichte messen :: Ein Körper wiegt am Kraftmesser in Luft $30\ \mathrm{N}$ und ganz in Wasser $20\ \mathrm{N}$. Wie gross ist seine Dichte ($\rho_{Fl}=1000\ \mathrm{kg/m^3}$)? :: $3000\ \mathrm{kg/m^3}$
+B> Auftrieb aus der Differenz. :: F_A=30-20=10
+B> Körper und verdrängtes Wasser haben dasselbe Volumen: Gewichte verhalten sich wie Dichten. :: \frac{\rho_K}{\rho_{Fl}}=\frac{F_G}{F_A}=\frac{30}{10}=3
+B> Nach der Dichte auflösen. :: \rho_K=3\cdot 1000=3000
+S Woher der Auftrieb kommt
+N Die Kräfte von links und rechts heben sich auf, weil sie in gleicher Tiefe liegen. Übrig bleibt der **Unterschied von unten und oben**. Er ist in jeder Tiefe gleich gross.
+Q# Auf die Oberseite einer Kiste unter Wasser drücken $300\ \mathrm{N}$, auf die Unterseite $420\ \mathrm{N}$. Wie gross ist die Auftriebskraft in N? :: 120 ! $420-300$.
+P Ein Stein sinkt ganz eingetaucht von $2\ \mathrm{m}$ auf $6\ \mathrm{m}$ Tiefe. Was passiert mit der Auftriebskraft?
++ Sie bleibt gleich
+- Sie verdreifacht sich
+- Sie nimmt ab
+! Oben und unten steigt der Druck gleich viel.
+S Berechnen
+N Setze die Dichte der **Flüssigkeit** ein, nicht die des Körpers. Merkhilfe für Wasser: Jeder Liter Volumen gibt $9{,}81\ \mathrm{N}$ Auftrieb.
+Q# Ein Körper mit $V=0{,}003\ \mathrm{m^3}$ ist ganz in Wasser. Wie gross ist $F_A$ in N ($\rho=1000\ \mathrm{kg/m^3}$, $g=9{,}81\ \mathrm{m/s^2}$)? :: 1000*9.81*0.003 ! $9{,}81\cdot 3=29{,}43$.
+P# Ein Metallstück mit $F_G=50\ \mathrm{N}$ erfährt in Wasser $F_A=8\ \mathrm{N}$. Was zeigt der Kraftmesser unter Wasser in N? :: 42 ! $50-8$.
+P Eine Blei- und eine Holzkugel sind gleich gross und beide ganz unter Wasser. Welche hat den grösseren Auftrieb?
++ beide gleich
+- die Holzkugel
+- die Bleikugel
+! Gleiches Volumen, gleiche Flüssigkeit.
+W Auch in Luft gibt es Auftrieb. :: Er ist klein, weil Luft eine kleine Dichte hat. Ein Heliumballon steigt dadurch.
+W In Salzwasser ist der Auftrieb grösser als in Süsswasser. :: Salzwasser ist dichter.
+F Schwere Körper haben im Wasser weniger Auftrieb als gleich grosse leichte. :: Nur das eingetauchte Volumen zählt.
+F Der Auftrieb wird immer grösser, je tiefer ein ganz eingetauchter Körper sinkt. :: Der Druckunterschied zwischen unten und oben bleibt gleich.
+C Der Auftrieb ist gleich dem ___ der verdrängten Flüssigkeit. :: Gewicht | der Gewichtskraft | Gewichtskraft :: Nicht gleich der Masse, denn er ist eine Kraft.
+Z Welche Dichte steht in $F_A=\rho\cdot g\cdot V$?
++ die der Flüssigkeit
+- die des Körpers
+- die Differenz von beiden
+! Archimedes: Gewicht der verdrängten Flüssigkeit.
+X Der Wasserstand in einem Messzylinder steigt durch ein eingetauchtes Teil von $200$ auf $260\ \mathrm{ml}$. Wie gross ist der Auftrieb in Wasser ($1000\ \mathrm{kg/m^3}$, $g=9{,}81\ \mathrm{m/s^2}$)?
++ etwa $0{,}59\ \mathrm{N}$
+- etwa $2{,}55\ \mathrm{N}$
+- etwa $58{,}9\ \mathrm{N}$
+! $V=60\ \mathrm{ml}=0{,}06\ \mathrm{dm^3}$.
+X In Luft $12\ \mathrm{N}$, in Wasser $7\ \mathrm{N}$. Wie gross ist der Auftrieb?
++ $5\ \mathrm{N}$
+- $19\ \mathrm{N}$
+- $7\ \mathrm{N}$
+! Die Differenz.
+X $\rho_K=8000\ \mathrm{kg/m^3}$, Gewicht in Luft $80\ \mathrm{N}$. Was zeigt der Kraftmesser in Wasser ($1000\ \mathrm{kg/m^3}$)?
++ $70\ \mathrm{N}$
+- $10\ \mathrm{N}$
+- $72\ \mathrm{N}$
+! $F_A$ ist ein Achtel von $F_G$.
+X Ein Körper wird von Wasser in Öl ($800\ \mathrm{kg/m^3}$) getaucht, beide Male ganz. Wie ändert sich $F_A$?
++ auf $80\ \%$
+- auf $125\ \%$
+- gar nicht
+! $F_A$ ist proportional zur Dichte der Flüssigkeit.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:h1
+
+== Schwimmen, schweben, sinken
+FROM 1
+HOOK Ein Stahlklotz geht unter, ein Stahlschiff nicht. Gleicher Stahl, andere Form.
+GOAL Du entscheidest, ob ein Körper schwimmt, und berechnest, wie tief er eintaucht.
+T Tauche einen Körper ganz unter und vergleiche. Ist seine Dichte grösser als die der Flüssigkeit, ist $F_G>F_A$: Er **sinkt**. Sind die Dichten gleich, **schwebt** er. Ist seine Dichte kleiner, **steigt** er auf und schwimmt dann an der Oberfläche.
+T Beim Schwimmen taucht der Körper genau so weit ein, dass $F_A=F_G$ ist. Er verdrängt dann so viel Flüssigkeit, wie er selbst wiegt: $\rho_{Fl}\cdot V_{ein}=m$.
+T Daraus folgt der eingetauchte Anteil: $\frac{V_{ein}}{V}=\frac{\rho_K}{\rho_{Fl}}$. Bei einem Schiff zählt die **mittlere Dichte** mit allem Hohlraum. Darum schwimmt es, obwohl Stahl viel dichter ist als Wasser.
+K Schwimmen: $F_A=F_G$, also $m=\rho_{Fl}\cdot V_{ein}$.
+K Eingetauchter Anteil $=\frac{\rho_K}{\rho_{Fl}}$.
+E Holz :: $\rho_K=600\ \mathrm{kg/m^3}$ in Wasser: $\frac{600}{1000}=60\ \%$ liegen unter Wasser
+D schwimmen :: an der Oberfläche bleiben, nur teilweise eingetaucht
+D schweben :: ganz eingetaucht weder sinken noch steigen
+D mittlere Dichte :: ganze Masse durch ganzes Volumen, Hohlräume eingeschlossen
+M Schwimmbedingung :: m=\rho_{Fl}\cdot V_{ein} :: Verdrängte Masse gleich eigene Masse.
+M Eingetauchter Anteil :: \frac{V_{ein}}{V}=\frac{\rho_K}{\rho_{Fl}} :: Nur wenn $\rho_K<\rho_{Fl}$.
+B Wie viel trägt das Floss? :: Ein Floss hat $V=0{,}5\ \mathrm{m^3}$ und $\rho=600\ \mathrm{kg/m^3}$. Welche Last trägt es in Wasser ($1000\ \mathrm{kg/m^3}$) höchstens? :: $200\ \mathrm{kg}$
+B> Masse des Flosses. :: m=600\cdot 0{,}5=300
+B> Grösste verdrängte Wassermasse, wenn es ganz eintaucht. :: 1000\cdot 0{,}5=500
+B> Differenz. :: 500-300=200
+S Dichten vergleichen
+N Nicht das Gewicht entscheidet, sondern die **Dichte**. Ein Baumstamm schwimmt, ein Kieselstein sinkt.
+Q Ein Ei hat $\rho=1080\ \mathrm{kg/m^3}$. Was macht es in Salzwasser mit $1150\ \mathrm{kg/m^3}$?
++ Es schwimmt
+- Es sinkt
+- Es schwebt
+! Seine Dichte ist kleiner als die des Salzwassers.
+P Ein U-Boot will sinken. Was tut es?
++ Es nimmt Wasser in seine Tanks auf
+- Es pumpt Wasser aus seinen Tanks
+- Es vergrössert sein Volumen
+! Gleiches Volumen, mehr Masse, also grössere mittlere Dichte.
+S Eintauchtiefe
+N Lädst du mehr auf ein Schiff, sinkt es tiefer ein, bis der Auftrieb **wieder gleich gross** ist wie das Gewicht.
+Q# Eis hat etwa $920\ \mathrm{kg/m^3}$, Wasser $1000\ \mathrm{kg/m^3}$. Wie viel Prozent eines schwimmenden Eiswürfels sind unter Wasser? :: 92 ! $920:1000$.
+P# Ein Boot mit $350\ \mathrm{kg}$ schwimmt in Wasser ($1000\ \mathrm{kg/m^3}$). Wie viele Liter Wasser verdrängt es? :: 350 ! Ein Liter Wasser hat $1\ \mathrm{kg}$.
+P# Ein Klotz ist $20\ \mathrm{cm}$ hoch und schwimmt aufrecht in Wasser. $\rho_K=700\ \mathrm{kg/m^3}$, $\rho_{Fl}=1000\ \mathrm{kg/m^3}$. Wie viele cm sind unter Wasser? :: 0.7*20 ! $0{,}7\cdot 20=14$.
+W Ein schwimmender Körper erfährt so viel Auftrieb, wie er wiegt. :: Sonst würde er steigen oder sinken.
+W Fährt ein Schiff vom Fluss ins Meer, hebt es sich ein wenig. :: Salzwasser ist dichter, es braucht weniger verdrängtes Volumen.
+F Schwere Dinge sinken, leichte schwimmen. :: Entscheidend ist die Dichte, nicht die Masse.
+F Ein schwimmender Körper hat mehr Auftrieb als Gewicht. :: Beide sind gleich gross.
+C Haben Körper und Flüssigkeit dieselbe Dichte, ___ der ganz eingetauchte Körper. :: schwebt :: Er steigt nicht und sinkt nicht.
+Z Warum schwimmt ein Stahlschiff?
++ Seine mittlere Dichte ist kleiner als die von Wasser
+- Stahl hat als dünnes Blech eine kleinere Dichte
+- Die Luft im Schiff zieht es mit einer Kraft nach oben
+! Hohlräume vergrössern das Volumen, fast ohne Masse.
+X Ein Würfel schwimmt, $25\ \%$ sind unter Wasser ($1000\ \mathrm{kg/m^3}$). Wie gross ist seine Dichte?
++ $250\ \mathrm{kg/m^3}$
+- $750\ \mathrm{kg/m^3}$
+- $4000\ \mathrm{kg/m^3}$
+! $0{,}25\cdot 1000$.
+X Ein Floss mit $2\ \mathrm{m^3}$ und $800\ \mathrm{kg}$ schwimmt in Wasser. Welche Last trägt es höchstens?
++ $1200\ \mathrm{kg}$
+- $2000\ \mathrm{kg}$
+- $2800\ \mathrm{kg}$
+! $2000-800$.
+X Holz ($600\ \mathrm{kg/m^3}$) schwimmt in Öl ($800\ \mathrm{kg/m^3}$). Welcher Anteil ist eingetaucht?
++ $75\ \%$
+- $60\ \%$
+- $20\ \%$
+! $\frac{600}{800}$.
+X Ein Körper mit $V=4\ \mathrm{dm^3}$ und $m=5\ \mathrm{kg}$ kommt in Wasser. Was geschieht?
++ Er sinkt
+- Er schwimmt
+- Er schwebt
+! $1{,}25\ \mathrm{kg/dm^3}$ ist mehr als $1\ \mathrm{kg/dm^3}$.
+FIG 2.0 intro
+FIG 2.1 1
+TPL 2:t1
+TPL {"id": "t2", "title": "Verdrängtes Volumen", "skill": "V_ein = m/rho_Fl", "difficulty": 1, "text": "Ein Boot mit $m = {m}\\text{ kg}$ schwimmt in einer Flüssigkeit mit $\\rho = {rF}\\text{ kg/m}^3$. Wie viele $\\text{ dm}^3$ verdrängt es?", "params": [{"name": "j", "min": 8, "max": 12, "step": 1}, {"name": "n", "min": 1, "max": 20, "step": 1}], "derived": [{"name": "rF", "expr": "100*j"}, {"name": "m", "expr": "j*n*5"}], "constraints": [], "answers": [{"label": "V_ein", "kind": "number", "exprs": ["50*n"], "vars": [], "display": "{=50*n}\\text{ dm}^3"}], "hint": "Verdrängte Flüssigkeitsmasse = Masse des Boots.", "steps": ["$V_{ein} = \\frac{m\\,}{\\rho_{Fl}} = \\frac{{m}}{{rF}}\\text{ m}^3 = {=m/rF}\\text{ m}^3$", "$V_{ein} = {=50*n}\\text{ dm}^3$"]}
+TPL 2:t3 2:t4 2:t5 2:h1

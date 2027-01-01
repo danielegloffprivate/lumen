@@ -1,0 +1,134 @@
+# Hydraulik und das Prinzip von Pascal | 🚜
+SUM Erklären, wie sich Druck in einer Flüssigkeit ausbreitet, und die hydraulische Presse berechnen.
+SRC Grund-Wissen – Mechanik der Flüssigkeiten | https://www.grund-wissen.de/physik/mechanik/festkoerper-fluessigkeiten-gase/fluessigkeiten.html
+LIC CC BY-NC-SA 3.0
+
+== Druck breitet sich überall aus
+FROM 1
+HOOK Drück auf eine Wasserflasche mit Löchern: Es spritzt aus allen Löchern, nicht nur gegenüber.
+GOAL Du erklärst das Prinzip von Pascal und berechnest den Druck unter einem Kolben.
+T Flüssigkeiten lassen sich fast nicht zusammenpressen. Drückst du mit einem Kolben auf eine eingeschlossene Flüssigkeit, entsteht ein **Kolbendruck** $p=\frac{F}{A}$. $A$ ist die Fläche des Kolbens.
+T **Prinzip von Pascal:** Dieser Druck breitet sich in der ganzen Flüssigkeit aus und wirkt überall und in alle Richtungen gleich stark. Auf jede Wand drückt die Flüssigkeit senkrecht.
+T Streng genommen kommt noch der Schweredruck $\rho g h$ dazu. In hydraulischen Anlagen ist er meist viel kleiner als der Kolbendruck, darum lässt man ihn weg.
+K Der Kolbendruck ist in der ganzen Flüssigkeit gleich gross.
+K Gleicher Druck heisst nicht gleiche Kraft: $F=p\cdot A$.
+E Spritze :: $20\ \mathrm{N}$ auf $2\ \mathrm{cm^2}$: $p=10\ \mathrm{N/cm^2}=1\ \mathrm{bar}$, überall in der Spritze
+D Kolbendruck :: Druck in einer eingeschlossenen Flüssigkeit durch die Kraft auf einen Kolben
+D Prinzip von Pascal :: Kolbendruck wirkt in der ganzen Flüssigkeit und in alle Richtungen gleich stark
+D Hydraulik :: Technik, die Kräfte mit einer Flüssigkeit unter Druck überträgt
+M Kolbendruck :: p=\frac{F}{A} :: $A$ ist die Kolbenfläche.
+M Kraft auf eine Wand :: F=p\cdot A :: Senkrecht auf die Wandfläche $A$.
+S Überall gleich
+N Flüssigkeiten geben den Druck weiter, weil ihre Teilchen dicht liegen und **verschiebbar** sind. Luft lässt sich dagegen stark zusammenpressen. Darum wird ein Bremspedal weich, wenn Luft in der Leitung ist.
+Q Ein geschlossener Schlauch voller Wasser wird an einem Ende mit einem Kolben gedrückt. Wo steigt der Druck?
++ überall gleich viel
+- nur direkt am Kolben
+- nur am anderen Ende
+! Prinzip von Pascal.
+P Warum füllt man Bremsleitungen mit Flüssigkeit statt mit Luft?
++ weil sie sich kaum zusammenpressen lässt
+- weil sie viel leichter ist als Luft in der Leitung
+- weil in Luft kein Druck entsteht
+! Luft würde zusammengedrückt, und der Kolben am anderen Ende käme kaum voran.
+S Druck in Kraft umrechnen
+N Mit $1\ \mathrm{bar}=10\ \mathrm{N/cm^2}$ geht vieles im Kopf: $5\ \mathrm{bar}$ auf $4\ \mathrm{cm^2}$ sind **$200\ \mathrm{N}$**.
+Q# Auf einen Kolben mit $4\ \mathrm{cm^2}$ wirken $80\ \mathrm{N}$. Wie gross ist der Druck in bar? :: 2 ! $20\ \mathrm{N/cm^2}=2\ \mathrm{bar}$.
+P# In einer Hydraulikleitung herrschen $6\ \mathrm{bar}$. Wie gross ist die Kraft in N auf ein Wandstück von $10\ \mathrm{cm^2}$? :: 600 ! $60\ \mathrm{N/cm^2}\cdot 10\ \mathrm{cm^2}$.
+W In einer eingeschlossenen Flüssigkeit wirkt der Kolbendruck auch gegen die Kraft des Kolbens. :: Er wirkt in alle Richtungen.
+W Auf eine doppelt so grosse Fläche wirkt bei gleichem Druck die doppelte Kraft. :: $F=p\cdot A$.
+F Der Druck nimmt mit dem Abstand vom Kolben ab. :: Er ist überall gleich gross.
+F Der Druck wirkt nur in die Richtung, in die der Kolben drückt. :: In alle Richtungen.
+C Eine Flüssigkeit drückt immer ___ auf die Gefässwand. :: senkrecht | rechtwinklig :: Im Winkel von $90°$.
+Z Was ist nach dem Prinzip von Pascal überall gleich?
++ der Druck
+- die Kraft
+- die Fläche
+! Die Kraft hängt davon ab, auf welche Fläche der Druck wirkt.
+X Ein Kolben mit $0{,}01\ \mathrm{m^2}$ wird mit $500\ \mathrm{N}$ gedrückt. Wie gross ist der Kolbendruck?
++ $50\,000\ \mathrm{Pa}$
+- $5\ \mathrm{Pa}$
+- $5000\ \mathrm{Pa}$
+! $500:0{,}01$.
+X Eine Spritze (Kolben $3\ \mathrm{cm^2}$) hat eine Öffnung von $0{,}03\ \mathrm{cm^2}$, die du zuhältst. Du drückst mit $30\ \mathrm{N}$. Welche Kraft spürt dein Finger?
++ $0{,}3\ \mathrm{N}$
+- $30\ \mathrm{N}$
+- $3000\ \mathrm{N}$
+! Gleicher Druck, aber hundertmal kleinere Fläche.
+X Auf einen Kolben mit $4\ \mathrm{cm^2}$ wirken $200\ \mathrm{N}$. Wie gross ist der Druck?
++ $5\ \mathrm{bar}$
+- $50\ \mathrm{bar}$
+- $0{,}5\ \mathrm{bar}$
+! $50\ \mathrm{N/cm^2}$, und $10\ \mathrm{N/cm^2}$ sind $1\ \mathrm{bar}$.
+X Wann darfst du den Schweredruck in einer Hydraulik weglassen?
++ wenn er viel kleiner ist als der Kolbendruck
+- wenn die Flüssigkeit eine grosse Dichte hat
+- wenn der Kolben sehr gross ist
+! $1\ \mathrm{m}$ Öl gibt etwa $0{,}1\ \mathrm{bar}$, eine Hydraulik arbeitet oft mit über $100\ \mathrm{bar}$.
+TPL 1:t1 1:t3
+
+== Die hydraulische Presse
+FROM 1
+HOOK Mit einer Hand ein Auto heben: Der Preis dafür ist ein langer Weg.
+GOAL Du berechnest Kräfte und Wege an einer hydraulischen Presse.
+T Eine **hydraulische Presse** hat zwei verbundene Kolben mit verschieden grossen Flächen. Der Druck ist auf beiden Seiten gleich: $\frac{F_1}{A_1}=\frac{F_2}{A_2}$. Am grossen Kolben ist die Kraft also im selben Verhältnis grösser wie die Fläche.
+T Gratis ist das nicht. Die Flüssigkeit, die links verschwindet, muss rechts Platz finden: $A_1\cdot s_1=A_2\cdot s_2$. Der grosse Kolben bewegt sich darum nur ein kleines Stück.
+T Zusammen ergibt das $F_1\cdot s_1=F_2\cdot s_2$. Die **Arbeit ist auf beiden Seiten gleich** (ohne Reibung). Du sparst Kraft, aber keine Arbeit.
+K $F_2=F_1\cdot\frac{A_2}{A_1}$ und $s_2=s_1\cdot\frac{A_1}{A_2}$
+K Zehnfache Fläche: zehnfache Kraft, ein Zehntel des Wegs.
+E Kleine Presse :: $A_2=10\cdot A_1$, $F_1=30\ \mathrm{N}$: $F_2=300\ \mathrm{N}$. Für $1\ \mathrm{cm}$ Hub drückst du links $10\ \mathrm{cm}$.
+D hydraulische Presse :: zwei verbundene Kolben, die mit Flüssigkeit eine Kraft vergrössern
+D Arbeitskolben :: der grosse Kolben, der die Last hebt
+D Pumpkolben :: der kleine Kolben, auf den du drückst
+M Kräfte an der Presse :: \frac{F_1}{A_1}=\frac{F_2}{A_2} :: Gleicher Druck links und rechts.
+M Wege an der Presse :: A_1\cdot s_1=A_2\cdot s_2 :: Gleiches Flüssigkeitsvolumen.
+M Arbeit an der Presse :: F_1\cdot s_1=F_2\cdot s_2 :: Ohne Reibung.
+B Wagenheber :: Ein Auto drückt mit $12\,000\ \mathrm{N}$ auf den grossen Kolben ($A_2=300\ \mathrm{cm^2}$). Der kleine hat $A_1=5\ \mathrm{cm^2}$. Welche Kraft brauchst du, und wie weit musst du für $2\ \mathrm{cm}$ Hub drücken? :: $200\ \mathrm{N}$ und $120\ \mathrm{cm}$ (mit mehreren Hüben)
+B> Verhältnis der Flächen. :: \frac{A_2}{A_1}=\frac{300}{5}=60
+B> Kraft durch 60. :: F_1=\frac{12\,000}{60}=200
+B> Weg mal 60. :: s_1=60\cdot 2=120
+S Kräfte
+N Beim Verhältnis $\frac{A_2}{A_1}$ darfst du in $\mathrm{cm^2}$ rechnen, die Einheit kürzt sich. Achtung bei **Durchmessern**: Doppelter Durchmesser heisst vierfache Fläche.
+Q# $A_1=4\ \mathrm{cm^2}$, $A_2=80\ \mathrm{cm^2}$, $F_1=50\ \mathrm{N}$. Wie gross ist $F_2$ in N? :: 50*80/4 ! Fläche $20$-mal so gross, also $1000$.
+P# Der grosse Kolben hat den dreifachen Durchmesser des kleinen. Auf den kleinen wirken $100\ \mathrm{N}$. Wie gross ist die Kraft am grossen in N? :: 900 ! Fläche $3^2=9$-mal so gross.
+S Wege und Arbeit
+N Was du an Kraft gewinnst, **verlierst du an Weg**. Darum pumpst du beim Wagenheber viele Male.
+Q# Bei einer Presse ist $A_2=25\cdot A_1$. Der kleine Kolben geht $50\ \mathrm{cm}$ hinunter. Um wie viele cm steigt der grosse? :: 2 ! $50:25=2$.
+P Was ist an beiden Kolben einer reibungsfreien Presse gleich?
++ Druck und Arbeit
+- Kraft und Weg
+- Druck und Kraft
+! Kraft und Weg sind verschieden, ihr Produkt ist gleich.
+W Am grossen Kolben ist die Kraft grösser, obwohl der Druck gleich ist. :: Weil die Fläche grösser ist.
+W Eine hydraulische Bremse im Auto nutzt dasselbe Prinzip wie ein Wagenheber. :: Gleicher Druck, grosse Bremskolben.
+F Mit einer hydraulischen Presse spart man Arbeit. :: Man spart Kraft, der Weg wird länger.
+F Hat der grosse Kolben den doppelten Durchmesser, ist seine Kraft doppelt so gross. :: Viermal, denn die Fläche wächst mit dem Quadrat.
+C Der grosse Kolben legt den ___ Weg zurück. :: kleineren | kürzeren :: Das verdrängte Öl verteilt sich auf eine grosse Fläche.
+Z Du willst mit wenig Kraft viel heben. Wie wählst du die Kolben?
++ kleiner Pumpkolben, grosser Arbeitskolben
+- grosser Pumpkolben, kleiner Arbeitskolben
+- zwei gleich grosse Kolben
+! $F_2=F_1\cdot\frac{A_2}{A_1}$ wird gross.
+X $F_2=9000\ \mathrm{N}$, $A_2=450\ \mathrm{cm^2}$, $A_1=5\ \mathrm{cm^2}$. Wie gross ist $F_1$?
++ $100\ \mathrm{N}$
+- $20\ \mathrm{N}$
+- $810\,000\ \mathrm{N}$
+! Durch $90$.
+X Wie gross ist der Druck, wenn auf $A_2=200\ \mathrm{cm^2}$ eine Kraft von $40\,000\ \mathrm{N}$ wirkt?
++ $20\ \mathrm{bar}$
+- $200\ \mathrm{bar}$
+- $2\ \mathrm{bar}$
+! $200\ \mathrm{N/cm^2}$.
+X Du drückst den kleinen Kolben mit $60\ \mathrm{N}$ um $40\ \mathrm{cm}$. Wie hoch hebt das eine Last von $1200\ \mathrm{N}$ (ohne Reibung)?
++ $2\ \mathrm{cm}$
+- $20\ \mathrm{cm}$
+- $8\ \mathrm{cm}$
+! Kraft $20$-mal, Weg ein Zwanzigstel.
+X Was passiert, wenn $A_2$ verdoppelt wird und $F_1$ und $s_1$ gleich bleiben?
++ $F_2$ doppelt, $s_2$ halb
+- $F_2$ doppelt, $s_2$ doppelt
+- $F_2$ halb, $s_2$ doppelt
+! Die Arbeit bleibt gleich.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+TPL 1:t2 1:t4 1:t5 1:t6 1:h2 1:h4

@@ -1,0 +1,222 @@
+# Gleichförmig und gleichmässig beschleunigt | 🚆
+SUM Die Formeln für konstante Geschwindigkeit und konstante Beschleunigung auswählen, umstellen und anwenden, auch beim Bremsen und im freien Fall.
+SRC Grund-Wissen – Bewegungen mit konstanter Geschwindigkeit | https://www.grund-wissen.de/physik/mechanik/kinematik/bewegungen-mit-konstanter-geschwindigkeit.html
+SRC Grund-Wissen – Bewegungen mit konstanter Beschleunigung | https://www.grund-wissen.de/physik/mechanik/kinematik/bewegungen-mit-konstanter-beschleunigung.html
+SRC Grund-Wissen – Wurfbewegungen | https://www.grund-wissen.de/physik/mechanik/kinematik/wurfbewegungen.html
+LIC CC BY-NC-SA 3.0
+
+== Gleichförmige Bewegung
+FROM 1
+HOOK Gleich schnell geradeaus: Hier genügt eine einzige Formel.
+GOAL Du berechnest Ort, Zeit und Treffpunkt bei konstanter Geschwindigkeit.
+T Bei der **gleichförmigen Bewegung** bleibt $v$ konstant. In gleichen Zeiten kommen gleiche Wege dazu. Es gilt $s=v\cdot t$, wenn der Körper bei $t=0$ im Nullpunkt ist.
+T Ist er zu Beginn schon am Ort $s_0$, kommt dieser Wert dazu: $s(t)=s_0+v\cdot t$. Die Schreibweise $s(t)$ heisst «Ort zur Zeit $t$».
+T Fährt ein Körper gegen die positive Richtung, setzt du $v$ **negativ** ein. Zwei Körper treffen sich, wenn ihre Orte gleich sind. Dann setzt du die beiden Formeln gleich.
+K $s(t)=s_0+v\cdot t$. Zuerst Einheiten angleichen.
+K Treffpunkt: $s_A(t)=s_B(t)$ nach $t$ auflösen.
+E Umstellen :: $t=\frac{s}{v}$: Für $900\ \mathrm{m}$ mit $6\ \mathrm{m/s}$ brauchst du $150\ \mathrm{s}$.
+D gleichförmige Bewegung :: geradlinige Bewegung mit konstanter Geschwindigkeit
+D Anfangsort :: Ort $s_0$ bei $t=0$
+D Relativgeschwindigkeit :: Geschwindigkeit eines Körpers von einem anderen aus gesehen
+M Ort bei konstantem $v$ :: s(t)=s_0+v\cdot t :: Anfangsort plus Weg, der dazukommt.
+B Treffpunkt :: A startet bei $s=0$ mit $15\ \mathrm{m/s}$. B startet gleichzeitig bei $s=1000\ \mathrm{m}$ und kommt mit $25\ \mathrm{m/s}$ entgegen. Wann und wo treffen sie sich? :: nach $25\ \mathrm{s}$ bei $s=375\ \mathrm{m}$
+B> Beide Orte aufschreiben. :: s_A=15t,\quad s_B=1000-25t
+B> Gleichsetzen und auflösen. :: 15t=1000-25t\ \Rightarrow\ 40t=1000\ \Rightarrow\ t=25
+B> Ort einsetzen. :: s_A=15\cdot 25=375
+S Weg, Zeit, Geschwindigkeit
+N Stelle die Formel zuerst um und setze dann ein. Aus $s=v\cdot t$ wird $v=\frac{s}{t}$ und $t=\frac{s}{v}$.
+Q# Ein Zug fährt mit $72\ \mathrm{km/h}$. Wie viele Meter fährt er in $15\ \mathrm{s}$? :: 72/3.6*15 ! $72\ \mathrm{km/h}=20\ \mathrm{m/s}$, mal $15$ gibt $300$.
+P# Ein Koffer fährt auf einem Band mit $0{,}5\ \mathrm{m/s}$. Wie viele Sekunden braucht er für $30\ \mathrm{m}$? :: 30/0.5 ! $30:0{,}5=60$.
+S Anfangsort und Treffpunkt
+N Fahren zwei Körper **aufeinander zu**, addieren sich die Geschwindigkeiten: Im Beispiel schrumpft der Abstand jede Sekunde um $15+25=40\ \mathrm{m}$. Fahren sie in dieselbe Richtung, zählt der Unterschied.
+Q# Ein Velo ist bei $t=0$ am Ort $s_0=40\ \mathrm{m}$ und fährt mit $6\ \mathrm{m/s}$ vorwärts. An welchem Ort (in Metern) ist es nach $20\ \mathrm{s}$? :: 160 ! $40+6\cdot 20=160$.
+P# Ein Auto mit $30\ \mathrm{m/s}$ ist $200\ \mathrm{m}$ hinter einem Lastwagen mit $20\ \mathrm{m/s}$. Nach wie vielen Sekunden holt es ihn ein? :: 200/(30-20) ! Es holt jede Sekunde $10\ \mathrm{m}$ auf.
+P Ein Ball rollt von $s_0=50\ \mathrm{m}$ mit $2\ \mathrm{m/s}$ auf den Nullpunkt zu. Welche Formel passt?
++ $s=50-2t$
+- $s=50+2t$
+- $s=2t-50$
+! Er bewegt sich gegen die positive Richtung, also $v=-2\ \mathrm{m/s}$.
+W Doppelte Zeit heisst bei konstantem $v$ und $s_0=0$ doppelter Weg. :: $s$ ist proportional zu $t$.
+W Zwei Autos mit je $20\ \mathrm{m/s}$ in dieselbe Richtung behalten ihren Abstand. :: Die Relativgeschwindigkeit ist null.
+F $t=\frac{v}{s}$ :: Umgekehrt: $t=\frac{s}{v}$.
+F In $s=s_0+vt$ ist $s$ immer der zurückgelegte Weg. :: $s$ ist der Ort. Der Weg ist $v\cdot t$.
+C Der Ort zur Zeit $t=0$ heisst ___. :: Anfangsort | Startort :: Zeichen $s_0$.
+Z Zwei Züge fahren mit $40\ \mathrm{m/s}$ und $30\ \mathrm{m/s}$ aufeinander zu. Wie schnell nimmt der Abstand ab?
++ um $70\ \mathrm{m}$ pro Sekunde
+- um $10\ \mathrm{m}$ pro Sekunde
+- um $35\ \mathrm{m}$ pro Sekunde
+! Gegeneinander addieren sich die Geschwindigkeiten.
+X Wie weit kommt ein Auto mit $90\ \mathrm{km/h}$ in $4\ \mathrm{s}$?
++ $100\ \mathrm{m}$
+- $360\ \mathrm{m}$
+- $22{,}5\ \mathrm{m}$
+! $90:3{,}6=25$, mal $4$ gibt $100$.
+X $s(t)=20-5t$ (m, s). Wann ist der Körper im Nullpunkt?
++ bei $t=4\ \mathrm{s}$
+- bei $t=15\ \mathrm{s}$
+- bei $t=-4\ \mathrm{s}$
+! $20-5t=0$ gibt $t=4$.
+X A: $s=12t$, B: $s=60+8t$. Wann holt A ein?
++ nach $15\ \mathrm{s}$
+- nach $3\ \mathrm{s}$
+- nach $5\ \mathrm{s}$
+! $12t=60+8t$, also $4t=60$.
+X Ein $200\ \mathrm{m}$ langer Zug fährt mit $20\ \mathrm{m/s}$ über eine $300\ \mathrm{m}$ lange Brücke. Wie lange ist ein Teil davon auf der Brücke?
++ $25\ \mathrm{s}$
+- $15\ \mathrm{s}$
+- $5\ \mathrm{s}$
+! Von der Spitze am Anfang bis zum Ende am Schluss sind es $500\ \mathrm{m}$.
+FIG 1.0 intro
+FIG 1.3 1
+TPL 1:t1
+TPL {"id": "t2", "title": "Geschwindigkeit berechnen", "skill": "v = s/t", "difficulty": 1, "text": "Ein Koffer fährt auf einem Förderband gleichförmig $s = {s}$ m in $t = {t}$ s. Wie gross ist $v$ (in m/s)?", "params": [{"name": "v0", "min": 1, "max": 20, "step": 1, "exclude": []}, {"name": "t", "min": 2, "max": 20, "step": 1, "exclude": []}], "derived": [{"name": "s", "expr": "v0*t"}], "constraints": [], "answers": [{"label": "v", "kind": "number", "exprs": ["v0"], "vars": [], "display": ""}], "hint": "Stelle $s = v \\cdot t$ nach $v$ um.", "steps": ["$v = \\frac{s\\,}{t\\,}$", "$v = \\frac{{s}}{{t}}$", "$v = {v0}$ m/s"]}
+TPL {"id": "t3", "title": "Zeit berechnen", "skill": "t = s/v", "difficulty": 1, "text": "Ein Zug fährt gleichförmig mit $v = {v}$ m/s. Wie lange (in s) braucht er für $s = {s}$ m?", "params": [{"name": "t0", "min": 2, "max": 60, "step": 1, "exclude": []}, {"name": "v", "min": 2, "max": 25, "step": 1, "exclude": []}], "derived": [{"name": "s", "expr": "v*t0"}], "constraints": [], "answers": [{"label": "t", "kind": "number", "exprs": ["t0"], "vars": [], "display": ""}], "hint": "Stelle $s = v \\cdot t$ nach $t$ um.", "steps": ["$t = \\frac{s\\,}{v\\,}$", "$t = \\frac{{s}}{{v}}$", "$t = {t0}$ s"]}
+TPL 1:t4
+TPL {"id": "t5", "title": "Zeit bis zu einem Ort", "skill": "t = (s − s0)/v", "difficulty": 2, "text": "Ein Läufer ist bei $t = 0$ bei $s_0 = {s0}$ m und läuft gleichförmig mit $v = {v}$ m/s. Wann (in s) erreicht er $s = {s}$ m?", "params": [{"name": "s0", "min": 10, "max": 200, "step": 10, "exclude": []}, {"name": "v", "min": 2, "max": 10, "step": 1, "exclude": []}, {"name": "t0", "min": 5, "max": 40, "step": 1, "exclude": []}], "derived": [{"name": "s", "expr": "v*t0+s0"}], "constraints": [], "answers": [{"label": "t", "kind": "number", "exprs": ["t0"], "vars": [], "display": ""}], "hint": "Ziehe zuerst $s_0$ ab, teile dann durch $v$.", "steps": ["$s = v \\cdot t + s_0 \\Rightarrow t = \\frac{s - s_0}{v\\,}$", "$t = \\frac{{s} - {s0}}{{v}} = \\frac{{=s-s0}}{{v}}$", "$t = {t0}$ s"]}
+TPL 1:t6 1:h2
+
+== Gleichmässig beschleunigte Bewegung
+FROM 2
+HOOK Doppelte Zeit, aber vierfacher Weg. So fühlt sich Beschleunigen an.
+GOAL Du berechnest Geschwindigkeit und Weg bei konstanter Beschleunigung.
+T Ist $a$ konstant, ändert sich $v$ in jeder Sekunde um denselben Betrag: $v=v_0+a\cdot t$. Dabei ist $v_0$ die Geschwindigkeit bei $t=0$.
+T Weil $v$ gleichmässig zunimmt, ist die mittlere Geschwindigkeit genau in der Mitte: $\bar v=\frac{v_0+v}{2}$. Der Weg ist $\bar v\cdot t$. Setzt du $v=v_0+at$ ein, bekommst du $s=v_0\cdot t+\frac{1}{2}a\cdot t^2$.
+T Startet der Körper aus der Ruhe, ist $v_0=0$. Dann bleibt $v=a\cdot t$ und $s=\frac{1}{2}a\cdot t^2$. Ein Anfangsort $s_0$ kommt einfach dazu.
+K $v=v_0+at$ und $s=s_0+v_0t+\frac{1}{2}at^2$
+K Aus der Ruhe: doppelte Zeit, vierfacher Weg.
+K Die Formeln gelten nur für konstantes $a$.
+E Aus der Ruhe :: $a=2\ \mathrm{m/s^2}$, $t=5\ \mathrm{s}$: $v=10\ \mathrm{m/s}$ und $s=\frac{1}{2}\cdot 2\cdot 25=25\ \mathrm{m}$
+D Anfangsgeschwindigkeit :: Geschwindigkeit $v_0$ bei $t=0$
+D Endgeschwindigkeit :: Geschwindigkeit $v$ am Schluss der betrachteten Zeit
+D aus der Ruhe :: mit Anfangsgeschwindigkeit null
+M Geschwindigkeit :: v=v_0+a\cdot t :: Anfangsgeschwindigkeit plus Zuwachs.
+M Ort :: s=s_0+v_0\cdot t+\frac{1}{2}a\cdot t^2 :: Anfangsort, Weg mit $v_0$ allein, Zuwachs durch das Beschleunigen.
+B Beschleunigen mit Anfangsgeschwindigkeit :: Ein Auto fährt $10\ \mathrm{m/s}$ und beschleunigt $6\ \mathrm{s}$ lang mit $1{,}5\ \mathrm{m/s^2}$. Wie schnell ist es und wie weit kommt es? :: $v=19\ \mathrm{m/s}$, $s=87\ \mathrm{m}$
+B> Geschwindigkeit. :: v=10+1{,}5\cdot 6=19
+B> Weg. :: s=10\cdot 6+\frac{1}{2}\cdot 1{,}5\cdot 6^2=60+27=87
+B> Kontrolle mit der mittleren Geschwindigkeit. :: \frac{10+19}{2}\cdot 6=87
+S Aus der Ruhe
+N Bei $s=\frac{1}{2}at^2$ wird **nur $t$ quadriert**, nicht das Produkt $a\cdot t$.
+N Nach $a$ umstellen: $a=\frac{2s}{t^2}$. Nach $t$: $t=\sqrt{\frac{2s}{a}}$.
+Q# Ein Körper startet aus der Ruhe mit $a=3\ \mathrm{m/s^2}$. Wie viele Meter legt er in $4\ \mathrm{s}$ zurück? :: 0.5*3*4^2 ! $\frac{1}{2}\cdot 3\cdot 16=24$.
+P# Ein Wagen rollt aus der Ruhe in $5\ \mathrm{s}$ genau $10\ \mathrm{m}$ weit. Wie gross ist $a$ in $\mathrm{m/s^2}$? :: 2*10/25 ! $a=\frac{2\cdot 10}{5^2}=0{,}8$.
+P Ein Velo kommt aus der Ruhe in $3\ \mathrm{s}$ genau $5\ \mathrm{m}$ weit. Wie weit in $6\ \mathrm{s}$ bei gleichem $a$?
++ $20\ \mathrm{m}$
+- $10\ \mathrm{m}$
+- $15\ \mathrm{m}$
+! Doppelte Zeit gibt den vierfachen Weg.
+S Mit Anfangsgeschwindigkeit
+N Der Weg hat dann **zwei Teile**: $v_0\cdot t$ wäre der Weg ohne Beschleunigung, $\frac{1}{2}at^2$ kommt dazu. Beim Bremsen ist $a$ negativ und der zweite Teil wird abgezogen.
+Q# Ein Velo fährt $4\ \mathrm{m/s}$ und beschleunigt $5\ \mathrm{s}$ lang mit $0{,}8\ \mathrm{m/s^2}$. Wie viele Meter legt es dabei zurück? :: 4*5+0.5*0.8*25 ! $20+10=30$.
+P# Ein Zug mit $30\ \mathrm{m/s}$ bremst mit $a=-0{,}5\ \mathrm{m/s^2}$. Wie schnell ist er nach $20\ \mathrm{s}$ in m/s? :: 30-0.5*20 ! $30-10=20$.
+W Aus der Ruhe ist die mittlere Geschwindigkeit halb so gross wie die Endgeschwindigkeit. :: $\bar v=\frac{0+v}{2}$.
+W Für $a=0$ wird aus der Ortsformel die der gleichförmigen Bewegung. :: Der Teil $\frac{1}{2}at^2$ fällt weg.
+F $s=v\cdot t$ mit der Endgeschwindigkeit gibt den Weg aus der Ruhe. :: Das wäre das Doppelte.
+F $s=\frac{1}{2}at^2$ gilt auch, wenn $a$ sich ändert. :: Nur bei konstantem $a$.
+C Startet ein Körper aus der Ruhe, ist die Anfangsgeschwindigkeit ___. :: null | 0 :: Er steht zuerst still.
+Z $a=4\ \mathrm{m/s^2}$ aus der Ruhe. Was gilt nach $3\ \mathrm{s}$?
++ $v=12\ \mathrm{m/s}$, $s=18\ \mathrm{m}$
+- $v=12\ \mathrm{m/s}$, $s=36\ \mathrm{m}$
+- $v=18\ \mathrm{m/s}$, $s=12\ \mathrm{m}$
+! $s=\frac{1}{2}\cdot 4\cdot 9=18$.
+X Ein Flugzeug startet aus der Ruhe mit $a=2{,}5\ \mathrm{m/s^2}$. Wie schnell ist es nach $30\ \mathrm{s}$?
++ $75\ \mathrm{m/s}$
+- $12\ \mathrm{m/s}$
+- $37{,}5\ \mathrm{m/s}$
+! $2{,}5\cdot 30=75$.
+X Wie lange braucht ein Körper aus der Ruhe mit $a=2\ \mathrm{m/s^2}$ für $49\ \mathrm{m}$?
++ $7\ \mathrm{s}$
+- $24{,}5\ \mathrm{s}$
+- $4{,}9\ \mathrm{s}$
+! $t=\sqrt{\frac{2\cdot 49}{2}}=7$.
+X $v_0=6\ \mathrm{m/s}$, $a=2\ \mathrm{m/s^2}$, $t=3\ \mathrm{s}$: Wie gross ist der Weg?
++ $27\ \mathrm{m}$
+- $36\ \mathrm{m}$
+- $9\ \mathrm{m}$
+! $6\cdot 3+\frac{1}{2}\cdot 2\cdot 9=18+9$.
+X Ein Auto kommt aus der Ruhe in $10\ \mathrm{s}$ auf $v=30\ \mathrm{m/s}$. Wie weit ist es gefahren?
++ $150\ \mathrm{m}$
+- $300\ \mathrm{m}$
+- $15\ \mathrm{m}$
+! Mittlere Geschwindigkeit $15\ \mathrm{m/s}$, mal $10\ \mathrm{s}$.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.5 1
+TPL 2:t1 2:t2
+TPL {"id": "t3", "title": "Beschleunigung bestimmen", "skill": "a = v/t", "difficulty": 1, "text": "Ein Flugzeug erreicht aus dem Stand in $t = {t}$ s die Geschwindigkeit $v = {v}$ m/s. Wie gross ist $a$ (in m/s²)?", "params": [{"name": "a0", "min": 1, "max": 5, "step": 1, "exclude": []}, {"name": "t", "min": 5, "max": 40, "step": 1, "exclude": []}], "derived": [{"name": "v", "expr": "a0*t"}], "constraints": [], "answers": [{"label": "a", "kind": "number", "exprs": ["a0"], "vars": [], "display": ""}], "hint": "Stelle $v = a t$ nach $a$ um.", "steps": ["$a = \\frac{v\\,}{t\\,}$", "$a = \\frac{{v}}{{t}} = {a0}$ m/s²"]}
+TPL 2:t5 2:h4
+
+== Ohne Zeit rechnen: bremsen und fallen
+FROM 2 3
+HOOK Bei doppeltem Tempo ist der Bremsweg nicht doppelt, sondern viermal so lang.
+GOAL Du berechnest Bremswege, Anhaltewege und den freien Fall.
+T Manchmal ist die Zeit weder gegeben noch gesucht. Dann hilft $v^2=v_0^2+2a\cdot s$. Die Formel entsteht, wenn du $t=\frac{v-v_0}{a}$ in $s=\frac{v_0+v}{2}\cdot t$ einsetzt.
+T Beim **Bremsen** bis zum Stillstand ist $v=0$. Nimmst du für $a$ den Betrag der Bremsbeschleunigung, ist der Bremsweg $s_B=\frac{v_0^2}{2a}$. Dazu kommt der Reaktionsweg $s_R=v_0\cdot t_R$, denn während der Reaktionszeit fährst du noch ungebremst. Zusammen ist das der **Anhalteweg**.
+T Im **freien Fall** ohne Luftwiderstand haben alle Körper dieselbe Beschleunigung $g=9{,}81\ \mathrm{m/s^2}$, egal wie schwer sie sind. Aus der Ruhe gilt $v=g\cdot t$ und $h=\frac{1}{2}g\cdot t^2$. Ohne Zeit: $v=\sqrt{2gh}$.
+K $v^2=v_0^2+2as$, wenn keine Zeit vorkommt.
+K Bremsweg wächst mit dem Quadrat der Geschwindigkeit, der Reaktionsweg nur proportional.
+K Freier Fall: $a=g=9{,}81\ \mathrm{m/s^2}$ nach unten, für alle Körper.
+E Bremsweg :: $v_0=20\ \mathrm{m/s}$, $a=8\ \mathrm{m/s^2}$: $s_B=\frac{400}{16}\ \mathrm{m}=25\ \mathrm{m}$
+D Bremsweg :: Weg vom Beginn des Bremsens bis zum Stillstand
+D Reaktionsweg :: Weg während der Reaktionszeit mit noch unveränderter Geschwindigkeit
+D Anhalteweg :: Reaktionsweg plus Bremsweg
+D freier Fall :: Bewegung, bei der nur die Schwerkraft wirkt
+M Ohne Zeit :: v^2=v_0^2+2a\cdot s :: Beim Bremsen ist $a$ negativ.
+M Bremsweg :: s_B=\frac{v_0^2}{2a} :: Mit dem Betrag $a$ der Bremsbeschleunigung.
+M Freier Fall :: h=\frac{1}{2}g\cdot t^2,\quad v=g\cdot t=\sqrt{2gh} :: Aus der Ruhe, ohne Luftwiderstand.
+B Anhalteweg :: Ein Auto fährt $54\ \mathrm{km/h}$. Die Reaktionszeit ist $1\ \mathrm{s}$, die Bremsbeschleunigung $7{,}5\ \mathrm{m/s^2}$. Wie lang ist der Anhalteweg? :: $30\ \mathrm{m}$
+B> In m/s umrechnen. :: v_0=54:3{,}6=15
+B> Reaktionsweg. :: s_R=15\cdot 1=15\ \mathrm{m}
+B> Bremsweg. :: s_B=\frac{15^2}{2\cdot 7{,}5}=\frac{225}{15}=15\ \mathrm{m}
+B> Zusammenzählen. :: 15+15=30\ \mathrm{m}
+S Bremsen
+N Verdoppelst du $v_0$, wird $v_0^2$ viermal so gross. Der **Bremsweg** ist also viermal so lang, der Reaktionsweg nur doppelt.
+Q# Ein Zug fährt $30\ \mathrm{m/s}$ und bremst mit $1{,}5\ \mathrm{m/s^2}$ bis zum Stillstand. Wie viele Meter ist der Bremsweg lang? :: 900/3 ! $\frac{30^2}{2\cdot 1{,}5}=300$.
+P# Ein Auto beschleunigt aus der Ruhe auf einer Strecke von $50\ \mathrm{m}$ mit $4\ \mathrm{m/s^2}$. Wie schnell ist es dann in m/s? :: 20 ! $v=\sqrt{2\cdot 4\cdot 50}=\sqrt{400}$.
+P Bei $30\ \mathrm{km/h}$ ist der Bremsweg $6\ \mathrm{m}$. Wie lang ist er bei $90\ \mathrm{km/h}$ und gleicher Bremsung?
++ $54\ \mathrm{m}$
+- $18\ \mathrm{m}$
+- $36\ \mathrm{m}$
+! Dreifaches Tempo, neunfacher Bremsweg.
+S Fallen
+N Ein Stein fällt $2\ \mathrm{s}$ lang: $h=\frac{1}{2}\cdot 9{,}81\cdot 4=19{,}62\ \mathrm{m}$ und $v=19{,}62\ \mathrm{m/s}$. Dass die Zahlen gleich sind, ist **Zufall** bei $t=2\ \mathrm{s}$.
+N Wirfst du etwas senkrecht hoch, bremst $g$ es ab: $v=v_0-g\cdot t$. Oben ist $v=0$, die Beschleunigung aber immer noch $g$.
+Q# Wie tief fällt ein Stein in $3\ \mathrm{s}$ aus der Ruhe? Rechne mit $g=9{,}81\ \mathrm{m/s^2}$, in Metern auf zwei Nachkommastellen. :: 0.5*9.81*3^2 ! $\frac{1}{2}\cdot 9{,}81\cdot 9\approx 44{,}15$.
+P# Wie schnell ist ein Körper nach einem Fall aus $5\ \mathrm{m}$ Höhe? Rechne mit $g=9{,}81\ \mathrm{m/s^2}$, in m/s auf zwei Nachkommastellen. :: sqrt(2*9.81*5) ! $v=\sqrt{2\cdot 9{,}81\cdot 5}\approx 9{,}90$.
+P Ein Ball fliegt senkrecht hoch. Was gilt im höchsten Punkt?
++ $v=0$, aber $a=g$ nach unten
+- $v=0$ und auch $a=0$
+- $v=g$ und $a=0$
+! Wäre $a=0$, bliebe er oben stehen.
+W Ohne Luft fallen eine Feder und ein Hammer gleich schnell. :: Die Beschleunigung $g$ hängt nicht von der Masse ab.
+W Der Reaktionsweg hängt nicht von den Bremsen ab. :: In dieser Zeit wird noch nicht gebremst.
+F Bei doppeltem Tempo ist der Anhalteweg genau doppelt so lang. :: Der Bremsweg vervierfacht sich, also ist er mehr als doppelt so lang.
+F Im freien Fall ist die Geschwindigkeit konstant. :: Konstant ist die Beschleunigung, $v$ wächst.
+C Reaktionsweg plus Bremsweg ergibt den ___. :: Anhalteweg :: Der ganze Weg vom Erkennen der Gefahr bis zum Stillstand.
+Z Welche Formel nimmst du, wenn $v_0$, $v$ und $s$ gegeben sind und $a$ gesucht ist?
++ $v^2=v_0^2+2as$
+- $v=v_0+at$
+- $s=v_0t+\frac{1}{2}at^2$
+! In den anderen beiden kommt die unbekannte Zeit vor.
+X Ein Auto mit $20\ \mathrm{m/s}$ hält nach einem Bremsweg von $40\ \mathrm{m}$. Wie gross ist der Betrag von $a$?
++ $5\ \mathrm{m/s^2}$
+- $10\ \mathrm{m/s^2}$
+- $0{,}5\ \mathrm{m/s^2}$
+! $a=\frac{v_0^2}{2s}=\frac{400}{80}$.
+X Ein Stein fällt aus $80\ \mathrm{m}$ Höhe. Wie lange etwa? ($g\approx 10\ \mathrm{m/s^2}$)
++ $4\ \mathrm{s}$
+- $8\ \mathrm{s}$
+- $16\ \mathrm{s}$
+! $t=\sqrt{\frac{2\cdot 80}{10}}=\sqrt{16}$.
+X Reaktionszeit $1{,}2\ \mathrm{s}$, $v_0=25\ \mathrm{m/s}$. Wie lang ist der Reaktionsweg?
++ $30\ \mathrm{m}$
+- $20{,}8\ \mathrm{m}$
+- $18\ \mathrm{m}$
+! $25\cdot 1{,}2=30$. Mit konstanter Geschwindigkeit gerechnet.
+X Ein Ball wird mit $20\ \mathrm{m/s}$ senkrecht hochgeworfen. Wann ist er ganz oben? ($g\approx 10\ \mathrm{m/s^2}$)
++ nach $2\ \mathrm{s}$
+- nach $4\ \mathrm{s}$
+- nach $0{,}5\ \mathrm{s}$
+! $0=20-10t$. Nach $4\ \mathrm{s}$ ist er wieder unten.
+FIG 2.6 0
+TPL 2:t4 2:t6 2:h1

@@ -447,7 +447,7 @@
           "display": "{r}"
          }
         ],
-        "hint": "Mittelpunkt: $x_M=-\\frac{a}{2}$, $y_M=-\\frac{b}{2}$.",
+        "hint": "Mittelpunkt: $x_M=-\\frac{a\\,}{2}$, $y_M=-\\frac{b\\,}{2}$.",
         "steps": [
          "$a={a}$, $b={b}$, $c={c}$ ablesen.",
          "$x_M=-\\frac{{a}}{2}={m1}$, $y_M=-\\frac{{b}}{2}={m2}$",
@@ -716,7 +716,7 @@
          "(I) − (II), damit $c$ wegfällt: ${dx2:c}a {dy2:c+}b={R2}$.",
          "(I) − (III): ${dx3:c}a {dy3:c+}b={R3}$.",
          "Dieses System mit zwei Unbekannten hat die Lösung $a={a}$ und $b={b}$. Aus (I) folgt $c={c}$.",
-         "a) $x_M=-\\frac{a}{2}={m1}$ und $y_M=-\\frac{b}{2}={m2}$.",
+         "a) $x_M=-\\frac{a\\,}{2}={m1}$ und $y_M=-\\frac{b\\,}{2}={m2}$.",
          "b) $r^2=x_M^2+y_M^2-c={=m1^2}+{=m2^2}-({c})={r2}$. Der Durchmesser ist $2\\sqrt{ {r2}}\\approx{=2*sqrt(r2):.2}$ m."
         ]
        }
