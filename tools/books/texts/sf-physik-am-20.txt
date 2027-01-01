@@ -1,0 +1,155 @@
+# Magnetischer Fluss und Induktion | 🔌
+SUM Den magnetischen Fluss auch mit Integral berechnen und daraus Spannungen in Stab, Spule und Generator bestimmen.
+SRC Wikipedia – Magnetischer Fluss | https://de.wikipedia.org/wiki/Magnetischer_Fluss
+SRC Wikipedia – Elektromagnetische Induktion | https://de.wikipedia.org/wiki/Elektromagnetische_Induktion
+LIC CC BY-SA 4.0
+
+== Der magnetische Fluss
+FROM 1
+HOOK Halte einen Ring in den Regen. Wie viel Wasser hindurchfällt, hängt davon ab, wie schräg du ihn hältst.
+GOAL Du berechnest den Fluss durch gerade, schräge und ungleichmässig durchsetzte Flächen.
+T Der **magnetische Fluss** $\Phi$ misst, wie viel Magnetfeld durch eine Fläche geht. Steht ein homogenes Feld senkrecht auf der Fläche, ist $\Phi=B\cdot A$. Die Einheit heisst **Weber**: $1\ \mathrm{Wb}=1\ \mathrm{T\,m^2}=1\ \mathrm{V\,s}$.
+T Die Lage einer Fläche beschreibt der **Flächenvektor** $\vec A$. Er steht senkrecht auf der Fläche, seine Länge ist der Flächeninhalt. Ist die Fläche schräg, gilt $\Phi=\vec B\cdot\vec A=B\,A\cos\theta$. $\theta$ ist der Winkel zwischen Feld und Flächenvektor, nicht der Winkel zur Fläche selbst.
+T Ändert sich das Feld von Ort zu Ort, zerlegst du die Fläche in kleine Stücke $\mathrm d\vec A$ und summierst: $\Phi=\int\vec B\cdot\mathrm d\vec A$. Das ist ein **Flächenintegral**. Hängt $B$ nur von $x$ ab, nimmst du schmale Streifen der Höhe $h$ und Breite $\mathrm dx$: $\Phi=\int B(x)\,h\,\mathrm dx$.
+T Feldlinien sind geschlossen, es gibt keine einzelnen magnetischen Pole. Darum ist der Fluss durch jede **geschlossene** Hülle null: Was hineingeht, kommt auch wieder heraus.
+K $\Phi=BA\cos\theta$, mit $\theta$ zum Flächenvektor.
+K Feld senkrecht zur Fläche: $\theta=0$, grösster Fluss.
+K Ungleichmässiges Feld: in Streifen zerlegen und integrieren.
+E Neben einem Kabel :: $B(x)=\frac{\mu_0I}{2\pi x}$. Ein Rechteck der Höhe $h$ von $x=a$ bis $x=b$ hat den Fluss $\Phi=\frac{\mu_0Ih}{2\pi}\ln\frac ba$.
+D magnetischer Fluss :: Mass für das Magnetfeld durch eine Fläche, Einheit Weber
+D Flächenvektor :: Vektor senkrecht auf einer Fläche, so lang wie ihr Inhalt
+D Flächenintegral :: Summe der Beiträge $\vec B\cdot\mathrm d\vec A$ über alle kleinen Stücke einer Fläche
+M Homogenes Feld :: \Phi=\vec B\cdot\vec A=B\,A\,\cos\theta :: $\theta$ zwischen $\vec B$ und dem Flächenvektor.
+M Allgemein :: \Phi=\int\vec B\cdot\mathrm d\vec A :: Gilt für jedes Feld und jede Fläche.
+M Streifen :: \Phi=\int_a^bB(x)\,h\,\mathrm dx :: Feld senkrecht zur Fläche, hängt nur von $x$ ab.
+B Fluss im wachsenden Feld :: Ein Rechteck ist $0{,}2$ m hoch und reicht von $x=0$ bis $x=0{,}5$ m. Senkrecht dazu steht $B(x)=4x$ (in T, $x$ in m). Wie gross ist $\Phi$? :: $0{,}1$ Wb
+B> Streifen der Breite $\mathrm dx$. :: \mathrm d\Phi=4x\cdot 0{,}2\,\mathrm dx=0{,}8\,x\,\mathrm dx
+B> Aufsummieren. :: \Phi=\int_0^{0{,}5}0{,}8\,x\,\mathrm dx=\left[0{,}4\,x^2\right]_0^{0{,}5}
+B> Grenzen einsetzen. :: \Phi=0{,}4\cdot 0{,}25=0{,}1\ \mathrm{Wb}
+S Die Fläche kippen
+N Kippst du die Schleife um $60^\circ$ aus der Lage mit dem grössten Fluss, bleibt die **Hälfte**, denn $\cos 60^\circ=0{,}5$. Bei $90^\circ$ streifen die Feldlinien nur noch entlang: $\Phi=0$.
+Q# Eine Schleife mit $A=0{,}4\ \mathrm{m^2}$ liegt in $B=0{,}5$ T. Der Flächenvektor bildet $60^\circ$ mit dem Feld. Wie gross ist $\Phi$ in Wb? :: 0.1 ! $0{,}5\cdot 0{,}4\cdot 0{,}5$.
+P Die Ebene einer Schleife liegt parallel zu den Feldlinien. Wie gross ist der Fluss?
++ null
+- $B\cdot A$
+- $\frac12B\cdot A$
+! Der Flächenvektor steht dann senkrecht zum Feld: $\cos 90^\circ=0$.
+S Ungleichmässige Felder
+N Ist $B$ **linear** in $x$, darfst du auch mit dem Wert in der Mitte rechnen: Im Beispiel $B(0{,}25)=1$ T, mal $0{,}1\ \mathrm{m^2}$. Bei gekrümmten Verläufen wie $\frac1x$ stimmt das nicht mehr, dann brauchst du das Integral.
+Q# Senkrecht auf einem $1$ m hohen Rechteck von $x=0$ bis $x=2$ m steht $B(x)=3x^2$ (in T, $x$ in m). Wie gross ist $\Phi$ in Wb? :: 8 ! $\int_0^23x^2\,\mathrm dx=\left[x^3\right]_0^2$.
+P Wie gross ist der magnetische Fluss durch die geschlossene Oberfläche eines Würfels neben einem Stabmagneten?
++ null
+- gleich gross wie durch die vorderste Seite
+- umso grösser, je näher der Magnet ist
+! Jede Feldlinie, die hineingeht, kommt auch wieder heraus.
+W $1$ Weber ist dasselbe wie $1$ Voltsekunde. :: $\mathrm{T\,m^2=V\,s}$.
+W Der Fluss kann negativ sein. :: Zeigt das Feld gegen den gewählten Flächenvektor, ist $\cos\theta<0$.
+F In $\Phi=BA\cos\theta$ ist $\theta$ der Winkel zwischen Feld und Fläche. :: Es ist der Winkel zwischen Feld und dem Vektor senkrecht zur Fläche.
+F Doppelte Seitenlänge einer quadratischen Schleife gibt doppelten Fluss. :: Die Fläche wird viermal so gross, also auch der Fluss.
+C Die Einheit des magnetischen Flusses heisst ___. :: Weber :: Ein deutscher Physiker.
+Z Wann ist der Fluss durch eine Schleife am grössten?
++ wenn sie quer zu den Feldlinien steht
+- wenn sie längs der Feldlinien liegt
+- wenn sie um $45^\circ$ geneigt ist
+! Dann zeigt der Flächenvektor in Feldrichtung.
+X Der Flächenvektor ist $\vec A=\begin{pmatrix}0\\0\\2\end{pmatrix}\ \mathrm{m^2}$, das Feld $\vec B=\begin{pmatrix}3\\4\\0{,}5\end{pmatrix}$ T. Wie gross ist $\Phi$?
++ $1$ Wb
+- $15$ Wb
+- $10$ Wb
+! Skalarprodukt: Nur die dritte Komponente zählt.
+X Eine Spule wird aus der Lage mit $\theta=0^\circ$ um $180^\circ$ gedreht. Wie gross ist die Änderung des Flusses (Betrag)?
++ $2BA$
+- $0$
+- $BA$
+! Aus $+BA$ wird $-BA$.
+X Warum muss man bei einer Schleife neben einem Kabel integrieren?
++ Das Feld ist nicht überall auf der Fläche gleich gross
+- Das Feld steht nicht senkrecht auf der Fläche
+- Die Schleife ist nicht geschlossen
+! Es nimmt mit dem Abstand ab. In der gemeinsamen Ebene steht es senkrecht.
+X Bei welchem Winkel zwischen Feld und Flächenvektor ist der Fluss halb so gross wie möglich?
++ $60^\circ$
+- $45^\circ$
+- $30^\circ$
+! $\cos 60^\circ=\frac12$.
+FIG 1.1 0
+TPL 1:t1 1:t2 1:t6
+
+== Das Induktionsgesetz
+FROM 2 1
+HOOK Im Generator eines Kraftwerks berührt nichts den Draht. Trotzdem entsteht dort die Spannung für eine ganze Stadt.
+GOAL Du berechnest Induktionsspannungen mit der Ableitung des Flusses und bestimmst ihre Richtung.
+T Ändert sich der magnetische Fluss durch eine Spule mit $N$ Windungen, entsteht eine Spannung: $U_{ind}=-N\,\frac{\mathrm d\Phi}{\mathrm dt}$. Das ist das **Induktionsgesetz**. Nicht der Fluss zählt, sondern wie **schnell** er sich ändert.
+T Der Fluss $\Phi=BA\cos\theta$ kann sich auf drei Arten ändern: Das Feld $B$ ändert sich (Transformator), die Fläche $A$ ändert sich (bewegter Stab) oder der Winkel $\theta$ ändert sich (Generator).
+T Das Minus steht für die **Lenzsche Regel**: Der Induktionsstrom fliesst so, dass sein Magnetfeld der Änderung **entgegenwirkt**. Das verlangt der Energiesatz. Sonst würde sich die Änderung selbst verstärken.
+T **Bewegter Stab:** Gleitet ein Stab der Länge $\ell$ mit $v$ senkrecht durch $B$, wächst die überstrichene Fläche pro Zeit um $\ell v$. Also $|U|=B\,\ell\,v$. **Generator:** Dreht die Spule mit $\omega$, ist $\Phi=BA\cos(\omega t)$, und ableiten gibt $U=N\,B\,A\,\omega\,\sin(\omega t)$: eine Wechselspannung mit dem **Scheitelwert** $\hat U=NBA\omega$.
+K Spannung gleich Änderung des Flusses pro Zeit, mal Windungszahl.
+K Lenz: Die Wirkung bremst ihre Ursache.
+K Beim Nulldurchgang des Flusses ist die Spannung am grössten.
+E Wirbelstrombremse :: Bewegt sich Metall durch ein Magnetfeld, entstehen Ströme, die es bremsen. So bremsen manche Züge ohne Abnutzung.
+D Induktion :: Entstehen einer Spannung durch die Änderung des magnetischen Flusses
+D Lenzsche Regel :: Der Induktionsstrom wirkt seiner Ursache entgegen
+D Scheitelwert :: grösster Wert einer Wechselspannung, Zeichen $\hat U$
+D Generator :: Maschine, die mit einer drehenden Spule oder einem drehenden Magneten Spannung erzeugt
+M Induktionsgesetz :: U_{ind}=-N\cdot\frac{\mathrm d\Phi}{\mathrm dt} :: Bei gleichmässiger Änderung: $-N\frac{\Delta\Phi}{\Delta t}$.
+M Bewegter Stab :: |U|=B\cdot\ell\cdot v :: Stab, Feld und Bewegung paarweise senkrecht.
+M Generator :: U(t)=N\,B\,A\,\omega\,\sin(\omega t) :: $\omega=2\pi f$, Start bei grösstem Fluss.
+B Feld wird abgeschaltet :: Eine Spule mit $N=200$ und $A=50\ \mathrm{cm^2}$ steht quer zu $B=0{,}3$ T. Das Feld sinkt in $0{,}1$ s gleichmässig auf null. Wie gross ist $|U|$? :: $3$ V
+B> Fläche umrechnen. :: A=5\cdot 10^{-3}\ \mathrm{m^2}
+B> Änderung des Flusses. :: |\Delta\Phi|=0{,}3\cdot 5\cdot 10^{-3}=1{,}5\cdot 10^{-3}\ \mathrm{Wb}
+B> Induktionsgesetz. :: |U|=200\cdot\frac{1{,}5\cdot 10^{-3}}{0{,}1}=3\ \mathrm V
+S Nur die Änderung zählt
+N Liegt eine Spule ruhig in einem noch so starken, **konstanten** Feld, ist $U=0$. Ziehst du sie schnell heraus, entsteht eine grosse Spannung, ziehst du langsam, eine kleine.
+Q# Der Fluss durch eine Spule mit $50$ Windungen ändert sich gleichmässig in $0{,}2$ s um $0{,}04$ Wb. Wie gross ist $|U|$ in V? :: 10 ! $50\cdot\frac{0{,}04}{0{,}2}$.
+P# Ein $0{,}5$ m langer Stab bewegt sich mit $4\ \mathrm{m/s}$ senkrecht durch $B=0{,}3$ T. Wie gross ist die Spannung zwischen seinen Enden in V? :: 0.6 ! $0{,}3\cdot 0{,}5\cdot 4$.
+P Ein Magnet fällt durch ein Kupferrohr. Was beobachtest du?
++ Er fällt deutlich langsamer als ein unmagnetisches Stück
+- Er fällt gleich schnell, weil Kupfer nicht magnetisch ist
+- Er fällt schneller, weil das Rohr ihn anzieht
+! Im Rohr entstehen Ströme, deren Feld den Fall bremst (Lenz).
+S Die drehende Spule
+N Beim Generator sind Fluss und Spannung um eine **Viertelperiode** verschoben. Steht die Spule quer zum Feld, ist $\Phi$ am grössten, ändert sich aber gerade nicht: $U=0$. Eine Viertelumdrehung später ist $\Phi=0$ und ändert sich am schnellsten.
+Q Wann ist die Spannung eines Generators am grössten?
++ wenn der Fluss durch die Spule gerade null ist
+- wenn der Fluss durch die Spule am grössten ist
+- Sie ist immer gleich gross
+! Dort ist die Ableitung des Kosinus am grössten.
+P Die Drehzahl eines Generators wird verdoppelt. Was geschieht mit der Spannung?
++ Scheitelwert und Frequenz verdoppeln sich
+- Nur die Frequenz verdoppelt sich
+- Nur der Scheitelwert verdoppelt sich
+! $\hat U=NBA\omega$, und die Spannung wechselt im Takt der Drehung.
+W Eine Spannung entsteht auch, wenn man nur die Fläche einer Schleife im Feld verkleinert. :: Auch dann ändert sich $\Phi=BA$.
+W Um einen belasteten Generator zu drehen, muss man Arbeit verrichten. :: Nach Lenz bremst der Induktionsstrom die Drehung.
+F Je stärker ein konstantes Feld, desto grösser die Spannung in einer ruhenden Spule. :: Ohne Änderung ist die Spannung null.
+F Der Induktionsstrom verstärkt immer das äussere Feld. :: Er wirkt der Änderung entgegen. Nimmt das Feld zu, schwächt er es, nimmt es ab, stützt er es.
+C Dass der Induktionsstrom seiner Ursache entgegenwirkt, heisst ___ Regel. :: lenzsche | Lenzsche :: Benannt nach einem Physiker des 19. Jahrhunderts.
+O Ordne die Herleitung der Generatorspannung :: Fluss $\Phi=BA\cos\theta$ aufschreiben :: $\theta=\omega t$ einsetzen :: nach der Zeit ableiten :: mit $-N$ multiplizieren und den Scheitelwert ablesen
+Z Was braucht es für eine Induktionsspannung?
++ einen Fluss, der sich ändert
+- einen sehr grossen Fluss
+- eine Batterie im Stromkreis
+! $U=-N\frac{\mathrm d\Phi}{\mathrm dt}$.
+X Für den Fluss gilt $\Phi(t)=0{,}02\,t^2$ (in Wb, $t$ in s), $N=100$. Wie gross ist $|U|$ bei $t=3$ s?
++ $12$ V
+- $18$ V
+- $6$ V
+! $\dot\Phi=0{,}04\,t=0{,}12$, mal $100$.
+X Ein Nordpol nähert sich einem Metallring. Wie wirkt der Ring auf den Magneten?
++ Er stösst ihn ab
+- Er zieht ihn an
+- Er wirkt gar nicht
+! Der induzierte Strom wirkt der Annäherung entgegen.
+X Eine Spule mit $N=100$ und $A=0{,}01\ \mathrm{m^2}$ dreht in $B=0{,}2$ T mit $\omega=50\ \mathrm{s^{-1}}$. Wie gross ist der Scheitelwert?
++ $10$ V
+- $0{,}2$ V
+- $63$ V
+! $100\cdot 0{,}2\cdot 0{,}01\cdot 50$. $\omega$ enthält das $2\pi$ schon.
+X Ein Flugzeug (Spannweite $60$ m) fliegt mit $250\ \mathrm{m/s}$. Die senkrechte Komponente des Erdfelds ist $40\ \mathrm{\mu T}$. Welche Spannung entsteht zwischen den Flügelspitzen?
++ $0{,}6$ V
+- $0{,}01$ V
+- $600$ V
+! $4\cdot 10^{-5}\cdot 60\cdot 250$.
+FIG 1.0 intro
+FIG 1.2 1
+TPL 1:t3 1:t4 1:t5 1:t7 1:h1 1:h2 1:h3

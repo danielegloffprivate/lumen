@@ -1,0 +1,158 @@
+# Kondensator laden und entladen | 📸
+SUM Die Differentialgleichung des Kondensators mit Widerstand lösen und Spannung, Strom und Zeiten berechnen.
+SRC Wikipedia – Kondensator (Elektrotechnik) | https://de.wikipedia.org/wiki/Kondensator_(Elektrotechnik)
+SRC Wikipedia – RC-Glied | https://de.wikipedia.org/wiki/RC-Glied
+LIC CC BY-SA 4.0
+
+== Entladen über einen Widerstand
+FROM 1 2
+HOOK Auch nach dem Ausstecken kann in einem Gerät noch eine gefährliche Spannung stecken. Sie klingt erst langsam ab.
+GOAL Du stellst die Differentialgleichung der Entladung auf und berechnest Spannung, Strom und Zeit.
+T Ein **Kondensator** speichert Ladung auf zwei Platten: $Q=C\cdot U_C$. $C$ ist die **Kapazität**, gemessen in Farad (F). Verbindest du die Platten über einen Widerstand $R$, fliesst die Ladung ab.
+T Der Strom ist die Ladung, die pro Zeit abfliesst: $I=-\dot Q$. Am Widerstand gilt $U_C=R\,I$. Einsetzen gibt $\dot U_C=-\frac{1}{RC}\,U_C$. Die Spannung sinkt umso schneller, je grösser sie noch ist. Das ist dieselbe Art von Gleichung wie beim radioaktiven Zerfall.
+T Die Lösung ist $U_C(t)=U_0\,e^{-t/\tau}$ mit der **Zeitkonstante** $\tau=R\,C$. Nach $\tau$ sind noch $\frac1e\approx 37\,\%$ da, nach $2\tau$ noch $14\,\%$, nach $5\tau$ weniger als $1\,\%$.
+T Strom und Ladung fallen gleich: $I(t)=\frac{U_0}{R}e^{-t/\tau}$ und $Q(t)=C\,U_0\,e^{-t/\tau}$. Die Zeit bis zu einer bestimmten Spannung findest du mit dem Logarithmus: $t=\tau\ln\frac{U_0}{U}$.
+K $\tau=RC$, in Sekunden, wenn $R$ in Ohm und $C$ in Farad stehen.
+K Nach jedem $\tau$ bleiben $37\,\%$ vom vorherigen Wert.
+K Halbwertszeit: $t_{1/2}=\tau\ln 2\approx 0{,}69\,\tau$.
+E Zahlenbeispiel :: $R=10\ \mathrm{k\Omega}$ und $C=200\ \mathrm{\mu F}$ geben $\tau=10^4\cdot 2\cdot 10^{-4}=2$ s.
+D Kapazität :: Ladung pro Spannung eines Kondensators, $C=\frac QU$, Einheit Farad
+D Zeitkonstante :: $\tau=RC$; Zeit, in der die Spannung beim Entladen auf rund $37\,\%$ sinkt
+D Entladung :: Abfliessen der Ladung eines Kondensators durch einen Widerstand
+M Differentialgleichung :: \dot U_C=-\frac{1}{RC}\,U_C :: Die Änderung ist proportional zum Wert.
+M Spannung beim Entladen :: U_C(t)=U_0\,e^{-t/\tau},\quad \tau=R\,C :: $U_0$ ist die Spannung am Anfang.
+M Strom beim Entladen :: I(t)=\frac{U_0}{R}\,e^{-t/\tau} :: Betrag des Stroms, am Anfang am grössten.
+M Zeit bis zur Spannung $U$ :: t=\tau\,\ln\frac{U_0}{U} :: Entsteht durch Logarithmieren.
+B Wann ist es ungefährlich? :: Ein Kondensator mit $C=100\ \mathrm{\mu F}$ ist auf $400$ V geladen und entlädt sich über $R=50\ \mathrm{k\Omega}$. Wann sind es noch $40$ V? :: nach $11{,}5$ s
+B> Zeitkonstante. :: \tau=5\cdot 10^4\cdot 10^{-4}=5\ \mathrm s
+B> Gleichung aufstellen. :: 40=400\,e^{-t/5}\ \Rightarrow\ e^{-t/5}=0{,}1
+B> Logarithmieren. :: t=5\cdot\ln 10\approx 11{,}5\ \mathrm s
+S Die Gleichung und ihre Lösung
+N Leite $U_0e^{-t/\tau}$ ab: Es entsteht $-\frac1\tau U_0e^{-t/\tau}$, also genau $-\frac1\tau\,U_C$. Die Gleichung stimmt, wenn $\tau=RC$ ist. Am Anfang ist die Kurve am **steilsten**, weil dort am meisten Spannung den Strom treibt.
+Q Warum wird die Entladung immer langsamer?
++ Mit der Spannung sinkt auch der Strom
+- Der Widerstand wird mit der Zeit grösser
+- Die Kapazität wird mit der Zeit grösser
+! $I=\frac{U_C}{R}$. Weniger Strom trägt weniger Ladung weg.
+P# Wie gross ist die Zeitkonstante für $R=4\ \mathrm{k\Omega}$ und $C=500\ \mathrm{\mu F}$ in s? :: 2 ! $4000\cdot 5\cdot 10^{-4}=2$.
+P Der Widerstand wird verdoppelt, $C$ und $U_0$ bleiben. Was ändert sich bei der Entladung?
++ Sie dauert doppelt so lang, der Anfangsstrom ist halb so gross
+- Sie dauert halb so lang, der Anfangsstrom ist doppelt so gross
+- Sie dauert doppelt so lang, der Anfangsstrom bleibt gleich
+! $\tau=RC$ und $I_0=\frac{U_0}{R}$.
+S Zeiten berechnen
+N Halbiert sich die Spannung in $3$ s, ist sie nach $6$ s ein **Viertel** und nach $9$ s ein Achtel. Theoretisch wird sie nie ganz null, praktisch ist nach $5\tau$ Schluss.
+Q Ein Kondensator verliert in $4$ s die Hälfte seiner Spannung. Wie viel hat er nach $12$ s noch?
++ ein Achtel
+- ein Sechstel
+- nichts mehr
+! Drei Halbwertszeiten: $\left(\frac12\right)^3$.
+P# Ein Kondensator mit $\tau=10$ s ist auf $20$ V geladen. Wie viele Volt sind es nach $10$ s? (auf eine Dezimale) :: 20*exp(-1) ! $20\cdot e^{-1}\approx 7{,}4$.
+W Beim Entladen ist der Strom ganz am Anfang am grössten. :: Dann ist die Spannung noch am höchsten.
+W Nach fünf Zeitkonstanten ist ein Kondensator praktisch leer. :: $e^{-5}\approx 0{,}7\,\%$.
+F Nach $2\tau$ ist ein Kondensator vollständig entladen. :: Es sind noch rund $14\,\%$ da.
+F Die Spannung nimmt beim Entladen in jeder Sekunde um gleich viele Volt ab. :: Sie nimmt um gleich viele Prozent ab.
+C Das Produkt aus Widerstand und Kapazität heisst ___. :: Zeitkonstante :: Zeichen $\tau$.
+Z Welche Funktion beschreibt die Entladung?
++ $U_0\,e^{-t/\tau}$
+- $U_0\,e^{t/\tau}$
+- $U_0-\frac t\tau$
+! Die Spannung fällt exponentiell.
+X Ein Kondensator mit $C=2$ mF ist auf $50$ V geladen. Wie viel Ladung fliesst beim völligen Entladen?
++ $0{,}1$ C
+- $25$ C
+- $0{,}04$ C
+! $Q=CU=0{,}002\cdot 50$.
+X Die Spannung sinkt in $6$ s von $80$ V auf $10$ V. Wie gross ist die Halbwertszeit?
++ $2$ s
+- $3$ s
+- $0{,}75$ s
+! $80\to40\to20\to10$: drei Halbierungen.
+X Zwei gleich geladene Kondensatoren entladen sich über gleiche Widerstände, $C_A=2C_B$. Was gilt am Anfang?
++ Die Ströme sind gleich gross
+- Der Strom von A ist doppelt so gross
+- Der Strom von B ist doppelt so gross
+! Bei gleicher Spannung ist $I_0=\frac{U_0}{R}$. A braucht nur länger.
+X Welche Einheit hat $R\cdot C$?
++ Sekunde
+- Ohm pro Sekunde
+- Volt
+! $\mathrm{\frac VA\cdot\frac{As}{V}=s}$.
+FIG 2.0 intro
+FIG 2.1 1
+TPL 2:t1 2:t2 2:t3 2:t4 2:h1 2:h2 2:h3 2:h4
+
+== Aufladen an einer Spannungsquelle
+FROM 1 2
+HOOK Nach einem Blitz braucht die Kamera ein paar Sekunden, bis sie wieder blitzen kann. In dieser Zeit lädt ein Kondensator.
+GOAL Du erklärst die Ladekurve und berechnest Spannung und Strom beim Aufladen.
+T Ein leerer Kondensator liegt über einen Widerstand $R$ an einer Quelle mit $U_0$. Die Spannung der Quelle teilt sich auf: $U_0=R\,I+U_C$. Mit $I=C\,\dot U_C$ entsteht die Differentialgleichung $RC\,\dot U_C+U_C=U_0$.
+T Die Lösung ist $U_C(t)=U_0\left(1-e^{-t/\tau}\right)$, wieder mit $\tau=RC$. Man sieht es am einfachsten an der **fehlenden** Spannung $U_0-U_C$: Sie fällt exponentiell, genau wie beim Entladen.
+T Am Anfang ist der Kondensator leer, die ganze Spannung liegt am Widerstand, und der Strom ist am grössten: $I_0=\frac{U_0}{R}$. Dann sinkt er mit $I(t)=\frac{U_0}{R}e^{-t/\tau}$. Am Ende ist $U_C=U_0$, und es fliesst kein Strom mehr.
+T Im Kondensator steckt dann die Energie $E=\frac12C\,U_0^2$. Die Quelle hat $Q\,U_0=C\,U_0^2$ geliefert. Die andere Hälfte wurde im Widerstand zu Wärme, egal wie gross $R$ ist.
+K Nach $\tau$: $63\,\%$ geladen. Nach $3\tau$: $95\,\%$. Nach $5\tau$: über $99\,\%$.
+K Der Strom fällt, während die Spannung steigt.
+K $\tau$ hängt nicht von $U_0$ ab.
+E Blitzgerät :: $C=1000\ \mathrm{\mu F}$ auf $300$ V: $E=\frac12\cdot 10^{-3}\cdot 300^2=45$ J. Im Blitz werden sie in etwa einer Tausendstelsekunde frei.
+D Ladekurve :: Verlauf der Kondensatorspannung beim Aufladen, anfangs steil und dann immer flacher
+D Anfangsstrom :: grösster Strom beim Einschalten, $I_0=\frac{U_0}{R}$
+D Maschenregel :: im geschlossenen Stromkreis ist die Quellenspannung gleich der Summe aller Teilspannungen
+M Differentialgleichung :: R\,C\,\dot U_C+U_C=U_0 :: Folgt aus $U_0=RI+U_C$.
+M Spannung beim Aufladen :: U_C(t)=U_0\left(1-e^{-t/\tau}\right) :: Start mit leerem Kondensator.
+M Strom beim Aufladen :: I(t)=\frac{U_0}{R}\,e^{-t/\tau} :: Gleiche Formel wie beim Entladen.
+M Gespeicherte Energie :: E=\frac12\,C\,U^2 :: $C$ in Farad, $U$ in Volt, $E$ in Joule.
+B Die fehlende Spannung :: Löse $RC\,\dot U_C+U_C=U_0$ mit $U_C(0)=0$. :: $U_C(t)=U_0\left(1-e^{-t/\tau}\right)$
+B> Neue Grösse: was noch fehlt. :: u=U_0-U_C,\quad \dot u=-\dot U_C
+B> In die Gleichung einsetzen. :: -RC\,\dot u=u\ \Rightarrow\ \dot u=-\frac{1}{RC}\,u
+B> Das ist die Gleichung der Entladung, am Anfang fehlt $U_0$. :: u(t)=U_0\,e^{-t/\tau}
+B> Zurück zu $U_C$. :: U_C=U_0-u=U_0\left(1-e^{-t/\tau}\right)
+S Die Ladekurve lesen
+N Die Lücke bis $U_0$ schrumpft in jeder Zeitkonstante auf $37\,\%$. Nach $\tau$ sind also $63\,\%$ erreicht, nach $2\tau$ fehlen noch $14\,\%$. Es gilt: **Spannung am Widerstand plus Spannung am Kondensator ist immer $U_0$**.
+Q Wie verteilt sich die Spannung im Moment des Einschaltens, wenn der Kondensator leer ist?
++ Alles liegt am Widerstand
+- Alles liegt am Kondensator
+- Je die Hälfte
+! $U_C=\frac QC=0$.
+P# Ein leerer Kondensator wird über $3\ \mathrm{k\Omega}$ an $12$ V gelegt. Wie gross ist der Anfangsstrom in mA? :: 4 ! $\frac{12}{3000}=0{,}004$ A.
+P# Ein Kondensator mit $\tau=2$ s wird an $10$ V geladen. Wie viele Volt hat er nach $4$ s? (auf eine Dezimale) :: 10*(1-exp(-2)) ! $10\cdot(1-e^{-2})\approx 8{,}6$.
+S Energie im Kondensator
+N Die Energie wächst mit dem **Quadrat** der Spannung. Lädst du auf die doppelte Spannung, steckt viermal so viel Energie drin. Den Faktor $\frac12$ gibt es, weil die ersten Ladungen noch gegen fast keine Spannung ankommen müssen.
+Q# Wie viele Joule speichert ein Kondensator mit $C=200\ \mathrm{\mu F}$ bei $100$ V? :: 1 ! $\frac12\cdot 2\cdot 10^{-4}\cdot 10^4=1$.
+P Ein Kondensator wird über einen viel grösseren Widerstand aufgeladen. Was ändert sich am Schluss?
++ nichts, es dauert nur länger
+- Die Endspannung ist kleiner
+- Die gespeicherte Energie ist kleiner
+! Am Ende fliesst kein Strom, also fällt am Widerstand keine Spannung ab.
+W Beim Aufladen ist der Strom am Anfang am grössten. :: $I_0=\frac{U_0}{R}$, danach fällt er.
+W Die Zeitkonstante bleibt gleich, wenn man an eine höhere Spannung anschliesst. :: $\tau=RC$.
+F Ein voll geladener Kondensator lässt dauernd Gleichstrom durch. :: Ist $U_C=U_0$, fliesst kein Strom mehr.
+F Nach einer Zeitkonstante ist der Kondensator zur Hälfte geladen. :: Es sind $63\,\%$. Die Hälfte ist schon nach $0{,}69\,\tau$ erreicht.
+C Nach einer Zeitkonstante hat ein leerer Kondensator rund ___ Prozent der Endspannung erreicht. :: 63 :: $1-e^{-1}$.
+Z Was passiert mit dem Strom während des Aufladens?
++ Er sinkt
+- Er steigt
+- Er bleibt gleich
+! Die treibende Spannung $U_0-U_C$ wird kleiner.
+X Ein Kondensator wird an $U_0=10$ V geladen. Wann hat er $7{,}5$ V erreicht?
++ nach zwei Halbwertszeiten ($2\cdot 0{,}69\,\tau$)
+- nach einer Halbwertszeit ($0{,}69\,\tau$)
+- nach drei Halbwertszeiten ($3\cdot 0{,}69\,\tau$)
+! Die Lücke halbiert sich zweimal: $10\to 5\to 2{,}5$ V.
+X Der Widerstand und die Kapazität werden beide halbiert. Was geschieht mit $\tau$?
++ $\tau$ sinkt auf ein Viertel
+- $\tau$ halbiert sich
+- $\tau$ bleibt gleich
+! $\frac R2\cdot\frac C2$.
+X Beim Aufladen an $U_0=9$ V misst du am Widerstand $3$ V. Wie gross ist $U_C$ in diesem Moment?
++ $6$ V
+- $3$ V
+- $12$ V
+! $U_0=U_R+U_C$.
+X Ein Kondensator hat $E=8$ J bei $U$. Er entlädt sich, bis die Spannung halb so gross ist. Wie viel Energie hat er noch?
++ $2$ J
+- $4$ J
+- $6$ J
+! $E\sim U^2$.
+FIG 1.0 intro
+FIG 1.2 0
+TPL 1:t1 ~1:t2 1:t3 1:t4 1:t5 1:h1 1:h2 1:h3 1:h4

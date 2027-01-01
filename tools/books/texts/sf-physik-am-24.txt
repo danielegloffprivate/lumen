@@ -1,0 +1,157 @@
+# Das Photon: Energie und Impuls | 💡
+SUM Energie und Impuls von Lichtteilchen berechnen und Photoeffekt sowie Strahlungsdruck erklären.
+SRC Wikipedia – Photon | https://de.wikipedia.org/wiki/Photon
+SRC Wikipedia – Photoelektrischer Effekt | https://de.wikipedia.org/wiki/Photoelektrischer_Effekt
+LIC CC BY-SA 4.0
+
+== Energie des Photons und der Photoeffekt
+FROM 1 2
+HOOK Ultraviolettes Licht kann Elektronen aus einem Metall schlagen. Rotes schafft es nicht, auch wenn es noch so hell ist.
+GOAL Du berechnest die Energie eines Photons und erklärst damit den Photoeffekt.
+T Licht ist eine Welle. Aber es gibt seine Energie nur in **Portionen** ab. Eine solche Portion heisst **Photon**. Seine Energie hängt nur von der Frequenz ab: $E=h\cdot f$. $h=6{,}63\cdot 10^{-34}$ Js ist das **Plancksche Wirkungsquantum**.
+T Mit $c=\lambda f$ wird daraus $E=\frac{h\,c}{\lambda}$. **Kurze** Wellenlänge heisst viel Energie. Bequem ist die Einheit Elektronvolt, $1\ \mathrm{eV}=1{,}602\cdot 10^{-19}$ J. Dann gilt $E\approx\frac{1240\ \mathrm{eV\,nm}}{\lambda}$. Sichtbares Licht hat etwa $1{,}6$ bis $3{,}3$ eV pro Photon.
+T Beim **Photoeffekt** schlägt Licht Elektronen aus einem Metall. Ein Elektron verschluckt genau **ein** Photon. Um aus dem Metall zu kommen, braucht es die **Austrittsarbeit** $W_A$. Der Rest bleibt als Bewegungsenergie: $E_{kin}=h\,f-W_A$.
+T Ist $hf<W_A$, geschieht nichts, egal wie hell das Licht ist. **Helleres** Licht gleicher Farbe bringt mehr Photonen und darum mehr Elektronen, aber keine schnelleren. Als reine Welle lässt sich das nicht erklären. Einstein deutete es 1905 mit Lichtteilchen und bekam dafür den Nobelpreis.
+K $E=hf=\frac{hc}{\lambda}$, in eV: $\frac{1240}{\lambda\text{ in nm}}$.
+K Farbe bestimmt die Energie pro Photon, Helligkeit ihre Anzahl.
+K Ein Photon, ein Elektron.
+E Laserpointer :: Ein roter Laser mit $1$ mW und $650$ nm sendet pro Sekunde rund $3\cdot 10^{15}$ Photonen aus. Darum merkt man nichts von einzelnen Portionen.
+D Photon :: Energieportion des Lichts, Teilchen ohne Masse mit der Energie $hf$
+D Plancksches Wirkungsquantum :: Naturkonstante $h=6{,}63\cdot 10^{-34}$ Js, verbindet Frequenz und Energie
+D Photoeffekt :: Licht löst Elektronen aus einem Metall
+D Austrittsarbeit :: kleinste Energie, die ein Elektron braucht, um ein Metall zu verlassen
+M Energie des Photons :: E=h\,f=\frac{h\,c}{\lambda} :: $f$ in Hz, $\lambda$ in m, $E$ in J.
+M Faustformel :: E\approx\frac{1240\ \mathrm{eV\,nm}}{\lambda} :: $\lambda$ in nm, $E$ in eV.
+M Photoeffekt :: E_{kin}=h\,f-W_A :: Grösste Bewegungsenergie der Elektronen.
+B Elektronen aus Zink? :: Zink hat $W_A=4{,}3$ eV. Was geschieht bei Licht mit $500$ nm und mit $248$ nm? :: nur das zweite löst Elektronen aus, mit bis zu $0{,}7$ eV
+B> Energie bei $500$ nm. :: E=\frac{1240}{500}=2{,}48\ \mathrm{eV}<4{,}3\ \mathrm{eV}
+B> Energie bei $248$ nm. :: E=\frac{1240}{248}=5{,}0\ \mathrm{eV}
+B> Überschuss. :: E_{kin}=5{,}0-4{,}3=0{,}7\ \mathrm{eV}
+S Portionen zählen
+N Die Zahl der Photonen pro Sekunde ist Leistung geteilt durch Energie pro Photon: $\frac{P}{hf}$. Zwei Lampen mit gleicher Leistung senden darum **nicht** gleich viele Photonen aus: Die rote sendet mehr als die blaue.
+Q# Ein Photon hat $\lambda=310$ nm. Wie gross ist seine Energie in eV? (Rechne mit $1240$ eV nm.) :: 4 ! $\frac{1240}{310}$.
+P Welche Photonen haben am meisten Energie?
++ Röntgenstrahlung
+- sichtbares Licht
+- Radiowellen
+! Sie haben von den dreien die höchste Frequenz.
+S Elektronen herausschlagen
+N Es gibt eine **Grenzfrequenz** $f_G=\frac{W_A}{h}$. Erst darüber kommen Elektronen heraus. Trägt man $E_{kin}$ über $f$ auf, entsteht eine Gerade mit der Steigung $h$. So hat man $h$ gemessen.
+Q Licht mit einer bestimmten Farbe löst Elektronen aus. Was ändert sich, wenn es doppelt so hell wird?
++ Es kommen doppelt so viele Elektronen heraus
+- Die Elektronen sind doppelt so schnell
+- Die Elektronen haben doppelt so viel Energie
+! Doppelt so viele Photonen mit gleich viel Energie.
+P# Ein Metall hat $W_A=2{,}5$ eV. Es wird mit Photonen von $4$ eV bestrahlt. Wie gross ist die grösste Bewegungsenergie der Elektronen in eV? :: 1.5 ! $4-2{,}5$.
+P Rotes Licht löst aus einem Metall keine Elektronen aus. Was hilft?
++ Licht mit kürzerer Wellenlänge
+- rotes Licht mit mehr Leistung
+- eine längere Bestrahlung mit Rot
+! Jedes einzelne Photon muss genug Energie haben.
+W Ein blaues Photon hat mehr Energie als ein rotes. :: Blau hat die höhere Frequenz.
+W Bei $f$ unter der Grenzfrequenz kommen auch nach Stunden keine Elektronen heraus. :: Die Energie mehrerer Photonen wird nicht gesammelt.
+F Helleres Licht hat Photonen mit mehr Energie. :: Es hat mehr Photonen. Ihre Energie hängt nur von der Frequenz ab.
+F Doppelte Wellenlänge gibt doppelte Photonenenergie. :: $E=\frac{hc}{\lambda}$, also die halbe.
+C Die kleinste Energie, um ein Elektron aus einem Metall zu lösen, heisst ___. :: Austrittsarbeit :: Zeichen $W_A$.
+Z Wovon hängt die Energie eines Photons ab?
++ von seiner Frequenz
+- von der Helligkeit der Lampe
+- von seiner Geschwindigkeit
+! $E=hf$. Alle Photonen sind im Vakuum gleich schnell.
+X Ein Photon hat $f=5\cdot 10^{14}$ Hz. Wie gross ist seine Energie?
++ $3{,}3\cdot 10^{-19}$ J
+- $1{,}3\cdot 10^{-48}$ J
+- $3{,}3\cdot 10^{-34}$ J
+! $6{,}63\cdot 10^{-34}\cdot 5\cdot 10^{14}$.
+X Ein roter Laser ($620$ nm) und ein violetter ($413$ nm) haben je $5$ mW. Was gilt für die Photonen pro Sekunde?
++ Der rote sendet etwa $1{,}5$-mal so viele aus
+- Der violette sendet etwa $1{,}5$-mal so viele aus
+- Beide senden gleich viele aus
+! Bei gleicher Leistung ist die Anzahl proportional zu $\lambda$.
+X Die Photonen haben $3$ eV, die Elektronen verlassen das Metall mit höchstens $1$ eV. Nun nimmt man Photonen mit $6$ eV. Wie viel haben die Elektronen höchstens?
++ $4$ eV
+- $2$ eV
+- $3$ eV
+! $W_A=2$ eV, also $6-2$.
+X Welche Beobachtung beim Photoeffekt widerspricht dem reinen Wellenbild?
++ Unter einer Grenzfrequenz geschieht nichts
+- Helleres Licht löst mehr Elektronen aus
+- Licht überträgt Energie auf das Metall
+! Nach dem Wellenbild müsste auch genug helles rotes Licht reichen.
+FIG 1.1 0
+TPL 1:t1 1:t2 1:t4 1:h1 1:h4
+
+== Der Impuls des Photons
+FROM 1
+HOOK Sonnenlicht schiebt. Ganz schwach, aber stark genug, um eine Raumsonde mit einem Segel anzutreiben.
+GOAL Du berechnest Impuls, äquivalente Masse und Rückstoss von Photonen.
+T Photonen haben **keine Masse**, tragen aber Impuls. Aus $E^2=(pc)^2+(mc^2)^2$ mit $m=0$ folgt $E=p\,c$. Mit $E=\frac{hc}{\lambda}$ wird daraus $p=\frac Ec=\frac h\lambda$.
+T Trifft Licht auf eine Fläche, überträgt es Impuls: der **Strahlungsdruck**. Wird das Licht verschluckt, ist die Kraft $F=\frac Pc$ ($P$ ist die auftreffende Leistung). Wird es zurückgespiegelt, ist sie doppelt so gross, $F=\frac{2P}{c}$, weil sich der Impuls umkehrt.
+T Beim **Compton-Effekt** stossen Röntgenphotonen mit Elektronen zusammen wie kleine Kugeln. Das Photon gibt Energie und Impuls ab und hat danach eine **grössere Wellenlänge**. Der Versuch überzeugte um 1923 viele, dass Photonen wirklich Teilchen sind.
+T Ein Photon hat zwar keine Ruhemasse, aber seine Energie entspricht einer Masse: $m=\frac{E}{c^2}=\frac{h}{\lambda c}$. Verschluckt ein Körper das Photon, wird er genau um diese **äquivalente Masse** schwerer.
+K $p=\frac h\lambda$: kurze Wellenlänge, grosser Impuls.
+K Spiegeln überträgt doppelt so viel Impuls wie Verschlucken.
+K Masselos, aber nicht impulslos.
+E Ein grünes Photon :: $\lambda=500$ nm: $p=\frac{6{,}63\cdot 10^{-34}}{5\cdot 10^{-7}}\approx 1{,}3\cdot 10^{-27}$ kg m/s. Ein Wasserstoffatom ändert dadurch sein Tempo um etwa $0{,}8$ m/s.
+D Photonenimpuls :: Impuls eines Lichtteilchens, $p=\frac h\lambda$
+D Strahlungsdruck :: Kraft pro Fläche, die Licht beim Auftreffen ausübt
+D Compton-Effekt :: Zusammenstoss eines Photons mit einem Elektron, bei dem die Wellenlänge des Photons wächst
+M Impuls :: p=\frac Ec=\frac h\lambda :: $\lambda$ in m, $p$ in kg m/s.
+M Kraft durch Licht :: F=\frac Pc\ \text{(verschluckt)},\quad F=\frac{2P}{c}\ \text{(gespiegelt)} :: $P$ ist die auftreffende Lichtleistung, senkrecht.
+M Äquivalente Masse :: m=\frac{E}{c^2}=\frac{h}{\lambda\,c} :: Keine Ruhemasse, sondern umgerechnete Energie.
+B Sonnensegel :: Auf ein spiegelndes Segel mit $600\ \mathrm{m^2}$ treffen senkrecht $1360\ \mathrm{W/m^2}$. Wie gross ist die Kraft? :: rund $5{,}4$ mN
+B> Auftreffende Leistung. :: P=1360\cdot 600=8{,}16\cdot 10^5\ \mathrm W
+B> Gespiegelt, also doppelter Impuls. :: F=\frac{2\cdot 8{,}16\cdot 10^5}{3\cdot 10^8}\approx 5{,}4\cdot 10^{-3}\ \mathrm N
+S Impuls ohne Masse
+N Die Formel $p=mv$ gilt hier nicht. Für Licht ist $p=\frac Ec$. Halbe Wellenlänge heisst **doppelte** Energie und doppelter Impuls.
+Q Die Wellenlänge eines Photons wird dreimal so gross. Was geschieht mit seinem Impuls?
++ Er sinkt auf ein Drittel
+- Er wird dreimal so gross
+- Er bleibt gleich, weil es keine Masse hat
+! $p=\frac h\lambda$.
+P# Ein Photon hat $E=6\cdot 10^{-19}$ J. Wie gross ist sein Impuls in $10^{-27}$ kg m/s? ($c=3\cdot 10^8\ \mathrm{m/s}$) :: 2 ! $\frac{6\cdot 10^{-19}}{3\cdot 10^8}$.
+S Licht schiebt
+N Atome lassen sich mit Laserlicht **bremsen**: Sie fliegen dem Strahl entgegen und verschlucken viele tausend Photonen. Jedes nimmt ein wenig Tempo weg. Die danach ausgesandten Photonen gehen in alle Richtungen, ihr Rückstoss hebt sich im Mittel auf.
+Q Welches Segel wird vom Sonnenlicht stärker geschoben?
++ ein spiegelndes
+- ein schwarzes
+- beide gleich stark
+! Beim Spiegeln kehrt sich der Impuls um, es wird doppelt so viel übertragen.
+P Ein Photon stösst mit einem ruhenden Elektron und fliegt mit grösserer Wellenlänge weiter. Was ist geschehen?
++ Es hat Energie an das Elektron abgegeben
+- Es hat Energie vom Elektron aufgenommen
+- Es ist langsamer geworden
+! Grössere Wellenlänge heisst weniger Energie. Das Tempo bleibt $c$.
+W Photonen haben Impuls, obwohl sie keine Masse haben. :: $p=\frac Ec$.
+W Ein schwarzes Blech wird durch verschlucktes Licht ein winziges bisschen schwerer. :: Um die äquivalente Masse $\frac{E}{c^2}$.
+F Ein Röntgenphoton fliegt schneller als ein rotes Photon. :: Im Vakuum haben alle Photonen das Tempo $c$.
+F Der Impuls eines Photons ist $p=mc$ mit seiner Ruhemasse $m$. :: Die Ruhemasse ist null. Es gilt $p=\frac h\lambda$.
+C Der Zusammenstoss von Photon und Elektron mit wachsender Wellenlänge heisst ___. :: Compton-Effekt | Comptoneffekt :: Nach einem amerikanischen Physiker.
+Z Wie berechnet man den Impuls eines Photons?
++ $p=\frac h\lambda$
+- $p=h\lambda$
+- $p=hf$
+! $hf$ ist die Energie.
+X Ein Laser mit $3$ W trifft senkrecht auf eine schwarze Fläche. Wie gross ist die Kraft?
++ $10^{-8}$ N
+- $2\cdot 10^{-8}$ N
+- $9\cdot 10^8$ N
+! $\frac Pc=\frac{3}{3\cdot 10^8}$. Beim Spiegeln wäre sie doppelt so gross.
+X Zwei Photonen haben die Energien $2$ eV und $6$ eV. Wie verhalten sich Impulse und Wellenlängen?
++ Impulse $1:3$, Wellenlängen $3:1$
+- Impulse $1:3$, Wellenlängen $1:3$
+- Impulse $3:1$, Wellenlängen $1:3$
+! $p\sim E$ und $\lambda\sim\frac1E$.
+X Ein Atom in Ruhe sendet ein Photon nach rechts aus. Was macht das Atom?
++ Es bewegt sich nach links
+- Es bewegt sich nach rechts
+- Es bleibt in Ruhe
+! Der Gesamtimpuls bleibt null.
+X Die Distanz eines Sonnensegels zur Sonne verdoppelt sich. Wie gross ist die Kraft noch?
++ ein Viertel
+- die Hälfte
+- gleich gross
+! Die Lichtleistung pro Fläche sinkt mit $\frac{1}{r^2}$.
+FIG 1.0 intro
+FIG 1.2 0
+TPL 1:t3 ~1:t5 1:t6 1:h2 1:h3

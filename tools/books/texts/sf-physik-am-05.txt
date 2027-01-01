@@ -1,0 +1,233 @@
+# Überlagerung, Schwebung, stehende Wellen, Doppelspalt, dünne Schichten | 🌈
+SUM Wellen addieren und damit Interferenz, Schwebung, stehende Wellen, Doppelspalt und Farben dünner Schichten berechnen.
+SRC Wikipedia – Interferenz (Physik) | https://de.wikipedia.org/wiki/Interferenz_(Physik)
+SRC Wikipedia – Schwebung | https://de.wikipedia.org/wiki/Schwebung
+SRC Wikipedia – Stehende Welle | https://de.wikipedia.org/wiki/Stehende_Welle
+SRC Wikipedia – Doppelspaltexperiment | https://de.wikipedia.org/wiki/Doppelspaltexperiment
+SRC Wikipedia – Superposition (Physik) | https://de.wikipedia.org/wiki/Superposition_(Physik)
+LIC CC BY-SA 4.0
+
+== Überlagerung und Schwebung
+FROM 1 2 5
+HOOK Zwei fast gleich gestimmte Saiten klingen zusammen wie ein Ton, der lauter und leiser wird.
+GOAL Du berechnest die Amplitude zweier überlagerter Wellen und die Schwebungsfrequenz.
+T Treffen sich Wellen, addieren sich an jedem Ort die Auslenkungen: $y=y_1+y_2$. Das ist das **Superpositionsprinzip**. Danach laufen die Wellen unverändert weiter. Bleibende Verstärkung oder Auslöschung heisst **Interferenz**.
+T Haben beide Wellen die gleiche Frequenz, zählt ihre **Phasendifferenz** $\varphi$. Zeichne jede als Pfeil mit der Länge ihrer Amplitude und hänge die Pfeile mit dem Winkel $\varphi$ aneinander. Der Summenpfeil ist die neue Amplitude: $A=\sqrt{a_1^2+a_2^2+2a_1a_2\cos\varphi}$.
+T Ein Gangunterschied $\Delta s$ gibt die Phasendifferenz $\varphi=2\pi\cdot\frac{\Delta s}{\lambda}$. So folgen die bekannten Regeln: $\Delta s=k\lambda$ verstärkt, $\Delta s=\left(k+\frac12\right)\lambda$ schwächt.
+T Haben zwei Töne **leicht verschiedene** Frequenzen, laufen sie abwechselnd in und aus dem Takt. Man hört eine **Schwebung**: einen Ton mit der mittleren Frequenz $\frac{f_1+f_2}{2}$, der pro Sekunde $|f_1-f_2|$-mal laut wird.
+K Auslenkungen addieren sich, nicht Amplituden.
+K Im Takt: $A=a_1+a_2$. Im Gegentakt: $A=|a_1-a_2|$.
+K Schwebungsfrequenz: $f_S=|f_1-f_2|$.
+E Instrument stimmen :: Je langsamer die Schwebung wird, desto näher liegen die Töne beieinander. Verschwindet sie, stimmen sie überein.
+D Superpositionsprinzip :: Auslenkungen mehrerer Wellen am selben Ort addieren sich
+D Interferenz :: Verstärkung oder Abschwächung bei der Überlagerung von Wellen mit fester Phasendifferenz
+D kohärent :: mit gleicher Frequenz und fester Phasendifferenz; nötig für ein stehendes Interferenzmuster
+D Schwebung :: An- und Abschwellen bei der Überlagerung zweier Schwingungen mit fast gleicher Frequenz
+M Resultierende Amplitude :: A=\sqrt{a_1^2+a_2^2+2a_1a_2\cos\varphi} :: $\varphi$ ist die Phasendifferenz bei gleicher Frequenz.
+M Phase und Weg :: \varphi=2\pi\cdot\frac{\Delta s}{\lambda} :: Ein Umweg von $\lambda$ entspricht $360^\circ$.
+M Schwebung :: f_S=|f_1-f_2|,\quad f_{schnell}=\frac{f_1+f_2}{2} :: $f_S$ zählt die lauten Stellen pro Sekunde.
+B Woher die Schwebung kommt :: Addiere $\sin(2\pi f_1t)+\sin(2\pi f_2t)$ mit der Regel $\sin\alpha+\sin\beta=2\sin\frac{\alpha+\beta}{2}\cos\frac{\alpha-\beta}{2}$. Wie oft pro Sekunde ist die Summe laut? :: $|f_1-f_2|$-mal
+B> Regel anwenden. :: y=2\cos\left(2\pi\frac{f_1-f_2}{2}t\right)\cdot\sin\left(2\pi\frac{f_1+f_2}{2}t\right)
+B> Der Sinus ist der Ton, der langsame Kosinus die Lautstärke. :: f_{langsam}=\frac{|f_1-f_2|}{2}
+B> Laut ist es bei $\cos=1$ und bei $\cos=-1$, also zweimal pro Periode. :: f_S=2\cdot\frac{|f_1-f_2|}{2}=|f_1-f_2|
+S Zwei Wellen mit gleicher Frequenz
+N Bei $\varphi=90^\circ$ stehen die Pfeile senkrecht, also gilt Pythagoras: Aus $3$ mm und $4$ mm werden $5$ mm. Bei $\varphi=180^\circ$ bleibt $1$ mm übrig. **Ganz auslöschen** können sich nur Wellen mit gleicher Amplitude.
+Q# Zwei Wellen mit je $5$ mm Amplitude haben die Phasendifferenz $120^\circ$. Wie gross ist die Amplitude der Summe in mm? :: 5 ! $\sqrt{25+25+2\cdot 25\cdot(-0{,}5)}=\sqrt{25}=5$.
+P# Zwei gleichphasige Quellen senden mit $\lambda=8$ cm. Der Gangunterschied ist $2$ cm. Wie gross ist die Phasendifferenz in Grad? :: 90 ! $\frac28\cdot 360^\circ=90^\circ$.
+P Wann löschen sich zwei Wellen an einem Ort völlig aus?
++ gleiche Amplitude und Phasendifferenz $180^\circ$
+- gleiche Amplitude und Phasendifferenz $90^\circ$
+- verschiedene Amplitude und Phasendifferenz $180^\circ$
+! Nur dann ist $|a_1-a_2|=0$.
+S Zwei Töne, die nicht ganz gleich sind
+N $440$ Hz und $444$ Hz zusammen klingen wie $442$ Hz, und die Lautstärke schwillt **viermal pro Sekunde** an.
+Q# Zwei Stimmgabeln mit $256$ Hz und $259$ Hz klingen zusammen. Wie viele Lautstärkemaxima hörst du pro Sekunde? :: 3 ! $|256-259|=3$.
+P Du hörst mit einer Stimmgabel ($440$ Hz) $2$ Schwebungen pro Sekunde. Welche Frequenz hat die Saite?
++ $438$ Hz oder $442$ Hz
+- $436$ Hz oder $444$ Hz
+- sicher $442$ Hz
+! Nur der Unterschied ist bekannt. In welche Richtung, zeigt erst das Spannen der Saite.
+W Zwei Lichtquellen müssen kohärent sein, damit ein stehendes Muster entsteht. :: Sonst springt die Phasendifferenz dauernd und das Muster verwischt.
+W Nach der Begegnung laufen zwei Wellen unverändert weiter. :: Sie überlagern sich nur, sie stossen sich nicht.
+F Zwei Wellen mit $3$ mm und $4$ mm ergeben immer $7$ mm. :: Nur im Takt. Je nach Phase liegt die Summe zwischen $1$ und $7$ mm.
+F Bei einer Schwebung ändert sich dauernd die Tonhöhe. :: Die Lautstärke ändert sich, die Tonhöhe bleibt bei der mittleren Frequenz.
+C Das An- und Abschwellen zweier fast gleicher Töne heisst ___. :: Schwebung :: Die Lautstärke ändert sich dabei regelmässig, beim Stimmen hilft das.
+Z Welche Phasendifferenz gehört zu $\Delta s=\frac\lambda2$?
++ $180^\circ$
+- $90^\circ$
+- $360^\circ$
+! Halbe Wellenlänge, halbe Periode: Berg trifft Tal.
+X Zwei Töne geben $5$ Schwebungen pro Sekunde, ihr Mittel ist $300$ Hz. Welche Frequenzen sind es?
++ $297{,}5$ Hz und $302{,}5$ Hz
+- $295$ Hz und $305$ Hz
+- $300$ Hz und $305$ Hz
+! Der Abstand ist $5$ Hz, das Mittel $300$ Hz.
+X Zwei Wellen mit $a_1=6$ mm und $a_2=2$ mm treffen sich mit $\Delta s=2{,}5\lambda$. Wie gross ist $A$?
++ $4$ mm
+- $8$ mm
+- $0$ mm
+! $2{,}5\lambda$ heisst Gegentakt: $6-2=4$.
+X Ein Kopfhörer löscht Lärm mit Gegenschall. Was muss der Gegenschall sein?
++ gleich laut und um eine halbe Periode verschoben
+- gleich laut und genau im Takt mit dem Lärm
+- doppelt so laut und eine Viertelperiode verschoben
+! Nur so ist die Summe in jedem Moment null.
+X Zwei Lautsprecher im Takt senden $\lambda=0{,}8$ m. Ein Ort ist $3$ m vom einen und $4{,}2$ m vom anderen entfernt. Was gilt dort?
++ leise, denn $\Delta s=1{,}5\lambda$
+- laut, denn $\Delta s=1{,}5\lambda$
+- laut, denn $\Delta s$ ist grösser als $\lambda$
+! $1{,}2:0{,}8=1{,}5$. Das ist $\left(1+\frac12\right)\lambda$.
+FIG 1.0 intro
+FIG 1.7 0
+FIG 1.3 1 :: Laut wird es hier alle $0{,}25$ s, also $4$-mal pro Sekunde. (Die schnelle Schwingung ist viel zu langsam gezeichnet.)
+TPL 1:t2 1:t3 1:t4 1:t5 1:h1 1:h2 1:h3 1:h4
+
+== Stehende Wellen
+FROM 3
+HOOK Eine Saite kann nicht jeden Ton spielen. Sie schwingt nur mit Wellen, die genau auf sie passen.
+GOAL Du erklärst Knoten und Bäuche und berechnest die möglichen Frequenzen einer Saite.
+T Laufen zwei gleiche Wellen **gegeneinander**, zum Beispiel eine Welle und ihre Reflexion, entsteht eine **stehende Welle**. Die Summe ist $y=2A\sin(kx)\cos(\omega t)$. Ort und Zeit stehen jetzt in getrennten Faktoren: Jeder Punkt schwingt an Ort, mit einer festen Amplitude $2A|\sin(kx)|$.
+T Wo $\sin(kx)=0$ ist, bewegt sich nie etwas: ein **Knoten**. Dazwischen liegt je ein **Bauch** mit grösster Bewegung. Von Knoten zu Knoten ist es $\frac\lambda2$, von Bauch zu Knoten $\frac\lambda4$.
+T Eine Saite ist an beiden Enden fest, dort müssen Knoten sitzen. Es passen also nur ganze Bäuche: $L=n\cdot\frac{\lambda_n}{2}$. Daraus folgen die **Eigenfrequenzen** $f_n=n\cdot\frac{c}{2L}$. $n=1$ gibt den Grundton, $n=2,3,\dots$ geben die Obertöne.
+K Knotenabstand $=\frac\lambda2$.
+K Zwei feste Enden: $L=n\cdot\frac\lambda2$.
+K Kürzere Saite oder schnellere Welle: höherer Ton.
+E Gitarre :: Drückst du die Saite in der Mitte ab, halbiert sich $L$. Die Frequenz verdoppelt sich, der Ton liegt eine Oktave höher.
+D stehende Welle :: Überlagerung zweier gleicher, gegeneinander laufender Wellen; Knoten und Bäuche bleiben am Ort
+D Knoten :: Ort einer stehenden Welle, der immer in Ruhe ist
+D Bauch :: Ort einer stehenden Welle mit der grössten Amplitude
+D Grundton :: Schwingung mit der kleinsten Eigenfrequenz ($n=1$)
+M Stehende Welle :: y(x,t)=2A\sin(kx)\cos(\omega t) :: Ein Faktor für den Ort, einer für die Zeit.
+M Beide Enden fest :: L=n\cdot\frac{\lambda_n}{2},\quad f_n=n\cdot\frac{c}{2L} :: $n$ ist die Anzahl Bäuche.
+B Eine Gitarrensaite :: Eine $65$ cm lange Saite hat den Grundton $110$ Hz. Wie schnell laufen die Wellen auf der Saite, und wie gross ist $f_3$? :: $c=143\ \mathrm{m/s}$, $f_3=330$ Hz
+B> Ein Bauch, also halbe Wellenlänge. :: \lambda_1=2\cdot 0{,}65=1{,}30\ \mathrm{m}
+B> Wellengeschwindigkeit. :: c=1{,}30\cdot 110=143\ \mathrm{m/s}
+B> Dritte Eigenfrequenz. :: f_3=3\cdot 110=330\ \mathrm{Hz}
+S Knoten und Bäuche
+N Im Mikrowellenofen bilden sich stehende Wellen. An den Bäuchen wird das Essen heiss, an den Knoten bleibt es **kalt**. Darum dreht sich der Teller.
+Q# Zwei benachbarte Knoten liegen $12$ cm auseinander. Wie gross ist $\lambda$ in cm? :: 24 ! Der Knotenabstand ist $\frac\lambda2$.
+P Wodurch unterscheidet sich eine stehende Welle von einer laufenden?
++ Ihre Knoten bleiben immer am gleichen Ort
+- Alle Punkte haben dieselbe Amplitude
+- Ihre Wellenberge wandern schneller
+! Bei einer laufenden Welle kommt jeder Punkt einmal zum Berg, mit gleicher Amplitude.
+S Nur ganze Bäuche passen
+N Zwischen zwei festen Enden passen $1,2,3,\dots$ Bäuche. Die Frequenzen sind also **ganze Vielfache** des Grundtons. Bei einer Saite mit $f_1=100$ Hz gibt es $200$, $300$, $400$ Hz, aber kein $250$ Hz.
+Q Eine Saite mit $L=90$ cm schwingt mit drei Bäuchen. Wie gross ist $\lambda$?
++ $60$ cm
+- $30$ cm
+- $270$ cm
+! $90=3\cdot\frac\lambda2$, also $\lambda=60$ cm. $30$ cm ist nur ein Bauch.
+P# Auf einer $0{,}5$ m langen Saite laufen Wellen mit $200\ \mathrm{m/s}$. Wie viele Hz hat der Grundton? :: 200 ! $f_1=\frac{c}{2L}=\frac{200}{1}=200$.
+W Vom Bauch zum nächsten Knoten ist es eine Viertelwellenlänge. :: Der Knotenabstand ist $\frac\lambda2$, der Bauch liegt in der Mitte.
+W Eine ideale stehende Welle transportiert keine Energie. :: Die beiden Wellen tragen gleich viel Energie in entgegengesetzte Richtungen.
+F Im Bauch ist die Auslenkung immer maximal. :: Dort ist nur die Amplitude am grössten. Zweimal pro Periode ist auch sie gerade null ausgelenkt.
+F Eine Saite mit dem Grundton $150$ Hz hat auch eine Eigenfrequenz von $225$ Hz. :: Nur ganze Vielfache sind möglich: $150$, $300$, $450$ Hz.
+C Ein Punkt einer stehenden Welle, der sich nie bewegt, heisst ___. :: Knoten :: Auch in einem Seil kann man einen machen.
+Z Wie viele Knoten hat eine Saite mit vier Bäuchen, die festen Enden mitgezählt?
++ $5$
+- $4$
+- $3$
+! An beiden Enden je einer und drei dazwischen.
+X Vom ersten bis zum fünften Knoten misst du $40$ cm. Wie gross ist $\lambda$?
++ $20$ cm
+- $16$ cm
+- $10$ cm
+! Das sind vier Abstände: $\frac\lambda2=10$ cm. Mit fünf Abständen kämst du auf $16$ cm.
+X Eine Saite wird um ein Drittel verkürzt. Wie ändert sich der Grundton?
++ Er wird $1{,}5$-mal so hoch
+- Er wird dreimal so hoch
+- Er sinkt auf zwei Drittel
+! $f_1=\frac{c}{2L}$ mit $\frac23 L$ gibt den Faktor $\frac32$.
+X Zwei benachbarte Eigenfrequenzen einer Saite sind $360$ Hz und $450$ Hz. Wie tief ist der Grundton?
++ $90$ Hz
+- $180$ Hz
+- $360$ Hz
+! Benachbarte Eigenfrequenzen unterscheiden sich um $f_1$: $450-360$.
+X Woraus entsteht eine stehende Welle?
++ aus zwei gleichen Wellen, die gegeneinander laufen
+- aus zwei gleichen Wellen, die in dieselbe Richtung laufen
+- aus zwei gegenläufigen Wellen mit verschiedener Frequenz
+! Zum Beispiel eine Welle und ihre Reflexion am festen Ende.
+FIG 2.0 intro
+FIG 2.3 0
+FIG 2.5 1
+TPL 2:t1 ~2:t2 2:t3 2:t4 2:h1 2:h2 2:h3 2:h4
+
+== Doppelspalt und dünne Schichten
+FROM 4 1
+HOOK Eine Seifenblase ist farblos. Trotzdem schillert sie in allen Farben, weil sie nur Hunderte von Nanometern dick ist.
+GOAL Du berechnest Maxima am Doppelspalt für beliebige Winkel und erklärst die Farben dünner Schichten.
+T Hinter einem **Doppelspalt** mit Spaltabstand $d$ gehen von beiden Spalten Wellen aus. Zu einem weit entfernten Punkt unter dem Winkel $\alpha$ hat die eine den Umweg $\Delta s=d\sin\alpha$. Helle Streifen (**Maxima**) gibt es für $d\sin\alpha_k=k\lambda$, dunkle für $d\sin\alpha=\left(k+\frac12\right)\lambda$. $k$ heisst **Ordnung**.
+T Auf einem Schirm im Abstand $L$ liegt der Streifen bei $x=L\tan\alpha$. Für kleine Winkel ist $\tan\alpha\approx\sin\alpha$, und die Streifen haben den gleichen Abstand $\Delta x=\frac{\lambda L}{d}$. Bei grossen Winkeln musst du mit $\sin$ und $\tan$ getrennt rechnen. Mehr als $k_{max}<\frac d\lambda$ Ordnungen gibt es nicht, denn $\sin\alpha$ wird nie grösser als $1$.
+T Bei einer **dünnen Schicht** mit Dicke $d$ und Brechzahl $n$ wird Licht an der oberen und an der unteren Grenze reflektiert. Bei senkrechtem Einfall legt der zweite Strahl $2d$ mehr zurück, in der Schicht mit der Wellenlänge $\frac\lambda n$. Er zählt also wie ein Umweg von $2nd$.
+T Dazu kommt ein **Phasensprung**: Wird Licht an einem Stoff mit grösserer Brechzahl reflektiert, springt es um eine halbe Wellenlänge. Bei der Seifenhaut in Luft passiert das nur an der Vorderseite. Darum ist sie hell für $2nd=\left(k+\frac12\right)\lambda$ und dunkel für $2nd=k\lambda$. Beim Brillenglas mit Entspiegelung springen beide Strahlen, und es gelten wieder die üblichen Regeln.
+K Doppelspalt: Maxima bei $d\sin\alpha=k\lambda$.
+K Kleinerer Spaltabstand oder grösseres $\lambda$: breiteres Muster.
+K Dünne Schicht: Umweg $2nd$ und Phasensprünge zählen.
+E Entspiegeltes Glas :: Eine Schicht mit $n=1{,}25$ löscht die Reflexion bei $\lambda=550$ nm aus, wenn $2nd=\frac\lambda2$ ist: $d=110$ nm.
+D Ordnung :: Zahl $k$, die sagt, um wie viele ganze Wellenlängen der Gangunterschied beträgt
+D Phasensprung :: Verschiebung um eine halbe Wellenlänge bei der Reflexion an einem Stoff mit grösserer Brechzahl
+D Interferenzfarben :: Farben, die entstehen, weil eine dünne Schicht einzelne Wellenlängen verstärkt und andere auslöscht
+M Maxima am Doppelspalt :: d\sin\alpha_k=k\cdot\lambda :: Gilt für alle Winkel, $k=0,1,2,\dots$
+M Streifenabstand :: \Delta x=\frac{\lambda\cdot L}{d} :: Nur für kleine Winkel.
+M Seifenhaut in Luft, hell :: 2\,n\,d=\left(k+\frac12\right)\lambda :: $d$ ist hier die Dicke der Haut, senkrechter Einfall.
+B Grosser Winkel :: Licht mit $600$ nm fällt auf einen Doppelspalt mit $d=3\ \mathrm{\mu m}$. Unter welchem Winkel liegt das Maximum 2. Ordnung, und wie viele Ordnungen gibt es? :: $23{,}6^\circ$, höchste Ordnung $4$
+B> Nach dem Sinus auflösen. :: \sin\alpha_2=\frac{2\cdot 600}{3000}=0{,}4
+B> Winkel bestimmen. :: \alpha_2\approx 23{,}6^\circ
+B> Grenze $\sin\alpha<1$. :: k<\frac{3000}{600}=5
+S Der Doppelspalt
+N Für $d=0{,}2$ mm, $L=2$ m und $\lambda=500$ nm ist $\Delta x=\frac{5\cdot 10^{-7}\cdot 2}{2\cdot 10^{-4}}=5$ mm. Rücken die Spalte **näher zusammen**, gehen die Streifen auseinander.
+Q Rotes Licht wird durch blaues ersetzt. Was geschieht mit den Streifen?
++ Sie rücken zusammen
+- Sie rücken auseinander
+- Sie bleiben, wo sie sind
+! $\Delta x\sim\lambda$, und blaues Licht hat die kleinere Wellenlänge.
+P# Bei einem Doppelspalt mit $d=4\ \mathrm{\mu m}$ liegt das Maximum 3. Ordnung bei $\sin\alpha=0{,}45$. Wie viele nm hat $\lambda$? :: 600 ! $\lambda=\frac{4000\cdot 0{,}45}{3}=600$.
+P Warum liegt in der Mitte immer ein heller Streifen?
++ Beide Wege sind dort gleich lang
+- Dort ist der Abstand zum Schirm am kleinsten
+- Dort kommt Licht nur aus einem Spalt
+! $\Delta s=0$: Alle Farben kommen im Takt an.
+S Die dünne Schicht
+N Eine Seifenhaut, die dünner und dünner wird, sieht kurz vor dem Platzen **schwarz** aus. Der Umweg $2nd$ ist fast null, aber der Phasensprung an der Vorderseite verschiebt einen der beiden Strahlen um $\frac\lambda2$. Sie löschen sich aus.
+Q# Eine Seifenhaut ($n=1{,}33$) soll Licht mit $532$ nm verstärkt reflektieren. Wie viele nm ist sie mindestens dick? :: 100 ! $2\cdot 1{,}33\cdot d=\frac{532}{2}=266$, also $d=100$.
+P Warum schillert ein Ölfilm in verschiedenen Farben?
++ Er ist nicht überall gleich dick
+- Das Öl enthält verschiedene Farbstoffe
+- Das Öl absorbiert an jedem Ort eine andere Farbe
+! Jede Dicke verstärkt eine andere Wellenlänge.
+W Bei grossen Winkeln sind die Streifen am Doppelspalt nicht mehr gleich weit auseinander. :: $x=L\tan\alpha$ wächst dann schneller als $\sin\alpha$.
+W Für die Schicht zählt der Umweg $2nd$, nicht nur $2d$. :: In der Schicht ist die Wellenlänge kürzer: $\frac\lambda n$.
+F An jeder Grenzfläche springt die Phase um eine halbe Wellenlänge. :: Nur bei der Reflexion an einem Stoff mit grösserer Brechzahl.
+F Ein Doppelspalt mit grösserem Spaltabstand gibt ein breiteres Muster. :: $\Delta x=\frac{\lambda L}{d}$: grösseres $d$, engeres Muster.
+C Die Zahl $k$ in $d\sin\alpha=k\lambda$ heisst ___ des Maximums. :: Ordnung :: Man spricht vom Maximum erster, zweiter … ___.
+Z Der Gangunterschied an einem Doppelspalt beträgt $1{,}5\lambda$. Was sieht man?
++ einen dunklen Streifen
+- einen hellen Streifen
+- halb so viel Licht wie in der Mitte
+! $\left(1+\frac12\right)\lambda$ gibt Auslöschung.
+X Der Schirmabstand wird verdoppelt und der Spaltabstand halbiert. Wie ändert sich $\Delta x$?
++ viermal so gross
+- doppelt so gross
+- unverändert
+! $\Delta x=\frac{\lambda L}{d}$: Faktor $2$ durch $L$ und Faktor $2$ durch $d$.
+X Licht mit $500$ nm trifft auf einen Doppelspalt mit $d=1{,}2\ \mathrm{\mu m}$. Wie viele Maxima gibt es insgesamt, die Mitte mitgezählt?
++ $5$
+- $2$
+- $3$
+! $k<\frac{1200}{500}=2{,}4$, also $k=0$, $\pm1$, $\pm2$.
+X Eine Entspiegelung mit $n=1{,}4$ soll $560$ nm auslöschen, beide Strahlen haben einen Phasensprung. Wie dick ist sie mindestens?
++ $100$ nm
+- $200$ nm
+- $140$ nm
+! $2nd=\frac\lambda2$ gibt $d=\frac{560}{4\cdot 1{,}4}=100$ nm.
+X Warum erscheint die sehr dünne Stelle einer Seifenhaut dunkel?
++ Ein Strahl hat einen Phasensprung, der andere nicht
+- Dort ist zu wenig Seife, um Licht zu reflektieren
+- Dort ist der Umweg genau eine halbe Wellenlänge
+! Der Umweg ist fast null. Nur der Phasensprung bringt die Strahlen in den Gegentakt.
+FIG 3.0 intro
+FIG 3.1 0
+FIG 3.3 1
+TPL 3:t1 3:t4 3:t5 3:h1 3:h2 3:h3 3:h4

@@ -1,0 +1,167 @@
+# Welle-Teilchen-Dualismus und Unschärferelation | 🌊
+SUM Materiewellen berechnen und mit der Unschärferelation abschätzen, was sich nicht gleichzeitig festlegen lässt.
+SRC Wikipedia – Welle-Teilchen-Dualismus | https://de.wikipedia.org/wiki/Welle-Teilchen-Dualismus
+SRC Wikipedia – Materiewelle | https://de.wikipedia.org/wiki/Materiewelle
+SRC Wikipedia – Doppelspaltexperiment | https://de.wikipedia.org/wiki/Doppelspaltexperiment
+SRC Wikipedia – Heisenbergsche Unschärferelation | https://de.wikipedia.org/wiki/Heisenbergsche_Unsch%C3%A4rferelation
+LIC CC BY-SA 4.0
+
+== Materiewellen
+FROM 1 2 3
+HOOK Schickt man Elektronen einzeln durch zwei Spalte, entsteht mit der Zeit ein Streifenmuster wie bei Licht.
+GOAL Du erklärst die Dualität und berechnest die Wellenlänge von Teilchen.
+T Licht zeigt sich einmal als **Welle** (Interferenz am Doppelspalt), einmal als **Teilchen** (Photoeffekt). Das heisst **Welle-Teilchen-Dualismus**. Louis de Broglie vermutete 1924: Das gilt auch umgekehrt, jedes Teilchen hat Welleneigenschaften.
+T Die **de-Broglie-Wellenlänge** eines Teilchens ist $\lambda=\frac hp=\frac{h}{m\,v}$, mit $h=6{,}626\cdot 10^{-34}$ Js. Es ist dieselbe Formel wie beim Photon. Grosser Impuls heisst kurze Wellenlänge.
+T Werden Elektronen mit der Spannung $U$ beschleunigt, ist $p=\sqrt{2\,m_e\,e\,U}$ und $\lambda=\frac{h}{\sqrt{2m_eeU}}$. Schon bei $100$ V sind das nur $0{,}12$ nm, etwa die Grösse eines Atoms. Darum beugen Kristalle Elektronenstrahlen, und **Elektronenmikroskope** zeigen viel feinere Einzelheiten als Lichtmikroskope.
+T Am Doppelspalt trifft jedes Elektron als **ein Punkt** auf dem Schirm auf. Wo, ist Zufall. Erst viele Treffer zusammen bilden die Interferenzstreifen. Die Welle gibt die **Wahrscheinlichkeit** an, das Teilchen an einem Ort zu finden. Misst man, durch welchen Spalt jedes Elektron geht, verschwinden die Streifen.
+K $\lambda=\frac hp$ gilt für Licht und für Materie.
+K Einzeltreffer zufällig, Muster vorhersagbar.
+K Bei Alltagsdingen ist $\lambda$ unmessbar klein.
+E Ein Fussball :: $0{,}43$ kg mit $20$ m/s: $\lambda\approx 7{,}7\cdot 10^{-35}$ m. Das ist unvorstellbar viel kleiner als ein Atomkern. Darum bemerkt man keine Beugung.
+D Welle-Teilchen-Dualismus :: Licht und Materie zeigen je nach Versuch Eigenschaften von Wellen oder von Teilchen
+D Materiewelle :: Welle, die zu einem Teilchen mit Masse gehört
+D de-Broglie-Wellenlänge :: Wellenlänge eines Teilchens, $\lambda=\frac hp$
+M Wellenlänge :: \lambda=\frac hp=\frac{h}{m\,v} :: Der zweite Teil gilt für $v$ viel kleiner als $c$.
+M Nach Beschleunigung mit $U$ :: \lambda=\frac{h}{\sqrt{2\,m\,q\,U}} :: Start in Ruhe, nicht relativistisch.
+B Elektronen bei $100$ V :: Wie gross ist die Wellenlänge von Elektronen nach $100$ V? ($m_e=9{,}109\cdot 10^{-31}$ kg, $e=1{,}602\cdot 10^{-19}$ C) :: $\lambda\approx 0{,}12$ nm
+B> Impuls. :: p=\sqrt{2\cdot 9{,}109\cdot 10^{-31}\cdot 1{,}602\cdot 10^{-19}\cdot 100}\approx 5{,}40\cdot 10^{-24}\ \mathrm{kg\,m/s}
+B> Wellenlänge. :: \lambda=\frac{6{,}626\cdot 10^{-34}}{5{,}40\cdot 10^{-24}}\approx 1{,}23\cdot 10^{-10}\ \mathrm m
+S Wellenlängen von Teilchen
+N Vergleiche bei **gleichem Tempo**: Das schwerere Teilchen hat die kürzere Wellenlänge. Ein Proton hat also eine rund $1836$-mal kleinere Wellenlänge als ein gleich schnelles Elektron.
+Q Das Tempo eines Elektrons verdoppelt sich (weit unter $c$). Was geschieht mit seiner Wellenlänge?
++ Sie halbiert sich
+- Sie verdoppelt sich
+- Sie sinkt auf ein Viertel
+! $\lambda=\frac{h}{mv}$.
+P Die Beschleunigungsspannung der Elektronen wird vervierfacht. Was geschieht mit $\lambda$?
++ Sie halbiert sich
+- Sie sinkt auf ein Viertel
+- Sie vervierfacht sich
+! $p\sim\sqrt U$, also $\lambda\sim\frac{1}{\sqrt U}$.
+P# Ein Teilchen hat den Impuls $p=3{,}313\cdot 10^{-24}$ kg m/s. Wie gross ist $\lambda$ in $10^{-10}$ m? ($h=6{,}626\cdot 10^{-34}$ Js) :: 2 ! $\frac{6{,}626\cdot 10^{-34}}{3{,}313\cdot 10^{-24}}$.
+S Einzeln durch zwei Spalte
+N Auch wenn immer nur **ein** Elektron unterwegs ist, entsteht das Streifenmuster. Die Elektronen stören sich also nicht gegenseitig. Der Versuch gelang sogar mit ganzen Molekülen aus $60$ Kohlenstoffatomen.
+Q Was sieht man auf dem Schirm, wenn erst zehn Elektronen einzeln durch den Doppelspalt gegangen sind?
++ zehn einzelne, scheinbar zufällige Punkte
+- zehn schwache, vollständige Streifenmuster
+- zwei scharfe Flecken hinter den Spalten
+! Jedes Elektron trifft an einem Punkt auf. Das Muster entsteht erst mit vielen.
+P Man misst bei jedem Elektron, durch welchen Spalt es geht. Was geschieht mit den Streifen?
++ Sie verschwinden
+- Sie werden deutlicher
+- Sie rücken näher zusammen
+! Ist der Weg bekannt, gibt es keine Interferenz mehr.
+W Auch Neutronen haben eine Wellenlänge. :: $\lambda=\frac hp$ gilt für alle Teilchen, auch ungeladene.
+W Mit Elektronen kann man feinere Strukturen abbilden als mit Licht. :: Ihre Wellenlänge ist viel kleiner.
+F Ein Elektron teilt sich am Doppelspalt in zwei halbe Elektronen. :: Gemessen wird immer ein ganzes Elektron an einem Punkt.
+F Ein geworfener Ball hat keine Wellenlänge, weil er zu gross ist. :: Er hat eine, sie ist nur unmessbar klein.
+C Die Wellenlänge eines Teilchens mit Masse heisst ___-Wellenlänge. :: de-Broglie | de Broglie :: Nach einem französischen Physiker.
+Z Welcher Versuch zeigt, dass Elektronen Welleneigenschaften haben?
++ Interferenz am Doppelspalt
+- Ablenkung im Magnetfeld
+- Aufladen eines Kondensators
+! Interferenz gibt es nur bei Wellen.
+X Elektron und Proton haben den gleichen Impuls. Was gilt für ihre Wellenlängen?
++ Sie sind gleich gross
+- Die des Elektrons ist viel grösser
+- Die des Protons ist viel grösser
+! In $\lambda=\frac hp$ zählt nur der Impuls.
+X Was beschreibt die Materiewelle eines Elektrons?
++ die Wahrscheinlichkeit, es an einem Ort zu finden
+- die Schlangenlinie, auf der es sich bewegt
+- die Schwingung der Luft um das Elektron
+! Der einzelne Treffer ist Zufall, die Verteilung ist berechenbar.
+X Proton und Elektron werden aus der Ruhe mit derselben Spannung beschleunigt. Wer hat die grössere Wellenlänge?
++ das Elektron
+- das Proton
+- beide gleich
+! $\lambda=\frac{h}{\sqrt{2mqU}}$: kleinere Masse, grössere Wellenlänge.
+X Warum zeigt ein Lichtmikroskop keine einzelnen Atome?
++ Die Wellenlänge des Lichts ist viel zu gross
+- Atome sind durchsichtig und farblos
+- Licht hat zu wenig Impuls zum Abprallen
+! Sichtbares Licht hat einige hundert Nanometer, ein Atom etwa $0{,}1$ nm.
+FIG 1.0 intro
+FIG 1.1 0
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:h1 1:h2 1:h3 1:h4
+
+== Die Unschärferelation
+FROM 4
+HOOK Je genauer du festlegst, wo ein Elektron ist, desto weniger steht fest, wohin es fliegt. Kein Messgerät kann das umgehen.
+GOAL Du erklärst die Heisenbergsche Unschärferelation und schätzt damit Mindestwerte ab.
+T Werner Heisenberg fand 1927: Ort und Impuls eines Teilchens sind nie **beide gleichzeitig** scharf bestimmt. Für die Streuungen gilt $\Delta x\cdot\Delta p\ge\frac{h}{4\pi}$. $\Delta x$ ist die Unschärfe des Orts, $\Delta p$ die des Impulses in derselben Richtung. Oft schreibt man $\hbar=\frac{h}{2\pi}$, dann steht rechts $\frac\hbar2$.
+T Das liegt **nicht** an schlechten Messgeräten. Es folgt aus der Wellennatur: Eine lange, gleichmässige Welle hat eine genaue Wellenlänge, also einen genauen Impuls, aber keinen bestimmten Ort. Ein kurzes Wellenpaket hat einen ungefähren Ort, besteht aber aus vielen Wellenlängen.
+T Sichtbar wird es am **Einzelspalt**. Ein Spalt der Breite $\Delta x$ legt den Ort quer zum Strahl fest. Dahinter fächert der Strahl auf: Das erste Minimum der Beugung liegt bei $\sin\alpha=\frac{\lambda}{\Delta x}$. Der Querimpuls streut also um etwa $p\sin\alpha=\frac{h}{\Delta x}$. Engerer Spalt, breiteres Bild.
+T Folge für Atome: Ein Elektron kann nicht ruhig im Kern sitzen. Eingesperrt auf so kleinem Raum hätte es einen riesigen Impuls und sehr viel Bewegungsenergie. Auch eine scharfe **Bahn** um den Kern gibt es darum nicht.
+K $\Delta x\cdot\Delta p\ge\frac{h}{4\pi}\approx 5{,}3\cdot 10^{-35}$ Js.
+K Kleineres $\Delta x$ heisst grösseres $\Delta p$.
+K Mit $\Delta p=m\,\Delta v$: Bei leichten Teilchen ist die Wirkung gross.
+E Elektron im Atom :: $\Delta x=10^{-10}$ m gibt $\Delta v\ge 580$ km/s. Ein Staubkorn von $1$ mg auf $1\ \mathrm{\mu m}$ genau: $\Delta v\ge 5\cdot 10^{-23}$ m/s, völlig unmerklich.
+D Unschärferelation :: $\Delta x\cdot\Delta p\ge\frac{h}{4\pi}$; Ort und Impuls sind nicht beide beliebig genau bestimmt
+D Ortsunschärfe :: Streuung $\Delta x$ der möglichen Orte eines Teilchens
+D Impulsunschärfe :: Streuung $\Delta p$ der möglichen Impulse eines Teilchens
+D Wellenpaket :: kurzer Wellenzug aus vielen Wellenlängen, der ein Teilchen an einem ungefähren Ort beschreibt
+M Unschärferelation :: \Delta x\cdot\Delta p\ge\frac{\hbar}{2}=\frac{h}{4\pi} :: $x$ und $p$ in derselben Richtung.
+M Mindestunschärfe des Tempos :: \Delta v\ge\frac{h}{4\pi\,m\,\Delta x} :: Mit $\Delta p=m\,\Delta v$.
+M Beugung am Einzelspalt :: \sin\alpha=\frac{\lambda}{\Delta x} :: Winkel zum ersten Minimum, $\Delta x$ ist die Spaltbreite.
+B Elektron in einem Atom :: Ein Elektron ist auf $\Delta x=2\cdot 10^{-10}$ m festgelegt. Wie gross ist $\Delta v$ mindestens? ($m_e=9{,}109\cdot 10^{-31}$ kg) :: rund $290$ km/s
+B> Kleinste Impulsunschärfe. :: \Delta p=\frac{6{,}626\cdot 10^{-34}}{4\pi\cdot 2\cdot 10^{-10}}\approx 2{,}64\cdot 10^{-25}\ \mathrm{kg\,m/s}
+B> Durch die Masse teilen. :: \Delta v=\frac{2{,}64\cdot 10^{-25}}{9{,}109\cdot 10^{-31}}\approx 2{,}9\cdot 10^5\ \mathrm{m/s}
+S Eine Grenze der Natur
+N Die Relation setzt ein **Mindestmass** für das Produkt. Grösser darf es immer sein. Und sie verbietet nicht, **eine** der beiden Grössen sehr genau festzulegen. Dann ist einfach die andere umso unbestimmter.
+Q Die Ortsunschärfe eines Teilchens wird auf ein Fünftel verkleinert. Was gilt für die kleinste mögliche Impulsunschärfe?
++ Sie wird fünfmal so gross
+- Sie wird auch fünfmal kleiner
+- Sie bleibt gleich
+! Das Produkt hat eine feste untere Grenze.
+P Warum merkt man bei einem fahrenden Auto nichts von der Unschärferelation?
++ Seine grosse Masse macht $\Delta v$ winzig
+- Sie gilt nur für geladene Teilchen
+- Autos werden ständig genau gemessen
+! $\Delta v\ge\frac{h}{4\pi m\Delta x}$.
+S Der Spalt als Beispiel
+N Der Strahl wird nicht breiter, weil die Elektronen am Rand anstossen. Er wird breiter, weil ihr Ort im Spalt **festgelegt** wurde. Bei Licht kennst du dasselbe als Beugung.
+Q Ein Elektronenstrahl geht durch einen Spalt. Der Spalt wird enger gemacht. Was geschieht auf dem Schirm?
++ Das Bild wird breiter
+- Das Bild wird schmaler
+- Das Bild bleibt gleich breit
+! Kleineres $\Delta x$, grössere Streuung des Querimpulses.
+P# Elektronen mit $\lambda=50$ pm treffen auf einen $100$ pm breiten Spalt. Unter welchem Winkel (in Grad) liegt das erste Minimum? :: 30 ! $\sin\alpha=\frac{50}{100}=0{,}5$.
+P Warum kann ein Elektron nicht ruhig im Atomkern sitzen?
++ Auf so kleinem Raum hätte es einen riesigen Impuls
+- Der Kern stösst es mit seiner Ladung ab
+- Es ist grösser als der ganze Atomkern
+! Kleines $\Delta x$ erzwingt grosses $\Delta p$. Der positive Kern zieht das Elektron sogar an.
+W Die Unschärferelation gilt auch mit perfekten Messgeräten. :: Sie ist eine Eigenschaft der Natur.
+W Ein Teilchen mit genau bestimmtem Impuls hat keinen bestimmten Ort. :: Seine Welle ist unendlich ausgedehnt.
+F Man kann den Ort eines Elektrons grundsätzlich nicht genau messen. :: Den Ort allein schon. Dann ist aber der Impuls sehr unbestimmt.
+F Mit besserer Technik wird man die Unschärferelation überwinden. :: Die Grenze hängt nicht von der Technik ab.
+C Ort und ___ eines Teilchens lassen sich nicht beide beliebig genau festlegen. :: Impuls :: Masse mal Geschwindigkeit.
+Z Was sagt die Unschärferelation?
++ Das Produkt $\Delta x\cdot\Delta p$ hat eine untere Grenze
+- Das Produkt $\Delta x\cdot\Delta p$ hat eine obere Grenze
+- Alle Messungen sind gleich ungenau
+! Es ist mindestens $\frac{h}{4\pi}$.
+X Ein Elektron und ein Proton sind auf gleich engem Raum eingesperrt. Bei welchem ist das kleinste mögliche $\Delta v$ grösser?
++ beim Elektron
+- beim Proton
+- bei beiden gleich
+! $\Delta p$ ist gleich, aber die Masse des Elektrons ist viel kleiner.
+X Welcher Satz über $\Delta x\cdot\Delta p$ ist möglich? ($\frac{h}{4\pi}\approx 5{,}3\cdot 10^{-35}$ Js)
++ Das Produkt beträgt $10^{-30}$ Js
+- Das Produkt beträgt $10^{-36}$ Js
+- Das Produkt beträgt null
+! Es muss mindestens $5{,}3\cdot 10^{-35}$ Js betragen.
+X Was gehört zu einem sehr kurzen Wellenpaket?
++ ein gut bestimmter Ort und ein unbestimmter Impuls
+- ein gut bestimmter Ort und ein genauer Impuls
+- ein unbestimmter Ort und ein genauer Impuls
+! Es ist aus vielen Wellenlängen zusammengesetzt.
+X Warum widerspricht eine scharfe Elektronenbahn im Atom der Unschärferelation?
++ Ort und Impuls wären zu jeder Zeit beide genau bekannt
+- Das Elektron wäre auf ihr schneller als Licht
+- Das Elektron hätte auf ihr keine Energie
+! Genau das ist nicht möglich.
+FIG 2.0 intro
+FIG 2.1 1
+TPL 2:t6 2:t7 2:t8 2:t9 2:h1 2:h2 2:h3 2:h4

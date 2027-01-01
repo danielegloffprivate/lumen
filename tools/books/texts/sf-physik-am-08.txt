@@ -1,0 +1,245 @@
+# Bewegung in Komponenten: gerade, Wurf, Kreis | 🏀
+SUM Bewegungen mit Ortsvektor und Ableitungen beschreiben und damit schiefen Wurf und Kreisbewegung berechnen.
+SRC Wikipedia – Wurfparabel | https://de.wikipedia.org/wiki/Wurfparabel
+SRC Wikipedia – Gleichförmige Kreisbewegung | https://de.wikipedia.org/wiki/Gleichf%C3%B6rmige_Kreisbewegung
+LIC CC BY-SA 4.0
+
+== Ort, Geschwindigkeit und Beschleunigung als Vektoren
+FROM 1 2
+HOOK Ein Navigationsgerät kennt nur deinen Ort zu jeder Zeit. Tempo und Beschleunigung rechnet es daraus aus.
+GOAL Du leitest einen Ortsvektor nach der Zeit ab und liest Geschwindigkeit und Beschleunigung ab.
+T Den Ort eines Körpers in der Ebene beschreibt der **Ortsvektor** $\vec r(t)=\begin{pmatrix}x(t)\\y(t)\end{pmatrix}$. Die Geschwindigkeit ist seine Ableitung nach der Zeit, die Beschleunigung die Ableitung der Geschwindigkeit: $\vec v=\dot{\vec r}$, $\vec a=\dot{\vec v}=\ddot{\vec r}$. Abgeleitet wird jede **Komponente für sich**.
+T $\vec v$ zeigt immer **tangential**, also längs der Bahn. Ihr Betrag $v=\sqrt{v_x^2+v_y^2}$ ist das Tempo. $\vec a$ kann schräg dazu stehen: Der Anteil längs der Bahn ändert das Tempo, der Anteil quer dazu ändert die Richtung.
+T Umgekehrt kommst du durch Integrieren von $\vec a$ zu $\vec v$ und zu $\vec r$. Ist $\vec a$ konstant, entsteht $\vec v(t)=\vec v_0+\vec a\,t$ und $\vec r(t)=\vec r_0+\vec v_0t+\frac12\vec a\,t^2$. Die Konstanten $\vec r_0$ und $\vec v_0$ sind Ort und Geschwindigkeit bei $t=0$.
+T Bei einer **geradlinigen** Bewegung zeigen $\vec v$ und $\vec a$ entlang derselben Geraden. Legst du die $x$-Achse darauf, genügt eine Komponente, und du hast die bekannten Formeln.
+K Ableiten: Ort, Geschwindigkeit, Beschleunigung. Integrieren: zurück.
+K Jede Komponente rechnet für sich, die Zeit ist gemeinsam.
+K $\vec a$ quer zur Bahn macht eine Kurve.
+E Drohne :: $\vec r(t)=\begin{pmatrix}3t\\t^2\end{pmatrix}$ gibt $\vec v=\begin{pmatrix}3\\2t\end{pmatrix}$ und $\vec a=\begin{pmatrix}0\\2\end{pmatrix}$.
+D Ortsvektor :: Pfeil vom Ursprung zum Ort des Körpers
+D Geschwindigkeitsvektor :: Ableitung des Ortsvektors nach der Zeit; zeigt längs der Bahn
+D Beschleunigungsvektor :: Ableitung der Geschwindigkeit nach der Zeit; misst Änderungen von Tempo und Richtung
+M Ableiten in Komponenten :: \vec v=\begin{pmatrix}\dot x\\\dot y\end{pmatrix},\quad \vec a=\begin{pmatrix}\ddot x\\\ddot y\end{pmatrix} :: Punkt bedeutet Ableitung nach $t$.
+M Konstante Beschleunigung :: \vec r(t)=\vec r_0+\vec v_0\,t+\frac12\,\vec a\,t^2 :: Gilt in jeder Komponente einzeln.
+M Tempo :: v=\sqrt{v_x^2+v_y^2} :: Betrag des Geschwindigkeitsvektors.
+B Vom Ort zum Tempo :: $\vec r(t)=\begin{pmatrix}6t\\4t^2\end{pmatrix}$ (in m, $t$ in s). Wie gross sind Tempo und Beschleunigung bei $t=1$ s? :: $v=10\ \mathrm{m/s}$, $a=8\ \mathrm{m/s^2}$
+B> Jede Komponente ableiten. :: \vec v(t)=\begin{pmatrix}6\\8t\end{pmatrix}
+B> $t=1$ einsetzen und Betrag nehmen. :: v=\sqrt{6^2+8^2}=10\ \mathrm{m/s}
+B> Noch einmal ableiten. :: \vec a=\begin{pmatrix}0\\8\end{pmatrix}\ \Rightarrow\ a=8\ \mathrm{m/s^2}
+S Ableiten in Komponenten
+N Der Betrag der Geschwindigkeit ist **nicht** die Ableitung des Betrags von $\vec r$. Bei einer Kreisbahn ist $|\vec r|$ konstant, und trotzdem bewegt sich der Körper.
+Q Ein Körper hat $\vec r(t)=\begin{pmatrix}2t\\5-t^2\end{pmatrix}$. Wie lautet $\vec v(t)$?
++ $\begin{pmatrix}2\\-2t\end{pmatrix}$
+- $\begin{pmatrix}2\\5-2t\end{pmatrix}$
+- $\begin{pmatrix}0\\-2\end{pmatrix}$
+! Die Konstante $5$ fällt beim Ableiten weg. $\begin{pmatrix}0\\-2\end{pmatrix}$ ist schon die Beschleunigung.
+P# Die Geschwindigkeit ist $\vec v=\begin{pmatrix}5\\-12\end{pmatrix}\ \mathrm{m/s}$. Wie gross ist das Tempo in $\mathrm{m/s}$? :: 13 ! $\sqrt{25+144}=13$.
+P# Ein Körper auf der $x$-Achse hat $x(t)=t^3-6t$ (in m und s). Wie gross ist seine Beschleunigung bei $t=2$ s in $\mathrm{m/s^2}$? :: 12 ! $\dot x=3t^2-6$, $\ddot x=6t=12$.
+S Was die Beschleunigung bewirkt
+N Zerlege $\vec a$ in einen Teil **längs** und einen Teil **quer** zu $\vec v$. Beim Gasgeben auf gerader Strasse gibt es nur den Längsteil. In der Kurve mit festem Tempo gibt es nur den Querteil.
+Q Ein Auto fährt mit gleich bleibendem Tempo durch eine Kurve. Was gilt für die Beschleunigung?
++ Sie steht quer zur Geschwindigkeit
+- Sie ist null, weil das Tempo gleich bleibt
+- Sie zeigt in Fahrtrichtung
+! Die Richtung von $\vec v$ ändert sich, also ist $\vec a\neq 0$.
+P Ein Körper startet im Ursprung mit $\vec v_0=\begin{pmatrix}2\\0\end{pmatrix}\ \mathrm{m/s}$ und $\vec a=\begin{pmatrix}0\\4\end{pmatrix}\ \mathrm{m/s^2}$. Wo ist er nach $2$ s?
++ bei $\begin{pmatrix}4\\8\end{pmatrix}$ m
+- bei $\begin{pmatrix}4\\16\end{pmatrix}$ m
+- bei $\begin{pmatrix}2\\8\end{pmatrix}$ m
+! $x=2\cdot 2$, $y=\frac12\cdot 4\cdot 2^2=8$.
+W Der Geschwindigkeitsvektor zeigt immer längs der Bahn. :: Er ist die Grenzlage der Verbindung zweier sehr naher Bahnpunkte.
+W Bei geradliniger Bewegung können $\vec v$ und $\vec a$ entgegengesetzt zeigen. :: Das ist beim Bremsen so.
+F Ist das Tempo konstant, ist die Beschleunigung immer null. :: In einer Kurve ändert sich die Richtung von $\vec v$.
+F Um $\vec v$ zu berechnen, teilt man $\vec r$ durch $t$. :: Man leitet $\vec r$ nach $t$ ab. Teilen passt nur bei konstanter Geschwindigkeit ab dem Ursprung.
+C Die Ableitung des Ortsvektors nach der Zeit ist die ___. :: Geschwindigkeit :: Einheit Meter pro Sekunde.
+Z Ein Körper hat $\vec v=\begin{pmatrix}4\\3\end{pmatrix}$ und $\vec a=\begin{pmatrix}0\\0\end{pmatrix}$. Wie bewegt er sich?
++ geradlinig mit festem Tempo
+- auf einer Parabel
+- auf einem Kreis
+! Ohne Beschleunigung ändern sich weder Tempo noch Richtung.
+X Es gilt $\vec v(t)=\begin{pmatrix}3\\4-2t\end{pmatrix}$. Wann bewegt sich der Körper genau parallel zur $x$-Achse?
++ bei $t=2$
+- bei $t=4$
+- bei $t=0$
+! Dann ist $v_y=4-2t=0$.
+X Der Ort ist $\vec r(t)=\begin{pmatrix}t^2\\2t^2\end{pmatrix}$. Auf welcher Bahn läuft der Körper?
++ auf einer Geraden
+- auf einer Parabel
+- auf einem Kreis
+! Immer gilt $y=2x$.
+X Bei $t=0$ ist $\vec v_0=\begin{pmatrix}1\\2\end{pmatrix}$, dazu $\vec a=\begin{pmatrix}3\\0\end{pmatrix}$. Wie gross ist $\vec v$ bei $t=2$?
++ $\begin{pmatrix}7\\2\end{pmatrix}$
+- $\begin{pmatrix}6\\0\end{pmatrix}$
+- $\begin{pmatrix}7\\4\end{pmatrix}$
+! $\vec v=\vec v_0+\vec a\,t$, und $a_y=0$.
+X Was ändert ein Beschleunigungsanteil längs der Bahn?
++ das Tempo
+- die Richtung der Bewegung
+- weder Tempo noch Richtung
+! Der Anteil quer zur Bahn ändert die Richtung.
+TPL 3:t1 3:t4 4:t3 4:t5 4:h1 4:h2 4:h3 4:h4
+
+== Der schiefe Wurf
+FROM 1
+HOOK Wasser aus dem Gartenschlauch fliegt am weitesten, wenn du ihn schräg hältst. Aber wie schräg?
+GOAL Du berechnest Wurfzeit, Höhe, Weite und Bahngleichung eines schiefen Wurfs.
+T Ohne Luftwiderstand wirkt nur das Gewicht: $\vec a=\begin{pmatrix}0\\-g\end{pmatrix}$. Ein Körper startet mit $v_0$ unter dem Winkel $\beta$ zur Waagrechten, also mit $\vec v_0=\begin{pmatrix}v_0\cos\beta\\v_0\sin\beta\end{pmatrix}$. Waagrecht bewegt er sich gleichförmig, senkrecht wie beim Wurf nach oben.
+T Integrieren gibt $x(t)=v_0\cos\beta\cdot t$ und $y(t)=v_0\sin\beta\cdot t-\frac12gt^2$. Löst man die erste Gleichung nach $t$ auf und setzt ein, bleibt $y=x\tan\beta-\frac{g}{2v_0^2\cos^2\beta}\,x^2$. Das ist eine nach unten offene **Parabel**.
+T Im höchsten Punkt, dem **Scheitel**, ist $v_y=0$. Daraus folgt die Steigzeit $t_s=\frac{v_0\sin\beta}{g}$ und die Höhe $y_S=\frac{(v_0\sin\beta)^2}{2g}$.
+T Landet der Körper auf Abwurfhöhe, dauert der Flug $2t_s$. Die **Wurfweite** ist $R=\frac{v_0^2\sin(2\beta)}{g}$. Sie ist am grössten für $\sin(2\beta)=1$, also bei $\beta=45^\circ$. Je zwei Winkel, die zusammen $90^\circ$ geben, liefern dieselbe Weite.
+K $x$: gleichförmig. $y$: gleichmässig beschleunigt. Verbunden durch $t$.
+K Im Scheitel ist $v_y=0$, aber $v_x$ bleibt.
+K Die Weitenformel gilt nur bei gleicher Abwurf- und Landehöhe.
+E Kugelstossen :: Die Kugel wird in etwa $2$ m Höhe losgelassen und landet tiefer. Darum ist der beste Winkel etwas kleiner als $45^\circ$.
+D schiefer Wurf :: Bewegung eines schräg abgeworfenen Körpers, auf den nur die Schwerkraft wirkt
+D Scheitel :: höchster Punkt der Wurfbahn; dort ist die senkrechte Geschwindigkeit null
+D Wurfweite :: waagrechte Strecke vom Abwurf bis zur Landung
+D Wurfparabel :: Form der Bahn beim Wurf ohne Luftwiderstand
+M Geschwindigkeit :: \vec v(t)=\begin{pmatrix}v_0\cos\beta\\v_0\sin\beta-g\,t\end{pmatrix} :: $\beta$ ist der Winkel zur Waagrechten.
+M Ort :: \vec r(t)=\begin{pmatrix}v_0\cos\beta\cdot t\\v_0\sin\beta\cdot t-\frac12gt^2\end{pmatrix} :: Start im Ursprung.
+M Scheitelhöhe :: y_S=\frac{(v_0\sin\beta)^2}{2g} :: Höhe über dem Abwurfpunkt.
+M Wurfweite :: R=\frac{v_0^2\,\sin(2\beta)}{g} :: Nur bei gleicher Höhe von Abwurf und Landung.
+B Ein Wurf von Hand gerechnet :: Ein Ball startet mit $v_0=25\ \mathrm{m/s}$, $\cos\beta=0{,}6$ und $\sin\beta=0{,}8$. Wie hoch und wie weit fliegt er? ($g=10\ \mathrm{m/s^2}$) :: $20$ m hoch, $60$ m weit
+B> Startgeschwindigkeit zerlegen. :: \vec v_0=\begin{pmatrix}15\\20\end{pmatrix}\ \mathrm{m/s}
+B> Steigzeit aus $v_y=0$. :: t_s=\frac{20}{10}=2\ \mathrm{s}
+B> Höhe. :: y_S=20\cdot 2-5\cdot 2^2=20\ \mathrm{m}
+B> Flugzeit $2t_s=4$ s, waagrecht gleichförmig. :: R=15\cdot 4=60\ \mathrm{m}
+S Zwei Bewegungen, eine Uhr
+N Steigst du in Gedanken mit dem Ball nach oben, siehst du einen **senkrechten Wurf**. Blickst du von oben, siehst du eine **gleichförmige Bewegung**. Die Zeit holst du meistens aus der $y$-Richtung und setzt sie in die $x$-Richtung ein.
+Q Wie gross ist die Geschwindigkeit eines schief geworfenen Balls im Scheitel?
++ $v_0\cos\beta$
+- null
+- $v_0\sin\beta$
+! Nur die senkrechte Komponente ist dort null. Die waagrechte bleibt.
+P# Ein Ball startet mit $v_{0x}=12\ \mathrm{m/s}$ und $v_{0y}=15\ \mathrm{m/s}$ vom Boden und landet auf gleicher Höhe ($g=10\ \mathrm{m/s^2}$). Wie weit fliegt er in m? :: 36 ! Flugzeit $2\cdot 1{,}5=3$ s, Weite $12\cdot 3=36$.
+P Welche Beschleunigung hat ein geworfener Ball im Scheitel (ohne Luft)?
++ $g$ nach unten
+- null
+- $g$ nach oben
+! Das Gewicht wirkt auf der ganzen Bahn, auch oben.
+S Weite und Winkel
+N Bei $30^\circ$ und $60^\circ$ ist $\sin(2\beta)$ gleich gross: $\sin 60^\circ=\sin 120^\circ$. Der steile Wurf fliegt höher und länger, aber **gleich weit** wie der flache.
+Q Ein Ball wird unter $25^\circ$ abgeworfen. Bei welchem anderen Winkel fliegt er mit gleichem $v_0$ gleich weit?
++ $65^\circ$
+- $50^\circ$
+- $75^\circ$
+! $25^\circ+65^\circ=90^\circ$.
+P# Wie weit in m fliegt ein Körper mit $v_0=20\ \mathrm{m/s}$ höchstens, wenn er auf gleicher Höhe landet ($g=10\ \mathrm{m/s^2}$)? :: 40 ! Bei $45^\circ$: $R=\frac{400\cdot 1}{10}=40$.
+P Das Abwurftempo wird verdoppelt, der Winkel bleibt. Wie ändert sich die Wurfweite?
++ Sie wird viermal so gross
+- Sie wird doppelt so gross
+- Sie wird achtmal so gross
+! $R\sim v_0^2$.
+W Ohne Luftwiderstand bleibt die waagrechte Geschwindigkeit konstant. :: In $x$-Richtung wirkt keine Kraft.
+W Die Steigzeit hängt nur von $v_0\sin\beta$ und $g$ ab. :: $t_s=\frac{v_0\sin\beta}{g}$.
+F Bei einem Wurf von einem Turm ist $45^\circ$ immer der beste Winkel. :: Landet der Körper tiefer, ist ein flacherer Winkel besser.
+F Ein steiler Wurf unter $60^\circ$ dauert gleich lang wie einer unter $30^\circ$. :: Er fliegt gleich weit, aber länger, weil $\sin 60^\circ>\sin 30^\circ$.
+C Die Bahn eines Wurfs ohne Luftwiderstand ist eine ___. :: Parabel :: Graph einer quadratischen Funktion.
+O Ordne die Schritte für die Wurfweite auf gleicher Höhe :: Startgeschwindigkeit in Komponenten zerlegen :: Steigzeit aus $v_y=0$ bestimmen :: Flugzeit als doppelte Steigzeit nehmen :: Flugzeit mit $v_{0x}$ multiplizieren
+Z Welche Komponente der Geschwindigkeit ändert sich beim schiefen Wurf ohne Luft?
++ nur die senkrechte
+- nur die waagrechte
+- beide
+! Die Beschleunigung zeigt senkrecht nach unten.
+X Ein Ball fliegt mit $\vec v_0=\begin{pmatrix}8\\10\end{pmatrix}\ \mathrm{m/s}$ los ($g=10\ \mathrm{m/s^2}$). Wie heisst $\vec v$ nach $1{,}5$ s?
++ $\begin{pmatrix}8\\-5\end{pmatrix}$
+- $\begin{pmatrix}8\\5\end{pmatrix}$
+- $\begin{pmatrix}-7\\-5\end{pmatrix}$
+! $v_y=10-10\cdot 1{,}5=-5$: Der Ball fällt schon.
+X Ein Wurf erreicht $5$ m Höhe. Wie gross war $v_{0y}$ ($g=10\ \mathrm{m/s^2}$)?
++ $10\ \mathrm{m/s}$
+- $7{,}1\ \mathrm{m/s}$
+- $50\ \mathrm{m/s}$
+! $v_{0y}=\sqrt{2gh}=\sqrt{100}$.
+X Zwei Bälle verlassen gleichzeitig eine Tischkante: Einer fällt, einer wird waagrecht geworfen. Welcher landet zuerst?
++ beide gleichzeitig
+- der fallende
+- der geworfene
+! In $y$-Richtung haben beide dieselbe Bewegung mit $v_{0y}=0$.
+X Warum gilt $R=\frac{v_0^2\sin(2\beta)}{g}$ nicht beim Korbwurf im Basketball?
++ Der Korb liegt höher als die Abwurfstelle
+- Der Ball ist für die Formel zu schwer
+- Der Winkel ist grösser als $45^\circ$
+! Die Formel setzt gleiche Höhe voraus. Masse und Winkel stören nicht.
+FIG 1.0 intro
+FIG 1.2 0
+FIG 1.1 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:h1 1:h2 1:h3 1:h4
+
+== Die Kreisbewegung mit Sinus und Kosinus
+FROM 2
+HOOK Ein Satellit wird ständig beschleunigt und wird trotzdem nie schneller.
+GOAL Du schreibst die Kreisbewegung als Vektor und leitest Geschwindigkeit und Beschleunigung daraus her.
+T Ein Punkt läuft mit fester Winkelgeschwindigkeit $\omega$ auf einem Kreis mit Radius $r$ um den Ursprung. Nach der Zeit $t$ hat er den Winkel $\omega t$ überstrichen. Sein Ort ist $\vec r(t)=\begin{pmatrix}r\cos(\omega t)\\r\sin(\omega t)\end{pmatrix}$.
+T Ableiten mit der Kettenregel gibt $\vec v(t)=\begin{pmatrix}-r\omega\sin(\omega t)\\r\omega\cos(\omega t)\end{pmatrix}$. Der Betrag ist $v=r\omega$, weil $\sin^2+\cos^2=1$ ist. Das Skalarprodukt $\vec r\cdot\vec v$ ist null: $\vec v$ steht senkrecht auf dem Radius.
+T Noch einmal ableiten gibt $\vec a(t)=-\omega^2\,\vec r(t)$. Das Minus sagt: Die Beschleunigung zeigt **zum Mittelpunkt**. Ihr Betrag ist $a=\omega^2r=\frac{v^2}{r}$. Die nötige Kraft $F=m\,\omega^2r$ heisst Zentripetalkraft.
+K $v=r\omega$, tangential.
+K $\vec a=-\omega^2\vec r$, zum Zentrum.
+K Jede Komponente für sich ist eine harmonische Schwingung mit $\omega$.
+E Schatten :: Beleuchtest du einen kreisenden Punkt von der Seite, schwingt sein Schatten harmonisch hin und her: $x=r\cos(\omega t)$.
+D gleichförmige Kreisbewegung :: Bewegung auf einem Kreis mit konstantem Tempo
+D Winkelgeschwindigkeit :: überstrichener Winkel im Bogenmass pro Zeit, $\omega=\frac{2\pi}{T}$
+D Zentripetalbeschleunigung :: Beschleunigung zum Mittelpunkt, $a=\omega^2r$
+D tangential :: in Richtung der Tangente, beim Kreis senkrecht zum Radius
+M Ort :: \vec r(t)=r\begin{pmatrix}\cos(\omega t)\\\sin(\omega t)\end{pmatrix} :: Start auf der positiven $x$-Achse, gegen den Uhrzeigersinn.
+M Geschwindigkeit :: \vec v(t)=r\omega\begin{pmatrix}-\sin(\omega t)\\\cos(\omega t)\end{pmatrix} :: Betrag $r\omega$, senkrecht zu $\vec r$.
+M Beschleunigung :: \vec a(t)=-\omega^2\,\vec r(t),\quad a=\omega^2r=\frac{v^2}{r} :: Zeigt zum Mittelpunkt.
+B Riesenrad :: Ein Riesenrad hat $r=30$ m und dreht einmal in $T=120$ s. Wie gross sind $v$ und $a$? :: $v\approx 1{,}57\ \mathrm{m/s}$, $a\approx 0{,}082\ \mathrm{m/s^2}$
+B> Winkelgeschwindigkeit. :: \omega=\frac{2\pi}{120}\approx 0{,}05236\ \mathrm{s^{-1}}
+B> Tempo. :: v=30\cdot 0{,}05236\approx 1{,}57\ \mathrm{m/s}
+B> Beschleunigung. :: a=30\cdot 0{,}05236^2\approx 0{,}082\ \mathrm{m/s^2}
+S Ort und Geschwindigkeit
+N Nach einer Viertelumdrehung ist $\omega t=\frac\pi2$, also $\vec r=\begin{pmatrix}0\\r\end{pmatrix}$ und $\vec v=\begin{pmatrix}-r\omega\\0\end{pmatrix}$. Der Punkt ist oben und läuft **nach links**. Das passt zur Drehung gegen den Uhrzeigersinn.
+Q Ein Punkt kreist gegen den Uhrzeigersinn um den Ursprung. Er ist gerade bei $\begin{pmatrix}-r\\0\end{pmatrix}$. Wohin läuft er?
++ nach unten
+- nach oben
+- nach rechts zum Mittelpunkt
+! Mit $\omega t=\pi$ ist $\vec v=\begin{pmatrix}0\\-r\omega\end{pmatrix}$.
+P# Ein Punkt hat $\vec r(t)=\begin{pmatrix}2\cos(3t)\\2\sin(3t)\end{pmatrix}$ (in m und s). Wie gross ist sein Tempo in $\mathrm{m/s}$? :: 6 ! $v=r\omega=2\cdot 3$.
+S Die Beschleunigung zum Zentrum
+N Obwohl das Tempo gleich bleibt, ist $\vec a\neq 0$, denn $\vec v$ dreht sich ständig. Lässt du die Schnur los, fällt $\vec a$ weg, und der Körper fliegt **geradeaus** entlang der Tangente weiter.
+Q# Ein Körper kreist mit $v=6\ \mathrm{m/s}$ auf einem Kreis mit $r=4$ m. Wie gross ist $a$ in $\mathrm{m/s^2}$? :: 9 ! $\frac{36}{4}=9$.
+P Was bedeutet $\vec a=-\omega^2\vec r$?
++ Die Beschleunigung zeigt zum Mittelpunkt
+- Der Körper wird immer langsamer
+- Die Beschleunigung zeigt nach aussen
+! $\vec r$ zeigt vom Mittelpunkt nach aussen, $-\vec r$ also nach innen.
+P Die Winkelgeschwindigkeit wird verdoppelt, $r$ bleibt. Was geschieht mit der Zentripetalkraft?
++ Sie wird viermal so gross
+- Sie wird doppelt so gross
+- Sie bleibt gleich
+! $F=m\omega^2r$.
+W Bei der gleichförmigen Kreisbewegung ist $\vec r\cdot\vec v=0$. :: Der Radius steht senkrecht auf der Tangente.
+W Auf einer drehenden Scheibe haben alle Punkte dasselbe $\omega$. :: Aber aussen ist $v=r\omega$ grösser.
+F Bei gleichem Tempo ist die Beschleunigung in der engeren Kurve kleiner. :: $a=\frac{v^2}{r}$: kleinerer Radius, grösseres $a$.
+F Eine gleichförmige Kreisbewegung hat keine Beschleunigung. :: Die Richtung der Geschwindigkeit ändert sich ständig.
+C Die Kraft, die einen Körper auf dem Kreis hält, heisst ___. :: Zentripetalkraft :: Sie strebt zum Zentrum.
+Z Wohin fliegt ein Stein, wenn die Schnur beim Kreisen reisst?
++ geradeaus längs der Tangente
+- vom Mittelpunkt weg nach aussen
+- weiter auf dem Kreis
+! Ohne Kraft bleibt $\vec v$, wie sie gerade ist.
+X Ein Körper kreist mit $r=0{,}5$ m und $a=8\ \mathrm{m/s^2}$. Wie gross ist $\omega$?
++ $4\ \mathrm{s^{-1}}$
+- $16\ \mathrm{s^{-1}}$
+- $2\ \mathrm{s^{-1}}$
+! $\omega^2=\frac{8}{0{,}5}=16$. $2\ \mathrm{m/s}$ ist das Tempo $v$.
+X In welchem Winkel stehen $\vec v$ und $\vec a$ bei der gleichförmigen Kreisbewegung zueinander?
++ $90^\circ$
+- $180^\circ$
+- $0^\circ$
+! $\vec v$ liegt tangential, $\vec a$ radial.
+X Ein Punkt startet bei $\begin{pmatrix}5\\0\end{pmatrix}$ m und kreist mit $T=8$ s gegen den Uhrzeigersinn. Wo ist er nach $2$ s?
++ bei $\begin{pmatrix}0\\5\end{pmatrix}$ m
+- bei $\begin{pmatrix}-5\\0\end{pmatrix}$ m
+- bei $\begin{pmatrix}0\\-5\end{pmatrix}$ m
+! $2$ s sind ein Viertel der Umlaufzeit.
+X Ein Kind sitzt auf einem Karussell doppelt so weit von der Achse wie ein anderes. Was gilt für seine Beschleunigung?
++ doppelt so gross
+- viermal so gross
+- halb so gross
+! Beide haben dasselbe $\omega$, und $a=\omega^2r$.
+FIG 2.0 intro
+FIG 2.3 0
+FIG 2.2 1
+TPL ~2:t6 2:t7 ~2:t8 2:t9 2:t10 2:h1 2:h2 2:h3 2:h4

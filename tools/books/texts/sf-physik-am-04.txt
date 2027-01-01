@@ -1,0 +1,232 @@
+# Harmonische Wellen, Schall und elektromagnetische Wellen | 📡
+SUM Eine Welle als Funktion von Ort und Zeit schreiben und mechanische, akustische und elektromagnetische Wellen vergleichen.
+SRC Wikipedia – Welle | https://de.wikipedia.org/wiki/Welle
+SRC Wikipedia – Schall | https://de.wikipedia.org/wiki/Schall
+SRC Wikipedia – Elektromagnetische Welle | https://de.wikipedia.org/wiki/Elektromagnetische_Welle
+LIC CC BY-SA 4.0
+
+== Die harmonische Welle als Funktion
+FROM 1
+HOOK Eine Schwingung braucht eine Variable, die Zeit. Eine Welle braucht zwei: Zeit und Ort.
+GOAL Du liest aus $y(x,t)=A\cos(kx-\omega t)$ alle Grössen der Welle ab.
+T Bei einer **harmonischen Welle** schwingt jeder Ort harmonisch, aber jeder mit etwas Verspätung auf seinen Nachbarn. Beschrieben wird sie mit $y(x,t)=A\cos(kx-\omega t)$. $y$ ist die Auslenkung am Ort $x$ zur Zeit $t$, $A$ die Amplitude.
+T Hältst du $t$ fest, hast du ein **Foto** der Welle. Es wiederholt sich nach einer Wellenlänge, darum ist $k=\frac{2\pi}{\lambda}$. Diese Grösse heisst **Kreiswellenzahl**. Hältst du $x$ fest, siehst du die **Schwingung** eines einzigen Punkts. Sie wiederholt sich nach $T$, darum ist $\omega=\frac{2\pi}{T}$.
+T Der Ausdruck $kx-\omega t$ heisst **Phase**. Ein Wellenberg ist dort, wo die Phase null bleibt: $x=\frac{\omega}{k}\,t$. Der Berg läuft also mit $c=\frac{\omega}{k}$ nach rechts. Das ist dasselbe wie das bekannte $c=\lambda\cdot f$. Mit $kx+\omega t$ läuft die Welle nach links.
+K Minus zwischen $kx$ und $\omega t$: nach rechts. Plus: nach links.
+K $k$ gehört zum Ort, $\omega$ zur Zeit.
+K $c=\frac{\omega}{k}=\lambda f$
+E Ablesen :: $y=0{,}05\cos(4x-20t)$ (SI): $A=5$ cm, $\lambda=\frac{2\pi}{4}\approx 1{,}57$ m, $c=\frac{20}{4}=5\ \mathrm{m/s}$.
+D harmonische Welle :: Welle, bei der jeder Punkt sinusförmig schwingt
+D Kreiswellenzahl :: $k=\frac{2\pi}{\lambda}$, Einheit $\frac{1}{\mathrm{m}}$; sagt, um wie viel die Phase pro Meter wächst
+D Phase :: das Argument $kx-\omega t$; sagt, an welcher Stelle der Schwingung ein Punkt gerade ist
+M Wellenfunktion :: y(x,t)=A\cos(kx-\omega t) :: Läuft in positive $x$-Richtung, Winkel im Bogenmass.
+M Kreiswellenzahl und Kreisfrequenz :: k=\frac{2\pi}{\lambda},\quad \omega=\frac{2\pi}{T}=2\pi f :: Das räumliche und das zeitliche Mass der Wiederholung.
+M Wellengeschwindigkeit :: c=\frac{\omega}{k}=\lambda\cdot f :: So schnell wandert ein Wellenberg.
+M Tempo eines Punkts :: v_{max}=A\,\omega :: So schnell bewegt sich das Seilstück höchstens, quer zur Welle.
+B Eine Wellenfunktion aufstellen :: Eine Welle hat $A=2$ cm, $\lambda=0{,}5$ m und $f=4$ Hz und läuft nach rechts. Bei $x=0$, $t=0$ ist ein Berg. Wie heisst $y(x,t)$, und wie gross ist $c$? :: $y=0{,}02\cos(4\pi x-8\pi t)$, $c=2\ \mathrm{m/s}$
+B> Kreiswellenzahl. :: k=\frac{2\pi}{0{,}5}=4\pi\ \mathrm{m^{-1}}
+B> Kreisfrequenz. :: \omega=2\pi\cdot 4=8\pi\ \mathrm{s^{-1}}
+B> Zusammensetzen, Minus für rechts. :: y=0{,}02\cos(4\pi x-8\pi t)
+B> Geschwindigkeit. :: c=\frac{8\pi}{4\pi}=2\ \mathrm{m/s}
+S Foto und Schwingung
+N Auf einem **Foto** misst du $\lambda$ und $A$, aber nie die Zeit. Beobachtest du nur einen Punkt, misst du $T$ und $A$, aber nie $\lambda$. Erst beides zusammen gibt die Geschwindigkeit.
+Q Was siehst du, wenn du in $y(x,t)$ den Ort $x$ festhältst?
++ wie ein Punkt mit der Zeit schwingt
+- wie die ganze Welle in einem Moment aussieht
+- wie schnell ein Wellenberg vorwärts läuft
+! Nur $t$ ändert sich noch. Das ist die Schwingung eines einzigen Punkts.
+P# Eine Welle heisst $y=0{,}1\cos(5x-30t)$ (SI-Einheiten). Wie gross ist ihre Geschwindigkeit in $\mathrm{m/s}$? :: 6 ! $c=\frac{\omega}{k}=\frac{30}{5}=6$.
+P In welche Richtung läuft $y=A\cos(3x+12t)$?
++ nach links
+- nach rechts
+- gar nicht, sie steht
+! Die Phase bleibt null für $x=-4t$. Der Berg wandert ins Negative.
+S Zwei verschiedene Geschwindigkeiten
+N Der Wellenberg läuft mit $c=\frac\omega k$ am Seil entlang. Das Seilstück selbst bewegt sich nur **quer dazu**, höchstens mit $v_{max}=A\omega$. Die Welle transportiert Energie, aber kein Seil.
+Q# Ein Seilpunkt schwingt in der Welle $y=0{,}03\cos(2x-10t)$ (SI-Einheiten). Wie gross ist sein höchstes Tempo in $\mathrm{m/s}$? :: 0.3 ! $v_{max}=A\omega=0{,}03\cdot 10=0{,}3$.
+P Die Amplitude einer Seilwelle wird verdoppelt, $k$ und $\omega$ bleiben gleich. Was ändert sich?
++ das höchste Tempo der Seilpunkte
+- die Geschwindigkeit der Welle
+- die Wellenlänge der Welle
+! $v_{max}=A\omega$ verdoppelt sich. $c$ und $\lambda$ hängen nicht von $A$ ab.
+W In $y=A\cos(kx-\omega t)$ ist $k$ die Zahl $2\pi$ geteilt durch die Wellenlänge. :: Nach einer Wellenlänge ist die Phase um $2\pi$ gewachsen.
+W Zwei Punkte im Abstand $\lambda$ schwingen genau im Takt. :: Ihre Phasen unterscheiden sich um $2\pi$.
+F Die Seilpunkte laufen mit der Welle mit. :: Sie schwingen an ihrem Ort auf und ab.
+F Eine grössere Kreiswellenzahl bedeutet eine längere Welle. :: $\lambda=\frac{2\pi}{k}$: grösseres $k$, kürzere Welle.
+C Der Ausdruck $kx-\omega t$ heisst ___ der Welle. :: Phase :: Auch der Mond hat sie.
+Z Welche zwei Grössen brauchst du, um $c$ zu berechnen?
++ $\omega$ und $k$
+- $\omega$ und $A$
+- $A$ und $k$
+! $c=\frac\omega k$. Die Amplitude spielt keine Rolle.
+X Eine Welle hat $\lambda=\pi$ m und $T=\pi$ s. Wie gross sind $k$ und $\omega$?
++ $k=2\ \mathrm{m^{-1}}$, $\omega=2\ \mathrm{s^{-1}}$
+- $k=2\pi\ \mathrm{m^{-1}}$, $\omega=2\pi\ \mathrm{s^{-1}}$
+- $k=1\ \mathrm{m^{-1}}$, $\omega=1\ \mathrm{s^{-1}}$
+! $\frac{2\pi}{\pi}=2$, beide Male.
+X Um welchen Winkel unterscheiden sich die Phasen zweier Punkte im Abstand $\frac\lambda4$?
++ $90^\circ$
+- $45^\circ$
+- $180^\circ$
+! $k\cdot\frac\lambda4=\frac{2\pi}{4}$, das sind $90^\circ$.
+X Welche Funktion beschreibt eine Welle nach rechts mit $c=3\ \mathrm{m/s}$ (SI-Einheiten)?
++ $y=A\cos(2x-6t)$
+- $y=A\cos(6x-2t)$
+- $y=A\cos(2x+6t)$
+! $c=\frac62=3$, und das Minus steht für rechts.
+X Ein Foto einer Welle zeigt $\lambda=2$ m. Was brauchst du zusätzlich für die Geschwindigkeit?
++ die Frequenz eines Punkts
+- die Amplitude der Welle
+- ein zweites Foto zur gleichen Zeit
+! $c=\lambda f$. Ohne eine Zeitangabe geht es nicht.
+FIG 1.1 intro
+FIG 1.2 0
+TPL 1:t5 1:t6 1:t4 1:h1 1:h2 1:h3 1:h4
+
+== Mechanische Wellen und Schall
+FROM 1 2
+HOOK Im All hört dich niemand. Schall braucht etwas, das schwingen kann.
+GOAL Du unterscheidest Wellenarten nach Schwingungsrichtung und Träger und rechnest mit Schall.
+T Eine **mechanische Welle** braucht einen Träger, ein **Medium**: Seil, Wasser, Luft, Gestein. Ein Teilchen stösst das nächste an. Im Vakuum gibt es darum keine mechanische Welle.
+T Schwingen die Teilchen quer zur Laufrichtung, ist die Welle **transversal** (Seil). Schwingen sie in Laufrichtung, ist sie **longitudinal**. In Gasen und ruhenden Flüssigkeiten geht nur die zweite Art, denn Gasteilchen ziehen ihre Nachbarn nicht quer mit. In festen Körpern gibt es beides.
+T **Schall** ist eine mechanische Welle aus Verdichtungen und Verdünnungen. Die Schallgeschwindigkeit hängt vom Medium ab: bei $20\,^\circ\mathrm{C}$ in Luft $343\ \mathrm{m/s}$, in Wasser $1484\ \mathrm{m/s}$. Menschen hören etwa $16$ Hz bis $20\,000$ Hz. Darunter liegt Infraschall, darüber Ultraschall.
+T Geht eine Welle in ein anderes Medium, bleibt die **Frequenz gleich**, denn die Grenze schwingt im selben Takt. Ändert sich $c$, ändert sich also $\lambda=\frac cf$.
+K Mechanische Wellen brauchen ein Medium, Schall gehört dazu.
+K Schall in Luft ist immer longitudinal.
+K Beim Wechsel des Mediums: $f$ bleibt, $c$ und $\lambda$ ändern sich.
+E Erdbeben :: Die schnelleren P-Wellen sind longitudinal, die langsameren S-Wellen transversal. Aus dem Zeitabstand folgt die Entfernung des Herds.
+D Medium :: Stoff, in dem sich eine Welle ausbreitet
+D Schall :: mechanische Welle aus Druck- und Dichteschwankungen
+D Ultraschall :: Schall mit Frequenzen über dem Hörbereich, also über etwa $20$ kHz
+M Schallwelle :: \lambda=\frac{c}{f} :: $c$ ist hier die Schallgeschwindigkeit im Medium.
+M Medienwechsel :: \frac{\lambda_1}{c_1}=\frac{\lambda_2}{c_2} :: Folgt aus der gleichen Frequenz auf beiden Seiten.
+B Entfernung eines Bebens :: P-Wellen laufen mit $6\ \mathrm{km/s}$, S-Wellen mit $4\ \mathrm{km/s}$. Die S-Wellen kommen $10$ s später an. Wie weit weg ist der Herd? :: $120$ km
+B> Laufzeiten mit der Strecke $s$ ausdrücken. :: \frac s4-\frac s6=10
+B> Auf einen Nenner bringen. :: \frac{3s-2s}{12}=\frac{s}{12}=10
+B> Auflösen. :: s=120\ \mathrm{km}
+S Quer oder längs?
+N In einer Luftsäule entstehen **Verdichtungen** (hoher Druck) und **Verdünnungen** (tiefer Druck). Ihr Abstand von Verdichtung zu Verdichtung ist die Wellenlänge.
+Q Warum gibt es in Luft keine transversalen Schallwellen?
++ Luftteilchen ziehen ihre Nachbarn nicht quer mit
+- Luftteilchen sind zu leicht, um überhaupt zu schwingen
+- Querwellen brauchen in jedem Fall ein Vakuum
+! Druck wirkt nur in Laufrichtung. Querkräfte zwischen den Teilchen fehlen im Gas.
+P# Ein Ton mit $f=170$ Hz läuft durch Luft ($340\ \mathrm{m/s}$). Wie viele Meter misst seine Wellenlänge? :: 2 ! $\frac{340}{170}=2$.
+S Ein Ton geht ins Wasser
+N Derselbe Ton ist im Wasser mehr als **viermal so lang**, weil der Schall dort so viel schneller läuft. Die Tonhöhe bleibt gleich.
+Q Ein Ton geht von Luft in Wasser über. Was bleibt gleich?
++ die Frequenz
+- die Wellenlänge
+- die Geschwindigkeit
+! Die Wasseroberfläche schwingt im Takt der Luft.
+P# Ein Ton hat in Luft ($340\ \mathrm{m/s}$) die Wellenlänge $0{,}5$ m. Wie lang ist er in einem Stoff mit $c=1360\ \mathrm{m/s}$, in m? :: 2 ! $c$ ist viermal so gross, also auch $\lambda$: $4\cdot 0{,}5$.
+W In festen Körpern gibt es längs und quer schwingende mechanische Wellen. :: Die Teilchen sind aneinander gebunden und ziehen sich auch quer mit.
+W Fledermäuse hören Töne, die für uns zu hoch sind. :: Sie nutzen Ultraschall über $20$ kHz.
+F Schall läuft in Luft schneller als in Wasser. :: Luft $343\ \mathrm{m/s}$, Wasser $1484\ \mathrm{m/s}$.
+F Ein lauter Ton läuft schneller als ein leiser. :: Die Schallgeschwindigkeit hängt vom Medium ab, nicht von der Amplitude.
+C Schallwellen in Luft schwingen in Laufrichtung, sie sind also ___. :: longitudinal :: Gegenteil von transversal.
+Z Welche Welle braucht ein Medium?
++ die Schallwelle
+- die Lichtwelle
+- die Radiowelle
+! Nur Schall ist eine mechanische Welle.
+X Ein Echolot empfängt das Echo des Meeresbodens nach $2$ s. Im Wasser gilt $c=1500\ \mathrm{m/s}$. Wie tief ist das Meer dort?
++ $1500$ m
+- $3000$ m
+- $750$ m
+! Der Schall läuft hin und zurück: $\frac{1500\cdot 2}{2}$.
+X Welche Frequenz ist Ultraschall?
++ $40$ kHz
+- $4$ kHz
+- $4$ Hz
+! Über $20$ kHz hören Menschen nichts mehr. $4$ Hz ist Infraschall.
+X Eine Glocke läutet unter einer Glasglocke, aus der man die Luft pumpt. Was geschieht?
++ Man sieht sie schwingen, hört sie aber kaum mehr
+- Man hört sie lauter, weil keine Luft mehr stört
+- Man sieht und hört sie nicht mehr
+! Ohne Medium kein Schall. Licht kommt trotzdem durch.
+X Eine Seilwelle geht von einem dicken in ein dünnes Seil über und läuft dort schneller. Was gilt im dünnen Seil?
++ Die Wellenlänge ist grösser
+- Die Frequenz ist grösser
+- Die Wellenlänge ist kleiner
+! $f$ bleibt, also wächst $\lambda=\frac cf$ mit $c$.
+FIG 2.1 0
+FIG 2.4 1
+TPL 2:t1 2:t3 2:h1 2:h2
+
+== Elektromagnetische Wellen
+FROM 3
+HOOK Radio, Mikrowelle, Licht und Röntgenstrahlung sind dasselbe. Nur die Wellenlänge ist anders.
+GOAL Du beschreibst elektromagnetische Wellen und ordnest das Spektrum.
+T Bei einer **elektromagnetischen Welle** schwingen keine Teilchen, sondern Felder: das elektrische Feld $\vec E$ und das magnetische Feld $\vec B$. Ein sich änderndes elektrisches Feld erzeugt ein magnetisches und umgekehrt. Darum hält sich die Welle selbst am Leben und braucht **kein Medium**.
+T $\vec E$ und $\vec B$ stehen senkrecht zueinander und beide senkrecht zur Laufrichtung. Die Welle ist also **transversal**. Im Vakuum laufen alle gleich schnell: $c=299\,792\,458\ \mathrm{m/s}\approx 3\cdot 10^8\ \mathrm{m/s}$.
+T Das **Spektrum** ordnet sie nach Wellenlänge, von lang nach kurz: Radiowellen, Mikrowellen, Infrarot, sichtbares Licht (etwa $380$ bis $780$ nm), Ultraviolett, Röntgenstrahlung, Gammastrahlung. Je kürzer die Welle, desto höher ist die Frequenz.
+T In Glas oder Wasser ist Licht langsamer: $c_M=\frac cn$ mit der Brechzahl $n$. Die Frequenz bleibt, die Wellenlänge wird kürzer.
+K Felder schwingen, keine Teilchen. Darum geht es auch im Vakuum.
+K $\vec E\perp\vec B$, beide quer zur Laufrichtung.
+K Kurze Welle, hohe Frequenz: $f=\frac c\lambda$.
+E Sonnenlicht :: Die Sonne wärmt uns durch $150$ Millionen Kilometer fast leeren Raum. Das Licht braucht dafür gut $8$ Minuten.
+D elektromagnetische Welle :: Welle aus schwingenden elektrischen und magnetischen Feldern
+D elektromagnetisches Spektrum :: alle elektromagnetischen Wellen, nach Wellenlänge oder Frequenz geordnet
+D Infrarot :: elektromagnetische Wellen, die etwas länger sind als rotes Licht; wir spüren sie als Wärme
+D Ultraviolett :: elektromagnetische Wellen, die etwas kürzer sind als violettes Licht
+M Im Vakuum :: c=\lambda\cdot f\approx 3\cdot 10^8\ \mathrm{m/s} :: Für alle Bereiche des Spektrums gleich.
+M Im Medium :: c_M=\frac cn,\quad \lambda_M=\frac{\lambda}{n} :: $n$ ist die Brechzahl, $f$ bleibt gleich.
+B Antenne für UKW :: Ein Sender arbeitet mit $100$ MHz. Wie lang ist die Welle, und wie lang eine Antenne von $\frac\lambda4$? :: $3$ m und $0{,}75$ m
+B> Frequenz in Hz. :: f=100\cdot 10^6\ \mathrm{Hz}=10^8\ \mathrm{Hz}
+B> Wellenlänge. :: \lambda=\frac{3\cdot 10^8}{10^8}=3\ \mathrm{m}
+B> Ein Viertel davon. :: \frac{3}{4}=0{,}75\ \mathrm{m}
+S Was da schwingt
+N Denk an eine Antenne: Elektronen laufen darin hin und her. Diese **beschleunigten Ladungen** senden die Welle aus. In der Empfangsantenne schiebt das ankommende $\vec E$-Feld wieder Elektronen hin und her.
+Q Warum kann Licht durch den leeren Raum laufen, Schall aber nicht?
++ Beim Licht schwingen Felder, sie brauchen kein Medium
+- Licht ist so schnell, dass es kein Medium spürt
+- Licht ist eine Längswelle, Schall eine Querwelle
+! Felder gibt es auch im Vakuum. Ausserdem ist Licht gerade eine Querwelle.
+P Wie stehen $\vec E$, $\vec B$ und die Laufrichtung zueinander?
++ alle drei paarweise senkrecht
+- alle drei parallel
+- $\vec E$ und $\vec B$ parallel, die Laufrichtung senkrecht dazu
+! Darum ist die Welle transversal.
+S Das Spektrum ordnen
+N Rotes Licht hat rund $700$ nm, violettes rund $400$ nm. Violett hat also die **höhere Frequenz**. Ultraviolett, Röntgen- und Gammastrahlung sind noch kürzer und können Zellen schädigen.
+Q Welche Reihenfolge geht von langen zu kurzen Wellen?
++ Mikrowelle, Infrarot, Licht, Röntgen
+- Röntgen, Licht, Infrarot, Mikrowelle
+- Infrarot, Mikrowelle, Röntgen, Licht
+! Mikrowellen sind Zentimeter lang, Röntgenwellen kürzer als ein Nanometer.
+P# Licht hat $\lambda=600$ nm. Wie gross ist $f$ in $10^{14}$ Hz? ($c=3\cdot 10^8\ \mathrm{m/s}$) :: 5 ! $\frac{3\cdot 10^8}{6\cdot 10^{-7}}=5\cdot 10^{14}$.
+W Radiowellen und Gammastrahlen sind im Vakuum gleich schnell. :: Alle elektromagnetischen Wellen laufen dort mit $c$.
+W Beim Übergang von Luft in Glas wird die Wellenlänge von Licht kürzer. :: $\lambda_M=\frac\lambda n$ mit $n>1$.
+F Radiowellen sind Schallwellen. :: Sie sind elektromagnetisch. Erst der Lautsprecher macht daraus Schall.
+F Infrarot hat eine höhere Frequenz als sichtbares Licht. :: Infrarot ist langwelliger, also ist die Frequenz tiefer.
+C Weil die Felder quer zur Laufrichtung schwingen, sind elektromagnetische Wellen ___. :: transversal :: Gegenteil von longitudinal.
+O Ordne von der kleinsten zur grössten Frequenz :: Radiowellen :: Infrarot :: sichtbares Licht :: Ultraviolett :: Gammastrahlung
+Z Welche Strahlung ist für Menschen sichtbar?
++ $550$ nm
+- $55$ nm
+- $5500$ nm
+! Der sichtbare Bereich reicht etwa von $380$ bis $780$ nm.
+X Ein WLAN sendet mit $2{,}5$ GHz. Wie lang ist die Welle?
++ $12$ cm
+- $1{,}2$ cm
+- $1{,}2$ m
+! $\frac{3\cdot 10^8}{2{,}5\cdot 10^9}=0{,}12$ m.
+X Licht läuft in Glas mit $n=1{,}5$. Was ändert sich gegenüber dem Vakuum?
++ Geschwindigkeit und Wellenlänge
+- Geschwindigkeit und Frequenz
+- nur die Frequenz
+! Beide werden durch $1{,}5$ geteilt, $f$ bleibt.
+X Was haben Schall und Licht gemeinsam?
++ Für beide gilt $c=\lambda\cdot f$
+- Beide brauchen ein Medium
+- Beide sind transversal
+! Diese Beziehung gilt für jede periodische Welle.
+X Wie lange braucht ein Funksignal zum $384\,000$ km entfernten Mond?
++ etwa $1{,}3$ s
+- etwa $0{,}13$ s
+- etwa $13$ s
+! $\frac{3{,}84\cdot 10^8}{3\cdot 10^8}=1{,}28$ s.
+FIG 2.0 intro
+FIG 2.2 0
+TPL 2:t2 ~2:t4 2:h4

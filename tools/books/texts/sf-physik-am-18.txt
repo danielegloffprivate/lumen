@@ -1,0 +1,161 @@
+# Der Satz von Ampère: Draht, Spule, Ringspule | 🌀
+SUM Magnetfelder aus Strömen mit dem Satz von Ampère herleiten und berechnen.
+SRC Wikipedia – Ampèresches Gesetz | https://de.wikipedia.org/wiki/Amp%C3%A8resches_Gesetz
+SRC Wikipedia – Zylinderspule | https://de.wikipedia.org/wiki/Zylinderspule
+LIC CC BY-SA 4.0
+
+== Der Satz von Ampère und der gerade Draht
+FROM 1
+HOOK Eine Stromzange misst den Strom in einem Kabel, ohne es zu berühren. Sie umschliesst es nur.
+GOAL Du erklärst den Satz von Ampère und leitest daraus das Feld eines Drahts her.
+T Ströme erzeugen Magnetfelder. Der **Satz von Ampère** (auch Durchflutungsgesetz) sagt, wie viel: Gehst du in Gedanken einmal auf einem **geschlossenen Weg** herum und summierst überall den Feldanteil in Wegrichtung, bekommst du den Strom, der durch die umrandete Fläche fliesst: $\oint\vec H\cdot\mathrm d\vec s=I_{innen}$.
+T $\vec H$ heisst **magnetische Feldstärke**, Einheit $\mathrm{A/m}$. In Luft und Vakuum hängt sie einfach mit der bekannten Flussdichte zusammen: $\vec B=\mu_0\vec H$, mit $\mu_0\approx 1{,}257\cdot 10^{-6}\ \mathrm{T\,m/A}$. Steckt Eisen im Feld, ist $B=\mu_0\mu_rH$, und $\mu_r$ kann mehrere Tausend betragen.
+T **Draht:** Die Feldlinien sind Kreise um den Draht. Wähle als Weg einen solchen Kreis mit Radius $r$. Aus Symmetrie ist $H$ darauf überall gleich gross und zeigt längs des Wegs. Also $H\cdot 2\pi r=I$ und $H=\frac{I}{2\pi r}$.
+T Die Richtung gibt die rechte Hand: Daumen in Stromrichtung, die gekrümmten Finger zeigen die Feldrichtung. Ströme in Gegenrichtung zählen in $I_{innen}$ **negativ**. Ströme ausserhalb des Wegs tragen zur Summe nichts bei.
+K Umlauf von $H$ gleich eingeschlossener Strom.
+K Draht: $H=\frac{I}{2\pi r}$, nimmt mit $\frac1r$ ab.
+K Vergleich: Gauss zählt Ladung in einer Hülle, Ampère zählt Strom durch einen Ring.
+E Kabel mit Hin- und Rückleiter :: Umschliesst der Weg beide Leiter, ist $I_{innen}=0$. Darum zeigt die Stromzange null, wenn du das ganze Kabel umfasst.
+D magnetische Feldstärke :: Grösse $\vec H$, die direkt von den Strömen abhängt, Einheit $\mathrm{A/m}$
+D Flussdichte :: Grösse $\vec B$, welche die Kraft auf bewegte Ladungen bestimmt, Einheit Tesla
+D eingeschlossener Strom :: Summe aller Ströme durch die Fläche, die der Weg umrandet, mit Vorzeichen
+D Permeabilitätszahl :: Faktor $\mu_r$, um den ein Stoff wie Eisen $B$ bei gleichem $H$ verstärkt
+M Satz von Ampère :: \oint\vec H\cdot\mathrm d\vec s=I_{innen} :: Für ruhende Magnetfelder konstanter Ströme.
+M Feld und Flussdichte :: B=\mu_0\,\mu_r\,H :: In Luft ist $\mu_r\approx 1$.
+M Langer gerader Draht :: H=\frac{I}{2\pi r},\quad B=\frac{\mu_0\,I}{2\pi r} :: $r$ ist der Abstand von der Drahtmitte.
+B Feld neben einem Kabel :: Ein gerades Kabel führt $20$ A. Wie gross sind $H$ und $B$ in $5$ cm Abstand? :: $63{,}7\ \mathrm{A/m}$ und $80\ \mathrm{\mu T}$
+B> Kreis als Weg, Feld überall gleich gross. :: H\cdot 2\pi r=I
+B> Auflösen und einsetzen. :: H=\frac{20}{2\pi\cdot 0{,}05}\approx 63{,}7\ \mathrm{A/m}
+B> Flussdichte in Luft. :: B=1{,}257\cdot 10^{-6}\cdot 63{,}7\approx 8{,}0\cdot 10^{-5}\ \mathrm T
+S Einmal rundherum
+N Der Weg muss **geschlossen** sein, seine Form ist frei. Zum Rechnen taugt aber nur ein Weg, auf dem das Feld konstant ist oder quer steht. Sonst stimmt der Satz zwar, hilft dir aber nicht beim Auflösen nach $H$.
+Q Ein Weg umschliesst einen Draht mit $5$ A nach oben und einen mit $2$ A nach unten. Wie gross ist $\oint\vec H\cdot\mathrm d\vec s$ (Betrag)?
++ $3$ A
+- $7$ A
+- $5$ A
+! Entgegengesetzte Ströme zählen mit verschiedenem Vorzeichen.
+P Ein stromführender Draht liegt ausserhalb des gewählten Wegs. Was trägt er zu $\oint\vec H\cdot\mathrm d\vec s$ bei?
++ nichts
+- seinen ganzen Strom
+- seinen halben Strom
+! Sein Feld ist auf dem Weg zwar da, aber die Beiträge heben sich beim Umlauf auf.
+S Der gerade Draht
+N Doppelter Abstand: Der Kreis ist **doppelt so lang**, der umschlossene Strom gleich. Also ist $H$ halb so gross. Zum Vergleich: Das Erdfeld hat bei uns rund $48\ \mathrm{\mu T}$.
+Q# Ein Draht erzeugt in $6$ cm Abstand $H=40\ \mathrm{A/m}$. Wie gross ist $H$ in $2$ cm Abstand in $\mathrm{A/m}$? :: 120 ! Ein Drittel des Abstands, dreifaches Feld.
+P Zwei parallele Drähte führen gleich grosse, gleich gerichtete Ströme. Wie gross ist das Feld genau in der Mitte zwischen ihnen?
++ null
+- doppelt so gross wie das eines Drahts
+- gleich gross wie das eines Drahts
+! Links und rechts vom Draht zeigt das Feld verschieden. In der Mitte heben sie sich auf.
+W Die Feldlinien um einen geraden Draht sind geschlossene Kreise. :: Sie haben weder Anfang noch Ende.
+W Die Flussdichte neben einem Draht ist proportional zum Strom. :: $B=\frac{\mu_0I}{2\pi r}$.
+F Der Satz von Ampère gilt nur für kreisförmige Wege. :: Er gilt für jeden geschlossenen Weg. Kreise machen beim Draht nur das Rechnen einfach.
+F Das Magnetfeld eines Drahts nimmt mit $\frac{1}{r^2}$ ab. :: Es nimmt mit $\frac1r$ ab.
+C Zeigt der Daumen der rechten Hand in Stromrichtung, zeigen die gekrümmten ___ die Richtung des Magnetfelds. :: Finger :: Davon hat die Hand noch vier übrig.
+Z Welche Einheit hat die magnetische Feldstärke $H$?
++ Ampere pro Meter
+- Tesla
+- Ampere mal Meter
+! Tesla gehört zur Flussdichte $B$.
+X Ein Kabel enthält Hin- und Rückleiter mit je $10$ A. Eine Stromzange umfasst das ganze Kabel. Was zeigt sie?
++ $0$ A
+- $10$ A
+- $20$ A
+! Die Ströme fliessen entgegengesetzt, ihre Summe ist null.
+X Ein Draht führt $I=2\pi$ A. Wie gross ist $H$ in $1$ m Abstand?
++ $1\ \mathrm{A/m}$
+- $2\pi\ \mathrm{A/m}$
+- $\frac{1}{2\pi}\ \mathrm{A/m}$
+! $\frac{2\pi}{2\pi\cdot 1}$.
+X Strom und Abstand vom Draht werden beide verdreifacht. Was geschieht mit $B$?
++ $B$ bleibt gleich
+- $B$ verdreifacht sich
+- $B$ sinkt auf ein Drittel
+! $B\sim\frac Ir$.
+X Worin gleichen sich die Sätze von Gauss und Ampère?
++ Beide verbinden ein Feld mit dem, was eingeschlossen ist
+- Beide zählen elektrische Ladungen
+- Beide gelten nur für lange Drähte
+! Gauss: Hülle und Ladung. Ampère: geschlossener Weg und Strom.
+FIG 1.1 1
+TPL 1:t1 1:t2 1:h1 1:h3
+
+== Lange Spule und Ringspule
+FROM 1 2
+HOOK Ein Draht allein gibt ein schwaches Feld. Aufgewickelt zu Hunderten von Windungen hebt er Autos.
+GOAL Du leitest das Feld einer langen Spule und einer Ringspule mit dem Satz von Ampère her.
+T Eine lange **Zylinderspule** (Solenoid) hat im Innern ein fast homogenes Feld längs der Achse. Aussen ist es sehr schwach. Die Zahl der Windungen heisst hier $N$, die Länge der Spule $L$.
+T Wähle als Weg ein Rechteck: eine Seite der Länge $L$ innen längs der Achse, die gegenüberliegende aussen, die beiden anderen quer. Aussen ist $H\approx 0$, auf den Querseiten steht $\vec H$ senkrecht zum Weg. Nur die Innenseite zählt: $H\cdot L$. Der Weg umschliesst jede Windung einmal, also $N\,I$. Damit ist $H=\frac{N\,I}{L}$.
+T Biegst du die Spule zum Ring, entsteht die **Ringspule** (Toroid). Ihr Feld verläuft im Kreis im Innern des Rings. Der Weg ist ein Kreis mit dem mittleren Radius $r$: $H\cdot 2\pi r=N\,I$, also $H=\frac{N\,I}{2\pi r}$. Aussen und im Loch ist es null, weil dort kein Strom netto umschlossen wird.
+T Mit $B=\mu_0H$ bekommst du die Flussdichte in Luft. Ein Eisenkern vergrössert $B$ um den Faktor $\mu_r$. Eine lange Spule ist gleichsam eine Ringspule mit sehr grossem Radius: Aus $2\pi r$ wird $L$.
+K Spule: $H=\frac{NI}{L}$. Ring: $H=\frac{NI}{2\pi r}$.
+K Es zählen die Windungen pro Länge, nicht die Dicke der Spule.
+K Ringspule: Das Feld bleibt ganz im Ring.
+E Zahlenbeispiel :: $N=500$, $L=0{,}25$ m, $I=2$ A: $H=4000\ \mathrm{A/m}$ und $B\approx 5$ mT.
+D Solenoid :: lange Zylinderspule mit fast homogenem Feld im Innern
+D Toroid :: zum Ring gebogene Spule; ihr Feld läuft im Kreis im Innern des Rings
+D Durchflutung :: Gesamtstrom durch die umrandete Fläche, bei einer Spule $N\cdot I$
+M Lange Spule :: H=\frac{N\,I}{L},\quad B=\mu_0\,\frac{N\,I}{L} :: $L$ viel grösser als der Durchmesser.
+M Ringspule :: H=\frac{N\,I}{2\pi\,r},\quad B=\mu_0\,\frac{N\,I}{2\pi\,r} :: $r$ ist der mittlere Radius des Rings.
+M Mit Eisenkern :: B=\mu_0\,\mu_r\,H :: Bei sehr starkem Feld ist das Eisen gesättigt und hilft weniger.
+B Welcher Strom ist nötig? :: Eine Ringspule in Luft hat $N=600$ Windungen und $r=10$ cm. Welcher Strom erzeugt $B=6$ mT? :: $I\approx 5$ A
+B> Zuerst $H$. :: H=\frac{0{,}006}{1{,}257\cdot 10^{-6}}\approx 4773\ \mathrm{A/m}
+B> Ampère: $H\cdot 2\pi r=NI$. :: I=\frac{H\cdot 2\pi r}{N}=\frac{4773\cdot 0{,}6283}{600}
+B> Ausrechnen. :: I\approx 5{,}0\ \mathrm A
+S Das Rechteck in der Spule
+N Der **Durchmesser** der Spule kommt in $H=\frac{NI}{L}$ nicht vor. Auch ein Weg mit halb so langer Innenseite gibt dasselbe: Er umschliesst nur halb so viele Windungen.
+Q# Eine $40$ cm lange Spule hat $800$ Windungen und führt $0{,}5$ A. Wie gross ist $H$ im Innern in $\mathrm{A/m}$? :: 1000 ! $\frac{800\cdot 0{,}5}{0{,}4}$.
+P Warum tragen die Querseiten des Rechtecks nichts bei?
++ Dort steht das Feld senkrecht zum Weg oder ist fast null
+- Dort fliesst ein Strom in Gegenrichtung
+- Sie sind zu kurz, um etwas beizutragen
+! Das Skalarprodukt $\vec H\cdot\mathrm d\vec s$ ist null.
+P Du ziehst eine Spule mit fester Windungszahl auf die doppelte Länge. Was geschieht mit dem Feld im Innern?
++ Es halbiert sich
+- Es verdoppelt sich
+- Es bleibt gleich
+! Die Windungen pro Meter halbieren sich.
+S Der Ring
+N Am **inneren** Rand des Rings ist der Weg kürzer als am äusseren, aber er umschliesst dieselben $N$ Windungen. Darum ist das Feld innen etwas grösser. Bei einem schmalen Ring rechnet man einfach mit dem mittleren Radius.
+Q Wie gross ist das Feld im Loch in der Mitte einer Ringspule?
++ null
+- gleich gross wie im Ring
+- doppelt so gross wie im Ring
+! Ein Kreis im Loch umschliesst keinen Strom.
+P# Eine Ringspule hat $N=1000$ Windungen und einen mittleren Umfang von $0{,}5$ m. Es fliessen $0{,}2$ A. Wie gross ist $H$ im Ring in $\mathrm{A/m}$? :: 400 ! $H\cdot 0{,}5=1000\cdot 0{,}2$.
+W Das Feld im Innern einer langen Spule ist fast homogen. :: Nur nahe an den Enden wird es schwächer und krümmt sich.
+W Ein Eisenkern verstärkt die Flussdichte stark. :: $B=\mu_0\mu_rH$ mit grossem $\mu_r$.
+F Eine dickere Spule hat bei gleichem $N$, $L$ und $I$ ein stärkeres Feld. :: Der Durchmesser kommt in der Formel nicht vor.
+F Eine Ringspule stört Geräte in der Nähe besonders stark. :: Im Idealfall ist ihr Feld ausserhalb null. Darum nimmt man sie gern in Netzteilen.
+C Eine zum Ring gebogene Spule heisst Ringspule oder ___. :: Toroid :: Fachwort, benannt nach der Form eines Schwimmrings.
+O Ordne die Herleitung für die lange Spule :: ein Rechteck als Weg wählen, eine Seite innen :: prüfen, welche Seiten etwas beitragen :: die umschlossenen Windungen zählen :: $H\cdot L=N\cdot I$ nach $H$ auflösen
+Z Wie verdoppelst du das Feld einer langen Spule?
++ mit doppeltem Strom
+- mit doppeltem Durchmesser
+- mit doppelter Länge bei gleichem $N$
+! $H=\frac{NI}{L}$.
+X Eine lange Spule wird in der Mitte durchgeschnitten, und durch eine Hälfte fliesst der gleiche Strom. Wie gross ist ihr Feld innen?
++ gleich gross
+- halb so gross
+- doppelt so gross
+! $N$ und $L$ halbieren sich beide. (Die Hälfte muss noch lang im Vergleich zum Durchmesser sein.)
+X Zwei Lagen Draht liegen übereinander, der Strom läuft in beiden im gleichen Drehsinn. Was gilt gegenüber einer Lage?
++ Das Feld ist doppelt so gross
+- Das Feld ist gleich gross
+- Das Feld ist null
+! Doppelt so viele Windungen auf gleicher Länge.
+X Bei einer Ringspule ist der Innenradius $8$ cm, der Aussenradius $10$ cm. Wievielmal grösser ist $H$ am inneren Rand als am äusseren?
++ $1{,}25$-mal
+- $1{,}56$-mal
+- $0{,}8$-mal
+! $H\sim\frac1r$: $\frac{10}{8}$.
+X Eine Spule in Luft hat $B=2$ mT. Ein Eisenkern mit $\mu_r=500$ füllt sie ganz. Wie gross wird $B$ rechnerisch?
++ $1$ T
+- $0{,}1$ T
+- $250$ T
+! $2\cdot 10^{-3}\cdot 500$.
+FIG 1.0 intro
+FIG 1.2 0
+FIG 1.3 1
+TPL {"id": "t1", "title": "Zylinderspule: Feldstärke H", "skill": "Zylinderspule", "difficulty": 1, "text": "Eine lange Spule hat $N = {Nw}$ Windungen und die Länge $L = {Lc}$ cm. Es fliesst $I = {I}$ A. Berechne $H$ im Inneren (in A/m).", "params": [{"name": "N", "min": 1, "max": 10, "step": 1, "exclude": []}, {"name": "Iz", "min": 1, "max": 20, "step": 1, "exclude": []}, {"name": "Lc", "min": 10, "max": 50, "step": 5, "exclude": []}], "derived": [{"name": "Nw", "expr": "N*100"}, {"name": "I", "expr": "Iz/10"}, {"name": "L", "expr": "Lc/100"}], "constraints": [], "answers": [{"label": "H", "kind": "number", "exprs": ["Nw*I/L"], "vars": [], "display": ""}], "hint": "$H = N I / L$, Länge in Metern.", "steps": ["Rechteckweg, nur die Innenseite zählt: $H = N I / L$.", "$L = {L}$ m, $N = {Nw}$.", "$H = {Nw} \\cdot {I} / {L} = {=round(Nw*I/L,2)}$ A/m."]}
+TPL 1:t4 1:t5 1:t6 1:h2 1:h4

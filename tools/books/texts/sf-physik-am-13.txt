@@ -1,0 +1,160 @@
+# Druck, Temperatur und innere Energie im Teilchenmodell | 🎈
+SUM Aus Stössen von Gasteilchen den Druck herleiten und Temperatur und innere Energie als Bewegungsenergie verstehen.
+SRC Grund-Wissen – Die kinetische Gastheorie | https://www.grund-wissen.de/physik/waermelehre/kinetische-gastheorie.html
+LIC CC BY-NC-SA 3.0
+
+== Woher der Druck kommt
+FROM 1
+HOOK Im Pneu sitzt nichts Festes. Trotzdem trägt er dein Velo, weil Milliarden winziger Teilchen dagegenhämmern.
+GOAL Du leitest den Gasdruck aus den Stössen der Teilchen her.
+T Das **Modell des idealen Gases**: Sehr viele Teilchen fliegen ungeordnet umher. Sie sind winzig im Vergleich zum Gefäss, ziehen sich nicht an und stossen elastisch. Druck ist die Folge ihrer Stösse gegen die Wand.
+T Ein Teilchen mit Masse $m$ fliegt in einem Würfel der Kantenlänge $l$ mit $v_x$ senkrecht auf eine Wand. Beim Abprallen ändert sich sein Impuls um $2mv_x$. Den nächsten Stoss an derselben Wand gibt es nach der Zeit $\Delta t=\frac{2l}{v_x}$. Die mittlere Kraft ist also $F=\frac{2mv_x}{\Delta t}=\frac{mv_x^2}{l}$.
+T Geteilt durch die Wandfläche $l^2$ und für $N$ Teilchen addiert: $p=\frac{N\,m\,\overline{v_x^2}}{V}$. Der Strich bedeutet **Mittelwert**. Weil keine Richtung bevorzugt ist, gilt $\overline{v_x^2}=\frac13\overline{v^2}$.
+T So entsteht die **Grundgleichung der kinetischen Gastheorie**: $p\,V=\frac13\,N\,m\,\overline{v^2}$. Mit der Dichte $\rho=\frac{Nm}{V}$ heisst sie $p=\frac13\rho\,\overline{v^2}$. Die Wurzel aus $\overline{v^2}$ heisst **Effektivgeschwindigkeit**.
+K Druck: Impulsänderung pro Zeit und Fläche.
+K Der Faktor $\frac13$ kommt von den drei Raumrichtungen.
+K Mehr Teilchen, schwerere Teilchen, schnellere Teilchen: mehr Druck. Das Tempo zählt im Quadrat.
+E Luft bei uns :: $p=10^5$ Pa und $\rho=1{,}2\ \mathrm{kg/m^3}$ geben $\sqrt{\overline{v^2}}=\sqrt{\frac{3\cdot 10^5}{1{,}2}}=500\ \mathrm{m/s}$.
+D ideales Gas :: Modell mit punktförmigen Teilchen, die sich nur durch elastische Stösse beeinflussen
+D Effektivgeschwindigkeit :: Wurzel aus dem Mittelwert der Geschwindigkeitsquadrate, $\sqrt{\overline{v^2}}$
+D Gasdruck :: Kraft pro Fläche, die durch die Stösse der Teilchen gegen die Wand entsteht
+M Grundgleichung :: p\,V=\frac13\,N\,m\,\overline{v^2} :: $N$ Teilchen mit der Masse $m$ im Volumen $V$.
+M Mit der Dichte :: p=\frac13\,\rho\,\overline{v^2} :: $\rho$ ist die Dichte des Gases.
+M Kraft eines Teilchens :: F=\frac{m\,v_x^2}{l} :: Mittlere Kraft auf eine Wand im Würfel mit Kante $l$.
+B Ein einzelnes Teilchen :: Ein Teilchen mit $5\cdot 10^{-26}$ kg fliegt mit $400\ \mathrm{m/s}$ zwischen zwei Wänden mit $l=0{,}1$ m hin und her. Wie gross ist die mittlere Kraft auf eine Wand? :: $8\cdot 10^{-20}$ N
+B> Impulsänderung pro Stoss. :: 2mv=2\cdot 5\cdot 10^{-26}\cdot 400=4\cdot 10^{-23}\ \mathrm{kg\,m/s}
+B> Zeit zwischen zwei Stössen an derselben Wand. :: \Delta t=\frac{0{,}2}{400}=5\cdot 10^{-4}\ \mathrm s
+B> Kraft ist Impulsänderung pro Zeit. :: F=\frac{4\cdot 10^{-23}}{5\cdot 10^{-4}}=8\cdot 10^{-20}\ \mathrm N
+S Vom Stoss zur Kraft
+N Wird ein Teilchen doppelt so schnell, trifft es **doppelt so oft** und **doppelt so stark**. Zusammen ist das der Faktor vier. Darum steht $v$ im Quadrat.
+Q Warum wächst der Druck mit dem Quadrat der Geschwindigkeit?
++ Schnelle Teilchen stossen öfter und stärker
+- Schnelle Teilchen sind auch schwerer
+- Schnelle Teilchen brauchen mehr Platz
+! Die Häufigkeit wächst mit $v$ und die Impulsänderung ebenfalls.
+P# Ein Teilchen mit dem Impulsbetrag $3\cdot 10^{-23}\ \mathrm{kg\,m/s}$ prallt senkrecht und elastisch von einer Wand ab. Wie gross ist der Betrag der Impulsänderung in $10^{-23}\ \mathrm{kg\,m/s}$? :: 6 ! Es kehrt um: $2mv=2\cdot 3$.
+S Viele Teilchen, drei Richtungen
+N Die Teilchen sind verschieden schnell. Darum rechnet man mit dem **Mittelwert der Quadrate**. Beispiel: $300$ und $500\ \mathrm{m/s}$ geben $\overline{v^2}=170\,000$, also $\sqrt{\overline{v^2}}\approx 412\ \mathrm{m/s}$, etwas mehr als das gewöhnliche Mittel $400$.
+Q Woher kommt der Faktor $\frac13$ in $p\,V=\frac13Nm\overline{v^2}$?
++ Jede Raumrichtung trägt im Mittel gleich viel bei
+- Nur ein Drittel aller Teilchen trifft überhaupt eine Wand
+- Bei jedem Stoss bleibt nur ein Drittel der Energie
+! $\overline{v_x^2}=\overline{v_y^2}=\overline{v_z^2}=\frac13\overline{v^2}$.
+P# Ein Gas mit der Dichte $1{,}5\ \mathrm{kg/m^3}$ hat die Effektivgeschwindigkeit $400\ \mathrm{m/s}$. Wie gross ist der Druck in Pa? :: 80000 ! $\frac13\cdot 1{,}5\cdot 160\,000=80\,000$.
+P In einem Gefäss verdoppelt man die Zahl der Gasteilchen. Ihre Effektivgeschwindigkeit bleibt gleich. Was gilt für den Druck?
++ Er ist doppelt so gross
+- Er ist viermal so gross
+- Er bleibt gleich
+! $p\sim N$.
+W Im Mittel sind alle Flugrichtungen im Gas gleich häufig. :: Darum ist der Druck auf alle Wände gleich gross.
+W Die Effektivgeschwindigkeit ist meist etwas grösser als das gewöhnliche Mittel. :: Beim Quadrieren zählen schnelle Teilchen stärker.
+F Gasteilchen drücken, weil sie sich gegenseitig abstossen. :: Im idealen Gas gibt es keine Kräfte zwischen ihnen. Der Druck kommt von den Stössen an der Wand.
+F Alle Teilchen eines Gases sind gleich schnell. :: Ihre Geschwindigkeiten sind verteilt: Viele sind mittelschnell, wenige sehr langsam oder sehr schnell.
+C Die Wurzel aus dem mittleren Geschwindigkeitsquadrat heisst ___. :: Effektivgeschwindigkeit :: Zeichen $\sqrt{\overline{v^2}}$.
+O Ordne die Herleitung des Gasdrucks :: Impulsänderung eines Teilchens beim Stoss bestimmen :: durch die Zeit zwischen zwei Stössen teilen :: durch die Wandfläche teilen :: über alle Teilchen und Richtungen mitteln
+Z Welche Annahme gehört zum idealen Gas?
++ Die Teilchen ziehen sich nicht an
+- Alle Teilchen sind gleich schnell
+- Die Teilchen verlieren beim Stoss Energie
+! Die Stösse sind elastisch, und dazwischen wirken keine Kräfte.
+X Die Effektivgeschwindigkeit verdreifacht sich bei gleichem Volumen. Was geschieht mit dem Druck?
++ Er wird neunmal so gross
+- Er wird dreimal so gross
+- Er wird sechsmal so gross
+! $p\sim\overline{v^2}$.
+X Ein Gas hat $p=1{,}2\cdot 10^5$ Pa und $\rho=0{,}9\ \mathrm{kg/m^3}$. Wie gross ist die Effektivgeschwindigkeit?
++ etwa $632\ \mathrm{m/s}$
+- etwa $365\ \mathrm{m/s}$
+- etwa $400\,000\ \mathrm{m/s}$
+! $\sqrt{\frac{3\cdot 1{,}2\cdot 10^5}{0{,}9}}=\sqrt{400\,000}$.
+X Das Gefäss wird doppelt so lang, das Teilchen bleibt gleich schnell. Wie oft trifft es eine Wand pro Sekunde?
++ halb so oft
+- gleich oft
+- doppelt so oft
+! $\Delta t=\frac{2l}{v_x}$ verdoppelt sich.
+X Drei Teilchen haben $1$, $2$ und $3$ (in $100\ \mathrm{m/s}$). Wie gross ist $\overline{v^2}$ in $(100\ \mathrm{m/s})^2$?
++ $\frac{14}{3}$
+- $4$
+- $14$
+! $\frac{1+4+9}{3}$. Zuerst quadrieren, dann mitteln.
+FIG 1.0 intro
+FIG 1.1 1
+TPL 1:t3 1:t7 1:h4
+
+== Temperatur und innere Energie
+FROM 1
+HOOK Wärme ist kein Stoff. Ein heisses Gas ist einfach eines, dessen Teilchen schneller sind.
+GOAL Du berechnest Energie und Tempo der Teilchen aus der Temperatur und die innere Energie eines Gases.
+T Vergleiche zwei Gleichungen für dasselbe Gas: $pV=\frac13Nm\overline{v^2}=\frac23N\,\overline{E}_{kin}$ aus dem Modell und $pV=N\,k_B\,T$ aus der Messung. Daraus folgt $\overline{E}_{kin}=\frac32\,k_B\,T$. $k_B=1{,}38\cdot 10^{-23}\ \mathrm{J/K}$ heisst **Boltzmann-Konstante**.
+T Die **absolute Temperatur** $T$ in Kelvin ist also ein Mass für die mittlere Bewegungsenergie eines Teilchens. Bei gleicher Temperatur haben leichte und schwere Teilchen gleich viel davon. Darum sind die leichten **schneller**: $\sqrt{\overline{v^2}}=\sqrt{\frac{3k_BT}{m}}$.
+T Ein **Freiheitsgrad** ist eine unabhängige Art, Energie aufzunehmen. Einatomige Gase haben $f=3$: Flug in drei Richtungen. Zweiatomige wie $N_2$ und $O_2$ können sich dazu um zwei Achsen drehen, also $f=5$. Auf jeden Freiheitsgrad entfällt im Mittel $\frac12k_BT$ pro Teilchen.
+T Die **innere Energie** $U$ eines idealen Gases ist die Summe aller dieser Energien: $U=\frac f2\,N\,k_B\,T=\frac f2\,n\,R\,T$. Sie hängt nur von der Temperatur und der Stoffmenge ab, nicht vom Volumen.
+K Temperatur misst die mittlere Bewegungsenergie.
+K Immer Kelvin verwenden: $T=\vartheta+273{,}15$.
+K $U=\frac f2nRT$ mit $f=3$ (einatomig) oder $f=5$ (zweiatomig).
+E Stickstoff bei $20\,^\circ\mathrm{C}$ :: $m=4{,}65\cdot 10^{-26}$ kg gibt rund $511\ \mathrm{m/s}$.
+D Boltzmann-Konstante :: Umrechnung zwischen Temperatur und Energie pro Teilchen, $k_B=1{,}38\cdot 10^{-23}\ \mathrm{J/K}$
+D Freiheitsgrad :: unabhängige Bewegungsmöglichkeit, auf die Energie verteilt wird
+D innere Energie :: gesamte Energie der ungeordneten Teilchenbewegung in einem Körper; beim idealen Gas nur Bewegungsenergie
+D absoluter Nullpunkt :: tiefste denkbare Temperatur, $0$ K $=-273{,}15\,^\circ\mathrm{C}$
+M Mittlere Energie eines Teilchens :: \overline{E}_{kin}=\frac12\,m\,\overline{v^2}=\frac32\,k_B\,T :: Bewegung durch den Raum, für jedes ideale Gas.
+M Effektivgeschwindigkeit :: \sqrt{\overline{v^2}}=\sqrt{\frac{3\,k_B\,T}{m}} :: $m$ ist die Masse eines Teilchens.
+M Zustandsgleichung :: p\,V=N\,k_B\,T=n\,R\,T :: $R=8{,}314\ \mathrm{J/(mol\,K)}$.
+M Innere Energie :: U=\frac f2\,n\,R\,T :: $f$ ist die Zahl der Freiheitsgrade.
+B Wie schnell sind Stickstoffmoleküle? :: $m=4{,}65\cdot 10^{-26}$ kg, $20\,^\circ\mathrm{C}$. Wie gross ist die Effektivgeschwindigkeit? :: etwa $511\ \mathrm{m/s}$
+B> In Kelvin umrechnen. :: T=293\ \mathrm K
+B> Mittleres Geschwindigkeitsquadrat. :: \overline{v^2}=\frac{3\cdot 1{,}38\cdot 10^{-23}\cdot 293}{4{,}65\cdot 10^{-26}}\approx 2{,}61\cdot 10^5\ \mathrm{m^2/s^2}
+B> Wurzel ziehen. :: \sqrt{\overline{v^2}}\approx 511\ \mathrm{m/s}
+S Temperatur ist Bewegung
+N Von $300$ K auf $600$ K verdoppelt sich die **Energie** der Teilchen. Das Tempo wächst nur um den Faktor $\sqrt2\approx 1{,}41$. Von $20\,^\circ\mathrm{C}$ auf $40\,^\circ\mathrm{C}$ ändert sich die Energie dagegen nur um $7\,\%$, denn in Kelvin sind das $293$ und $313$.
+Q Helium und Sauerstoff haben dieselbe Temperatur. Was gilt für ihre Teilchen?
++ Die Heliumteilchen sind schneller
+- Die Sauerstoffteilchen sind schneller
+- Beide sind gleich schnell
+! Die mittlere Energie ist gleich. Bei kleinerer Masse gehört dazu ein grösseres Tempo.
+P# Ein Gas wird von $300$ K auf $1200$ K erwärmt. Um welchen Faktor wächst die Effektivgeschwindigkeit? :: 2 ! $\sqrt{\frac{1200}{300}}=\sqrt4$.
+P Ein Gas wird von $10\,^\circ\mathrm{C}$ auf $20\,^\circ\mathrm{C}$ erwärmt. Wie ändert sich die mittlere Bewegungsenergie?
++ um rund $3{,}5\,\%$
+- um $100\,\%$
+- um rund $50\,\%$
+! In Kelvin: $\frac{293}{283}\approx 1{,}035$.
+S Die innere Energie
+N Zwei Gase mit gleichem $n$ und $T$: Das zweiatomige hat **mehr** innere Energie, weil seine Teilchen zusätzlich drehen. Um $1$ mol um $1$ K zu erwärmen, braucht es $\frac32R\approx 12{,}5$ J (einatomig) oder $\frac52R\approx 20{,}8$ J (zweiatomig), wenn das Volumen gleich bleibt.
+Q# Wie viele Joule innere Energie haben $2$ mol eines einatomigen idealen Gases bei $300$ K? ($R=8{,}3\ \mathrm{J/(mol\,K)}$) :: 7470 ! $\frac32\cdot 2\cdot 8{,}3\cdot 300=7470$.
+P Ein ideales Gas wird auf das doppelte Volumen gebracht, die Temperatur bleibt gleich. Was geschieht mit $U$?
++ $U$ bleibt gleich
+- $U$ verdoppelt sich
+- $U$ halbiert sich
+! $U$ hängt beim idealen Gas nur von $n$, $f$ und $T$ ab.
+W Bei gleicher Temperatur haben alle idealen Gase dieselbe mittlere Flugenergie pro Teilchen. :: $\overline{E}_{kin}=\frac32k_BT$ enthält keine Masse.
+W Zweiatomige Gase speichern bei gleicher Temperatur mehr innere Energie pro Mol als einatomige. :: $f=5$ statt $f=3$.
+F Bei $0\,^\circ\mathrm{C}$ stehen die Teilchen still. :: Das gälte im Modell erst bei $0$ K, also $-273{,}15\,^\circ\mathrm{C}$.
+F Die Temperatur gibt an, wie viel Energie ein Körper insgesamt enthält. :: Sie misst die mittlere Energie pro Teilchen. Ein See enthält mehr Energie als eine heisse Tasse Tee.
+C Die gesamte Energie der ungeordneten Teilchenbewegung in einem Gas heisst ___ Energie. :: innere :: Zeichen $U$.
+Z In welcher Einheit musst du $T$ in $\overline{E}_{kin}=\frac32k_BT$ einsetzen?
++ in Kelvin
+- in Grad Celsius
+- in Joule
+! Nur die absolute Temperatur ist proportional zur Energie.
+X Teilchen A ist viermal so schwer wie Teilchen B, beide Gase haben dieselbe Temperatur. Wie verhalten sich die Effektivgeschwindigkeiten?
++ B ist doppelt so schnell
+- B ist viermal so schnell
+- A ist doppelt so schnell
+! $\sqrt{\overline{v^2}}\sim\frac{1}{\sqrt m}$.
+X Ein Teilchen hat bei $200$ K im Mittel die Energie $E$. Bei welcher Temperatur hat es $3E$?
++ bei $600$ K
+- bei $346$ K
+- bei $1800$ K
+! $\overline{E}_{kin}\sim T$.
+X $1$ mol eines zweiatomigen Gases wird um $10$ K erwärmt. Um wie viel wächst $U$? ($R=8{,}3\ \mathrm{J/(mol\,K)}$)
++ um $207{,}5$ J
+- um $124{,}5$ J
+- um $83$ J
+! $\frac52\cdot 8{,}3\cdot 10$.
+X Warum behält die Erde kaum Wasserstoff in ihrer Lufthülle?
++ Seine leichten Teilchen sind besonders schnell
+- Seine Teilchen sind bei uns besonders kalt
+- Seine Teilchen haben mehr Energie als andere
+! Einige erreichen die Fluchtgeschwindigkeit. Die mittlere Flugenergie ist dieselbe wie bei anderen Gasen.
+FIG 1.2 0
+TPL 1:t1 1:t2 1:t4 1:t5 1:t6 1:h1 1:h2 1:h3

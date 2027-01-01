@@ -1,0 +1,242 @@
+# Geladene Teilchen und Leiter in Feldern | 🧲
+SUM Bahnen geladener Teilchen in elektrischen und magnetischen Feldern und Kräfte auf Leiter berechnen.
+SRC Wikipedia – Lorentzkraft | https://de.wikipedia.org/wiki/Lorentzkraft
+SRC Wikipedia – Zyklotron | https://de.wikipedia.org/wiki/Zyklotron
+SRC Wikipedia – Elektrisches Feld | https://de.wikipedia.org/wiki/Elektrisches_Feld
+LIC CC BY-SA 4.0
+
+== Teilchen im elektrischen Feld
+FROM 3
+HOOK Ein Elektron zwischen zwei geladenen Platten fliegt wie ein waagrecht geworfener Stein. Nur sehr viel schneller.
+GOAL Du berechnest Beschleunigung, Ablenkung und Austrittswinkel eines Elektronenstrahls.
+T Auf eine Ladung $q$ wirkt $\vec F=q\vec E$. Im homogenen Feld ist die Beschleunigung konstant: $a=\frac{qE}{m}$. Startet ein Teilchen in Ruhe und durchläuft die Spannung $U_B$, gilt der Energiesatz $qU_B=\frac12mv^2$, also $v=\sqrt{\frac{2qU_B}{m}}$.
+T Fliegt das Teilchen danach **quer** in ein homogenes Feld, zerlegst du wie beim waagrechten Wurf. In Flugrichtung ($x$) ist die Geschwindigkeit $v_0$ konstant. Quer dazu ($y$) wird es gleichmässig beschleunigt. Die Bahn ist eine **Parabel**: $y=\frac{qE}{2mv_0^2}\,x^2$.
+T Für Platten der Länge $b$ mit Abstand $d$ und Spannung $U$ ist $E=\frac Ud$. Setzt du $v_0$ aus der Beschleunigungsspannung ein, kürzen sich Ladung und Masse: $y=\frac{U\,b^2}{4\,d\,U_B}$ und für den Austrittswinkel $\tan\alpha=\frac{v_y}{v_0}=\frac{U\,b}{2\,d\,U_B}$.
+T Nach den Platten wirkt keine Kraft mehr. Das Teilchen fliegt **geradeaus** unter dem Winkel $\alpha$ weiter.
+K Längs beschleunigt: $qU_B=\frac12mv^2$.
+K Quer abgelenkt: wie der waagrechte Wurf, Bahn ist eine Parabel.
+K Höhere Beschleunigungsspannung: kleinere Ablenkung.
+E Tempo :: $100$ V genügen, um ein Elektron auf fast $6\cdot 10^6\ \mathrm{m/s}$ zu bringen.
+D Beschleunigungsspannung :: Spannung $U_B$, die ein Teilchen durchläuft, um Bewegungsenergie zu gewinnen
+D spezifische Ladung :: Ladung geteilt durch Masse; beim Elektron $\frac em=1{,}759\cdot 10^{11}\ \mathrm{C/kg}$
+D Ablenkplatten :: geladene Platten, deren Querfeld einen Strahl ablenkt
+M Tempo nach der Beschleunigung :: v=\sqrt{2\,\frac qm\,U_B} :: Aus der Ruhe, $v$ viel kleiner als die Lichtgeschwindigkeit.
+M Ablenkung am Plattenende :: y=\frac{U\,b^2}{4\,d\,U_B} :: $b$ Plattenlänge, $d$ Plattenabstand, $U$ Plattenspannung.
+M Austrittswinkel :: \tan\alpha=\frac{U\,b}{2\,d\,U_B} :: Winkel zur ursprünglichen Richtung.
+B Woher die Ablenkformel kommt :: Leite $y=\frac{Ub^2}{4dU_B}$ her. :: $q$ und $m$ kürzen sich
+B> Flugzeit zwischen den Platten. :: t=\frac{b}{v_0}
+B> Querbeschleunigung. :: a=\frac{qE}{m}=\frac{q\,U}{m\,d}
+B> Querweg. :: y=\frac12at^2=\frac{q\,U\,b^2}{2\,m\,d\,v_0^2}
+B> Mit $mv_0^2=2qU_B$ einsetzen. :: y=\frac{U\,b^2}{4\,d\,U_B}
+S Schneller werden
+N Vierfache Spannung gibt **doppeltes** Tempo, denn die Energie wächst mit $v^2$. Ein Proton gewinnt bei gleicher Spannung dieselbe Energie wie ein Elektron, wird aber rund $43$-mal weniger schnell, weil es $1836$-mal so schwer ist.
+Q Elektronen werden mit $100$ V auf $v$ beschleunigt. Welche Spannung braucht es für $3v$?
++ $900$ V
+- $300$ V
+- $600$ V
+! $U_B\sim v^2$.
+P# Ein Teilchen mit $\frac qm=2\cdot 10^8\ \mathrm{C/kg}$ durchläuft aus der Ruhe $100$ V. Wie gross ist $v$ in $10^5\ \mathrm{m/s}$? :: 2 ! $\sqrt{2\cdot 2\cdot 10^8\cdot 100}=\sqrt{4\cdot 10^{10}}=2\cdot 10^5$.
+S Quer durch die Platten
+N Der Strahl wird zur **positiven** Platte abgelenkt, denn Elektronen sind negativ. Doppelt so lange Platten geben die vierfache Ablenkung: Das Teilchen ist doppelt so lange im Feld, und $y\sim t^2$.
+Q Welche Form hat die Bahn eines Elektrons zwischen den Ablenkplatten?
++ eine Parabel
+- ein Kreisbogen
+- eine gerade, schräge Linie
+! Die Kraft hat immer dieselbe Richtung, wie das Gewicht beim Wurf.
+P# Elektronen mit $U_B=1000$ V fliegen zwischen Platten mit $b=4$ cm, $d=2$ cm und $U=100$ V. Wie gross ist die Ablenkung am Ende in mm? :: 2 ! $\frac{100\cdot 0{,}04^2}{4\cdot 0{,}02\cdot 1000}=0{,}002$ m.
+P Protonen und Elektronen werden mit gleich grosser Spannung beschleunigt und durch dieselben Platten geschickt. Was gilt für die Ablenkung?
++ gleich gross, in entgegengesetzte Richtungen
+- bei Protonen viel kleiner, in dieselbe Richtung
+- bei Elektronen viel kleiner, in entgegengesetzte Richtungen
+! In $y=\frac{Ub^2}{4dU_B}$ stehen weder $q$ noch $m$.
+W Zwischen den Platten bleibt die Geschwindigkeit parallel zu den Platten gleich. :: In dieser Richtung wirkt keine Kraft.
+W Ein Elektron wird zur positiven Platte abgelenkt. :: $\vec F=q\vec E$ mit negativem $q$.
+F Schnellere Elektronen werden stärker abgelenkt. :: Sie sind kürzer im Feld, $y\sim\frac{1}{v_0^2}$.
+F Nach den Platten krümmt sich die Bahn weiter. :: Ohne Feld keine Kraft: Das Teilchen fliegt geradeaus.
+C Ladung geteilt durch Masse heisst ___ Ladung. :: spezifische :: Wie bei der Wärmekapazität pro Kilogramm.
+Z Welcher Vorgang gleicht dem Flug quer durch ein homogenes elektrisches Feld?
++ der waagrechte Wurf
+- die Kreisbewegung
+- der freie Fall ohne Anfangstempo
+! Gleichförmig in der einen, beschleunigt in der anderen Richtung.
+X Der Plattenabstand und die Plattenspannung werden beide verdoppelt. Was geschieht mit der Ablenkung?
++ Sie bleibt gleich
+- Sie verdoppelt sich
+- Sie halbiert sich
+! $E=\frac Ud$ bleibt gleich.
+X Ein Elektron hat $v_0=2\cdot 10^7\ \mathrm{m/s}$ längs und verlässt die Platten mit $v_y=2\cdot 10^6\ \mathrm{m/s}$. Wie gross ist der Austrittswinkel?
++ etwa $5{,}7^\circ$
+- etwa $84{,}3^\circ$
+- etwa $10^\circ$
+! $\tan\alpha=\frac{v_y}{v_0}=0{,}1$.
+X Was geschieht mit der Ablenkung, wenn man die Beschleunigungsspannung verdoppelt?
++ Sie halbiert sich
+- Sie sinkt auf ein Viertel
+- Sie verdoppelt sich
+! $y\sim\frac{1}{U_B}$.
+X Ein Elektron mit der Bewegungsenergie $6{,}4\cdot 10^{-17}$ J wird von einem Gegenfeld auf null gebremst. Welche Spannung hat es durchlaufen? ($e=1{,}6\cdot 10^{-19}$ C)
++ $400$ V
+- $200$ V
+- $800$ V
+! $eU=E_{kin}$, also $U=\frac{6{,}4\cdot 10^{-17}}{1{,}6\cdot 10^{-19}}$.
+FIG 1.0 intro
+FIG 1.2 1
+TPL 1:t1 1:t3 1:t4 1:h1 1:h2 1:h3 1:h4
+
+== Teilchen im Magnetfeld
+FROM 1 2
+HOOK Ein Magnetfeld kann ein Teilchen nicht schneller machen. Aber es kann es im Kreis herumführen.
+GOAL Du berechnest Lorentzkraft und Kreisbahnen und erklärst Massenspektrometer und Zyklotron.
+T Auf eine bewegte Ladung wirkt im Magnetfeld die **Lorentzkraft** $\vec F=q\,\vec v\times\vec B$. Ihr Betrag ist $F=|q|\,v\,B\sin\alpha$ mit dem Winkel $\alpha$ zwischen $\vec v$ und $\vec B$. Sie steht senkrecht auf beiden. Parallel zum Feld wirkt also keine Kraft.
+T Weil $\vec F$ immer senkrecht auf $\vec v$ steht, verrichtet sie **keine Arbeit**. Das Tempo bleibt gleich, nur die Richtung ändert sich. Fliegt das Teilchen senkrecht zum Feld, ist die Bahn ein Kreis: $|q|vB=\frac{mv^2}{r}$ gibt $r=\frac{m\,v}{|q|\,B}$.
+T Die **Umlaufzeit** $T=\frac{2\pi r}{v}=\frac{2\pi m}{|q|B}$ hängt nicht vom Tempo ab. Das nutzt das **Zyklotron**: Ein Wechselfeld mit fester Frequenz beschleunigt die Teilchen nach jedem halben Umlauf, und der Kreis wird immer grösser.
+T Kreuzt man $\vec E$ und $\vec B$, heben sich die Kräfte für genau ein Tempo auf: $qE=qvB$, also $v=\frac EB$. So ein **Geschwindigkeitsfilter** steht am Anfang vieler Massenspektrometer. Danach trennt ein Magnetfeld die Teilchen nach ihrer Masse.
+T Richtung mit der rechten Hand: Daumen in Richtung $\vec v$, Zeigefinger in Richtung $\vec B$, der abgespreizte Mittelfinger zeigt die Kraft auf eine **positive** Ladung. Bei Elektronen zeigt sie umgekehrt.
+K $F=|q|vB\sin\alpha$, immer quer zu $\vec v$ und $\vec B$.
+K Kreis: $r=\frac{mv}{|q|B}$.
+K Umlaufzeit unabhängig vom Tempo.
+E Schräg ins Feld :: Der Anteil längs $\vec B$ bleibt, der Anteil quer kreist. Zusammen entsteht eine Schraubenbahn. So gleiten Teilchen der Sonne entlang der Erdfeldlinien zu den Polen und erzeugen Polarlichter.
+D Lorentzkraft :: Kraft auf eine bewegte Ladung im Magnetfeld, $\vec F=q\,\vec v\times\vec B$
+D Geschwindigkeitsfilter :: gekreuzte Felder, die nur Teilchen mit $v=\frac EB$ geradeaus durchlassen
+D Zyklotron :: Beschleuniger, in dem Teilchen im Magnetfeld kreisen und bei jedem halben Umlauf Energie gewinnen
+D Massenspektrometer :: Gerät, das geladene Teilchen nach ihrer Masse trennt
+M Lorentzkraft :: F=|q|\,v\,B\,\sin\alpha :: $\alpha$ ist der Winkel zwischen $\vec v$ und $\vec B$.
+M Bahnradius :: r=\frac{m\,v}{|q|\,B} :: Für $\vec v\perp\vec B$.
+M Umlaufzeit :: T=\frac{2\pi\,m}{|q|\,B} :: Ohne $v$ und ohne $r$.
+M Mit Beschleunigungsspannung :: r=\frac1B\sqrt{\frac{2\,m\,U_B}{|q|}} :: Energiesatz und Bahnradius zusammen.
+B Fadenstrahlrohr :: Elektronen mit $U_B=200$ V laufen in $B=1$ mT auf einem Kreis. Wie gross ist $r$? ($\frac em=1{,}76\cdot 10^{11}\ \mathrm{C/kg}$) :: $r\approx 4{,}8$ cm
+B> Tempo. :: v=\sqrt{2\cdot 1{,}76\cdot 10^{11}\cdot 200}\approx 8{,}39\cdot 10^6\ \mathrm{m/s}
+B> Radius. :: r=\frac{v}{\frac em\,B}=\frac{8{,}39\cdot 10^6}{1{,}76\cdot 10^{11}\cdot 10^{-3}}
+B> Ausrechnen. :: r\approx 0{,}048\ \mathrm m
+S Eine Kraft, die nur lenkt
+N Die Lorentzkraft ist genau die **Zentripetalkraft** der Kreisbahn. Schnellere Teilchen laufen auf grösseren Kreisen, brauchen aber gleich lang: Doppeltes Tempo, doppelter Umfang.
+Q Warum wird ein Teilchen im Magnetfeld nicht schneller?
++ Die Kraft steht immer senkrecht auf der Geschwindigkeit
+- Die Kraft ist zu klein, um es zu beschleunigen
+- Die Kraft bremst es und beschleunigt es abwechselnd
+! Senkrecht zum Weg wird keine Arbeit verrichtet.
+P# Ein Teilchen mit $q=2\ \mathrm{\mu C}$ fliegt mit $500\ \mathrm{m/s}$ senkrecht durch $B=0{,}4$ T. Wie gross ist die Kraft in mN? :: 0.4 ! $2\cdot 10^{-6}\cdot 500\cdot 0{,}4=4\cdot 10^{-4}$ N.
+P Ein Elektron fliegt genau in Richtung der Feldlinien. Was geschieht?
++ Es fliegt unverändert geradeaus
+- Es läuft auf einem Kreis
+- Es wird längs der Feldlinien beschleunigt
+! $\sin 0^\circ=0$.
+S Teilchen sortieren
+N Zwei Isotope haben gleiches $q$ und (nach dem Filter) gleiches $v$. Dann ist $r\sim m$: Das **schwerere** läuft auf dem grösseren Kreis und trifft weiter weg auf. Aus dem Ort des Aufpralls liest man die Masse ab.
+Q Im Massenspektrometer haben zwei Ionen gleiche Ladung und gleiches Tempo. Ion A läuft auf einem grösseren Kreis als Ion B. Was folgt?
++ A ist schwerer als B
+- A ist leichter als B
+- A hat mehr Umläufe pro Sekunde als B
+! $r=\frac{mv}{|q|B}$.
+P# In gekreuzten Feldern mit $E=60\ \mathrm{kV/m}$ und $B=0{,}3$ T fliegen Ionen geradeaus. Wie gross ist ihr Tempo in $\mathrm{km/s}$? :: 200 ! $\frac{60\,000}{0{,}3}=200\,000\ \mathrm{m/s}$.
+P Warum reicht im Zyklotron eine feste Wechselfrequenz?
++ Die Umlaufzeit hängt nicht vom Tempo ab
+- Alle Teilchen bleiben auf demselben Kreis
+- Das Magnetfeld wächst mit dem Tempo
+! $T=\frac{2\pi m}{|q|B}$. Das gilt, solange $v$ viel kleiner als die Lichtgeschwindigkeit ist.
+W Bei doppelter Flussdichte halbiert sich der Bahnradius. :: $r\sim\frac1B$.
+W Auf ein ruhendes Elektron wirkt im Magnetfeld keine Kraft. :: $v=0$ gibt $F=0$.
+F Im Magnetfeld kreisen Elektronen und Protonen im gleichen Drehsinn. :: Das Vorzeichen der Ladung dreht die Kraft um.
+F Ein schnelleres Teilchen braucht für einen Umlauf weniger Zeit. :: Sein Kreis ist im gleichen Verhältnis grösser.
+C Die Kraft auf eine bewegte Ladung im Magnetfeld heisst ___. :: Lorentzkraft :: Nach einem niederländischen Physiker.
+Z In welche Richtung wirkt die Lorentzkraft?
++ senkrecht zu $\vec v$ und zu $\vec B$
+- in Richtung von $\vec B$
+- in Richtung von $\vec v$
+! Das ist eine Eigenschaft des Vektorprodukts.
+X Ein Teilchen hat in einem Magnetfeld $r=3$ cm. Wie gross ist $r$ bei doppeltem Tempo und halbem Feld?
++ $12$ cm
+- $3$ cm
+- $6$ cm
+! $r\sim\frac vB$: Faktor $2\cdot 2$.
+X Ein Teilchen fliegt unter $30^\circ$ zu den Feldlinien. Wie gross ist die Kraft im Vergleich zu senkrechtem Flug?
++ halb so gross
+- gleich gross
+- rund $87\,\%$ davon
+! $\sin 30^\circ=0{,}5$.
+X Ein Proton und ein Alphateilchen (doppelte Ladung, vierfache Masse) haben gleiches Tempo im selben Feld. Wie verhalten sich die Radien?
++ Beim Alphateilchen ist $r$ doppelt so gross
+- Beim Alphateilchen ist $r$ viermal so gross
+- Beide Radien sind gleich gross
+! $\frac mq$ ist $\frac42=2$-mal so gross.
+X Im Filter mit $v=\frac EB$ fliegt ein Ion zu schnell. Was geschieht?
++ Die magnetische Kraft überwiegt und lenkt es ab
+- Die elektrische Kraft überwiegt und lenkt es ab
+- Es fliegt trotzdem geradeaus durch
+! Die magnetische Kraft wächst mit $v$, die elektrische nicht.
+FIG 2.0 intro
+FIG 2.1 0
+TPL 2:t2 ~2:t3 2:t4 2:h1 2:h2 2:h3 2:h4
+
+== Kraft auf stromdurchflossene Leiter
+FROM 1
+HOOK In jedem Elektromotor schiebt ein Magnetfeld Drähte herum. Die Kraft kommt von Milliarden bewegter Elektronen.
+GOAL Du leitest die Kraft auf einen Leiter aus der Lorentzkraft her und berechnest sie auch zwischen zwei Drähten.
+T Strom ist bewegte Ladung. Auf jedes Elektron im Draht wirkt die Lorentzkraft, und die Elektronen geben sie an den Draht weiter. In einem Drahtstück der Länge $\ell$ bewegt sich die Ladung $Q$ in der Zeit $t$ um $\ell$. Also $F=Q\,v\,B=Q\,\frac{\ell}{t}\,B=I\,\ell\,B$.
+T Als Vektor: $\vec F=I\,\vec\ell\times\vec B$. $\vec\ell$ zeigt in Stromrichtung (von Plus nach Minus). Der Betrag ist $F=I\,\ell\,B\sin\alpha$.
+T **Zwei parallele Drähte** wirken aufeinander: Draht 1 erzeugt am Ort von Draht 2 das Feld $B_1=\frac{\mu_0I_1}{2\pi r}$, und darin erfährt Draht 2 die Kraft $F=\frac{\mu_0}{2\pi}\cdot\frac{I_1I_2\,\ell}{r}$. Gleich gerichtete Ströme **ziehen sich an**, entgegengesetzte stossen sich ab.
+T Im **Gleichstrommotor** wirken auf die beiden Seiten einer Spule entgegengesetzte Kräfte. Sie drehen die Spule. Nach jeder halben Umdrehung polt der Stromwender (Kommutator) den Strom um, damit sie immer in dieselbe Richtung dreht.
+K $F=I\,\ell\,B\sin\alpha$, quer zu Leiter und Feld.
+K Parallele Ströme ziehen sich an.
+K Liegt der Leiter längs des Felds, ist $F=0$.
+E Grössenordnung :: $10$ cm Draht mit $5$ A in $0{,}2$ T: $F=0{,}1$ N, das Gewicht einer Schokolade-Rippe von $10$ g.
+D Leiterkraft :: Kraft auf einen stromdurchflossenen Leiter im Magnetfeld, $F=I\ell B\sin\alpha$
+D technische Stromrichtung :: vereinbarte Richtung des Stroms von Plus nach Minus
+D Kommutator :: Stromwender im Gleichstrommotor, der die Stromrichtung in der Spule im richtigen Moment umpolt
+M Kraft auf einen Leiter :: F=I\cdot\ell\cdot B\cdot\sin\alpha :: $\alpha$ zwischen Leiter und Feld.
+M Als Vektor :: \vec F=I\,\vec\ell\times\vec B :: $\vec\ell$ zeigt in Stromrichtung.
+M Parallele Drähte :: F=\frac{\mu_0}{2\pi}\cdot\frac{I_1\,I_2\,\ell}{r} :: $\frac{\mu_0}{2\pi}=2\cdot 10^{-7}\ \mathrm{N/A^2}$.
+B Leiterschaukel :: Ein Stab ($\ell=10$ cm, $m=20$ g) hängt an zwei Drähten in einem senkrechten Feld $B=0{,}4$ T. Es fliessen $5$ A. Welchen Winkel bilden die Drähte mit der Senkrechten? ($g=10\ \mathrm{m/s^2}$) :: $45^\circ$
+B> Magnetische Kraft, waagrecht. :: F=5\cdot 0{,}1\cdot 0{,}4=0{,}2\ \mathrm N
+B> Gewicht, senkrecht. :: mg=0{,}02\cdot 10=0{,}2\ \mathrm N
+B> Die Drähte zeigen in Richtung der Gesamtkraft. :: \tan\alpha=\frac{F}{mg}=1\ \Rightarrow\ \alpha=45^\circ
+S Ein Draht im Feld
+N Für die Richtung nimmst du wieder die rechte Hand: Daumen in **Stromrichtung**, Zeigefinger in Richtung $\vec B$, Mittelfinger in Richtung der Kraft. Du musst nicht an die negativen Elektronen denken, das steckt schon in der Stromrichtung.
+Q# Ein $20$ cm langer Draht mit $6$ A steht senkrecht zu einem Feld von $0{,}5$ T. Wie gross ist die Kraft in N? :: 0.6 ! $6\cdot 0{,}2\cdot 0{,}5$.
+P Strom und Magnetfeld werden beide umgepolt. Was geschieht mit der Kraft auf den Leiter?
++ Sie bleibt gleich
+- Sie kehrt ihre Richtung um
+- Sie wird null
+! Zweimal Minus im Vektorprodukt gibt Plus.
+S Draht gegen Draht
+N Die beiden Kräfte sind gleich gross und entgegengesetzt, auch wenn die Ströme **verschieden** sind: In der Formel steht das Produkt $I_1I_2$. Das ist Newtons drittes Gesetz.
+Q Zwei parallele Drähte führen Strom in entgegengesetzter Richtung. Was geschieht?
++ Sie stossen sich ab
+- Sie ziehen sich an
+- Sie spüren keine Kraft
+! Nur gleich gerichtete Ströme ziehen sich an.
+P# Zwei Drähte mit je $50$ A verlaufen auf $1$ m Länge parallel im Abstand $1$ cm. Wie gross ist die Kraft in mN? ($\frac{\mu_0}{2\pi}=2\cdot 10^{-7}$ SI) :: 50 ! $2\cdot 10^{-7}\cdot\frac{2500}{0{,}01}=0{,}05$ N.
+W Ein Leiter parallel zu den Feldlinien erfährt keine Kraft. :: $\sin 0^\circ=0$.
+W Die Kraft auf einen Leiter ist die Summe der Lorentzkräfte auf seine bewegten Ladungen. :: Daraus folgt $F=I\ell B$.
+F Die Kraft zieht den Leiter zum Nordpol oder zum Südpol. :: Sie steht senkrecht auf den Feldlinien, also quer zur Verbindung der Pole.
+F Von zwei parallelen Drähten spürt der mit dem kleineren Strom die grössere Kraft. :: Beide Kräfte sind gleich gross.
+C Das Bauteil, das im Gleichstrommotor den Strom umpolt, heisst ___. :: Kommutator | Stromwender :: Lateinisch für Umtauscher.
+Z Wie verdoppelst du die Kraft auf einen Leiter im Feld?
++ mit doppeltem Strom
+- mit doppeltem Drahtdurchmesser bei gleichem Strom
+- mit entgegengesetztem Strom
+! $F=I\ell B$. Der Durchmesser kommt nicht vor.
+X Auf einen $5$ cm langen Leiter mit $4$ A wirken im senkrechten Feld $0{,}1$ N. Wie gross ist $B$?
++ $0{,}5$ T
+- $0{,}02$ T
+- $2$ T
+! $\frac{0{,}1}{4\cdot 0{,}05}$.
+X Der Abstand zweier paralleler Drähte wird halbiert, beide Ströme werden verdoppelt. Wie ändert sich die Kraft?
++ achtmal so gross
+- viermal so gross
+- doppelt so gross
+! $F\sim\frac{I_1I_2}{r}$: $2\cdot 2\cdot 2$.
+X Eine waagrechte Leiterschleife wird so von Strom durchflossen, dass Hin- und Rückleiter eng nebeneinander liegen. Wie wirkt ein äusseres homogenes Feld auf das Paar insgesamt?
++ Die Kräfte heben sich fast auf
+- Die Kräfte verdoppeln sich
+- Nur der Hinleiter erfährt eine Kraft
+! Entgegengesetzte Ströme im selben Feld geben entgegengesetzte Kräfte.
+X Warum braucht ein Gleichstrommotor einen Kommutator?
++ Sonst würde die Spule nach einer halben Drehung zurückgedreht
+- Sonst würde kein Strom durch die Spule fliessen
+- Sonst würde das Magnetfeld verschwinden
+! Umpolen hält das Drehmoment immer in derselben Richtung.
+FIG 3.0 intro
+FIG 3.2 0
+FIG 3.3 1
+TPL 3:t2 ~3:t3 3:t4 3:h1 3:h2 3:h3 3:h4

@@ -1,0 +1,153 @@
+# Relativistische Energie und E = mc² | 💥
+SUM Ruheenergie, Gesamtenergie und kinetische Energie schneller Teilchen berechnen.
+SRC Wikipedia – Äquivalenz von Masse und Energie | https://de.wikipedia.org/wiki/%C3%84quivalenz_von_Masse_und_Energie
+SRC Wikipedia – Spezielle Relativitätstheorie | https://de.wikipedia.org/wiki/Spezielle_Relativit%C3%A4tstheorie
+LIC CC BY-SA 4.0
+
+== Masse ist Energie
+FROM 1
+HOOK In einem Gramm Materie steckt so viel Energie, wie ein Kernkraftwerk in gut einem Tag als Strom liefert.
+GOAL Du rechnest Masse in Energie um und umgekehrt.
+T Einstein fand 1905: Jeder Körper besitzt schon in Ruhe Energie, allein wegen seiner Masse. Diese **Ruheenergie** ist $E_0=m\,c^2$. Der Faktor $c^2=9\cdot 10^{16}\ \mathrm{m^2/s^2}$ ist riesig, darum gehört zu wenig Masse sehr viel Energie.
+T Masse und Energie sind **äquivalent**: Gibt ein System die Energie $\Delta E$ ab, wird seine Masse um $\Delta m=\frac{\Delta E}{c^2}$ kleiner. Nimmt es Energie auf, wird sie grösser. Das gilt immer, auch für eine heisse Kartoffel oder eine gespannte Feder. Dort ist $\Delta m$ nur viel zu klein zum Messen.
+T Merkbar wird es bei **Kernreaktionen**. Bei der Kernspaltung wird rund $0{,}1\,\%$ der Masse zu Energie, bei der Fusion von Wasserstoff zu Helium rund $0{,}7\,\%$. Trifft ein Teilchen auf sein Antiteilchen, wird die ganze Masse zu Strahlung.
+T In der Welt der Teilchen rechnet man mit dem **Elektronvolt**: $1\ \mathrm{eV}=1{,}602\cdot 10^{-19}$ J. Das ist die Energie, die ein Elektron bei $1$ V gewinnt. Die Ruheenergie des Elektrons ist $511\ \mathrm{keV}$, die des Protons $938\ \mathrm{MeV}$.
+K $E_0=mc^2$: $1$ kg entspricht $9\cdot 10^{16}$ J.
+K Energie abgeben heisst Masse verlieren.
+K keV sind $10^3$ eV, MeV $10^6$ eV, GeV $10^9$ eV.
+E Die Sonne :: Sie strahlt $3{,}85\cdot 10^{26}$ W ab und verliert dadurch pro Sekunde rund $4{,}3$ Milliarden kg Masse. Gemessen an ihrer Gesamtmasse ist das fast nichts.
+D Ruheenergie :: Energie, die ein Körper allein durch seine Masse besitzt, $E_0=mc^2$
+D Elektronvolt :: Energie, die ein Teilchen mit der Ladung $e$ beim Durchlaufen von $1$ V gewinnt, $1{,}602\cdot 10^{-19}$ J
+D Äquivalenz von Masse und Energie :: Masse und Energie sind ineinander umrechenbar, mit dem Faktor $c^2$
+D Antiteilchen :: Gegenstück mit gleicher Masse und entgegengesetzter Ladung, beim Elektron das Positron
+M Ruheenergie :: E_0=m\,c^2 :: $m$ in kg, $c=3\cdot 10^8\ \mathrm{m/s}$, $E_0$ in J.
+M Massenänderung :: \Delta m=\frac{\Delta E}{c^2} :: Zu jeder Energieabgabe.
+B Wie viel Masse verbraucht ein Kraftwerk? :: Ein Reaktor gibt $3$ GW Wärme ab. Welche Masse wird an einem Tag in Energie umgesetzt? :: rund $2{,}9$ g
+B> Energie pro Tag. :: E=3\cdot 10^9\cdot 86\,400\approx 2{,}59\cdot 10^{14}\ \mathrm J
+B> In Masse umrechnen. :: \Delta m=\frac{2{,}59\cdot 10^{14}}{9\cdot 10^{16}}\approx 2{,}9\cdot 10^{-3}\ \mathrm{kg}
+S Umrechnen
+N Achte auf **Kilogramm**. Ein Milligramm sind $10^{-6}$ kg und entsprechen $9\cdot 10^{10}$ J. Damit könnte man rund $270$ Tonnen Wasser von $20\,^\circ\mathrm C$ zum Kochen bringen.
+Q# Welcher Energie entsprechen $2$ g Masse, in $10^{14}$ J? ($c=3\cdot 10^8\ \mathrm{m/s}$) :: 1.8 ! $0{,}002\cdot 9\cdot 10^{16}=1{,}8\cdot 10^{14}$.
+P Ein geladener Akku enthält $36\,000$ J mehr als ein leerer. Wie ändert sich seine Masse?
++ Sie ist geladen um $4\cdot 10^{-13}$ kg grösser
+- Sie ist geladen um $4\cdot 10^{-13}$ kg kleiner
+- Sie ist geladen und leer genau gleich
+! $\frac{3{,}6\cdot 10^4}{9\cdot 10^{16}}=4\cdot 10^{-13}$. Messen lässt sich das nicht.
+S Elektronvolt
+N Mit eV musst du bei Beschleunigungsspannungen gar nicht rechnen: Ein Elektron, das $200$ kV durchläuft, hat danach **$200$ keV** Bewegungsenergie.
+Q Ein Elektron und ein Positron in Ruhe zerstrahlen. Welche Energie wird frei?
++ $1022$ keV
+- $511$ keV
+- $0$ keV
+! Beide Ruheenergien werden zu Strahlung: $2\cdot 511$.
+P# Ein Proton (Ladung $e$) durchläuft eine Spannung von $3$ MV. Wie viele MeV Bewegungsenergie gewinnt es? :: 3 ! Ladung $e$ mal $3$ Millionen Volt.
+W Auch ein ruhender Körper besitzt Energie. :: Es ist die Ruheenergie $mc^2$.
+W Ein heisser Stein ist ein klein wenig schwerer als derselbe Stein kalt. :: Mehr Energie heisst mehr Masse. Der Unterschied ist aber unmessbar klein.
+F $E=mc^2$ gilt nur für Atomkerne. :: Die Formel gilt überall. Bei Kernen ist die Änderung nur gross genug zum Messen.
+F Bei der Kernspaltung wird die ganze Masse des Urans in Energie umgewandelt. :: Nur etwa ein Tausendstel.
+C Die Energie, die ein ruhender Körper durch seine Masse besitzt, heisst ___. :: Ruheenergie :: Der Körper bewegt sich dabei nicht.
+Z Mit welchem Faktor rechnet man Masse in Energie um?
++ $c^2$
+- $c$
+- $\frac12c^2$
+! $E_0=mc^2$.
+X Ein Stern strahlt $9\cdot 10^{26}$ W ab. Wie viel Masse verliert er pro Sekunde?
++ $10^{10}$ kg
+- $3\cdot 10^{18}$ kg
+- $10^{26}$ kg
+! $\frac{9\cdot 10^{26}}{9\cdot 10^{16}}$.
+X Bei einer Reaktion sind die Teilchen danach zusammen leichter als vorher. Was folgt?
++ Es wurde Energie frei
+- Es wurde Energie aufgenommen
+- Der Energiesatz ist verletzt
+! Die fehlende Masse steckt in Bewegungsenergie oder Strahlung.
+X Aus $1$ kg Wasserstoff entsteht durch Fusion Helium, $0{,}7\,\%$ der Masse werden zu Energie. Wie viel Energie ist das?
++ $6{,}3\cdot 10^{14}$ J
+- $6{,}3\cdot 10^{16}$ J
+- $9\cdot 10^{16}$ J
+! $0{,}007\cdot 9\cdot 10^{16}$.
+X Wie viele Joule sind $2$ MeV ungefähr?
++ $3{,}2\cdot 10^{-13}$ J
+- $3{,}2\cdot 10^{-19}$ J
+- $3{,}2\cdot 10^{-7}$ J
+! $2\cdot 10^6\cdot 1{,}6\cdot 10^{-19}$.
+FIG 1.0 intro
+TPL 1:t1 1:t6 1:h2
+
+== Die kinetische Energie schneller Teilchen
+FROM 2 1
+HOOK Im Teilchenbeschleuniger bekommt ein Elektron immer mehr Energie. Sein Tempo ändert sich dabei kaum noch.
+GOAL Du berechnest relativistische kinetische Energien und das Tempo nach einer Beschleunigung.
+T Die **Gesamtenergie** eines bewegten Teilchens ist $E=\gamma\,m\,c^2$ mit dem Lorentzfaktor $\gamma=\frac{1}{\sqrt{1-v^2/c^2}}$. Zieht man die Ruheenergie ab, bleibt die **kinetische Energie**: $E_{kin}=(\gamma-1)\,m\,c^2$.
+T Für kleine Tempi stimmt das mit $\frac12mv^2$ überein, denn dann ist $\gamma\approx 1+\frac{v^2}{2c^2}$. Bis etwa $0{,}1c$ liegt der Fehler der klassischen Formel unter $1\,\%$. Bei $0{,}8c$ ist der wahre Wert schon doppelt so gross.
+T Für $v\to c$ wächst $E_{kin}$ über alle Grenzen. Man müsste unendlich viel Energie zuführen, um $c$ zu erreichen. Darum bleibt jeder Körper mit Masse **unter** der Lichtgeschwindigkeit.
+T Auch der **Impuls** bekommt den Faktor: $p=\gamma\,m\,v$. Für schnelle Teilchen im Magnetfeld gilt darum $r=\frac{p}{|q|B}=\frac{\gamma mv}{|q|B}$. Energie und Impuls hängen zusammen: $E^2=(pc)^2+(mc^2)^2$.
+K $E=E_0+E_{kin}=\gamma E_0$.
+K Zuerst $\gamma$ aus der Energie, dann $v$ aus $\gamma$.
+K Klassisch rechnen ist bis etwa $0{,}1c$ in Ordnung.
+E Bei $0{,}8c$ :: $\gamma=\frac53$. Ein Elektron hat dann $E=852$ keV, davon $341$ keV kinetisch. Klassisch gerechnet wären es nur $164$ keV.
+D Gesamtenergie :: Ruheenergie plus kinetische Energie, $E=\gamma mc^2$
+D relativistische kinetische Energie :: Energie der Bewegung, $E_{kin}=(\gamma-1)mc^2$
+D relativistischer Impuls :: $p=\gamma mv$; wächst für $v\to c$ unbegrenzt
+M Gesamtenergie :: E=\gamma\,m\,c^2 :: In Ruhe ist $\gamma=1$.
+M Kinetische Energie :: E_{kin}=(\gamma-1)\,m\,c^2 :: Gilt für jedes Tempo.
+M Aus der Spannung :: \gamma=1+\frac{q\,U}{m\,c^2},\quad\frac vc=\sqrt{1-\frac{1}{\gamma^2}} :: Start aus der Ruhe.
+M Energie und Impuls :: E^2=(p\,c)^2+(m\,c^2)^2 :: $E$ ist die Gesamtenergie.
+B Elektron nach $511$ kV :: Ein Elektron ($E_0=511$ keV) durchläuft aus der Ruhe $511$ kV. Wie schnell ist es? :: $v\approx 0{,}866c$
+B> Kinetische Energie. :: E_{kin}=511\ \mathrm{keV}
+B> Lorentzfaktor. :: \gamma=1+\frac{511}{511}=2
+B> Tempo. :: \frac vc=\sqrt{1-\frac14}\approx 0{,}866
+S Mehr als die klassische Formel
+N Klassisch käme man im Beispiel auf $v=\sqrt{\frac{2E_{kin}}{m}}=\sqrt2\,c$, also **über** die Lichtgeschwindigkeit. Das ist ein sicheres Zeichen, dass du relativistisch rechnen musst. Faustregel: Ist $E_{kin}$ grösser als etwa $1\,\%$ von $E_0$, nimm die genaue Formel.
+Q# Ein Teilchen mit $E_0=800$ keV fliegt mit $0{,}6c$. Wie gross ist $E_{kin}$ in keV? :: 200 ! $\gamma=1{,}25$, also $0{,}25\cdot 800$.
+P Die kinetische Energie eines Teilchens ist gleich gross wie seine Ruheenergie. Wie gross ist $\gamma$?
++ $2$
+- $1$
+- $0{,}5$
+! $(\gamma-1)E_0=E_0$.
+S Nahe an der Lichtgeschwindigkeit
+N Von $0{,}99c$ auf $0{,}999c$ steigt das Tempo um weniger als ein Prozent. Der Lorentzfaktor springt aber von $7{,}1$ auf $22{,}4$, und die Energie wird rund **dreimal** so gross.
+Q Ein Elektron fliegt mit $0{,}999c$. Was bewirkt zusätzliche Energie vor allem?
++ Gesamtenergie und Impuls wachsen, das Tempo kaum
+- Das Tempo wächst im gleichen Verhältnis wie die Energie
+- Das Elektron überschreitet bald die Lichtgeschwindigkeit
+! $E$ und $p$ enthalten $\gamma$, und $\gamma$ wächst unbegrenzt.
+P Welche Aussage über Protonen ($E_0=938$ MeV) und Elektronen ($E_0=0{,}511$ MeV) mit je $1$ MeV Bewegungsenergie stimmt?
++ Die Elektronen sind viel schneller
+- Die Protonen sind viel schneller
+- Beide sind gleich schnell
+! Elektronen: $\gamma\approx 3$. Protonen: $\gamma\approx 1{,}001$.
+W Für kleine Tempi gibt die relativistische Formel praktisch $\frac12mv^2$. :: Denn $\gamma-1\approx\frac{v^2}{2c^2}$.
+W Kein Körper mit Masse kann die Lichtgeschwindigkeit erreichen. :: Dazu wäre unendlich viel Energie nötig.
+F Die kinetische Energie eines Teilchens ist $\gamma mc^2$. :: Das ist die Gesamtenergie. Die Ruheenergie muss man noch abziehen.
+F Ein Elektron kann höchstens $511$ keV Energie haben. :: Das ist nur die Ruheenergie. Nach oben gibt es keine Grenze.
+C Die Gesamtenergie ist die Summe aus Ruheenergie und ___ Energie. :: kinetischer :: Energie der Bewegung.
+O Ordne den Weg von der Spannung zum Tempo :: kinetische Energie aus $qU$ bestimmen :: durch die Ruheenergie teilen :: eins addieren, das gibt den Lorentzfaktor :: mit $\frac vc=\sqrt{1-\frac{1}{\gamma^2}}$ das Tempo berechnen
+Z Wie lautet die relativistische kinetische Energie?
++ $(\gamma-1)\,mc^2$
+- $\gamma\,mc^2$
+- $\frac12\gamma\,mv^2$
+! Gesamtenergie minus Ruheenergie.
+X Ein Teilchen hat die Gesamtenergie $5E_0$. Wie gross ist seine kinetische Energie?
++ $4E_0$
+- $5E_0$
+- $6E_0$
+! $E_{kin}=E-E_0$.
+X Ein Teilchen hat $E_0=3$ GeV und $pc=4$ GeV. Wie gross ist seine Gesamtenergie?
++ $5$ GeV
+- $7$ GeV
+- $1$ GeV
+! $E^2=(pc)^2+E_0^2=16+9$.
+X Ein Elektron wird mit $50$ V beschleunigt ($E_0=511$ keV). Darf man klassisch rechnen?
++ ja, $E_{kin}$ ist viel kleiner als $E_0$
+- nein, Elektronen sind immer relativistisch
+- nein, sonst käme mehr als $c$ heraus
+! $\frac{50}{511\,000}\approx 10^{-4}$.
+X Um wie viel mal grösser ist $E_{kin}$ bei $0{,}8c$ als bei $0{,}6c$? ($\gamma=\frac53$ und $\gamma=\frac54$)
++ rund $2{,}7$-mal
+- rund $1{,}3$-mal
+- rund $1{,}8$-mal
+! $\frac{2/3}{1/4}=\frac83$. Klassisch wären es nur $1{,}8$.
+FIG 1.1 0
+FIG 1.2 1
+TPL 1:t2 1:t3 1:t4 1:t5 1:h1 1:h3 1:h4

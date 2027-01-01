@@ -1,0 +1,168 @@
+# Kernphysik: Bindungsenergie, Spaltung und Fusion | ☢️
+SUM Massendefekt und Bindungsenergie berechnen und erklären, warum Spaltung und Fusion Energie liefern.
+SRC Wikipedia – Massendefekt | https://de.wikipedia.org/wiki/Massendefekt
+SRC Wikipedia – Bindungsenergie | https://de.wikipedia.org/wiki/Bindungsenergie
+SRC Wikipedia – Kernspaltung | https://de.wikipedia.org/wiki/Kernspaltung
+SRC Wikipedia – Kernfusion | https://de.wikipedia.org/wiki/Kernfusion
+LIC CC BY-SA 4.0
+
+== Massendefekt und Bindungsenergie
+FROM 1 2
+HOOK Ein Heliumkern ist leichter als seine vier Bausteine zusammen. Wohin ist die Masse verschwunden?
+GOAL Du berechnest den Massendefekt und die Bindungsenergie pro Nukleon.
+T Ein Atomkern besteht aus $Z$ **Protonen** und $N$ **Neutronen**, zusammen $A=Z+N$ **Nukleonen**. Obwohl sich die Protonen abstossen, hält der Kern zusammen. Dafür sorgt die **starke Wechselwirkung**. Sie ist viel stärker, reicht aber nur etwa bis zum nächsten Nachbarn.
+T Setzt man einen Kern aus einzelnen Nukleonen zusammen, wird Energie frei. Nach $E=mc^2$ fehlt dem fertigen Kern die entsprechende Masse. Diese Differenz heisst **Massendefekt**: $\Delta m=Z\,m_p+N\,m_n-m_K$.
+T Die zugehörige Energie $E_B=\Delta m\cdot c^2$ ist die **Bindungsenergie**. So viel müsste man zuführen, um den Kern ganz in einzelne Nukleonen zu zerlegen. Man rechnet in der atomaren Masseneinheit u: $1\ \mathrm u=1{,}661\cdot 10^{-27}$ kg entspricht $931{,}5$ MeV. Rechnet eine Aufgabe mit den gerundeten Werten in kg, m/s und J, kommen rund $933$ MeV pro u heraus. Nimm darum immer die Werte, die in der Aufgabe stehen.
+T Wie fest ein Kern gebunden ist, zeigt die **Bindungsenergie pro Nukleon** $\frac{E_B}{A}$. Bei leichten Kernen ist sie klein, steigt dann steil an, erreicht bei **Eisen und Nickel** mit etwa $8{,}8$ MeV ihr Maximum und sinkt bis Uran langsam auf etwa $7{,}6$ MeV.
+K Kern leichter als seine Teile: Der Unterschied ist die Bindungsenergie.
+K $1$ u entspricht $931{,}5$ MeV.
+K Grosses $\frac{E_B}{A}$ heisst fest gebunden.
+E Auch in der Chemie :: Ein Wassermolekül ist leichter als seine drei einzelnen Atome, aber nur um etwa ein Zehnmilliardstel. Bei Kernen ist es fast $1\,\%$.
+D Nukleon :: Baustein des Atomkerns, Proton oder Neutron
+D Massendefekt :: Differenz zwischen der Masse aller einzelnen Nukleonen und der Masse des Kerns
+D Bindungsenergie :: Energie, die man braucht, um einen Kern ganz in Nukleonen zu zerlegen
+D starke Wechselwirkung :: sehr starke Kraft mit kurzer Reichweite, die Nukleonen zusammenhält
+M Massendefekt :: \Delta m=Z\,m_p+N\,m_n-m_K :: $m_p=1{,}00728$ u, $m_n=1{,}00867$ u, $m_K$ Kernmasse.
+M Bindungsenergie :: E_B=\Delta m\cdot c^2 :: $\Delta m$ in kg gibt Joule.
+M In MeV :: E_B=\Delta m\cdot 931{,}5\ \mathrm{MeV/u} :: $\Delta m$ in u.
+B Helium-4 :: Der Kern von Helium-4 hat die Masse $4{,}00151$ u. Wie gross sind $E_B$ und $\frac{E_B}{A}$? :: $28{,}3$ MeV und $7{,}1$ MeV
+B> Masse der Teile. :: 2\cdot 1{,}00728+2\cdot 1{,}00867=4{,}03190\ \mathrm u
+B> Massendefekt. :: \Delta m=4{,}03190-4{,}00151=0{,}03039\ \mathrm u
+B> Bindungsenergie. :: E_B=0{,}03039\cdot 931{,}5\approx 28{,}3\ \mathrm{MeV}
+B> Pro Nukleon. :: \frac{E_B}{A}=\frac{28{,}3}{4}\approx 7{,}1\ \mathrm{MeV}
+S Die fehlende Masse
+N Rechne mit **allen** Nachkommastellen: Der Massendefekt ist ein kleiner Unterschied grosser Zahlen. Wer zu früh rundet, verliert ihn.
+Q Ein Kern wird vollständig in einzelne Nukleonen zerlegt. Was geschieht mit der gesamten Masse?
++ Sie wird grösser
+- Sie wird kleiner
+- Sie bleibt genau gleich
+! Man muss die Bindungsenergie zuführen, und sie zeigt sich als Masse.
+P# Ein Kern hat den Massendefekt $0{,}2$ u. Wie gross ist seine Bindungsenergie in MeV? ($1$ u entspricht $931{,}5$ MeV) :: 186.3 ! $0{,}2\cdot 931{,}5$.
+S Der Berg der Stabilität
+N Für die Frage «Welcher Kern ist fester gebunden?» zählt nie die gesamte Bindungsenergie, sondern die **pro Nukleon**. Uran hat insgesamt viel mehr als Eisen, einfach weil es mehr Nukleonen hat.
+Q Welcher dieser Kerne ist pro Nukleon am stärksten gebunden?
++ Eisen-56
+- Helium-4
+- Uran-235
+! Das Maximum der Kurve liegt bei Eisen und Nickel.
+P# Ein Kern mit $A=40$ hat $E_B=342$ MeV. Wie gross ist die Bindungsenergie pro Nukleon in MeV? :: 8.55 ! $\frac{342}{40}$.
+P Warum sind sehr schwere Kerne wieder schwächer gebunden?
++ Die Abstossung aller Protonen wirkt weit, die starke Kraft nur kurz
+- Die starke Kraft wird bei vielen Nukleonen abstossend
+- Schwere Kerne enthalten keine Neutronen mehr
+! Jedes Proton stösst alle anderen ab, angezogen wird es nur von den Nachbarn.
+W Ein stabiler Kern ist leichter als die Summe seiner Nukleonen. :: Ihm fehlt die Masse, die zur Bindungsenergie gehört.
+W Die starke Wechselwirkung wirkt zwischen Protonen und Neutronen gleichermassen. :: Sie hängt nicht von der Ladung ab.
+F Die Bindungsenergie steckt als Vorrat im Kern und kann herausgeholt werden. :: Sie wurde schon abgegeben. Man müsste sie zuführen, um ihn zu zerlegen.
+F Kerne mit grosser gesamter Bindungsenergie sind immer fester gebunden. :: Es zählt der Wert pro Nukleon.
+C Die Differenz zwischen der Masse der Bausteine und der Masse des Kerns heisst ___. :: Massendefekt :: Zeichen $\Delta m$.
+Z Was hält die Nukleonen im Kern zusammen?
++ die starke Wechselwirkung
+- die elektrische Kraft
+- die Gravitation
+! Die elektrische Kraft stösst Protonen ab, die Gravitation ist viel zu schwach.
+X Kern A: $A=12$, $E_B=92$ MeV. Kern B: $A=100$, $E_B=850$ MeV. Welcher ist fester gebunden?
++ B, mit $8{,}5$ MeV pro Nukleon
+- A, mit $7{,}7$ MeV pro Nukleon
+- B, weil $850$ MeV mehr sind als $92$ MeV
+! Entscheidend ist $\frac{E_B}{A}$, nicht die Summe.
+X Deuterium (ein Proton, ein Neutron) hat die Kernmasse $2{,}01355$ u. Wie gross ist sein Massendefekt? ($m_p=1{,}00728$ u, $m_n=1{,}00867$ u)
++ $0{,}00240$ u
+- $0{,}01355$ u
+- $0{,}01595$ u
+! $2{,}01595-2{,}01355$.
+X Wie viel Energie braucht es mindestens, um einen Kern mit $E_B=28{,}3$ MeV ganz zu zerlegen?
++ $28{,}3$ MeV
+- $7{,}1$ MeV
+- keine, er zerfällt von selbst
+! Das ist genau die Bedeutung der Bindungsenergie.
+X Was geschieht mit der Masse, wenn sich ein Proton und ein Neutron zu Deuterium verbinden?
++ Sie nimmt ab, und Energie wird abgestrahlt
+- Sie nimmt zu, und Energie wird aufgenommen
+- Sie bleibt gleich, und Energie wird abgestrahlt
+! Beim Binden wird Energie frei, $\Delta m=\frac{E}{c^2}$.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+TPL 1:t1 1:t2
+TPL {"id": "t3", "title": "Massendefekt in u zu MeV", "skill": "Massendefekt in u mal 931,5 MeV", "difficulty": 2, "text": "Bei einer Kernreaktion beträgt der Massendefekt $\\Delta m = {dm}$ u. Berechne die frei werdende Energie in MeV, auf ganze MeV gerundet. ($1\\,\\text{u}$ entspricht $931{,}5$ MeV)", "params": [{"name": "k", "min": 10, "max": 250, "step": 1, "exclude": []}], "derived": [{"name": "dm", "expr": "k/1000"}, {"name": "EM", "expr": "round(dm*931.5, 0)"}], "constraints": [], "answers": [{"label": "ΔE", "kind": "number", "exprs": ["EM"], "vars": [], "display": "{EM}\\,\\text{MeV}"}], "hint": "Ein Massendefekt von $1$ u entspricht $931{,}5$ MeV.", "steps": ["Umrechnen: $\\Delta E = \\Delta m \\cdot 931{,}5\\,\\text{MeV/u}$.", "$\\Delta E = {dm} \\cdot 931{,}5 = {=round(dm*931.5, 4)}$ MeV.", "Gerundet: $\\Delta E \\approx {EM}$ MeV."]}
+TPL ~1:t4 1:h1
+
+== Kernspaltung und Kernfusion
+FROM 3 4 1
+HOOK Uran spalten gibt Energie, Wasserstoff verschmelzen auch. Wie kann beides stimmen?
+GOAL Du erklärst Spaltung und Fusion mit der Bindungsenergie pro Nukleon und berechnest die frei werdende Energie.
+T Energie wird immer dann frei, wenn die Nukleonen nachher **fester gebunden** sind als vorher. Auf der Kurve von $\frac{E_B}{A}$ muss es also aufwärts gehen, zur Mitte hin. Von den schweren Kernen gelingt das durch Zerteilen, von den leichten durch Verschmelzen.
+T Bei der **Kernspaltung** trifft ein Neutron auf Uran-235. Der Kern wird instabil und zerfällt in zwei mittelschwere Kerne und zwei bis drei Neutronen. Pro Spaltung werden rund $200$ MeV frei. Die neuen Neutronen können weitere Kerne spalten: eine **Kettenreaktion**. Im Kraftwerk hält man sie mit Steuerstäben, die Neutronen schlucken, genau im Gleichgewicht.
+T Bei der **Kernfusion** verschmelzen leichte Kerne, zum Beispiel Deuterium und Tritium (Wasserstoff mit einem oder zwei Neutronen): ${}^2\mathrm H+{}^3\mathrm H\to{}^4\mathrm{He}+\mathrm n$. Dabei werden $17{,}6$ MeV frei, pro Kilogramm rund **viermal** so viel wie bei der Spaltung.
+T Die Kerne stossen sich ab. Damit sie sich nahe genug kommen, braucht es über $100$ Millionen Grad. In der Sonne genügen rund $15$ Millionen Grad, weil der Druck riesig ist und sehr viel Zeit zur Verfügung steht. Ein Kraftwerk, das mit Fusion Strom liefert, gibt es noch **nicht**.
+K Frei wird $(m_{vor}-m_{nach})\cdot c^2$.
+K Spaltung bei schweren, Fusion bei leichten Kernen.
+K Bei Eisen ist Schluss: Weder Spaltung noch Fusion liefert dort Energie.
+E Vergleich :: $1$ kg Uran-235 liefert bei vollständiger Spaltung rund $8\cdot 10^{13}$ J, etwa so viel wie $2000$ Tonnen Heizöl.
+D Kernspaltung :: Zerteilen eines schweren Kerns in zwei mittelschwere, meist ausgelöst durch ein Neutron
+D Kernfusion :: Verschmelzen leichter Kerne zu einem schwereren
+D Kettenreaktion :: Neutronen aus einer Spaltung lösen weitere Spaltungen aus
+D Deuterium :: Wasserstoff mit einem Neutron im Kern, ${}^2\mathrm H$
+D Tritium :: Wasserstoff mit zwei Neutronen im Kern, ${}^3\mathrm H$, radioaktiv
+M Frei werdende Energie :: E=\left(m_{vor}-m_{nach}\right)\cdot c^2 :: In u gerechnet: mal $931{,}5$ MeV.
+M Aus den Bindungsenergien :: E=E_{B,nach}-E_{B,vor} :: Positiv, wenn die neuen Kerne fester gebunden sind.
+B Deuterium und Tritium :: Wie viel Energie gibt ${}^2\mathrm H+{}^3\mathrm H\to{}^4\mathrm{He}+\mathrm n$? (Massen in u: $2{,}01355$; $3{,}01550$; $4{,}00151$; $1{,}00867$) :: $17{,}6$ MeV
+B> Masse vorher. :: 2{,}01355+3{,}01550=5{,}02905
+B> Masse nachher. :: 4{,}00151+1{,}00867=5{,}01018
+B> Differenz in Energie. :: 0{,}01887\cdot 931{,}5\approx 17{,}6\ \mathrm{MeV}
+S Schwere Kerne teilen
+N Abschätzung für Uran: Vorher sind $236$ Nukleonen mit je etwa $7{,}7$ MeV gebunden, nachher mit je etwa $8{,}6$ MeV. Der Gewinn ist $236\cdot 0{,}9\approx$ **$210$ MeV**.
+Q Warum ist bei der Spaltung von Uran-235 eine Kettenreaktion möglich?
++ Jede Spaltung setzt neue Neutronen frei
+- Jede Spaltung erzeugt neues Uran-235
+- Die Bruchstücke ziehen andere Urankerne an
+! Zwei bis drei Neutronen können weitere Kerne treffen.
+P# Ein Kern mit $240$ Nukleonen und $7{,}6$ MeV pro Nukleon teilt sich in zwei gleiche Kerne mit je $8{,}5$ MeV pro Nukleon. Wie viele MeV werden frei? :: 216 ! $240\cdot(8{,}5-7{,}6)$.
+S Leichte Kerne verschmelzen
+N Die Sonne macht aus vier Protonen einen Heliumkern. Dabei verschwinden etwa **$0{,}7\,\%$** der Masse. Sterne können so Elemente bis zum Eisen aufbauen. Schwerere entstehen auf anderen Wegen, zum Beispiel in Sternexplosionen.
+Q Warum braucht die Fusion so hohe Temperaturen?
++ Die positiven Kerne stossen sich ab und müssen schnell sein
+- Die Kerne müssen zuerst schmelzen und flüssig werden
+- Die Neutronen müssen zuerst verdampfen
+! Erst ganz nahe beieinander wirkt die starke Kraft.
+P# Bei einer Kernreaktion ist die Gesamtmasse vorher $6{,}02$ u und nachher $6{,}00$ u. Wie viele MeV werden frei? ($1$ u entspricht $931{,}5$ MeV, auf eine Dezimale) :: 18.63 ! $0{,}02\cdot 931{,}5=18{,}63$.
+P Könnte man mit der Fusion von Eisenkernen Energie gewinnen?
++ nein, sie würde Energie kosten
+- ja, aber weniger als mit Wasserstoff
+- ja, sogar mehr als mit Wasserstoff
+! Eisen liegt am Maximum von $\frac{E_B}{A}$. Schwerere Kerne sind schwächer gebunden.
+W Bei Spaltung und Fusion sind die Produkte zusammen leichter als die Ausgangsstoffe. :: Die Differenz wird als Energie frei.
+W Fusion liefert pro Kilogramm Brennstoff mehr Energie als Spaltung. :: Bei Deuterium und Tritium rund viermal so viel.
+F Heutige Kernkraftwerke gewinnen Strom durch Kernfusion. :: Sie nutzen die Spaltung. Fusionskraftwerke gibt es noch nicht.
+F Jeder Kern gibt beim Spalten Energie ab. :: Bei leichten Kernen kostet das Spalten Energie.
+C Lösen die Neutronen einer Spaltung weitere Spaltungen aus, entsteht eine ___. :: Kettenreaktion :: Wie bei umfallenden Dominosteinen.
+O Ordne den Ablauf einer Kernspaltung :: ein Neutron trifft auf einen Urankern :: der Kern wird instabil und verformt sich :: er zerfällt in zwei mittelschwere Kerne und einige Neutronen :: diese Neutronen treffen weitere Urankerne
+Z Welcher Vorgang lässt die Sonne leuchten?
++ Fusion von Wasserstoff zu Helium
+- Spaltung von Uran
+- Verbrennung von Wasserstoff mit Sauerstoff
+! Sie setzt pro Sekunde rund $4$ Milliarden kg Masse in Energie um.
+X Zwei Kerne mit $E_B=2{,}2$ MeV und $8{,}5$ MeV verschmelzen zu einem Kern mit $28{,}3$ MeV und einem freien Neutron. Wie viel Energie wird frei?
++ $17{,}6$ MeV
+- $39{,}0$ MeV
+- $28{,}3$ MeV
+! $28{,}3-2{,}2-8{,}5$. Ein freies Neutron hat keine Bindungsenergie.
+X Wozu dienen die Steuerstäbe in einem Kernkraftwerk?
++ Sie schlucken Neutronen und regeln so die Kettenreaktion
+- Sie liefern zusätzliche Neutronen für die Spaltung
+- Sie wandeln die Wärme direkt in Strom um
+! Im Gleichgewicht löst jede Spaltung im Mittel genau eine weitere aus.
+X Aus einer Spaltung löst im Mittel jede $1{,}1$ weitere aus. Was geschieht mit der Leistung?
++ Sie wächst immer schneller an
+- Sie bleibt konstant
+- Sie sinkt langsam auf null
+! Nach vielen Generationen steht $1{,}1^n$, das wächst exponentiell.
+X Wann wird bei einer Kernreaktion Energie frei?
++ wenn die neuen Kerne pro Nukleon fester gebunden sind
+- wenn die neuen Kerne mehr Masse haben als die alten
+- wenn die Zahl der Nukleonen kleiner wird
+! Die Nukleonenzahl bleibt gleich, nur die Bindung ändert sich.
+TPL 1:t5
+TPL {"id": "t2", "title": "Reaktionsenergie aus Massen vorher und nachher", "skill": "ΔE = (m_vor − m_nach)·c² in MeV", "difficulty": 3, "text": "Bei einer Kernspaltung beträgt die Gesamtmasse vor der Reaktion $m_{vor} = {Mb:.4}$ u und danach $m_{nach} = {Ma:.4}$ u. Berechne die frei werdende Energie in MeV, auf ganze MeV gerundet. ($1\\,\\text{u}$ entspricht $931{,}5$ MeV)", "params": [{"name": "A1", "min": 200, "max": 236, "step": 1, "exclude": []}, {"name": "f", "min": 1000, "max": 8000, "step": 1, "exclude": []}, {"name": "k", "min": 1000, "max": 2500, "step": 1, "exclude": []}], "derived": [{"name": "Ma", "expr": "round(A1+f/10000, 4)"}, {"name": "Mb", "expr": "round(Ma+k/10000, 4)"}, {"name": "dm", "expr": "k/10000"}, {"name": "EM", "expr": "round(dm*931.5, 0)"}], "constraints": [], "answers": [{"label": "ΔE", "kind": "number", "exprs": ["EM"], "vars": [], "display": "{EM}\\,\\text{MeV}"}], "hint": "Berechne zuerst den Massendefekt $m_{vor} - m_{nach}$ in u.", "steps": ["Massendefekt: $\\Delta m = {Mb:.4} - {Ma:.4} = {dm}$ u.", "In MeV: $\\Delta E = {dm} \\cdot 931{,}5 = {=round(dm*931.5, 4)}$ MeV.", "Gerundet: $\\Delta E \\approx {EM}$ MeV."]}
+TPL 1:h2 1:h3 1:h4

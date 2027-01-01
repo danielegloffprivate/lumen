@@ -1,0 +1,163 @@
+# Elektrisches Feld als Vektor und Satz von Gauss | ⚡
+SUM Elektrische Felder vektoriell überlagern und mit dem Satz von Gauss für Kugel, Draht und Platte berechnen.
+SRC Wikipedia – Elektrisches Feld | https://de.wikipedia.org/wiki/Elektrisches_Feld
+SRC Wikipedia – Gausssches Gesetz | https://de.wikipedia.org/wiki/Gau%C3%9Fsches_Gesetz
+LIC CC BY-SA 4.0
+
+== Felder als Vektoren überlagern
+FROM 1
+HOOK Zwei Ladungen ziehen gleichzeitig in verschiedene Richtungen. Welche gewinnt?
+GOAL Du addierst die Felder mehrerer Ladungen in Komponenten.
+T Die **Feldstärke** ist ein Vektor: $\vec E=\frac{\vec F}{q}$, die Kraft auf eine kleine positive **Probeladung** $q$ geteilt durch $q$. Die Einheit ist $\mathrm{N/C}=\mathrm{V/m}$. Eine Punktladung $Q$ erzeugt im Abstand $r$ den Betrag $E=\frac{1}{4\pi\varepsilon_0}\cdot\frac{|Q|}{r^2}$. Bei $Q>0$ zeigt $\vec E$ von ihr weg, bei $Q<0$ zu ihr hin.
+T Bei mehreren Ladungen gilt das **Superpositionsprinzip**: $\vec E=\vec E_1+\vec E_2+\dots$ Jede Ladung erzeugt ihr Feld so, als wären die anderen nicht da. Addiert werden **Vektoren**, nicht Beträge.
+T Als Vektor geschrieben: $\vec E=\frac{1}{4\pi\varepsilon_0}\cdot\frac{Q}{r^3}\,\vec r$, mit $\vec r$ von der Ladung zum betrachteten Punkt. $\frac{\vec r}{r}$ ist ein Pfeil der Länge $1$ und gibt nur die Richtung an.
+T Zwei gleich grosse, entgegengesetzte Ladungen bilden einen **Dipol**. Auf der Mitte zwischen ihnen verstärken sich die Felder, denn beide zeigen zur negativen Ladung. Bei zwei gleichen Ladungen heben sie sich dort auf.
+K Zuerst Betrag jedes Felds, dann Richtung, dann Komponenten addieren.
+K Zur negativen Ladung hin, von der positiven weg.
+K $\vec F=q\,\vec E$: Auf negative Ladungen wirkt die Kraft gegen das Feld.
+E Zwei Felder :: $3\ \mathrm{kN/C}$ nach rechts und $4\ \mathrm{kN/C}$ nach oben geben zusammen $5\ \mathrm{kN/C}$.
+D elektrische Feldstärke :: Kraft pro positive Probeladung, $\vec E=\frac{\vec F}{q}$
+D Probeladung :: kleine positive Ladung, mit der man ein Feld in Gedanken abtastet
+D Superpositionsprinzip :: das Gesamtfeld ist die Vektorsumme der Einzelfelder
+D Dipol :: zwei gleich grosse Ladungen mit verschiedenem Vorzeichen in festem Abstand
+M Punktladung :: \vec E=\frac{1}{4\pi\varepsilon_0}\cdot\frac{Q}{r^2}\cdot\frac{\vec r}{r} :: $\frac{1}{4\pi\varepsilon_0}\approx 9\cdot 10^9\ \mathrm{N\,m^2/C^2}$.
+M Überlagerung :: \vec E=\vec E_1+\vec E_2+\dots :: In jeder Komponente addieren.
+M Kraft auf eine Ladung :: \vec F=q\cdot\vec E :: Gilt auch für negatives $q$.
+B Zwei Ladungen, ein Punkt :: $Q_1=+1$ nC sitzt bei $(0|0)$, $Q_2=+1$ nC bei $(6|0)$, Angaben in cm. Wie gross ist $\vec E$ im Punkt $P(3|4)$? :: $5760\ \mathrm{N/C}$ nach oben
+B> Beide Abstände sind $5$ cm. :: E_1=E_2=9\cdot 10^9\cdot\frac{10^{-9}}{0{,}05^2}=3600\ \mathrm{N/C}
+B> Richtungen von den Ladungen weg. :: \vec E_1=3600\begin{pmatrix}0{,}6\\0{,}8\end{pmatrix},\quad \vec E_2=3600\begin{pmatrix}-0{,}6\\0{,}8\end{pmatrix}
+B> Addieren: Die $x$-Anteile heben sich auf. :: \vec E=\begin{pmatrix}0\\5760\end{pmatrix}\ \mathrm{N/C}
+S Auf einer Linie
+N Auf einer Geraden genügt ein **Vorzeichen**. Zwischen zwei gleichen positiven Ladungen zeigen die Felder gegeneinander. Näher bei der schwächeren Ladung gibt es einen Punkt, an dem sie sich genau aufheben.
+Q Zwischen einer positiven Ladung links und einer negativen rechts: Wohin zeigen die beiden Felder?
++ beide nach rechts
+- beide nach links
+- gegeneinander
+! Von der positiven weg und zur negativen hin: beide Male nach rechts.
+P# Zwei Ladungen $+4$ nC und $+1$ nC sind $30$ cm voneinander entfernt. Wie viele cm von der $4$-nC-Ladung entfernt ist das Feld auf der Verbindungslinie null? :: 20 ! $\frac{4}{x^2}=\frac{1}{(30-x)^2}$ gibt $x=2(30-x)$.
+S In der Ebene
+N Wer hier die **Beträge** addiert, bekommt zu viel. Im Beispiel wären es $7200$ statt $5760\ \mathrm{N/C}$. Nutze Symmetrie: Oft heben sich Komponenten paarweise auf.
+Q# In einem Punkt zeigt ein Feld mit $5\ \mathrm{kN/C}$ nach rechts und eines mit $12\ \mathrm{kN/C}$ nach unten. Wie gross ist das Gesamtfeld in $\mathrm{kN/C}$? :: 13 ! $\sqrt{25+144}$.
+P Ein Elektron sitzt in einem Feld $\vec E=\begin{pmatrix}2\\-1\end{pmatrix}\ \mathrm{kN/C}$. In welche Richtung wirkt die Kraft?
++ in Richtung $\begin{pmatrix}-2\\1\end{pmatrix}$
+- in Richtung $\begin{pmatrix}2\\-1\end{pmatrix}$
+- in Richtung $\begin{pmatrix}1\\2\end{pmatrix}$
+! $\vec F=q\vec E$ mit negativem $q$ kehrt die Richtung um.
+W In der Mitte zwischen zwei gleichen Ladungen ist das Feld null. :: Die Einzelfelder sind gleich gross und entgegengesetzt.
+W Doppelter Abstand von einer Punktladung gibt ein Viertel der Feldstärke. :: $E\sim\frac{1}{r^2}$.
+F Ohne Probeladung gibt es kein Feld. :: Das Feld ist da, die Probeladung macht es nur spürbar.
+F Der Betrag des Gesamtfelds ist immer die Summe der Beträge. :: Nur bei gleicher Richtung. Sonst addiert man Vektoren.
+C Das Gesamtfeld mehrerer Ladungen ist die ___ der Einzelfelder. :: Vektorsumme | Summe :: Man addiert Pfeile.
+Z Welche Einheit hat die elektrische Feldstärke?
++ Volt pro Meter
+- Volt mal Meter
+- Coulomb pro Meter
+! $\mathrm{V/m}$ ist dasselbe wie $\mathrm{N/C}$.
+X Die Ladungen $+Q$ und $-Q$ liegen auf der $x$-Achse, $+Q$ links. Wohin zeigt das Feld in einem Punkt genau über der Mitte?
++ nach rechts
+- nach oben
+- nach links
+! Die senkrechten Anteile heben sich auf, die waagrechten zeigen beide zur negativen Ladung.
+X Wie gross ist das Feld $30$ cm neben einer Ladung von $2$ nC? ($\frac{1}{4\pi\varepsilon_0}=9\cdot 10^9$ SI)
++ $200\ \mathrm{N/C}$
+- $60\ \mathrm{N/C}$
+- $2000\ \mathrm{N/C}$
+! $\frac{9\cdot 10^9\cdot 2\cdot 10^{-9}}{0{,}09}=\frac{18}{0{,}09}$.
+X Vier gleiche Ladungen sitzen in den Ecken eines Quadrats. Wie gross ist das Feld in der Mitte?
++ null
+- viermal so gross wie von einer Ladung
+- doppelt so gross wie von einer Ladung
+! Je zwei gegenüberliegende heben sich auf.
+X Auf $q=-2\ \mathrm{\mu C}$ wirkt eine Kraft von $6$ mN nach links. Wie ist das Feld dort?
++ $3000\ \mathrm{N/C}$ nach rechts
+- $3000\ \mathrm{N/C}$ nach links
+- $12\,000\ \mathrm{N/C}$ nach rechts
+! $\frac{6\cdot 10^{-3}}{2\cdot 10^{-6}}=3000$, und das negative Vorzeichen dreht die Richtung.
+FIG 1.1 1
+TPL 1:t1 1:t2 1:t3 1:h1 1:h2
+
+== Der Satz von Gauss
+FROM 2
+HOOK Zähle, wie viele Feldlinien aus einer Schachtel herauskommen, und du weisst, wie viel Ladung drinsteckt.
+GOAL Du berechnest die Felder von Kugel, Draht und Platte mit einer geschickt gewählten Hülle.
+T Der **elektrische Fluss** $\Phi_E$ misst, wie viel Feld durch eine Fläche geht. Bei einem homogenen Feld senkrecht zur Fläche ist $\Phi_E=E\cdot A$. Allgemein zerlegt man die Fläche in kleine Stücke mit einem Vektor $\mathrm d\vec A$, der senkrecht auf dem Stück steht: $\Phi_E=\int\vec E\cdot\mathrm d\vec A$. Bei einer geschlossenen Hülle zeigen alle $\mathrm d\vec A$ nach aussen, und man schreibt $\oint$.
+T Der **Satz von Gauss** sagt: Der Fluss durch eine geschlossene Hülle hängt nur von der **eingeschlossenen Ladung** ab: $\oint\vec E\cdot\mathrm d\vec A=\frac{Q_{innen}}{\varepsilon_0}$. Form und Grösse der Hülle sind egal. Ladungen ausserhalb tragen netto nichts bei, denn ihre Feldlinien gehen hinein und wieder hinaus.
+T Zum Rechnen wählst du eine Hülle, auf der $E$ aus Symmetrie überall gleich gross ist und senkrecht steht. **Kugel**: $E\cdot 4\pi r^2=\frac{Q}{\varepsilon_0}$. Das gibt genau das Feld der Punktladung. **Langer Draht** mit Ladung pro Länge $\lambda$: Zylinder mit Mantelfläche $2\pi r\,l$, also $E=\frac{\lambda}{2\pi\varepsilon_0 r}$.
+T **Grosse Platte** mit Ladung pro Fläche $\sigma$: Das Feld geht auf beiden Seiten hinaus, also $E\cdot 2A=\frac{\sigma A}{\varepsilon_0}$ und $E=\frac{\sigma}{2\varepsilon_0}$, unabhängig vom Abstand. Im **Plattenkondensator** addieren sich die Felder beider Platten innen zu $E=\frac{\sigma}{\varepsilon_0}$, aussen heben sie sich auf.
+K Fluss durch die Hülle: $\frac{Q_{innen}}{\varepsilon_0}$.
+K Kugel: $\frac{1}{r^2}$. Draht: $\frac1r$. Platte: konstant.
+K Im Innern eines Leiters mit ruhenden Ladungen ist $E=0$.
+E Faradayscher Käfig :: In einer geschlossenen Metallhülle ohne Ladung im Innern ist das Feld null. Darum ist man im Auto bei Gewitter geschützt.
+D elektrischer Fluss :: Mass für das Feld, das durch eine Fläche tritt, $\Phi_E=\int\vec E\cdot\mathrm d\vec A$
+D Gaussfläche :: gedachte geschlossene Hülle, für die man den Satz von Gauss anwendet
+D Flächenladungsdichte :: Ladung pro Fläche, $\sigma=\frac QA$, Einheit $\mathrm{C/m^2}$
+D Linienladungsdichte :: Ladung pro Länge, $\lambda=\frac Ql$, Einheit $\mathrm{C/m}$
+M Satz von Gauss :: \oint\vec E\cdot\mathrm d\vec A=\frac{Q_{innen}}{\varepsilon_0} :: $\varepsilon_0=8{,}854\cdot 10^{-12}\ \mathrm{C^2/(N\,m^2)}$.
+M Langer Draht :: E=\frac{\lambda}{2\pi\varepsilon_0\,r} :: $r$ ist der Abstand vom Draht.
+M Grosse Platte :: E=\frac{\sigma}{2\varepsilon_0} :: Nahe an der Platte, unabhängig vom Abstand.
+M Plattenkondensator :: E=\frac{\sigma}{\varepsilon_0}=\frac Ud,\quad Q=\varepsilon_0\frac{A}{d}\,U :: Mit Luft oder Vakuum zwischen den Platten.
+B Das Feld eines Drahts :: Leite das Feld eines langen Drahts mit der Linienladungsdichte $\lambda$ her. :: $E=\frac{\lambda}{2\pi\varepsilon_0r}$
+B> Hülle: Zylinder mit Radius $r$ und Länge $l$ um den Draht. :: Q_{innen}=\lambda\,l
+B> Durch die Deckel geht kein Fluss, das Feld läuft parallel dazu. :: \oint\vec E\cdot\mathrm d\vec A=E\cdot 2\pi r\,l
+B> Satz von Gauss. :: E\cdot 2\pi r\,l=\frac{\lambda\,l}{\varepsilon_0}
+B> Auflösen, $l$ kürzt sich. :: E=\frac{\lambda}{2\pi\varepsilon_0\,r}
+S Fluss zählen
+N Bläst du die Hülle auf, wird ihre Fläche grösser, aber das Feld auf ihr schwächer. Das Produkt bleibt **gleich**. Genau darum muss das Feld einer Punktladung mit $\frac{1}{r^2}$ abnehmen: Die Kugelfläche wächst mit $r^2$.
+Q Eine Hülle umschliesst $+3$ nC und $-3$ nC. Wie gross ist der Gesamtfluss durch sie?
++ null
+- $\frac{3\ \mathrm{nC}}{\varepsilon_0}$
+- $\frac{6\ \mathrm{nC}}{\varepsilon_0}$
+! Es zählt die Summe der eingeschlossenen Ladungen. Das Feld selbst ist trotzdem nicht überall null.
+P Um eine Punktladung liegt eine Kugelhülle. Ihr Radius wird verdoppelt. Was geschieht mit dem Fluss durch sie?
++ Er bleibt gleich
+- Er wird viermal so gross
+- Er sinkt auf ein Viertel
+! Die Fläche wird viermal so gross, das Feld sinkt auf ein Viertel.
+S Die richtige Hülle wählen
+N **Kugel** für Punkt und geladene Kugel, **Zylinder** für den Draht, flache **Dose** für die Platte. Ausserhalb einer gleichmässig geladenen Kugel ist das Feld genauso, als sässe die ganze Ladung im Mittelpunkt.
+Q Wie ändert sich das Feld eines langen geladenen Drahts, wenn du den Abstand verdoppelst?
++ Es halbiert sich
+- Es sinkt auf ein Viertel
+- Es bleibt gleich
+! $E\sim\frac1r$, weil die Mantelfläche nur mit $r$ wächst.
+P Im Plattenkondensator wird die Ladung auf beiden Platten verdoppelt. Was gilt für das Feld?
++ Es verdoppelt sich
+- Es vervierfacht sich
+- Es bleibt gleich
+! $E=\frac{\sigma}{\varepsilon_0}$ und $\sigma=\frac QA$.
+P# Zwischen zwei Platten im Abstand $4$ mm liegen $200$ V. Wie gross ist das Feld in $\mathrm{kV/m}$? :: 50 ! $\frac{200}{0{,}004}=50\,000\ \mathrm{V/m}$.
+W Ladungen ausserhalb einer geschlossenen Hülle ändern den Gesamtfluss durch sie nicht. :: Ihre Feldlinien gehen hinein und wieder hinaus.
+W Nahe vor einer grossen geladenen Platte ist das Feld unabhängig vom Abstand. :: $E=\frac{\sigma}{2\varepsilon_0}$ enthält keinen Abstand.
+F Ist der Fluss durch eine Hülle null, ist auch das Feld auf ihr überall null. :: Zum Beispiel bei einem Dipol im Innern ist das Feld da, nur die Summe ist null.
+F In einer hohlen, geladenen Metallkugel ist das Feld im Hohlraum besonders stark. :: Die Ladung sitzt aussen, im leeren Hohlraum ist das Feld null.
+C Nach dem Satz von Gauss hängt der Fluss durch eine Hülle nur von der eingeschlossenen ___ ab. :: Ladung :: Geteilt durch $\varepsilon_0$.
+O Ordne das Vorgehen mit dem Satz von Gauss :: die Symmetrie der Ladung erkennen :: eine passende geschlossene Hülle wählen :: Fluss als Feldstärke mal Fläche schreiben :: mit der eingeschlossenen Ladung gleichsetzen und auflösen
+Z Welche Hülle passt zu einem langen geraden Draht?
++ ein Zylinder um den Draht
+- eine Kugel um ein Stück des Drahts
+- ein Würfel neben dem Draht
+! Auf dem Mantel ist $E$ überall gleich gross und senkrecht.
+X Eine Hülle umschliesst $+5$ nC und $-2$ nC, draussen liegt $+9$ nC. Wie gross ist der Fluss durch die Hülle?
++ $\frac{3\ \mathrm{nC}}{\varepsilon_0}$
+- $\frac{12\ \mathrm{nC}}{\varepsilon_0}$
+- $\frac{7\ \mathrm{nC}}{\varepsilon_0}$
+! Nur die Summe innen zählt.
+X Zwei Körper haben im Abstand $r$ dasselbe Feld $E$: eine kleine Kugel und ein langer Draht. Welches Feld ist im Abstand $3r$ grösser?
++ das des Drahts
+- das der Kugel
+- beide sind gleich gross
+! Draht: $\frac E3$. Kugel: $\frac E9$.
+X Ein geladener Plattenkondensator ist von der Quelle getrennt. Der Plattenabstand wird verdoppelt. Was geschieht mit dem Feld?
++ Es bleibt gleich
+- Es halbiert sich
+- Es verdoppelt sich
+! $Q$ bleibt, also auch $\sigma$ und $E=\frac{\sigma}{\varepsilon_0}$. Nur $U=Ed$ verdoppelt sich.
+X Wie gross ist das Feld zwischen zwei Platten mit $\sigma=\pm 8{,}854\cdot 10^{-9}\ \mathrm{C/m^2}$?
++ $1000\ \mathrm{V/m}$
+- $500\ \mathrm{V/m}$
+- $2000\ \mathrm{V/m}$
+! $\frac{\sigma}{\varepsilon_0}$. Die Hälfte gälte für eine einzelne Platte.
+FIG 1.0 intro
+FIG 1.2 0
+FIG 1.3 1
+TPL 1:t4 1:t5 1:t6 1:t7 1:t8 1:h3 1:h4

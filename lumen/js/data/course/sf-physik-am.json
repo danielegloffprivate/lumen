@@ -9,7 +9,7 @@
     "sf-physik-am-11",
     "sf-physik-am-28"
    ],
-   "minutes": 130
+   "minutes": 64
   },
   "sf-physik-am-02": {
    "level": 4,
@@ -18,47 +18,47 @@
     "sf-physik-am-28",
     "sf-physik-am-08"
    ],
-   "minutes": 181
+   "minutes": 94
   },
   "sf-physik-am-03": {
    "level": 2,
    "after": [
     "sf-physik-am-04"
    ],
-   "minutes": 67
+   "minutes": 42
   },
   "sf-physik-am-04": {
    "level": 2,
    "after": [
     "sf-physik-am-01"
    ],
-   "minutes": 120
+   "minutes": 94
   },
   "sf-physik-am-05": {
    "level": 3,
    "after": [
     "sf-physik-am-04"
    ],
-   "minutes": 208
+   "minutes": 111
   },
   "sf-physik-am-06": {
    "level": 3,
    "after": [
     "sf-physik-am-04"
    ],
-   "minutes": 144
+   "minutes": 75
   },
   "sf-physik-am-07": {
    "level": 2,
    "after": [
     "sf-physik-am-08"
    ],
-   "minutes": 176
+   "minutes": 94
   },
   "sf-physik-am-08": {
    "level": 2,
    "after": [],
-   "minutes": 271,
+   "minutes": 95,
    "prep": [
     3,
     4
@@ -71,12 +71,12 @@
     "sf-physik-am-16",
     "sf-physik-am-10"
    ],
-   "minutes": 134
+   "minutes": 75
   },
   "sf-physik-am-10": {
    "level": 2,
    "after": [],
-   "minutes": 261,
+   "minutes": 64,
    "prep": [
     3,
     4
@@ -88,7 +88,7 @@
     "sf-physik-am-10",
     "sf-physik-am-08"
    ],
-   "minutes": 190
+   "minutes": 139
   },
   "sf-physik-am-12": {
    "level": 4,
@@ -96,28 +96,28 @@
     "sf-physik-am-11",
     "sf-physik-am-10"
    ],
-   "minutes": 89
+   "minutes": 93
   },
   "sf-physik-am-13": {
    "level": 3,
    "after": [
     "sf-physik-am-07"
    ],
-   "minutes": 71
+   "minutes": 75
   },
   "sf-physik-am-14": {
    "level": 3,
    "after": [
     "sf-physik-am-13"
    ],
-   "minutes": 148
+   "minutes": 75
   },
   "sf-physik-am-15": {
    "level": 3,
    "after": [
     "sf-physik-am-14"
    ],
-   "minutes": 75
+   "minutes": 74
   },
   "sf-physik-am-16": {
    "level": 3,
@@ -125,7 +125,7 @@
     "sf-physik-am-08",
     "sf-physik-am-10"
    ],
-   "minutes": 71
+   "minutes": 74
   },
   "sf-physik-am-17": {
    "level": 4,
@@ -134,14 +134,14 @@
     "sf-physik-am-30",
     "sf-physik-am-40"
    ],
-   "minutes": 162
+   "minutes": 93
   },
   "sf-physik-am-18": {
    "level": 3,
    "after": [
     "sf-physik-am-16"
    ],
-   "minutes": 62
+   "minutes": 74
   },
   "sf-physik-am-19": {
    "level": 4,
@@ -151,7 +151,7 @@
     "sf-physik-am-18",
     "sf-physik-am-10"
    ],
-   "minutes": 230
+   "minutes": 140
   },
   "sf-physik-am-20": {
    "level": 4,
@@ -159,28 +159,28 @@
     "sf-physik-am-18",
     "sf-physik-am-10"
    ],
-   "minutes": 89
+   "minutes": 93
   },
   "sf-physik-am-21": {
    "level": 3,
    "after": [
     "sf-physik-am-08"
    ],
-   "minutes": 141
+   "minutes": 74
   },
   "sf-physik-am-22": {
    "level": 4,
    "after": [
     "sf-physik-am-21"
    ],
-   "minutes": 88
+   "minutes": 92
   },
   "sf-physik-am-23": {
    "level": 3,
    "after": [
     "sf-physik-am-13"
    ],
-   "minutes": 65
+   "minutes": 74
   },
   "sf-physik-am-24": {
    "level": 3,
@@ -188,7 +188,7 @@
     "sf-physik-am-04",
     "sf-physik-am-22"
    ],
-   "minutes": 68
+   "minutes": 74
   },
   "sf-physik-am-25": {
    "level": 4,
@@ -196,21 +196,21 @@
     "sf-physik-am-24",
     "sf-physik-am-05"
    ],
-   "minutes": 168
+   "minutes": 94
   },
   "sf-physik-am-26": {
    "level": 4,
    "after": [
     "sf-physik-am-24"
    ],
-   "minutes": 80
+   "minutes": 93
   },
   "sf-physik-am-27": {
    "level": 4,
    "after": [
     "sf-physik-am-22"
    ],
-   "minutes": 80
+   "minutes": 93
   },
   "sf-physik-am-28": {
    "level": 2,

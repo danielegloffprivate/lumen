@@ -1,0 +1,171 @@
+# Harmonische Schwingung und Oszillatoren | 🎚️
+SUM Die Schwingungsgleichung aufstellen und lösen und damit Federpendel, mathematisches und physisches Pendel berechnen.
+SRC Wikipedia – Federpendel | https://de.wikipedia.org/wiki/Federpendel
+SRC Wikipedia – Mathematisches Pendel | https://de.wikipedia.org/wiki/Mathematisches_Pendel
+SRC Wikipedia – Physikalisches Pendel | https://de.wikipedia.org/wiki/Physikalisches_Pendel
+LIC CC BY-SA 4.0
+
+== Die Schwingungsgleichung und das Federpendel
+FROM 1
+HOOK Warum schwingt alles gleich, von der Autofederung bis zum Atom im Kristall? Dahinter steckt eine einzige Gleichung.
+GOAL Du stellst die Differentialgleichung des Federpendels auf und berechnest $\omega$, $T$ und die Energie.
+T Eine Schwingung heisst **harmonisch**, wenn die Rückstellkraft proportional zur Auslenkung ist und zur Ruhelage zeigt: $F=-D\cdot s$. Das Minus sagt: Die Kraft zeigt immer gegen die Auslenkung $s$. $D$ ist die Federkonstante.
+T Nach Newton ist $F=m\cdot a$, und die Beschleunigung ist die zweite Ableitung des Orts. Ableitungen nach der Zeit schreibt man mit Punkten: $v=\dot s$ und $a=\ddot s$. So entsteht die **Schwingungsgleichung** $\ddot s+\frac{D}{m}\cdot s=0$. Das ist eine Differentialgleichung: Gesucht ist eine Funktion $s(t)$, deren zweite Ableitung bis auf einen negativen Faktor wieder $s(t)$ ist.
+T Das können Sinus und Kosinus: $s(t)=\hat s\cdot\sin(\omega t+\varphi)$. Einsetzen gibt $\omega^2=\frac{D}{m}$. Die **Amplitude** $\hat s$ und die Anfangsphase $\varphi$ hängen vom Start ab, die **Kreisfrequenz** $\omega$ nur von $D$ und $m$.
+T Ohne Reibung bleibt die Energie $E=\frac12 D\hat s^2$ erhalten. Sie wechselt ständig zwischen Spannenergie (am Umkehrpunkt) und Bewegungsenergie (in der Ruhelage).
+K Harmonisch heisst: $F=-D\cdot s$, also $\ddot s=-\omega^2 s$.
+K $\omega=\sqrt{\frac{D}{m}}$ und $T=2\pi\sqrt{\frac{m}{D}}$. Die Amplitude kommt darin nicht vor.
+K Losgelassen am Umkehrpunkt: Kosinus. Angestossen in der Ruhelage: Sinus.
+E Hängende Feder :: Hängt die Masse senkrecht, verschiebt das Gewicht nur die Ruhelage. $\omega$ bleibt gleich.
+D harmonischer Oszillator :: schwingendes System, dessen Rückstellkraft proportional zur Auslenkung ist
+D Amplitude :: grösste Auslenkung aus der Ruhelage; Zeichen $\hat s$
+D Kreisfrequenz :: $\omega=\frac{2\pi}{T}=2\pi f$, Einheit $\frac{1}{\mathrm{s}}$
+D Anfangsphase :: Winkel $\varphi$ im Sinus zur Zeit $t=0$; sagt, wo die Schwingung startet
+M Schwingungsgleichung :: \ddot s+\omega^2\cdot s=0 :: Gilt für jede harmonische Schwingung, für die Feder mit $\omega^2=\frac{D}{m}$.
+M Lösung :: s(t)=\hat s\cdot\sin(\omega t+\varphi) :: $\omega t+\varphi$ steht im Bogenmass.
+M Periodendauer der Feder :: T=2\pi\sqrt{\frac{m}{D}} :: $m$ in kg, $D$ in N/m, $T$ in s.
+M Schwingungsenergie :: E=\frac12\,D\,\hat s^2=\frac12\,D\,s^2+\frac12\,m\,v^2 :: Gilt an jedem Ort der Bewegung.
+B Die Lösung prüfen :: Zeige, dass $s(t)=\hat s\sin(\omega t)$ die Gleichung $m\ddot s=-D s$ löst, und bestimme $\omega$. :: $\omega=\sqrt{\frac{D}{m}}$
+B> Einmal ableiten (Kettenregel). :: \dot s=\hat s\,\omega\cos(\omega t)
+B> Noch einmal ableiten. :: \ddot s=-\hat s\,\omega^2\sin(\omega t)=-\omega^2 s
+B> In die Gleichung einsetzen. :: -m\,\omega^2 s=-D\,s
+B> Durch $-m\,s$ teilen. :: \omega^2=\frac{D}{m}
+S Von der Kraft zur Gleichung
+N Verdoppelst du die Auslenkung, verdoppelt sich die Rückstellkraft. Ein Körper mit $0{,}5$ kg an einer Feder mit $D=50\ \mathrm{N/m}$ hat $\omega^2=\frac{50}{0{,}5}=100\ \mathrm{s^{-2}}$, also $\omega=10\ \mathrm{s^{-1}}$.
+N Die Periodendauer ist dann $T=\frac{2\pi}{10}\approx 0{,}63$ s. Viermal so viel Masse gibt **doppelt** so lange Perioden, weil $m$ unter der Wurzel steht.
+Q Welche Gleichung beschreibt eine harmonische Schwingung?
++ $\ddot s=-9s$
+- $\ddot s=9s$
+- $\dot s=-9s$
+! Die zweite Ableitung muss ein negatives Vielfaches von $s$ sein. $\dot s=-9s$ gibt eine abklingende $e$-Funktion.
+P# Ein Körper mit $2$ kg hängt an einer Feder mit $D=72\ \mathrm{N/m}$. Wie gross ist $\omega$ in $\mathrm{s^{-1}}$? :: 6 ! $\omega=\sqrt{\frac{72}{2}}=\sqrt{36}=6$.
+P Die Masse an einer Feder wird viermal so gross. Was geschieht mit $T$?
++ $T$ verdoppelt sich
+- $T$ vervierfacht sich
+- $T$ halbiert sich
+! $T\sim\sqrt m$, und $\sqrt 4=2$.
+S Bewegung und Energie lesen
+N Aus $s(t)=\hat s\sin(\omega t)$ folgt $v(t)=\hat s\,\omega\cos(\omega t)$. Der Kosinus ist höchstens $1$, also ist $v_{max}=\hat s\,\omega$, und zwar in der **Ruhelage**. Die grösste Beschleunigung $a_{max}=\hat s\,\omega^2$ tritt am **Umkehrpunkt** auf.
+N Mit $D=40\ \mathrm{N/m}$ und $\hat s=0{,}1$ m ist $E=\frac12\cdot 40\cdot 0{,}01=0{,}2$ J.
+Q Wo ist die Geschwindigkeit eines Federpendels am grössten?
++ in der Ruhelage
+- am Umkehrpunkt
+- in der Mitte zwischen Ruhelage und Umkehrpunkt
+! Dort ist die Spannenergie null und die ganze Energie Bewegungsenergie.
+P# Eine Schwingung verläuft nach $s(t)=0{,}2\cdot\sin(5t)$ (in m und s). Wie gross ist $v_{max}$ in $\mathrm{m/s}$? :: 1 ! $v_{max}=\hat s\,\omega=0{,}2\cdot 5=1$.
+P# Eine Feder mit $D=200\ \mathrm{N/m}$ schwingt mit der Amplitude $10$ cm. Wie gross ist die Schwingungsenergie in J? :: 1 ! $E=\frac12\cdot 200\cdot 0{,}1^2=1$.
+W Die Periodendauer eines Federpendels hängt nicht von der Amplitude ab. :: In $T=2\pi\sqrt{\frac{m}{D}}$ kommt $\hat s$ nicht vor.
+W Am Umkehrpunkt ist die Beschleunigung am grössten. :: Dort ist $|s|=\hat s$, also auch $|\ddot s|=\omega^2 |s|$ am grössten.
+F In der Ruhelage ist die Kraft auf das Federpendel am grössten. :: Dort ist $s=0$, also $F=0$. Nur das Tempo ist am grössten.
+F Doppelte Amplitude gibt doppelte Schwingungsenergie. :: $E\sim\hat s^2$: Die Energie wird viermal so gross.
+C Die grösste Auslenkung einer Schwingung heisst ___. :: Amplitude :: Fremdwort mit A.
+O Ordne die Herleitung der Periodendauer :: Rückstellkraft $F=-Ds$ aufschreiben :: mit $F=m\ddot s$ die Gleichung aufstellen :: $s=\hat s\sin(\omega t)$ zweimal ableiten und einsetzen :: $\omega=\sqrt{\frac{D}{m}}$ ablesen :: $T=\frac{2\pi}{\omega}$ bilden
+Z Ein Körper wird am Umkehrpunkt $s=\hat s$ losgelassen. Welche Funktion passt?
++ $s(t)=\hat s\cos(\omega t)$
+- $s(t)=\hat s\sin(\omega t)$
+- $s(t)=-\hat s\cos(\omega t)$
+! Nur $\cos 0=1$ gibt zur Zeit $t=0$ die Auslenkung $\hat s$.
+X Ein Oszillator erfüllt $\ddot s+16s=0$ (SI-Einheiten). Wie gross ist $T$?
++ $\frac{\pi}{2}$ s
+- $\frac{\pi}{8}$ s
+- $8\pi$ s
+! $\omega=4$, also $T=\frac{2\pi}{4}=\frac{\pi}{2}$.
+X Was bedeutet das Minus in $F=-D\cdot s$?
++ Die Kraft zeigt gegen die Auslenkung
+- Die Kraft bremst den Körper immer ab
+- Die Kraft ist immer negativ
+! Ist $s$ negativ, ist $F$ positiv. Auf dem Weg zur Ruhelage beschleunigt die Kraft sogar.
+X Ein Federpendel schwingt mit $\hat s=10$ cm. Bei welcher Auslenkung sind Spann- und Bewegungsenergie gleich gross?
++ etwa bei $7{,}1$ cm
+- genau bei $5$ cm
+- genau bei $2{,}5$ cm
+! $\frac12 D s^2=\frac12\cdot\frac12 D\hat s^2$ gibt $s=\frac{\hat s}{\sqrt 2}\approx 7{,}1$ cm.
+X Ein Federpendel wird auf den Mond gebracht. Was geschieht mit $T$?
++ $T$ bleibt gleich
+- $T$ wird grösser
+- $T$ wird kleiner
+! In $T=2\pi\sqrt{\frac{m}{D}}$ kommt $g$ nicht vor.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+TPL 1:t2 1:t3 ~1:t4 ~1:t5 1:h1 1:h2 1:h3 1:h4
+
+== Mathematisches und physisches Pendel
+FROM 2 3
+HOOK Ein Kind und eine erwachsene Person schaukeln auf gleichen Schaukeln im gleichen Takt. Die Masse spielt keine Rolle.
+GOAL Du leitest $T$ für das Fadenpendel her und berechnest damit auch ausgedehnte Körper.
+T Das **mathematische Pendel** ist ein Modell: eine Punktmasse an einem masselosen Faden der Länge $l$. Zur Ruhelage zieht nur der Teil des Gewichts längs der Bahn: $F=-m\,g\,\sin\varphi$. Der Weg auf dem Bogen ist $l\,\varphi$, die Beschleunigung also $l\,\ddot\varphi$.
+T Aus $m\,l\,\ddot\varphi=-m\,g\,\sin\varphi$ kürzt sich die Masse weg. Streng genommen ist das keine harmonische Schwingung, denn $\sin\varphi$ ist nicht proportional zu $\varphi$. Für **kleine Winkel** gilt im Bogenmass aber $\sin\varphi\approx\varphi$. Dann steht da $\ddot\varphi+\frac gl\,\varphi=0$ und $T=2\pi\sqrt{\frac lg}$.
+T Ein **physisches Pendel** (auch physikalisches Pendel) ist ein ausgedehnter Körper, der um eine Achse pendelt. Hier zählt das Drehmoment, also Kraft mal Hebelarm: $M=-m\,g\,d\,\sin\varphi$, mit dem Abstand $d$ von der Achse zum Schwerpunkt. Aus $F=m\cdot a$ wird $M=I\cdot\ddot\varphi$. Das **Trägheitsmoment** $I$ sagt, wie träge der Körper gegen Drehung ist. In vielen Büchern heisst es $J$.
+T Wieder mit kleinen Winkeln folgt $T=2\pi\sqrt{\frac{I}{m\,g\,d}}$. Ein Fadenpendel mit gleicher Schwingungsdauer hätte die **reduzierte Pendellänge** $l_r=\frac{I}{m\,d}$.
+K Fadenpendel: $T=2\pi\sqrt{\frac lg}$, unabhängig von der Masse.
+K Die Formeln gelten nur für kleine Ausschläge.
+K Physisches Pendel: gleiche Formel mit $l_r=\frac{I}{m\,d}$ statt $l$.
+E Stab am Ende :: Für einen Stab, der an einem Ende hängt, ist $I=\frac13 m L^2$ und $d=\frac L2$. Also $l_r=\frac23 L$.
+D mathematisches Pendel :: Punktmasse an einem masselosen Faden, schwingt reibungsfrei
+D physisches Pendel :: ausgedehnter starrer Körper, der um eine Achse neben seinem Schwerpunkt pendelt
+D reduzierte Pendellänge :: Länge des Fadenpendels, das gleich schnell schwingt wie das physische Pendel
+D Trägheitsmoment :: Mass für die Trägheit gegen Drehung, Einheit $\mathrm{kg\,m^2}$
+M Fadenpendel :: T=2\pi\sqrt{\frac{l}{g}} :: Für kleine Winkel, etwa bis $10^\circ$.
+M Physisches Pendel :: T=2\pi\sqrt{\frac{I}{m\,g\,d}} :: $I$ um die Aufhängeachse, $d$ von der Achse zum Schwerpunkt.
+M Reduzierte Pendellänge :: l_r=\frac{I}{m\,d} :: Einsetzen in die Formel des Fadenpendels.
+B Ein pendelnder Massstab :: Ein Stab der Länge $1{,}2$ m hängt an einem Ende ($I=\frac13 mL^2$). Wie gross ist $T$? ($g=9{,}81\ \mathrm{m/s^2}$) :: $T\approx 1{,}79$ s
+B> Abstand zum Schwerpunkt. :: d=\frac{1{,}2}{2}=0{,}6\ \mathrm{m}
+B> Reduzierte Länge, die Masse kürzt sich. :: l_r=\frac{\frac13\cdot 1{,}2^2}{0{,}6}=0{,}8\ \mathrm{m}
+B> In die Pendelformel einsetzen. :: T=2\pi\sqrt{\frac{0{,}8}{9{,}81}}\approx 1{,}79\ \mathrm{s}
+S Das Fadenpendel
+N Die Näherung ist gut: Für $5^\circ=0{,}0873$ ist $\sin 5^\circ=0{,}0872$. Bei $60^\circ=1{,}047$ ist der Sinus aber nur $0{,}866$. Dort schwingt das Pendel merklich **langsamer** als nach der Formel.
+N Mit einem Pendel kannst du $g$ messen: $g=\frac{4\pi^2 l}{T^2}$. Für $T$ misst du am besten zehn Schwingungen und teilst durch zehn.
+Q Ein Fadenpendel soll doppelt so lange Perioden haben. Wie musst du die Länge ändern?
++ viermal so lang
+- doppelt so lang
+- halb so lang
+! $T\sim\sqrt l$. Für den Faktor $2$ muss $l$ um $2^2=4$ wachsen.
+P Warum kürzt sich die Masse beim Fadenpendel weg?
++ Gewicht und Trägheit wachsen beide mit $m$
+- Der Faden trägt das ganze Gewicht
+- Bei kleinen Winkeln wirkt keine Gewichtskraft
+! Links steht $m\,l\,\ddot\varphi$, rechts $-m\,g\,\sin\varphi$: $m$ kommt auf beiden Seiten vor.
+P# Ein Pendel braucht für $10$ Schwingungen $25$ s. Wie gross ist $T$ in s? :: 2.5 ! $25:10=2{,}5$.
+S Körper mit Ausdehnung
+N Beim physischen Pendel musst du **zwei Dinge** kennen: das Trägheitsmoment um die Achse und den Abstand des Schwerpunkts. Der pendelnde Stab schwingt schneller als ein Fadenpendel gleicher Länge, denn $l_r=\frac23 L$ ist kürzer als $L$.
+Q Ein Stab mit $L=0{,}9$ m pendelt um sein Ende. Welches Fadenpendel schwingt gleich schnell?
++ eines mit $0{,}60$ m
+- eines mit $0{,}90$ m
+- eines mit $0{,}45$ m
+! $l_r=\frac23\cdot 0{,}9=0{,}6$ m. Der halbe Stab ($0{,}45$ m) ist nur der Schwerpunktsabstand.
+P# Ein Körper mit $2$ kg hat um die Achse $I=0{,}6\ \mathrm{kg\,m^2}$. Der Schwerpunkt liegt $0{,}5$ m von der Achse weg. Wie gross ist $l_r$ in m? :: 0.6 ! $l_r=\frac{0{,}6}{2\cdot 0{,}5}=0{,}6$.
+W Ein Pendel schwingt auf dem Mond langsamer als auf der Erde. :: $g$ ist kleiner, also wird $T=2\pi\sqrt{\frac lg}$ grösser.
+W Für kleine Winkel im Bogenmass gilt $\sin\varphi\approx\varphi$. :: Nur so wird die Pendelgleichung zur Schwingungsgleichung.
+F Ein schwereres Fadenpendel schwingt schneller. :: Die Masse kürzt sich aus der Gleichung weg.
+F Beim physischen Pendel ist $d$ die ganze Länge des Körpers. :: $d$ ist der Abstand von der Achse zum Schwerpunkt.
+C Ein ausgedehnter Körper, der um eine Achse schwingt, heisst ___ Pendel. :: physisches | physikalisches :: Gegenstück zum mathematischen Pendel.
+Z Welche Grösse ändert die Schwingungsdauer eines Fadenpendels?
++ die Fadenlänge
+- die Masse der Kugel
+- die Amplitude, solange sie klein ist
+! In $T=2\pi\sqrt{\frac lg}$ stehen nur $l$ und $g$.
+X Ein Fadenpendel hat $T=2$ s. Der Faden wird auf ein Viertel gekürzt. Wie gross ist $T$ jetzt?
++ $1$ s
+- $0{,}5$ s
+- $4$ s
+! $\sqrt{\frac14}=\frac12$, also halb so lang.
+X Warum ist ein Pendel bei grossen Ausschlägen nicht harmonisch?
++ Die Rückstellkraft wächst mit $\sin\varphi$, nicht mit $\varphi$
+- Die Masse lässt sich nicht mehr wegkürzen
+- Das Gewicht wirkt dann nicht mehr senkrecht nach unten
+! Harmonisch verlangt Proportionalität zur Auslenkung.
+X Welche Gleichung gilt für ein physisches Pendel bei kleinen Winkeln?
++ $I\,\ddot\varphi=-m\,g\,d\,\varphi$
+- $I\,\ddot\varphi=m\,g\,d\,\varphi$
+- $m\,\ddot\varphi=-I\,g\,d\,\varphi$
+! Trägheitsmoment mal Winkelbeschleunigung gleich rücktreibendes Drehmoment.
+X Ein Fadenpendel mit $l=1$ m schwingt an zwei Orten. Ort B hat ein Viertel der Fallbeschleunigung von Ort A. Was gilt für die Periodendauer?
++ $T_B=2\,T_A$
+- $T_B=4\,T_A$
+- $T_B=\frac12\,T_A$
+! $T\sim\frac{1}{\sqrt g}$: Ein Viertel von $g$ gibt den Faktor $\sqrt 4=2$.
+FIG 2.0 intro
+FIG 2.1 0 :: Nur der Anteil $mg\sin\varphi$ längs der Bahn treibt zurück. Der andere Anteil spannt bloss den Faden. ($\varphi$ übertrieben gezeichnet) :: $\alpha$ => $\varphi$; $mg\sin\alpha$ => $mg\sin\varphi$; $mg\cos\alpha$ => $mg\cos\varphi$
+FIG 2.2 1
+TPL 2:t6 2:t7 2:t8 ~2:t9 2:h1 2:h2 2:h3 2:h4

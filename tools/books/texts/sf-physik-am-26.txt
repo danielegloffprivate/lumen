@@ -1,0 +1,162 @@
+# Das Wasserstoffatom nach Bohr | ⚛️
+SUM Bahnen und Energieniveaus des Wasserstoffs beschreiben und daraus die Linien im Spektrum berechnen.
+SRC Wikipedia – Bohrsches Atommodell | https://de.wikipedia.org/wiki/Bohrsches_Atommodell
+SRC Wikipedia – Rydberg-Formel | https://de.wikipedia.org/wiki/Rydberg-Formel
+LIC CC BY-SA 4.0
+
+== Bohrs Bahnen und Energien
+FROM 1
+HOOK Ein kreisendes Elektron müsste dauernd strahlen und in den Kern stürzen. Atome sind aber stabil. Bohr fand 1913 einen Ausweg.
+GOAL Du nennst Bohrs Annahmen und berechnest Bahnradien und Energien im Wasserstoffatom.
+T Im Wasserstoffatom umkreist ein Elektron ein Proton. Nach der klassischen Physik sendet jede beschleunigte Ladung Strahlung aus. Das Elektron würde Energie verlieren und in den Kern fallen. Das geschieht offensichtlich **nicht**.
+T Bohr nahm an: Das Elektron darf nur auf **bestimmten Bahnen** laufen und strahlt dort nicht. Erlaubt sind Bahnen, deren Drehimpuls ein Vielfaches von $\hbar=\frac{h}{2\pi}$ ist: $m_e\,v\,r=n\,\hbar$. Die Zahl $n=1,2,3,\dots$ heisst **Hauptquantenzahl**.
+T Dazu kommt die elektrische Anziehung als Zentripetalkraft. Beides zusammen gibt die Radien $r_n=n^2\cdot r_1$ mit $r_1=52{,}9$ pm (**bohrscher Radius**) und die Energien $E_n=-\frac{13{,}6\ \mathrm{eV}}{n^2}$. Die Energie ist **negativ**, weil das Elektron gebunden ist. Null gilt für ein freies, ruhendes Elektron.
+T Der Zustand $n=1$ heisst **Grundzustand**, alle anderen sind **angeregt**. Um das Elektron ganz abzulösen (**Ionisation**), braucht es aus dem Grundzustand $13{,}6$ eV.
+T Das Modell ist heute überholt. Es gibt keine scharfen Bahnen, das verbietet die Unschärferelation. Und es gelingt nur für Atome und Ionen mit **einem** Elektron. Die Energien beim Wasserstoff stimmen aber sehr gut.
+K $r_n=n^2\cdot 52{,}9$ pm: Die Bahnen wachsen mit dem Quadrat.
+K $E_n=-\frac{13{,}6\ \mathrm{eV}}{n^2}$: Die Stufen rücken nach oben zusammen.
+K Gequantelt heisst: nur bestimmte Werte sind erlaubt.
+E Treppe der Energien :: $n=1$: $-13{,}6$ eV. $n=2$: $-3{,}4$ eV. $n=3$: $-1{,}51$ eV. $n=4$: $-0{,}85$ eV.
+D Hauptquantenzahl :: Nummer $n$ der erlaubten Bahn, $n=1,2,3,\dots$
+D Grundzustand :: Zustand mit der kleinsten Energie, beim Wasserstoff $n=1$
+D angeregter Zustand :: Zustand mit mehr Energie als der Grundzustand
+D Ionisation :: vollständiges Ablösen eines Elektrons vom Atom
+D bohrscher Radius :: Radius der innersten Bahn im Wasserstoffatom, $52{,}9$ pm
+M Quantenbedingung :: m_e\,v\,r=n\cdot\frac{h}{2\pi} :: Nur diese Drehimpulse sind erlaubt.
+M Bahnradius :: r_n=n^2\cdot 52{,}9\ \mathrm{pm} :: Gilt für Wasserstoff.
+M Energieniveau :: E_n=-\frac{13{,}6\ \mathrm{eV}}{n^2} :: Gesamtenergie des Elektrons auf Bahn $n$.
+B Woher die Radien kommen :: Leite $r_n\sim n^2$ aus Kraft und Quantenbedingung her. :: $r_n=n^2\cdot\frac{4\pi\varepsilon_0\hbar^2}{m_e\,e^2}$
+B> Anziehung gleich Zentripetalkraft. :: \frac{e^2}{4\pi\varepsilon_0\,r^2}=\frac{m_e\,v^2}{r}
+B> Quantenbedingung nach $v$ auflösen. :: v=\frac{n\,\hbar}{m_e\,r}
+B> Einsetzen. :: \frac{e^2}{4\pi\varepsilon_0\,r^2}=\frac{n^2\,\hbar^2}{m_e\,r^3}
+B> Nach $r$ auflösen. Für $n=1$ kommen $52{,}9$ pm heraus. :: r=n^2\cdot\frac{4\pi\varepsilon_0\,\hbar^2}{m_e\,e^2}
+S Nur bestimmte Bahnen
+N Es gibt eine anschauliche Deutung mit der Materiewelle: Aus $m_evr=n\hbar$ und $\lambda=\frac{h}{m_ev}$ folgt $2\pi r=n\,\lambda$. Auf die Bahn passen genau **$n$ ganze Wellenlängen**, wie bei einer geschlossenen stehenden Welle.
+Q# Wievielmal so gross wie der Radius der innersten Bahn ist im Wasserstoffatom der Radius der Bahn $n=4$? :: 16 ! $r_n=n^2r_1$.
+P Was wäre ohne Bohrs Annahme mit dem Elektron geschehen, klassisch gedacht?
++ Es strahlt Energie ab und stürzt in den Kern
+- Es fliegt sofort vom Kern weg
+- Es bleibt auf jeder beliebigen Bahn stabil
+! Eine kreisende Ladung ist beschleunigt und strahlt.
+S Die Energietreppe
+N Je **höher** $n$, desto näher liegt die Energie bei null und desto lockerer ist das Elektron gebunden. Vom Niveau $n$ aus braucht es zum Ablösen genau $\frac{13{,}6}{n^2}$ eV.
+Q# Wie viel Energie in eV braucht es, um das Elektron im Wasserstoffatom aus $n=2$ ganz abzulösen? :: 3.4 ! $\frac{13{,}6}{4}$.
+P Warum sind die Energien $E_n$ negativ?
++ Das Elektron ist gebunden, null gilt für ein freies
+- Das Elektron hat eine negative Ladung
+- Das Elektron bewegt sich gegen den Uhrzeigersinn
+! Man muss Energie zuführen, um es zu befreien.
+W Im Grundzustand hat das Elektron des Wasserstoffatoms die kleinste Energie. :: $E_1=-13{,}6$ eV, alle anderen Werte sind grösser.
+W Auf die Bahn $n$ passen genau $n$ Wellenlängen der Materiewelle. :: Das folgt aus der Quantenbedingung.
+F Die Abstände zwischen den Energieniveaus sind alle gleich gross. :: Von $n=1$ zu $2$ sind es $10{,}2$ eV, von $2$ zu $3$ nur $1{,}89$ eV.
+F Bohrs Modell beschreibt alle Atome genau. :: Es gelingt nur mit einem einzigen Elektron, und scharfe Bahnen gibt es nicht.
+C Der Zustand mit der kleinsten Energie heisst ___. :: Grundzustand :: Gegenteil von angeregter Zustand.
+Z Welche Werte kann die Hauptquantenzahl $n$ haben?
++ $1, 2, 3, \dots$
+- jede positive Zahl
+- $0{,}5;\ 1;\ 1{,}5;\dots$
+! Nur ganze Zahlen ab eins.
+X Ein Wasserstoffatom hat die Energie $-0{,}85$ eV. In welchem Zustand ist es?
++ $n=4$
+- $n=2$
+- $n=16$
+! $\frac{13{,}6}{0{,}85}=16=n^2$.
+X Auf welcher Bahn ist das Elektron am schnellsten?
++ auf $n=1$
+- auf der äussersten Bahn
+- Es ist auf allen gleich schnell
+! Aus $v=\frac{n\hbar}{m_er}$ und $r\sim n^2$ folgt $v\sim\frac1n$.
+X Ein Wasserstoffatom im Grundzustand verschluckt ein Photon mit $15$ eV. Was geschieht?
++ Es wird ionisiert, das Elektron fliegt mit $1{,}4$ eV weg
+- Es springt auf $n=2$ und behält den Rest
+- Gar nichts, die Energie passt zu keinem Niveau
+! Oberhalb von $13{,}6$ eV ist jede Energie möglich, der Überschuss wird Bewegungsenergie.
+X Welcher Einwand gegen Bohrs Modell ist berechtigt?
++ Scharfe Bahnen widersprechen der Unschärferelation
+- Die Energien des Wasserstoffs sind alle falsch
+- Elektronen haben keine Welleneigenschaften
+! Die Energien stimmen sehr gut, die Bahnen sind nur ein Bild.
+FIG 1.1 1
+TPL 1:t1 1:t2 1:t3 1:h3
+
+== Das Spektrum des Wasserstoffs
+FROM 2 1
+HOOK Jedes Element hat einen Strichcode aus Licht. So fand man Helium zuerst auf der Sonne und erst später auf der Erde.
+GOAL Du berechnest Photonenenergien und Wellenlängen der Wasserstofflinien.
+T Leuchtender Wasserstoff sendet nicht alle Farben aus, sondern nur einzelne **Spektrallinien**. Bohrs Erklärung: Fällt ein Elektron von einem höheren Niveau $n_2$ auf ein tieferes $n_1$, sendet das Atom **ein Photon** aus. Seine Energie ist genau der Unterschied der Niveaus.
+T $\Delta E=13{,}6\ \mathrm{eV}\cdot\left(\frac{1}{n_1^2}-\frac{1}{n_2^2}\right)=h\,f$. Für die Wellenlänge gilt die **Rydberg-Formel**: $\frac1\lambda=R_H\left(\frac{1}{n_1^2}-\frac{1}{n_2^2}\right)$ mit $R_H=1{,}097\cdot 10^7\ \mathrm{m^{-1}}$.
+T Linien mit gleichem Ziel bilden eine **Serie**. Zu $n_1=1$ gehört die **Lyman-Serie** im Ultravioletten, zu $n_1=2$ die **Balmer-Serie**. Von ihr sind vier Linien gut sichtbar: $656$ nm (rot), $486$ nm (blaugrün), $434$ nm und $410$ nm (violett). Zu $n_1=3$ gehört die Paschen-Serie im Infraroten.
+T Umgekehrt kann ein Atom ein Photon **verschlucken** (Absorption), aber nur, wenn die Energie genau zu einem Sprung nach oben passt. Darum fehlen im Sternenlicht einzelne Farben: dunkle Linien an denselben Stellen.
+K Sprung nach unten: Photon wird ausgesandt. Nach oben: Photon wird verschluckt.
+K Grosser Energiesprung, kurze Wellenlänge.
+K Sichtbar sind die Sprünge auf $n=2$.
+E Rote Linie :: Von $3$ nach $2$: $\Delta E=13{,}6\left(\frac14-\frac19\right)=1{,}89$ eV, das gibt $\lambda\approx 656$ nm. Diese Farbe leuchtet auch in grossen Gaswolken im All.
+D Spektrallinie :: Licht einer einzelnen Wellenlänge, das zu einem bestimmten Sprung im Atom gehört
+D Emission :: Aussenden eines Photons beim Sprung auf ein tieferes Niveau
+D Absorption :: Verschlucken eines Photons beim Sprung auf ein höheres Niveau
+D Balmer-Serie :: alle Linien des Wasserstoffs, deren Sprung auf $n=2$ endet
+M Energie des Photons :: \Delta E=13{,}6\ \mathrm{eV}\left(\frac{1}{n_1^2}-\frac{1}{n_2^2}\right) :: $n_2$ ist das höhere Niveau.
+M Rydberg-Formel :: \frac1\lambda=R_H\left(\frac{1}{n_1^2}-\frac{1}{n_2^2}\right) :: $R_H=1{,}097\cdot 10^7\ \mathrm{m^{-1}}$.
+B Die blaugrüne Linie :: Welche Wellenlänge gehört zum Sprung von $n=4$ auf $n=2$? :: rund $486$ nm
+B> Klammer. :: \frac14-\frac{1}{16}=\frac{3}{16}=0{,}1875
+B> Rydberg-Formel. :: \frac1\lambda=1{,}097\cdot 10^7\cdot 0{,}1875\approx 2{,}057\cdot 10^6\ \mathrm{m^{-1}}
+B> Kehrwert. :: \lambda\approx 4{,}86\cdot 10^{-7}\ \mathrm m
+S Sprünge nach unten
+N Die **grösste** Energie einer Serie gehört zum Sprung von ganz oben ($n_2\to\infty$). Bei der Balmer-Serie sind das $3{,}4$ eV oder $365$ nm. Dort häufen sich die Linien.
+Q Welcher Sprung im Wasserstoffatom sendet das Photon mit der meisten Energie aus?
++ von $n=2$ auf $n=1$
+- von $n=3$ auf $n=2$
+- von $n=6$ auf $n=2$
+! $10{,}2$ eV. Alle Sprünge auf $n=2$ haben höchstens $3{,}4$ eV.
+P# Ein Elektron springt im Wasserstoffatom von $n=2$ auf $n=1$. Wie gross ist die Energie des Photons in eV? ($E_1=-13{,}6$ eV) :: 10.2 ! $13{,}6\cdot\left(1-\frac14\right)$.
+P Angeregte Wasserstoffatome sind alle im Zustand $n=3$. Wie viele verschiedene Linien können sie aussenden, bis alle im Grundzustand sind?
++ $3$
+- $2$
+- $1$
+! Möglich sind $3\to2$, $2\to1$ und $3\to1$.
+S Nach oben geht es nur passend
+N Kaltes Wasserstoffgas ist für sichtbares Licht **durchsichtig**: Seine Atome sind im Grundzustand, und der kleinste Sprung braucht $10{,}2$ eV. Sichtbare Photonen haben höchstens rund $3{,}3$ eV.
+Q Ein Photon mit $11$ eV trifft auf ein Wasserstoffatom im Grundzustand ($E_2-E_1=10{,}2$ eV, $E_3-E_1=12{,}1$ eV). Was geschieht?
++ Es wird nicht verschluckt
+- Das Atom springt auf $n=2$
+- Das Atom wird ionisiert
+! Die Energie muss genau passen.
+P Woher kommen die dunklen Linien im Spektrum der Sonne?
++ Atome in der Hülle verschlucken passende Photonen
+- Die Sonne ist an einigen Stellen kalt
+- Das Prisma lässt einzelne Farben nicht durch
+! So erkennt man die Elemente in der Sonnenhülle.
+W Emissions- und Absorptionslinien eines Elements liegen bei denselben Wellenlängen. :: Es sind dieselben Niveaus, nur die Richtung des Sprungs ist umgekehrt.
+W Die Lyman-Serie liegt im Ultravioletten. :: Ihre Photonen haben mindestens $10{,}2$ eV.
+F Beim Sprung auf ein höheres Niveau sendet das Atom ein Photon aus. :: Nach oben braucht es Energie, das Photon wird verschluckt.
+F Je grösser der Energiesprung, desto grösser die Wellenlänge. :: $\lambda=\frac{hc}{\Delta E}$, also desto kleiner.
+C Alle Sprünge auf $n=2$ bilden die ___-Serie. :: Balmer :: Nach einem Schweizer Lehrer aus Basel.
+O Ordne den Weg zur Wellenlänge einer Linie :: Anfangs- und Zielniveau bestimmen :: die Kehrwerte der Quadrate voneinander abziehen :: mit der Rydberg-Konstante multiplizieren :: den Kehrwert nehmen
+Z Was geschieht, wenn ein Elektron auf ein tieferes Niveau springt?
++ Das Atom sendet ein Photon aus
+- Das Atom verschluckt ein Photon
+- Das Atom verliert das Elektron
+! Der Energieunterschied wird als Licht abgegeben.
+X Eine Linie des Wasserstoffs hat die Photonenenergie $2{,}55$ eV und endet auf $n=2$. Wo begann der Sprung?
++ bei $n=4$
+- bei $n=3$
+- bei $n=5$
+! $-3{,}4+2{,}55=-0{,}85$ eV, das ist $n=4$.
+X Welche Wellenlänge gehört zum Sprung von $n=2$ auf $n=1$? ($R_H=1{,}097\cdot 10^7\ \mathrm{m^{-1}}$)
++ rund $122$ nm
+- rund $365$ nm
+- rund $656$ nm
+! $\frac{1}{1{,}097\cdot 10^7\cdot 0{,}75}$.
+X Warum sind die Wasserstofflinien ein Beleg für gequantelte Energien?
++ Es kommen nur bestimmte Wellenlängen vor
+- Es kommen alle Wellenlängen gleich stark vor
+- Die Linien ändern sich mit der Gasmenge
+! Nur bestimmte Differenzen sind möglich.
+X Wie viele verschiedene Linien sind möglich, wenn die Atome im Zustand $n=4$ starten?
++ $6$
+- $3$
+- $4$
+! Jedes Paar aus vier Niveaus: $\frac{4\cdot 3}{2}$.
+FIG 1.0 intro
+FIG 1.2 0
+TPL 1:t4 1:t5 1:t6 1:h1 1:h2 1:h4

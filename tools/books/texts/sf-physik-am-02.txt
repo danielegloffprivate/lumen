@@ -1,0 +1,167 @@
+# Gedämpfte und erzwungene Schwingung, Resonanz | 🌉
+SUM Reibung und Antrieb in die Schwingungsgleichung einbauen und daraus Abklingen, Grenzfall und Resonanz erklären.
+SRC Wikipedia – Schwingung | https://de.wikipedia.org/wiki/Schwingung
+SRC Wikipedia – Resonanz | https://de.wikipedia.org/wiki/Resonanz
+SRC Wikipedia – Erzwungene Schwingung | https://de.wikipedia.org/wiki/Erzwungene_Schwingung
+LIC CC BY-SA 4.0
+
+== Freie und gedämpfte Schwingung
+FROM 1
+HOOK Ohne Stossdämpfer würde dein Auto nach jedem Schlagloch noch lange weiterwippen.
+GOAL Du stellst die Differentialgleichung mit Reibung auf und unterscheidest drei Fälle der Dämpfung.
+T Eine **freie Schwingung** läuft nach dem Anstossen von selbst weiter. Ohne Reibung gilt $m\,\ddot x+k\,x=0$ mit $\omega_0=\sqrt{\frac km}$. Die Federkonstante heisst hier $k$ (bisher $D$), die Auslenkung $x$. $\omega_0$ heisst **Eigenkreisfrequenz**.
+T In Wirklichkeit bremst Reibung. Oft ist sie proportional zur Geschwindigkeit: $F_R=-d\cdot\dot x$. Dann heisst die Gleichung $m\,\ddot x+d\,\dot x+k\,x=0$. Mit der **Abklingkonstante** $\delta=\frac{d}{2m}$ wird daraus $\ddot x+2\delta\,\dot x+\omega_0^2\,x=0$.
+T Ist die Dämpfung schwach ($\delta<\omega_0$), ist die Lösung $x(t)=x_0\,e^{-\delta t}\cos(\omega_d t+\varphi_0)$. Die Ausschläge liegen zwischen den **Hüllkurven** $\pm x_0e^{-\delta t}$. Das System schwingt etwas langsamer als ohne Reibung: $\omega_d=\sqrt{\omega_0^2-\delta^2}$.
+T Bei $\delta>\omega_0$ schwingt nichts mehr: Der Körper kriecht zur Ruhelage zurück (**Kriechfall**). Genau dazwischen, bei $\delta=\omega_0$, liegt der **aperiodische Grenzfall**. So kommt der Körper ohne Hin- und Herschwingen am schnellsten zur Ruhe. Das will man bei Türschliessern und Stossdämpfern.
+K Schwingfall $\delta<\omega_0$, Grenzfall $\delta=\omega_0$, Kriechfall $\delta>\omega_0$.
+K Die Amplitude fällt exponentiell: nach gleichen Zeiten immer um denselben Faktor.
+E Abklingen :: $x_0=10$ cm und $\delta=0{,}5\ \mathrm{s^{-1}}$: Nach $2$ s sind noch $10\cdot e^{-1}\approx 3{,}7$ cm übrig.
+D freie Schwingung :: Schwingung ohne Antrieb von aussen nach einem einmaligen Anstoss
+D Abklingkonstante :: $\delta=\frac{d}{2m}$, sagt, wie rasch die Amplitude kleiner wird, Einheit $\mathrm{s^{-1}}$
+D Hüllkurve :: Kurve $\pm x_0e^{-\delta t}$, zwischen der die Ausschläge liegen
+D aperiodischer Grenzfall :: Dämpfung mit $\delta=\omega_0$, schnellste Rückkehr ohne Überschwingen
+M Gedämpfte Schwingung :: \ddot x+2\delta\,\dot x+\omega_0^2\,x=0 :: $\delta=\frac{d}{2m}$ und $\omega_0=\sqrt{\frac km}$.
+M Schwingfall :: x(t)=x_0\,e^{-\delta t}\cos(\omega_d t+\varphi_0) :: Für $\delta<\omega_0$.
+M Gedämpfte Kreisfrequenz :: \omega_d=\sqrt{\omega_0^2-\delta^2} :: Immer kleiner als $\omega_0$.
+B Welcher Fall ist es? :: $m=2$ kg, $k=50\ \mathrm{N/m}$, $d=12\ \mathrm{kg/s}$. Schwingt das System, und wenn ja wie? :: Schwingfall mit $\omega_d=4\ \mathrm{s^{-1}}$
+B> Eigenkreisfrequenz. :: \omega_0=\sqrt{\frac{50}{2}}=5\ \mathrm{s^{-1}}
+B> Abklingkonstante. :: \delta=\frac{12}{2\cdot 2}=3\ \mathrm{s^{-1}}
+B> Vergleichen. :: \delta=3<\omega_0=5
+B> Gedämpfte Kreisfrequenz. :: \omega_d=\sqrt{25-9}=4\ \mathrm{s^{-1}}
+S Die Reibung in der Gleichung
+N Jeder Summand in $m\ddot x+d\dot x+kx=0$ hat eine **Bedeutung**: $m\ddot x$ ist die Trägheit, $d\dot x$ die Reibung, $kx$ die Federkraft. Die Reibung zeigt immer gegen die Geschwindigkeit, darum entzieht sie in jedem Moment Energie.
+Q Was beschreibt der Summand $d\,\dot x$?
++ eine Reibung, die mit dem Tempo wächst
+- eine Reibung, die immer gleich gross ist
+- eine Kraft, die mit der Auslenkung wächst
+! $\dot x$ ist die Geschwindigkeit. Mit $x$ wächst nur die Federkraft $kx$.
+P# Ein Körper mit $4$ kg schwingt mit der Dämpfungskonstante $d=8\ \mathrm{kg/s}$. Wie gross ist $\delta$ in $\mathrm{s^{-1}}$? :: 1 ! $\delta=\frac{8}{2\cdot 4}=1$.
+P Nach $3$ s ist die Amplitude auf die Hälfte gesunken. Wie gross ist sie nach $9$ s?
++ ein Achtel des Anfangswerts
+- ein Sechstel des Anfangswerts
+- null
+! Alle $3$ s halbiert sie sich: $\frac12\cdot\frac12\cdot\frac12=\frac18$.
+S Die drei Fälle
+N Denk an eine Tür mit Türschliesser. **Zu schwach** gedämpft schlägt sie über die Endlage hinaus. **Zu stark** gedämpft braucht sie ewig. Im Grenzfall schliesst sie rasch und ruhig.
+Q Ein Zeiger hat $\omega_0=6\ \mathrm{s^{-1}}$ und $\delta=8\ \mathrm{s^{-1}}$. Was macht er nach dem Auslenken?
++ Er kriecht ohne Schwingen zurück
+- Er schwingt mit kleiner werdender Amplitude
+- Er schwingt mit $\omega_d=10\ \mathrm{s^{-1}}$
+! $\delta>\omega_0$ ist der Kriechfall.
+P# Ein System hat $\omega_0=13\ \mathrm{s^{-1}}$ und $\delta=5\ \mathrm{s^{-1}}$. Wie gross ist $\omega_d$ in $\mathrm{s^{-1}}$? :: 12 ! $\sqrt{169-25}=\sqrt{144}=12$.
+W Eine gedämpfte Schwingung ist langsamer als dieselbe Schwingung ohne Reibung. :: $\omega_d=\sqrt{\omega_0^2-\delta^2}$ ist kleiner als $\omega_0$.
+W Im aperiodischen Grenzfall ist $\delta=\omega_0$. :: Dann ist $\omega_d=0$: Es gibt keine Schwingung mehr.
+F Je stärker die Dämpfung, desto schneller ist ein Körper immer in Ruhe. :: Im Kriechfall dauert es wieder länger als im Grenzfall.
+F Die Amplitude nimmt in jeder Sekunde um gleich viele Zentimeter ab. :: Sie nimmt um gleich viele Prozent ab.
+C Die Kurve $x_0e^{-\delta t}$, welche die Ausschläge begrenzt, heisst ___. :: Hüllkurve :: Zusammengesetztes Wort für die Grenzlinie aussen.
+Z Welche Dämpfung passt zu einem guten Stossdämpfer?
++ ungefähr $\delta=\omega_0$
+- $\delta$ fast null
+- $\delta$ viel grösser als $\omega_0$
+! Im Grenzfall ist das Auto am schnellsten wieder ruhig.
+X Zu welchem Fall gehört $\ddot x+10\dot x+25x=0$?
++ zum aperiodischen Grenzfall
+- zum Schwingfall
+- zum Kriechfall
+! $2\delta=10$ gibt $\delta=5$, und $\omega_0=\sqrt{25}=5$.
+X Die Masse eines gedämpften Federpendels wird verdoppelt, $d$ bleibt gleich. Was geschieht mit $\delta$?
++ $\delta$ halbiert sich
+- $\delta$ verdoppelt sich
+- $\delta$ bleibt gleich
+! $\delta=\frac{d}{2m}$.
+X Eine Schwingung hat $\delta=0{,}1\ \mathrm{s^{-1}}$. Nach welcher Zeit ist die Hüllkurve auf $\frac1e\approx 37\,\%$ gesunken?
++ nach $10$ s
+- nach $0{,}1$ s
+- nach $37$ s
+! $e^{-\delta t}=e^{-1}$ gilt für $t=\frac1\delta=10$ s.
+X Was ist die Ursache dafür, dass die Amplitude kleiner wird?
++ Die Reibung wandelt Schwingungsenergie in Wärme um
+- Die Federkonstante nimmt mit der Zeit ab
+- Die Masse wird mit der Zeit träger
+! $k$ und $m$ sind fest. Nur die Energie nimmt ab.
+FIG 1.0 intro
+FIG 1.2 0 :: Die Ausschläge bleiben zwischen den Hüllkurven $\pm x_0e^{-\delta t}$. Hier sind nach $2$ s von $10$ cm noch $3{,}68$ cm übrig.
+FIG 1.1 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:h1 1:h2 1:h3 1:h4
+
+== Erzwungene Schwingung und Resonanz
+FROM 2 3
+HOOK Eine Schaukel bringst du mit kleinen Stössen hoch hinauf. Du musst nur den Takt treffen.
+GOAL Du erklärst mit der Differentialgleichung, warum die Amplitude bei der Eigenfrequenz so gross wird.
+T Wirkt ständig eine periodische Kraft $F_0\sin(\omega t)$, entsteht eine **erzwungene Schwingung**. Die Gleichung bekommt rechts einen Antrieb: $m\,\ddot x+d\,\dot x+k\,x=F_0\sin(\omega t)$. $\omega$ ist die Kreisfrequenz des Erregers, $\omega_0=\sqrt{\frac km}$ gehört zum System selbst.
+T Am Anfang mischt sich die abklingende Eigenschwingung darunter (**Einschwingen**). Danach schwingt das System mit der Frequenz des **Erregers**: $x(t)=A\sin(\omega t-\varphi)$. Die Amplitude $A$ ist dann konstant.
+T Wie gross $A$ wird, hängt von $\omega$ ab: $A=\frac{F_0/m}{\sqrt{(\omega_0^2-\omega^2)^2+(2\delta\omega)^2}}$. Nahe bei $\omega_0$ wird der Nenner klein und $A$ gross. Das ist **Resonanz**. Ganz genau liegt das Maximum bei $\omega_R=\sqrt{\omega_0^2-2\delta^2}$, bei schwacher Dämpfung also fast bei $\omega_0$.
+T Die Auslenkung hinkt der Kraft nach. Bei sehr langsamem Antrieb ist die Verspätung fast null, bei $\omega=\omega_0$ genau eine Viertelperiode ($90^\circ$), bei sehr schnellem Antrieb fast eine halbe ($180^\circ$). Bei $90^\circ$ schiebt die Kraft immer in Richtung der Bewegung und führt ständig Energie zu.
+K Nach dem Einschwingen gibt der Erreger die Frequenz vor.
+K Resonanz: Erregerfrequenz nahe der Eigenfrequenz, grosse Amplitude.
+K Wenig Dämpfung: hohe, schmale Spitze. Starke Dämpfung: keine Spitze mehr.
+E Schwingungstilger :: In manchen Hochhäusern hängt ein tonnenschweres Pendel. Es schwingt gegen das Gebäude und nimmt ihm im Sturm Energie ab.
+D erzwungene Schwingung :: Schwingung, die von einer periodischen Kraft von aussen angetrieben wird
+D Erregerfrequenz :: Frequenz der antreibenden Kraft
+D Einschwingvorgang :: Zeit am Anfang, bis die Eigenschwingung abgeklungen und die Amplitude konstant ist
+D Resonanz :: besonders grosse Amplitude, wenn die Erregerfrequenz nahe bei der Eigenfrequenz liegt
+M Mit Antrieb :: m\,\ddot x+d\,\dot x+k\,x=F_0\sin(\omega t) :: Trägheit, Reibung und Feder links, Antrieb rechts.
+M Amplitude :: A=\frac{F_0/m}{\sqrt{(\omega_0^2-\omega^2)^2+(2\delta\omega)^2}} :: Nach dem Einschwingen.
+M Resonanzstelle :: \omega_R=\sqrt{\omega_0^2-2\delta^2} :: Nur wenn $2\delta^2<\omega_0^2$ ist.
+M Verspätung der Auslenkung :: \tan\varphi=\frac{2\delta\omega}{\omega_0^2-\omega^2} :: $\varphi$ liegt für $\omega<\omega_0$ zwischen $0^\circ$ und $90^\circ$, für $\omega>\omega_0$ zwischen $90^\circ$ und $180^\circ$.
+B Amplitude im Resonanzfall :: $m=2$ kg, $k=200\ \mathrm{N/m}$, $\delta=0{,}5\ \mathrm{s^{-1}}$, $F_0=4$ N. Wie gross ist $A$ bei $\omega=\omega_0$, und wie gross bei sehr langsamem Antrieb? :: $20$ cm gegen $2$ cm
+B> Eigenkreisfrequenz. :: \omega_0=\sqrt{\frac{200}{2}}=10\ \mathrm{s^{-1}}
+B> Bei $\omega=\omega_0$ fällt die erste Klammer weg. :: A=\frac{F_0/m}{2\,\delta\,\omega_0}=\frac{2}{2\cdot 0{,}5\cdot 10}=0{,}2\ \mathrm{m}
+B> Sehr langsam ($\omega\to 0$): Die Kraft dehnt nur die Feder. :: A=\frac{F_0}{k}=\frac{4}{200}=0{,}02\ \mathrm{m}
+S Der Erreger gibt den Takt vor
+N Eine Waschmaschine, die auf einem Holzboden schleudert, zwingt dem Boden ihre Drehzahl auf. Der Boden hat zwar eine eigene Frequenz, aber nach kurzer Zeit schwingt er **im Takt der Maschine**.
+Q Ein System mit $f_0=3$ Hz wird mit $5$ Hz angetrieben. Mit welcher Frequenz schwingt es nach langer Zeit?
++ $5$ Hz
+- $3$ Hz
+- $4$ Hz
+! Die Eigenschwingung mit $3$ Hz klingt ab. Übrig bleibt der Takt des Erregers.
+P Was passiert beim Einschwingen?
++ Die Eigenschwingung klingt ab
+- Die Erregerfrequenz passt sich dem System an
+- Die Eigenfrequenz passt sich dem Erreger an
+! Beide Frequenzen bleiben, wie sie sind. Nur die Amplitude der Eigenschwingung verschwindet.
+S Nahe an der Eigenfrequenz
+N Ohne jede Dämpfung würde $A$ bei $\omega=\omega_0$ **immer weiter wachsen**, bis etwas bricht. Darum baut man Brücken und Maschinen so, dass die Erregung nicht die Eigenfrequenz trifft, oder man dämpft sie.
+N Im Beispiel oben ist die Amplitude in Resonanz zehnmal so gross wie bei langsamem Antrieb. Dieses Verhältnis ist $\frac{\omega_0}{2\delta}$.
+Q Wie ändert weniger Dämpfung die Resonanzkurve?
++ Die Spitze wird höher und schmaler
+- Die Spitze wird höher und breiter
+- Die Spitze wird niedriger und schmaler
+! Mit kleinem $\delta$ zählt fast nur $(\omega_0^2-\omega^2)^2$, und das ist nur ganz nahe bei $\omega_0$ klein.
+P# Ein System mit $m=1$ kg und $k=400\ \mathrm{N/m}$ ist kaum gedämpft. Bei welchem $\omega$ in $\mathrm{s^{-1}}$ tritt Resonanz auf? :: 20 ! $\omega_0=\sqrt{400}=20$.
+P# Ein Oszillator hat $\omega_0=12\ \mathrm{s^{-1}}$ und $\delta=0{,}5\ \mathrm{s^{-1}}$. Wievielmal grösser ist $A$ bei $\omega=\omega_0$ als bei sehr langsamem Antrieb? :: 12 ! $\frac{\omega_0}{2\delta}=\frac{12}{1}=12$.
+W Bei $\omega=\omega_0$ folgt die Auslenkung der Kraft um eine Viertelperiode verspätet. :: Die Phasenverschiebung ist dort $90^\circ$.
+W Bei sehr starker Dämpfung gibt es kein Resonanzmaximum. :: Ist $2\delta^2\geq\omega_0^2$, ist die Amplitude bei sehr langsamem Antrieb am grössten.
+F Resonanz braucht immer eine sehr grosse Kraft. :: Auch eine kleine Kraft führt im richtigen Takt bei jeder Periode Energie zu.
+F Nach dem Einschwingen schwingt das System mit seiner Eigenfrequenz. :: Es übernimmt die Frequenz des Erregers.
+C Die sehr grosse Amplitude bei passender Erregerfrequenz heisst ___. :: Resonanz :: Wörtlich: Widerhall.
+O Ordne, was mit einem Boden geschieht, auf dem eine Maschine anläuft :: Die Maschine übt eine periodische Kraft aus :: Eigenschwingung und Antrieb überlagern sich unregelmässig :: Die Eigenschwingung klingt ab :: Der Boden schwingt gleichmässig im Takt der Maschine
+Z Wie verhindert man Resonanzschäden an einer Brücke?
++ mit zusätzlichen Dämpfern
+- mit weniger Dämpfung
+- mit einer Eigenfrequenz im Takt der Schritte
+! Dämpfer begrenzen die Amplitude in Resonanz.
+X Bei einer Maschine ist $\omega_0=10\ \mathrm{s^{-1}}$ und $\delta=\sqrt{18}\ \mathrm{s^{-1}}$. Wie gross ist $\omega_R$?
++ $8\ \mathrm{s^{-1}}$
+- $9{,}06\ \mathrm{s^{-1}}$
+- $10\ \mathrm{s^{-1}}$
+! $\omega_R=\sqrt{100-2\cdot 18}=8$. Mit $\sqrt{100-18}\approx 9{,}06$ bekommst du die freie gedämpfte Schwingung.
+X Warum führt die Kraft bei $\omega=\omega_0$ dauernd Energie zu?
++ Sie zeigt immer in Richtung der Geschwindigkeit
+- Sie zeigt immer in Richtung der Auslenkung
+- Sie ist bei dieser Frequenz besonders gross
+! Die Auslenkung ist $90^\circ$ verspätet, darum sind Kraft und Geschwindigkeit im Takt.
+X Welche Amplitude hat ein Oszillator bei sehr langsamer Erregung?
++ $\frac{F_0}{k}$
+- $\frac{F_0}{m}$
+- null
+! Für $\omega\to 0$ wird $A=\frac{F_0/m}{\omega_0^2}=\frac{F_0}{k}$.
+X Ein System mit $\omega_0=10\ \mathrm{s^{-1}}$ wird mit $\omega=100\ \mathrm{s^{-1}}$ angetrieben. Was beobachtet man?
++ eine sehr kleine Schwingung, fast im Gegentakt
+- eine sehr grosse Schwingung, genau im Takt
+- eine mittlere Schwingung mit $\omega=10\ \mathrm{s^{-1}}$
+! Weit über $\omega_0$ ist das System zu träge. Die Verspätung ist fast $180^\circ$.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.2 1
+TPL 2:t6 2:t7 2:t8 2:t9 2:t10 2:h1 2:h2 2:h3 2:h4

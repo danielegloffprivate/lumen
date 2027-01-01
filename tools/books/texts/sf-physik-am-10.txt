@@ -1,0 +1,159 @@
+# Statik: Drehmoment und Schwerpunkt | ⚖️
+SUM Drehmomente als Vektorprodukt berechnen, Schwerpunkte auch mit Integral bestimmen und Auflagekräfte finden.
+SRC Wikipedia – Drehmoment | https://de.wikipedia.org/wiki/Drehmoment
+SRC Wikipedia – Massenmittelpunkt | https://de.wikipedia.org/wiki/Massenmittelpunkt
+LIC CC BY-SA 4.0
+
+== Das Drehmoment
+FROM 1
+HOOK Eine Türklinke sitzt weit weg von den Scharnieren. Versuch einmal, die Tür ganz innen aufzudrücken.
+GOAL Du berechnest Drehmomente mit Hebelarm und mit dem Vektorprodukt und prüfst das Gleichgewicht.
+T Eine Kraft kann einen Körper drehen. Wie stark, sagt das **Drehmoment** $M$. Steht die Kraft $F$ senkrecht auf dem Arm der Länge $r$, ist $M=r\cdot F$. Die Einheit ist Newtonmeter (Nm).
+T Greift die Kraft schräg unter dem Winkel $\varphi$ an, dreht nur ihr Anteil quer zum Arm: $M=r\,F\sin\varphi$. Gleichwertig ist: Kraft mal **Hebelarm**, wobei der Hebelarm $r\sin\varphi$ der senkrechte Abstand der **Wirkungslinie** der Kraft vom Drehpunkt ist.
+T Das Drehmoment hat auch eine Richtung, die Drehachse. Darum schreibt man es als **Vektorprodukt** $\vec M=\vec r\times\vec F$. Es steht senkrecht auf $\vec r$ und $\vec F$. Liegen beide in der $xy$-Ebene, bleibt nur $M_z=xF_y-yF_x$. Positiv heisst: gegen den Uhrzeigersinn.
+T Ein Körper ist im **Gleichgewicht**, wenn die Summe aller Kräfte null ist **und** die Summe aller Drehmomente null ist. Beim Hebel heisst das: Linksdrehende und rechtsdrehende Momente sind gleich gross.
+K $M=r\,F\sin\varphi=$ Kraft mal Hebelarm.
+K Gleichgewicht braucht zwei Bedingungen: $\sum\vec F=0$ und $\sum\vec M=0$.
+K Den Drehpunkt für die Rechnung darfst du frei wählen.
+E Schraubenschlüssel :: $200$ N senkrecht am Ende eines $30$ cm langen Schlüssels geben $60$ Nm.
+D Drehmoment :: Drehwirkung einer Kraft um einen Punkt oder eine Achse, $\vec M=\vec r\times\vec F$
+D Hebelarm :: senkrechter Abstand der Wirkungslinie einer Kraft vom Drehpunkt
+D Wirkungslinie :: Gerade durch den Angriffspunkt in Richtung der Kraft
+D statisches Gleichgewicht :: Zustand, in dem sich alle Kräfte und alle Drehmomente aufheben
+M Betrag :: M=r\cdot F\cdot\sin\varphi :: $\varphi$ ist der Winkel zwischen $\vec r$ und $\vec F$.
+M Als Vektor :: \vec M=\vec r\times\vec F :: Rechte-Hand-Regel gibt die Drehachse.
+M In der Ebene :: M_z=x\,F_y-y\,F_x :: Positiv: gegen den Uhrzeigersinn.
+M Gleichgewicht :: \sum_i\vec F_i=\vec 0,\quad \sum_i\vec M_i=\vec 0 :: Beide Bedingungen müssen gelten.
+B Wippe :: Links sitzen $30$ kg im Abstand $2$ m. Wo muss rechts ein Kind mit $40$ kg sitzen? :: $1{,}5$ m vom Drehpunkt
+B> Momente links und rechts gleichsetzen. :: m_1g\cdot r_1=m_2g\cdot r_2
+B> $g$ kürzen und auflösen. :: r_2=\frac{30\cdot 2}{40}=1{,}5\ \mathrm m
+S Nur der quere Anteil dreht
+N Ziehst du genau **längs** des Arms, ist $\varphi=0$ und $M=0$: Du zerrst nur am Drehpunkt. Am meisten bringt $\varphi=90^\circ$. Bei $30^\circ$ ist es noch die Hälfte.
+Q# An einem $0{,}5$ m langen Arm zieht eine Kraft von $80$ N unter $30^\circ$ zum Arm. Wie gross ist $M$ in Nm? :: 20 ! $0{,}5\cdot 80\cdot\sin 30^\circ=20$.
+P Was ist der Hebelarm einer Kraft?
++ der senkrechte Abstand ihrer Wirkungslinie vom Drehpunkt
+- der Abstand ihres Angriffspunkts vom Drehpunkt
+- die Länge des Kraftpfeils
+! Nur wenn die Kraft senkrecht auf dem Arm steht, ist beides gleich.
+P# Am Ort $\vec r=\begin{pmatrix}2\\1\end{pmatrix}$ m wirkt $\vec F=\begin{pmatrix}3\\4\end{pmatrix}$ N. Wie gross ist $M_z$ in Nm? :: 5 ! $2\cdot 4-1\cdot 3=5$.
+S Gleichgewicht
+N Zwei gleich grosse, entgegengesetzte Kräfte an verschiedenen Stellen heissen **Kräftepaar**. Ihre Summe ist null, aber sie drehen den Körper. Darum reicht $\sum\vec F=0$ allein nicht.
+Q An einem Lenkrad ziehen links $10$ N nach unten und rechts $10$ N nach oben. Was geschieht?
++ Es dreht sich, obwohl die Kraftsumme null ist
+- Es bleibt in Ruhe, weil die Kraftsumme null ist
+- Es bewegt sich als Ganzes nach oben
+! Beide Kräfte drehen in die gleiche Richtung. Die Momente addieren sich.
+P# Ein Hebel trägt $600$ N im Abstand $0{,}2$ m vom Drehpunkt. Wie viele Newton brauchst du auf der anderen Seite in $1{,}5$ m Abstand, senkrecht zum Hebel? :: 80 ! $\frac{600\cdot 0{,}2}{1{,}5}=80$.
+W Eine Kraft, deren Wirkungslinie durch den Drehpunkt geht, erzeugt kein Drehmoment. :: Ihr Hebelarm ist null.
+W Der Vektor $\vec M$ steht senkrecht auf der Ebene von $\vec r$ und $\vec F$. :: Das ist eine Eigenschaft des Vektorprodukts.
+F Das Newtonmeter des Drehmoments ist dasselbe wie ein Joule Arbeit. :: Die Einheiten sehen gleich aus. Beim Moment steht die Kraft aber quer zum Arm, bei der Arbeit längs des Wegs.
+F Verschiebt man eine Kraft längs ihrer Wirkungslinie, ändert sich ihr Drehmoment. :: Der senkrechte Abstand zum Drehpunkt bleibt gleich.
+C Kraft mal Hebelarm ergibt das ___. :: Drehmoment :: Es wird in Newtonmeter gemessen.
+Z Wie drehst du eine fest sitzende Schraube am leichtesten los?
++ mit einem längeren Schlüssel
+- mit einem kürzeren Schlüssel
+- indem du längs des Schlüssels ziehst
+! Gleiche Kraft, grösserer Arm, grösseres Moment.
+X Ein Moment von $120$ Nm soll mit höchstens $300$ N erreicht werden. Wie lang muss der Hebel mindestens sein?
++ $0{,}4$ m
+- $2{,}5$ m
+- $0{,}2$ m
+! $r=\frac{120}{300}$.
+X Am Ort $\vec r=\begin{pmatrix}0\\2\end{pmatrix}$ m wirkt $\vec F=\begin{pmatrix}5\\0\end{pmatrix}$ N. Wie dreht die Kraft um den Ursprung?
++ im Uhrzeigersinn mit $10$ Nm
+- gegen den Uhrzeigersinn mit $10$ Nm
+- gar nicht
+! $M_z=0\cdot 0-2\cdot 5=-10$.
+X Ein Balken ist in Ruhe. Was weisst du sicher?
++ Kraftsumme und Momentensumme sind beide null
+- Es wirken keine Kräfte auf ihn
+- Alle Kräfte greifen im gleichen Punkt an
+! Das sind die beiden Gleichgewichtsbedingungen.
+X Links am Hebel wirken $20$ N bei $0{,}6$ m und $10$ N bei $0{,}3$ m nach unten. Welche Kraft nach unten gleicht rechts bei $0{,}5$ m aus?
++ $30$ N
+- $15$ N
+- $36$ N
+! $\frac{12+3}{0{,}5}=30$.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.3 1
+TPL 1:t2 1:t3 1:t5 4:t4 4:t5 1:h1 1:h2 1:h3 1:h4
+
+== Schwerpunkt und Auflagekräfte
+FROM 2 1
+HOOK Wie weit kannst du auf einem Brett über die Kante hinausgehen, bevor es kippt?
+GOAL Du berechnest Schwerpunkte von Punktmassen und Stäben und daraus die Kräfte auf Stützen.
+T Für die Drehwirkung des Gewichts kannst du dir die ganze Masse in einem Punkt denken, dem **Schwerpunkt**. Für Punktmassen ist er das mit den Massen gewichtete Mittel der Orte: $\vec r_s=\frac{1}{M}\sum_i m_i\vec r_i$, mit der Gesamtmasse $M$.
+T Ist die Masse entlang eines Stabs verteilt, hat ein kleines Stück die Masse $\mathrm dm=\lambda(x)\,\mathrm dx$. $\lambda$ heisst **Längendichte** (Masse pro Länge). Aus der Summe wird ein Integral: $M=\int\lambda(x)\,\mathrm dx$ und $x_s=\frac1M\int x\,\lambda(x)\,\mathrm dx$.
+T Bei homogenen, symmetrischen Körpern liegt der Schwerpunkt im Mittelpunkt. Er kann auch ausserhalb des Materials liegen, zum Beispiel beim Ring.
+T **Auflagekräfte** eines Bretts auf zwei Stützen $A$ und $B$ findest du so: Nimm $A$ als Drehpunkt, dann fällt $F_A$ aus der Momentengleichung heraus. Sie liefert $F_B$. Danach gibt die Kraftsumme $F_A$. Ein Körper kippt, sobald das Lot durch den Schwerpunkt ausserhalb der Standfläche liegt.
+K Schwerpunkt: gewichtetes Mittel, er liegt näher bei der grösseren Masse.
+K Verteilte Masse: $\mathrm dm=\lambda\,\mathrm dx$ und integrieren.
+K Drehpunkt dorthin legen, wo eine unbekannte Kraft angreift.
+E Erde und Mond :: Der gemeinsame Schwerpunkt liegt rund $4700$ km vom Erdmittelpunkt entfernt, also noch im Innern der Erde.
+D Schwerpunkt :: Punkt, in dem man sich die ganze Masse eines Körpers für die Gewichtskraft vereint denken kann
+D Längendichte :: Masse pro Länge eines dünnen Stabs, $\lambda=\frac{\mathrm dm}{\mathrm dx}$
+D Auflagekraft :: Kraft, mit der eine Stütze einen aufliegenden Körper trägt
+M Punktmassen :: \vec r_s=\frac{m_1\vec r_1+m_2\vec r_2+\dots}{m_1+m_2+\dots} :: In jeder Koordinate einzeln rechnen.
+M Stab :: x_s=\frac{1}{M}\int_0^{L}x\,\lambda(x)\,\mathrm dx,\quad M=\int_0^{L}\lambda(x)\,\mathrm dx :: Längendichte $\lambda$ in kg/m.
+M Zwei Stützen :: F_B=\frac{\sum_i F_i\,x_i}{L},\quad F_A=\sum_iF_i-F_B :: $x_i$ von $A$ aus, $L$ ist der Abstand der Stützen.
+B Ein Stab, der dicker wird :: Ein $3$ m langer Stab hat $\lambda(x)=2x$ (in kg/m). Wie schwer ist er, und wo liegt sein Schwerpunkt? :: $9$ kg, $x_s=2$ m
+B> Masse. :: M=\int_0^3 2x\,\mathrm dx=\left[x^2\right]_0^3=9\ \mathrm{kg}
+B> Moment der Masse. :: \int_0^3x\cdot 2x\,\mathrm dx=\left[\frac23x^3\right]_0^3=18
+B> Teilen. :: x_s=\frac{18}{9}=2\ \mathrm m
+S Den Schwerpunkt finden
+N Bei $3$ kg im Ursprung und $1$ kg bei $x=4$ m liegt der Schwerpunkt bei $\frac{0+4}{4}=1$ m. Die Abstände zu den Massen ($1$ m und $3$ m) verhalten sich **umgekehrt** wie die Massen. Es ist der Punkt, an dem du den Stab balancieren kannst.
+Q# Auf einem leichten Stab sitzen $2$ kg bei $x=0$ und $6$ kg bei $x=80$ cm. Wo liegt der Schwerpunkt in cm? :: 60 ! $\frac{6\cdot 80}{8}=60$.
+P Bei welchem Körper liegt der Schwerpunkt ausserhalb des Materials?
++ beim Ring
+- bei der Vollkugel
+- beim Würfel
+! In der Mitte des Rings ist kein Material.
+P Ein Stab ist rechts dicker als links. Was gilt für seinen Schwerpunkt?
++ Er liegt rechts der Mitte
+- Er liegt genau in der Mitte
+- Er liegt ganz am rechten Ende
+! Rechts sitzt mehr Masse und zählt mehr. Das Ende erreicht er aber nicht.
+S Stützen und Kippen
+N Ein $4$ m langes Brett wiegt $20$ kg, sein Gewicht greift bei $2$ m an. Bei $1$ m steht eine Kiste mit $40$ kg. Mit $g=10\ \mathrm{m/s^2}$ ist $F_B=\frac{400\cdot 1+200\cdot 2}{4}=200$ N und $F_A=600-200=400$ N. Die Stütze **näher an der Last** trägt mehr.
+Q# Ein leichtes Brett liegt auf zwei Stützen im Abstand $5$ m. Eine Last von $300$ N steht $2$ m von Stütze $A$ entfernt. Wie gross ist $F_B$ in N? :: 120 ! Drehpunkt $A$: $F_B\cdot 5=300\cdot 2$.
+P Warum wählt man den Drehpunkt gern an einer Stütze?
++ Ihre unbekannte Kraft hat dort keinen Hebelarm
+- Dort wirkt auf das Brett keine Kraft
+- Nur dort gilt die Momentengleichung
+! Die Gleichung gilt um jeden Punkt. Aber so fällt eine Unbekannte weg.
+W Aufgehängt pendelt sich ein Körper so ein, dass sein Schwerpunkt senkrecht unter dem Aufhängepunkt liegt. :: Nur dann hat das Gewicht keinen Hebelarm.
+W Ein tiefer Schwerpunkt macht ein Fahrzeug kippsicherer. :: Es muss stärker geneigt werden, bis das Lot neben die Räder fällt.
+F Der Schwerpunkt teilt einen Körper immer in zwei gleich schwere Hälften. :: Es zählt Masse mal Abstand. Beim Hammer ist das Stück mit dem Kopf schwerer.
+F Auf beiden Stützen eines Bretts lastet immer gleich viel. :: Nur wenn der Gesamtschwerpunkt genau in der Mitte liegt.
+C Masse pro Länge eines Stabs heisst ___. :: Längendichte :: Wie Dichte, aber pro Meter.
+O Ordne das Vorgehen bei zwei Auflagekräften :: alle Kräfte mit ihren Abständen einzeichnen :: eine Stütze als Drehpunkt wählen :: aus der Momentensumme die Kraft der anderen Stütze berechnen :: aus der Kraftsumme die letzte Kraft berechnen
+Z Wann kippt eine Kiste?
++ wenn das Lot durch den Schwerpunkt neben der Standfläche liegt
+- sobald sie ein wenig schräg steht
+- wenn ihr Schwerpunkt über der Mitte der Standfläche liegt
+! Dann gibt es ein Drehmoment, das sie weiter kippt.
+X Drei gleiche Massen sitzen bei $(0|0)$, $(6|0)$ und $(0|3)$. Wo liegt der Schwerpunkt?
++ bei $(2|1)$
+- bei $(3|1{,}5)$
+- bei $(1|2)$
+! $x_s=\frac{0+6+0}{3}$, $y_s=\frac{0+0+3}{3}$.
+X Ein $6$ m langes Brett mit $30$ kg ragt $2$ m über eine Mauer hinaus. Wie weit über die Kante kann eine Person mit $60$ kg gehen?
++ $0{,}5$ m
+- $1$ m
+- $2$ m
+! Der Schwerpunkt des Bretts liegt $1$ m vor der Kante: $30\cdot 1=60\cdot x$.
+X Ein Stab von $0$ bis $1$ m hat $\lambda(x)=6x$ (kg/m). Wie gross ist seine Masse?
++ $3$ kg
+- $6$ kg
+- $2$ kg
+! $\int_0^16x\,\mathrm dx=3$. Die $2$ ist $\int x\lambda\,\mathrm dx$.
+X Eine Person steht auf einem Brett genau über Stütze $A$. Was ändert ihr Gewicht an $F_B$?
++ nichts
+- $F_B$ wächst um das halbe Gewicht
+- $F_B$ wächst um das ganze Gewicht
+! Um $A$ hat ihr Gewicht keinen Hebelarm.
+FIG 2.0 intro
+FIG 2.2 0
+FIG 2.3 1
+TPL 2:t2 2:t3 ~2:t4 ~2:t5 2:h1 2:h2 2:h3 2:h4

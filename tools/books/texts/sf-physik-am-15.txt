@@ -1,0 +1,158 @@
+# Motor, Wärmepumpe und Kühlschrank | 🌡️
+SUM Wirkungsgrad und Leistungszahl idealer und realer Maschinen berechnen und vergleichen.
+SRC Wikipedia – Wärmekraftmaschine | https://de.wikipedia.org/wiki/W%C3%A4rmekraftmaschine
+SRC Wikipedia – Wärmepumpe | https://de.wikipedia.org/wiki/W%C3%A4rmepumpe
+SRC Wikipedia – Kältemaschine | https://de.wikipedia.org/wiki/K%C3%A4ltemaschine
+SRC Wikipedia – Leistungszahl | https://de.wikipedia.org/wiki/Leistungszahl
+LIC CC BY-SA 4.0
+
+== Wärmekraftmaschinen
+FROM 1
+HOOK Zwei Drittel der Energie im Benzin heizen nur die Luft. Das liegt nicht allein an schlechter Technik.
+GOAL Du berechnest Wirkungsgrad, Arbeit und Abwärme und vergleichst mit der idealen Maschine.
+T Eine **Wärmekraftmaschine** nimmt aus einem heissen Reservoir die Wärme $Q_h$ auf, gibt die Arbeit $W$ ab und schickt den Rest $Q_k$ in ein kaltes Reservoir. In diesem Lernziel stehen alle drei als **positive Beträge**. Pro Umlauf gilt die Bilanz $Q_h=W+Q_k$.
+T Der **Wirkungsgrad** ist Nutzen durch Aufwand: $\eta=\frac{W}{Q_h}=1-\frac{Q_k}{Q_h}$. Die Obergrenze kennst du: $\eta_C=1-\frac{T_k}{T_h}$.
+T Wirkliche Maschinen bleiben darunter. Gründe sind Reibung, Wärmeverluste an den Wänden und zu schnelle Abläufe. Ein Benzinmotor erreicht etwa $35\,\%$, ein Dieselmotor bis rund $45\,\%$. Gas- und Dampfkraftwerke nutzen die Wärme zweimal hintereinander und kommen auf rund $60\,\%$.
+T Ein Viertaktmotor wiederholt vier Schritte: Ansaugen, Verdichten, Arbeiten (das Gemisch verbrennt und schiebt den Kolben), Ausstossen. Nur im dritten Takt wird Arbeit abgegeben.
+K $Q_h=W+Q_k$ und $\eta=\frac{W}{Q_h}$.
+K Heissere Verbrennung, kältere Abwärme: höhere Obergrenze.
+K Abwärme kann man zum Heizen brauchen (Wärme-Kraft-Kopplung).
+E Benzinmotor :: Aus $100$ kJ im Benzin werden rund $35$ kJ Arbeit und $65$ kJ Abwärme in Kühler und Auspuff.
+D Wärmekraftmaschine :: Maschine, die Wärme teilweise in mechanische Arbeit umwandelt, zum Beispiel ein Motor
+D Reservoir :: grosser Körper, der Wärme abgibt oder aufnimmt, ohne dass sich seine Temperatur merklich ändert
+D Abwärme :: Wärme $Q_k$, die eine Maschine ungenutzt an die kalte Seite abgibt
+D Wärme-Kraft-Kopplung :: Anlage, die Strom erzeugt und ihre Abwärme zum Heizen nutzt
+M Bilanz :: Q_h=W+Q_k :: Alle Grössen als positive Beträge.
+M Wirkungsgrad :: \eta=\frac{W}{Q_h} :: Immer kleiner als $1$.
+M Obergrenze :: \eta_C=1-\frac{T_k}{T_h} :: Temperaturen in Kelvin.
+B Ein Kraftwerk beurteilen :: Ein Dampfkraftwerk ($T_h=840$ K, $T_k=294$ K) nimmt $500$ MJ auf und liefert $200$ MJ Arbeit. Wie gut ist es? :: $\eta=40\,\%$ von möglichen $65\,\%$
+B> Tatsächlicher Wirkungsgrad. :: \eta=\frac{200}{500}=0{,}40
+B> Obergrenze. :: \eta_C=1-\frac{294}{840}=0{,}65
+B> Abwärme. :: Q_k=500-200=300\ \mathrm{MJ}
+S Bilanz und Wirkungsgrad
+N Von den drei Grössen $Q_h$, $W$, $Q_k$ genügen **zwei**, die dritte folgt aus der Bilanz. Kennst du $\eta$ und $W$, findest du zuerst $Q_h=\frac W\eta$.
+Q# Ein Motor nimmt $600$ kJ Wärme auf und gibt $450$ kJ Abwärme ab. Wie gross ist sein Wirkungsgrad in Prozent? :: 25 ! $W=150$ kJ, $\frac{150}{600}=0{,}25$.
+P# Ein Motor mit $\eta=40\,\%$ soll $80$ kJ Arbeit liefern. Wie viele kJ Abwärme entstehen dabei? :: 120 ! $Q_h=\frac{80}{0{,}4}=200$, $Q_k=200-80$.
+S Ideal und wirklich
+N Ein Benzinmotor verbrennt das Gemisch bei über $2000$ K. Mit $T_k=300$ K wäre $\eta_C=85\,\%$. Der echte Motor erreicht weniger als die **Hälfte** davon, weil die hohe Temperatur nur kurz herrscht und viel Wärme in die Zylinderwand geht.
+Q Warum baut man Kraftwerke gern an Flüssen oder am Meer?
++ Das Wasser nimmt die Abwärme bei tiefer Temperatur auf
+- Das Wasser liefert zusätzliche Energie für die Turbine
+- Das Wasser macht die Abwärme überflüssig
+! Ein tiefes $T_k$ verbessert den Wirkungsgrad. Abwärme gibt es trotzdem.
+P In welchem Takt verrichtet der Viertaktmotor Arbeit?
++ beim Verbrennen und Ausdehnen des Gases
+- beim Verdichten des Gemischs
+- beim Ausstossen der Abgase
+! Die anderen Takte kosten sogar etwas Arbeit.
+W Auch der beste Motor gibt Abwärme ab. :: $Q_k=0$ verbietet der zweite Hauptsatz.
+W Nutzt man die Abwärme zum Heizen, wird mehr von der Energie des Brennstoffs gebraucht. :: Das ist Wärme-Kraft-Kopplung.
+F Der Wirkungsgrad sagt, wie viel Energie verloren geht. :: Er sagt, welcher Anteil zu Arbeit wird. Der Rest wird zu Abwärme, verloren geht keine Energie.
+F Ohne Reibung hätte ein Motor den Wirkungsgrad $1$. :: Auch reibungsfrei gilt die Carnot-Grenze.
+C Der Quotient aus Arbeit und aufgenommener Wärme heisst ___. :: Wirkungsgrad :: Zeichen $\eta$.
+O Ordne die vier Takte eines Benzinmotors :: Ansaugen des Gemischs :: Verdichten :: Arbeiten: Das Gemisch verbrennt :: Ausstossen der Abgase
+Z Welche Maschine ist eine Wärmekraftmaschine?
++ der Dieselmotor
+- der Elektromotor
+- die Wasserturbine
+! Nur sie macht aus Wärme Arbeit.
+X Eine Maschine liefert $30$ kJ Arbeit und $90$ kJ Abwärme. Wie gross ist $\eta$?
++ $25\,\%$
+- $33\,\%$
+- $75\,\%$
+! $Q_h=120$ kJ. $\frac{30}{90}$ vergleicht mit der falschen Grösse.
+X $T_k$ und $T_h$ werden beide um $50$ K erhöht. Was geschieht mit $\eta_C$?
++ $\eta_C$ sinkt
+- $\eta_C$ steigt
+- $\eta_C$ bleibt gleich
+! $1-\frac{T_k}{T_h}=\frac{T_h-T_k}{T_h}$: gleicher Zähler, grösserer Nenner.
+X Ein Kraftwerk liefert $400$ MW Strom bei $\eta=40\,\%$. Wie viel Abwärme entsteht pro Sekunde?
++ $600$ MJ
+- $1000$ MJ
+- $160$ MJ
+! $P_h=\frac{400}{0{,}4}=1000$ MW, davon bleiben $600$ MW.
+X Warum ist ein Elektromotor mit $\eta=95\,\%$ kein Verstoss gegen den zweiten Hauptsatz?
++ Er wandelt elektrische Energie um, nicht Wärme
+- Er arbeitet bei besonders hoher Temperatur
+- Der Satz gilt nur für grosse Maschinen
+! Die Carnot-Grenze betrifft nur Maschinen, die Wärme in Arbeit umwandeln.
+FIG 1.1 0
+TPL 1:t1 1:t2 1:t3
+
+== Wärmepumpe und Kühlschrank
+FROM 2 3 4
+HOOK Aus $1$ kWh Strom macht eine Wärmepumpe $4$ kWh Wärme. Woher kommen die anderen drei?
+GOAL Du rechnest mit Leistungszahl und Jahresarbeitszahl und erklärst, warum tiefe Heiztemperaturen sparen.
+T Läuft der Kreisprozess rückwärts, wird Arbeit **hineingesteckt** und Wärme vom Kalten zum Warmen gebracht: $Q_w=Q_k+W$. Soll es drinnen warm werden, heisst das Gerät **Wärmepumpe**. Soll es drinnen kalt werden, heisst es **Kältemaschine**, zum Beispiel Kühlschrank.
+T Die Güte misst die **Leistungszahl** $\varepsilon$: Nutzen durch Aufwand. Bei der Wärmepumpe ist der Nutzen $Q_w$, also $\varepsilon=\frac{Q_w}{W}$. Beim Kühlschrank ist er $Q_k$, also $\varepsilon_K=\frac{Q_k}{W}$. Sie darf grösser als $1$ sein, denn der grösste Teil der Wärme wird nicht erzeugt, sondern **verschoben**.
+T Die Obergrenze kommt wieder von Carnot: $\varepsilon_C=\frac{T_w}{T_w-T_k}$ für die Wärmepumpe und $\varepsilon_{K,C}=\frac{T_k}{T_w-T_k}$ für den Kühlschrank. Je kleiner der Temperaturunterschied, desto besser.
+T Echte Geräte erreichen etwa die Hälfte. Dieser Anteil heisst **Gütegrad**. Über ein ganzes Jahr gemessen spricht man von der **Jahresarbeitszahl** (JAZ): Heizwärme eines Jahres geteilt durch Strom eines Jahres.
+T So funktioniert es: Ein Kältemittel **verdampft** auf der kalten Seite und nimmt dabei Wärme auf. Ein Kompressor drückt das Gas zusammen, es wird heiss. Auf der warmen Seite wird es flüssig und gibt die Wärme ab. Ein Ventil senkt den Druck, und es beginnt von vorn.
+K $Q_w=Q_k+W$
+K Wärmepumpe: $\varepsilon=\frac{Q_w}{W}$. Kühlschrank: $\varepsilon_K=\frac{Q_k}{W}$.
+K Kleiner Temperaturunterschied, grosse Leistungszahl.
+E Bodenheizung :: Sie braucht nur etwa $35\,^\circ\mathrm{C}$, alte Radiatoren $55\,^\circ\mathrm{C}$. Mit Bodenheizung braucht die Wärmepumpe deutlich weniger Strom.
+D Wärmepumpe :: Maschine, die mit Arbeit Wärme von einem kälteren zu einem wärmeren Ort bringt, um zu heizen
+D Kältemaschine :: Maschine, die mit Arbeit einem kalten Raum Wärme entzieht, zum Beispiel ein Kühlschrank
+D Leistungszahl :: genutzte Wärme geteilt durch die eingesetzte Arbeit
+D Jahresarbeitszahl :: Heizwärme eines Jahres geteilt durch den Strom eines Jahres, Abkürzung JAZ
+M Leistungszahl Wärmepumpe :: \varepsilon=\frac{Q_w}{W} :: Nutzen ist die Wärme auf der warmen Seite.
+M Ideale Wärmepumpe :: \varepsilon_C=\frac{T_w}{T_w-T_k} :: Kelvin im Zähler!
+M Ideale Kältemaschine :: \varepsilon_{K,C}=\frac{T_k}{T_w-T_k} :: Genau um $1$ kleiner als bei der Wärmepumpe.
+M Reale Leistungszahl :: \varepsilon=g\cdot\varepsilon_C :: $g$ ist der Gütegrad, oft rund $0{,}5$.
+B Heizen mit Erdwärme :: Eine Wärmepumpe holt Wärme bei $5\,^\circ\mathrm{C}$ und heizt mit $35\,^\circ\mathrm{C}$. Der Gütegrad ist $0{,}5$. Wie viel Strom braucht sie für $10$ kWh Wärme? :: knapp $2$ kWh
+B> Temperaturen in Kelvin. :: T_w=308\ \mathrm K,\quad T_w-T_k=30\ \mathrm K
+B> Ideale Leistungszahl. :: \varepsilon_C=\frac{308}{30}\approx 10{,}3
+B> Reale Leistungszahl. :: \varepsilon=0{,}5\cdot 10{,}3\approx 5{,}1
+B> Strom. :: W=\frac{10}{5{,}1}\approx 1{,}95\ \mathrm{kWh}
+S Mehr Wärme als Strom
+N Ein Elektroofen macht aus $1$ kWh Strom genau $1$ kWh Wärme. Die Wärmepumpe mit $\varepsilon=4$ holt zu derselben kWh noch $3$ kWh **aus der Umgebung**. Die Energie wird also nicht vermehrt.
+Q# Eine Wärmepumpe liefert mit $2{,}5$ kWh Strom $10$ kWh Heizwärme. Wie gross ist ihre Leistungszahl? :: 4 ! $\frac{10}{2{,}5}$.
+P# Eine Wärmepumpe mit $\varepsilon=5$ nimmt $3$ kWh Strom auf. Wie viele kWh Wärme holt sie aus der Umgebung? :: 12 ! $Q_w=15$ kWh, davon kommen $3$ vom Strom.
+P Eine offene Kühlschranktür soll die Küche kühlen. Was geschieht?
++ Die Küche wird wärmer
+- Die Küche wird kühler
+- Die Temperatur bleibt genau gleich
+! Hinten gibt das Gerät $Q_k+W$ ab, vorne nimmt es nur $Q_k$ auf. Der Strom kommt als Wärme dazu.
+S Der Temperaturunterschied entscheidet
+N Zwischen $0\,^\circ\mathrm{C}$ und $35\,^\circ\mathrm{C}$ ist $\varepsilon_C=\frac{308}{35}=8{,}8$. Mit $55\,^\circ\mathrm{C}$ Heiztemperatur sind es nur $\frac{328}{55}\approx 6{,}0$. An kalten Tagen wird es noch weniger: Gerade dann braucht man **viel** Wärme.
+Q Was verbessert die Leistungszahl einer Wärmepumpe?
++ eine tiefere Heiztemperatur
+- eine höhere Heiztemperatur
+- eine kältere Wärmequelle
+! Der Unterschied $T_w-T_k$ wird kleiner.
+P# Ein Haus braucht $12\,000$ kWh Wärme pro Jahr. Die Jahresarbeitszahl ist $4$. Wie viele kWh Strom sind das pro Jahr? :: 3000 ! $\frac{12\,000}{4}$.
+W Eine Leistungszahl grösser als $1$ verletzt den Energiesatz nicht. :: Der Rest der Wärme kommt aus der Umgebung.
+W Ein Kühlschrank heizt die Küche. :: Er gibt innen entzogene Wärme und den Strom als Wärme ab.
+F Eine Wärmepumpe kann aus kalter Luft unter $0\,^\circ\mathrm{C}$ keine Wärme holen. :: Auch Luft mit $-10\,^\circ\mathrm{C}$ hat viel innere Energie. Das Kältemittel muss nur noch kälter sein.
+F Die Leistungszahl bleibt das ganze Jahr gleich. :: Sie sinkt, wenn es draussen kälter wird. Darum misst man die Jahresarbeitszahl.
+C Das Verhältnis aus Heizwärme und eingesetztem Strom heisst ___. :: Leistungszahl :: Zeichen $\varepsilon$.
+O Ordne den Weg des Kältemittels, beginnend auf der kalten Seite :: verdampft und nimmt Wärme auf :: wird vom Kompressor zusammengedrückt und heiss :: wird flüssig und gibt Wärme ab :: dehnt sich im Ventil aus und kühlt ab
+Z Was ist bei einem Kühlschrank der Nutzen?
++ die Wärme, die er innen entzieht
+- die Wärme, die er hinten abgibt
+- der Strom, den er braucht
+! Darum ist $\varepsilon_K=\frac{Q_k}{W}$.
+X Ein Kühlschrank ($\varepsilon_K=3$) entzieht dem Innenraum $600$ kJ. Wie viel Wärme gibt er an die Küche ab?
++ $800$ kJ
+- $600$ kJ
+- $200$ kJ
+! $W=200$ kJ, $Q_w=Q_k+W$.
+X Eine ideale Wärmepumpe arbeitet zwischen $280$ K und $320$ K. Wie gross ist $\varepsilon_C$?
++ $8$
+- $7$
+- $0{,}125$
+! $\frac{320}{40}$. Die $7$ gehört zur Kältemaschine, $0{,}125$ zum Motor.
+X Ein Haus wechselt vom Elektroofen zur Wärmepumpe mit JAZ $3$. Wie viel Strom spart es beim Heizen?
++ zwei Drittel
+- ein Drittel
+- die Hälfte
+! Es braucht nur noch $\frac13$.
+X Warum ist es sinnlos, Wirkungsgrad und Leistungszahl direkt zu vergleichen?
++ Der eine misst Arbeit aus Wärme, die andere Wärme pro Arbeit
+- Der Wirkungsgrad gilt nur bei hohen Temperaturen
+- Die Leistungszahl ist immer genau doppelt so gross
+! Nutzen und Aufwand sind vertauscht. Im Idealfall ist $\varepsilon_C=\frac{1}{\eta_C}$.
+FIG 1.0 intro
+FIG 1.2 0
+TPL 1:t4 1:t5 1:t6 1:t7 1:t8 1:h1 1:h2 1:h3 1:h4

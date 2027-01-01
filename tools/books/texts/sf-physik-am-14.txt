@@ -1,0 +1,163 @@
+# Hauptsätze der Wärmelehre | ♨️
+SUM Energiebilanzen von Gasen aufstellen und begründen, warum Wärme nie ganz zu Arbeit wird.
+SRC Wikipedia – Thermodynamik | https://de.wikipedia.org/wiki/Thermodynamik
+SRC Wikipedia – Innere Energie | https://de.wikipedia.org/wiki/Innere_Energie
+SRC Wikipedia – Carnot-Prozess | https://de.wikipedia.org/wiki/Carnot-Prozess
+LIC CC BY-SA 4.0
+
+== Erster Hauptsatz und Arbeit am Gas
+FROM 1 2
+HOOK Pumpst du einen Veloreifen auf, wird die Pumpe warm. Du hast sie nicht geheizt, nur gedrückt.
+GOAL Du rechnest Wärme, Arbeit und innere Energie mit Vorzeichen und bestimmst Arbeit als Fläche im $p$-$V$-Diagramm.
+T Der **erste Hauptsatz** ist der Energiesatz der Wärmelehre: $\Delta U=Q+W$. Die innere Energie $U$ ändert sich durch zugeführte **Wärme** $Q$ und durch am System verrichtete **Arbeit** $W$. Alles, was hineingeht, zählt positiv. Gibt das Gas Wärme ab oder verrichtet es selbst Arbeit, ist der Beitrag negativ.
+T Drückt ein Gas mit dem Druck $p$ einen Kolben mit der Fläche $A$ um $\mathrm ds$ hinaus, verrichtet es die Arbeit $p\,A\,\mathrm ds=p\,\mathrm dV$. Für eine endliche Ausdehnung ist die Arbeit **am** Gas $W=-\int_{V_1}^{V_2}p\,\mathrm dV$. Im $p$-$V$-Diagramm ist ihr Betrag die **Fläche unter der Kurve**.
+T Vier Sonderfälle: **Isochor** (Volumen fest): $W=0$, also $\Delta U=Q$. **Isobar** (Druck fest): $W=-p\,\Delta V$. **Isotherm** (Temperatur fest, ideales Gas): $\Delta U=0$, also $Q=-W$. **Adiabatisch** (kein Wärmeaustausch): $Q=0$, also $\Delta U=W$.
+T Bei einem **Kreisprozess** kommt das Gas wieder in den Anfangszustand zurück. Dann ist $\Delta U=0$, und die abgegebene Arbeit ist genau die Differenz der Wärmen: $W=Q_z-|Q_a|$ mit der zugeführten Wärme $Q_z$ und der abgegebenen Wärme $Q_a$. Im Diagramm ist sie die umschlossene Fläche. Der **Wirkungsgrad** $\eta=\frac{W}{Q_z}$ sagt, welcher Teil der zugeführten Wärme zu Arbeit wird.
+K $\Delta U=Q+W$, Vorzeichen aus der Sicht des Gases.
+K Arbeit des Gases: Fläche unter der $p$-$V$-Kurve.
+K Kreisprozess: $\Delta U=0$.
+E Warme Pumpe :: Schnelles Zusammendrücken ist fast adiabatisch: $Q\approx 0$, $W>0$, also steigt $U$ und damit die Temperatur.
+D erster Hauptsatz :: die Änderung der inneren Energie ist die Summe aus zugeführter Wärme und verrichteter Arbeit
+D isotherm :: bei konstanter Temperatur
+D adiabatisch :: ohne Wärmeaustausch mit der Umgebung
+D Kreisprozess :: Folge von Zustandsänderungen, die zum Anfangszustand zurückführt
+M Erster Hauptsatz :: \Delta U=Q+W :: $Q$ und $W$ zählen positiv, wenn sie dem System zugeführt werden.
+M Volumenarbeit :: W=-\int_{V_1}^{V_2}p\,\mathrm dV :: Arbeit am Gas; beim Zusammendrücken positiv.
+M Isobar :: W=-p\,(V_2-V_1) :: Druck in Pa, Volumen in $\mathrm{m^3}$.
+M Isotherm, ideales Gas :: W=-n\,R\,T\,\ln\frac{V_2}{V_1} :: Entsteht durch Integrieren von $p=\frac{nRT}{V}$.
+B Gas dehnt sich bei festem Druck aus :: Einem Gas werden $700$ J Wärme zugeführt. Es dehnt sich bei $p=10^5$ Pa um $2$ Liter aus. Wie gross ist $\Delta U$? :: $\Delta U=500$ J
+B> Volumen in $\mathrm{m^3}$. :: \Delta V=2\cdot 10^{-3}\ \mathrm{m^3}
+B> Arbeit am Gas: negativ, das Gas schiebt. :: W=-10^5\cdot 2\cdot 10^{-3}=-200\ \mathrm J
+B> Erster Hauptsatz. :: \Delta U=700-200=500\ \mathrm J
+S Vorzeichen sicher setzen
+N Stell dich **ins Gas**. Bekommst du etwas, ist es plus. Gibst du etwas her, ist es minus. «Das Gas verrichtet $100$ J Arbeit» heisst also $W=-100$ J.
+Q# Ein Gas nimmt $500$ J Wärme auf und verrichtet dabei $180$ J Arbeit. Wie gross ist $\Delta U$ in J? :: 320 ! $500-180=320$.
+P# Ein Gas wird mit $300$ J Arbeit zusammengedrückt, seine innere Energie steigt um $220$ J. Wie gross ist $Q$ in J (mit Vorzeichen)? :: -80 ! $Q=\Delta U-W=220-300$: Es gibt Wärme ab.
+S Vier besondere Wege
+N Vom gleichen Anfangs- zum gleichen Endzustand ist $\Delta U$ immer gleich, denn $U$ ist eine **Zustandsgrösse**. $Q$ und $W$ dagegen hängen vom **Weg** ab: Eine andere Kurve im $p$-$V$-Diagramm hat eine andere Fläche darunter.
+Q Ein ideales Gas dehnt sich langsam bei konstanter Temperatur aus. Was geschieht mit der zugeführten Wärme?
++ Sie wird ganz zu Arbeit
+- Sie erhöht die innere Energie
+- Es wird keine Wärme zugeführt
+! Isotherm ist $\Delta U=0$, also $Q=-W$.
+P Eine Spraydose wird beim schnellen Sprühen kalt. Was passt dazu?
++ Das Gas verrichtet Arbeit und verliert innere Energie
+- Das Gas nimmt Wärme auf und gewinnt innere Energie
+- Am Gas wird Arbeit verrichtet
+! Die Ausdehnung geht schneller, als Wärme nachfliessen kann: fast adiabatisch.
+P# Ein Gas dehnt sich bei $p=2\cdot 10^5$ Pa von $3$ auf $5$ Liter aus. Wie viele Joule Arbeit verrichtet das Gas? :: 400 ! $2\cdot 10^5\cdot 2\cdot 10^{-3}=400$.
+W Bei konstantem Volumen verrichtet ein Gas keine Arbeit am Kolben. :: $\mathrm dV=0$.
+W Nach einem vollen Kreisprozess ist die innere Energie wieder wie am Anfang. :: $U$ hängt nur vom Zustand ab.
+F Ein Gas wird nur warm, wenn man ihm Wärme zuführt. :: Zusammendrücken reicht, wie bei der Velopumpe.
+F Ein Körper enthält eine bestimmte Menge Wärme. :: Er enthält innere Energie. Wärme ist Energie, die gerade übertragen wird.
+C Ein Vorgang ohne Wärmeaustausch heisst ___. :: adiabatisch | adiabat :: Gegenstück zu isotherm, beginnt mit A.
+Z Was gilt für ein Gas in einer festen, geschlossenen Flasche, die man erwärmt?
++ $\Delta U=Q$
+- $\Delta U=W$
+- $\Delta U=0$
+! Das Volumen ist fest, also ist $W=0$.
+X Ein Gas gibt $200$ J Wärme ab, und an ihm werden $350$ J Arbeit verrichtet. Wie gross ist $\Delta U$?
++ $+150$ J
+- $+550$ J
+- $-150$ J
+! $-200+350$.
+X In einem Kreisprozess nimmt ein Gas $900$ J Wärme auf und gibt $600$ J ab. Wie viel Arbeit gibt es ab?
++ $300$ J
+- $1500$ J
+- $600$ J
+! $\Delta U=0$, also bleibt die Differenz als Arbeit.
+X Ein Gas wird einmal isotherm und einmal adiabatisch auf das halbe Volumen gedrückt. Wann ist die Endtemperatur höher?
++ adiabatisch
+- isotherm
+- beide Male gleich
+! Ohne Wärmeabgabe bleibt die ganze Arbeit als innere Energie im Gas.
+X Zwei Wege führen vom Zustand 1 zum Zustand 2. Was ist auf beiden sicher gleich?
++ $\Delta U$
+- $Q$
+- $W$
+! Nur $U$ ist eine Zustandsgrösse.
+FIG 1.1 0
+TPL 1:t1 1:t2 1:t3 1:t4 1:h1 1:h2 1:h3 1:h4
+
+== Zweiter Hauptsatz und Entropie
+FROM 3 1
+HOOK Im Meer steckt unvorstellbar viel Energie. Warum fährt kein Schiff damit?
+GOAL Du erklärst den zweiten Hauptsatz, rechnest mit dem Carnot-Wirkungsgrad und deutest Entropie mit Wahrscheinlichkeit.
+T Der erste Hauptsatz würde erlauben, dass kalter Kaffee von selbst heiss wird, wenn die Umgebung etwas abkühlt. Das geschieht nie. Der **zweite Hauptsatz** sagt: Wärme fliesst **von selbst** nur vom Warmen zum Kalten. Gleichwertig: Keine periodisch arbeitende Maschine kann Wärme **vollständig** in Arbeit umwandeln.
+T Jede Wärmekraftmaschine muss darum einen Teil der Wärme an etwas Kälteres abgeben. Der höchste mögliche Wirkungsgrad ist der **Carnot-Wirkungsgrad** $\eta_C=1-\frac{T_K}{T_H}$ mit absoluten Temperaturen. Er gilt für den idealen Kreisprozess von Carnot: zwei isotherme und zwei adiabatische Schritte, alle umkehrbar.
+T **Umkehrbar** (reversibel) ist ein Vorgang, der ohne bleibende Änderung rückwärts laufen kann. Alle wirklichen Vorgänge sind unumkehrbar (irreversibel): Reibung, Mischen, Wärmeleitung.
+T Warum hat die Natur diese Richtung? Ein geordneter Zustand ist nur **unwahrscheinlich**. Bei $n$ Teilchen ist die Chance, dass alle in der linken Hälfte sind, $\left(\frac12\right)^n$. Die **Entropie** $S$ misst, auf wie viele Arten ein Zustand verwirklicht sein kann. In einem abgeschlossenen System nimmt sie nie ab. Fliesst bei der Temperatur $T$ umkehrbar die Wärme $Q$ zu, wächst sie um $\Delta S=\frac QT$.
+K Wärme fliesst von selbst nur von warm nach kalt.
+K $\eta_C=1-\frac{T_K}{T_H}$ ist die Obergrenze, in Kelvin rechnen.
+K Abgeschlossenes System: $\Delta S\geq 0$.
+E Dritter Hauptsatz :: Der absolute Nullpunkt $0$ K ist unerreichbar. Man kommt nur immer näher heran.
+D zweiter Hauptsatz :: Wärme geht nicht von selbst vom kälteren zum wärmeren Körper über
+D Carnot-Wirkungsgrad :: grösster möglicher Wirkungsgrad einer Wärmekraftmaschine zwischen zwei Temperaturen
+D Entropie :: Mass dafür, auf wie viele Arten ein Zustand verwirklicht sein kann; nimmt in einem abgeschlossenen System nie ab
+D Perpetuum mobile zweiter Art :: unmögliche Maschine, die Wärme aus nur einem Reservoir vollständig in Arbeit umwandelt
+M Carnot-Wirkungsgrad :: \eta_C=1-\frac{T_K}{T_H} :: $T_K$ kalte, $T_H$ heisse Temperatur, beide in Kelvin.
+M Entropieänderung :: \Delta S=\frac QT :: Bei umkehrbar und bei konstanter Temperatur $T$ zugeführter Wärme $Q$.
+M Alle links :: P=\left(\frac12\right)^n :: Wahrscheinlichkeit für $n$ unabhängige Teilchen.
+B Entropie beim Wärmefluss :: $600$ J Wärme fliessen von einem Körper mit $400$ K zu einem mit $300$ K. Beide sind so gross, dass ihre Temperatur gleich bleibt. Wie ändert sich die Entropie insgesamt? :: $+0{,}5\ \mathrm{J/K}$
+B> Der heisse Körper verliert. :: \Delta S_H=-\frac{600}{400}=-1{,}5\ \mathrm{J/K}
+B> Der kalte gewinnt. :: \Delta S_K=+\frac{600}{300}=+2{,}0\ \mathrm{J/K}
+B> Summe. :: \Delta S=+0{,}5\ \mathrm{J/K}>0
+S Nicht jede Energie ist gleich viel wert
+N Dampf mit $800$ K und Kühlwasser mit $300$ K: $\eta_C=1-\frac{300}{800}=62{,}5\,\%$. Mindestens $37{,}5\,\%$ der Wärme gehen ins Kühlwasser, **auch bei einer perfekten Maschine**. Das ist kein Baufehler.
+Q# Eine Maschine arbeitet zwischen $500$ K und $300$ K. Wie gross ist ihr höchster möglicher Wirkungsgrad in Prozent? :: 40 ! $1-\frac{300}{500}=0{,}4$.
+P Warum kann ein Schiff nicht allein mit der Wärme des Meers fahren?
++ Es fehlt ein kälteres Reservoir für die Abwärme
+- Im Meer steckt zu wenig Energie
+- Das wäre ein Verstoss gegen den ersten Hauptsatz
+! Die Energie ist da. Der zweite Hauptsatz verbietet, sie aus nur einem Reservoir ganz in Arbeit umzuwandeln.
+P Was erhöht den Carnot-Wirkungsgrad?
++ eine höhere Temperatur auf der heissen Seite
+- eine höhere Temperatur auf der kalten Seite
+- mehr Wärme bei gleichen Temperaturen
+! $\frac{T_K}{T_H}$ muss kleiner werden.
+S Ordnung und Zufall
+N Bei $2$ Teilchen sind in einem von vier Fällen beide links. Bei $10$ Teilchen ist es einer von $1024$ Fällen. Bei $10^{22}$ Teilchen, so vielen wie in knapp einem halben Liter Luft, ist es **praktisch unmöglich**. Verboten ist es nicht, nur nie zu sehen.
+Q Was sagt die Entropie über einen Zustand?
++ auf wie viele Arten er verwirklicht sein kann
+- wie viel Energie in ihm steckt
+- wie schnell er sich ändert
+! Gleichmässig verteiltes Gas hat viel mehr Möglichkeiten als Gas in einer Ecke.
+P# $5$ Teilchen fliegen unabhängig in einer Box. In wie vielen von $32$ gleich wahrscheinlichen Fällen sind alle links? :: 1 ! $\left(\frac12\right)^5=\frac{1}{32}$.
+P Ein Kühlschrank kühlt sein Inneres, dort nimmt die Entropie ab. Ist das ein Widerspruch zum zweiten Hauptsatz?
++ Nein, in der Küche nimmt sie stärker zu
+- Ja, aber nur ein kleiner
+- Nein, der Satz gilt nur für Gase
+! Der Satz gilt für das ganze abgeschlossene System, hier Kühlschrank samt Umgebung.
+W Auch eine reibungsfreie Wärmekraftmaschine hat Abwärme. :: Der Carnot-Wirkungsgrad ist immer kleiner als $1$.
+W Reibung ist unumkehrbar. :: Aus der Reibungswärme entsteht nicht von selbst wieder Bewegung.
+F Wärme kann niemals vom Kalten zum Warmen gebracht werden. :: Nur nicht von selbst. Kühlschrank und Wärmepumpe tun es mit zusätzlicher Arbeit.
+F In $\eta_C=1-\frac{T_K}{T_H}$ darf man Grad Celsius einsetzen. :: Das Verhältnis stimmt nur mit Kelvin.
+C Die Grösse, die in einem abgeschlossenen System nie abnimmt, heisst ___. :: Entropie :: Zeichen $S$.
+Z Welcher Vorgang läuft von selbst ab?
++ Zucker löst sich im Tee auf und verteilt sich
+- Lauwarmes Wasser trennt sich in heisses und kaltes
+- Ein liegender Ball kühlt sich ab und hüpft
+! Alle drei könnten die Energiebilanz erfüllen, aber nur beim Verteilen nimmt die Entropie zu.
+X Jemand verkauft eine Maschine, die zwischen $400$ K und $300$ K einen Wirkungsgrad von $35\,\%$ hat. Was sagst du?
++ Unmöglich, höchstens $25\,\%$
+- Möglich, höchstens sind $75\,\%$ erlaubt
+- Möglich, solange Energie erhalten bleibt
+! $\eta_C=1-\frac{300}{400}=0{,}25$.
+X Eine Carnot-Maschine hat $\eta=50\,\%$ und gibt Wärme bei $300$ K ab. Wie heiss ist das warme Reservoir?
++ $600$ K
+- $450$ K
+- $150$ K
+! $\frac{300}{T_H}=0{,}5$.
+X $1000$ J Wärme fliessen von $500$ K nach $250$ K (grosse Reservoire). Wie ändert sich die Entropie insgesamt?
++ $+2\ \mathrm{J/K}$
+- $-2\ \mathrm{J/K}$
+- $+6\ \mathrm{J/K}$
+! $-\frac{1000}{500}+\frac{1000}{250}=-2+4$.
+X Warum mischen sich zwei Gase, entmischen sich aber nicht?
++ Es gibt viel mehr gemischte als getrennte Anordnungen
+- Getrennte Gase haben mehr Energie als gemischte
+- Die Teilchen der Gase ziehen sich gegenseitig an
+! Energie spielt hier keine Rolle, nur die Wahrscheinlichkeit.
+FIG 2.1 0
+FIG 2.2 1
+TPL 2:t1 2:t2 2:t3 2:t4 2:h1 2:h2 2:h3 2:h4

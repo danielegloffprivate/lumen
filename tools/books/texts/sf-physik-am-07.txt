@@ -1,0 +1,223 @@
+# Impuls als Vektor, elastische und unelastische Stösse | 🎱
+SUM Zentrale Stösse mit Impuls- und Energiesatz lösen und schiefe Stösse in Komponenten berechnen.
+SRC Wikipedia – Stoss (Physik) | https://de.wikipedia.org/wiki/Sto%C3%9F_(Physik)
+LIC CC BY-SA 4.0
+
+== Der elastische zentrale Stoss
+FROM 1
+HOOK Eine Billardkugel trifft eine zweite genau in der Mitte. Sie bleibt stehen, und die andere rollt mit ihrem Tempo weiter.
+GOAL Du berechnest beide Geschwindigkeiten nach einem elastischen Stoss.
+T Ein Stoss ist **zentral** (gerade), wenn sich alles auf einer Geraden abspielt. Dann genügt ein Vorzeichen für die Richtung. Der Impuls bleibt bei jedem Stoss erhalten: $m_1v_1+m_2v_2=m_1u_1+m_2u_2$. $v$ steht für vorher, $u$ für nachher.
+T Beim **vollkommen elastischen Stoss** bleibt zusätzlich die kinetische Energie erhalten: $\frac12m_1v_1^2+\frac12m_2v_2^2=\frac12m_1u_1^2+\frac12m_2u_2^2$. Zwei Gleichungen, zwei Unbekannte: $u_1$ und $u_2$ sind damit bestimmt.
+T Die Quadrate wird man los: Ordne beide Gleichungen nach den Massen und teile die zweite durch die erste. Es bleibt $v_1+u_1=v_2+u_2$. Anders geschrieben: $v_1-v_2=-(u_1-u_2)$. Das **relative Tempo** ist vorher und nachher gleich gross, nur umgedreht.
+T Mit dem Impulssatz folgt $u_1=\frac{(m_1-m_2)v_1+2m_2v_2}{m_1+m_2}$ und $u_2=\frac{(m_2-m_1)v_2+2m_1v_1}{m_1+m_2}$.
+K Elastisch: Impuls **und** kinetische Energie bleiben erhalten.
+K Schnellregel: $v_1+u_1=v_2+u_2$.
+K Gleiche Massen tauschen ihre Geschwindigkeiten.
+E Gegen die Wand :: Für $m_2\to\infty$ und $v_2=0$ wird $u_1=-v_1$: Der Ball prallt gleich schnell zurück.
+D zentraler Stoss :: Stoss, bei dem sich die Körper auf der Verbindungslinie ihrer Schwerpunkte bewegen
+D vollkommen elastischer Stoss :: Stoss, bei dem die gesamte kinetische Energie erhalten bleibt
+D Impulserhaltung :: ohne äussere Kräfte ist die Vektorsumme aller Impulse vorher und nachher gleich
+M Impulssatz :: m_1v_1+m_2v_2=m_1u_1+m_2u_2 :: Gilt bei jedem Stoss.
+M Relativgeschwindigkeit :: v_1+u_1=v_2+u_2 :: Ersetzt beim elastischen Stoss den Energiesatz.
+M Endgeschwindigkeit 1 :: u_1=\frac{(m_1-m_2)\,v_1+2m_2v_2}{m_1+m_2} :: Für $u_2$ die Indizes vertauschen.
+B Herleitung der Schnellregel :: Leite $v_1+u_1=v_2+u_2$ aus Impuls- und Energiesatz her. :: $v_1+u_1=v_2+u_2$
+B> Impulssatz nach Massen ordnen. :: m_1(v_1-u_1)=m_2(u_2-v_2)
+B> Energiesatz mal $2$, auch ordnen. :: m_1(v_1^2-u_1^2)=m_2(u_2^2-v_2^2)
+B> Dritte binomische Formel. :: m_1(v_1-u_1)(v_1+u_1)=m_2(u_2-v_2)(u_2+v_2)
+B> Durch die erste Zeile teilen. :: v_1+u_1=u_2+v_2
+S Mit zwei Gleichungen rechnen
+N $m_1=1$ kg stösst mit $4\ \mathrm{m/s}$ auf $m_2=3$ kg in Ruhe. Impulssatz: $4=u_1+3u_2$. Schnellregel: $4+u_1=u_2$. Einsetzen: $4=u_1+12+3u_1$, also $u_1=-2$ und $u_2=2\ \mathrm{m/s}$. Die leichte Kugel **prallt zurück**.
+Q# Eine Kugel mit $3$ kg trifft mit $4\ \mathrm{m/s}$ elastisch und zentral eine ruhende Kugel mit $1$ kg. Wie gross ist $u_2$ in $\mathrm{m/s}$? :: 6 ! $u_2=\frac{2\cdot 3\cdot 4}{4}=6$.
+P Zwei gleich schwere Wagen stossen elastisch: Wagen 1 mit $+5\ \mathrm{m/s}$, Wagen 2 mit $-3\ \mathrm{m/s}$. Was gilt danach?
++ $u_1=-3\ \mathrm{m/s}$, $u_2=+5\ \mathrm{m/s}$
+- $u_1=-5\ \mathrm{m/s}$, $u_2=+3\ \mathrm{m/s}$
+- $u_1=+1\ \mathrm{m/s}$, $u_2=+1\ \mathrm{m/s}$
+! Gleiche Massen tauschen die Geschwindigkeiten.
+S Grenzfälle helfen beim Prüfen
+N Trifft eine sehr schwere Kugel eine sehr leichte ruhende, läuft die schwere fast ungebremst weiter. Die leichte fliegt mit fast **doppeltem** Tempo davon: $u_2=\frac{2m_1v_1}{m_1+m_2}\approx 2v_1$.
+Q Ein Tischtennisball ruht, eine schwere Kugel trifft ihn mit $3\ \mathrm{m/s}$ elastisch. Wie schnell fliegt er höchstens weg?
++ mit fast $6\ \mathrm{m/s}$
+- mit genau $3\ \mathrm{m/s}$
+- mit weit über $9\ \mathrm{m/s}$
+! Das relative Tempo bleibt $3\ \mathrm{m/s}$, und die Kugel rollt selbst fast mit $3\ \mathrm{m/s}$ weiter.
+P# Ein Ball mit $0{,}5$ kg trifft mit $+8\ \mathrm{m/s}$ elastisch auf eine feste Wand. Wie gross ist seine Impulsänderung in $\mathrm{kg\,m/s}$ (mit Vorzeichen)? :: -8 ! $0{,}5\cdot(-8)-0{,}5\cdot 8=-8$.
+W Beim elastischen Stoss kann ein Körper seine ganze Energie abgeben. :: Bei gleichen Massen und ruhendem Partner bleibt er stehen.
+W Nach einem elastischen Stoss entfernen sich die Körper so schnell, wie sie sich genähert haben. :: Genau das sagt $v_1-v_2=-(u_1-u_2)$.
+F Beim elastischen Stoss behält jeder Körper seine kinetische Energie. :: Nur die Summe bleibt, sie wird neu verteilt.
+F Trifft ein leichter Körper einen schweren ruhenden, rollen beide nach vorne weg. :: Ist $m_1<m_2$, wird $u_1$ negativ: Er prallt zurück.
+C Bleibt die kinetische Energie beim Stoss erhalten, heisst er vollkommen ___. :: elastisch :: Wie eine gute Feder.
+O Ordne die Rechenschritte beim elastischen Stoss :: positive Richtung wählen und Vorzeichen setzen :: Impulssatz aufschreiben :: $v_1+u_1=v_2+u_2$ dazuschreiben :: beide Gleichungen nach $u_1$ und $u_2$ auflösen
+Z Welche Gleichung gilt bei jedem Stoss ohne äussere Kräfte?
++ der Impulssatz
+- der Satz von der Erhaltung der kinetischen Energie
+- $v_1+u_1=v_2+u_2$
+! Die beiden anderen gelten nur für elastische Stösse.
+X $m_1=2$ kg mit $6\ \mathrm{m/s}$ trifft elastisch und zentral $m_2=4$ kg in Ruhe. Wie gross sind $u_1$ und $u_2$?
++ $-2\ \mathrm{m/s}$ und $4\ \mathrm{m/s}$
+- $2\ \mathrm{m/s}$ und $2\ \mathrm{m/s}$
+- $0\ \mathrm{m/s}$ und $3\ \mathrm{m/s}$
+! $u_1=\frac{(2-4)\cdot 6}{6}=-2$, $u_2=\frac{2\cdot 2\cdot 6}{6}=4$.
+X Welchen Anteil seiner Energie gibt ein Körper an einen ruhenden, gleich schweren beim elastischen zentralen Stoss ab?
++ $100\,\%$
+- $50\,\%$
+- $25\,\%$
+! Er bleibt stehen, der andere übernimmt das ganze Tempo.
+X Was bedeutet ein negatives $u_1$, wenn $v_1$ positiv war?
++ Körper 1 läuft rückwärts
+- Körper 1 wird nur langsamer
+- Körper 1 hat Energie gewonnen
+! Das Vorzeichen zeigt die Richtung.
+X Nach einem elastischen Stoss ist $u_2-u_1=7\ \mathrm{m/s}$. Was weisst du über vorher?
++ $v_1-v_2=7\ \mathrm{m/s}$
+- $v_1+v_2=7\ \mathrm{m/s}$
+- $v_1-v_2=-7\ \mathrm{m/s}$
+! $v_1+u_1=v_2+u_2$ gibt $v_1-v_2=u_2-u_1$.
+FIG 1.1 0 :: Beispiel mit $m_1=1$ kg und $m_2=3$ kg: Die leichte Kugel prallt zurück, die schwere rollt nach rechts weg.
+FIG 1.4 intro
+TPL 1:t1 1:t3 1:t4 1:t5 1:h1 1:h2 1:h3 1:h4
+
+== Der unelastische zentrale Stoss
+FROM 1
+HOOK Zwei Autos verkeilen sich. Der Impuls ist noch da, aber ein grosser Teil der Energie steckt in verbogenem Blech.
+GOAL Du berechnest das gemeinsame Tempo und die umgewandelte Energie.
+T Beim **vollkommen unelastischen Stoss** bewegen sich die Körper danach **gemeinsam**. Es gibt nur noch eine Unbekannte, das gemeinsame Tempo $v^N$. Der Impulssatz reicht: $v^N=\frac{m_1v_1+m_2v_2}{m_1+m_2}$. Das hochgestellte N steht für «nachher».
+T Die kinetische Energie nimmt ab. Die Differenz $\Delta E=E_{vorher}-E_{nachher}$ wird zu **innerer Energie**: Verformung und Wärme. Mit dem Impulssatz wird daraus $\Delta E=\frac12\cdot\frac{m_1m_2}{m_1+m_2}\cdot(v_1-v_2)^2$. Es zählt also nur das relative Tempo.
+T Alle wirklichen Stösse liegen zwischen elastisch und vollkommen unelastisch. Mehr Energie als hier kann bei gegebenem Anfang nicht umgewandelt werden, weil der Impuls erhalten bleiben muss.
+K Vollkommen unelastisch: gemeinsames $v^N$.
+K Der Impuls bleibt, die kinetische Energie nicht.
+K Nie mit dem Energiesatz der Mechanik über einen unelastischen Stoss hinweg rechnen.
+E Gleich schwer, Partner ruht :: $v^N=\frac{v_1}{2}$. Die Hälfte der kinetischen Energie ist weg.
+D vollkommen unelastischer Stoss :: Stoss, nach dem sich die Körper mit gemeinsamer Geschwindigkeit bewegen
+D innere Energie :: Energie, die in der Bewegung und Anordnung der Teilchen steckt, zum Beispiel nach einer Verformung
+D ballistisches Pendel :: hängender Klotz, in dem ein Geschoss stecken bleibt; aus der Steighöhe folgt das Tempo des Geschosses
+M Gemeinsames Tempo :: v^N=\frac{m_1v_1+m_2v_2}{m_1+m_2} :: Mit Vorzeichen einsetzen.
+M Umgewandelte Energie :: \Delta E=\frac12\cdot\frac{m_1m_2}{m_1+m_2}\cdot(v_1-v_2)^2 :: Nur das relative Tempo zählt.
+B Ballistisches Pendel :: Ein Geschoss mit $10$ g bleibt in einem ruhenden Klotz mit $1{,}99$ kg stecken. Beide schwingen $20$ cm hoch. Wie schnell war das Geschoss? ($g=10\ \mathrm{m/s^2}$) :: $400\ \mathrm{m/s}$
+B> Nach dem Stoss gilt der Energiesatz. :: v^N=\sqrt{2gh}=\sqrt{2\cdot 10\cdot 0{,}2}=2\ \mathrm{m/s}
+B> Für den Stoss gilt der Impulssatz. :: m\,v=(m+M)\,v^N
+B> Auflösen. :: v=\frac{2{,}00}{0{,}010}\cdot 2=400\ \mathrm{m/s}
+S Zusammen weiter
+N Rechts ist positiv: $3$ kg fahren mit $+4\ \mathrm{m/s}$, $1$ kg mit $-6\ \mathrm{m/s}$. Gesamtimpuls $12-6=6$, Gesamtmasse $4$ kg. Also $v^N=1{,}5\ \mathrm{m/s}$ nach rechts.
+N Das **Vorzeichen** entscheidet: Ohne Minus bekämst du $4{,}5\ \mathrm{m/s}$, schneller als der schnellere Wagen in dieser Richtung. Das kann nicht sein.
+Q# Ein Wagen mit $2$ kg und $9\ \mathrm{m/s}$ koppelt an einen ruhenden mit $4$ kg an. Wie gross ist $v^N$ in $\mathrm{m/s}$? :: 3 ! $\frac{2\cdot 9}{6}=3$.
+P# Rechts ist positiv. $5$ kg fahren mit $2\ \mathrm{m/s}$ nach rechts, $3$ kg mit $6\ \mathrm{m/s}$ nach links. Sie bleiben aneinander hängen. Wie gross ist $v^N$ in $\mathrm{m/s}$ (mit Vorzeichen)? :: -1 ! $\frac{10-18}{8}=-1$.
+S Wohin die Energie geht
+N Zwei Autos mit je $1000$ kg fahren mit je $10\ \mathrm{m/s}$ frontal ineinander. Danach stehen sie still. Umgewandelt wird **alles**: $2\cdot 50\,000=100\,000$ J.
+Q Wie gross ist der Anteil der umgewandelten Energie, wenn ein Wagen an einen gleich schweren ruhenden ankoppelt?
++ $50\,\%$
+- $25\,\%$
+- $0\,\%$
+! Doppelte Masse, halbes Tempo: $\frac12\cdot 2m\cdot\frac{v^2}{4}=\frac14mv^2$, die Hälfte von vorher.
+P# $1$ kg mit $6\ \mathrm{m/s}$ trifft vollkommen unelastisch auf $2$ kg in Ruhe. Wie viele Joule werden umgewandelt? :: 12 ! $\frac12\cdot\frac{2}{3}\cdot 36=12$.
+P Warum darf man beim ballistischen Pendel nicht die Energie des Geschosses gleich $mgh$ setzen?
++ Beim Steckenbleiben wird viel Energie zu Wärme
+- Beim Steckenbleiben geht Impuls verloren
+- Das Geschoss hat keine kinetische Energie
+! Erst nach dem Stoss gilt der Energiesatz der Mechanik wieder.
+W Beim unelastischen Stoss bleibt der Impuls erhalten. :: Der Impulssatz gilt bei jedem Stoss ohne äussere Kräfte.
+W Sind die Impulse entgegengesetzt gleich gross, ist nach dem unelastischen Stoss Ruhe. :: Der Gesamtimpuls ist null, also auch $v^N$.
+F Beim unelastischen Stoss verschwindet Energie. :: Sie wird in innere Energie umgewandelt.
+F Zwei Autos, die frontal mit je $50\ \mathrm{km/h}$ zusammenstossen, schädigen jedes Auto wie ein Aufprall mit $100\ \mathrm{km/h}$ auf eine feste Wand. :: Jedes Auto wird von $50$ auf null gebremst, wie bei $50\ \mathrm{km/h}$ gegen die Wand.
+C Nach einem vollkommen unelastischen Stoss haben beide Körper die gleiche ___. :: Geschwindigkeit :: Sie kleben zusammen.
+Z Welcher Stoss ist fast vollkommen unelastisch?
++ Knete fällt auf den Boden
+- Stahlkugel trifft Stahlkugel
+- Gummiball fällt auf den Boden
+! Die Knete bleibt liegen und prallt nicht zurück.
+X Ein Güterwagen mit $20$ t und $3\ \mathrm{m/s}$ koppelt an einen ruhenden mit $40$ t an. Wie schnell rollen sie?
++ $1\ \mathrm{m/s}$
+- $1{,}5\ \mathrm{m/s}$
+- $3\ \mathrm{m/s}$
+! $\frac{20\cdot 3}{60}=1$.
+X Ein Stoss soll möglichst viel kinetische Energie umwandeln. Was muss gelten?
++ Die Körper bleiben aneinander hängen
+- Die Körper prallen mit gleichem Tempo ab
+- Ein Körper muss sehr viel schwerer sein
+! Der vollkommen unelastische Stoss ist der Grenzfall mit dem grössten Verlust.
+X Zwei Wagen mit je $2$ kg fahren mit $+5$ und $+1\ \mathrm{m/s}$ hintereinander und koppeln. Wie gross ist $\Delta E$?
++ $8$ J
+- $16$ J
+- $36$ J
+! $\frac12\cdot\frac{4}{4}\cdot(5-1)^2=8$ J.
+X Vor einem Stoss ist $p=+10\ \mathrm{kg\,m/s}$. Welche Aussage über den Gesamtimpuls nach einem unelastischen Stoss stimmt?
++ Er ist genau gleich gross
+- Er ist kleiner, weil Energie umgewandelt wird
+- Er ist null, weil die Körper aneinander haften
+! Die inneren Kräfte heben sich paarweise auf.
+FIG 2.0 intro
+FIG 2.2 0
+TPL 2:t2 2:t3 2:t4 2:t5 2:h1 2:h2 2:h3 2:h4
+
+== Impuls in der Ebene: schiefe Stösse
+FROM 1
+HOOK Zwei Autos stossen auf einer Kreuzung im rechten Winkel zusammen. Wohin rutscht das Wrack?
+GOAL Du zerlegst Impulse in Komponenten und löst Stösse in zwei Richtungen.
+T Der Impuls $\vec p=m\vec v$ ist ein **Vektor**. Bei einem Stoss in der Ebene bleibt jede **Komponente** für sich erhalten: in $x$-Richtung und in $y$-Richtung. Aus einer Vektorgleichung werden zwei gewöhnliche Gleichungen.
+T So gehst du vor: Koordinaten wählen, alle Impulse in $p_x$ und $p_y$ zerlegen, in jeder Richtung addieren. Zum Schluss liefert Pythagoras den Betrag $p=\sqrt{p_x^2+p_y^2}$ und $\tan\theta=\frac{p_y}{p_x}$ die Richtung.
+T Ein schöner Spezialfall ist Billard: Trifft eine Kugel eine **gleich schwere ruhende** schief und elastisch, sagt der Impulssatz $\vec v_1=\vec u_1+\vec u_2$ und der Energiesatz $v_1^2=u_1^2+u_2^2$. Das ist Pythagoras. Die Kugeln fliegen also im **rechten Winkel** auseinander.
+K $\vec p_{vorher}=\vec p_{nachher}$ gilt in $x$ und in $y$ getrennt.
+K Beträge von Impulsen darfst du nur addieren, wenn sie gleich gerichtet sind.
+K Gleiche Massen, elastisch, schief, Partner ruht: $90^\circ$ dazwischen.
+E Gesamtimpuls :: $6\ \mathrm{kg\,m/s}$ nach Osten und $8\ \mathrm{kg\,m/s}$ nach Norden geben zusammen $10\ \mathrm{kg\,m/s}$, nicht $14$.
+D Impulsvektor :: $\vec p=m\cdot\vec v$; gleiche Richtung wie die Geschwindigkeit
+D Komponente :: Anteil eines Vektors in Richtung einer Achse
+D schiefer Stoss :: Stoss, bei dem sich die Körper nicht auf einer gemeinsamen Geraden bewegen
+M Impulssatz als Vektor :: m_1\vec v_1+m_2\vec v_2=m_1\vec u_1+m_2\vec u_2 :: Gilt für $x$ und $y$ einzeln.
+M Betrag und Richtung :: p=\sqrt{p_x^2+p_y^2},\quad \tan\theta=\frac{p_y}{p_x} :: $\theta$ wird von der $x$-Achse aus gemessen.
+M Gleiche Massen, elastisch :: v_1^2=u_1^2+u_2^2 :: Nur wenn die zweite Kugel vorher ruht.
+B Unfall auf der Kreuzung :: Auto 1 ($1200$ kg) fährt mit $20\ \mathrm{m/s}$ nach Osten, Auto 2 ($1800$ kg) mit $10\ \mathrm{m/s}$ nach Norden. Sie verkeilen sich. Wie schnell und wohin rutschen sie? :: $10\ \mathrm{m/s}$ unter $36{,}9^\circ$ von Ost nach Nord
+B> Impulse in $x$ (Ost) und $y$ (Nord). :: \vec p=\begin{pmatrix}24\,000\\18\,000\end{pmatrix}\ \mathrm{kg\,m/s}
+B> Durch die Gesamtmasse $3000$ kg teilen. :: \vec v^N=\begin{pmatrix}8\\6\end{pmatrix}\ \mathrm{m/s}
+B> Betrag. :: v^N=\sqrt{64+36}=10\ \mathrm{m/s}
+B> Richtung. :: \tan\theta=\frac68\ \Rightarrow\ \theta\approx 36{,}9^\circ
+S In Komponenten denken
+N Auto 1 bringt **nur** $x$-Impuls mit, Auto 2 **nur** $y$-Impuls. Keiner der beiden kann in der anderen Richtung etwas aufheben. Beide Anteile stecken nachher im Wrack.
+Q# Ein Körper mit $2$ kg hat $\vec v=\begin{pmatrix}3\\4\end{pmatrix}\ \mathrm{m/s}$. Wie gross ist der Betrag seines Impulses in $\mathrm{kg\,m/s}$? :: 10 ! $2\cdot\sqrt{9+16}=10$.
+P Ein ruhender Körper zerplatzt in drei Teile. Teil 1 hat $\vec p_1=\begin{pmatrix}2\\0\end{pmatrix}$, Teil 2 hat $\vec p_2=\begin{pmatrix}0\\5\end{pmatrix}$. Welchen Impuls hat Teil 3?
++ $\begin{pmatrix}-2\\-5\end{pmatrix}$
+- $\begin{pmatrix}2\\5\end{pmatrix}$
+- $\begin{pmatrix}-5\\-2\end{pmatrix}$
+! Die Summe muss null bleiben, in jeder Komponente.
+S Der rechte Winkel beim Billard
+N Die weisse Kugel hat $5\ \mathrm{m/s}$. Nach einem schiefen elastischen Stoss rollt sie mit $3\ \mathrm{m/s}$ weiter. Dann hat die getroffene Kugel $\sqrt{25-9}=4\ \mathrm{m/s}$, und die Bahnen stehen **senkrecht** aufeinander.
+Q# Eine Kugel trifft mit $13\ \mathrm{m/s}$ schief und elastisch eine ruhende, gleich schwere Kugel. Danach hat sie $5\ \mathrm{m/s}$. Wie schnell ist die getroffene Kugel in $\mathrm{m/s}$? :: 12 ! $\sqrt{169-25}=12$.
+P Ein Ball prallt elastisch und ohne Reibung schräg von einer Wand ab. Welcher Teil seines Impulses ändert sich?
++ nur der Anteil senkrecht zur Wand
+- nur der Anteil parallel zur Wand
+- beide Anteile, beide kehren sich um
+! Ohne Reibung wirkt die Kraft nur senkrecht zur Wand.
+W Zwei Körper mit gleich grossem Impulsbetrag können zusammen den Gesamtimpuls null haben. :: Wenn ihre Impulse genau entgegengesetzt zeigen.
+W Bei einem Stoss in der Ebene gibt der Impulssatz zwei Gleichungen. :: Eine für $x$ und eine für $y$.
+F Der Betrag des Gesamtimpulses ist immer die Summe der Beträge. :: Nur bei gleicher Richtung. Sonst addierst du Vektoren.
+F Beim schiefen Stoss gleicher Kugeln bleibt die stossende Kugel immer stehen. :: Das geschieht nur beim zentralen Stoss.
+C Bei schiefem elastischem Stoss gleicher Massen (Partner in Ruhe) bilden die Bahnen danach einen Winkel von ___ Grad. :: 90 :: Pythagoras gilt nur in einem bestimmten Dreieck.
+Z Welche Aussage über $\vec p$ stimmt?
++ $\vec p$ zeigt in die Richtung von $\vec v$
+- $\vec p$ zeigt in die Richtung der Kraft
+- $\vec p$ hat keine Richtung, nur einen Betrag
+! $\vec p=m\vec v$, und $m$ ist positiv.
+X Auto 1 ($1000$ kg, $12\ \mathrm{m/s}$ nach Osten) und Auto 2 ($1000$ kg, $12\ \mathrm{m/s}$ nach Norden) verkeilen sich. Wie schnell rutschen sie?
++ etwa $8{,}5\ \mathrm{m/s}$
+- genau $12\ \mathrm{m/s}$
+- etwa $17\ \mathrm{m/s}$
+! $\vec v^N=\begin{pmatrix}6\\6\end{pmatrix}$, Betrag $6\sqrt2\approx 8{,}5$.
+X Ein Puck hat $\vec p=\begin{pmatrix}6\\0\end{pmatrix}$ und trifft einen ruhenden. Nachher hat er $\begin{pmatrix}2\\3\end{pmatrix}$. Welchen Impuls hat der andere?
++ $\begin{pmatrix}4\\-3\end{pmatrix}$
+- $\begin{pmatrix}4\\3\end{pmatrix}$
+- $\begin{pmatrix}8\\3\end{pmatrix}$
+! $\begin{pmatrix}6\\0\end{pmatrix}-\begin{pmatrix}2\\3\end{pmatrix}$.
+X Das Wrack zweier verkeilter Autos rutscht genau nach Nordosten ($45^\circ$). Was weisst du?
++ Beide Impulse waren gleich gross
+- Beide Geschwindigkeiten waren gleich gross
+- Beide Massen waren gleich gross
+! $\tan 45^\circ=1$ heisst $p_x=p_y$. Masse und Tempo dürfen verschieden sein.
+X Ein Ball ($0{,}2$ kg) trifft mit $10\ \mathrm{m/s}$ unter $30^\circ$ zur Wandfläche elastisch auf. Wie gross ist $|\Delta\vec p|$?
++ $2\ \mathrm{kg\,m/s}$
+- $4\ \mathrm{kg\,m/s}$
+- $3{,}5\ \mathrm{kg\,m/s}$
+! Senkrecht zur Wand sind es $10\cdot\sin 30^\circ=5\ \mathrm{m/s}$. $|\Delta p|=2\cdot 0{,}2\cdot 5=2$.
+FIG 3.0 intro
+FIG 3.2 0
+FIG 3.3 1
+TPL 3:v2 3:v3 3:v4 3:v5 3:v7 3:v8 3:h1 3:h2 3:h3 3:h4

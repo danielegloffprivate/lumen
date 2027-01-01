@@ -1,0 +1,150 @@
+# Der Dopplereffekt | 🚑
+SUM Erklären, warum sich die Frequenz bei bewegter Quelle oder bewegtem Beobachter ändert, und mit Schall und Licht rechnen.
+SRC Wikipedia – Doppler-Effekt | https://de.wikipedia.org/wiki/Doppler-Effekt
+LIC CC BY-SA 4.0
+
+== Dopplereffekt beim Schall
+FROM 1
+HOOK Die Sirene klingt hoch, solange sie kommt, und tief, sobald sie an dir vorbei ist. Dabei ändert sie ihren Ton gar nicht.
+GOAL Du erklärst den Frequenzunterschied mit Wellenfronten und berechnest die gehörte Frequenz.
+T Bewegen sich Quelle und Beobachter aufeinander zu oder voneinander weg, hört der Beobachter eine andere Frequenz, als die Quelle sendet. Das ist der **Dopplereffekt**. Hier ist $c$ die Schallgeschwindigkeit (in Luft rund $340\ \mathrm{m/s}$), $f_S$ die gesendete und $f_B$ die gehörte Frequenz.
+T **Bewegte Quelle:** Während einer Periode $T_S$ fährt die Quelle ihrer eigenen Welle um $v_S\,T_S$ nach. Vor ihr liegen die Wellenfronten darum enger: $\lambda_B=\lambda_S-v_S\,T_S$. Hinter ihr liegen sie weiter auseinander. Weil $f_B=\frac{c}{\lambda_B}$ ist, folgt beim Nähern $f_B=\frac{f_S}{1-\frac{v_S}{c}}$.
+T **Bewegter Beobachter:** Hier bleibt die Wellenlänge gleich. Läuft er der Welle entgegen, treffen ihn aber mehr Fronten pro Sekunde: $f_B=f_S\left(1+\frac{v_B}{c}\right)$. Beim Entfernen kehrt sich in beiden Formeln das Vorzeichen um.
+T Bewegen sich beide, gilt $f_B=f_S\cdot\frac{c\pm v_B}{c\mp v_S}$. Das obere Zeichen gehört zum Nähern, das untere zum Entfernen. Merke dir nur: Nähern macht den Ton immer höher.
+K Nähern: höher. Entfernen: tiefer.
+K Die Quelle verändert die Wellenlänge, der Beobachter nur die Häufigkeit der Treffer.
+K $v_S$ steht im Nenner, $v_B$ im Zähler.
+E Krankenwagen :: $f_S=1000$ Hz, $v_S=10\ \mathrm{m/s}$: Die Wellenlänge vor dem Wagen ist $0{,}33$ m statt $0{,}34$ m. Du hörst rund $1030$ Hz.
+D Dopplereffekt :: Frequenzänderung, wenn sich Quelle und Beobachter aufeinander zu oder voneinander weg bewegen
+D Wellenfront :: Linie oder Fläche aus allen Punkten, die gerade im gleichen Takt schwingen, zum Beispiel ein Wellenberg
+D Überschallknall :: Knall, der entsteht, weil bei $v_S\geq c$ viele Wellenfronten gleichzeitig ankommen
+M Quelle bewegt sich :: f_B=\frac{f_S}{1\mp\frac{v_S}{c}} :: Minus beim Nähern, plus beim Entfernen.
+M Beobachter bewegt sich :: f_B=f_S\left(1\pm\frac{v_B}{c}\right) :: Plus beim Nähern, minus beim Entfernen.
+M Beide bewegen sich :: f_B=f_S\cdot\frac{c\pm v_B}{c\mp v_S} :: Oben: aufeinander zu. Unten: voneinander weg.
+B Formel für die Quelle, die sich nähert :: Eine Quelle mit $f_S=900$ Hz nähert sich mit $40\ \mathrm{m/s}$, $c=340\ \mathrm{m/s}$. Wie gross ist $f_B$? :: $f_B=1020$ Hz
+B> Neue Wellenlänge vor der Quelle. :: \lambda_B=\frac{c}{f_S}-\frac{v_S}{f_S}=\frac{c-v_S}{f_S}
+B> Die Fronten laufen weiter mit $c$. :: f_B=\frac{c}{\lambda_B}=f_S\cdot\frac{c}{c-v_S}
+B> Zahlen einsetzen. :: f_B=900\cdot\frac{340}{300}=1020\ \mathrm{Hz}
+S Die Quelle fährt
+N Die Schallwelle läuft in der Luft immer mit $c$, egal wie schnell die Quelle ist. Nur der **Abstand der Fronten** ändert sich. Die Sirene selbst schwingt unverändert weiter.
+Q Warum ist der Ton vor einer fahrenden Sirene höher?
++ Die Wellenfronten liegen enger
+- Der Schall läuft schneller
+- Die Sirene schwingt schneller
+! Die Quelle fährt ihren Fronten nach. Die Schallgeschwindigkeit bleibt gleich.
+P# Eine Hupe mit $600$ Hz nähert sich mit $40\ \mathrm{m/s}$ ($c=340\ \mathrm{m/s}$). Wie viele Hz hörst du? :: 680 ! $600\cdot\frac{340}{300}=680$.
+P# Eine Hupe mit $760$ Hz entfernt sich mit $40\ \mathrm{m/s}$ ($c=340\ \mathrm{m/s}$). Wie viele Hz hörst du? :: 680 ! $760\cdot\frac{340}{380}=680$.
+S Der Beobachter bewegt sich
+N Du fährst mit dem Velo auf eine stehende Glocke zu. Die Fronten haben normalen Abstand, aber du fährst ihnen entgegen. In einer Sekunde triffst du alle Fronten auf der Strecke $c+v_B$.
+N Gleiches Tempo gibt **nicht genau** denselben Effekt: Mit $34\ \mathrm{m/s}$ hört der bewegte Beobachter $10\,\%$ mehr Frequenz, bei bewegter Quelle sind es $11{,}1\,\%$.
+Q# Du fährst mit $17\ \mathrm{m/s}$ auf eine stehende Glocke mit $400$ Hz zu ($c=340\ \mathrm{m/s}$). Wie viele Hz hörst du? :: 420 ! $400\cdot\left(1+\frac{17}{340}\right)=400\cdot 1{,}05=420$.
+P Ein Auto hupt und fährt hinter einem Läufer her, der langsamer in die gleiche Richtung rennt. Welche Rechnung passt?
++ $f_S\cdot\frac{c-v_B}{c-v_S}$
+- $f_S\cdot\frac{c+v_B}{c-v_S}$
+- $f_S\cdot\frac{c-v_B}{c+v_S}$
+! Das Auto fährt auf den Läufer zu (Minus im Nenner), der Läufer rennt vor der Welle davon (Minus im Zähler).
+W Steht die Quelle still, ändert ein bewegter Beobachter die Wellenlänge nicht. :: Die Fronten haben denselben Abstand, sie treffen ihn nur häufiger oder seltener.
+W Der Ton einer vorbeifahrenden Sirene springt beim Vorbeifahren nach unten. :: Aus dem Nähern wird ein Entfernen.
+F Je näher die Sirene kommt, desto höher wird ihr Ton. :: Fährt sie genau auf dich zu, bleibt er gleich hoch. Nur die Lautstärke wächst.
+F Beim Schall ist es für die Rechnung egal, ob sich die Quelle oder der Beobachter bewegt. :: Es gibt zwei verschiedene Formeln, weil die Luft als Medium ruht.
+C Beim Entfernen ist die gehörte Frequenz ___ als die gesendete. :: kleiner | tiefer :: Denk an den Krankenwagen, der wegfährt.
+Z Was verändert eine fahrende Schallquelle?
++ die Wellenlänge vor und hinter ihr
+- die Schallgeschwindigkeit in der Luft
+- die Frequenz, mit der sie selbst schwingt
+! Der Abstand der Fronten ist vorne kürzer und hinten länger.
+X Eine Sirene mit $720$ Hz nähert sich mit $20\ \mathrm{m/s}$ ($c=340\ \mathrm{m/s}$). Was hörst du?
++ $765$ Hz
+- $762$ Hz
+- $680$ Hz
+! $720\cdot\frac{340}{320}=765$. Mit $1+\frac{20}{340}$ bekämst du die Formel für den bewegten Beobachter.
+X Eine Schallquelle nähert sich, und du hörst sie mit der $1{,}25$-fachen Frequenz. Wie schnell ist sie?
++ $0{,}2\,c$
+- $0{,}25\,c$
+- $0{,}8\,c$
+! $\frac{1}{1-\frac{v}{c}}=1{,}25$ gibt $1-\frac vc=0{,}8$.
+X Quelle und Beobachter fahren mit gleichem Tempo hintereinander her. Was hört der Beobachter?
++ die gesendete Frequenz
+- eine höhere Frequenz
+- eine tiefere Frequenz
+! Der Abstand ändert sich nicht: $\frac{c-v}{c-v}=1$.
+X Warum kann man $v_S=c$ nicht in die Formel einsetzen?
++ Der Nenner $1-\frac{v_S}{c}$ wird null
+- Der Zähler $f_S$ wird null
+- Die Schallquelle sendet dann nicht mehr
+! Alle Fronten fallen vor der Quelle zusammen. Es kommt zum Knall.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.4 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:t6 1:t7 1:h1
+
+== Licht, Radar und Echo
+FROM 1
+HOOK Das Licht fast aller fernen Galaxien ist zum Roten verschoben. Sie entfernen sich von uns.
+GOAL Du rechnest mit der Dopplerformel für Licht und wendest den Effekt bei Radar und Ultraschall an.
+T Licht braucht kein Medium. Darum zählt nur die **relative** Geschwindigkeit $v$ zwischen Quelle und Beobachter. Dazu kommt die Zeitdilatation der bewegten Quelle, ein Effekt der Relativitätstheorie. Beides zusammen gibt beim Nähern $f_B=f_S\sqrt{\frac{c+v}{c-v}}$, beim Entfernen $f_B=f_S\sqrt{\frac{c-v}{c+v}}$.
+T Entfernt sich ein Stern, ist sein Licht langwelliger: **Rotverschiebung**. Nähert er sich, ist es kurzwelliger: **Blauverschiebung**. Man misst sie an Spektrallinien, deren Wellenlänge man aus dem Labor kennt.
+T Ist $v$ viel kleiner als $c$, reicht die Näherung $\frac{\Delta f}{f}\approx\frac vc$.
+T Bei **Radar** und Ultraschall wird die Welle an einem bewegten Körper zurückgeworfen. Dann wirkt der Dopplereffekt **zweimal**: Zuerst ist der Körper bewegter Beobachter, danach bewegte Quelle. Für kleine $v$ gilt $\Delta f\approx 2f\cdot\frac vc$. So misst man das Tempo von Autos, Wind und Blut.
+K Bei Licht gibt es nur eine Formel: Es zählt allein die relative Geschwindigkeit.
+K Entfernen: rotverschoben. Nähern: blauverschoben.
+K Echo an einem bewegten Körper: doppelte Verschiebung.
+E Ultraschall :: Der Arzt misst mit dem Dopplereffekt, wie schnell das Blut fliesst.
+D Rotverschiebung :: Verschiebung von Licht zu grösseren Wellenlängen, zum Beispiel weil sich die Quelle entfernt
+D Blauverschiebung :: Verschiebung von Licht zu kleineren Wellenlängen, weil sich die Quelle nähert
+D relative Geschwindigkeit :: Geschwindigkeit eines Körpers, gemessen von einem anderen aus
+M Licht, Quelle nähert sich :: f_B=f_S\cdot\sqrt{\frac{c+v}{c-v}} :: Beim Entfernen Zähler und Nenner tauschen.
+M Radar-Näherung :: \Delta f\approx 2f\cdot\frac vc :: Für $v$ viel kleiner als $c$.
+B Wie schnell flieht die Galaxie? :: Eine Linie mit $\lambda_S=500$ nm erscheint bei $\lambda_B=1000$ nm. Deute das als Dopplereffekt. Wie gross ist $\frac vc$? :: $\frac vc=0{,}6$
+B> Doppelte Wellenlänge heisst halbe Frequenz. :: \sqrt{\frac{c-v}{c+v}}=\frac12
+B> Quadrieren. :: \frac{c-v}{c+v}=\frac14
+B> Kreuzweise multiplizieren. :: 4c-4v=c+v
+B> Auflösen. :: \frac vc=\frac35=0{,}6
+S Farben verraten Bewegung
+N Ein Stern schickt dieselben Linien aus wie das Gas im Labor. Sind alle Linien **im gleichen Verhältnis** zu längeren Wellen verschoben, entfernt er sich.
+Q Eine Linie liegt im Labor bei $656$ nm, im Licht eines Sterns bei $655$ nm. Was macht der Stern?
++ Er nähert sich uns
+- Er entfernt sich von uns
+- Er steht relativ zu uns still
+! Kürzere Wellenlänge bedeutet höhere Frequenz, also Blauverschiebung.
+P# Ein Sender nähert sich mit $v=0{,}6\,c$. Um welchen Faktor ist die empfangene Frequenz grösser? :: 2 ! $\sqrt{\frac{1{,}6}{0{,}4}}=\sqrt 4=2$.
+S Die Radarfalle
+N Das Radargerät steht still und sendet $f$. Das Auto fährt mit $v$ darauf zu. Im Auto kommt eine um $f\frac vc$ erhöhte Frequenz an. Das Auto wirft diese Welle als **bewegte Quelle** zurück, und es kommt noch einmal $f\frac vc$ dazu.
+Q# Ein Radargerät sendet $24\cdot 10^9$ Hz. Ein Auto nähert sich mit $25\ \mathrm{m/s}$. Wie viele Hz Unterschied misst das Gerät? ($c=3\cdot 10^8\ \mathrm{m/s}$) :: 4000 ! $2\cdot 24\cdot 10^9\cdot\frac{25}{3\cdot 10^8}=4000$.
+P Warum steht in der Radarformel ein Faktor $2$?
++ Das Auto ist zuerst Empfänger, dann Sender
+- Die Radarwelle legt den doppelten Weg zurück
+- Das Radargerät sendet zwei Wellen gleichzeitig
+! Der Weg allein ändert keine Frequenz. Die Verschiebung tritt beim Empfangen und beim Zurücksenden auf.
+W Beim Licht im leeren Raum ist es egal, ob sich Quelle oder Beobachter bewegt. :: Es gibt kein Medium, also zählt nur die relative Geschwindigkeit.
+W Ultraschall kann messen, wie schnell Blut fliesst. :: Die Blutkörperchen werfen den Schall mit verschobener Frequenz zurück.
+F Rotverschoben heisst, dass der Stern rot aussieht. :: Es heisst nur, dass alle Wellenlängen etwas grösser sind.
+F Nähert sich eine Lichtquelle, kommt ihr Licht schneller als $c$ an. :: Licht ist im Vakuum immer gleich schnell. Nur $f$ und $\lambda$ ändern sich.
+C Entfernt sich eine Galaxie, ist ihr Licht ___verschoben. :: rot :: Zum langwelligen Ende des sichtbaren Spektrums hin.
+Z Welche Grösse misst ein Radargerät direkt, um das Tempo zu bestimmen?
++ den Frequenzunterschied
+- die Lautstärke des Echos
+- die Farbe des Autos
+! Aus $\Delta f$ folgt $v\approx\frac{c\,\Delta f}{2f}$.
+X Eine Quelle entfernt sich mit $0{,}8\,c$. Welche Lichtfrequenz misst du?
++ $\frac13 f_S$
+- $\frac19 f_S$
+- $0{,}2\,f_S$
+! $\sqrt{\frac{0{,}2}{1{,}8}}=\sqrt{\frac19}=\frac13$.
+X Ein Stern entfernt sich mit $v=0{,}001\,c$. Um wie viel verschiebt sich eine Linie bei $600$ nm?
++ etwa $+0{,}6$ nm
+- etwa $-0{,}6$ nm
+- etwa $+6$ nm
+! $\Delta\lambda\approx\lambda\cdot\frac vc=600\cdot 0{,}001$, zu längeren Wellen hin.
+X Worin unterscheidet sich der Dopplereffekt von Licht und Schall?
++ Schall hat ein Medium, darum gibt es zwei Formeln
+- Licht kennt nur Rotverschiebung, Schall kennt beides
+- Beim Schall ändert sich die Frequenz, beim Licht nicht
+! Beim Schall ist wichtig, wer sich gegenüber der Luft bewegt.
+X Ein Radargerät misst $\Delta f$ für ein Auto mit $50\ \mathrm{km/h}$. Wie gross ist der Unterschied bei $100\ \mathrm{km/h}$?
++ doppelt so gross
+- viermal so gross
+- gleich gross
+! $\Delta f\approx 2f\frac vc$ ist proportional zu $v$.
+FIG 1.2 0
+TPL 1:h2 1:h3 1:h4

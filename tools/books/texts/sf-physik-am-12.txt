@@ -1,0 +1,154 @@
+# Der Drehimpuls als Vektor | 🧊
+SUM Den Drehimpuls als Vektorprodukt berechnen und mit seiner Erhaltung Pirouette, Drehstuhl und Kreisel erklären.
+SRC Wikipedia – Drehimpuls | https://de.wikipedia.org/wiki/Drehimpuls
+LIC CC BY-SA 4.0
+
+== Drehimpuls: Betrag und Richtung
+FROM 1
+HOOK Auch ein Ball, der geradeaus an dir vorbeifliegt, hat einen Drehimpuls. Es kommt nur darauf an, von wo aus du schaust.
+GOAL Du berechnest $\vec L=\vec r\times\vec p$ mit Betrag, Richtung und Komponenten.
+T Der **Drehimpuls** eines Körpers um einen Bezugspunkt $O$ ist das Vektorprodukt $\vec L=\vec r\times\vec p$. $\vec r$ führt von $O$ zum Körper, $\vec p=m\vec v$ ist sein Impuls. Die Einheit ist $\mathrm{kg\,m^2/s}$.
+T Der Betrag ist $L=r\,p\sin\theta$ mit dem Winkel $\theta$ zwischen $\vec r$ und $\vec p$. $r\sin\theta$ ist der **Abstand der Bahngeraden** von $O$. Fliegt ein Körper geradeaus, bleibt dieser Abstand gleich, und damit auch $L$. Auf einer Kreisbahn ist $\theta=90^\circ$, also $L=m\,r\,v=m\,r^2\omega$.
+T $\vec L$ steht **senkrecht** auf der Ebene der Bewegung. Die Richtung gibt die rechte Hand: Krümme die Finger in Drehrichtung, dann zeigt der Daumen in Richtung $\vec L$.
+T Für einen starren Körper, der um seine Symmetrieachse dreht, addieren sich alle Massenstücke zu $\vec L=J\,\vec\omega$. $\vec\omega$ ist ein Pfeil längs der Drehachse, seine Länge ist die Winkelgeschwindigkeit.
+K $\vec L=\vec r\times\vec p$, immer mit Bezugspunkt.
+K Richtung: rechte Hand, Daumen längs der Achse.
+K Drehender Körper: $L=J\omega$, so wie $p=mv$.
+E Velorad :: Fährst du vorwärts, zeigt der Drehimpuls des Rads nach links.
+D Drehimpuls :: Mass für den Schwung einer Drehbewegung um einen Bezugspunkt, $\vec L=\vec r\times\vec p$
+D Bezugspunkt :: Punkt, von dem aus $\vec r$ gemessen wird; von ihm hängt $\vec L$ ab
+D Rechte-Hand-Regel :: Finger in Drehrichtung krümmen, der Daumen zeigt in Richtung des Drehimpulses
+M Definition :: \vec L=\vec r\times\vec p=m\,(\vec r\times\vec v) :: Steht senkrecht auf $\vec r$ und $\vec p$.
+M Betrag :: L=r\cdot p\cdot\sin\theta :: $r\sin\theta$ ist der Abstand der Bahngeraden vom Bezugspunkt.
+M In Komponenten :: \vec r\times\vec p=\begin{pmatrix}y\,p_z-z\,p_y\\z\,p_x-x\,p_z\\x\,p_y-y\,p_x\end{pmatrix} :: In der $xy$-Ebene bleibt nur die dritte Zeile.
+M Starrer Körper :: \vec L=J\cdot\vec\omega :: Bei Drehung um eine Symmetrieachse.
+B Drehimpuls in Komponenten :: Ein Körper mit $2$ kg ist bei $\vec r=\begin{pmatrix}3\\1\\0\end{pmatrix}$ m und hat $\vec v=\begin{pmatrix}0\\4\\0\end{pmatrix}\ \mathrm{m/s}$. Wie heisst $\vec L$ um den Ursprung? :: $\vec L=\begin{pmatrix}0\\0\\24\end{pmatrix}\ \mathrm{kg\,m^2/s}$
+B> Impuls. :: \vec p=\begin{pmatrix}0\\8\\0\end{pmatrix}\ \mathrm{kg\,m/s}
+B> Dritte Komponente, die anderen sind null. :: L_z=3\cdot 8-1\cdot 0=24
+B> Kontrolle: Impuls mal Abstand der Bahngeraden ($3$ m). :: 8\cdot 3=24
+S Betrag: Impuls mal Abstand
+N Ein Auto fährt auf gerader Strasse an dir vorbei. Der kürzeste Abstand ist $5$ m. Sein Drehimpuls um dich ist in **jedem** Moment $p\cdot 5$ m, auch wenn es schon weit weg ist: $r$ wächst, aber $\sin\theta$ wird kleiner.
+Q# Ein Ball mit $p=6\ \mathrm{kg\,m/s}$ fliegt geradeaus. Seine Bahngerade geht $0{,}5$ m an dir vorbei. Wie gross ist sein Drehimpuls um dich in $\mathrm{kg\,m^2/s}$? :: 3 ! $L=p\cdot r\sin\theta=6\cdot 0{,}5$.
+P Wann ist der Drehimpuls eines bewegten Körpers um $O$ null?
++ wenn seine Bahngerade durch $O$ geht
+- wenn er sich geradlinig bewegt
+- wenn er sehr weit von $O$ entfernt ist
+! Dann ist der Abstand der Geraden null, also $\sin\theta=0$.
+P# Eine Masse von $0{,}5$ kg kreist mit $v=4\ \mathrm{m/s}$ im Abstand $2$ m. Wie gross ist $L$ um den Mittelpunkt in $\mathrm{kg\,m^2/s}$? :: 4 ! $0{,}5\cdot 2\cdot 4=4$.
+S Richtung: die rechte Hand
+N Eine Uhr hängt an der Wand. Ihre Zeiger drehen von vorn gesehen im Uhrzeigersinn. Krümmst du die rechte Hand so, zeigt der Daumen **in die Wand hinein**: Das ist die Richtung von $\vec L$.
+Q Ein Karussell dreht, von oben gesehen, gegen den Uhrzeigersinn. Wohin zeigt sein Drehimpuls?
++ nach oben
+- nach unten
+- in Fahrtrichtung
+! Finger der rechten Hand in Drehrichtung, der Daumen zeigt nach oben.
+P Ein Körper bewegt sich in der $xy$-Ebene. Welche Komponenten von $\vec L$ um den Ursprung können ungleich null sein?
++ nur $L_z$
+- nur $L_x$ und $L_y$
+- alle drei
+! $\vec L$ steht senkrecht auf der Ebene.
+W Der Drehimpuls hängt vom gewählten Bezugspunkt ab. :: $\vec r$ beginnt im Bezugspunkt.
+W Dreht ein Rad doppelt so schnell, ist sein Drehimpuls doppelt so gross. :: $L=J\omega$.
+F Der Drehimpuls zeigt in die Richtung, in die sich der Körper gerade bewegt. :: Er steht senkrecht auf der Bewegungsebene.
+F Nur Körper auf Kreisbahnen haben einen Drehimpuls. :: Auch bei gerader Bewegung ist $\vec r\times\vec p$ meistens nicht null.
+C Zeigen die gekrümmten Finger der rechten Hand in Drehrichtung, zeigt der ___ in Richtung des Drehimpulses. :: Daumen :: Der fünfte Finger.
+Z Welche Grösse entspricht bei Drehungen dem Impuls $m\cdot v$?
++ $J\cdot\omega$
+- $J\cdot\alpha$
+- $\frac12J\omega^2$
+! $J$ statt Masse, $\omega$ statt Geschwindigkeit.
+X Es ist $\vec r=\begin{pmatrix}1\\2\\0\end{pmatrix}$ und $\vec p=\begin{pmatrix}3\\1\\0\end{pmatrix}$ (SI-Einheiten). Wie gross ist $L_z$?
++ $-5$
+- $5$
+- $7$
+! $1\cdot 1-2\cdot 3=-5$: Der Körper läuft im Uhrzeigersinn um den Ursprung.
+X Es ist $\vec r=\begin{pmatrix}2\\0\\0\end{pmatrix}$ und $\vec p=\begin{pmatrix}0\\0\\3\end{pmatrix}$. Wohin zeigt $\vec L$?
++ in Richtung $-y$
+- in Richtung $+y$
+- in Richtung $+x$
+! Zweite Komponente: $z\,p_x-x\,p_z=0-2\cdot 3=-6$.
+X Ein Körper kreist mit gleichem $v$ auf einem doppelt so grossen Radius. Wie ändert sich $L$?
++ doppelt so gross
+- viermal so gross
+- gleich gross
+! $L=mrv$. Viermal wäre es bei gleichem $\omega$.
+X Ein Ball ($1$ kg, $6\ \mathrm{m/s}$) ist $4$ m von $O$ entfernt. Der Winkel zwischen $\vec r$ und $\vec v$ ist $30^\circ$. Wie gross ist $L$?
++ $12\ \mathrm{kg\,m^2/s}$
+- $24\ \mathrm{kg\,m^2/s}$
+- $20{,}8\ \mathrm{kg\,m^2/s}$
+! $4\cdot 6\cdot\sin 30^\circ$. Mit dem Kosinus bekämst du $20{,}8$.
+FIG 1.1 0
+FIG 1.4 1
+TPL 1:t1 1:t2 1:t3 1:t6 1:h1
+
+== Erhaltung des Drehimpulses
+FROM 1
+HOOK Eine Eiskunstläuferin zieht die Arme an und wirbelt plötzlich viermal so schnell. Niemand hat sie angestossen.
+GOAL Du rechnest mit der Drehimpulserhaltung, auch wenn die Drehachse kippt.
+T Eine Kraft ändert den Impuls, ein **Drehmoment** ändert den Drehimpuls: $\vec M=\dot{\vec L}$. Das folgt aus der Ableitung von $\vec r\times\vec p$. Wirkt von aussen kein Drehmoment, bleibt $\vec L$ konstant, und zwar **Betrag und Richtung**.
+T Ändert ein Körper seine Form, gilt $J_1\omega_1=J_2\omega_2$. Wird $J$ kleiner, wächst $\omega$. Die Energie $\frac12J\omega^2=\frac12L\omega$ wächst dabei mit. Sie kommt aus der Muskelarbeit beim Anziehen der Arme.
+T Weil $\vec L$ ein Vektor ist, kann auch ein Kippen der Achse wirken. Sitzt du in Ruhe auf einem Drehstuhl und hältst ein drehendes Rad mit waagrechter Achse, ist der senkrechte Anteil von $\vec L$ null. Kippst du die Radachse nach oben, zeigt der Drehimpuls des Rads nach oben. Damit der senkrechte Anteil null bleibt, drehen du und der Stuhl **entgegengesetzt**.
+T Ein schnell drehender **Kreisel** hat ein grosses $\vec L$. Kleine Drehmomente ändern dessen Richtung nur langsam. Darum kippt er nicht um, und ein geworfener Frisbee bleibt stabil.
+K $\vec M=\dot{\vec L}$: ohne Drehmoment kein Wechsel.
+K Arme anziehen: $J$ kleiner, $\omega$ grösser, $L$ gleich.
+K Die Erhaltung gilt für jede Komponente einzeln.
+E Hubschrauber :: Dreht der grosse Rotor, würde sich der Rumpf entgegengesetzt drehen. Der Heckrotor verhindert es mit einem Drehmoment.
+D Drehimpulserhaltung :: ohne äusseres Drehmoment bleibt der gesamte Drehimpuls nach Betrag und Richtung gleich
+D Drallsatz :: das Drehmoment ist die zeitliche Änderung des Drehimpulses, $\vec M=\dot{\vec L}$
+D Kreisel :: rasch drehender Körper, dessen Achse wegen des grossen Drehimpulses stabil bleibt
+M Drallsatz :: \vec M=\frac{\mathrm d\vec L}{\mathrm dt} :: Gegenstück zu $\vec F=\dot{\vec p}$.
+M Erhaltung bei Formänderung :: J_1\,\omega_1=J_2\,\omega_2 :: Ohne äusseres Drehmoment.
+M Energie :: E_{rot}=\frac{L^2}{2J} :: Bei gleichem $L$ und kleinerem $J$ grösser.
+B Sprung auf die Drehscheibe :: Eine Scheibe ($J=150\ \mathrm{kg\,m^2}$) dreht reibungsfrei mit $2\ \mathrm{s^{-1}}$. Ein Kind mit $25$ kg steigt ohne eigenes Tempo bei $r=2$ m auf. Wie schnell dreht sie dann? :: $1{,}2\ \mathrm{s^{-1}}$
+B> Drehimpuls vorher. :: L=150\cdot 2=300\ \mathrm{kg\,m^2/s}
+B> Trägheitsmoment nachher. :: J_2=150+25\cdot 2^2=250\ \mathrm{kg\,m^2}
+B> Erhaltung. :: \omega_2=\frac{300}{250}=1{,}2\ \mathrm{s^{-1}}
+S Pirouette
+N Mit ausgestreckten Armen $J_1=4\ \mathrm{kg\,m^2}$ und $\omega_1=3\ \mathrm{s^{-1}}$, mit angezogenen $J_2=1\ \mathrm{kg\,m^2}$: Dann ist $\omega_2=12\ \mathrm{s^{-1}}$. Die Energie steigt von $18$ J auf $72$ J. Die **Muskeln** haben $54$ J Arbeit verrichtet.
+Q# Eine Läuferin senkt ihr Trägheitsmoment auf ein Drittel. Vorher drehte sie mit $2\ \mathrm{s^{-1}}$. Wie gross ist $\omega$ danach in $\mathrm{s^{-1}}$? :: 6 ! $\omega_2=3\cdot 2$, weil $J\omega$ gleich bleibt.
+P Woher kommt die zusätzliche Rotationsenergie beim Anziehen der Arme?
++ aus der Arbeit der Muskeln
+- aus dem Drehimpuls
+- aus der Reibung auf dem Eis
+! Die Arme müssen gegen die Fliehwirkung nach innen gezogen werden.
+S Die Achse kippen
+N Nur der Drehimpuls um die **senkrechte** Stuhlachse ist erhalten, denn nur um sie kann der Stuhl frei drehen. Drehst du das Rad ganz um (von oben nach unten), ändert sich sein Anteil um $2L_R$, und du bekommst das Doppelte.
+Q Jemand sitzt in Ruhe auf einem Drehstuhl und hält ein Rad mit waagrechter Achse. Er kippt es so, dass $\vec L_R$ nach oben zeigt. Was geschieht?
++ Der Stuhl dreht gegensinnig zum Rad
+- Der Stuhl dreht im gleichen Sinn wie das Rad
+- Der Stuhl bleibt in Ruhe
+! Der senkrechte Drehimpuls war null und muss null bleiben.
+P# Ein Rad hat $L_R=6\ \mathrm{kg\,m^2/s}$ nach oben. Person und Stuhl haben $J=4\ \mathrm{kg\,m^2}$ und waren vor dem Kippen aus der Waagrechten in Ruhe. Wie gross ist ihr $\omega$ in $\mathrm{s^{-1}}$ (Betrag)? :: 1.5 ! $4\cdot\omega=6$.
+W Ohne äusseres Drehmoment bleibt auch die Richtung des Drehimpulses gleich. :: $\vec L$ ist als Vektor erhalten.
+W Beim Strecken der Arme wird eine Pirouette langsamer. :: $J$ wächst, also sinkt $\omega$.
+F Beim Anziehen der Arme nimmt der Drehimpuls zu. :: $L$ bleibt gleich. Nur $\omega$ und die Energie wachsen.
+F Der Drehimpuls bleibt erhalten, sobald die Energie erhalten bleibt. :: Entscheidend ist, dass kein äusseres Drehmoment wirkt.
+C Den Drehimpuls ändern kann nur ein äusseres ___. :: Drehmoment :: Kraft mal Hebelarm.
+Z Was bleibt bei der Pirouette (fast) gleich?
++ der Drehimpuls
+- die Winkelgeschwindigkeit
+- die Rotationsenergie
+! Auf dem Eis wirkt kaum ein Drehmoment.
+X Zwei Scheiben drehen auf gleicher Achse: $J_1=3$, $\omega_1=+4$ und $J_2=1$, $\omega_2=-4$ (SI-Einheiten). Sie werden zusammengekuppelt. Wie gross ist $\omega$?
++ $+2$
+- $+4$
+- $0$
+! $\frac{3\cdot 4-1\cdot 4}{4}=2$.
+X Ein Stern schrumpft auf ein Zehntel seines Radius, die Masse bleibt ($J=k\,mr^2$). Wie ändert sich $\omega$?
++ $100$-mal so gross
+- $10$-mal so gross
+- $1000$-mal so gross
+! $J$ sinkt auf ein Hundertstel. So entstehen sehr schnell drehende Neutronensterne.
+X Ein Drehmoment von $3$ Nm wirkt $4$ s lang längs der Achse auf ein Rad in Ruhe. Welchen Drehimpuls hat es danach?
++ $12\ \mathrm{kg\,m^2/s}$
+- $0{,}75\ \mathrm{kg\,m^2/s}$
+- $7\ \mathrm{kg\,m^2/s}$
+! $\Delta L=M\cdot\Delta t$.
+X Warum bleibt ein geworfener, drehender Frisbee ruhig in der Luft liegen?
++ Sein grosser Drehimpuls ändert die Richtung nur schwer
+- Die Drehung hebt die Schwerkraft auf
+- Ohne Drehung wäre er schwerer
+! Kleine Drehmomente der Luft kippen die Achse kaum.
+FIG 1.0 intro
+FIG 1.3 1
+TPL 1:t4 1:t5 1:h2 1:h3 1:h4

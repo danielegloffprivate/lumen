@@ -1,0 +1,156 @@
+# Strahlung des Schwarzen Körpers | 🌡️
+SUM Mit den Gesetzen von Wien und Stefan-Boltzmann Temperaturen, Wellenlängen und Leistungen berechnen.
+SRC Wikipedia – Schwarzer Körper | https://de.wikipedia.org/wiki/Schwarzer_K%C3%B6rper
+SRC Wikipedia – Wiensches Verschiebungsgesetz | https://de.wikipedia.org/wiki/Wiensches_Verschiebungsgesetz
+SRC Wikipedia – Stefan-Boltzmann-Gesetz | https://de.wikipedia.org/wiki/Stefan-Boltzmann-Gesetz
+LIC CC BY-SA 4.0
+
+== Farbe verrät Temperatur: das Gesetz von Wien
+FROM 1 2
+HOOK Niemand war je auf einem Stern. Trotzdem kennt man seine Temperatur, allein aus seiner Farbe.
+GOAL Du beschreibst das Spektrum eines Schwarzen Körpers und berechnest Temperaturen aus dem Maximum.
+T Jeder Körper strahlt elektromagnetische Wellen ab, nur weil er warm ist. Diese **Wärmestrahlung** enthält viele Wellenlängen gleichzeitig. Die Verteilung auf die Wellenlängen heisst **Spektrum**.
+T Ein **Schwarzer Körper** verschluckt alle Strahlung, die auf ihn trifft. Umgekehrt strahlt er bei gegebener Temperatur stärker als jeder andere Körper. Sein Spektrum hängt **nur von der Temperatur** ab, nicht vom Material. Gut nachbauen lässt er sich mit einem kleinen Loch in einem heissen Hohlraum. Auch die Sonne kommt ihm nahe.
+T Das Spektrum hat ein Maximum. Je heisser der Körper, desto **kürzer** ist die Wellenlänge, bei der es liegt. Das ist das **Wiensche Verschiebungsgesetz**: $\lambda_{max}=\frac bT$ mit $b=2{,}898\cdot 10^{-3}\ \mathrm{m\,K}$.
+T Darum glüht Eisen zuerst dunkelrot, dann orange, dann weisslich. Rote Sterne sind kühler als blaue. Mit den Mitteln von 1900 liess sich diese Kurve nicht erklären. Max Planck gelang es nur mit der Annahme, dass Energie in **Portionen** der Grösse $h\cdot f$ abgegeben wird. Das war der Anfang der Quantenphysik.
+K $T$ immer in **Kelvin**.
+K Heisser heisst kürzere Wellenlänge im Maximum.
+K Doppelte Temperatur, halbe Wellenlänge des Maximums.
+E Mensch :: Haut mit $306$ K strahlt am stärksten bei $\frac{2{,}898\cdot 10^{-3}}{306}\approx 9{,}5\ \mathrm{\mu m}$. Das ist unsichtbares Infrarot, aber eine Wärmebildkamera sieht es.
+D Schwarzer Körper :: idealer Körper, der alle auftreffende Strahlung verschluckt und nur gemäss seiner Temperatur strahlt
+D Wärmestrahlung :: elektromagnetische Strahlung, die ein Körper wegen seiner Temperatur aussendet
+D Spektrum :: Verteilung der Strahlung auf die Wellenlängen
+D Hohlraumstrahler :: heisser Hohlraum mit kleinem Loch; das Loch strahlt fast wie ein Schwarzer Körper
+M Wiensches Verschiebungsgesetz :: \lambda_{max}=\frac bT :: $b=2{,}898\cdot 10^{-3}\ \mathrm{m\,K}$, $T$ in Kelvin.
+M Temperatur aus dem Maximum :: T=\frac{b}{\lambda_{max}} :: $\lambda_{max}$ in Meter einsetzen.
+B Temperatur der Sonne :: Das Sonnenspektrum hat sein Maximum bei etwa $502$ nm. Wie heiss ist die Oberfläche? :: rund $5770$ K
+B> In Meter umrechnen. :: \lambda_{max}=502\cdot 10^{-9}\ \mathrm m
+B> Wien anwenden. :: T=\frac{2{,}898\cdot 10^{-3}}{502\cdot 10^{-9}}\approx 5773\ \mathrm K
+S Eine Kurve mit Maximum
+N Ein Körper strahlt nie nur bei $\lambda_{max}$, sondern auf **vielen** Wellenlängen. Auch die Sonne mit dem Maximum im Blaugrünen sieht darum nicht grün, sondern weiss aus. Wird der Körper heisser, strahlt er auf **jeder** Wellenlänge mehr.
+Q Wovon hängt das Spektrum eines Schwarzen Körpers ab?
++ nur von seiner Temperatur
+- von Temperatur und Material
+- nur von seiner Grösse
+! Die Grösse ändert nur, wie viel Strahlung insgesamt kommt, nicht ihre Verteilung.
+P Stern A leuchtet rötlich, Stern B bläulich. Was folgt?
++ B hat die heissere Oberfläche
+- A hat die heissere Oberfläche
+- B ist näher bei uns
+! Blaues Licht hat die kürzere Wellenlänge.
+S Mit Wien rechnen
+N Merkwert: Bei $3000$ K liegt das Maximum bei rund $1000$ nm. Alles Weitere folgt mit dem umgekehrten Verhältnis: $6000$ K geben **$500$ nm**, $300$ K geben $10\,000$ nm.
+Q# Ein Ofen hat $\lambda_{max}=2000$ nm. Wie heiss ist er in K? ($b=2{,}898\cdot 10^{-3}\ \mathrm{m\,K}$) :: 1449 ! $\frac{2{,}898\cdot 10^{-3}}{2\cdot 10^{-6}}$.
+P Die Temperatur eines Körpers steigt von $27\,^\circ\mathrm C$ auf $327\,^\circ\mathrm C$. Was geschieht mit $\lambda_{max}$?
++ Sie halbiert sich
+- Sie sinkt auf etwa ein Zwölftel
+- Sie verdoppelt sich
+! In Kelvin: von $300$ auf $600$.
+W Auch ein Eisblock sendet Wärmestrahlung aus. :: Jeder Körper über $0$ K strahlt. Beim Eis liegt das Maximum im Infraroten.
+W Ein kleines Loch in einem Kasten wirkt fast schwarz. :: Licht, das hineinfällt, wird innen verschluckt und kommt kaum wieder heraus.
+F Ein Schwarzer Körper sieht immer schwarz aus. :: Ist er heiss genug, leuchtet er hell, wie die Sonne.
+F Bei höherer Temperatur verschiebt sich das Maximum zu längeren Wellenlängen. :: Umgekehrt: $\lambda_{max}=\frac bT$ wird kleiner.
+C Mit dem Verschiebungsgesetz von ___ bestimmt man die Temperatur aus dem Maximum des Spektrums. :: Wien :: Heisst auch eine Hauptstadt.
+Z Wie nennt man einen Körper, der alle auftreffende Strahlung verschluckt?
++ Schwarzer Körper
+- grauer Körper
+- Lichtleiter
+! Er ist eine Idealisierung.
+X Ein Stern hat $\lambda_{max}=290$ nm. Wie heiss ist seine Oberfläche ungefähr?
++ $10\,000$ K
+- $1000$ K
+- $84\,000$ K
+! $\frac{2{,}898\cdot 10^{-3}}{2{,}9\cdot 10^{-7}}$.
+X Warum leuchtet ein Mensch nicht sichtbar, obwohl er Wärmestrahlung abgibt?
++ Sein Maximum liegt weit im Infraroten
+- Er strahlt nur in völliger Dunkelheit
+- Kleidung verschluckt das sichtbare Licht
+! Bei rund $300$ K ist $\lambda_{max}\approx 10\ \mathrm{\mu m}$.
+X Was nahm Planck an, um die gemessenen Spektren zu erklären?
++ Energie wird in Portionen $h\cdot f$ abgegeben
+- Licht breitet sich in einem Äther aus
+- Heisse Körper strahlen nur eine Farbe ab
+! Damit begann die Quantenphysik.
+X Zwei Körper haben $T_A=4000$ K und $T_B=5000$ K. Wie verhalten sich die Wellenlängen ihrer Maxima?
++ $\lambda_A:\lambda_B=5:4$
+- $\lambda_A:\lambda_B=4:5$
+- $\lambda_A:\lambda_B=25:16$
+! $\lambda_{max}\sim\frac1T$.
+FIG 1.0 intro
+FIG 1.1 0
+TPL ~1:t1 1:t2
+
+== Abgestrahlte Leistung: Stefan-Boltzmann
+FROM 3 1
+HOOK Wird ein Körper doppelt so heiss, strahlt er nicht doppelt, sondern sechzehnmal so stark.
+GOAL Du berechnest Strahlungsleistung, Temperatur und Nettoverlust eines Körpers.
+T Die gesamte Leistung, die ein Schwarzer Körper abstrahlt, wächst mit der **vierten Potenz** der Temperatur: $P=\sigma\,A\,T^4$. Das ist das **Stefan-Boltzmann-Gesetz**. $A$ ist die Oberfläche und $\sigma=5{,}67\cdot 10^{-8}\ \mathrm{W/(m^2K^4)}$ eine Naturkonstante.
+T Wirkliche Körper strahlen weniger. Der **Emissionsgrad** $\varepsilon$ liegt zwischen $0$ und $1$ und gibt an, welcher Anteil es ist: $P=\varepsilon\,\sigma\,A\,T^4$. Haut hat etwa $0{,}98$, blankes Metall oft unter $0{,}1$. Ist $\varepsilon$ für alle Wellenlängen gleich, spricht man von einem **grauen Körper**.
+T Ein Körper strahlt nicht nur ab, er **nimmt** auch Strahlung aus der Umgebung auf. Hat sie die Temperatur $T_U$, ist der Nettoverlust $P_{netto}=\varepsilon\,\sigma\,A\,(T^4-T_U^4)$. Bei gleicher Temperatur heben sich beide auf.
+T Bei einem Stern ist $A=4\pi R^2$. Wer die Leistung kennt und die Temperatur aus der Farbe hat, bekommt den **Radius**. Im Abstand $d$ verteilt sich die Leistung auf eine Kugel mit der Fläche $4\pi d^2$.
+K $P\sim T^4$: doppelte Temperatur, $16$-fache Leistung.
+K $T$ in Kelvin, $A$ in $\mathrm{m^2}$.
+K Nach $T$ auflösen heisst vierte Wurzel ziehen.
+E Pro Quadratmeter :: $300$ K: $459$ W. $600$ K: $7{,}35$ kW. $5772$ K (Sonne): $63$ MW.
+D Stefan-Boltzmann-Gesetz :: Die Strahlungsleistung eines Schwarzen Körpers wächst mit $T^4$
+D Emissionsgrad :: Anteil $\varepsilon$ der Strahlung eines Körpers, verglichen mit einem Schwarzen Körper gleicher Temperatur
+D grauer Körper :: Körper mit gleichem Emissionsgrad unter $1$ bei allen Wellenlängen
+M Stefan-Boltzmann :: P=\varepsilon\,\sigma\,A\,T^4 :: Schwarzer Körper: $\varepsilon=1$.
+M Nettoverlust :: P_{netto}=\varepsilon\,\sigma\,A\left(T^4-T_U^4\right) :: $T_U$ ist die Temperatur der Umgebung.
+M Temperatur aus der Leistung :: T=\sqrt[4]{\frac{P}{\varepsilon\,\sigma\,A}} :: Zweimal die Quadratwurzel geht auch.
+B Glühende Platte :: Eine schwarze Platte strahlt mit $A=0{,}1\ \mathrm{m^2}$ eine Leistung von $5{,}67$ kW ab. Wie heiss ist sie? :: $1000$ K
+B> Nach $T^4$ auflösen. :: T^4=\frac{P}{\sigma A}=\frac{5670}{5{,}67\cdot 10^{-8}\cdot 0{,}1}=10^{12}
+B> Vierte Wurzel ziehen. :: T=\sqrt[4]{10^{12}}=10^3\ \mathrm K
+S Die vierte Potenz
+N Im Diagramm steigt $P$ über $T$ sehr steil. Schon $10\,\%$ mehr Temperatur geben rund **$46\,\%$** mehr Leistung, denn $1{,}1^4\approx 1{,}46$.
+Q# Die Kelvin-Temperatur eines Schwarzen Körpers wird verdreifacht. Auf das Wievielfache steigt seine Strahlungsleistung? :: 81 ! $3^4$.
+P# Eine schwarze Fläche von $2\ \mathrm{m^2}$ hat $T=200$ K. Wie viele Watt strahlt sie ab? ($\sigma=5{,}67\cdot 10^{-8}$ SI, auf ganze W gerundet) :: 181.44 ! $5{,}67\cdot 10^{-8}\cdot 2\cdot 1{,}6\cdot 10^9$.
+S Geben und nehmen
+N Im Thermoskrug sind die Wände verspiegelt: kleiner **Emissionsgrad**, wenig Abstrahlung. Aus demselben Grund glänzen Rettungsdecken.
+Q Ein Körper ist gleich warm wie seine Umgebung. Was gilt für seine Strahlung?
++ Er strahlt gleich viel ab, wie er aufnimmt
+- Er strahlt gar nicht mehr
+- Er nimmt keine Strahlung mehr auf
+! Nur die Nettoleistung ist null.
+P Zwei gleich heisse, gleich grosse Platten: eine schwarz, eine blank poliert. Welche kühlt durch Strahlung schneller ab?
++ die schwarze Platte
+- die polierte Platte
+- beide gleich schnell
+! Ihr Emissionsgrad ist viel grösser.
+P Stern A und Stern B haben dieselbe Temperatur. A strahlt $100$-mal so viel Leistung ab. Wie gross ist A im Vergleich zu B?
++ $10$-facher Radius
+- $100$-facher Radius
+- $3{,}2$-facher Radius
+! $P\sim R^2$ bei gleichem $T$.
+W Halbierte Kelvin-Temperatur gibt ein Sechzehntel der Strahlungsleistung. :: $\left(\frac12\right)^4=\frac{1}{16}$.
+W Ein Körper kann nie mehr Wärmestrahlung abgeben als ein gleich grosser Schwarzer Körper gleicher Temperatur. :: Der Emissionsgrad ist höchstens $1$.
+F Von $20\,^\circ\mathrm C$ auf $40\,^\circ\mathrm C$ steigt die Strahlungsleistung auf das $16$-Fache. :: In Kelvin ist es nur von $293$ auf $313$, das sind rund $30\,\%$ mehr.
+F Ein kühler, roter Stern strahlt immer weniger ab als ein heisser, blauer. :: Ist er gross genug, kann er mehr abstrahlen. Rote Riesen zeigen es.
+C Der Anteil der Strahlung eines Körpers, verglichen mit dem Schwarzen Körper, heisst ___. :: Emissionsgrad :: Sein Zeichen ist $\varepsilon$.
+Z Wie hängt die Strahlungsleistung von der Kelvin-Temperatur ab?
++ $P\sim T^4$
+- $P\sim T$
+- $P\sim T^2$
+! Das ist das Stefan-Boltzmann-Gesetz.
+X Ein Stern hat den doppelten Radius und die halbe Oberflächentemperatur der Sonne. Wie gross ist seine Leistung?
++ ein Viertel der Sonnenleistung
+- gleich gross wie die der Sonne
+- ein Achtel der Sonnenleistung
+! $2^2\cdot\left(\frac12\right)^4=\frac{4}{16}$.
+X Das Maximum im Spektrum eines Körpers rückt von $3\ \mathrm{\mu m}$ auf $1\ \mathrm{\mu m}$. Was geschieht mit seiner Strahlungsleistung?
++ Sie wird $81$-mal so gross
+- Sie wird $3$-mal so gross
+- Sie wird $9$-mal so gross
+! Nach Wien verdreifacht sich $T$, dann gilt $T^4$.
+X Ein grauer Körper mit $\varepsilon=0{,}5$ soll gleich viel abstrahlen wie ein Schwarzer Körper gleicher Temperatur. Wie gross muss seine Fläche sein?
++ doppelt so gross
+- viermal so gross
+- halb so gross
+! $\varepsilon\cdot A$ muss gleich bleiben.
+X Der Abstand eines Planeten von seinem Stern verdoppelt sich. Wie viel Strahlungsleistung trifft noch auf ihn?
++ ein Viertel
+- die Hälfte
+- ein Sechzehntel
+! Die Leistung verteilt sich auf die Kugelfläche $4\pi d^2$.
+FIG 1.2 0
+TPL 1:t3 1:t4 1:t5 1:t6 ~1:t7 1:h1 1:h2 1:h3 1:h4

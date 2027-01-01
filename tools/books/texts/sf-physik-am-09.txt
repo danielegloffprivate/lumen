@@ -1,0 +1,171 @@
+# Arbeit und potentielle Energie als Integral | 🏹
+SUM Arbeit an der Feder, im Schwerefeld und im elektrischen Feld mit Integralen entlang eines Wegs berechnen.
+SRC Grund-Wissen – Mechanische Arbeit | https://www.grund-wissen.de/physik/mechanik/arbeit-leistung-energie/arbeit.html
+SRC Grund-Wissen – Mechanische Energie | https://www.grund-wissen.de/physik/mechanik/arbeit-leistung-energie/energie.html
+SRC Grund-Wissen – Elektrische Felder | https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/elektrische-felder.html
+LIC CC BY-NC-SA 3.0
+
+== Arbeit als Linienintegral: Feder und Schwerefeld
+FROM 1 2
+HOOK Ein Bogen wird beim Spannen immer schwerer zu ziehen. Mit welcher Kraft rechnet man da?
+GOAL Du berechnest Arbeit mit einem Integral, auch wenn sich die Kraft unterwegs ändert.
+T $W=F\cdot s$ gilt nur, wenn die Kraft konstant ist und in Wegrichtung zeigt. Sonst zerlegst du den Weg in winzige Stücke $\mathrm d\vec s$. Auf jedem ist die Kraft fast konstant, und das Skalarprodukt $\vec F\cdot\mathrm d\vec s$ nimmt nur den Anteil in Wegrichtung. Alles aufsummiert gibt das **Linienintegral** $W=\int_A^B\vec F\cdot\mathrm d\vec s$.
+T **Feder:** Die Kraft wächst mit der Dehnung, $F=D\cdot s$. Also ist $W=\int_{s_1}^{s_2}D\,s\,\mathrm ds=\frac12D\,(s_2^2-s_1^2)$. Aus der Ruhelage gedehnt bleibt das bekannte $\frac12Ds^2$.
+T **Schwerefeld nahe am Boden:** $F=mg$ ist konstant und senkrecht. Auf schrägen Wegen zählt nur der senkrechte Anteil, darum ist $W=mgh$ auf **jedem** Weg. **Weit weg von der Erde** nimmt die Kraft ab: $F=\frac{GMm}{r^2}$. Dann ist $W=\int_{r_1}^{r_2}\frac{GMm}{r^2}\,\mathrm dr=GMm\left(\frac{1}{r_1}-\frac{1}{r_2}\right)$.
+T Hängt die Arbeit nur von Start und Ziel ab, heisst die Kraft **konservativ**. Nur dann kann man eine **potentielle Energie** $E_{pot}$ angeben. Auf einem geschlossenen Weg ist die Arbeit einer konservativen Kraft null. Gewicht und Federkraft sind konservativ, Reibung ist es nicht.
+K Arbeit ist die Fläche unter der Kraft-Weg-Kurve.
+K Konservativ: Nur Start und Ziel zählen.
+K $mgh$ gilt nur, wenn $h$ klein gegen den Erdradius ist.
+E Ins Unendliche :: Für $r_2\to\infty$ bleibt $W=\frac{GMm}{r_1}$ endlich. Mit $g=\frac{GM}{R^2}$ sind das ab dem Boden $mgR$.
+D Linienintegral :: Summe aller kleinen Beiträge $\vec F\cdot\mathrm d\vec s$ entlang eines Wegs
+D konservative Kraft :: Kraft, deren Arbeit nur von Anfangs- und Endpunkt abhängt
+D potentielle Energie :: Energie, die ein Körper durch seine Lage oder Verformung gespeichert hat
+M Arbeit allgemein :: W=\int_A^B\vec F\cdot\mathrm d\vec s :: Das Skalarprodukt nimmt den Anteil in Wegrichtung.
+M Spannarbeit :: W=\frac12\,D\,(s_2^2-s_1^2) :: Dehnung von $s_1$ auf $s_2$, von der Ruhelage aus gemessen.
+M Schwerefeld allgemein :: W=GMm\left(\frac{1}{r_1}-\frac{1}{r_2}\right) :: $r$ vom Erdmittelpunkt aus messen.
+M Potentielle Energie weit weg :: E_{pot}(r)=-\frac{GMm}{r} :: Null im Unendlichen, darum überall sonst negativ. Aus $E_{pot}(r_2)-E_{pot}(r_1)$ folgt die Arbeit $W$.
+M Mit $g$ an der Oberfläche :: W=m\,g\,R\left(1-\frac{R}{r_2}\right) :: Start am Boden: $r_1=R$, weil $GM=gR^2$.
+B Satellit anheben :: Wie viel Arbeit braucht es, $100$ kg vom Boden auf $r_2=2R$ zu heben? ($R=6{,}37\cdot 10^6$ m, $g=9{,}81\ \mathrm{m/s^2}$) :: $3{,}12\cdot 10^9$ J
+B> Stammfunktion von $\frac{1}{r^2}$. :: \int_{R}^{2R}\frac{1}{r^2}\,\mathrm dr=\left[-\frac1r\right]_R^{2R}=\frac{1}{2R}
+B> Mit $GM=gR^2$. :: W=m\,g\,R^2\cdot\frac{1}{2R}=\frac12\,m\,g\,R
+B> Einsetzen. :: W=\frac12\cdot 100\cdot 9{,}81\cdot 6{,}37\cdot 10^6\approx 3{,}12\cdot 10^9\ \mathrm J
+S Die Kraft ändert sich unterwegs
+N Die zweiten $10$ cm an einer Feder kosten **dreimal** so viel Arbeit wie die ersten: $\frac12D(0{,}2^2-0{,}1^2)=\frac12D\cdot 0{,}03$ gegen $\frac12D\cdot 0{,}01$.
+Q# Eine Feder mit $D=200\ \mathrm{N/m}$ ist schon $10$ cm gedehnt. Wie viele Joule braucht es, um sie auf $20$ cm zu dehnen? :: 3 ! $\frac12\cdot 200\cdot(0{,}04-0{,}01)=3$.
+P# Eine Kraft wächst mit dem Weg wie $F(s)=6s^2$ (in N, $s$ in m). Wie viele Joule Arbeit sind es von $s=0$ bis $s=2$ m? :: 16 ! $\int_0^2 6s^2\,\mathrm ds=\left[2s^3\right]_0^2=16$.
+P Was bedeutet die Fläche unter einer Kraft-Weg-Kurve?
++ die verrichtete Arbeit
+- die mittlere Kraft
+- die Leistung
+! Kraft mal Wegstück, aufsummiert.
+S Der Weg spielt (oft) keine Rolle
+N Trägst du einen Koffer **waagrecht**, steht die Tragkraft senkrecht auf dem Weg. Das Skalarprodukt ist null: Am Koffer wird keine Hubarbeit verrichtet. Bei einer Treppe zählen nur die senkrechten Stücke.
+N Reibung zeigt dagegen immer gegen die Bewegung. Hin und zurück verrichtet sie zweimal negative Arbeit, darum ist sie **nicht konservativ**.
+Q Ein Rucksack mit $10$ kg kommt auf einer langen Serpentine $300$ m höher, ein gleicher mit der Seilbahn. Wo ist die Hubarbeit am Rucksack grösser?
++ bei beiden gleich
+- auf der Serpentine
+- in der Seilbahn
+! Das Gewicht ist konservativ. Nur die Höhendifferenz zählt.
+P Warum braucht es für $1000$ km Höhe weniger Arbeit als $mg\cdot 1000$ km?
++ Die Schwerkraft nimmt mit der Höhe ab
+- Die Masse nimmt mit der Höhe ab
+- Oben gibt es keine Luft mehr, die bremst
+! $F\sim\frac{1}{r^2}$, und $mg$ gilt nur am Boden.
+W Die Arbeit des Gewichts auf einem geschlossenen Rundweg ist null. :: Bergauf ist sie negativ, bergab gleich gross positiv.
+W Von der Erde ganz weg zu kommen, kostet endlich viel Energie. :: $\int_R^\infty\frac{GMm}{r^2}\,\mathrm dr=\frac{GMm}{R}$.
+F Eine Feder doppelt so weit zu dehnen kostet doppelt so viel Arbeit. :: Es kostet viermal so viel, weil auch die Kraft wächst.
+F Für die Reibungskraft gibt es eine potentielle Energie. :: Ihre Arbeit hängt vom Weg ab, sie ist nicht konservativ.
+C Eine Kraft, deren Arbeit nicht vom Weg abhängt, heisst ___. :: konservativ :: Sie «bewahrt» die mechanische Energie.
+Z Welche Kraft ist nicht konservativ?
++ die Reibungskraft
+- die Federkraft
+- die Gewichtskraft
+! Bei ihr kostet ein längerer Weg mehr Arbeit.
+X Eine Kraft $\vec F=\begin{pmatrix}3\\4\end{pmatrix}$ N wirkt auf dem geraden Weg $\vec s=\begin{pmatrix}5\\0\end{pmatrix}$ m. Wie gross ist die Arbeit?
++ $15$ J
+- $25$ J
+- $35$ J
+! Skalarprodukt: $3\cdot 5+4\cdot 0$. Mit dem Betrag $5$ N bekämst du fälschlich $25$.
+X Wie viel Arbeit braucht es, $m$ vom Boden ($r=R$) auf $r=4R$ zu heben?
++ $\frac34\,mgR$
+- $3\,mgR$
+- $\frac14\,mgR$
+! $mgR\left(1-\frac14\right)$. $3mgR$ wäre $mgh$ mit konstantem $g$.
+X Eine Feder ist um $s$ gedehnt und speichert $5$ J. Wie viel speichert sie bei $3s$?
++ $45$ J
+- $15$ J
+- $30$ J
+! $E\sim s^2$: Faktor $9$.
+X Ein Satellit kreist auf einer Kreisbahn um die Erde. Welche Arbeit verrichtet die Schwerkraft?
++ null, sie steht senkrecht zum Weg
+- positiv, sie beschleunigt ihn ständig
+- negativ, sie bremst ihn ständig
+! $\vec F\cdot\mathrm d\vec s=0$ in jedem Punkt. Darum bleibt das Tempo gleich.
+FIG 1.0 intro
+FIG 1.3 0
+FIG 1.1 1
+TPL 1:t1 1:t3 1:t4 1:t5 1:h1 1:h2 1:h3 1:h4
+
+== Arbeit und potentielle Energie im elektrischen Feld
+FROM 3
+HOOK Ein Elektron, das von einem Pluspol angezogen wird, gleicht einem fallenden Stein. Nur heisst die Höhe hier Potential.
+GOAL Du berechnest Arbeit und potentielle Energie im homogenen und im radialen elektrischen Feld.
+T Auf eine Ladung $Q$ wirkt im Feld die Kraft $\vec F=Q\vec E$. Die Arbeit des Feldes ist $W=\int_A^BQ\vec E\cdot\mathrm d\vec s$. Im **homogenen Feld** zählt nur das Wegstück $s$ in Feldrichtung: $W=QEs$. Auch die elektrische Kraft ist konservativ.
+T Teilst du durch die Ladung, bekommst du die **Spannung** $U=\frac WQ=\int_A^B\vec E\cdot\mathrm d\vec s$. Sie gehört zum Feld und nicht zur Ladung.
+T Das Feld einer Punktladung $Q_1$ ist radial, und die Kraft auf $Q_2$ nimmt mit $\frac{1}{r^2}$ ab. Die Rechnung ist dieselbe wie beim Schwerefeld: $W=\frac{Q_1Q_2}{4\pi\varepsilon_0}\left(\frac{1}{r_1}-\frac{1}{r_2}\right)$. Das ist die Arbeit, welche die Feldkraft auf dem Weg von $r_1$ nach $r_2$ verrichtet.
+T Setzt man die potentielle Energie im Unendlichen auf null, ist $E_{pot}=\frac{Q_1Q_2}{4\pi\varepsilon_0\,r}$. Pro Ladung heisst sie **Potential** $\varphi=\frac{E_{pot}}{Q_2}$. Gleichnamige Ladungen haben positives $E_{pot}$, ungleichnamige negatives: Man muss Energie zuführen, um sie zu trennen.
+K Homogen: $W=QEs=QU$.
+K Radial: $W\sim\frac{1}{r_1}-\frac{1}{r_2}$.
+K Quer zu den Feldlinien ist die Arbeit null.
+E Ein Elektronvolt :: Ein Elektron durchläuft $1$ V und gewinnt $1$ eV $=1{,}602\cdot 10^{-19}$ J.
+D homogenes Feld :: Feld, das überall gleich stark ist und in dieselbe Richtung zeigt
+D Radialfeld :: Feld einer Punktladung; die Feldlinien laufen strahlenförmig
+D Potential :: potentielle Energie pro Ladung an einem Ort, Einheit Volt
+D Äquipotentialfläche :: Fläche mit überall gleichem Potential; sie steht senkrecht auf den Feldlinien
+M Homogenes Feld :: W=Q\cdot E\cdot s=Q\cdot U :: $s$ in Feldrichtung gemessen.
+M Spannung als Linienintegral :: U=\int_A^B\vec E\cdot\mathrm d\vec s :: Gilt in jedem elektrostatischen Feld.
+M Radialfeld :: W=\frac{Q_1Q_2}{4\pi\varepsilon_0}\left(\frac{1}{r_1}-\frac{1}{r_2}\right) :: $\frac{1}{4\pi\varepsilon_0}\approx 8{,}99\cdot 10^9\ \mathrm{N\,m^2/C^2}$.
+M Potentielle Energie :: E_{pot}=\frac{Q_1Q_2}{4\pi\varepsilon_0\,r} :: Null für $r\to\infty$, Vorzeichen der Ladungen mitnehmen.
+B Zwei Ladungen stossen sich ab :: $Q_1=Q_2=2\ \mathrm{\mu C}$ gehen von $10$ cm auf $30$ cm auseinander. Welche Arbeit verrichtet das Feld? ($\frac{1}{4\pi\varepsilon_0}=9\cdot 10^9$) :: $0{,}24$ J
+B> Produkt der Ladungen mit der Konstanten. :: 9\cdot 10^9\cdot(2\cdot 10^{-6})^2=0{,}036\ \mathrm{N\,m^2}
+B> Klammer berechnen. :: \frac{1}{0{,}1}-\frac{1}{0{,}3}=10-3{,}33=6{,}67\ \mathrm{m^{-1}}
+B> Multiplizieren. :: W=0{,}036\cdot 6{,}67=0{,}24\ \mathrm J
+S Das homogene Feld
+N Zwischen zwei Platten ist $E=\frac Ud$. Gehst du schräg durch das Feld, zerlegst du den Weg: **längs** der Feldlinien zählt er, **quer** dazu nicht. Genau wie bei der Höhe im Schwerefeld.
+Q Eine Ladung wird senkrecht zu den Feldlinien verschoben. Wie gross ist die Arbeit des Feldes?
++ null
+- $Q\cdot E\cdot s$
+- $-Q\cdot E\cdot s$
+! Kraft und Weg stehen senkrecht, das Skalarprodukt ist null.
+P# Eine Ladung von $3\ \mathrm{\mu C}$ bewegt sich im Feld $E=2000\ \mathrm{V/m}$ um $50$ cm in Feldrichtung. Wie viele mJ Arbeit verrichtet das Feld? :: 3 ! $3\cdot 10^{-6}\cdot 2000\cdot 0{,}5=3\cdot 10^{-3}$ J.
+P Ein Elektron wird in einem Feld freigelassen. Wohin bewegt es sich?
++ gegen die Feldrichtung
+- in Feldrichtung
+- quer zu den Feldlinien
+! $\vec F=Q\vec E$ mit negativem $Q$.
+S Das Radialfeld
+N Nahe an der Ladung ist die Kraft riesig, weit weg winzig. Darum steckt der **grösste Teil** der Arbeit in den ersten Zentimetern: Von $r$ bis $2r$ ist es schon die Hälfte dessen, was bis ins Unendliche möglich ist.
+Q Zwei gleichnamige Ladungen im Abstand $r$ haben $E_{pot}=8$ J. Wie gross ist sie im Abstand $2r$?
++ $4$ J
+- $2$ J
+- $16$ J
+! $E_{pot}\sim\frac1r$. Mit $\frac{1}{r^2}$ nimmt nur die Kraft ab.
+P Welches Vorzeichen hat $E_{pot}$ bei einem Elektron und einem Proton?
++ negativ
+- positiv
+- null
+! Das Produkt der Ladungen ist negativ. Um sie zu trennen, muss man Energie zuführen.
+W Die elektrische Arbeit zwischen zwei Punkten ist auf jedem Weg gleich. :: Die elektrostatische Kraft ist konservativ.
+W Auf einer Äquipotentialfläche kann man eine Ladung ohne Arbeit verschieben. :: Zwischen ihren Punkten ist die Spannung null.
+F Die Spannung zwischen zwei Punkten hängt von der Probeladung ab. :: $U=\frac WQ$: Doppelte Ladung gibt doppelte Arbeit, der Quotient bleibt.
+F Stossen sich zwei Ladungen ab, wächst beim Auseinanderfliegen ihre potentielle Energie. :: Sie nimmt ab und wird zu Bewegungsenergie.
+C Die potentielle Energie pro Ladung heisst ___. :: Potential | elektrisches Potential :: Es wird in Volt gemessen.
+Z Welche Grösse entspricht im elektrischen Feld dem Produkt $g\cdot h$ im Schwerefeld?
++ das Potential
+- die Feldstärke
+- die Ladung
+! $g\cdot h$ ist Energie pro Masse, das Potential ist Energie pro Ladung.
+X Ein Proton (Ladung $+e$) durchläuft $500$ V. Welche Energie gewinnt es?
++ $500$ eV
+- $500$ J
+- $250$ eV
+! $W=e\cdot U$.
+X Eine Ladung geht von $A$ nach $B$, das Feld verrichtet $+6$ J. Welche Arbeit verrichtet das Feld auf dem Rückweg, auf einem anderen Pfad?
++ $-6$ J
+- $+6$ J
+- Das hängt vom Pfad ab
+! Auf dem ganzen Rundweg muss die Summe null sein.
+X Zwei gleichnamige Ladungen werden im Abstand $r$ losgelassen. Wie viel der Energie ist bei $4r$ schon in Bewegungsenergie umgewandelt?
++ $75\,\%$
+- $25\,\%$
+- $94\,\%$
+! Es bleibt $\frac14$ der potentiellen Energie übrig.
+X Im homogenen Feld zwischen zwei Platten ($d=2$ cm) liegt $U=100$ V. Welche Spannung liegt zwischen zwei Punkten, die $5$ mm in Feldrichtung auseinander sind?
++ $25$ V
+- $50$ V
+- $100$ V
+! $E=5000\ \mathrm{V/m}$, mal $0{,}005$ m.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.2 1
+TPL 2:t1 2:t2 2:t3 2:t4 2:h1 2:h2 2:h3 2:h4

@@ -1,0 +1,165 @@
+# Das Prinzip von Huygens: Spiegelung, Brechung, Beugung | 🌊
+SUM Mit Elementarwellen das Reflexions- und das Brechungsgesetz herleiten und die Beugung am Spalt berechnen.
+SRC Wikipedia – Huygenssches Prinzip | https://de.wikipedia.org/wiki/Huygenssches_Prinzip
+SRC Wikipedia – Optischer Spalt | https://de.wikipedia.org/wiki/Optischer_Spalt
+LIC CC BY-SA 4.0
+
+== Huygens: Spiegelung und Brechung
+FROM 1
+HOOK Du kennst $\alpha=\alpha'$ und $n_1\sin\alpha=n_2\sin\beta$. Jetzt siehst du, warum sie gelten müssen.
+GOAL Du leitest beide Gesetze mit Elementarwellen her.
+T **Prinzip von Huygens:** Jeder Punkt, den eine Wellenfront erreicht, sendet eine kleine kreisförmige Welle aus, eine **Elementarwelle**. Sie läuft im gleichen Medium gleich schnell wie die Welle selbst. Die neue Wellenfront ist die Linie, die alle Elementarwellen vorne berührt: die **Einhüllende**.
+T **Spiegelung:** Trifft eine Front schräg auf eine Wand, erreicht das eine Ende sie zuerst. Während das andere Ende noch die Strecke $c\,t$ bis zur Wand läuft, wächst vom ersten Punkt aus schon eine Elementarwelle mit Radius $c\,t$. Die beiden rechtwinkligen Dreiecke sind gleich gross, also ist $\alpha=\alpha'$.
+T **Brechung:** In der Zeit $t$ läuft die Front im ersten Medium noch $c_1t$, im zweiten wächst die Elementarwelle nur $c_2t$ weit. Beide Dreiecke haben dieselbe lange Seite $s$ auf der Grenze. Darum ist $\sin\delta_1=\frac{c_1t}{s}$ und $\sin\delta_2=\frac{c_2t}{s}$. Teilen gibt $\frac{\sin\delta_1}{\sin\delta_2}=\frac{c_1}{c_2}=\frac{n_2}{n_1}$.
+T Der Strahl steht immer senkrecht auf der Front. Die Winkel zwischen Front und Grenze sind darum gleich gross wie die Winkel zwischen Strahl und Lot.
+K Jeder Punkt der Front sendet eine Elementarwelle. Die Einhüllende ist die neue Front.
+K Gleiche Geschwindigkeit: $\alpha=\alpha'$.
+K Langsameres Medium: Die Front knickt, der Strahl geht zum Lot hin.
+E Wellen am Strand :: Im flachen Wasser laufen Wellen langsamer. Darum drehen sie sich so, dass sie fast parallel zum Ufer ankommen.
+D Elementarwelle :: kreis- oder kugelförmige Welle, die von einem Punkt einer Wellenfront ausgeht
+D Einhüllende :: Linie, die alle Elementarwellen berührt; sie ist die neue Wellenfront
+D Brechung :: Richtungsänderung einer Welle beim Übergang in ein Medium mit anderer Geschwindigkeit
+M Brechungsgesetz :: \frac{\sin\delta_1}{\sin\delta_2}=\frac{c_1}{c_2}=\frac{n_2}{n_1} :: $\delta_1,\delta_2$ sind die Winkel zum Lot.
+M Grenzwinkel :: \sin\delta_g=\frac{c_1}{c_2}=\frac{n_2}{n_1} :: Nur beim Übergang in ein schnelleres Medium ($c_2>c_1$).
+M Wellenlänge :: \frac{\lambda_1}{\lambda_2}=\frac{c_1}{c_2} :: Die Frequenz bleibt gleich.
+B Herleitung der Brechung :: Leite $\frac{\sin\delta_1}{\sin\delta_2}=\frac{c_1}{c_2}$ mit Elementarwellen her. :: Zwei Dreiecke mit gemeinsamer Hypotenuse $s$
+B> Linkes Ende der Front berührt die Grenze. Das rechte Ende läuft noch $t$ Sekunden im oberen Medium. :: L_1=c_1\,t
+B> Gleichzeitig wächst links die Elementarwelle im unteren Medium. :: L_2=c_2\,t
+B> In beiden rechtwinkligen Dreiecken ist $s$ die Hypotenuse. :: \sin\delta_1=\frac{c_1t}{s},\quad \sin\delta_2=\frac{c_2t}{s}
+B> Dividieren: $t$ und $s$ kürzen sich. :: \frac{\sin\delta_1}{\sin\delta_2}=\frac{c_1}{c_2}
+S Elementarwellen
+N Eine gerade Front bleibt gerade: Die Kreise sind alle **gleich gross**, ihre gemeinsame Berührlinie ist wieder eine Gerade. Nach $2$ s ist sie um $2c$ weiter.
+Q Was ist die neue Wellenfront nach dem Prinzip von Huygens?
++ die Linie, die alle Elementarwellen berührt
+- die grösste einzelne Elementarwelle
+- die Verbindung der Startpunkte der Elementarwellen
+! Man nennt sie Einhüllende.
+P Warum ist bei der Spiegelung $\alpha=\alpha'$?
++ Front und Elementarwelle laufen gleich schnell
+- Die Wand sendet die Welle mit halber Geschwindigkeit zurück
+- Die Front trifft überall gleichzeitig auf die Wand
+! Beide legen in der gleichen Zeit $c\,t$ zurück. Die Dreiecke sind darum gleich.
+S Die Front knickt
+N Denk an eine Reihe Menschen, die Hand in Hand schräg vom Asphalt in den Sand laufen. Wer zuerst im Sand ist, wird **langsamer**. Die Reihe dreht sich.
+Q# Eine Welle läuft mit $c_1=40\ \mathrm{cm/s}$ auf eine flache Zone mit $c_2=20\ \mathrm{cm/s}$ zu. Es ist $\sin\delta_1=0{,}8$. Wie gross ist $\sin\delta_2$? :: 0.4 ! $\sin\delta_2=0{,}8\cdot\frac{20}{40}=0{,}4$.
+P Eine Welle geht in ein schnelleres Medium. Wohin knickt der Strahl?
++ vom Lot weg
+- zum Lot hin
+- er geht gerade weiter
+! $c_2>c_1$ gibt $\sin\delta_2>\sin\delta_1$.
+P Bei welchem Einfall ändert der Strahl an der Grenze die Richtung nicht?
++ wenn die Front parallel zur Grenze ankommt
+- wenn die Front mit $45^\circ$ ankommt
+- wenn der Strahl fast parallel zur Grenze läuft
+! Dann erreichen alle Punkte die Grenze gleichzeitig und keine Seite wird früher langsam.
+W Der Strahl steht senkrecht auf der Wellenfront. :: Er zeigt die Laufrichtung der Front.
+W In Glas ist der Radius der Elementarwelle nach gleicher Zeit kleiner als in Luft. :: Licht ist im Glas langsamer: $c_2t<c_1t$.
+F Elementarwellen gibt es nur an Hindernissen. :: Jeder Punkt der Front sendet sie aus, auch mitten im Medium.
+F Bei der Brechung ändert sich die Frequenz im gleichen Verhältnis wie die Geschwindigkeit. :: Die Frequenz bleibt, nur $c$ und $\lambda$ ändern sich.
+C Die kleinen Kreiswellen, die jeder Punkt der Front aussendet, heissen ___. :: Elementarwellen :: Der Begriff gehört zum Prinzip von Huygens.
+Z Was haben die beiden Dreiecke bei der Herleitung der Brechung gemeinsam?
++ die Hypotenuse auf der Grenze
+- die Winkel zum Lot
+- die Strecke in Laufrichtung
+! Die Strecke $s$ auf der Grenze ist für beide gleich.
+X Welcher Quotient ist gleich $\frac{\sin\delta_1}{\sin\delta_2}$?
++ $\frac{\lambda_1}{\lambda_2}$
+- $\frac{f_1}{f_2}$
+- $\frac{n_1}{n_2}$
+! $\lambda=\frac cf$ bei gleichem $f$. Bei den Brechzahlen ist es umgekehrt: $\frac{n_2}{n_1}$.
+X In tiefem Wasser misst man $\lambda=6$ cm, im flachen $4$ cm. Der Einfallswinkel hat $\sin\delta_1=0{,}6$. Wie gross ist $\sin\delta_2$?
++ $0{,}4$
+- $0{,}9$
+- $0{,}6$
+! $\sin\delta_2=0{,}6\cdot\frac46$.
+X Eine Welle geht von $c_1=3\ \mathrm{m/s}$ zu $c_2=6\ \mathrm{m/s}$. Ab welchem Einfallswinkel gibt es nur noch Spiegelung?
++ ab $30^\circ$
+- ab $45^\circ$
+- ab $60^\circ$
+! $\sin\delta_g=\frac36=0{,}5$.
+X Warum sendet jeder Punkt der Front bei der Spiegelung zu einer anderen Zeit seine Elementarwelle aus?
++ Die schräge Front trifft ihn zu einer anderen Zeit
+- Die Wand ist nicht überall gleich hart
+- Die Elementarwellen sind verschieden schnell
+! Darum sind die Kreise verschieden gross, und die Einhüllende ist schräg.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.3 1 :: In derselben Zeit kommt die Welle oben doppelt so weit wie unten: $L_1=2L_2$. Darum knickt die Front.
+TPL ~1:t2 1:t4 1:t6 1:h1 1:h2 1:h3 1:h4
+
+== Beugung am Spalt
+FROM 2 1
+HOOK Du hörst Musik aus dem Nebenzimmer, auch wenn du nicht in der geraden Linie zur Tür stehst.
+GOAL Du erklärst mit Elementarwellen, warum hinter einem Spalt dunkle Stellen liegen, und berechnest sie.
+T Trifft eine Welle auf einen Spalt, läuft sie dahinter auch in den Schattenraum. Das heisst **Beugung**. Nach Huygens ist das klar: Jeder Punkt im Spalt sendet Elementarwellen in alle Richtungen. Merklich wird es, wenn der Spalt nicht viel breiter ist als die Wellenlänge.
+T Die Elementarwellen interferieren miteinander. Unter dem Winkel $\varphi$ hat die Welle vom einen Rand gegenüber der vom anderen den Umweg $\Delta s=b\sin\varphi$. $b$ ist die Spaltbreite.
+T Ist dieser Umweg genau $\lambda$, wird es **dunkel**. Teile den Spalt in Gedanken in zwei Hälften: Zu jedem Punkt der oberen Hälfte gibt es einen Partner in der unteren, dessen Weg um $\frac\lambda2$ länger ist. Alle Paare löschen sich aus. Allgemein liegen die **Minima** bei $b\sin\varphi_n=n\lambda$ mit $n=1,2,3,\dots$
+T In der Mitte liegt ein breites, helles **Hauptmaximum**. Auf einem Schirm im Abstand $a$ reicht es bei kleinen Winkeln von $-\frac{\lambda a}{b}$ bis $+\frac{\lambda a}{b}$. Seine Breite ist $B=\frac{2\lambda a}{b}$, doppelt so viel wie die der Nebenmaxima.
+K Minima am Einzelspalt: $b\sin\varphi=n\lambda$, aber nicht für $n=0$.
+K Schmalerer Spalt: breiteres Bild.
+K Vorsicht: Am Doppelspalt gibt dieselbe Form mit $d$ die Maxima.
+E Schall und Licht an der Tür :: Ein Ton mit $340$ Hz hat $\lambda=1$ m, so breit wie eine Tür: starke Beugung. Licht mit $0{,}0005$ mm wird an der Tür praktisch nicht gebeugt.
+D Beugung :: Ausbreitung einer Welle in den Schattenraum hinter einem Hindernis oder Spalt
+D Hauptmaximum :: helle Mitte des Beugungsbilds zwischen den beiden ersten Minima
+D Minimum :: Richtung oder Ort, wo sich die Elementarwellen auslöschen
+M Minima am Spalt :: b\cdot\sin\varphi_n=n\cdot\lambda\quad(n=1,2,3,\dots) :: $b$ ist die Spaltbreite.
+M Lage auf dem Schirm :: x_n=\frac{n\cdot\lambda\cdot a}{b} :: Für kleine Winkel, $a$ ist der Schirmabstand.
+M Breite des Hauptmaximums :: B=\frac{2\,\lambda\,a}{b} :: Von Minimum zu Minimum.
+B Beugungsbild eines Lasers :: Licht mit $600$ nm fällt auf einen $0{,}2$ mm breiten Spalt. Der Schirm steht $3$ m dahinter. Wie breit ist das Hauptmaximum? :: $18$ mm
+B> Erstes Minimum. :: x_1=\frac{6\cdot 10^{-7}\cdot 3}{2\cdot 10^{-4}}=9\cdot 10^{-3}\ \mathrm{m}
+B> Auf beiden Seiten gleich weit. :: B=2\cdot 9\ \mathrm{mm}=18\ \mathrm{mm}
+S Warum es bei $\lambda$ Umweg dunkel ist
+N Der Umweg $\lambda$ zwischen den **Rändern** klingt nach Verstärkung. Aber die Ränder sind nur zwei von unzähligen Punkten. Die Mitte hat gegenüber dem Rand den Umweg $\frac\lambda2$. So findet jeder Punkt einen Partner im Gegentakt.
+Q Der Umweg zwischen den Spalträndern ist genau $\lambda$. Was sieht man in dieser Richtung?
++ ein Minimum
+- ein Maximum
+- halbe Helligkeit
+! Die Punkte der beiden Spalthälften löschen sich paarweise aus.
+P In wie viele Teile teilst du den Spalt, um das 2. Minimum ($b\sin\varphi=2\lambda$) zu erklären?
++ in vier gleiche Teile
+- in zwei gleiche Teile
+- in drei gleiche Teile
+! Jedes Viertel hat gegenüber dem nächsten den Umweg $\frac\lambda2$. So löschen sich je zwei Nachbarn aus.
+P# Ein Spalt ist doppelt so breit wie die Wellenlänge. Unter welchem Winkel in Grad liegt das erste Minimum? :: 30 ! $\sin\varphi_1=\frac{\lambda}{2\lambda}=0{,}5$.
+S Das Bild auf dem Schirm
+N Ein schmaler Spalt lässt weniger Licht durch, aber das Bild wird **breiter**. Bei $b=\lambda$ liegt das erste Minimum bei $90^\circ$: Die Welle füllt den ganzen Raum dahinter.
+Q Was geschieht mit dem Beugungsbild, wenn du den Spalt halb so breit machst?
++ Es wird doppelt so breit
+- Es wird halb so breit
+- Seine Breite ändert sich nicht
+! $B=\frac{2\lambda a}{b}$.
+P# Licht mit $500$ nm fällt auf einen $0{,}1$ mm breiten Spalt, der Schirm steht $2$ m entfernt. Wie viele mm liegt das 1. Minimum neben der Mitte? :: 10 ! $\frac{5\cdot 10^{-7}\cdot 2}{10^{-4}}=0{,}01$ m.
+W In der Mitte des Beugungsbilds ist es immer hell. :: Dort ist $\sin\varphi=0$: Alle Elementarwellen kommen im Takt an.
+W Tiefe Töne werden an einer Tür stärker gebeugt als hohe. :: Sie haben die grössere Wellenlänge.
+F Am Einzelspalt liegt bei $b\sin\varphi=\lambda$ ein Maximum. :: Dort löschen sich die Spalthälften aus. Die Regel mit dem Maximum gilt für den Doppelspalt.
+F Alle hellen Streifen am Einzelspalt sind gleich breit. :: Das Hauptmaximum ist doppelt so breit wie die anderen.
+C Dass Wellen hinter einem Spalt in den Schattenraum laufen, heisst ___. :: Beugung :: Nicht verwechseln mit Brechung.
+Z Wann ist die Beugung an einem Spalt besonders stark?
++ wenn er etwa so breit ist wie $\lambda$
+- wenn er viel breiter ist als $\lambda$
+- wenn das Licht besonders hell ist
+! Entscheidend ist das Verhältnis $\frac\lambda b$.
+X Rotes Licht ($700$ nm) und violettes Licht ($400$ nm) fallen auf denselben Spalt. Welches Bild ist breiter?
++ das rote
+- das violette
+- beide gleich
+! $B\sim\lambda$.
+X Die beiden ersten Minima liegen $12$ mm auseinander, $a=2$ m, $b=0{,}2$ mm. Wie gross ist $\lambda$?
++ $600$ nm
+- $1200$ nm
+- $300$ nm
+! $x_1=6$ mm, also $\lambda=\frac{b\,x_1}{a}=\frac{2\cdot 10^{-4}\cdot 6\cdot 10^{-3}}{2}$.
+X Wie viele Minima gibt es auf einer Seite, wenn $b=3{,}5\lambda$ ist?
++ $3$
+- $4$
+- $7$
+! $\sin\varphi_n=\frac{n}{3{,}5}$ muss kleiner als $1$ sein: $n=1,2,3$.
+X Warum sehen wir die Beugung von Licht an einer offenen Tür nicht?
++ Die Tür ist viel breiter als die Wellenlänge
+- Licht besteht nicht aus Wellen
+- Licht ist dafür zu schnell
+! $\frac\lambda b$ ist etwa ein Zweimillionstel. Der Winkel ist winzig.
+FIG 2.0 intro
+FIG 2.2 0
+FIG 2.5 1
+TPL ~2:s1 ~2:s2 ~2:s3 ~2:s4 ~2:s5 2:h2 2:h3 2:h4

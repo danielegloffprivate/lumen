@@ -1,0 +1,159 @@
+# Spezielle Relativitätstheorie | 🚀
+SUM Zeitdilatation und Längenkontraktion aus der konstanten Lichtgeschwindigkeit verstehen und berechnen.
+SRC Wikipedia – Spezielle Relativitätstheorie | https://de.wikipedia.org/wiki/Spezielle_Relativit%C3%A4tstheorie
+SRC Wikipedia – Zeitdilatation | https://de.wikipedia.org/wiki/Zeitdilatation
+SRC Wikipedia – Lorentz-Kontraktion | https://de.wikipedia.org/wiki/Lorentz-Kontraktion
+LIC CC BY-SA 4.0
+
+== Lichtgeschwindigkeit und Zeitdilatation
+FROM 1 2
+HOOK Leuchtet ein Scheinwerfer an einem rasenden Zug, ist sein Licht nicht schneller als das einer Strassenlampe. Daraus folgt Erstaunliches für die Zeit.
+GOAL Du leitest die Zeitdilatation mit der Lichtuhr her und rechnest mit dem Lorentzfaktor.
+T Ein **Inertialsystem** ist ein Bezugssystem, das sich gleichförmig geradeaus bewegt. Einsteins Theorie von 1905 steht auf zwei **Postulaten**: In allen Inertialsystemen gelten dieselben Naturgesetze. Und die **Lichtgeschwindigkeit** im Vakuum, $c\approx 3\cdot 10^8\ \mathrm{m/s}$, ist für alle Beobachter gleich, egal wie schnell sich Quelle oder Beobachter bewegen.
+T Eine **Lichtuhr** besteht aus zwei Spiegeln im Abstand $d$, zwischen denen Licht hin und her läuft. Fliegt sie an dir vorbei, siehst du das Licht schräg laufen, also einen **längeren** Weg. Weil es auch für dich nur mit $c$ läuft, dauert ein Tick für dich länger: **Eine bewegte Uhr geht langsamer.**
+T Die Zeit, die eine Uhr für zwei Ereignisse an ihrem eigenen Ort anzeigt, heisst **Eigenzeit** $\Delta t_0$. Wer die Uhr vorbeifliegen sieht, misst $\Delta t=\gamma\,\Delta t_0$. $\gamma=\frac{1}{\sqrt{1-v^2/c^2}}$ ist der **Lorentzfaktor**. Er ist nie kleiner als $1$.
+T Bei Alltagstempo ist $\gamma$ praktisch $1$. Erst nahe bei $c$ wächst er stark: bei $0{,}6c$ ist er $1{,}25$, bei $0{,}99c$ rund $7{,}1$. Für $v\to c$ geht er gegen unendlich. Kein Körper mit Masse erreicht $c$.
+K $c$ ist für alle gleich.
+K Bewegte Uhren gehen langsamer, um den Faktor $\gamma$.
+K Das gilt gegenseitig: Jeder misst, dass die Uhr des anderen langsamer geht.
+E Navigation :: Die Uhren der GPS-Satelliten gehen wegen ihrer Bewegung täglich rund $7$ Mikrosekunden nach. Das und einen grösseren Effekt der Schwerkraft muss man einrechnen.
+D Inertialsystem :: Bezugssystem, in dem ein kräftefreier Körper geradeaus mit konstantem Tempo fliegt
+D Lorentzfaktor :: $\gamma=\frac{1}{\sqrt{1-v^2/c^2}}$; sagt, wie stark Zeit und Länge verändert erscheinen
+D Eigenzeit :: Zeit, die eine mitgeführte Uhr zwischen zwei Ereignissen anzeigt
+D Zeitdilatation :: Dehnung der Zeit: Eine bewegte Uhr geht für den Beobachter langsamer
+M Lorentzfaktor :: \gamma=\frac{1}{\sqrt{1-\frac{v^2}{c^2}}} :: $v$ ist das Tempo zwischen den beiden Systemen.
+M Zeitdilatation :: \Delta t=\gamma\cdot\Delta t_0 :: $\Delta t_0$ ist die Eigenzeit, immer die kürzere.
+M Tempo aus $\gamma$ :: \frac vc=\sqrt{1-\frac{1}{\gamma^2}} :: Umgestellter Lorentzfaktor.
+B Die Lichtuhr :: Leite $\Delta t=\gamma\,\Delta t_0$ her, für einen Weg von Spiegel zu Spiegel. :: $\Delta t=\frac{\Delta t_0}{\sqrt{1-v^2/c^2}}$
+B> Im Ruhesystem der Uhr. :: d=c\,\Delta t_0
+B> Von aussen: Das Licht läuft schräg, der Spiegel rückt um $v\,\Delta t$ weiter. :: (c\,\Delta t)^2=(v\,\Delta t)^2+d^2
+B> Für $d$ einsetzen und ordnen. :: (c^2-v^2)\,\Delta t^2=c^2\,\Delta t_0^2
+B> Durch $c^2$ teilen, auflösen und Wurzel ziehen. :: \Delta t=\frac{\Delta t_0}{\sqrt{1-\frac{v^2}{c^2}}}
+S Ein Tick von aussen gesehen
+N Wer ist «bewegt»? Das hängt vom Beobachter ab. Für die Person im Raumschiff geht die **Erduhr** langsamer. Beides stimmt, solange beide geradeaus mit konstantem Tempo fliegen. Erst wer **umkehrt**, wechselt das Inertialsystem. Darum ist er beim Wiedersehen wirklich weniger gealtert.
+Q Ein Raumschiff fliegt mit $0{,}5c$ auf dich zu und schickt einen Lichtblitz voraus. Mit welchem Tempo misst du den Blitz?
++ $c$
+- $1{,}5c$
+- $0{,}5c$
+! Die Lichtgeschwindigkeit ist für alle Beobachter gleich.
+P Warum läuft das Licht in einer vorbeifliegenden Lichtuhr für dich einen längeren Weg?
++ Die Spiegel bewegen sich während des Ticks weiter
+- Der Abstand der Spiegel wird grösser
+- Das Licht läuft für dich langsamer
+! Der Weg wird schräg. Der Spiegelabstand quer zur Bewegung bleibt gleich.
+S Rechnen mit dem Lorentzfaktor
+N Rechne zuerst $\frac{v^2}{c^2}$, dann $1-\frac{v^2}{c^2}$, dann die Wurzel, zuletzt den Kehrwert. Gute Kontrolle: $\gamma\ge 1$, und die **Eigenzeit** ist die kürzere der beiden Zeiten.
+Q# An Bord eines Raumschiffs mit $v=0{,}6c$ vergehen $8$ Jahre. Wie viele Jahre vergehen auf der Erde? :: 10 ! $\gamma=\frac{1}{\sqrt{1-0{,}36}}=1{,}25$.
+P# Ein Stern ist $8$ Lichtjahre entfernt. Ein Schiff fliegt mit $0{,}8c$ hin. Wie viele Jahre dauert der Flug an Bord? :: 6 ! Auf der Erde $\frac{8}{0{,}8}=10$ Jahre. An Bord $\frac{10}{\gamma}=10\cdot 0{,}6$.
+P Eine bewegte Uhr geht für dich halb so schnell. Wie gross ist ihr Tempo?
++ etwa $0{,}87c$
+- genau $0{,}5c$
+- etwa $0{,}71c$
+! $\gamma=2$ gibt $\frac vc=\sqrt{1-\frac14}$.
+W Der Lorentzfaktor ist nie kleiner als eins. :: Unter dem Bruchstrich steht höchstens $1$.
+W Die Zeitdilatation wurde mit Atomuhren in Flugzeugen nachgewiesen. :: Der Unterschied beträgt nur Milliardstelsekunden, ist aber messbar.
+F Eine Person im schnellen Raumschiff spürt, dass ihre Zeit langsamer vergeht. :: An Bord ist alles normal. Erst der Vergleich mit anderen Uhren zeigt den Unterschied.
+F Bei doppeltem Tempo ist auch der Lorentzfaktor doppelt so gross. :: Der Zusammenhang ist stark gekrümmt: $0{,}4c$ gibt $1{,}09$, $0{,}8c$ gibt $1{,}67$.
+C Die Zeit, die eine mitgeführte Uhr anzeigt, heisst ___. :: Eigenzeit :: Es ist die kürzere der beiden Zeiten.
+O Ordne die Herleitung mit der Lichtuhr :: Lichtweg im Ruhesystem der Uhr aufschreiben :: schrägen Lichtweg von aussen mit Pythagoras aufschreiben :: beide über den Spiegelabstand verbinden :: nach der gemessenen Zeit auflösen
+Z Was ist für alle Beobachter in Inertialsystemen gleich?
++ die Lichtgeschwindigkeit im Vakuum
+- die Dauer eines Vorgangs
+- die Länge eines Stabs
+! Zeit und Länge hängen vom Beobachter ab.
+X Ein instabiles Teilchen lebt in seinem Ruhesystem $2\ \mathrm{\mu s}$. Im Labor misst man $10\ \mathrm{\mu s}$. Wie gross ist $\gamma$?
++ $5$
+- $0{,}2$
+- $20$
+! $\gamma=\frac{\Delta t}{\Delta t_0}$.
+X Zwei Raumschiffe fliegen gleichförmig aneinander vorbei. Was misst jede Besatzung?
++ Die Uhr im anderen Schiff geht langsamer
+- Die Uhr im anderen Schiff geht schneller
+- Beide Uhren gehen gleich schnell
+! Das Relativitätsprinzip macht beide Sichtweisen gleichwertig.
+X Warum merkt man bei einer Autofahrt nichts von der Zeitdilatation?
++ $\gamma$ weicht nur winzig von $1$ ab
+- Die Zeitdilatation gilt nur für Licht
+- Im Auto ist die Lichtgeschwindigkeit kleiner
+! $\frac{v^2}{c^2}$ ist etwa $10^{-14}$.
+X Wie gross ist $\gamma$ für $v=\frac{\sqrt{3}}{2}c$?
++ $2$
+- $4$
+- $\frac12$
+! $1-\frac34=\frac14$, die Wurzel ist $\frac12$, der Kehrwert $2$.
+FIG 1.0 intro
+FIG 1.2 0
+FIG 1.1 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:h2 1:h3 1:h4
+
+== Längenkontraktion
+FROM 3 1
+HOOK Myonen aus der oberen Atmosphäre leben zu kurz, um den Boden zu erreichen. Sie kommen trotzdem an.
+GOAL Du berechnest verkürzte Längen und erklärst die Myonen in zwei Bezugssystemen.
+T Die Länge eines Körpers, gemessen von jemandem, der neben ihm **ruht**, heisst **Eigenlänge** $L_0$. Bewegt sich der Körper an dir vorbei, misst du in Bewegungsrichtung eine kürzere Länge: $L=\frac{L_0}{\gamma}=L_0\sqrt{1-\frac{v^2}{c^2}}$. Das ist die **Längenkontraktion** oder Lorentz-Kontraktion.
+T Quer zur Bewegung ändert sich nichts. Auch der Körper selbst wird nicht zusammengedrückt: In seinem eigenen System hat er immer die Eigenlänge. Verschieden ist, was verschiedene Beobachter **gleichzeitig** nennen, und eine Länge misst man, indem man beide Enden gleichzeitig bestimmt.
+T **Myonen** entstehen in etwa $10$ km Höhe. In Ruhe ist nach $1{,}52\ \mathrm{\mu s}$ die Hälfte zerfallen. In dieser Zeit legt selbst Licht nur rund $460$ m zurück. Ohne Relativität käme fast keines am Boden an. Man misst aber sehr viele.
+T Beide Sichtweisen erklären das. **Von der Erde aus** geht die innere Uhr der Myonen um den Faktor $\gamma$ langsamer, sie leben länger. **Im System der Myonen** ist ihre Lebensdauer normal, dafür ist die Atmosphäre um den Faktor $\gamma$ dünner. Die Zahl der ankommenden Myonen ist beide Male dieselbe.
+K Bewegte Körper sind in Flugrichtung kürzer: $L=\frac{L_0}{\gamma}$.
+K Zeit mal $\gamma$, Länge geteilt durch $\gamma$.
+K Die Eigenlänge ist immer die grösste.
+E Mit $\gamma=20$ :: $10$ km Atmosphäre sind für das Myon nur $500$ m dick.
+D Eigenlänge :: Länge eines Körpers in dem System, in dem er ruht
+D Längenkontraktion :: Verkürzung bewegter Körper in Bewegungsrichtung um den Faktor $\gamma$
+D Myon :: Teilchen wie ein Elektron, aber rund $207$-mal so schwer und instabil
+M Längenkontraktion :: L=\frac{L_0}{\gamma}=L_0\sqrt{1-\frac{v^2}{c^2}} :: Nur in Bewegungsrichtung.
+M Tempo aus der Verkürzung :: \frac vc=\sqrt{1-\left(\frac{L}{L_0}\right)^2} :: Denn $\frac{L}{L_0}=\frac1\gamma$.
+B Myonen in beiden Systemen :: Myonen mit $\gamma=10$ (also $v\approx 0{,}995c$) durchqueren $9$ km. Halbwertszeit in Ruhe: $1{,}52\ \mathrm{\mu s}$. Welcher Anteil kommt an? :: rund $25\,\%$
+B> Dicke der Schicht im System der Myonen. :: L=\frac{9000}{10}=900\ \mathrm m
+B> Flugzeit in diesem System. :: t_0=\frac{900}{0{,}995\cdot 3\cdot 10^8}\approx 3{,}0\ \mathrm{\mu s}
+B> Zahl der Halbwertszeiten und Anteil. :: \frac{3{,}0}{1{,}52}\approx 2\ \Rightarrow\ \left(\frac12\right)^2\approx 25\,\%
+S Kürzer in Flugrichtung
+N Ein Würfel, der an dir vorbeifliegt, ist in Flugrichtung verkürzt, seine Höhe und Breite bleiben. Der **Umkehrschluss** gilt auch: Für jemanden auf dem Würfel bist du verkürzt.
+Q# Ein Raumschiff mit der Eigenlänge $50$ m fliegt mit $0{,}8c$ vorbei. Welche Länge misst du in m? :: 30 ! $50\cdot\sqrt{1-0{,}64}=50\cdot 0{,}6$.
+P Ein quadratisches Schild mit $1$ m Seitenlänge fliegt längs einer Seite mit $0{,}6c$ vorbei. Welche Abmessungen misst du?
++ $0{,}8$ m lang und $1$ m hoch
+- $0{,}8$ m lang und $0{,}8$ m hoch
+- $1{,}25$ m lang und $1$ m hoch
+! Nur die Seite in Flugrichtung ist verkürzt.
+S Ein Vorgang, zwei Erklärungen
+N Länge und Zeit sind zwei Seiten derselben Sache. Wer mitfliegt, erklärt die Ankunft mit dem **kürzeren Weg**. Wer am Boden steht, erklärt sie mit der **längeren Lebensdauer**. Für das Tempo $v$ zwischen ihnen messen beide denselben Wert.
+Q Wie erklärt man im Ruhesystem der Myonen, dass so viele den Boden erreichen?
++ Die Atmosphäre ist stark verkürzt
+- Die Myonen leben länger als sonst
+- Die Myonen sind schneller als Licht
+! In ihrem eigenen System ist ihre Halbwertszeit normal.
+P# Eine Reise zu einem $20$ Lichtjahre entfernten Stern erfolgt mit $\gamma=4$. Wie viele Lichtjahre ist die Strecke für die Reisenden lang? :: 5 ! $\frac{20}{4}$.
+W Quer zur Bewegung ändert sich die Länge nicht. :: Die Kontraktion wirkt nur in Bewegungsrichtung.
+W Im Ruhesystem eines Körpers misst man seine grösste Länge. :: Alle anderen messen $\frac{L_0}{\gamma}\le L_0$.
+F Die Längenkontraktion drückt einen Stab zusammen und kann ihn zerbrechen. :: Für den Stab selbst ändert sich nichts. Nur die Messung von aussen gibt einen kleineren Wert.
+F Für ein Myon vergeht beim Flug mehr Zeit als auf der Erde. :: Die Eigenzeit des Myons ist kürzer, um den Faktor $\gamma$.
+C Die Länge eines Körpers in seinem Ruhesystem heisst ___. :: Eigenlänge | Ruhelänge :: Passend zur Eigenzeit.
+Z Wie verändert sich die Länge eines vorbeifliegenden Stabs für dich?
++ Sie ist kürzer als in Ruhe
+- Sie ist grösser als in Ruhe
+- Sie ist immer gleich
+! $L=\frac{L_0}{\gamma}$ mit $\gamma>1$.
+X Ein Stab mit der Eigenlänge $2$ m ist für dich $1$ m lang. Wie schnell ist er?
++ etwa $0{,}87c$
+- genau $0{,}5c$
+- genau $0{,}75c$
+! $\sqrt{1-\frac14}\approx 0{,}866$.
+X Ein Raumschiff fliegt mit $0{,}6c$ von der Erde zu einer $12$ Lichtminuten entfernten Station. Wie lange dauert der Flug an Bord?
++ $16$ Minuten
+- $20$ Minuten
+- $25$ Minuten
+! Erde: $\frac{12}{0{,}6}=20$ Minuten, geteilt durch $\gamma=1{,}25$.
+X Was müssen beide Bezugssysteme beim Myonenversuch gleich angeben?
++ die Zahl der Myonen, die am Boden ankommen
+- die Dicke der Atmosphäre
+- die Flugzeit der Myonen
+! Ob ein Myon ankommt, ist ein Ereignis. Darin sind sich alle einig.
+X Ein Zug mit der Eigenlänge $300$ m fährt mit $0{,}8c$ durch einen Tunnel mit der Eigenlänge $200$ m. Was misst jemand, der am Tunnel steht?
++ Der Zug ist $180$ m lang und passt kurz ganz hinein
+- Der Zug ist $300$ m lang und passt nie ganz hinein
+- Der Zug ist $500$ m lang und passt nie ganz hinein
+! $300\cdot 0{,}6=180$ m.
+FIG 2.0 intro
+FIG 2.2 0
+FIG 2.1 1
+TPL 2:t1 2:t2 2:t3 2:t4 2:h1 2:h2 2:h3 2:h4

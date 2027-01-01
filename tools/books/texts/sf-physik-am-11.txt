@@ -1,0 +1,230 @@
+# Trägheitsmoment, Steiner, Rotationsenergie, Kepler | 🛞
+SUM Trägheitsmomente berechnen, mit dem Satz von Steiner verschieben, Drehenergie bestimmen und Keplers Gesetze begründen.
+SRC Wikipedia – Trägheitsmoment | https://de.wikipedia.org/wiki/Tr%C3%A4gheitsmoment
+SRC Wikipedia – Steinerscher Satz | https://de.wikipedia.org/wiki/Steinerscher_Satz
+SRC Wikipedia – Rotationsenergie | https://de.wikipedia.org/wiki/Rotationsenergie
+SRC Wikipedia – Keplersche Gesetze | https://de.wikipedia.org/wiki/Keplersche_Gesetze
+LIC CC BY-SA 4.0
+
+== Trägheitsmoment und Satz von Steiner
+FROM 1 2
+HOOK Einen Besenstiel drehst du leicht um seine Mitte, aber schwer um sein Ende. Die Masse ist dieselbe.
+GOAL Du berechnest Trägheitsmomente um verschiedene Achsen.
+T Beim Beschleunigen auf gerader Strecke zählt die Masse. Beim Drehen zählt auch, **wie weit** die Masse von der Achse weg ist. Das misst das **Trägheitsmoment** $J$. Für Punktmassen ist $J=\sum_i m_ir_i^2$, mit dem senkrechten Abstand $r_i$ zur Achse. Die Einheit ist $\mathrm{kg\,m^2}$.
+T Bei einem ausgedehnten Körper wird daraus $J=\int r_\perp^2\,\mathrm dm$. Für häufige Formen um eine Achse durch den Schwerpunkt kennt man die Ergebnisse: dünner Ring $mr^2$, voller Zylinder $\frac12mr^2$, Vollkugel $\frac25mr^2$, dünner Stab quer zur Achse $\frac{1}{12}ml^2$.
+T Ist die Achse parallel verschoben, hilft der **Satz von Steiner**: $J_A=J_S+m\,d^2$. $J_S$ gehört zur Achse durch den Schwerpunkt, $d$ ist der Abstand der beiden Achsen. Der Zusatz $md^2$ ist nie negativ, also ist $J$ um den Schwerpunkt am kleinsten.
+T Mit $J$ sehen die Drehgesetze aus wie die Gesetze der geraden Bewegung: Aus $F=m\cdot a$ wird $M=J\cdot\alpha$, mit dem Drehmoment $M$ und der Winkelbeschleunigung $\alpha=\dot\omega$.
+K Der Abstand zählt im Quadrat: doppelt so weit, viermal so träge.
+K Steiner immer vom Schwerpunkt aus: $J_A=J_S+md^2$.
+K $J$ gehört immer zu einer bestimmten Achse.
+E Stab am Ende :: $\frac{1}{12}ml^2+m\left(\frac l2\right)^2=\frac13ml^2$: viermal so viel wie um die Mitte.
+D Trägheitsmoment :: Mass für die Trägheit eines Körpers gegen Drehbeschleunigung um eine bestimmte Achse
+D Satz von Steiner :: Regel, mit der man das Trägheitsmoment auf eine parallele Achse umrechnet
+D Winkelbeschleunigung :: Änderung der Winkelgeschwindigkeit pro Zeit, $\alpha=\dot\omega$, Einheit $\mathrm{s^{-2}}$
+M Punktmassen :: J=\sum_im_i\,r_i^2 :: $r_i$ ist der senkrechte Abstand zur Achse.
+M Verteilte Masse :: J=\int r_\perp^2\,\mathrm dm :: Summe über winzige Massenstücke.
+M Satz von Steiner :: J_A=J_S+m\,d^2 :: Die Achsen müssen parallel sein.
+M Grundgesetz der Drehung :: M=J\cdot\alpha :: Gegenstück zu $F=m\,a$.
+B Stab integrieren :: Berechne $J$ eines dünnen, homogenen Stabs (Masse $m$, Länge $l$) um eine Querachse durch die Mitte. :: $J=\frac{1}{12}ml^2$
+B> Ein Stück bei $x$ hat die Masse $\mathrm dm$. :: \mathrm dm=\frac ml\,\mathrm dx
+B> Integral von Ende zu Ende. :: J=\int_{-l/2}^{l/2}x^2\,\frac ml\,\mathrm dx=\frac ml\left[\frac{x^3}{3}\right]_{-l/2}^{l/2}
+B> Grenzen einsetzen. :: J=\frac ml\cdot\frac{2}{3}\cdot\frac{l^3}{8}=\frac{1}{12}ml^2
+S Masse weit aussen
+N Ring und volle Scheibe mit gleicher Masse und gleichem Radius: Beim Ring sitzt **alles** ganz aussen, also $mr^2$. Bei der Scheibe ist viel Masse nahe der Achse, das gibt nur die Hälfte.
+Q# Eine masselose Stange trägt $2$ kg im Abstand $3$ m und $5$ kg im Abstand $1$ m von der Achse. Wie gross ist $J$ in $\mathrm{kg\,m^2}$? :: 23 ! $2\cdot 9+5\cdot 1=23$.
+P Ein voller Zylinder und ein dünner Ring haben gleiche Masse und gleichen Radius. Welcher lässt sich leichter in Drehung versetzen?
++ der volle Zylinder
+- der dünne Ring
+- beide gleich leicht
+! $\frac12mr^2<mr^2$.
+P# Ein Rad mit $J=0{,}4\ \mathrm{kg\,m^2}$ wird mit $M=2$ Nm angetrieben. Wie gross ist die Winkelbeschleunigung in $\mathrm{s^{-2}}$? :: 5 ! $\alpha=\frac{2}{0{,}4}=5$.
+S Die Achse verschieben
+N Steiner gilt nur **vom Schwerpunkt aus**. Willst du von einer Achse $A$ zu einer Achse $B$, gehst du zuerst zurück zum Schwerpunkt ($J_S=J_A-md_A^2$) und dann zu $B$.
+Q# Ein Körper mit $4$ kg hat $J_S=3\ \mathrm{kg\,m^2}$. Wie gross ist $J$ in $\mathrm{kg\,m^2}$ um eine parallele Achse im Abstand $0{,}5$ m? :: 4 ! $3+4\cdot 0{,}25=4$.
+P Um welche von vielen parallelen Achsen ist das Trägheitsmoment am kleinsten?
++ um die Achse durch den Schwerpunkt
+- um die Achse am Rand des Körpers
+- um die Achse, die am weitesten weg liegt
+! Jede Verschiebung bringt den Zusatz $md^2\geq 0$.
+W Verdoppelt man den Abstand einer Punktmasse zur Achse, wird ihr $J$ viermal so gross. :: $J=mr^2$.
+W Derselbe Körper hat um verschiedene Achsen verschiedene Trägheitsmomente. :: Die Abstände der Massenstücke ändern sich.
+F Zwei Körper mit gleicher Masse haben immer das gleiche Trägheitsmoment. :: Es kommt auf die Verteilung und die Achse an.
+F Den Satz von Steiner kann man zwischen zwei beliebigen parallelen Achsen direkt anwenden. :: Eine der beiden muss durch den Schwerpunkt gehen.
+C Das Gegenstück zur Masse bei Drehbewegungen heisst ___. :: Trägheitsmoment :: Zeichen $J$.
+Z Wie ändert sich $J$, wenn ein Turner sich beim Salto zusammenkauert?
++ Es wird kleiner
+- Es wird grösser
+- Es bleibt gleich
+! Die Masse rückt näher zur Drehachse.
+X Ein Stab mit $3$ kg und $2$ m Länge dreht um sein Ende. Wie gross ist $J$?
++ $4\ \mathrm{kg\,m^2}$
+- $1\ \mathrm{kg\,m^2}$
+- $12\ \mathrm{kg\,m^2}$
+! $\frac13\cdot 3\cdot 4$. Um die Mitte wäre es $1$.
+X Ein Körper mit $2$ kg hat um eine Achse $J_A=10\ \mathrm{kg\,m^2}$, der Schwerpunkt ist $2$ m davon entfernt. Wie gross ist $J_S$?
++ $2\ \mathrm{kg\,m^2}$
+- $18\ \mathrm{kg\,m^2}$
+- $6\ \mathrm{kg\,m^2}$
+! $10-2\cdot 2^2=2$. Zum Schwerpunkt hin muss man abziehen.
+X Eine Vollkugel wird um eine Achse gedreht, die ihre Oberfläche berührt. Wie gross ist $J$?
++ $\frac75mr^2$
+- $\frac25mr^2$
+- $\frac35mr^2$
+! $\frac25mr^2+mr^2$.
+X Zwei Räder haben gleiches $m$ und $r$, aber verschiedene $J$. Welche Aussage passt?
++ Beim grösseren $J$ sitzt mehr Masse aussen
+- Beim grösseren $J$ sitzt mehr Masse in der Mitte
+- Das ist unmöglich
+! Zum Beispiel Ring und volle Scheibe.
+FIG 1.1 0
+FIG 1.2 1
+TPL 1:t2 1:t3 1:t4 1:t5 1:t6 1:h1 1:h2 1:h3 1:h4
+
+== Rotationsenergie
+FROM 3 1
+HOOK Eine volle Dose und ein leerer Ring rollen den gleichen Hang hinunter. Wer gewinnt?
+GOAL Du berechnest die Energie drehender und rollender Körper.
+T In einem drehenden Körper bewegt sich jedes Massenstück mit $v_i=r_i\omega$. Zählt man alle kinetischen Energien zusammen, kommt $\frac12\sum m_ir_i^2\,\omega^2$ heraus. Die Summe ist genau $J$. Die **Rotationsenergie** ist also $E_{rot}=\frac12J\omega^2$.
+T Ein **rollendes** Rad tut beides: Es fährt und es dreht. $E=\frac12mv^2+\frac12J\omega^2$. Rollt es ohne zu rutschen, ist $v=r\omega$. Dabei gehört $J$ zur Achse durch den Schwerpunkt.
+T Rollt ein Körper einen Hang der Höhe $h$ hinunter, verteilt sich $mgh$ auf beide Anteile. Je grösser $J$ im Vergleich zu $mr^2$, desto weniger bleibt für das Vorwärtskommen. Masse und Radius kürzen sich: $v=\sqrt{\frac{2gh}{1+k}}$ mit $J=k\,mr^2$.
+K $E_{rot}=\frac12J\omega^2$, gebaut wie $\frac12mv^2$.
+K Rollen: fahren und drehen zugleich, mit $v=r\omega$.
+K $\omega$ in $\mathrm{s^{-1}}$ einsetzen, nicht in Umdrehungen pro Minute.
+E Voller Zylinder :: Mit $J=\frac12mr^2$ steckt beim Rollen ein Drittel der Bewegungsenergie in der Drehung.
+D Rotationsenergie :: kinetische Energie, die in der Drehung eines Körpers steckt
+D Rollen ohne Gleiten :: Bewegung, bei der der Berührpunkt nicht rutscht, sodass $v=r\omega$ gilt
+D Schwungrad :: Rad mit grossem Trägheitsmoment, das Energie in seiner Drehung speichert
+M Rotationsenergie :: E_{rot}=\frac12\,J\,\omega^2 :: $\omega$ im Bogenmass pro Sekunde.
+M Rollender Körper :: E=\frac12\,m\,v^2+\frac12\,J\,\omega^2 :: $J$ um die Schwerpunktachse, $v=r\omega$.
+M Drehimpuls :: L=J\,\omega :: Gegenstück zum Impuls $p=m\,v$, in $\mathrm{kg\,m^2/s}$.
+M Tempo am Hangende :: v=\sqrt{\frac{2gh}{1+k}} :: Für $J=k\,mr^2$, Start aus der Ruhe.
+B Wettrennen am Hang :: Ein voller Zylinder rollt aus der Ruhe $1{,}2$ m tief. Wie schnell ist er unten? ($g=10\ \mathrm{m/s^2}$) :: $4\ \mathrm{m/s}$
+B> Energiesatz. :: mgh=\frac12mv^2+\frac12\cdot\frac12mr^2\cdot\omega^2
+B> $\omega=\frac vr$ einsetzen, $r$ kürzt sich. :: mgh=\frac12mv^2+\frac14mv^2=\frac34mv^2
+B> Nach $v$ auflösen. :: v=\sqrt{\frac43\cdot 10\cdot 1{,}2}=\sqrt{16}=4\ \mathrm{m/s}
+S Energie im Drehen
+N Ein Schwungrad mit $J=2\ \mathrm{kg\,m^2}$ bei $600$ Umdrehungen pro Minute: $n=10$ pro Sekunde, $\omega=2\pi\cdot 10\approx 62{,}8\ \mathrm{s^{-1}}$. Das gibt $E\approx 3{,}9$ kJ. Doppelte Drehzahl gibt **viermal** so viel.
+Q# Ein Rad hat $J=3\ \mathrm{kg\,m^2}$ und dreht mit $\omega=4\ \mathrm{s^{-1}}$. Wie viele Joule stecken in der Drehung? :: 24 ! $\frac12\cdot 3\cdot 16=24$.
+P Ein Schwungrad soll bei gleicher Masse und Drehzahl mehr Energie speichern. Was hilft?
++ die Masse weiter aussen anbringen
+- die Masse nahe an der Achse anbringen
+- die Achse dicker machen
+! Das vergrössert $J$.
+S Fahren und drehen zugleich
+N Ein Ring ($k=1$) steckt die **Hälfte** der Energie in die Drehung, eine Vollkugel ($k=\frac25$) nur $\frac27$. Darum kommt die Kugel vor dem Zylinder und dieser vor dem Ring unten an, egal wie schwer oder gross sie sind.
+Q Kugel, voller Zylinder und dünner Ring rollen gleichzeitig los. Wer ist zuerst unten?
++ die Kugel
+- der Ring
+- alle gleichzeitig
+! Die Kugel hat das kleinste $k=\frac25$, also bleibt am meisten Energie fürs Vorwärtskommen.
+P# Ein dünner Ring mit $2$ kg rollt mit $3\ \mathrm{m/s}$ ohne zu gleiten. Wie viele Joule Bewegungsenergie hat er insgesamt? :: 18 ! $\frac12mv^2+\frac12mr^2\frac{v^2}{r^2}=mv^2=18$.
+W Ein Klotz, der reibungsfrei rutscht, ist unten schneller als eine rollende Kugel. :: Er muss keine Energie in die Drehung stecken.
+W Beim Rollen ohne Gleiten ist das Tempo des Schwerpunkts $r\omega$. :: Pro Umdrehung rollt das Rad genau seinen Umfang ab.
+F Ein schwerer Vollzylinder rollt schneller den Hang hinunter als ein leichter. :: Masse und Radius kürzen sich. Nur die Form zählt.
+F Doppelte Drehzahl bedeutet doppelte Rotationsenergie. :: $E_{rot}\sim\omega^2$, also viermal so viel.
+C Die Energie, die in der Drehung eines Körpers steckt, heisst ___. :: Rotationsenergie :: Zeichen $E_{rot}$.
+Z Welche Formel gehört zur Drehung?
++ $\frac12J\omega^2$
+- $\frac12mv^2$
+- $mgh$
+! $J$ spielt die Rolle der Masse, $\omega$ die der Geschwindigkeit.
+X Ein Rad gibt beim Abbremsen von $\omega$ auf $\frac\omega2$ Energie ab. Welcher Anteil ist das?
++ $75\,\%$
+- $50\,\%$
+- $25\,\%$
+! Es bleibt $\left(\frac12\right)^2=\frac14$ übrig.
+X Eine volle Scheibe mit $m=4$ kg, $r=0{,}5$ m dreht mit $\omega=10\ \mathrm{s^{-1}}$. Wie gross ist $E_{rot}$?
++ $25$ J
+- $50$ J
+- $5$ J
+! $J=\frac12\cdot 4\cdot 0{,}25=0{,}5$, $E=\frac12\cdot 0{,}5\cdot 100$.
+X Welcher Anteil der Bewegungsenergie steckt bei einem rollenden vollen Zylinder in der Drehung?
++ ein Drittel
+- die Hälfte
+- zwei Drittel
+! $\frac14mv^2$ von $\frac34mv^2$.
+X Eine Waschmaschine schleudert mit $1200$ Umdrehungen pro Minute. Wie gross ist $\omega$?
++ etwa $126\ \mathrm{s^{-1}}$
+- $1200\ \mathrm{s^{-1}}$
+- $20\ \mathrm{s^{-1}}$
+! $20$ Umdrehungen pro Sekunde, mal $2\pi$.
+TPL 2:t1 2:t3 2:t7 2:h2 2:h3
+
+== Die Keplergesetze und warum sie gelten
+FROM 4
+HOOK Die Erde ist im Januar am schnellsten unterwegs. Genau dann ist sie der Sonne am nächsten.
+GOAL Du begründest den Flächensatz mit dem Drehimpuls und rechnest mit Ellipsenbahnen.
+T Keplers Gesetze kennst du: (1) Planeten laufen auf **Ellipsen**, die Sonne steht in einem Brennpunkt. (2) Die Verbindungslinie Sonne–Planet, der **Fahrstrahl**, überstreicht in gleichen Zeiten gleiche Flächen. (3) $\frac{T^2}{a^3}$ ist für alle Planeten gleich, mit der grossen Halbachse $a$.
+T Warum gilt das zweite? Die Schwerkraft zeigt immer zur Sonne. Sie hat also keinen Hebelarm und erzeugt **kein Drehmoment** um die Sonne. Darum bleibt der **Drehimpuls** $L=m\,r\,v_\perp$ erhalten. $v_\perp$ ist der Anteil der Geschwindigkeit quer zum Fahrstrahl.
+T In der kurzen Zeit $\mathrm dt$ überstreicht der Fahrstrahl ein schmales Dreieck mit Grundseite $r$ und Höhe $v_\perp\mathrm dt$: $\mathrm dA=\frac12r\,v_\perp\,\mathrm dt=\frac{L}{2m}\,\mathrm dt$. Ist $L$ konstant, ist auch die überstrichene Fläche pro Zeit konstant.
+T Im sonnennächsten Punkt (**Perihel**) und im sonnenfernsten (**Aphel**) steht $\vec v$ senkrecht auf dem Fahrstrahl. Dort gilt einfach $r_Pv_P=r_Av_A$. Die grosse Halbachse ist der Mittelwert $a=\frac{r_P+r_A}{2}$.
+K Keine Kraft quer zum Fahrstrahl, also $L$ konstant, also gleiche Flächen.
+K $r_P\,v_P=r_A\,v_A$: nah und schnell, fern und langsam.
+K Im dritten Gesetz zählt $a$, nicht der kleinste Abstand.
+E Zweites und drittes Gesetz :: Das zweite vergleicht einen Planeten mit sich selbst, das dritte vergleicht verschiedene Planeten.
+D Fahrstrahl :: Verbindungslinie vom Zentralkörper zum umlaufenden Körper
+D Perihel :: sonnennächster Punkt einer Bahn
+D Aphel :: sonnenfernster Punkt einer Bahn
+D grosse Halbachse :: halber längster Durchmesser der Ellipse, $a=\frac{r_P+r_A}{2}$
+M Flächensatz :: \frac{\mathrm dA}{\mathrm dt}=\frac{L}{2m}=\text{konstant} :: Zweites Keplergesetz.
+M Perihel und Aphel :: r_P\cdot v_P=r_A\cdot v_A :: Nur in diesen zwei Punkten, weil $\vec v\perp\vec r$ ist.
+M Drittes Gesetz :: \frac{T_1^2}{T_2^2}=\frac{a_1^3}{a_2^3} :: Um denselben Zentralkörper.
+B Ein Komet :: Ein Komet hat $T=64$ Jahre und $r_P=0{,}5$ AE, dort $v_P=60\ \mathrm{km/s}$. Wie weit weg und wie schnell ist er im Aphel? (Erde: $1$ AE, $1$ Jahr) :: $31{,}5$ AE, $0{,}95\ \mathrm{km/s}$
+B> Drittes Gesetz mit der Erde vergleichen. :: a=\sqrt[3]{64^2}=16\ \mathrm{AE}
+B> Aphelabstand. :: r_A=2a-r_P=32-0{,}5=31{,}5\ \mathrm{AE}
+B> Drehimpulserhaltung. :: v_A=\frac{0{,}5\cdot 60}{31{,}5}\approx 0{,}95\ \mathrm{km/s}
+S Woher der Flächensatz kommt
+N Die Anziehung liegt auf der Linie zur Sonne, der **Hebelarm** ist null. Das gilt für jede Kraft, die immer zum selben Zentrum zeigt. Der Flächensatz verrät also nur die Richtung der Kraft, nicht wie sie mit dem Abstand abnimmt.
+Q Warum bleibt der Drehimpuls eines Planeten um die Sonne erhalten?
++ Die Schwerkraft hat zur Sonne keinen Hebelarm
+- Im Weltall wirkt keine Kraft auf den Planeten
+- Das Tempo des Planeten ist überall gleich
+! Kein Drehmoment, keine Änderung des Drehimpulses. Das Tempo ändert sich sehr wohl.
+P# Ein Komet hat im Perihel ($1$ AE) das Tempo $42\ \mathrm{km/s}$. Wie schnell ist er im Aphel bei $14$ AE, in $\mathrm{km/s}$? :: 3 ! $\frac{1\cdot 42}{14}=3$.
+P Der Fahrstrahl eines Kometen überstreicht in einer Woche nahe der Sonne eine Fläche $A$. Welche Fläche ist es in einer Woche weit draussen?
++ gleich gross
+- grösser
+- kleiner
+! Zweites Keplergesetz. Draussen ist das Flächenstück lang und schmal.
+S Umlaufzeit und Halbachse
+N In den Einheiten **Jahr** und **AE** (Abstand Erde–Sonne) ist die Konstante für die Sonne genau $1$: $T^2=a^3$. Ein Kleinplanet mit $a=4$ AE braucht $\sqrt{64}=8$ Jahre.
+Q# Ein Kleinplanet hat die grosse Halbachse $9$ AE. Wie viele Jahre dauert ein Umlauf? (Erde: $1$ AE, $1$ Jahr) :: 27 ! $\sqrt{9^3}=\sqrt{729}=27$.
+P Zwei Satelliten haben gleiche grosse Halbachse, aber einer läuft auf einem Kreis, der andere auf einer langen Ellipse. Was gilt für die Umlaufzeiten?
++ Sie sind gleich
+- Auf dem Kreis ist sie kürzer
+- Auf der Ellipse ist sie kürzer
+! $T$ hängt nur von $a$ und der Masse des Zentralkörpers ab.
+W Im Perihel ist ein Planet am schnellsten. :: $r\,v$ ist in beiden Extrempunkten gleich, und $r$ ist dort am kleinsten.
+W Der Flächensatz gilt auch für Satelliten um die Erde. :: Auch dort zeigt die Kraft immer zum selben Zentrum.
+F Die Sonne steht im Mittelpunkt der Ellipse. :: Sie steht in einem der beiden Brennpunkte.
+F Im Winter der Nordhalbkugel ist die Erde am weitesten von der Sonne weg. :: Sie ist ihr im Januar am nächsten. Die Jahreszeiten kommen von der schrägen Erdachse.
+C Der sonnennächste Punkt einer Bahn heisst ___. :: Perihel :: Gegenteil von Aphel.
+Z Was verbindet das dritte Keplergesetz?
++ Umlaufzeit und grosse Halbachse
+- Fläche und Zeit
+- Masse und Tempo des Planeten
+! $T^2\sim a^3$.
+X Ein Komet ist im Aphel $20$-mal so weit von der Sonne weg wie im Perihel. Wie verhalten sich die Geschwindigkeiten?
++ Im Perihel ist er $20$-mal so schnell
+- Im Perihel ist er $400$-mal so schnell
+- Im Aphel ist er $20$-mal so schnell
+! $r_Pv_P=r_Av_A$.
+X Ein Mond hat eine viermal so grosse Halbachse wie ein anderer Mond desselben Planeten. Wie verhält sich seine Umlaufzeit?
++ achtmal so lang
+- viermal so lang
+- sechzehnmal so lang
+! $\sqrt{4^3}=8$.
+X Ein Körper hat $r_P=2$ AE und $r_A=6$ AE. Wie lange dauert sein Umlauf um die Sonne?
++ $8$ Jahre
+- etwa $14{,}7$ Jahre
+- etwa $2{,}8$ Jahre
+! $a=4$ AE, $T=\sqrt{64}$. Mit $6$ AE bekämst du $14{,}7$.
+X Die Fläche, die der Fahrstrahl pro Sekunde überstreicht, ist $\frac{L}{2m}$. Was folgt für zwei verschiedene Planeten?
++ Sie kann verschieden gross sein
+- Sie ist für beide gleich gross
+- Sie ist für beide null
+! Der Flächensatz vergleicht nur Abschnitte derselben Bahn.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.2 1
+TPL 2:t5 2:t6 2:h1 2:h4
