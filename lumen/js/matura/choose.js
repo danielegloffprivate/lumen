@@ -13,7 +13,7 @@ import { complete } from './model.js';
 import { waitsOn } from './course.js';
 import { REPEAT_MAX, finalShare } from './rhythm.js';
 import { QUESTION_MIN, blockParts } from './estimate.js';
-import { ORDER, WEAK, REPETITION, SAME_SUBJECT_MIN, TIGHT } from './structure.js';
+import { ORDER, WEAK, REPETITION, SAME_SUBJECT_MIN, SAME_SESSION_DAYS, TIGHT } from './structure.js';
 import { weakness } from './weak.js';
 
 export const STORY_SCENES_PER_EPISODE = 2; // story scenes per step, each with its practice
@@ -271,8 +271,9 @@ function offered(c) {
 const readyIn = (c, x) => { const { last } = turnOf(c), { ready } = x; return (!c.rhythm.order?.[x.subject.slot]?.length && last?.slot === x.subject.slot && ready.find((s) => s.block.topicId === last.topicId)) || ready[0]; };
 const titleOf = (x, block) => x.st.topics.find((t) => t.id === block.topicId)?.title || '';
 
-/** The exam whose subjects need (almost) all the time left before it, or undefined. */
-export const tightPart = (plan) => (plan.parts || []).find((p) => !p.over && p.studyDaysLeft && p.minutes >= TIGHT * p.studyDaysLeft * (plan.total?.perDay || Infinity));
+/** The exam whose subjects need (almost) all the time left before it, or undefined. Not when the other exam is before it or
+    soon after: nothing would be left for that one. Then the time is shared out by what each subject still needs. */
+export const tightPart = (plan) => (plan.parts || []).find((p) => !p.over && !plan.parts.some((o) => o !== p && !o.over && o.toExam - p.toExam < SAME_SESSION_DAYS) && p.studyDaysLeft && p.minutes >= TIGHT * p.studyDaysLeft * (plan.total?.perDay || Infinity));
 
 /** 4. Questions that are due, then a repetition step, weak subjects first. Not before the very first block. */
 function repeat(c, n) {

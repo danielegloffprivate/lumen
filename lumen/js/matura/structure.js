@@ -33,3 +33,5 @@ export const REPETITION = {
 export const SAME_SUBJECT_MIN = 60;
 /** From this share of the time left that the subjects of the next exam need, only those are offered. */
 export const TIGHT = 0.95;
+/** … unless the other exam comes within this many days: then both need the time. */
+export const SAME_SESSION_DAYS = 30;

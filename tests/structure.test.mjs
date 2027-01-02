@@ -6,7 +6,7 @@ import { app, context, db, emptyDevice, student } from './app.mjs';
 await app('games/index.js');
 const store = await app('core/store.js'), mega = await app('matura/mega.js'), memory = await app('core/memory.js');
 const { findWeak, recalled } = await app('matura/weak.js'), { WEAK } = await app('matura/structure.js');
-const { afterStep } = await app('matura/choose.js'), { orderBlocks, getCourses, waitsOn } = await app('matura/course.js');
+const { afterStep, tightPart } = await app('matura/choose.js'), { orderBlocks, getCourses, waitsOn } = await app('matura/course.js');
 const DAY = 864e5, NOW = new Date(2026, 10, 10, 9).getTime(), DATES = { part1: '2027-08-20', part2: '2027-08-20' };
 const at = (ms) => { mock.timers.reset(); mock.timers.enable({ apis: ['Date'], now: ms }); };
 before(async () => { at(NOW); await emptyDevice(); await student(['chemie', 'biologie'], DATES); });
@@ -171,6 +171,13 @@ test('a block waits until the other subject has taught what it needs; nothing wa
   await mega.pickSubject(of(SF).subject.slot);
   for (let i = 0, s; i < 20; i++) { s = await next(); if (s.kind === 'questions') { await mega.roundDone(); continue; } if (s.isNew) { assert.equal(s.block.id, wanted); return; } await mega.startStep(s); if (s.block) await finish(s.block.id); await mega.pickSubject(of(SF).subject.slot); }
   assert.fail('the block never came');
+});
+
+test('too little time: only the next exam counts, but never when the other one is before it or days later', () => {
+  const part = (n, toExam) => ({ part: n, toExam, studyDaysLeft: toExam, minutes: 1e5 }), plan = (a, b) => ({ parts: [part(1, a), part(2, b)], total: { perDay: 300 } });
+  assert.equal(tightPart(plan(60, 240))?.part, 1);
+  assert.equal(tightPart(plan(64, 60)), undefined);
+  assert.equal(tightPart({ ...plan(0, 60), parts: [{ ...part(1, 0), over: true }, part(2, 60)] })?.part, 2);
 });
 
 test('a skipped round stays skipped when everything is done; your own order wins over the Lernziel', async () => {
