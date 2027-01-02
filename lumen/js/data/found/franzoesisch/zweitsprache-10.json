@@ -35,6 +35,21 @@
     "kind": "url",
     "name": "Wikipedia – Schweizer Französisch",
     "url": "https://de.wikipedia.org/wiki/Schweizer_Französisch"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Konsumgesellschaft",
+    "url": "https://de.wikipedia.org/wiki/Konsumgesellschaft"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Reparatur",
+    "url": "https://de.wikipedia.org/wiki/Reparatur"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Geplante Obsoleszenz",
+    "url": "https://de.wikipedia.org/wiki/Geplante_Obsoleszenz"
    }
   ]
  },
@@ -1944,6 +1959,599 @@
       "hard": []
      },
      "beyond": "der Wortschatz zu Umwelt, Medien und Gesundheit"
+    },
+    {
+     "title": "Kaufen: neu oder gebraucht",
+     "lernziele": [
+      "zweitsprache-10"
+     ],
+     "sources": [
+      {
+       "source": 7,
+       "location": "Wikipedia – Konsumgesellschaft, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "In der **Konsumgesellschaft** (la société de consommation) deckt man viele Bedürfnisse mit Kaufen. Kritiker sagen: Die **Werbung** (la publicité) weckt Wünsche, die man vorher gar nicht hatte.",
+      "**Kaufen**: un achat (ein Kauf), le consommateur, la consommatrice, la marque (die Marke), un besoin (ein Bedürfnis), une envie (ein Wunsch, eine Lust), avoir besoin de (brauchen), faire une bonne affaire (ein gutes Geschäft machen).",
+      "**Neu oder gebraucht**: neuf, neuve (ungebraucht), **d’occasion** (gebraucht), en bon état (in gutem Zustand), usé (abgenutzt), une brocante (ein Trödelmarkt), une friperie (ein Laden für gebrauchte Kleider).",
+      "**Andere Wege**: louer (mieten, vermieten), prêter (ausleihen), échanger (tauschen), revendre (weiterverkaufen), donner (verschenken).",
+      "**Neuf oder nouveau?** Un vélo **neuf** ist fabrikneu. Un **nouveau** vélo ist für mich neu, also ein anderes als vorher. Es kann auch gebraucht sein."
+     ],
+     "intro": {
+      "hook": "Une veste à dix francs, presque neuve: Wer «d’occasion» kennt, kauft günstiger.",
+      "why": "",
+      "goals": [
+       "Du sprichst über Konsum, Werbung und gebrauchte Dinge."
+      ]
+     },
+     "keyPoints": [
+      "d’occasion bleibt immer gleich: une voiture d’occasion, des livres d’occasion",
+      "neuf = ungebraucht, nouveau = ein anderes als vorher",
+      "avoir besoin de = brauchen, avoir envie de = Lust haben auf"
+     ],
+     "examples": [
+      {
+       "concept": "Ein Satz zum Thema",
+       "example": "Au lieu d’acheter un vélo neuf, j’ai trouvé un vélo d’occasion en très bon état."
+      }
+     ],
+     "story": {
+      "title": "Kaufen: neu oder gebraucht",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Neu und gebraucht",
+        "narration": [
+         "Léa cherche un ordinateur. Un modèle **neuf** coûte 900 francs. **D’occasion**, elle le trouve à 400 francs. Il est **en bon état**: c’est **une bonne affaire**.",
+         "Nach d’occasion gibt es **keine Endung**: une voiture d’occasion, des vêtements d’occasion."
+        ],
+        "challenge": {
+         "prompt": "Was heisst «Il roule dans une voiture d’occasion»?",
+         "options": [
+          "Er fährt nur bei Gelegenheit Auto.",
+          "Er fährt ein fabrikneues Auto.",
+          "Er fährt einen Gebrauchtwagen."
+         ],
+         "answer": 2,
+         "explain": "D’occasion heisst gebraucht. Une occasion allein heisst auch «eine Gelegenheit»."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Ces chaussures n’ont jamais été portées. Elles sont ___. (neuf, angepasst)",
+          "answers": [
+           "neuves"
+          ],
+          "hint": "Weiblich und Plural, mit v",
+          "explain": "Neuf wird weiblich zu neuve, im Plural neuves.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "Mein altes Velo ist gestohlen. Ich kaufe einem Freund seines ab. Was ist richtig?",
+          "options": [
+           "J’ai un vélo neuf, mais il n’est pas nouveau.",
+           "J’ai un vélo neuf, parce qu’il est d’occasion.",
+           "J’ai un nouveau vélo, mais il n’est pas neuf."
+          ],
+          "answer": 2,
+          "explain": "Für mich ist es ein anderes Velo (nouveau), aber es ist schon gebraucht, also nicht neuf."
+         }
+        ]
+       },
+       {
+        "heading": "Bedürfnis oder Wunsch",
+        "narration": [
+         "J’**ai besoin d’**un manteau, car l’hiver arrive. J’**ai envie d’**un troisième manteau, car **la publicité** est belle. Das erste ist un besoin, das zweite une envie."
+        ],
+        "challenge": {
+         "prompt": "Welcher Satz nennt ein Bedürfnis und nicht nur einen Wunsch?",
+         "options": [
+          "Il a besoin de nouvelles lunettes pour lire.",
+          "Il a envie d’une montre de cette marque.",
+          "Il a envie d’un deuxième téléphone."
+         ],
+         "answer": 0,
+         "explain": "Avoir besoin de heisst brauchen. Avoir envie de heisst Lust haben auf."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Pour les vacances, nous allons ___ une voiture pendant une semaine. (mieten)",
+          "answers": [
+           "louer"
+          ],
+          "hint": "Infinitiv nach allons",
+          "explain": "Louer heisst mieten und auch vermieten.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "d’occasion",
+       "definition": "gebraucht, aus zweiter Hand"
+      },
+      {
+       "term": "neuf, neuve",
+       "definition": "neu, ungebraucht"
+      },
+      {
+       "term": "un achat",
+       "definition": "ein Kauf, ein Einkauf"
+      },
+      {
+       "term": "la publicité",
+       "definition": "die Werbung"
+      },
+      {
+       "term": "un besoin",
+       "definition": "ein Bedürfnis"
+      },
+      {
+       "term": "une envie",
+       "definition": "ein Wunsch, eine Lust"
+      },
+      {
+       "term": "la marque",
+       "definition": "die Marke"
+      },
+      {
+       "term": "en bon état",
+       "definition": "in gutem Zustand"
+      },
+      {
+       "term": "usé",
+       "definition": "abgenutzt"
+      },
+      {
+       "term": "revendre",
+       "definition": "weiterverkaufen"
+      },
+      {
+       "term": "louer",
+       "definition": "mieten, vermieten"
+      },
+      {
+       "term": "une bonne affaire",
+       "definition": "ein günstiger Kauf"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Louer» heisst «mieten» und «vermieten».",
+       "isTrue": true,
+       "explain": "Der Satz zeigt, wer zahlt: Le propriétaire loue l’appartement à un étudiant."
+      },
+      {
+       "statement": "«Neuf» heisst auch «neun».",
+       "isTrue": true,
+       "explain": "Neuf ist die Zahl 9 und das Adjektiv «ungebraucht»."
+      },
+      {
+       "statement": "Man schreibt «des livres d’occasions».",
+       "isTrue": false,
+       "explain": "D’occasion bleibt unverändert: des livres d’occasion."
+      },
+      {
+       "statement": "«La publicité» heisst «die Öffentlichkeit».",
+       "isTrue": false,
+       "explain": "Es heisst die Werbung. Die Öffentlichkeit ist le public."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was findet man in einer «friperie»?",
+       "options": [
+        "frittierte Speisen",
+        "frisches Gemüse",
+        "gebrauchte Kleider"
+       ],
+       "answer": 2,
+       "explain": "Une friperie verkauft Kleider aus zweiter Hand. Pommes frites gibt es in einer friterie."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "J’achète mes vêtements d’___, dans une friperie. (gebraucht)",
+       "answer": "occasion",
+       "hint": "Ohne s am Ende",
+       "exact": true
+      },
+      {
+       "sentence": "La ___ nous montre chaque jour des produits nouveaux. (Werbung)",
+       "answer": "publicité",
+       "hint": "Das ganze Wort, nicht die Kurzform «pub»",
+       "exact": true
+      },
+      {
+       "sentence": "Tu as ___ d’aide? (Brauchst du Hilfe?)",
+       "answer": "besoin",
+       "hint": "avoir … de",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Was heisst «Ce canapé est en bon état»?",
+       "options": [
+        "Das Sofa steht in einem guten Land.",
+        "Das Sofa ist in gutem Zustand.",
+        "Das Sofa ist ein guter Kauf."
+       ],
+       "answer": 1,
+       "explain": "L’état heisst hier der Zustand. Ein guter Kauf wäre une bonne affaire."
+      },
+      {
+       "question": "Was passt? «Je ne porte plus cette robe. Je vais la ___ en ligne.»",
+       "options": [
+        "revendre",
+        "gaspiller",
+        "dépenser"
+       ],
+       "answer": 0,
+       "explain": "Revendre heisst weiterverkaufen. Dépenser sagt man von Geld."
+      },
+      {
+       "question": "Was ist das Gegenteil von «un livre neuf»?",
+       "options": [
+        "un nouveau livre",
+        "un livre d’occasion",
+        "un livre de marque"
+       ],
+       "answer": 1,
+       "explain": "Neuf heisst ungebraucht, d’occasion gebraucht."
+      },
+      {
+       "question": "Welcher Satz kritisiert den Konsum?",
+       "options": [
+        "On trouve ici des produits de toutes les marques.",
+        "On peut payer ses achats à la caisse.",
+        "On achète des choses dont on n’a pas besoin."
+       ],
+       "answer": 2,
+       "explain": "«Dinge, die man nicht braucht» ist eine Kritik. Die anderen Sätze beschreiben nur."
+      },
+      {
+       "question": "Was heisst «faire une bonne affaire»?",
+       "options": [
+        "eine gute Tat tun",
+        "eine Firma gründen",
+        "etwas günstig kaufen"
+       ],
+       "answer": 2,
+       "explain": "Une affaire ist hier ein Geschäft, ein Kauf zu einem guten Preis."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     },
+     "beyond": "alle französischen Wörter, Verbindungen und Beispielsätze"
+    },
+    {
+     "title": "Reparieren statt wegwerfen",
+     "lernziele": [
+      "zweitsprache-10"
+     ],
+     "sources": [
+      {
+       "source": 8,
+       "location": "Wikipedia – Reparatur, CC BY-SA 4.0"
+      },
+      {
+       "source": 9,
+       "location": "Wikipedia – Geplante Obsoleszenz, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Viele Geräte lassen sich schlecht reparieren: Das Gehäuse geht nicht auf, oder es gibt keine **Ersatzteile** (les pièces de rechange). Manche vermuten dahinter Absicht. Das heisst **l’obsolescence programmée** (geplante Obsoleszenz): Das Produkt soll früh veralten. Ob es das oft gibt, ist **umstritten**.",
+      "**Wenn etwas kaputtgeht**: tomber en panne (eine Panne haben, ausfallen), être en panne, marcher oder fonctionner (funktionieren), cassé (kaputt), abîmé (beschädigt), la garantie, être sous garantie, réparer, la réparation.",
+      "**Wie lange hält es?** la durée de vie (die Lebensdauer), durer (dauern, halten), solide, **durable** (langlebig, nachhaltig).",
+      "**Umwelt**: le gaspillage (die Verschwendung), gaspiller, jeter à la poubelle (in den Abfall werfen), les matières premières (die Rohstoffe), fabriquer (herstellen), polluer (verschmutzen), recycler, **écologique** (umweltfreundlich)."
+     ],
+     "intro": {
+      "hook": "Der Drucker streikt zwei Wochen nach Ablauf der Garantie. Zufall?",
+      "why": "",
+      "goals": [
+       "Du erklärst auf Französisch, warum ein Gerät kaputtgeht und was man tun kann."
+      ]
+     },
+     "keyPoints": [
+      "tomber en panne = kaputtgehen; être en panne = kaputt sein",
+      "une longue durée de vie, des matières premières, un produit durable",
+      "jeter: je jette, nous jetons"
+     ],
+     "examples": [
+      {
+       "concept": "Eine kleine Argumentation",
+       "example": "Réparer un téléphone évite le gaspillage: on économise des matières premières et l’appareil a une durée de vie plus longue."
+      }
+     ],
+     "story": {
+      "title": "Reparieren statt wegwerfen",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Die Panne",
+        "narration": [
+         "Ma machine à laver **est tombée en panne** lundi. Elle ne **marche** plus. Heureusement, elle est encore **sous garantie**: la réparation est gratuite."
+        ],
+        "challenge": {
+         "prompt": "Was ist passiert? «L’ordinateur de Marc est tombé en panne.»",
+         "options": [
+          "Er ist vom Tisch gefallen.",
+          "Er ist gestohlen worden.",
+          "Er funktioniert nicht mehr."
+         ],
+         "answer": 2,
+         "explain": "Tomber en panne heisst ausfallen. Mit Fallen hat es hier nichts zu tun."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Le bus ne roule plus: il est en ___.",
+          "answers": [
+           "panne"
+          ],
+          "hint": "Nach tomber en …",
+          "explain": "Être en panne: defekt sein.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "Was heisst «Cette montre est encore sous garantie»?",
+          "options": [
+           "Die Uhr wird garantiert teurer.",
+           "Die Garantie der Uhr ist abgelaufen.",
+           "Die Garantie der Uhr läuft noch."
+          ],
+          "answer": 2,
+          "explain": "Encore heisst noch. Sous garantie: unter Garantie."
+         }
+        ]
+       },
+       {
+        "heading": "Reparieren oder ersetzen",
+        "narration": [
+         "Pour **fabriquer** un téléphone, il faut de l’énergie et des **matières premières**. Si on le **jette** après deux ans, c’est du **gaspillage**. Une batterie neuve peut **prolonger** (verlängern) sa durée de vie."
+        ],
+        "challenge": {
+         "prompt": "Welche Idee passt zu «prolonger la durée de vie d’un objet»?",
+         "options": [
+          "acheter le modèle suivant",
+          "jeter l’emballage au bon endroit",
+          "remplacer une pièce cassée"
+         ],
+         "answer": 2,
+         "explain": "Wer ein kaputtes Teil ersetzt, kann das Ding länger brauchen."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Chaque année, on jette de la nourriture encore bonne. C’est du ___. (Verschwendung)",
+          "answers": [
+           "gaspillage"
+          ],
+          "hint": "Nomen zu gaspiller, auf -age",
+          "explain": "Gaspiller: le gaspillage.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Argumentieren",
+        "narration": [
+         "**Pour**: réparer, c’est **plus écologique** et souvent moins cher. **Contre**: la réparation **coûte** parfois plus que l’appareil neuf, et les **pièces de rechange** manquent."
+        ],
+        "challenge": {
+         "prompt": "Welches Argument spricht gegen das Reparieren?",
+         "options": [
+          "La réparation évite de gaspiller des matières premières.",
+          "La réparation coûte plus cher qu’un appareil neuf.",
+          "La réparation donne du travail aux artisans de la région."
+         ],
+         "answer": 1,
+         "explain": "Wenn die Reparatur mehr kostet als ein neues Gerät, lohnt sie sich finanziell nicht."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welches Adjektiv beschreibt ein Produkt, das lange hält?",
+          "options": [
+           "jetable",
+           "durable",
+           "usé"
+          ],
+          "answer": 1,
+          "explain": "Durable kommt von durer (dauern, halten). Jetable heisst zum Wegwerfen, usé abgenutzt."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "tomber en panne",
+       "definition": "eine Panne haben, ausfallen"
+      },
+      {
+       "term": "la garantie",
+       "definition": "die Garantie"
+      },
+      {
+       "term": "la durée de vie",
+       "definition": "die Lebensdauer"
+      },
+      {
+       "term": "la réparation",
+       "definition": "die Reparatur"
+      },
+      {
+       "term": "une pièce de rechange",
+       "definition": "ein Ersatzteil"
+      },
+      {
+       "term": "le gaspillage",
+       "definition": "die Verschwendung"
+      },
+      {
+       "term": "les matières premières",
+       "definition": "die Rohstoffe"
+      },
+      {
+       "term": "durable",
+       "definition": "langlebig, nachhaltig"
+      },
+      {
+       "term": "écologique",
+       "definition": "umweltfreundlich, ökologisch"
+      },
+      {
+       "term": "polluer",
+       "definition": "verschmutzen"
+      },
+      {
+       "term": "fabriquer",
+       "definition": "herstellen"
+      },
+      {
+       "term": "la poubelle",
+       "definition": "der Abfalleimer"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Les matières premières» sind Stoffe wie Holz, Eisenerz oder Erdöl.",
+       "isTrue": true,
+       "explain": "Aus Rohstoffen stellt man Produkte her."
+      },
+      {
+       "statement": "«Durable» kann «langlebig» und «nachhaltig» heissen.",
+       "isTrue": true,
+       "explain": "Le développement durable ist die nachhaltige Entwicklung."
+      },
+      {
+       "statement": "«Tomber en panne» heisst «hinfallen».",
+       "isTrue": false,
+       "explain": "Es heisst ausfallen, kaputtgehen."
+      },
+      {
+       "statement": "«Le gaspillage» ist etwas Gutes für die Umwelt.",
+       "isTrue": false,
+       "explain": "Verschwendung schadet ihr. Besser ist es, Dinge lange zu brauchen."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist «une pièce de rechange»?",
+       "options": [
+        "ein Ersatzteil",
+        "ein Theaterstück",
+        "eine Münze zum Wechseln"
+       ],
+       "answer": 0,
+       "explain": "Une pièce kann auch ein Theaterstück, ein Zimmer oder eine Münze sein. De rechange heisst «zum Ersetzen»."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Cet appareil a une durée de ___ de dix ans. (Lebensdauer)",
+       "answer": "vie",
+       "hint": "Das Leben",
+       "exact": true
+      },
+      {
+       "sentence": "Ma télévision ne ___ plus. (funktionieren: marcher, Präsens)",
+       "answer": "marche",
+       "hint": "Form zu elle",
+       "exact": true
+      },
+      {
+       "sentence": "Il ___ toujours ses vieux journaux à la poubelle. (werfen, Präsens)",
+       "answer": "jette",
+       "hint": "Mit zwei t",
+       "exact": true
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ein Gerät geht kaputt. Was tust du der Reihe nach?",
+       "items": [
+        "L’appareil tombe en panne.",
+        "On vérifie s’il est encore sous garantie.",
+        "On le fait réparer.",
+        "Il marche de nouveau."
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Was heisst «éviter le gaspillage»?",
+       "options": [
+        "die Verschwendung vermeiden",
+        "den Abfall verbrennen",
+        "die Reparatur bezahlen"
+       ],
+       "answer": 0,
+       "explain": "Éviter heisst vermeiden, le gaspillage die Verschwendung."
+      },
+      {
+       "question": "Was passt? «Mon vélo est solide: il va ___ longtemps.»",
+       "options": [
+        "jeter",
+        "durer",
+        "polluer"
+       ],
+       "answer": 1,
+       "explain": "Durer heisst dauern, halten."
+      },
+      {
+       "question": "Warum ist Reparieren «écologique»?",
+       "options": [
+        "On utilise moins de matières premières.",
+        "On achète plus souvent un modèle neuf.",
+        "On paie la garantie deux fois."
+       ],
+       "answer": 0,
+       "explain": "Wer repariert, braucht weniger Rohstoffe für neue Geräte."
+      },
+      {
+       "question": "Was heisst «L’usine pollue la rivière»?",
+       "options": [
+        "Die Fabrik liegt am Fluss.",
+        "Die Fabrik reinigt den Fluss.",
+        "Die Fabrik verschmutzt den Fluss."
+       ],
+       "answer": 2,
+       "explain": "Polluer heisst verschmutzen, la pollution ist die Verschmutzung."
+      },
+      {
+       "question": "Was behauptet, wer von «obsolescence programmée» spricht?",
+       "options": [
+        "Ein Hersteller bietet ein Programm zum Sparen an.",
+        "Ein Hersteller nimmt alte Geräte gratis zurück.",
+        "Ein Hersteller plant, dass Produkte früh veralten."
+       ],
+       "answer": 2,
+       "explain": "Programmée heisst geplant. Ob und wie oft das vorkommt, ist umstritten."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     },
+     "beyond": "alle französischen Wörter, Verbindungen und Beispielsätze"
     }
    ]
   }

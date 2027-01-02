@@ -50,6 +50,11 @@
     "kind": "url",
     "name": "Wikipedia – Plusquamperfekt",
     "url": "https://de.wikipedia.org/wiki/Plusquamperfekt"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Futur",
+    "url": "https://de.wikipedia.org/wiki/Futur"
    }
   ]
  },
@@ -1017,11 +1022,15 @@
       {
        "source": 6,
        "location": "Wikipedia – Indirekte Rede, CC BY-SA 4.0"
+      },
+      {
+       "source": 10,
+       "location": "Wikipedia – Futur, CC BY-SA 4.0"
       }
      ],
      "overview": [
       "**Konjunktiv I.** Man bildet ihn aus dem Stamm des Infinitivs: er habe, sie gehe, er komme, sie sei. Er zeigt, dass du etwas **wiedergibst**: Der Zeuge sagt, er **habe** nichts gesehen.",
-      "**Konjunktiv II.** Man bildet ihn aus dem Präteritum, oft mit Umlaut: käme, hätte, wäre, ginge. Er zeigt etwas **Unwirkliches**, einen Wunsch oder Höflichkeit: «Wenn ich Zeit hätte, käme ich.» Klingt die Form altmodisch, hilft «würde» + Infinitiv.",
+      "**Konjunktiv II.** Man bildet ihn aus dem Präteritum, oft mit Umlaut: käme, hätte, wäre, ginge. Er zeigt etwas **Unwirkliches**, einen Wunsch oder Höflichkeit: «Wenn ich Zeit hätte, käme ich.» Klingt die Form altmodisch, hilft «würde» + Infinitiv. In Erzählungen im Präteritum blickt «würde» + Infinitiv auch in die Zukunft: «Sie ahnte nicht, dass sie ihn nie wiedersehen **würde**.»",
       "**Ersatzregel.** Oft sieht der Konjunktiv I gleich aus wie der Indikativ: «sie sagen, sie haben Zeit». Dann nimmt man den Konjunktiv II: «sie sagen, sie **hätten** Zeit».",
       "**Die Umformung.** Die Anführungszeichen fallen weg, die Person passt sich an: «Ich komme» wird zu: Er sagt, **er** komme. Die Zeitform richtet sich nach dem Zeitpunkt der Aussage, nicht nach dem Einleitungssatz."
      ],
@@ -1047,6 +1056,10 @@
       {
        "concept": "Unwirkliche Bedingung",
        "example": "Wenn sie fliegen könnte, wäre sie schon da."
+      },
+      {
+       "concept": "Zukunft aus der Sicht der Vergangenheit",
+       "example": "1879 kam in Ulm ein Junge zur Welt. Er würde später die Physik verändern: Albert Einstein."
       }
      ],
      "story": {

@@ -2,9 +2,9 @@
  "format": "lumen-pack",
  "version": 2,
  "topic": {
-  "title": "Quartile, Box-Plot und Histogramm",
+  "title": "Quartile, Box-Plot, Histogramm und Normalverteilung",
   "emoji": "📦",
-  "summary": "Median und Quartile bestimmen, Box-Plots zeichnen und lesen, aus Histogrammen Mittelwert und Standardabweichung schätzen und die Kennzahlen vergleichen.",
+  "summary": "Daten mit Quartilen, Box-Plot und Histogramm beschreiben, mit Binomial- und Normalverteilung rechnen.",
   "sources": [
    {
     "kind": "url",
@@ -25,12 +25,27 @@
     "kind": "url",
     "name": "Wikipedia – Empirische Varianz",
     "url": "https://de.wikipedia.org/wiki/Empirische_Varianz"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Binomialverteilung",
+    "url": "https://de.wikipedia.org/wiki/Binomialverteilung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Normalverteilung",
+    "url": "https://de.wikipedia.org/wiki/Normalverteilung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Standardnormalverteilungstabelle",
+    "url": "https://de.wikipedia.org/wiki/Standardnormalverteilungstabelle"
    }
   ]
  },
  "groups": [
   {
-   "title": "Quartile, Box-Plot und Histogramm",
+   "title": "Quartile, Box-Plot, Histogramm und Normalverteilung",
    "blocks": [
     {
      "title": "Median und Quartile",
@@ -1902,6 +1917,1370 @@
        }
       ]
      }
+    },
+    {
+     "title": "Erfolge zählen: die Binomialverteilung",
+     "lernziele": [
+      "sf-physik-am-36"
+     ],
+     "sources": [
+      {
+       "source": 5,
+       "location": "Wikipedia – Binomialverteilung, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Ein Versuch kennt nur **Erfolg** oder Misserfolg. Du wiederholst ihn $n$-mal unabhängig, jedes Mal mit derselben Erfolgswahrscheinlichkeit $p$. $X$ ist die Anzahl Erfolge. Eine Zahl, die vom Zufall abhängt, heisst **Zufallsvariable**.",
+      "Im Ergebnisbaum hat ein Pfad mit $k$ Erfolgen die Wahrscheinlichkeit $p^k(1-p)^{n-k}$. Wie viele solche Pfade es gibt, sagt der **Binomialkoeffizient** $\\binom nk$, gelesen «$n$ über $k$». Auf dem Rechner ist das meist die Taste nCr. Zusammen gibt das $P(X=k)=\\binom nk\\,p^k(1-p)^{n-k}$.",
+      "Der **Erwartungswert** $\\mu=n\\,p$ sagt, wie viele Erfolge es bei vielen Wiederholungen im Mittel gibt. Die Standardabweichung $\\sigma=\\sqrt{n\\,p\\,(1-p)}$ sagt, wie stark die Anzahl darum herum schwankt."
+     ],
+     "intro": {
+      "hook": "Ein Test mit $10$ Fragen, du rätst bei allen. Wie viele triffst du?",
+      "why": "",
+      "goals": [
+       "Du berechnest Wahrscheinlichkeiten, Erwartungswert und Standardabweichung einer Binomialverteilung."
+      ]
+     },
+     "keyPoints": [
+      "Binomial heisst: $n$ fest, $p$ gleich, Versuche unabhängig.",
+      "$P(X=k)$: Anzahl Pfade mal Wahrscheinlichkeit eines Pfads.",
+      "$\\mu=np$ und $\\sigma=\\sqrt{np(1-p)}$."
+     ],
+     "examples": [
+      {
+       "concept": "Fünfmal würfeln, genau zwei Sechsen",
+       "example": "$\\binom52=10$ Pfade, jeder mit $\\left(\\frac16\\right)^2\\left(\\frac56\\right)^3$. Zusammen etwa $0{,}161$."
+      }
+     ],
+     "story": {
+      "title": "Erfolge zählen: die Binomialverteilung",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Genau $k$ Erfolge",
+        "narration": [
+         "Vier Münzwürfe, genau zweimal Kopf: Es gibt $\\binom42=6$ Pfade, jeder mit $0{,}5^4=\\frac{1}{16}$. Also ist $P(X=2)=\\frac{6}{16}=$ **$0{,}375$**.",
+         "Vergisst du den Binomialkoeffizienten, rechnest du nur einen einzigen Pfad aus."
+        ],
+        "challenge": {
+         "prompt": "Ein Versuch gelingt mit $p=0{,}2$. Wie gross ist die Wahrscheinlichkeit für genau einen Erfolg in $3$ Versuchen?",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\binom31\\cdot 0{,}2\\cdot 0{,}8^2=3\\cdot 0{,}128$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "0.384"
+          ],
+          "vars": []
+         }
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Wie gross ist die Wahrscheinlichkeit, in $4$ fairen Münzwürfen nie Kopf zu werfen?",
+          "kind": "number",
+          "exprs": [
+           "0.0625"
+          ],
+          "vars": [],
+          "explain": "$0{,}5^4=\\frac1{16}$. Es gibt nur einen Pfad."
+         },
+         {
+          "type": "choice",
+          "prompt": "Welche Anzahl ist binomialverteilt?",
+          "options": [
+           "Asse in $5$ Karten, ohne Zurücklegen gezogen",
+           "Sechsen in $20$ Würfen",
+           "Würfe, bis die erste Sechs kommt"
+          ],
+          "answer": 1,
+          "explain": "Ohne Zurücklegen ändert sich $p$. Beim Warten auf die erste Sechs ist $n$ nicht fest."
+         }
+        ]
+       },
+       {
+        "heading": "Mitte und Schwankung",
+        "narration": [
+         "$100$ Münzwürfe: $\\mu=100\\cdot 0{,}5=50$ und $\\sigma=\\sqrt{100\\cdot 0{,}5\\cdot 0{,}5}=$ **$5$**. Ergebnisse wie $47$ oder $54$ sind ganz normal, $80$ wäre sehr auffällig.",
+         "$\\mu$ muss keine mögliche Anzahl sein. Bei $5$ Münzwürfen ist $\\mu=2{,}5$."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist $\\sigma$ bei $n=400$ und $p=0{,}2$?",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\sqrt{400\\cdot 0{,}2\\cdot 0{,}8}=\\sqrt{64}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "8"
+          ],
+          "vars": []
+         }
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "In einer Fabrik sind $30\\,\\%$ der Kugeln rot. Wie viele rote erwartest du im Mittel bei $150$ Kugeln?",
+          "kind": "number",
+          "exprs": [
+           "45"
+          ],
+          "vars": [],
+          "explain": "$\\mu=150\\cdot 0{,}3$."
+         },
+         {
+          "type": "choice",
+          "prompt": "Du vervierfachst $n$ und lässt $p$ gleich. Was geschieht mit $\\sigma$?",
+          "options": [
+           "Es vervierfacht sich",
+           "Es bleibt gleich",
+           "Es verdoppelt sich"
+          ],
+          "answer": 2,
+          "explain": "$n$ steht unter der Wurzel: $\\sqrt4=2$."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Zufallsvariable",
+       "definition": "Zahl, deren Wert vom Zufall abhängt, zum Beispiel die Anzahl Erfolge"
+      },
+      {
+       "term": "Binomialkoeffizient",
+       "definition": "$\\binom nk$: Anzahl Möglichkeiten, aus $n$ Versuchen die $k$ erfolgreichen auszuwählen"
+      },
+      {
+       "term": "Erwartungswert $\\mu$",
+       "definition": "Wert, den eine Zufallsvariable bei sehr vielen Wiederholungen im Mittel annimmt"
+      },
+      {
+       "term": "Binomialverteilung",
+       "definition": "Wahrscheinlichkeiten für die Anzahl Erfolge bei $n$ unabhängigen gleichen Versuchen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Bei $p=0{,}5$ ist $\\sigma$ für ein festes $n$ am grössten.",
+       "isTrue": true,
+       "explain": "$p(1-p)$ hat dort sein Maximum."
+      },
+      {
+       "statement": "Alle Wahrscheinlichkeiten $P(X=0)$ bis $P(X=n)$ geben zusammen $1$.",
+       "isTrue": true,
+       "explain": "Irgendeine dieser Anzahlen tritt sicher ein."
+      },
+      {
+       "statement": "$P(X=k)$ ist immer $p^k(1-p)^{n-k}$.",
+       "isTrue": false,
+       "explain": "Das ist nur ein Pfad. Es fehlt der Faktor $\\binom nk$."
+      },
+      {
+       "statement": "Die Anzahl Erfolge ist immer genau $np$.",
+       "isTrue": false,
+       "explain": "$np$ ist nur der Mittelwert bei vielen Wiederholungen."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was zählt der Binomialkoeffizient $\\binom nk$?",
+       "options": [
+        "die Erfolge in $n$ Versuchen",
+        "die Pfade mit genau $k$ Erfolgen",
+        "die Versuche bis zum $k$-ten Erfolg"
+       ],
+       "answer": 1,
+       "explain": "Jeder dieser Pfade ist gleich wahrscheinlich."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Der Mittelwert einer Zufallsvariablen bei sehr vielen Wiederholungen heisst ___.",
+       "answer": "Erwartungswert",
+       "hint": "Zeichen $\\mu$."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Wie gross ist $P(X=2)$ bei $n=5$ und $p=0{,}4$?",
+       "options": [
+        "$0{,}0346$",
+        "$0{,}1600$",
+        "$0{,}3456$"
+       ],
+       "answer": 2,
+       "explain": "$10\\cdot 0{,}16\\cdot 0{,}216$. Ohne den Faktor $10$ käme $0{,}0346$ heraus."
+      },
+      {
+       "question": "Wie gross ist $\\sigma$ bei $n=225$ und $p=0{,}2$?",
+       "options": [
+        "$36$",
+        "$6$",
+        "$45$"
+       ],
+       "answer": 1,
+       "explain": "$225\\cdot 0{,}2\\cdot 0{,}8=36$, dann die Wurzel. $45$ ist der Erwartungswert."
+      },
+      {
+       "question": "Drei faire Münzwürfe: Wie gross ist die Wahrscheinlichkeit für mindestens einmal Kopf?",
+       "options": [
+        "$0{,}875$",
+        "$0{,}375$",
+        "$0{,}125$"
+       ],
+       "answer": 0,
+       "explain": "$1-0{,}5^3$: das Gegenteil von «nie Kopf»."
+      },
+      {
+       "question": "Eine Binomialverteilung hat $n=48$ und $\\mu=12$. Wie gross ist $p$?",
+       "options": [
+        "$0{,}25$",
+        "$0{,}40$",
+        "$0{,}75$"
+       ],
+       "answer": 0,
+       "explain": "$p=\\frac{\\mu}{n}=\\frac{12}{48}$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Genau $k$ Erfolge",
+        "latex": "P(X=k)=\\binom nk\\,p^k\\,(1-p)^{n-k}",
+        "explain": "$n$ Versuche, Erfolgswahrscheinlichkeit $p$."
+       },
+       {
+        "name": "Binomialkoeffizient",
+        "latex": "\\binom nk=\\frac{n!}{k!\\,(n-k)!}",
+        "explain": "$n!=1\\cdot 2\\cdot\\ldots\\cdot n$, gelesen «$n$ Fakultät». Dazu gilt $0!=1$."
+       },
+       {
+        "name": "Erwartungswert und Standardabweichung",
+        "latex": "\\mu=n\\,p,\\quad \\sigma=\\sqrt{n\\,p\\,(1-p)}",
+        "explain": "Nur für die Binomialverteilung."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Raten im Test",
+        "problem": "$10$ Fragen mit je $4$ Antworten, du rätst immer. Wie gross ist die Wahrscheinlichkeit für genau $3$ Richtige?",
+        "result": "etwa $0{,}250$",
+        "steps": [
+         {
+          "explain": "Werte ablesen.",
+          "work": "n=10,\\quad k=3,\\quad p=0{,}25"
+         },
+         {
+          "explain": "Anzahl Pfade.",
+          "work": "\\binom{10}{3}=120"
+         },
+         {
+          "explain": "Einsetzen.",
+          "work": "P(X=3)=120\\cdot 0{,}25^3\\cdot 0{,}75^7"
+         },
+         {
+          "explain": "Ausrechnen.",
+          "work": "P(X=3)\\approx 0{,}250"
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Genau k Erfolge",
+        "skill": "Binomialverteilung: P(X = k)",
+        "difficulty": 1,
+        "text": "Ein Versuch gelingt mit der Wahrscheinlichkeit $p = {p}$. Du machst {n} unabhängige Versuche. Wie gross ist die Wahrscheinlichkeit für genau {k} Erfolge? Runde auf 3 Dezimalen.",
+        "params": [
+         {
+          "name": "n",
+          "min": 4,
+          "max": 10,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "k",
+          "min": 2,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "p",
+          "min": 0.2,
+          "max": 0.8,
+          "step": 0.1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "b",
+          "expr": "binom(n,k)"
+         },
+         {
+          "name": "w",
+          "expr": "b*p^k*(1-p)^(n-k)"
+         }
+        ],
+        "constraints": [
+         "k < n",
+         "w > 0.01"
+        ],
+        "answers": [
+         {
+          "label": "P",
+          "kind": "number",
+          "exprs": [
+           "w"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Anzahl Pfade mal Wahrscheinlichkeit eines Pfads.",
+        "steps": [
+         "Anzahl Pfade: $\\binom{ {n}}{ {k}} = {b}$.",
+         "Ein Pfad: ${p}^{ {k}} \\cdot {=1-p}^{ {=n-k}}$.",
+         "$P(X={k}) = {b} \\cdot {p}^{ {k}} \\cdot {=1-p}^{ {=n-k}} \\approx {w:.3}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Erwartungswert und Standardabweichung",
+        "skill": "μ = np und σ = √(np(1−p))",
+        "difficulty": 1,
+        "text": "Eine Zufallsvariable ist binomialverteilt mit $n = {n}$ und $p = {p}$. a) Wie gross ist $\\mu$? b) Wie gross ist $\\sigma$? Runde auf 2 Dezimalen.",
+        "params": [
+         {
+          "name": "n",
+          "min": 20,
+          "max": 400,
+          "step": 20,
+          "exclude": []
+         },
+         {
+          "name": "p",
+          "min": 0.1,
+          "max": 0.9,
+          "step": 0.1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "m",
+          "expr": "n*p"
+         },
+         {
+          "name": "s",
+          "expr": "sqrt(n*p*(1-p))"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "a) μ",
+          "kind": "number",
+          "exprs": [
+           "m"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "b) σ",
+          "kind": "number",
+          "exprs": [
+           "s"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "$\\mu = n\\,p$. Für $\\sigma$ kommt noch der Faktor $(1-p)$ dazu, dann die Wurzel.",
+        "steps": [
+         "a) $\\mu = {n} \\cdot {p} = {m}$.",
+         "b) $\\sigma = \\sqrt{ {n} \\cdot {p} \\cdot {=1-p}} \\approx {s:.2}$."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Mindestens ein Erfolg",
+        "skill": "Gegenereignis bei der Binomialverteilung",
+        "difficulty": 2,
+        "text": "Ein Gerät fällt an einem Tag mit der Wahrscheinlichkeit $p = {p}$ aus, unabhängig von den anderen Tagen. Wie gross ist die Wahrscheinlichkeit, dass es an {n} Tagen mindestens einmal ausfällt? Runde auf 3 Dezimalen.",
+        "params": [
+         {
+          "name": "n",
+          "min": 3,
+          "max": 20,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "p",
+          "min": 0.02,
+          "max": 0.2,
+          "step": 0.02,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "w",
+          "expr": "1-(1-p)^n"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "P",
+          "kind": "number",
+          "exprs": [
+           "w"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Rechne zuerst «kein einziges Mal».",
+        "steps": [
+         "Kein Ausfall: ${=1-p}^{ {n}} \\approx {=(1-p)^n:.4}$.",
+         "Mindestens einer: $1 - {=(1-p)^n:.4} \\approx {w:.3}$."
+        ]
+       }
+      ],
+      "hard": []
+     },
+     "beyond": "Würfel-, Münz- und Testbeispiele sind selbst gewählt und nachgerechnet."
+    },
+    {
+     "title": "Die Normalverteilung: eine Glockenkurve",
+     "lernziele": [
+      "sf-physik-am-36"
+     ],
+     "sources": [
+      {
+       "source": 6,
+       "location": "Wikipedia – Normalverteilung, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Viele gemessene Grössen häufen sich um eine Mitte und werden nach aussen selten. Ihr Histogramm gleicht einer Glocke. Das Modell dafür ist die **Normalverteilung**. Sie ist durch zwei Zahlen festgelegt: Erwartungswert $\\mu$ und Standardabweichung $\\sigma$.",
+      "$\\mu$ ist die **Mitte**: Dort steht der höchste Punkt, und die Kurve ist symmetrisch dazu. $\\sigma$ ist die **Breite**: Bei $\\mu-\\sigma$ und $\\mu+\\sigma$ liegen die Wendepunkte. Ein grosses $\\sigma$ macht die Glocke breit und niedrig.",
+      "Die **Fläche** unter der Kurve ist die Wahrscheinlichkeit. Die ganze Fläche ist $1$. Ein einzelner genauer Wert hat keine Fläche, also die Wahrscheinlichkeit $0$. Darum ist es hier egal, ob du $<$ oder $\\le$ schreibst.",
+      "Faustregel: Rund **$68\\,\\%$** der Werte liegen höchstens $1\\sigma$ von $\\mu$ entfernt, rund **$95\\,\\%$** höchstens $2\\sigma$ und rund **$99{,}7\\,\\%$** höchstens $3\\sigma$."
+     ],
+     "intro": {
+      "hook": "Körpergrössen, Messfehler, Füllmengen: Ganz verschiedene Daten, und doch fast dieselbe Form.",
+      "why": "",
+      "goals": [
+       "Du liest $\\mu$ und $\\sigma$ an der Glockenkurve ab und schätzt Anteile mit $68$, $95$ und $99{,}7\\,\\%$."
+      ]
+     },
+     "keyPoints": [
+      "Fläche unter der Glockenkurve = Wahrscheinlichkeit.",
+      "$68\\,\\%$ in $\\mu\\pm\\sigma$, $95\\,\\%$ in $\\mu\\pm 2\\sigma$, $99{,}7\\,\\%$ in $\\mu\\pm 3\\sigma$.",
+      "Der Rest verteilt sich gleichmässig auf beide Seiten."
+     ],
+     "examples": [
+      {
+       "concept": "Ausserhalb von $\\mu\\pm\\sigma$",
+       "example": "$100\\,\\%-68\\,\\%=32\\,\\%$. Wegen der Symmetrie liegen rund $16\\,\\%$ über $\\mu+\\sigma$ und rund $16\\,\\%$ unter $\\mu-\\sigma$."
+      }
+     ],
+     "story": {
+      "title": "Die Normalverteilung: eine Glockenkurve",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Die Kurve lesen",
+        "narration": [
+         "Zwei Maschinen füllen Flaschen mit im Mittel $500$ ml. Maschine A hat $\\sigma=2$ ml, Maschine B $\\sigma=6$ ml. Beide Glocken haben **dieselbe Mitte**. Die von B ist dreimal so breit und nur ein Drittel so hoch, denn beide Flächen sind $1$."
+        ],
+        "challenge": {
+         "prompt": "Zwei Glockenkurven haben dasselbe $\\sigma$, aber die zweite hat ein grösseres $\\mu$. Was siehst du?",
+         "options": [
+          "Die zweite ist nach rechts verschoben",
+          "Die zweite ist breiter und niedriger",
+          "Die zweite ist höher und schmaler"
+         ],
+         "answer": 0,
+         "explain": "$\\mu$ verschiebt nur, $\\sigma$ bestimmt die Form."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Eine Füllmenge ist normalverteilt. Wie wahrscheinlich ist genau $500{,}000\\ldots$ ml?",
+          "options": [
+           "$0{,}5$",
+           "$0$",
+           "$0{,}68$"
+          ],
+          "answer": 1,
+          "explain": "Über einem einzelnen Punkt gibt es keine Fläche. Erst ein Intervall hat eine Wahrscheinlichkeit."
+         }
+        ]
+       },
+       {
+        "heading": "Mit $68$, $95$ und $99{,}7$ schätzen",
+        "narration": [
+         "Laufzeiten mit $\\mu=30$ min und $\\sigma=2$ min: Rund $68\\,\\%$ laufen $28$ bis $32$ min, rund **$95\\,\\%$** laufen $26$ bis $34$ min.",
+         "$26$ min liegt $2\\sigma$ unter der Mitte. Ausserhalb von $\\mu\\pm 2\\sigma$ sind rund $5\\,\\%$, und nur die Hälfte davon ist schneller als $26$ min, also rund $2{,}5\\,\\%$."
+        ],
+        "challenge": {
+         "prompt": "$\\mu=170$ cm, $\\sigma=6$ cm. In einem Intervall um $\\mu$ liegen rund $95\\,\\%$ der Werte. Wie gross ist seine obere Grenze in cm?",
+         "options": [],
+         "answer": -1,
+         "explain": "$170+2\\cdot 6$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "182"
+          ],
+          "vars": []
+         }
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Nimm $68\\,\\%$ für $\\mu\\pm\\sigma$. Wie viel Prozent der Werte liegen über $\\mu+\\sigma$?",
+          "kind": "number",
+          "exprs": [
+           "16"
+          ],
+          "vars": [],
+          "explain": "$(100-68):2$."
+         },
+         {
+          "type": "choice",
+          "prompt": "Bei $\\mu=20$ und $\\sigma=3$ misst jemand $32$. Was denkst du?",
+          "options": [
+           "Der Wert ist völlig normal",
+           "Der Wert ist sehr ungewöhnlich",
+           "Der Wert ist unmöglich"
+          ],
+          "answer": 1,
+          "explain": "Er liegt $4\\sigma$ über der Mitte. Schon ausserhalb von $3\\sigma$ liegen nur $0{,}3\\,\\%$."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Normalverteilung",
+       "definition": "Verteilung mit der Form einer Glockenkurve, festgelegt durch $\\mu$ und $\\sigma$"
+      },
+      {
+       "term": "Glockenkurve",
+       "definition": "symmetrische Kurve mit einem Gipfel bei $\\mu$, die nach aussen gegen null geht"
+      },
+      {
+       "term": "Dichte",
+       "definition": "Höhe der Kurve; erst die Fläche darunter ist eine Wahrscheinlichkeit"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Bei einer Normalverteilung sind Median und Mittelwert gleich.",
+       "isTrue": true,
+       "explain": "Die Kurve ist symmetrisch zu $\\mu$."
+      },
+      {
+       "statement": "Die Fläche unter jeder Glockenkurve ist $1$.",
+       "isTrue": true,
+       "explain": "Irgendein Wert tritt sicher auf."
+      },
+      {
+       "statement": "Ein grösseres $\\sigma$ macht die Glocke höher.",
+       "isTrue": false,
+       "explain": "Sie wird breiter und dafür niedriger."
+      },
+      {
+       "statement": "Im Intervall $\\mu\\pm\\sigma$ liegen etwa $95\\,\\%$ der Werte.",
+       "isTrue": false,
+       "explain": "Es sind etwa $68\\,\\%$. Für $95\\,\\%$ braucht es $2\\sigma$."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche zwei Zahlen legen eine Normalverteilung fest?",
+       "options": [
+        "$\\mu$ und $\\sigma$",
+        "$n$ und $k$",
+        "$Q_1$ und $Q_3$"
+       ],
+       "answer": 0,
+       "explain": "$\\mu$ gibt die Mitte an, $\\sigma$ die Breite."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Der höchste Punkt der Glockenkurve liegt beim ___.",
+       "answer": "Erwartungswert | Mittelwert",
+       "hint": "Zeichen $\\mu$."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Gewichte sind normalverteilt mit $\\mu=80$ g und $\\sigma=5$ g. Wo liegen rund $99{,}7\\,\\%$ der Werte?",
+       "options": [
+        "zwischen $70$ und $90$ g",
+        "zwischen $65$ und $95$ g",
+        "zwischen $75$ und $85$ g"
+       ],
+       "answer": 1,
+       "explain": "$80\\pm 3\\cdot 5$."
+      },
+      {
+       "question": "Rund $95\\,\\%$ der Werte liegen symmetrisch um $\\mu$ zwischen $40$ und $64$. Wie gross ist $\\sigma$?",
+       "options": [
+        "$12$",
+        "$6$",
+        "$24$"
+       ],
+       "answer": 1,
+       "explain": "Das Intervall ist $4\\sigma$ breit: $24:4$."
+      },
+      {
+       "question": "Welcher Anteil liegt zwischen $\\mu$ und $\\mu+2\\sigma$?",
+       "options": [
+        "rund $95{,}0\\,\\%$",
+        "rund $34{,}0\\,\\%$",
+        "rund $47{,}5\\,\\%$"
+       ],
+       "answer": 2,
+       "explain": "Die Hälfte von $95\\,\\%$."
+      },
+      {
+       "question": "Kurve 1 ist doppelt so hoch wie Kurve 2, beide sind Glockenkurven. Was gilt?",
+       "options": [
+        "$\\sigma_1=2\\,\\sigma_2$",
+        "$\\sigma_2=2\\,\\sigma_1$",
+        "$\\mu_1=2\\,\\mu_2$"
+       ],
+       "answer": 1,
+       "explain": "Gleiche Fläche: doppelte Höhe, halbe Breite."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Dichte der Normalverteilung",
+        "latex": "f(x)=\\frac{1}{\\sigma\\sqrt{2\\pi}}\\;e^{-\\frac12\\left(\\frac{x-\\mu}{\\sigma}\\right)^2}",
+        "explain": "$\\mu$ Mitte, $\\sigma$ Standardabweichung. Es gibt keine elementare Stammfunktion, darum nimmt man Faustregel, Tabelle oder Rechner."
+       },
+       {
+        "name": "Faustregel",
+        "latex": "P(\\mu-2\\sigma\\le X\\le\\mu+2\\sigma)\\approx 0{,}95",
+        "explain": "Mit $1\\sigma$ sind es etwa $0{,}68$, mit $3\\sigma$ etwa $0{,}997$."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Schrauben prüfen",
+        "problem": "Schrauben sind normalverteilt mit $\\mu=50$ mm und $\\sigma=0{,}2$ mm. Welcher Anteil ist länger als $50{,}4$ mm?",
+        "result": "rund $2{,}5\\,\\%$",
+        "steps": [
+         {
+          "explain": "Abstand von der Mitte in $\\sigma$.",
+          "work": "50{,}4-50=0{,}4=2\\sigma"
+         },
+         {
+          "explain": "Anteil innerhalb von $\\mu\\pm 2\\sigma$.",
+          "work": "\\approx 95\\,\\%"
+         },
+         {
+          "explain": "Rest ausserhalb.",
+          "work": "100\\,\\%-95\\,\\%=5\\,\\%"
+         },
+         {
+          "explain": "Nur die obere Hälfte davon.",
+          "work": "5\\,\\%:2=2{,}5\\,\\%"
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Intervall um die Mitte",
+        "skill": "Faustregel 68 / 95 / 99,7 anwenden",
+        "difficulty": 1,
+        "text": "Eine Grösse ist normalverteilt mit $\\mu = {m}$ und $\\sigma = {s}$. Rund {pr} % der Werte liegen in einem Intervall symmetrisch um $\\mu$. a) Wie gross ist die untere Grenze? b) Wie gross ist die obere Grenze?",
+        "params": [
+         {
+          "name": "m",
+          "min": 40,
+          "max": 200,
+          "step": 5,
+          "exclude": []
+         },
+         {
+          "name": "s",
+          "min": 2,
+          "max": 12,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "j",
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "pr",
+          "expr": "34*(j-2)*(j-3)-95*(j-1)*(j-3)+49.85*(j-1)*(j-2)"
+         },
+         {
+          "name": "u",
+          "expr": "m-j*s"
+         },
+         {
+          "name": "o",
+          "expr": "m+j*s"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "a) untere Grenze",
+          "kind": "number",
+          "exprs": [
+           "u"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "b) obere Grenze",
+          "kind": "number",
+          "exprs": [
+           "o"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "$68\\,\\%$ gehört zu $1\\sigma$, $95\\,\\%$ zu $2\\sigma$ und $99{,}7\\,\\%$ zu $3\\sigma$.",
+        "steps": [
+         "{pr} % gehören zu einem Abstand von ${j} \\cdot \\sigma = {j} \\cdot {s} = {=j*s}$.",
+         "a) ${m} - {=j*s} = {u}$.",
+         "b) ${m} + {=j*s} = {o}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Wie viele liegen darüber?",
+        "skill": "Symmetrie und Faustregel",
+        "difficulty": 2,
+        "text": "{n} Werte sind ungefähr normalverteilt mit $\\mu = {m}$ und $\\sigma = {s}$. Nimm für die Anteile die Faustregel mit 68 % und 95 %. Wie viele Werte liegen etwa über {x}?",
+        "params": [
+         {
+          "name": "n",
+          "min": 200,
+          "max": 2000,
+          "step": 200,
+          "exclude": []
+         },
+         {
+          "name": "m",
+          "min": 40,
+          "max": 160,
+          "step": 10,
+          "exclude": []
+         },
+         {
+          "name": "s",
+          "min": 3,
+          "max": 12,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "j",
+          "min": 1,
+          "max": 2,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "x",
+          "expr": "m+j*s"
+         },
+         {
+          "name": "q",
+          "expr": "16*(2-j)+2.5*(j-1)"
+         },
+         {
+          "name": "r",
+          "expr": "68*(2-j)+95*(j-1)"
+         },
+         {
+          "name": "w",
+          "expr": "n*q/100"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Anzahl",
+          "kind": "number",
+          "exprs": [
+           "w"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Wie viele $\\sigma$ liegt die Grenze über $\\mu$? Ausserhalb liegt auf beiden Seiten gleich viel.",
+        "steps": [
+         "Abstand: ${x} - {m} = {=x-m} = {j}\\,\\sigma$.",
+         "Innerhalb liegen {r} %, ausserhalb {=100-r} %.",
+         "Oberhalb nur die Hälfte: {q} %.",
+         "${n} \\cdot {=q/100} = {w}$."
+        ]
+       }
+      ],
+      "hard": []
+     },
+     "beyond": "Die Beispiele mit Schrauben, Flaschen und Laufzeiten sind erfunden. Dass die Wendepunkte bei $\\mu\\pm\\sigma$ liegen, folgt aus der zweiten Ableitung."
+    },
+    {
+     "title": "Standardisieren und die Tabelle von $\\Phi$",
+     "lernziele": [
+      "sf-physik-am-36"
+     ],
+     "sources": [
+      {
+       "source": 7,
+       "location": "Wikipedia – Standardnormalverteilungstabelle, CC BY-SA 4.0"
+      },
+      {
+       "source": 6,
+       "location": "Wikipedia – Normalverteilung, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Für Grenzen wie $1{,}3\\sigma$ reicht die Faustregel nicht. Darum rechnest du jeden Wert um: $z=\\frac{x-\\mu}{\\sigma}$. Das heisst **standardisieren**. $z$ sagt, wie viele Standardabweichungen $x$ über der Mitte liegt. Negative $z$ liegen darunter.",
+      "So wird aus jeder Normalverteilung die **Standardnormalverteilung** mit $\\mu=0$ und $\\sigma=1$. Ihre Tabelle gibt **$\\Phi(z)$** an (gelesen «Phi»): die Fläche **links** von $z$, also $P(X\\le x)$.",
+      "Rechts von $z$ liegt der Rest: $P(X\\ge x)=1-\\Phi(z)$. Zwischen zwei Grenzen ziehst du ab: $\\Phi(z_2)-\\Phi(z_1)$. Für negative Werte gilt wegen der Symmetrie $\\Phi(-z)=1-\\Phi(z)$.",
+      "**Rückwärts:** Ist der Anteil gegeben, suchst du ihn innen in der Tabelle, liest $z$ am Rand ab und rechnest $x=\\mu+z\\cdot\\sigma$. Auszug aus der Tabelle: $\\Phi(0{,}5)=0{,}6915$; $\\Phi(1)=0{,}8413$; $\\Phi(1{,}28)\\approx 0{,}90$; $\\Phi(1{,}5)=0{,}9332$; $\\Phi(1{,}645)=0{,}95$; $\\Phi(1{,}96)=0{,}975$; $\\Phi(2)=0{,}9772$."
+     ],
+     "intro": {
+      "hook": "Unendlich viele Glockenkurven, aber eine einzige Tabelle genügt.",
+      "why": "",
+      "goals": [
+       "Du rechnest Werte in $z$ um, liest $\\Phi(z)$ ab und findest umgekehrt die Grenze zu einem Anteil."
+      ]
+     },
+     "keyPoints": [
+      "$z=\\frac{x-\\mu}{\\sigma}$, zurück mit $x=\\mu+z\\,\\sigma$.",
+      "$\\Phi(z)$ ist die Fläche links. Rechts ist es $1-\\Phi(z)$.",
+      "Mittlere $95\\,\\%$: auf jeder Seite $2{,}5\\,\\%$, also $\\Phi(z)=0{,}975$ und $z=1{,}96$."
+     ],
+     "examples": [
+      {
+       "concept": "Zwei Prüfungen vergleichen",
+       "example": "$5{,}0$ bei $\\mu=4{,}2$ und $\\sigma=0{,}8$ gibt $z=1$. $5{,}2$ bei $\\mu=4{,}8$ und $\\sigma=0{,}5$ gibt $z=0{,}8$. Im Vergleich zur Klasse ist die $5{,}0$ besser."
+      }
+     ],
+     "story": {
+      "title": "Standardisieren und die Tabelle von $\\Phi$",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Vom Wert zum Anteil",
+        "narration": [
+         "Wie viele Äpfel sind schwerer als $170$ g? $z=\\frac{170-150}{20}=1$. Die Tabelle gibt $0{,}8413$, das sind die leichteren. Schwerer sind $1-0{,}8413=$ **$0{,}1587$**, also rund $16\\,\\%$.",
+         "Zeichne immer zuerst eine Glocke und färbe die gesuchte Fläche. Dann siehst du, ob das Ergebnis über oder unter $0{,}5$ liegen muss."
+        ],
+        "challenge": {
+         "prompt": "$\\mu=60$, $\\sigma=8$. Wie gross ist $z$ für $x=54$?",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\frac{54-60}{8}$. Der Wert liegt unter der Mitte.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "-0.75"
+          ],
+          "vars": []
+         }
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "$\\Phi(0{,}5)=0{,}6915$. Wie gross ist $P(Z>0{,}5)$?",
+          "kind": "number",
+          "exprs": [
+           "0.3085"
+          ],
+          "vars": [],
+          "explain": "$1-0{,}6915$."
+         },
+         {
+          "type": "number",
+          "prompt": "$\\Phi(2)=0{,}9772$. Wie gross ist $\\Phi(-2)$?",
+          "kind": "number",
+          "exprs": [
+           "0.0228"
+          ],
+          "vars": [],
+          "explain": "$1-0{,}9772$."
+         }
+        ]
+       },
+       {
+        "heading": "Vom Anteil zum Wert",
+        "narration": [
+         "Die leichtesten $10\\,\\%$ der Äpfel werden Saft. Gesucht ist $\\Phi(z)=0{,}10$. Das ist kleiner als $0{,}5$, also ist $z$ **negativ**. Aus $\\Phi(1{,}28)\\approx 0{,}90$ folgt $z\\approx -1{,}28$.",
+         "Grenze: $x=150-1{,}28\\cdot 20=$ **$124{,}4$ g**."
+        ],
+        "challenge": {
+         "prompt": "Pakete haben $\\mu=500$ g und $\\sigma=10$ g. Unter welchem Gewicht liegen $97{,}5\\,\\%$ der Pakete? Antwort in g.",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\Phi(z)=0{,}975$ gibt $z=1{,}96$, und $500+19{,}6=519{,}6$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "519.6"
+          ],
+          "vars": []
+         }
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Gesucht ist die Grenze, unter der $30\\,\\%$ der Werte liegen. Was weisst du schon?",
+          "options": [
+           "$z$ ist positiv",
+           "$z$ ist negativ",
+           "$z$ ist $0{,}30$"
+          ],
+          "answer": 1,
+          "explain": "Links von der Mitte liegen $50\\,\\%$. Für $30\\,\\%$ musst du weiter nach links."
+         },
+         {
+          "type": "choice",
+          "prompt": "Die mittleren $80\\,\\%$ sind gesucht. Welchen Wert suchst du in der Tabelle?",
+          "options": [
+           "$\\Phi(z)=0{,}80$",
+           "$\\Phi(z)=0{,}40$",
+           "$\\Phi(z)=0{,}90$"
+          ],
+          "answer": 2,
+          "explain": "Aussen bleiben $20\\,\\%$, auf jeder Seite $10\\,\\%$. Links der oberen Grenze liegen also $90\\,\\%$."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "standardisieren",
+       "definition": "einen Wert in Standardabweichungen von der Mitte aus umrechnen: $z=\\frac{x-\\mu}{\\sigma}$"
+      },
+      {
+       "term": "Standardnormalverteilung",
+       "definition": "Normalverteilung mit $\\mu=0$ und $\\sigma=1$"
+      },
+      {
+       "term": "$\\Phi(z)$",
+       "definition": "Fläche unter der Standardnormalverteilung links von $z$"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "$\\Phi(0)=0{,}5$.",
+       "isTrue": true,
+       "explain": "Links der Mitte liegt genau die Hälfte."
+      },
+      {
+       "statement": "$z=-2$ heisst: zwei Standardabweichungen unter der Mitte.",
+       "isTrue": true,
+       "explain": "Das Minus zeigt nach links."
+      },
+      {
+       "statement": "$\\Phi(z)$ ist die Fläche rechts von $z$.",
+       "isTrue": false,
+       "explain": "Es ist die Fläche links. Rechts ist $1-\\Phi(z)$."
+      },
+      {
+       "statement": "$\\Phi(-1)=-\\Phi(1)$.",
+       "isTrue": false,
+       "explain": "Eine Fläche ist nie negativ. Richtig ist $1-\\Phi(1)$."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was sagt $z=1{,}3$?",
+       "options": [
+        "$x$ ist $1{,}3$-mal so gross wie $\\mu$",
+        "$1{,}3\\,\\%$ der Werte liegen über $x$",
+        "$x$ liegt $1{,}3\\,\\sigma$ über $\\mu$"
+       ],
+       "answer": 2,
+       "explain": "$z$ misst den Abstand in Standardabweichungen."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Umrechnung $z=\\frac{x-\\mu}{\\sigma}$ heisst ___.",
+       "answer": "standardisieren | Standardisieren | Standardisierung",
+       "hint": "Danach ist $\\mu=0$ und $\\sigma=1$."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Vom Anteil zur Grenze: Ordne",
+       "items": [
+        "Fläche links der Grenze bestimmen",
+        "diesen Wert in der Tabelle suchen",
+        "$z$ am Rand ablesen",
+        "$x=\\mu+z\\,\\sigma$ berechnen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "$\\mu=70$, $\\sigma=4$, $\\Phi(1{,}5)=0{,}9332$. Welcher Anteil liegt über $76$?",
+       "options": [
+        "$93{,}32\\,\\%$",
+        "$43{,}32\\,\\%$",
+        "$6{,}68\\,\\%$"
+       ],
+       "answer": 2,
+       "explain": "$z=1{,}5$ und $1-0{,}9332$."
+      },
+      {
+       "question": "$\\Phi(1)=0{,}8413$. Wie gross ist $P(-1\\le Z\\le 1)$?",
+       "options": [
+        "$0{,}6826$",
+        "$0{,}8413$",
+        "$0{,}3174$"
+       ],
+       "answer": 0,
+       "explain": "$0{,}8413-(1-0{,}8413)$. Das passt zur Faustregel $68\\,\\%$."
+      },
+      {
+       "question": "$\\mu=200$, $\\sigma=15$. Zwischen welchen Werten liegen die mittleren $95\\,\\%$ ($z=1{,}96$)?",
+       "options": [
+        "$185{,}0$ und $215{,}0$",
+        "$170{,}6$ und $229{,}4$",
+        "$175{,}3$ und $224{,}7$"
+       ],
+       "answer": 1,
+       "explain": "$200\\pm 1{,}96\\cdot 15=200\\pm 29{,}4$."
+      },
+      {
+       "question": "Zu $x=90$ gehört $z=2$, und $\\mu=70$. Wie gross ist $\\sigma$?",
+       "options": [
+        "$20$",
+        "$10$",
+        "$40$"
+       ],
+       "answer": 1,
+       "explain": "$\\sigma=\\frac{x-\\mu}{z}=\\frac{20}{2}$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Standardisieren",
+        "latex": "z=\\frac{x-\\mu}{\\sigma}",
+        "explain": "Abstand von der Mitte, gemessen in $\\sigma$."
+       },
+       {
+        "name": "Intervall",
+        "latex": "P(a\\le X\\le b)=\\Phi\\left(\\frac{b-\\mu}{\\sigma}\\right)-\\Phi\\left(\\frac{a-\\mu}{\\sigma}\\right)",
+        "explain": "Fläche links von $b$ minus Fläche links von $a$."
+       },
+       {
+        "name": "Negative $z$",
+        "latex": "\\Phi(-z)=1-\\Phi(z)",
+        "explain": "Darum genügt eine Tabelle für $z\\ge 0$."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Anteil in einem Intervall",
+        "problem": "Äpfel sind normalverteilt mit $\\mu=150$ g und $\\sigma=20$ g. Welcher Anteil wiegt zwischen $130$ und $180$ g?",
+        "result": "etwa $77{,}5\\,\\%$",
+        "steps": [
+         {
+          "explain": "Beide Grenzen standardisieren.",
+          "work": "z_1=\\frac{130-150}{20}=-1,\\quad z_2=\\frac{180-150}{20}=1{,}5"
+         },
+         {
+          "explain": "Tabelle.",
+          "work": "\\Phi(1{,}5)=0{,}9332,\\quad \\Phi(-1)=1-0{,}8413=0{,}1587"
+         },
+         {
+          "explain": "Abziehen.",
+          "work": "0{,}9332-0{,}1587=0{,}7745"
+         }
+        ]
+       },
+       {
+        "title": "Rückwärts: die mittleren 90 %",
+        "problem": "Dieselben Äpfel. Zwischen welchen Gewichten liegen die mittleren $90\\,\\%$?",
+        "result": "zwischen $117{,}1$ g und $182{,}9$ g",
+        "steps": [
+         {
+          "explain": "Auf jeder Seite bleiben $5\\,\\%$.",
+          "work": "\\Phi(z)=0{,}95\\ \\Rightarrow\\ z=1{,}645"
+         },
+         {
+          "explain": "Abstand von der Mitte.",
+          "work": "1{,}645\\cdot 20=32{,}9"
+         },
+         {
+          "explain": "Beide Grenzen.",
+          "work": "150-32{,}9=117{,}1,\\quad 150+32{,}9=182{,}9"
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Standardisieren",
+        "skill": "z = (x − μ)/σ",
+        "difficulty": 1,
+        "text": "Eine Grösse ist normalverteilt mit $\\mu = {m}$ und $\\sigma = {s}$. Berechne $z$ für $x = {x}$.",
+        "params": [
+         {
+          "name": "m",
+          "min": 50,
+          "max": 200,
+          "step": 10,
+          "exclude": []
+         },
+         {
+          "name": "s",
+          "min": 4,
+          "max": 20,
+          "step": 4,
+          "exclude": []
+         },
+         {
+          "name": "z",
+          "min": -2.5,
+          "max": 2.5,
+          "step": 0.25,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "x",
+          "expr": "m+z*s"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "z",
+          "kind": "number",
+          "exprs": [
+           "z"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Abstand von der Mitte, geteilt durch $\\sigma$.",
+        "steps": [
+         "$z = \\frac{ {x} - {m}}{ {s}} = \\frac{ {=x-m}}{ {s}} = {z}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Anteil über einer Grenze",
+        "skill": "Standardisieren und Φ-Tabelle",
+        "difficulty": 2,
+        "text": "Eine Grösse ist normalverteilt mit $\\mu = {m}$ und $\\sigma = {s}$. Aus der Tabelle: $\\Phi({z}) = {f:.4}$. a) Welcher Anteil liegt unter {x}? b) Welcher Anteil liegt über {x}? c) Welcher Anteil liegt unter {y}? Gib die Anteile als Dezimalzahl mit 4 Dezimalen an.",
+        "params": [
+         {
+          "name": "m",
+          "min": 60,
+          "max": 200,
+          "step": 10,
+          "exclude": []
+         },
+         {
+          "name": "s",
+          "min": 5,
+          "max": 20,
+          "step": 5,
+          "exclude": []
+         },
+         {
+          "name": "z",
+          "min": 0.2,
+          "max": 2.4,
+          "step": 0.2,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "x",
+          "expr": "m+z*s"
+         },
+         {
+          "name": "y",
+          "expr": "m-z*s"
+         },
+         {
+          "name": "f",
+          "expr": "round(1-exp(-(z)^2/2)/sqrt(2*pi)*(0.319381530*(1/(1+0.2316419*z))-0.356563782*(1/(1+0.2316419*z))^2+1.781477937*(1/(1+0.2316419*z))^3-1.821255978*(1/(1+0.2316419*z))^4+1.330274429*(1/(1+0.2316419*z))^5),4)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "a) Anteil",
+          "kind": "number",
+          "exprs": [
+           "f"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "b) Anteil",
+          "kind": "number",
+          "exprs": [
+           "1-f"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "c) Anteil",
+          "kind": "number",
+          "exprs": [
+           "1-f"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Rechne zuerst die Grenzen in $z$ um. Die zweite Grenze liegt gleich weit auf der anderen Seite.",
+        "steps": [
+         "${x}$ hat $z = \\frac{ {x} - {m}}{ {s}} = {z}$.",
+         "a) Links liegt $\\Phi({z}) = {f:.4}$.",
+         "b) Rechts liegt $1 - {f:.4} = {=1-f:.4}$.",
+         "c) ${y}$ hat $z = -{z}$, und $\\Phi(-{z}) = 1 - {f:.4} = {=1-f:.4}$."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Grenzen zu einem Anteil",
+        "skill": "Φ-Tabelle rückwärts",
+        "difficulty": 2,
+        "text": "Eine Grösse ist normalverteilt mit $\\mu = {m}$ und $\\sigma = {s}$. In welchem Intervall symmetrisch um $\\mu$ liegen die mittleren {pr} % der Werte? Aus der Tabelle: $\\Phi(1.645) = 0.95$, $\\Phi(1.96) = 0.975$, $\\Phi(2.576) = 0.995$. a) untere Grenze b) obere Grenze. Runde auf 2 Dezimalen.",
+        "params": [
+         {
+          "name": "m",
+          "min": 50,
+          "max": 300,
+          "step": 10,
+          "exclude": []
+         },
+         {
+          "name": "s",
+          "min": 2,
+          "max": 20,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "j",
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "pr",
+          "expr": "90*(j-2)*(j-3)/2-95*(j-1)*(j-3)+99*(j-1)*(j-2)/2"
+         },
+         {
+          "name": "z",
+          "expr": "1.645*(j-2)*(j-3)/2-1.96*(j-1)*(j-3)+2.576*(j-1)*(j-2)/2"
+         },
+         {
+          "name": "q",
+          "expr": "(100-pr)/2"
+         },
+         {
+          "name": "u",
+          "expr": "m-z*s"
+         },
+         {
+          "name": "o",
+          "expr": "m+z*s"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "a) untere Grenze",
+          "kind": "number",
+          "exprs": [
+           "u"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "b) obere Grenze",
+          "kind": "number",
+          "exprs": [
+           "o"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Wie viel Prozent bleiben auf jeder Seite draussen? Daraus folgt $\\Phi(z)$ für die obere Grenze.",
+        "steps": [
+         "Draussen bleiben auf jeder Seite {q} %. Also ist $\\Phi(z) = {=1-q/100}$ und $z = {z}$.",
+         "Abstand: ${z} \\cdot {s} = {=z*s}$.",
+         "a) ${m} - {=z*s} \\approx {u:.2}$.",
+         "b) ${m} + {=z*s} \\approx {o:.2}$."
+        ]
+       }
+      ],
+      "hard": []
+     },
+     "beyond": "Die Beispiele mit Äpfeln, Paketen und Prüfungen sind erfunden. Das Ablesen rückwärts ist aus der Tabelle hergeleitet."
     }
    ]
   }

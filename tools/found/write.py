@@ -1,6 +1,8 @@
 """Writes a pack from a short text, so that an author types the lesson and not the JSON around it.
 
     python3 tools/found/write.py <text.txt> …          # → lumen/js/data/found/<option>/<lernziel>.json, then checks it
+    python3 tools/found/write.py add <name.add.txt> …  # puts its blocks at the end of the lesson that is there; the other
+                                                       # blocks, their ids and your progress stay. Again: replaces the ones with the same title
     python3 tools/found/write.py show <lernziel>       # number tasks and drawings of the lesson that is there now
 
 One text per Lernziel, named like it (mathematik-02.txt). Where several options share the Lernziele, the option comes
@@ -42,8 +44,8 @@ LANGUAGES = ('englisch', 'franzoesisch')
 
 def option_of(name):
     """Option and Lernziel of a text: mathematik-02 → mathematik, mathematik-02; englisch--zweitsprache-05 → englisch, zweitsprache-05"""
-    option, two, lz = name.partition('--')
-    return (option, lz) if two else (name.rsplit('-', 1)[0], name)
+    option, two, lz = name.removesuffix('.add').partition('--')
+    return (option, lz) if two else (option.rsplit('-', 1)[0], option)
 
 
 def home(name):
@@ -232,7 +234,36 @@ def show(name):
         for i, f in enumerate(figs.get(n, [])): print(f'   drawing {n}.{i} (scene {f["scene"]}): {f.get("cap")} | shows: {f.get("alt")}')
 
 
+def add(path):
+    """The blocks of <name>.add.txt at the end of the lesson that is there, with their sources and drawings."""
+    name = path.stem
+    pack, errors, figs = read(path)
+    if errors: print(f'{name}:'); print('\n'.join(f'  - {e}' for e in errors[:25])); return 1
+    out = home(name); there = json.loads(out.read_text(encoding='utf-8'))
+    sources, last, now = there['topic']['sources'], there['groups'][-1]['blocks'], blocks_of(there)
+    p = DATA / 'figures' / f'{option_of(name)[0]}.json'
+    drawn = json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}
+    for n, b in enumerate(pack['groups'][0]['blocks'], 1):
+        for s in b['sources']:
+            src = pack['topic']['sources'][s['source'] - 1]
+            k = next((i for i, x in enumerate(sources, 1) if x.get('url') == src['url']), 0)
+            if not k: sources.append(src); k = len(sources)
+            s['source'] = k
+        at = next((i for i, x in enumerate(now) if x['title'] == b['title']), None)
+        if at is None: last.append(b); now.append(b); at = len(now) - 1
+        else: old = now[at]; old.clear(); old.update(b)
+        drawn.pop(figure_key(name, at + 1), None)
+        if figs.get(figure_key(name, n)): drawn[figure_key(name, at + 1)] = figs[figure_key(name, n)]
+        print(f'{name}: «{b["title"]}» is block {at + 1}')
+    line = lambda v: json.dumps(v, ensure_ascii=False, separators=(',', ':'))
+    was = out.read_text(encoding='utf-8')
+    out.write_text(json.dumps(there, ensure_ascii=False, indent=1) + '\n' if '\n' in was.strip() else line(there), encoding='utf-8')
+    p.write_text('{\n' + ',\n'.join(f'{json.dumps(k)}: {line(v)}' for k, v in sorted(drawn.items())) + '\n}\n', encoding='utf-8')
+    return subprocess.run([sys.executable, str(ROOT / 'tools/found/check_pack.py'), str(out)]).returncode
+
+
 if __name__ == '__main__':
+    if sys.argv[1] == 'add': sys.exit(max(add(pathlib.Path(a)) for a in sys.argv[2:]))
     if sys.argv[1] == 'show': show(sys.argv[2]); sys.exit()
     bad = 0
     for a in sys.argv[1:]:

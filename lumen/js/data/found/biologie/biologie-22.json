@@ -30,6 +30,26 @@
     "kind": "url",
     "name": "Wikipedia – Lymphatisches System",
     "url": "https://de.wikipedia.org/wiki/Lymphatisches_System"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Thermoregulation",
+    "url": "https://de.wikipedia.org/wiki/Thermoregulation"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Schweiss",
+    "url": "https://de.wikipedia.org/wiki/Schwei%C3%9F"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Körpertemperatur",
+    "url": "https://de.wikipedia.org/wiki/K%C3%B6rpertemperatur"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Fieber",
+    "url": "https://de.wikipedia.org/wiki/Fieber"
    }
   ]
  },
@@ -759,6 +779,280 @@
       "templates": [],
       "hard": []
      }
+    },
+    {
+     "title": "Der Wärmehaushalt: Blut als Heizung und Kühlung",
+     "lernziele": [
+      "biologie-22"
+     ],
+     "sources": [
+      {
+       "source": 6,
+       "location": "Wikipedia – Thermoregulation, CC BY-SA 4.0"
+      },
+      {
+       "source": 7,
+       "location": "Wikipedia – Schweiss, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Körpertemperatur, CC BY-SA 4.0"
+      },
+      {
+       "source": 9,
+       "location": "Wikipedia – Fieber, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Enzyme arbeiten nur in einem engen Temperaturbereich gut. Darum hält der Körper sein Inneres, den **Körperkern**, bei rund **$37$ °C**. Haut, Arme und Beine dürfen kühler werden. Die Temperatur bleibt gleich, wenn der Körper gleich viel Wärme **abgibt**, wie er **erzeugt**.",
+      "Wärme entsteht bei jedem Stoffwechsel. In Ruhe kommt das meiste aus Herz, Leber, Niere und Gehirn. Bei Bewegung liefern die **Muskeln** am meisten. Das **Blut** nimmt die Wärme auf und verteilt sie.",
+      "**Zu warm:** Die Blutgefässe der Haut werden **weit**. Mehr warmes Blut fliesst nahe an die Oberfläche und gibt Wärme ab. Dazu kommt **Schwitzen**: Der Schweiss **verdunstet**, und dafür braucht er Wärme, die er der Haut entzieht.",
+      "**Zu kalt:** Die Hautgefässe werden **eng**, die Wärme bleibt im Kern. Reicht das nicht, **zittern** die Muskeln und erzeugen zusätzliche Wärme. Gesteuert wird alles vom **Hypothalamus**, einem Teil des Gehirns. Er vergleicht die Temperatur mit dem Sollwert, ähnlich wie ein Thermostat."
+     ],
+     "intro": {
+      "hook": "Draussen sind es $-5$ °C oder $35$ °C. In deinem Bauch sind es beide Male rund $37$ °C.",
+      "why": "",
+      "goals": [
+       "Du erklärst, wie der Körper Wärme erzeugt, verteilt und abgibt und wie er seine Temperatur regelt."
+      ]
+     },
+     "keyPoints": [
+      "Gleichgewicht: Wärme erzeugen = Wärme abgeben.",
+      "Warm: Hautgefässe weit, schwitzen. Kalt: Hautgefässe eng, zittern.",
+      "Schweiss kühlt nur, wenn er verdunstet."
+     ],
+     "examples": [
+      {
+       "concept": "Rotes Gesicht beim Sport",
+       "example": "Die Muskeln erzeugen viel Wärme. Die Hautgefässe werden weit, und mehr Blut fliesst durch die Haut. Darum ist das Gesicht rot und heiss."
+      }
+     ],
+     "story": {
+      "title": "Der Wärmehaushalt: Blut als Heizung und Kühlung",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Was das Blut mit der Wärme macht",
+        "narration": [
+         "Der Körper kann steuern, **wie viel Blut** durch die Haut fliesst. Das kostet fast keine Energie. Bei Kälte fliesst nur wenig Blut durch Finger und Zehen. Sie werden kalt, verlieren dafür aber weniger Wärme.",
+         "Kalte Hände sind also kein Fehler. Der Körper **opfert** die Wärme aussen, damit Herz und Gehirn warm bleiben."
+        ],
+        "challenge": {
+         "prompt": "Du kommst im Winter ohne Handschuhe ins Freie. Was geschieht zuerst mit den Hautgefässen deiner Hände?",
+         "options": [
+          "Sie erweitern sich",
+          "Sie bleiben gleich",
+          "Sie verengen sich"
+         ],
+         "answer": 2,
+         "explain": "So fliesst weniger warmes Blut an die kalte Oberfläche."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Woher stammt in völliger Ruhe der grösste Teil der Körperwärme?",
+          "options": [
+           "aus inneren Organen wie Leber und Gehirn",
+           "aus den Muskeln der Arme und Beine",
+           "aus der Haut, die Sonnenlicht aufnimmt"
+          ],
+          "answer": 0,
+          "explain": "Diese Organe haben auch in Ruhe einen hohen Stoffwechsel. Erst bei Bewegung überwiegen die Muskeln."
+         }
+        ]
+       },
+       {
+        "heading": "Warum Schwitzen kühlt",
+        "narration": [
+         "Ein Liter Schweiss nimmt beim Verdunsten rund **$2400$ kJ** Wärme mit. Schweiss, der vom Körper **tropft**, kühlt dagegen kaum: Er ist verloren, ohne zu verdunsten.",
+         "In feuchter Luft verdunstet Schweiss schlecht. Darum erträgst du trockene Hitze viel besser als **schwüle**. Wer stark schwitzt, verliert ausserdem viel Wasser und Salz und muss trinken."
+        ],
+        "challenge": {
+         "prompt": "Bei welchem Wetter ist Kühlung durch Schwitzen am schwierigsten?",
+         "options": [
+          "bei $35$ °C und trockener Luft",
+          "bei $35$ °C und trockenem Wind",
+          "bei $35$ °C und feuchter Luft"
+         ],
+         "answer": 2,
+         "explain": "Ist die Luft schon voll Wasserdampf, verdunstet kaum noch Schweiss."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Ein Liter Schweiss nimmt beim Verdunsten $2400$ kJ mit. Wie viele kJ gibst du ab, wenn $0{,}5$ Liter vollständig verdunsten?",
+          "kind": "number",
+          "exprs": [
+           "1200"
+          ],
+          "vars": [],
+          "explain": "$0{,}5\\cdot 2400$."
+         },
+         {
+          "type": "gap",
+          "prompt": "Beim Verdunsten nimmt der Schweiss der Haut ___ weg.",
+          "answers": [
+           "Wärme",
+           "Wärmeenergie"
+          ],
+          "hint": "Was muss der Körper loswerden?",
+          "explain": "Darum kühlt er."
+         }
+        ]
+       },
+       {
+        "heading": "Regeln wie ein Thermostat",
+        "narration": [
+         "Der Hypothalamus bekommt Meldungen von **Temperaturfühlern** in der Haut und im Körperinneren. Weicht der Istwert vom Sollwert ab, löst er eine Antwort aus. Ist der Sollwert wieder erreicht, hört sie auf. Das ist eine **negative Rückkopplung**: Die Antwort wirkt der Abweichung entgegen.",
+         "Bei **Fieber** ist der Sollwert höher gestellt. Mit $37$ °C ist der Körper dann «zu kalt»: Du frierst und hast Schüttelfrost, bis der neue Sollwert erreicht ist."
+        ],
+        "challenge": {
+         "prompt": "Warum frierst du, wenn das Fieber steigt?",
+         "options": [
+          "Der Körper erzeugt dann gar keine Wärme mehr",
+          "Der Schweiss verdunstet dann besonders schnell",
+          "Der Sollwert liegt über der Körpertemperatur"
+         ],
+         "answer": 2,
+         "explain": "Der Körper verhält sich wie bei Kälte: Hautgefässe eng, Muskeln zittern."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Das Fieber sinkt, der Sollwert ist wieder normal. Was erwartest du?",
+          "options": [
+           "Schwitzen und warme, rote Haut",
+           "Zittern und blasse, kalte Haut",
+           "Keine Veränderung der Haut"
+          ],
+          "answer": 0,
+          "explain": "Jetzt ist der Körper wärmer als der Sollwert und muss Wärme abgeben."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Körperkern",
+       "definition": "Inneres von Rumpf und Kopf, dessen Temperatur konstant gehalten wird"
+      },
+      {
+       "term": "Verdunstungskälte",
+       "definition": "Abkühlung, weil eine Flüssigkeit beim Verdunsten Wärme aus ihrer Umgebung aufnimmt"
+      },
+      {
+       "term": "Hypothalamus",
+       "definition": "Teil des Zwischenhirns, der unter anderem die Körpertemperatur regelt"
+      },
+      {
+       "term": "Sollwert",
+       "definition": "Temperatur, die der Körper halten will, meist rund $37$ °C"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Zittern erzeugt Wärme.",
+       "isTrue": true,
+       "explain": "Muskelarbeit setzt immer Wärme frei."
+      },
+      {
+       "statement": "Bei Hitze fliesst mehr Blut durch die Haut als bei Kälte.",
+       "isTrue": true,
+       "explain": "Die Hautgefässe sind dann weit."
+      },
+      {
+       "statement": "Die Haut ist überall und immer $37$ °C warm.",
+       "isTrue": false,
+       "explain": "Nur der Körperkern bleibt konstant. Hände und Füsse können viel kühler sein."
+      },
+      {
+       "statement": "Je mehr Schweiss vom Körper tropft, desto besser wird gekühlt.",
+       "isTrue": false,
+       "explain": "Es kühlt nur, was auf der Haut verdunstet."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Antwort passt zu Kälte?",
+       "options": [
+        "weite Hautgefässe und Zittern",
+        "enge Hautgefässe und Zittern",
+        "enge Hautgefässe und Schwitzen"
+       ],
+       "answer": 1,
+       "explain": "Wärme im Kern behalten und zusätzliche Wärme erzeugen."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Der Teil des Gehirns, der die Körpertemperatur regelt, heisst ___.",
+       "answer": "Hypothalamus",
+       "hint": "Er gehört zum Zwischenhirn."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne, was bei Anstrengung geschieht",
+       "items": [
+        "Die Muskeln erzeugen viel Wärme",
+        "Die Kerntemperatur steigt leicht",
+        "Der Hypothalamus meldet «zu warm»",
+        "Hautgefässe werden weit, Schweiss wird gebildet",
+        "Die Temperatur sinkt wieder zum Sollwert"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Warum wird die Haut beim Sport oft rot?",
+       "options": [
+        "Enge Hautgefässe stauen das Blut",
+        "Der Schweiss färbt die Haut",
+        "Weite Hautgefässe führen mehr Blut"
+       ],
+       "answer": 2,
+       "explain": "So gelangt Wärme aus den Muskeln an die Oberfläche."
+      },
+      {
+       "question": "Der Körper gibt längere Zeit mehr Wärme ab, als er erzeugt. Was ist die Folge?",
+       "options": [
+        "Die Kerntemperatur steigt",
+        "Die Kerntemperatur sinkt",
+        "Der Sollwert steigt"
+       ],
+       "answer": 1,
+       "explain": "Die Bilanz ist negativ. Es droht eine Unterkühlung."
+      },
+      {
+       "question": "Warum hilft ein Ventilator, obwohl er die Luft nicht abkühlt?",
+       "options": [
+        "Die Hautgefässe werden enger",
+        "Der Schweiss verdunstet schneller",
+        "Die Muskeln erzeugen weniger Wärme"
+       ],
+       "answer": 1,
+       "explain": "Bewegte Luft führt den Wasserdampf von der Haut weg."
+      },
+      {
+       "question": "Welche Reaktion ist ein Beispiel für negative Rückkopplung?",
+       "options": [
+        "Erwärmung löst Schwitzen aus, das kühlt",
+        "Erwärmung löst Zittern aus, das wärmt",
+        "Abkühlung löst Schwitzen aus, das kühlt"
+       ],
+       "answer": 0,
+       "explain": "Die Antwort wirkt der Veränderung entgegen."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     },
+     "beyond": "Der Vergleich mit Heizung und Thermostat, der Begriff «negative Rückkopplung» und die Alltagsbeispiele sind ergänzt."
     }
    ]
   }

@@ -35,6 +35,16 @@
     "kind": "url",
     "name": "Wikipedia – Astigmatismus (Medizin)",
     "url": "https://de.wikipedia.org/wiki/Astigmatismus_(Medizin)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Nachbild",
+    "url": "https://de.wikipedia.org/wiki/Nachbild"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Zapfen (Auge)",
+    "url": "https://de.wikipedia.org/wiki/Zapfen_(Auge)"
    }
   ]
  },
@@ -796,6 +806,243 @@
       "templates": [],
       "hard": []
      }
+    },
+    {
+     "title": "Nachbilder: wenn Zapfen ermüden",
+     "lernziele": [
+      "biologie-34"
+     ],
+     "sources": [
+      {
+       "source": 7,
+       "location": "Wikipedia – Nachbild, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Zapfen (Auge), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Welche Farbe du siehst, hängt davon ab, wie stark die drei **Zapfenarten** erregt sind. Überwiegt eine, siehst du ihren Farbton. Sind Blau-, Grün- und Rot-Zapfen **etwa gleich stark** erregt, siehst du **Weiss** oder Grau.",
+      "Schaust du lange auf dieselbe Farbe, werden die gereizten Zapfen an dieser Stelle der Netzhaut **unempfindlicher**. Man sagt auch, sie ermüden. Die anderen Zapfen bleiben frisch.",
+      "Jetzt blickst du auf eine weisse Fläche. Ihr Licht reizt alle drei Arten, aber die ermüdeten antworten **schwächer**. Die frischen überwiegen. Du siehst einen Fleck in der Gegenfarbe, der **Komplementärfarbe**. Das ist ein **negatives Nachbild**.",
+      "Nach einem sehr hellen Licht gibt es auch **positive** Nachbilder: Der Fleck hat kurz dieselbe Farbe wie die Lampe, weil die Erregung den Reiz ein wenig überdauert."
+     ],
+     "intro": {
+      "hook": "Starre dreissig Sekunden auf einen roten Fleck und schau dann auf eine weisse Wand. Dort schwebt ein Fleck, den es nicht gibt.",
+      "why": "",
+      "goals": [
+       "Du erklärst mit den drei Zapfenarten, warum Weiss weiss aussieht und wie ein farbiges Nachbild entsteht."
+      ]
+     },
+     "keyPoints": [
+      "Weiss = alle drei Zapfenarten etwa gleich stark erregt.",
+      "Lange auf eine Farbe schauen: Diese Zapfen werden unempfindlicher.",
+      "Danach auf Weiss: Die frischen Zapfen überwiegen, du siehst die Gegenfarbe."
+     ],
+     "examples": [
+      {
+       "concept": "Langes Starren auf Blaugrün",
+       "example": "Blau- und Grün-Zapfen ermüden. Auf der weissen Wand antworten die Rot-Zapfen am stärksten: Der Fleck erscheint rötlich."
+      }
+     ],
+     "story": {
+      "title": "Nachbilder: wenn Zapfen ermüden",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Weiss ist eine Mischung",
+        "narration": [
+         "Im weissen Licht stecken viele Wellenlängen. Es reizt darum **alle drei** Zapfenarten. Ein Bildschirm nutzt das: Er leuchtet nur rot, grün und blau. Sind alle drei Lichter an, sieht die Fläche weiss aus. Zwei Lichter zusammen geben eine Mischfarbe: Rot und Grün **Gelb**, Rot und Blau **Purpur**, Grün und Blau **Blaugrün**.",
+         "Fällt eine Art aus oder antwortet sie schwächer, ist das Gleichgewicht gestört. Dann sieht dieselbe weisse Fläche **farbig** aus."
+        ],
+        "challenge": {
+         "prompt": "Wann siehst du eine Fläche weiss?",
+         "options": [
+          "Alle drei Zapfenarten sind etwa gleich stark erregt",
+          "Nur die Stäbchen sind erregt, die Zapfen ruhen",
+          "Keine der drei Zapfenarten ist erregt"
+         ],
+         "answer": 0,
+         "explain": "Ohne Erregung wäre die Fläche dunkel. Stäbchen liefern keine Farben."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Ein Bildschirm zeigt rotes und grünes Licht gleich hell, aber kein blaues. Was siehst du?",
+          "options": [
+           "Weiss",
+           "Gelb",
+           "Blau"
+          ],
+          "answer": 1,
+          "explain": "Rot- und Grün-Zapfen sind etwa gleich stark erregt, die Blau-Zapfen kaum. Für Weiss fehlt das blaue Licht."
+         }
+        ]
+       },
+       {
+        "heading": "Der Fleck auf der Wand",
+        "narration": [
+         "Du starrst auf einen **roten** Fleck. Die Rot-Zapfen dieser Netzhautstelle ermüden. Auf der weissen Wand antworten dort vor allem Grün- und Blau-Zapfen. Der Fleck erscheint **blaugrün**. Auch Hell und Dunkel tauschen im negativen Nachbild die Plätze.",
+         "Im Alltag merkst du davon wenig. Deine Augen bewegen sich ständig, auch ohne dass du es willst. So wird kein Zapfen lange gleich gereizt. Darum musst du für ein deutliches Nachbild **starr** auf einen Punkt schauen."
+        ],
+        "challenge": {
+         "prompt": "Du starrst lange auf ein leuchtend grünes Quadrat und schaust dann auf weisses Papier. Was geschieht?",
+         "options": [
+          "Rot- und Blau-Zapfen überwiegen, das Nachbild ist purpurn",
+          "Grün-Zapfen überwiegen, das Nachbild ist kräftig grün",
+          "Alle Zapfen ermüden gleich, du siehst kein Nachbild"
+         ],
+         "answer": 0,
+         "explain": "Nur die Grün-Zapfen sind ermüdet. Rot und Blau zusammen ergeben Purpur (Magenta)."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Warum erscheint das Nachbild gerade auf einer weissen Fläche so gut?",
+          "options": [
+           "Weiss reizt nur die ermüdeten Zapfen",
+           "Weiss reizt alle drei Zapfenarten",
+           "Weiss reizt überhaupt keine Zapfen"
+          ],
+          "answer": 1,
+          "explain": "So wird sichtbar, welche Zapfen schwächer antworten."
+         },
+         {
+          "type": "gap",
+          "prompt": "Sind die Blau-Zapfen ermüdet, erscheint weisses Papier an dieser Stelle ___.",
+          "answers": [
+           "gelb",
+           "gelblich"
+          ],
+          "hint": "Welche Farbe entsteht, wenn nur Rot- und Grün-Zapfen stark antworten?",
+          "explain": "Rot- und Grün-Zapfen überwiegen."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Nachbild",
+       "definition": "Bild, das du noch siehst, obwohl der Reiz vorbei ist"
+      },
+      {
+       "term": "Komplementärfarbe",
+       "definition": "Gegenfarbe; zusammen ergeben die beiden Lichter Weiss"
+      },
+      {
+       "term": "ermüden (Zapfen)",
+       "definition": "nach langem gleichem Reiz schwächer antworten; Fachwort: Lokaladaptation"
+      },
+      {
+       "term": "additive Farbmischung",
+       "definition": "Mischen von farbigem Licht; Rot, Grün und Blau ergeben zusammen Weiss"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Ein negatives Nachbild wandert mit deinem Blick mit.",
+       "isTrue": true,
+       "explain": "Es gehört zu einer Stelle der Netzhaut, nicht zur Wand."
+      },
+      {
+       "statement": "Nach langem Starren auf ein schwarzes Quadrat siehst du auf einer grauen Fläche ein helles Quadrat.",
+       "isTrue": true,
+       "explain": "Die geschonten Sinneszellen antworten stärker als die Umgebung."
+      },
+      {
+       "statement": "Das Nachbild eines roten Flecks auf Weiss ist wieder rot.",
+       "isTrue": false,
+       "explain": "Beim negativen Nachbild erscheint die Gegenfarbe, hier Blaugrün."
+      },
+      {
+       "statement": "Bei einem Nachbild sind die Zapfen für immer geschädigt.",
+       "isTrue": false,
+       "explain": "Nach kurzer Zeit antworten sie wieder normal. Das gilt für Bilder und Farbflächen, nicht für den Blick in die Sonne: Der kann die Netzhaut verletzen."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was bedeutet es, dass Zapfen «ermüden»?",
+       "options": [
+        "Sie antworten auf denselben Reiz schwächer",
+        "Sie sterben ab und werden ersetzt",
+        "Sie wandern an den Rand der Netzhaut"
+       ],
+       "answer": 0,
+       "explain": "Nach einer Pause sind sie wieder so empfindlich wie vorher."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Ein Nachbild in der Gegenfarbe nennt man ___ Nachbild.",
+       "answer": "negatives | negativ",
+       "hint": "Gegenteil von positiv."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne, wie ein farbiges Nachbild entsteht",
+       "items": [
+        "lange auf eine Farbe schauen",
+        "die gereizten Zapfen werden unempfindlicher",
+        "auf eine weisse Fläche blicken",
+        "die frischen Zapfen antworten stärker",
+        "du siehst die Gegenfarbe"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Nach dem Blick auf eine gelbe Fläche erscheint Weiss bläulich. Welche Zapfen sind ermüdet?",
+       "options": [
+        "die Blau-Zapfen",
+        "alle drei Arten gleich stark",
+        "die Rot- und die Grün-Zapfen"
+       ],
+       "answer": 2,
+       "explain": "Gelb reizt Rot- und Grün-Zapfen. Die Blau-Zapfen bleiben frisch und überwiegen danach."
+      },
+      {
+       "question": "Warum siehst du im Alltag selten Nachbilder?",
+       "options": [
+        "Die Augen bewegen sich ständig ein wenig",
+        "Die Zapfen arbeiten nur beim Starren",
+        "Das Tageslicht enthält zu wenig Farben"
+       ],
+       "answer": 0,
+       "explain": "Jeder Zapfen bekommt dauernd andere Reize und ermüdet darum kaum."
+      },
+      {
+       "question": "Chirurgen schauen lange auf rotes Gewebe. Welche Farbe der Tücher lässt ihre Nachbilder kaum auffallen?",
+       "options": [
+        "Blaugrün",
+        "Weiss",
+        "Hellgelb"
+       ],
+       "answer": 0,
+       "explain": "Das Nachbild von Rot ist blaugrün. Auf blaugrünem Stoff fällt es nicht auf."
+      },
+      {
+       "question": "Du siehst kurz nach einem hellen weissen Blitzlicht noch einen hellen Fleck. Was ist das?",
+       "options": [
+        "ein negatives Nachbild",
+        "der blinde Fleck",
+        "ein positives Nachbild"
+       ],
+       "answer": 2,
+       "explain": "Helligkeit und Farbe entsprechen dem Reiz. Die Erregung hält noch kurz an."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     },
+     "beyond": "Die Beispiele mit einzelnen Farben, der Bildschirm und die Operationstücher sind aus der Erklärung der Quelle abgeleitet oder allgemein bekannt, ebenso die Warnung vor dem Blick in die Sonne."
     }
    ]
   }

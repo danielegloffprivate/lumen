@@ -2,9 +2,9 @@
  "format": "lumen-pack",
  "version": 2,
  "topic": {
-  "title": "Aufbruch um 1900: Debussy, Strawinsky, Schönberg",
+  "title": "Aufbruch um 1900: Debussy, Strawinsky, Schönberg, Bartók",
   "emoji": "🌀",
-  "summary": "Drei Komponisten des frühen 20. Jahrhunderts nach Stil, Technik und Schlüsselwerk einordnen.",
+  "summary": "Vier Komponisten des frühen 20. Jahrhunderts nach Stil, Technik und Schlüsselwerk einordnen.",
   "sources": [
    {
     "kind": "url",
@@ -35,12 +35,27 @@
     "kind": "url",
     "name": "Wikipedia – Zwölftontechnik",
     "url": "https://de.wikipedia.org/wiki/Zw%C3%B6lftontechnik"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Béla Bartók",
+    "url": "https://de.wikipedia.org/wiki/B%C3%A9la_Bart%C3%B3k"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Zoltán Kodály",
+    "url": "https://de.wikipedia.org/wiki/Zolt%C3%A1n_Kod%C3%A1ly"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Mikrokosmos (Bartók)",
+    "url": "https://de.wikipedia.org/wiki/Mikrokosmos_(Bart%C3%B3k)"
    }
   ]
  },
  "groups": [
   {
-   "title": "Aufbruch um 1900: Debussy, Strawinsky, Schönberg",
+   "title": "Aufbruch um 1900: Debussy, Strawinsky, Schönberg, Bartók",
    "blocks": [
     {
      "title": "Debussy: der Klang selbst",
@@ -753,6 +768,246 @@
       "templates": [],
       "hard": []
      }
+    },
+    {
+     "title": "Bartók: die Musik der Dörfer",
+     "lernziele": [
+      "musik-28"
+     ],
+     "sources": [
+      {
+       "source": 7,
+       "location": "Wikipedia – Béla Bartók, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Zoltán Kodály, CC BY-SA 4.0"
+      },
+      {
+       "source": 9,
+       "location": "Wikipedia – Mikrokosmos (Bartók), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Béla Bartók** (1881–1945) war ein ungarischer Komponist, Pianist und Volksmusikforscher. Um **1905** lernte er **Zoltán Kodály** kennen. Gemeinsam suchten sie die echte Musik der Landbevölkerung. Was man bis dahin für «ungarisch» hielt, etwa in den Werken von Liszt und Brahms, war oft neu komponierte Musik aus der Stadt.",
+      "Bartók sammelte über **$10\\,000$ Lieder**, in Ungarn, Rumänien, der Slowakei und bis in die Türkei und nach Nordafrika. Viele nahm er mit dem **Phonographen** auf Wachszylinder auf und schrieb sie danach genau in Noten. Er ordnete sie nach Typ, Alter und Gegend. Diese Forschung heisst **Musikethnologie**.",
+      "In den Dorfliedern fand er, was er für eine neue Tonsprache brauchte: **Pentatonik**, **Kirchentonarten** (alte Tonleitern wie Dorisch) statt Dur und Moll und **ungerade Rhythmen**. Dazu kamen moderne Mittel wie zwei Tonarten zugleich und harte Dissonanzen. Das Klavier setzte er oft wie ein **Schlaginstrument** ein.",
+      "Werke: *Allegro barbaro* für Klavier (1911), die Oper *Herzog Blaubarts Burg* (1911), *Rumänische Volkstänze* (1915), sechs Streichquartette, *Mikrokosmos* (153 Klavierstücke, von ganz leicht bis schwer) und das *Konzert für Orchester* (1943). **1940** verliess er Ungarn, weil er den Nationalsozialismus verabscheute, und zog in die USA."
+     ],
+     "intro": {
+      "hook": "Ein Komponist reist mit einem Aufnahmegerät von Dorf zu Dorf und lässt sich von Bauern vorsingen.",
+      "why": "",
+      "goals": [
+       "Du erklärst, wie Bartók Volksmusik sammelte und was sie in seiner Musik verändert."
+      ]
+     },
+     "keyPoints": [
+      "Bartók und Kodály: Volkslieder sammeln, aufnehmen, ordnen.",
+      "Volksmusik + moderne Mittel = eigene Tonsprache.",
+      "Allegro barbaro 1911, Mikrokosmos, Konzert für Orchester 1943."
+     ],
+     "examples": [
+      {
+       "concept": "Ungerader Takt",
+       "example": "Acht Achtel lassen sich als $3+3+2$ zählen statt als $2+2+2+2$. Der Takt hinkt und treibt zugleich vorwärts."
+      }
+     ],
+     "story": {
+      "title": "Bartók: die Musik der Dörfer",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Vom Dorf ins Notenheft",
+        "narration": [
+         "Bartók spielte seine Aufnahmen **langsamer** ab, um auch kleine Verzierungen notieren zu können. Er hatte Eile: Die Lieder wurden nur mündlich weitergegeben und drohten zu verschwinden.",
+         "Er sammelte nicht nur ungarische Lieder. Dabei merkte er, wie stark sich die Nachbarvölker gegenseitig beeinflusst hatten. Aus dem jungen Nationalisten wurde ein Mann, der von der **Verbrüderung der Völker** sprach."
+        ],
+        "challenge": {
+         "prompt": "Was war neu an Bartóks Umgang mit Volksmusik?",
+         "options": [
+          "Er erfand Melodien, die nur nach Dorf klangen",
+          "Er kannte sie nur aus den Werken von Liszt",
+          "Er nahm sie vor Ort auf und erforschte sie genau"
+         ],
+         "answer": 2,
+         "explain": "Zuerst kam die Forschung, dann die Komposition."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Wer sammelte zusammen mit Bartók ungarische Volkslieder?",
+          "options": [
+           "Igor Strawinsky",
+           "Bedřich Smetana",
+           "Zoltán Kodály"
+          ],
+          "answer": 2,
+          "explain": "Kodály brachte ihn um 1905 auf das genaue Studium der Volksmusik."
+         },
+         {
+          "type": "gap",
+          "prompt": "Die Wissenschaft von der Musik verschiedener Völker heisst ___.",
+          "answers": [
+           "Musikethnologie",
+           "Ethnomusikologie"
+          ],
+          "hint": "«Ethno» steckt auch in «ethnisch».",
+          "explain": ""
+         }
+        ]
+       },
+       {
+        "heading": "Volksmusik, aber modern",
+        "narration": [
+         "Schon Smetana und Dvořák nutzten im 19. Jahrhundert Volksmusik ihrer Heimat. Bartók geht weiter: Er setzt nicht einfach ein Volkslied in ein Konzertstück. Er übernimmt die **Bauweise**: kurze Motive, alte Tonleitern, freie Betonungen. Ein Stück kann nach Volksmusik klingen, obwohl die Melodie ganz von ihm ist.",
+         "So erkennst du ihn: **hämmerndes Klavier**, ungerade Takte, scharfe Dissonanzen, dazu eine einfache, oft pentatonische Melodie. Von der Zwölftonmusik hielt er wenig. Ein **Zentralton** bleibt bei ihm meist hörbar."
+        ],
+        "challenge": {
+         "prompt": "Ein Klavierstück hämmert schnelle Akkorde, die Melodie hat nur fünf verschiedene Töne. Wer passt am besten?",
+         "options": [
+          "Debussy",
+          "Schönberg",
+          "Bartók"
+         ],
+         "answer": 2,
+         "explain": "Auch Debussy benutzt Pentatonik, aber weich und schwebend. Bei Schönberg gibt es keine Fünftonmelodie als Kern."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Worin unterscheidet sich Bartók von Schönberg?",
+          "options": [
+           "Er verzichtet ganz auf Dissonanzen",
+           "Bei ihm bleibt ein Zentralton meist hörbar",
+           "Er schreibt nur für Singstimmen"
+          ],
+          "answer": 1,
+          "explain": "Schönbergs Zwölftonreihe behandelt alle Töne gleich. Bartók behält einen Halt."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Musikethnologie",
+       "definition": "Wissenschaft, die Musik verschiedener Völker und Gruppen untersucht"
+      },
+      {
+       "term": "Phonograph",
+       "definition": "frühes Gerät, das Töne auf Walzen aufnimmt und abspielt"
+      },
+      {
+       "term": "Feldforschung",
+       "definition": "Forschung vor Ort bei den Menschen statt am Schreibtisch"
+      },
+      {
+       "term": "Transkription",
+       "definition": "hier: das Aufschreiben gehörter Musik in Noten"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Bartók war Komponist und zugleich Forscher.",
+       "isTrue": true,
+       "explain": "Er veröffentlichte auch Bücher über das Volkslied."
+      },
+      {
+       "statement": "Der «Mikrokosmos» ist für den Klavierunterricht gedacht.",
+       "isTrue": true,
+       "explain": "Die $153$ Stücke beginnen ganz leicht und werden immer schwerer."
+      },
+      {
+       "statement": "Bartók sammelte nur ungarische Lieder.",
+       "isTrue": false,
+       "explain": "Er sammelte auch rumänische, slowakische, türkische und nordafrikanische."
+      },
+      {
+       "statement": "Bartók wurde zum Anhänger der Zwölftontechnik.",
+       "isTrue": false,
+       "explain": "Er hielt wenig davon und ging seinen eigenen Weg."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Gruppe von Mitteln passt zu Bartók?",
+       "options": [
+        "Pentatonik, Kirchentonarten, ungerade Takte",
+        "Zwölftonreihe, Krebs, Umkehrung",
+        "Generalbass, Rezitativ, Da-capo-Arie"
+       ],
+       "answer": 0,
+       "explain": "Zwölftonreihe, Krebs und Umkehrung gehören zu Schönberg, Generalbass und Da-capo-Arie zum Barock."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Das Gerät, mit dem Bartók Lieder auf Wachszylinder aufnahm, heisst ___.",
+       "answer": "Phonograph",
+       "hint": "«Phono» bedeutet Klang."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne Bartóks Leben",
+       "items": [
+        "Er lernt Kodály kennen",
+        "Allegro barbaro",
+        "Auswanderung in die USA",
+        "Konzert für Orchester"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Was haben Bartók und die nationalen Schulen des 19. Jahrhunderts gemeinsam?",
+       "options": [
+        "Beide nehmen Lieder mit dem Phonographen auf",
+        "Volksmusik ist für beide eine wichtige Quelle",
+        "Beide bleiben streng bei Dur und Moll"
+       ],
+       "answer": 1,
+       "explain": "Bartók geht weiter: Er forscht vor Ort und löst sich von Dur und Moll."
+      },
+      {
+       "question": "Welches Werk ist von Bartók?",
+       "options": [
+        "Pelléas et Mélisande",
+        "Herzog Blaubarts Burg",
+        "Petruschka"
+       ],
+       "answer": 1,
+       "explain": "Die anderen Werke sind von Debussy und Strawinsky."
+      },
+      {
+       "question": "Warum verliess Bartók 1940 Ungarn?",
+       "options": [
+        "Er bekam eine Stelle in Wien",
+        "Er lehnte den Nationalsozialismus ab",
+        "Er wollte in Afrika Lieder sammeln"
+       ],
+       "answer": 1,
+       "explain": "Er fürchtete, dass Ungarn ganz unter deutschen Einfluss gerät."
+      },
+      {
+       "question": "Was verbindet Bartóks und Strawinskys Musik am deutlichsten?",
+       "options": [
+        "kräftige, unregelmässige Rhythmen",
+        "der Verzicht auf jede Volksmusik",
+        "das strenge Rechnen mit Tonreihen"
+       ],
+       "answer": 0,
+       "explain": "Beide nutzten auch Volksmusik. Mit Reihen arbeitete Strawinsky erst im Alter."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     },
+     "beyond": "Das Zählbeispiel zum ungeraden Takt ist ergänzt, ebenso der Vergleich mit Smetana und Dvořák, der Hinweis auf den Zentralton und die Hörmerkmale (kurze Motive, freie Betonungen, hämmerndes Klavier)."
     }
    ]
   }

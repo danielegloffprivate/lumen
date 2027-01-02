@@ -33,7 +33,7 @@ function generated(name, files, command, ...args) {
 }
 /** Scenes that are too long or lack key words. scenes.py lists them; the ones below are fine as they are. */
 function lessons() {
-  const start = Date.now(), known = ['en-zweitsprache-22-1'], none = fs.mkdtempSync(path.join(os.tmpdir(), 'lumen-edits-'));
+  const start = Date.now(), known = ['en-zweitsprache-22-1', 'zweitsprache-09-4'] /* a whole model essay */, none = fs.mkdtempSync(path.join(os.tmpdir(), 'lumen-edits-'));
   const r = spawnSync(python, ['tools/found/scenes.py', 'check', none], { encoding: 'utf8' });
   fs.rmSync(none, { recursive: true });
   const found = (r.stdout || '').split('\n').filter((l) => /^\S+: /.test(l) && !known.includes(l.split(':')[0]));

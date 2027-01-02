@@ -15,7 +15,7 @@ Everything the app ships that isn't written by hand in `lumen/js` comes from her
 | `node tools/exercises/check.js <id\|all>` | maths exercises: checks many fresh tasks and plays them in a browser |
 | `node tools/exercises/play.js <id\|all>` | plays every hands-on task in a browser |
 | **Lessons** | rules in [found/AGENT_BRIEF.md](found/AGENT_BRIEF.md) |
-| `python3 tools/found/write.py <text.txt>` | turns a short text into a lesson (rules: [books/BRIEF.md](books/BRIEF.md)) |
+| `python3 tools/found/write.py <text.txt>` | turns a short text into a lesson (rules: [books/BRIEF.md](books/BRIEF.md)); `write.py add <name.add.txt>` adds single blocks to one |
 | `python3 tools/books/merge.py <option> <figures.json> <NN …>` | puts finished lessons into the app |
 | `python3 tools/found/check_pack.py <file …>` | checks lessons |
 | `python3 tools/found/coverage.py` | does each story teach everything its exam asks? |

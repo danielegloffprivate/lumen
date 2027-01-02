@@ -1,0 +1,183 @@
+# Verkehr: Kosten, Umwelt, Politik | 🚆
+SUM Externe Kosten, Vergleich der Verkehrsträger, Containertransport, Klimawirkung, Schweizer Verkehrspolitik mit NEAT und LSVA.
+SRC Wikipedia – Verkehrsträger | https://de.wikipedia.org/wiki/Verkehrsträger
+SRC Wikipedia – Binnenschifffahrt | https://de.wikipedia.org/wiki/Binnenschifffahrt
+SRC Wikipedia – Luftfracht | https://de.wikipedia.org/wiki/Luftfracht
+SRC Wikipedia – Seeschifffahrt | https://de.wikipedia.org/wiki/Seeschifffahrt
+SRC Wikipedia – Neue Eisenbahn-Alpentransversale | https://de.wikipedia.org/wiki/Neue_Eisenbahn-Alpentransversale
+SRC Wikipedia – Schwerverkehrsabgabe (Schweiz) | https://de.wikipedia.org/wiki/Schwerverkehrsabgabe_(Schweiz)
+SRC Wikipedia – Verlagerungspolitik | https://de.wikipedia.org/wiki/Verlagerungspolitik
+SRC Wikipedia – Alpeninitiative | https://de.wikipedia.org/wiki/Eidgenössische_Volksinitiative_«zum_Schutze_des_Alpengebietes_vor_dem_Transitverkehr»
+SRC Wikipedia – Lötschberg-Basistunnel | https://de.wikipedia.org/wiki/Lötschberg-Basistunnel
+LIC CC BY-SA 4.0
+
+== Strasse, Schiene, Luft oder Wasser?
+FROM 1 2 3 4
+BEYOND Dass der Lastwagen von Tür zu Tür fährt und die Bahn feste Gleise und Umladen braucht, ist Allgemeinwissen. Die Beispiele für Ladungen sind selbst gewählt.
+HOOK Ein einziges Flussschiff kann vierzig Lastwagen ersetzen.
+GOAL Du vergleichst die Verkehrsträger und begründest, welcher zu einem Transport passt.
+T Güter reisen auf der Strasse, auf der Schiene, in der Luft oder auf dem Wasser. Jeder **Verkehrsträger** hat Stärken und Schwächen.
+T **Strasse**: Der Lastwagen fährt ohne Umladen von Tür zu Tür und ist sehr flexibel. Er braucht aber viel Energie pro Tonne und steht im Stau. **Schiene**: Der Zug trägt viel auf einmal und braucht wenig Energie. Er ist an Gleise und Fahrpläne gebunden.
+T **Wasser**: Schiffe tragen riesige Mengen mit wenig Energie, sind aber langsam und brauchen Häfen. Über 90 % des Welthandels laufen über das Meer. **Luft**: Das Flugzeug ist auf langen Strecken am schnellsten. Es stösst aber am meisten Treibhausgase aus und lohnt sich nur für wertvolle oder eilige Güter.
+T Zum Vergleichen dient der **Tonnenkilometer** (tkm): eine Tonne, einen Kilometer weit. Ein Lastwagen stösst etwa 103 Gramm Treibhausgase pro tkm aus, ein Binnenschiff 32 Gramm.
+K Strasse: flexibel, von Tür zu Tür, viel Energie pro Tonne
+K Schiene: grosse Mengen, wenig Energie, an Gleise gebunden
+K Wasser: riesige Mengen, sehr wenig Energie, langsam
+K Luft: am schnellsten, am klimaschädlichsten
+K Tonnenkilometer = Masse in Tonnen mal Strecke in Kilometern
+E Schiff statt Lastwagen :: Ein Binnenschiff mit 1000 Tonnen Tragfähigkeit transportiert so viel wie vierzig Lastwagen oder ein Güterzug.
+E Tor zum Meer :: Über den Rhein ist Basel mit den Häfen an der Nordsee verbunden.
+D Tonnenkilometer (tkm) :: Mass für die Transportleistung: Tonnen mal Kilometer
+D Massengut :: unverpackte Ware in grosser Menge, etwa Kies, Erz oder Heizöl
+D Modal Split :: Aufteilung des Verkehrs auf die Verkehrsträger
+S Welches Gut, welcher Weg?
+N Stell dir drei Fragen: Wie **schwer** ist die Ladung? Wie **eilig** ist sie? Gibt es am Ziel ein Gleis oder einen Hafen?
+N Frische Rosen aus Kenia sind leicht und verderben rasch: Sie fliegen. 2000 Tonnen Kies sind schwer und haben Zeit: Sie fahren auf dem Schiff oder der Bahn. Das Brot für den Dorfladen bringt der Lieferwagen.
+Q 1500 Tonnen Heizöl sollen von Rotterdam nach Basel. Es eilt nicht. Was passt am besten?
++ ein Schiff auf dem Rhein
+- eine Kolonne von Lastwagen
+- mehrere Frachtflugzeuge
+! Viel Masse, wenig Eile und ein Hafen am Ziel: Das spricht für das Schiff.
+P Ein Ersatzteil für eine stillstehende Fabrik in Singapur wiegt 8 kg. Was wählst du?
++ Flugzeug
+- Seeschiff
+- Güterzug
+! Jeder Tag Stillstand kostet viel. Da zählt nur das Tempo.
+P Welche Schwäche hat die Bahn gegenüber dem Lastwagen?
++ Sie erreicht nicht jede Haustür
+- Sie braucht mehr Energie pro Tonne
+- Sie kann weniger auf einmal laden
+! Oft braucht es für das letzte Stück doch einen Lastwagen.
+S Rechnen mit Tonnenkilometern
+N 10 Tonnen, 200 Kilometer weit: Das sind $10 \cdot 200 = 2000$ **Tonnenkilometer**.
+N Mit dem Lastwagen entstehen dabei $2000 \cdot 103$ g, also 206 kg Treibhausgase. Mit dem Binnenschiff sind es $2000 \cdot 32$ g, also 64 kg.
+Q# Ein Lastwagen bringt 20 Tonnen Möbel 300 km weit. Wie viele Tonnenkilometer sind das? :: 6000 ! $20 \cdot 300 = 6000$ tkm.
+P# Wie viele Kilogramm Treibhausgase verursacht ein Binnenschiff bei 5000 tkm? Rechne mit 32 g pro tkm. :: 160 ! $5000 \cdot 32 = 160\,000$ g, das sind 160 kg.
+G Die Aufteilung des Verkehrs auf Strasse, Schiene, Wasser und Luft heisst Modal ___. :: Split :: Englisch für Aufteilung. ! Der Modal Split zeigt, welcher Verkehrsträger wie viel leistet.
+W Der grösste Teil des Welthandels läuft über das Meer. :: Es sind über 90 %.
+W Das Flugzeug ist auf langen Strecken der schnellste Verkehrsträger. :: Darum fliegen eilige und wertvolle Güter.
+F Ein Binnenschiff stösst pro Tonnenkilometer mehr Treibhausgase aus als ein Lastwagen. :: Es sind rund 32 statt 103 Gramm.
+F Massengut wie Kies transportiert man am besten mit dem Flugzeug. :: Kies ist schwer, billig und nicht eilig.
+C Tonnen mal Kilometer ergibt ___. :: Tonnenkilometer | tkm :: Setz die beiden Wörter zusammen.
+Z Welcher Verkehrsträger ist am klimaschädlichsten pro Tonnenkilometer?
++ Luft
+- Schiene
+- Wasser
+! Das Flugzeug braucht viel Treibstoff für wenig Ladung.
+X Warum fahren trotz höherer Emissionen so viele Güter auf der Strasse?
++ Lastwagen liefern ohne Umladen ans Ziel
+- Lastwagen tragen mehr als Güterzüge
+- Lastwagen sind auf langen Strecken schneller als Flugzeuge
+! Flexibilität ist die Stärke der Strasse.
+X Ein Händler importiert 20 000 billige Regenschirme aus China. Die Regenzeit ist noch weit weg. Was wählt er?
++ das Containerschiff
+- das Frachtflugzeug
+- den Lastwagen für die ganze Strecke
+! Billige Ware ohne Eile fährt am günstigsten auf dem Seeweg.
+X Für 1000 tkm stösst der Lastwagen 103 kg aus, das Binnenschiff 32 kg. Um wie viel Kilogramm verbessert der Wechsel aufs Schiff die Bilanz?
++ 71
+- 135
+- 32
+! $103 - 32 = 71$.
+X Welche Kombination nutzt die Stärken beider Verkehrsträger?
++ Zug für die lange Strecke, Lastwagen für die letzten Kilometer
+- Lastwagen für die lange Strecke, Zug bis zur Haustür
+- Flugzeug für schweren Kies, Schiff für eilige Blumen
+! Der Zug spart Energie, der Lastwagen erreicht jede Adresse.
+
+== NEAT, Alpenschutz und LSVA
+FROM 5 6 7 8 9
+BEYOND Der Ansatz von 2,39 Rappen für Lastwagen der Norm Euro 6 (Stand 2026) stammt aus Berichten über die Tarife des Bundesamts für Zoll und Grenzsicherheit. Der Satz von 3,26 Rappen steht in der Quelle mit Stand Mai 2025.
+HOOK 57 Kilometer Tunnel, damit weniger Lastwagen über die Alpen fahren.
+GOAL Du erklärst Alpenschutz, Verlagerung und NEAT und berechnest die LSVA für eine Fahrt.
+T Seit der Gotthard-Strassentunnel 1980 aufging, fuhren immer mehr Lastwagen durch die Alpentäler. 1994 nahm das Volk die **Alpeninitiative** an. Seither steht der Alpenschutz in der Verfassung: Güter, die die Alpen nur queren, sollen auf die Bahn. Das heisst **Verlagerung**.
+T Dafür baute die Schweiz die **NEAT**, die Neue Eisenbahn-Alpentransversale. Ihre drei Basistunnel liegen tief im Berg, die Züge müssen kaum steigen: Lötschberg (34,6 km, 2007), Gotthard (57 km, 2016) und Ceneri (15,4 km, 2020).
+T Die **LSVA** macht die Strasse seit 2001 teurer. Lastwagen über 3,5 Tonnen zahlen auf allen Strassen der Schweiz. Die Abgabe hängt von drei Dingen ab: gefahrene Kilometer, zulässiges Gesamtgewicht und Abgasklasse.
+T Zwei Drittel der Einnahmen gehen an den Bund, vor allem für grosse Bahnprojekte, ein Drittel an die Kantone. Das Ziel sind höchstens 650 000 Lastwagenfahrten pro Jahr über die Alpen. Erreicht ist es bisher nicht.
+K 1994: Alpeninitiative, Alpenschutz in der Verfassung
+K Verlagerung: alpenquerende Güter von der Strasse auf die Schiene
+K NEAT: Lötschberg 2007, Gotthard 2016, Ceneri 2020
+K LSVA = Kilometer · zulässiges Gesamtgewicht · Ansatz der Abgasklasse
+K Ziel: höchstens 650 000 Fahrten pro Jahr, noch verfehlt
+E Weitere Mittel :: Lastwagen dürfen in der Schweiz nachts und am Sonntag nicht fahren.
+E Ausweichen :: Über den Brenner in Österreich fahren mehr Lastwagen als durch den Gotthard. Strenge Regeln in einem Land können Verkehr auch ins Nachbarland verschieben.
+D NEAT :: Neue Eisenbahn-Alpentransversale: die Bahnachsen durch Lötschberg, Gotthard und Ceneri
+D Basistunnel :: Tunnel am Fuss eines Bergs, fast ohne Steigung
+D Verlagerung :: Güterverkehr von der Strasse auf die Schiene bringen
+D LSVA :: leistungsabhängige Schwerverkehrsabgabe für Lastwagen über 3,5 Tonnen
+M LSVA einer Fahrt :: A = s \cdot m \cdot r :: $s$ = Kilometer in der Schweiz, $m$ = zulässiges Gesamtgewicht in Tonnen, $r$ = Ansatz in Rappen pro Tonne und Kilometer. Das Ergebnis steht in Rappen.
+S Ein flacher Weg durch die Alpen
+N Die alte Gotthardbahn von 1882 steigt in engen Kurven bergauf. Schwere Güterzüge sind dort langsam. Ein **Basistunnel** verläuft unten im Berg. So werden die Züge länger, schwerer und schneller.
+N Der Gotthard-Basistunnel ist mit 57 km der längste Eisenbahntunnel der Welt. Der Ceneri ergänzt ihn im Tessin. Der Lötschberg bildet die zweite Achse, von Bern ins Wallis.
+Q Warum kann die Bahn mit einem Basistunnel besser gegen den Lastwagen bestehen?
++ Schwere Züge kommen ohne steile Rampen durch
+- Die Züge brauchen keine Lokomotive mehr
+- Die Autobahn am Gotthard wird dafür geschlossen
+! Ohne grosse Steigung fahren Güterzüge günstiger und schneller.
+P Welche Tunnel gehören zur NEAT?
++ Lötschberg, Gotthard, Ceneri
+- Gotthard, San Bernardino, Brenner
+- Lötschberg, Ceneri, Mont Blanc
+! Brenner und Mont Blanc liegen nicht in der Schweiz.
+G Seit 1994 steht der Schutz der ___ vor dem Transitverkehr in der Verfassung. :: Alpen :: Das Gebirge in der Mitte und im Süden der Schweiz. ! Das Volk nahm die Alpeninitiative an.
+S So rechnest du die LSVA
+N Ein Lastwagen mit 20 Tonnen zulässigem Gesamtgewicht fährt 100 km. Er gehört zur teuersten Klasse (Euro 0 bis 5) mit dem Ansatz **3,26 Rappen** pro Tonne und Kilometer.
+N Rechnung: $100 \cdot 20 \cdot 3{,}26 = 6520$ Rappen. Das sind 65.20 Franken. Saubere Lastwagen der Norm Euro 6 zahlen weniger, nämlich 2,39 Rappen (Stand 2026).
+Q# Ein Lastwagen mit 40 Tonnen zulässigem Gesamtgewicht fährt 300 km von Basel nach Chiasso. Ansatz: 3,26 Rappen. Wie viele Franken LSVA zahlt er? :: 391.2 ! $300 \cdot 40 \cdot 3{,}26 = 39\,120$ Rappen, das sind 391.20 Franken.
+P Wie sinkt die LSVA für dieselbe Strecke mit derselben Ladung?
++ mit einem Lastwagen einer saubereren Abgasklasse
+- mit einer Fahrt auf Landstrassen statt Autobahnen
+- mit einem ausländischen Nummernschild
+! Die LSVA gilt auf allen Strassen und für alle Länder gleich.
+S Kommt die Verlagerung voran?
+N Nach der Öffnung des Gotthard-Basistunnels sollten es höchstens 650 000 Fahrten pro Jahr sein. Dieses **Ziel** wird bisher deutlich verfehlt.
+N Eine harte Obergrenze für Lastwagen lehnte die EU ab. Sie akzeptierte nur eine Steuerung über den **Preis**. Im Gegenzug liess die Schweiz Lastwagen bis 40 statt 28 Tonnen zu.
+Q Warum setzt die Schweiz auf eine Abgabe und nicht auf ein Verbot?
++ Die EU stimmte nur einer Lösung über den Preis zu
+- Das Volk lehnte den Alpenschutz 1994 ab
+- Lastwagen fahren in der Schweiz nur auf Autobahnen
+! Im Landverkehr musste die Schweiz mit der EU einen Kompromiss finden.
+P Wofür braucht der Bund seinen Teil der LSVA vor allem?
++ für grosse Bahnprojekte
+- für neue Flughäfen
+- für billigeres Benzin
+! So hilft die Abgabe doppelt: Sie verteuert die Strasse und stärkt die Bahn.
+W Die LSVA hängt von den gefahrenen Kilometern ab. :: Darum heisst sie «leistungsabhängig».
+W Der Lötschberg war der erste fertige Basistunnel der NEAT. :: Er ging 2007 auf, der Gotthard 2016, der Ceneri 2020.
+F Die LSVA gilt nur auf Autobahnen. :: Sie gilt auf allen Strassen der Schweiz.
+F Ausländische Lastwagen zahlen eine höhere LSVA als schweizerische. :: Der Ansatz ist für alle gleich.
+C Güter von der Strasse auf die Schiene bringen heisst ___. :: Verlagerung | Verkehrsverlagerung :: Etwas an einen anderen Ort legen
+O Ordne nach der Zeit :: Alpeninitiative angenommen :: LSVA eingeführt :: Lötschberg-Basistunnel offen :: Gotthard-Basistunnel offen :: Ceneri-Basistunnel offen
+B Zwei Lastwagen im Vergleich :: Ein alter Lastwagen (3,26 Rappen) und ein sauberer (2,39 Rappen) fahren je 200 km. Beide haben 30 Tonnen zulässiges Gesamtgewicht. Wie viel spart der saubere? :: 52.20 Franken
+B> Tonnen mal Kilometer :: 200 \cdot 30 = 6000
+B> Alter Lastwagen :: 6000 \cdot 3{,}26 = 19\,560 \text{ Rappen} = 195{,}60 \text{ Fr.}
+B> Sauberer Lastwagen :: 6000 \cdot 2{,}39 = 14\,340 \text{ Rappen} = 143{,}40 \text{ Fr.}
+B> Unterschied :: 195{,}60 - 143{,}40 = 52{,}20 \text{ Fr.}
+TPL {"id":"t1","title":"LSVA einer Fahrt","skill":"LSVA berechnen","difficulty":1,"text":"Ein Lastwagen der Klasse Euro 0 bis 5 hat ${m}$ Tonnen zulässiges Gesamtgewicht und fährt ${s}$ km durch die Schweiz. Der Ansatz ist $3{,}26$ Rappen pro Tonne und Kilometer. Wie viele Franken LSVA zahlt er?","params":[{"name":"m","min":18,"max":40,"step":2,"exclude":[]},{"name":"s","min":50,"max":350,"step":50,"exclude":[]}],"derived":[{"name":"t","expr":"m*s"},{"name":"a","expr":"m*s*3.26/100"}],"constraints":[],"answers":[{"label":"LSVA in Franken","kind":"number","exprs":["a"],"vars":[],"display":"{a}"}],"hint":"Multipliziere Kilometer, Tonnen und Ansatz. Das Ergebnis steht in Rappen.","steps":["Tonnen mal Kilometer: ${m} \\cdot {s} = {t}$.","Mal Ansatz, geteilt durch 100: ${t} \\cdot 3{,}26 : 100 = {a}$ Franken."]}
+TPL {"id":"t2","title":"Ersparnis mit Euro 6","skill":"Ansätze vergleichen","difficulty":2,"text":"Ein Lastwagen mit ${m}$ Tonnen zulässigem Gesamtgewicht fährt ${s}$ km. Wie viele Franken spart er mit Euro 6 ($2{,}39$ Rappen) gegenüber der teuersten Klasse ($3{,}26$ Rappen)?","params":[{"name":"m","min":20,"max":40,"step":2,"exclude":[]},{"name":"s","min":100,"max":400,"step":50,"exclude":[]}],"derived":[{"name":"t","expr":"m*s"},{"name":"d","expr":"m*s*0.87/100"}],"constraints":[],"answers":[{"label":"Ersparnis in Franken","kind":"number","exprs":["d"],"vars":[],"display":"{d}"}],"hint":"Rechne zuerst den Unterschied der beiden Ansätze aus.","steps":["Unterschied: $3{,}26 - 2{,}39 = 0{,}87$ Rappen.","Tonnen mal Kilometer: ${m} \\cdot {s} = {t}$.","Ersparnis: ${t} \\cdot 0{,}87 : 100 = {d}$ Franken."]}
+Z Was verlangt die Alpeninitiative?
++ alpenquerende Güter auf die Bahn
+- eine zweite Autobahn durch den Gotthard
+- keine Züge mehr durch die Alpen
+! Der Ausbau von Strassen für den Transit ist sogar untersagt.
+X Ein Lastwagen mit 20 Tonnen fährt 150 km zum Ansatz 3,26 Rappen. Wie hoch ist die LSVA?
++ 97.80 Franken
+- 9.78 Franken
+- 9780 Franken
+- 65.20 Franken
+! $150 \cdot 20 \cdot 3{,}26 = 9780$ Rappen, also 97.80 Franken.
+X Welche beiden Mittel ziehen am gleichen Strick?
++ NEAT macht die Bahn besser, LSVA macht die Strasse teurer
+- NEAT macht die Strasse breiter, LSVA macht die Bahn teurer
+- NEAT verbietet Lastwagen, LSVA verbietet Güterzüge
+! Anreiz auf der einen Seite, Kosten auf der anderen.
+X Welche Reihenfolge der Eröffnungen stimmt?
++ Lötschberg, Gotthard, Ceneri
+- Gotthard, Lötschberg, Ceneri
+- Ceneri, Gotthard, Lötschberg
+! 2007, 2016 und 2020.
+X Welche Aussage zur Verlagerungspolitik ist richtig?
++ Das Ziel von 650 000 Fahrten ist noch nicht erreicht
+- Seit 2016 fährt kein Lastwagen mehr über die Alpen
+- Die LSVA wurde nach dem Bau der NEAT abgeschafft
+! Die Instrumente wirken, aber zu schwach für das Ziel.

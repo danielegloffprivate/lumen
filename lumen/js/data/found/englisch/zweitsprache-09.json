@@ -30,6 +30,16 @@
     "kind": "url",
     "name": "Wikipedia – Inversion (Sprache)",
     "url": "https://de.wikipedia.org/wiki/Inversion_(Sprache)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Erörterung",
+    "url": "https://de.wikipedia.org/wiki/Erörterung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Essay",
+    "url": "https://de.wikipedia.org/wiki/Essay"
    }
   ]
  },
@@ -738,6 +748,316 @@
       "hard": []
      },
      "beyond": "Nominalisierung, zusammenfassende Wörter, Adverb-Adjektiv-Paare"
+    },
+    {
+     "title": "A model essay from plan to last line",
+     "lernziele": [
+      "zweitsprache-09"
+     ],
+     "sources": [
+      {
+       "source": 6,
+       "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
+      },
+      {
+       "source": 7,
+       "location": "Wikipedia – Essay, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**The task.** “Boredom is a waste of time.” Discuss. (350 to 400 words.) The model essay below is in quotation marks. Read it once without stopping. Then read the comments.",
+      "**The plan.** Writer's opinion: a little boredom is good for us. **1** Introduction: scene, question, opinion. **2** The other side. **3** My first argument: rest. **4** My strongest argument: ideas. **5** Conclusion: answer and outlook. The other side comes **first**, and my best argument comes **last**, because readers remember the end best.",
+      "**Title and paragraph 1.** “**In Praise of Boredom.** The bus is late, the battery is dead, and there is nothing to look at but the rain. For many of us, such a moment feels almost unbearable. We have become so used to filling every spare minute that doing nothing looks like a failure. But is boredom really a waste of time? I believe that it is, on the contrary, something we ought to protect.”",
+      "**Why it is there.** The introduction leads the reader to the topic: a **scene** everybody knows, a **general thought**, the **question** of the task, the writer's **answer**. The arguments wait for the main part. The title does not repeat the task. It makes you curious and already shows the direction."
+     ],
+     "intro": {
+      "hook": "Rules for essays are easy to read and hard to picture. So here is a whole one, taken apart.",
+      "why": "",
+      "goals": [
+       "You can plan an essay of 350 to 400 words and say what each paragraph has to do."
+      ]
+     },
+     "keyPoints": [
+      "Other side first, best argument last, and every paragraph has one job."
+     ],
+     "examples": [
+      {
+       "concept": "Opinion in the plan",
+       "example": "A little boredom is good for us."
+      },
+      {
+       "concept": "Title",
+       "example": "In Praise of Boredom (not: “Essay about boredom”)"
+      },
+      {
+       "concept": "Words per paragraph",
+       "example": "about 65 – 70 – 75 – 95 – 65, together about 370"
+      }
+     ],
+     "story": {
+      "title": "A model essay from plan to last line",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Paragraphs 2 and 3: the other side, then mine",
+        "narration": [
+         "**Paragraph 2.** “Admittedly, there is a strong case against boredom. Nobody enjoys a lesson that never seems to end, and people who are bored for weeks, for instance because they have lost their job, may become deeply unhappy. Moreover, a phone can turn ten empty minutes into something useful: we can learn vocabulary, follow the news or write to a friend. Seen in this way, boredom is simply a problem that technology has solved.”",
+         "**Its job:** to be fair to the other side. **Admittedly** (zugegeben) signals that this is not the writer's own opinion. The strongest counterargument comes first.",
+         "**Paragraph 3.** “However, this view overlooks how tiring constant entertainment can be. Someone who checks messages at breakfast, watches videos on the train and listens to podcasts while cooking never gives the mind a break. Having spent a whole evening in front of a screen, I often feel more exhausted than before. An empty half-hour, by contrast, costs nothing and allows us to slow down. What seems to be lost time may in fact be rest.”",
+         "**Its job:** to turn round with **However** and give the first argument: claim, example, personal experience, result."
+        ],
+        "challenge": {
+         "prompt": "“…, there is a strong case against my view.” Which word tells the reader “I concede this point”?",
+         "options": [
+          "Admittedly",
+          "Moreover",
+          "Simply"
+         ],
+         "answer": 0,
+         "explain": "Admittedly = zugegeben. Moreover only adds another point."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "A paragraph about rest ends: “What seems to be lost time may in fact be rest.” What is this last sentence for?",
+          "options": [
+           "It gives a new example.",
+           "It presents the other side again.",
+           "It sums up the argument."
+          ],
+          "answer": 2,
+          "explain": "The result “lost time may be rest” closes the argument."
+         },
+         {
+          "type": "gap",
+          "prompt": "Complete with the linking word that turns against what was said before: “___, this view overlooks an important point.” (jedoch, h…)",
+          "answers": [
+           "however"
+          ],
+          "hint": "",
+          "explain": "However stands at the beginning, followed by a comma.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Paragraph 4: the strongest argument",
+        "narration": [
+         "**Paragraph 4.** “Even more importantly, boredom makes us active. Children who complain that there is nothing to do will, sooner or later, turn a cardboard box into a castle. The same is true of adults: it is often under the shower or on a long walk that the solution to a problem suddenly appears. As long as somebody else provides the entertainment, there is no need to invent anything. Only when the stream of pictures stops do we begin to hear our own thoughts. If we never allowed ourselves to be bored, we would probably have fewer ideas.”",
+         "**Its job:** to convince. It is the longest paragraph. **Even more importantly** announces the climb. First the claim, then **two examples** (children, adults), then the **reason**, then what would happen **without** boredom. Normally an argument goes claim (Behauptung), **reason, example**. Here the examples come first because they are easy to picture.",
+         "**The language.** One emphasis (**it is … that**), one inversion (**Only when … do we begin**), one conditional (**If we never allowed …, we would**). Each of them appears **once**."
+        ],
+        "challenge": {
+         "prompt": "One paragraph says all three things. Which one is the claim?",
+         "options": [
+          "A cardboard box becomes a castle.",
+          "The solution appears under the shower.",
+          "Boredom makes us active."
+         ],
+         "answer": 2,
+         "explain": "The other two are examples. They support the claim."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Why does the strongest argument for your own opinion come last in the main part?",
+          "options": [
+           "Because it is the weakest one.",
+           "Because it belongs to the other side.",
+           "Because readers remember the end best."
+          ],
+          "answer": 2,
+          "explain": "For your own side you climb from weak to strong."
+         },
+         {
+          "type": "gap",
+          "prompt": "Complete the inversion: Only when the noise stopped ___ we hear the birds. (auxiliary, past)",
+          "answers": [
+           "did",
+           "could"
+          ],
+          "hint": "",
+          "explain": "After only when at the beginning, the main clause has the word order of a question: did we hear.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Paragraph 5: the conclusion",
+        "narration": [
+         "**Paragraph 5.** “To sum up, endless boredom is certainly harmful, but a small daily dose of it is not a waste of time. It gives us rest and, above all, room for ideas of our own. Perhaps we should therefore leave our phones in our pockets now and then. The next time the bus is late, we might simply watch the rain and see what comes to mind.”",
+         "**Its job:** to answer the question. The first sentence gives something to **both sides**. The second repeats the two arguments in a few words. Then come a **suggestion** and a picture that goes back to the **bus and the rain** from the beginning. So the circle closes.",
+         "**Your turn.** Take another statement, for example “Cities should be free of cars.” Write only the **five lines of the plan**. That takes five minutes and is the best training there is."
+        ],
+        "challenge": {
+         "prompt": "The essay begins with a late bus in the rain. It ends: “The next time the bus is late, we might simply watch the rain.” How does this close the circle?",
+         "options": [
+          "It adds a third argument to the other two.",
+          "It repeats the title in different words.",
+          "It returns to the scene from the introduction."
+         ],
+         "answer": 2,
+         "explain": "The late bus and the rain were the opening scene."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "An essay in praise of boredom ends with its conclusion. Which sentence would be wrong there, because it adds something new?",
+          "options": [
+           "All in all, a little boredom does us good.",
+           "Moreover, boredom saves electricity.",
+           "Perhaps we should put the phone away."
+          ],
+          "answer": 1,
+          "explain": "That would be a new argument. It belongs in the main part."
+         },
+         {
+          "type": "gap",
+          "prompt": "Complete (zusammenfassend, three words): “___, boredom has its value.”",
+          "answers": [
+           "to sum up",
+           "all in all"
+          ],
+          "hint": "",
+          "explain": "To sum up (or: all in all) introduces the conclusion.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "main part",
+       "definition": "the middle of an essay with the arguments (Hauptteil)"
+      },
+      {
+       "term": "counterargument",
+       "definition": "an argument against your own opinion (Gegenargument)"
+      },
+      {
+       "term": "outlook",
+       "definition": "a last look into the future (Ausblick)"
+      },
+      {
+       "term": "to concede",
+       "definition": "to admit that the other side is partly right (einräumen)"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "The introduction should lead to the question of the essay.",
+       "isTrue": true,
+       "explain": "The reader must know what will be discussed."
+      },
+      {
+       "statement": "A good argument has a claim, a reason and an example.",
+       "isTrue": true,
+       "explain": "A claim alone does not convince anybody."
+      },
+      {
+       "statement": "The strongest argument for your own opinion should come first.",
+       "isTrue": false,
+       "explain": "Readers remember the end best, so it comes last."
+      },
+      {
+       "statement": "The conclusion is the right place for a new argument.",
+       "isTrue": false,
+       "explain": "It answers the question with the arguments that are already there."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "What does the writer of the model essay do right after the introduction?",
+       "options": [
+        "She tells a funny story.",
+        "She gives her strongest argument.",
+        "She shows the other side fairly."
+       ],
+       "answer": 2,
+       "explain": "The second paragraph contains the counterarguments."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "The paragraph with the other side contains a ___. (Gegenargument, one word)",
+       "answer": "counterargument",
+       "hint": "Two parts, written as one word.",
+       "exact": true
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "The order of this model essay",
+       "items": [
+        "introduction with scene and question",
+        "the other side",
+        "the first own argument",
+        "the strongest own argument",
+        "conclusion with outlook"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "You think that homework is useful. Which argument do you put at the end of the main part?",
+       "options": [
+        "the strongest one against homework",
+        "your weakest one for homework",
+        "your strongest one for homework"
+       ],
+       "answer": 2,
+       "explain": "Your own side climbs from weak to strong."
+      },
+      {
+       "question": "Which title is best for an essay on the statement “Travel makes us better people”?",
+       "options": [
+        "My Essay",
+        "Travel Makes Us Better People",
+        "Wiser with Every Mile?"
+       ],
+       "answer": 2,
+       "explain": "It shows the topic and makes you curious. The others say nothing or only repeat the task."
+      },
+      {
+       "question": "Which beginning leads to the topic best, if the task is about noise in cities?",
+       "options": [
+        "In this text I will write about noise and give arguments.",
+        "To sum up, noise in cities is a serious problem.",
+        "It is six in the morning, and the first lorry is already roaring past."
+       ],
+       "answer": 2,
+       "explain": "A scene makes the reader see and hear the topic. To sum up belongs in the conclusion."
+      },
+      {
+       "question": "Put in order: a) claim b) example c) reason. Which order does a typical argument follow?",
+       "options": [
+        "b – c – a",
+        "c – b – a",
+        "a – c – b"
+       ],
+       "answer": 2,
+       "explain": "First say what you think, then why, then show it with an example."
+      },
+      {
+       "question": "Which sentence concedes a point to the other side?",
+       "options": [
+        "Therefore, cars should be banned.",
+        "It is true that some people need a car.",
+        "Above all, cars are noisy and dangerous."
+       ],
+       "answer": 1,
+       "explain": "It is true that … admits a point, like admittedly."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     },
+     "beyond": "the essay itself (written for this app, like its examples), the number of words per paragraph, the advice on the title, giving your opinion already in the introduction and the comments on the language"
     }
    ]
   }

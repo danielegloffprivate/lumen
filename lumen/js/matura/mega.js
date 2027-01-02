@@ -166,7 +166,7 @@ export async function startStep(step) {
 /** "Go on" with a block you picked yourself: its next step becomes the one of the Mega Story. Resolves to its address.
     x: the subject in the plan, next: { ...the step from blockWork(), block }. */
 export async function goOnWith(plan, x, next) {
-  const step = { ...learnStep({}, { ...x, next }), isNew: x.ready.some((r) => r.block.id === next.block.id) }, ep = await episodeToday(plan);
+  const step = { ...learnStep({}, { ...x, next }), isNew: [...x.ready, ...x.waiting].some((r) => r.block.id === next.block.id) }, ep = await episodeToday(plan);
   if (ep.state === 'new') await beginEpisode(ep, plan);
   await startStep({ ...step, subject: x.subject });
   await patchEpisode({ shownAt: Date.now() });

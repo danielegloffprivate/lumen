@@ -80,6 +80,41 @@
     "kind": "url",
     "name": "Wikipedia – Oral History",
     "url": "https://de.wikipedia.org/wiki/Oral_History"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Freiheitsbaum",
+    "url": "https://de.wikipedia.org/wiki/Freiheitsbaum"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Phrygische Mütze",
+    "url": "https://de.wikipedia.org/wiki/Phrygische_Mütze"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Nationalallegorie",
+    "url": "https://de.wikipedia.org/wiki/Nationalallegorie"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Uncle Sam",
+    "url": "https://de.wikipedia.org/wiki/Uncle_Sam"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Politische Farbe",
+    "url": "https://de.wikipedia.org/wiki/Politische_Farbe"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Bedeutungsperspektive",
+    "url": "https://de.wikipedia.org/wiki/Bedeutungsperspektive"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – The Rhodes Colossus",
+    "url": "https://de.wikipedia.org/wiki/The_Rhodes_Colossus"
    }
   ]
  },
@@ -1007,6 +1042,324 @@
       "hard": []
      },
      "beyond": "die Reihenfolge beim Lesen; absolute und relative Werte im Vergleich"
+    },
+    {
+     "title": "Symbole auf Plakaten und Karikaturen",
+     "lernziele": [
+      "geschichte-40"
+     ],
+     "sources": [
+      {
+       "source": 16,
+       "location": "Wikipedia – Freiheitsbaum, CC BY-SA 4.0"
+      },
+      {
+       "source": 17,
+       "location": "Wikipedia – Phrygische Mütze, CC BY-SA 4.0"
+      },
+      {
+       "source": 18,
+       "location": "Wikipedia – Nationalallegorie, CC BY-SA 4.0"
+      },
+      {
+       "source": 19,
+       "location": "Wikipedia – Uncle Sam, CC BY-SA 4.0"
+      },
+      {
+       "source": 20,
+       "location": "Wikipedia – Politische Farbe, CC BY-SA 4.0"
+      },
+      {
+       "source": 21,
+       "location": "Wikipedia – Bedeutungsperspektive, CC BY-SA 4.0"
+      },
+      {
+       "source": 22,
+       "location": "Wikipedia – The Rhodes Colossus, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Plakate und Karikaturen müssen schnell wirken. Darum benutzen sie **Symbole**: Zeichen, die für etwas anderes stehen. Die Leute von damals verstanden sie sofort. Du musst sie lernen wie Vokabeln.",
+      "**Freiheit:** der **Freiheitsbaum** und die rote **phrygische Mütze**, auch Jakobinermütze genannt. **Staaten:** Figuren wie Marianne oder **Uncle Sam** und Tiere wie der russische **Bär**.",
+      "**Grösse:** Ein Riese ist nicht wirklich gross, sondern **mächtig** oder wichtig. **Farbe:** Rot steht oft für die Arbeiterbewegung und den Sozialismus.",
+      "Geh in vier Schritten vor: **1.** Beschreibe, was du siehst. **2.** Benenne die Symbole. **3.** Achte auf Grösse, Platz und Farbe. **4.** Sag, was das Bild behauptet. Prüfe dann **Jahr und Herkunft**: Dasselbe Zeichen kann anderswo etwas anderes bedeuten."
+     ],
+     "intro": {
+      "hook": "Ein Bär sitzt auf einem Hahn. Wer die Zeichen kennt, liest darin eine ganze Schlagzeile.",
+      "why": "",
+      "goals": [
+       "Du erkennst häufige Symbole auf Plakaten und Karikaturen und deutest Tiere, Figuren, Farben und Grössen."
+      ]
+     },
+     "keyPoints": [
+      "Freiheitsbaum und phrygische Mütze: Freiheit, Revolution, Republik",
+      "Marianne: Frankreich, Michel: Deutschland, John Bull: England, Uncle Sam: USA",
+      "Bär: Russland, Hahn: Frankreich, Löwe: Grossbritannien, Adler: Deutschland oder USA",
+      "Grösse zeigt Macht",
+      "Zuerst beschreiben, dann deuten"
+     ],
+     "examples": [
+      {
+       "concept": "Karikatur von 1892",
+       "example": "Die Zeitschrift «Punch» zeigt Cecil Rhodes, einen britischen Kolonialpolitiker, als Riesen. Ein Fuss steht im Süden Afrikas, der andere in Ägypten. In den Händen hält er ein Telegrafenkabel. Gemeint ist: Ein Mann will einen ganzen Kontinent beherrschen. Der Zeichner verspottet diese Überheblichkeit."
+      }
+     ],
+     "story": {
+      "title": "Symbole auf Plakaten und Karikaturen",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Baum und Mütze",
+        "narration": [
+         "Der Brauch begann 1765 in **Boston**: An einer Ulme protestierte man gegen britische Steuern. In Frankreich stellte man ab 1790 **Freiheitsbäume** auf, schmückte sie blau-weiss-rot und tanzte darum. 1798 standen solche Bäume auch in der **Schweiz**.",
+         "Die **phrygische Mütze** hielt man für die Mütze befreiter Sklaven im alten Rom. Das war ein Irrtum, aber das Zeichen blieb. Für Gegner der Revolution stand dieselbe Mütze für die **Schreckensherrschaft**."
+        ],
+        "challenge": {
+         "prompt": "Ein Bild von 1798 zeigt Menschen, die um einen Baum mit roter Mütze tanzen. Was feiern sie?",
+         "options": [
+          "Den Beginn der Ernte",
+          "Die Freiheit und die Revolution",
+          "Die Krönung eines neuen Königs in Paris"
+         ],
+         "answer": 1,
+         "explain": "Baum und Mütze sind Zeichen der Revolution. Ein Maibaum sieht ähnlich aus, trägt aber keine solche Mütze."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Ein königstreuer Zeichner setzt 1793 einem Mörder die phrygische Mütze auf. Was will er sagen?",
+          "options": [
+           "Die Revolution bringt allen die Freiheit",
+           "Die Revolution ist blutig und gefährlich",
+           "Der Mörder stammt aus dem alten Rom"
+          ],
+          "answer": 1,
+          "explain": "Dasselbe Symbol kann loben oder anklagen. Es kommt darauf an, wer zeichnet."
+         },
+         {
+          "type": "gap",
+          "prompt": "Der geschmückte Baum der Revolution heisst ___.",
+          "answers": [
+           "Freiheitsbaum"
+          ],
+          "hint": "Ein grosses Ziel der Revolution steckt im Wort.",
+          "explain": "In Frankreich soll es 1792 schon in rund 60 000 Orten einen gegeben haben."
+         }
+        ]
+       },
+       {
+        "heading": "Wer ist wer?",
+        "narration": [
+         "Ein Staat lässt sich schlecht zeichnen. Darum bekommt er ein Gesicht: **Marianne** (Frankreich), der **Michel** (Deutschland), **John Bull** (England), **Uncle Sam** (USA, älterer Mann mit Ziegenbart und Zylinder) oder **Helvetia** (Schweiz).",
+         "Oder ein Tier: **Bär** (Russland), **Hahn** (Frankreich), **Löwe** oder Bulldogge (Grossbritannien), **Drache** (China). Vorsicht beim **Adler**: Er steht für Deutschland, aber auch für die USA. Dann helfen Fahne, Jahr und Beschriftung."
+        ],
+        "challenge": {
+         "prompt": "Auf einer Karikatur zieht ein Bär an einem Teppich, den ein Löwe festhält. Welcher Streit ist gemeint?",
+         "options": [
+          "Frankreich gegen China",
+          "Deutschland gegen die USA",
+          "Russland gegen Grossbritannien"
+         ],
+         "answer": 2,
+         "explain": "Der Bär steht für Russland, der Löwe für Grossbritannien. Beide stritten zum Beispiel um Persien."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Warum reicht es nicht, auf einem Bild einen Adler zu erkennen?",
+          "options": [
+           "Er ist auf Bildern nur ein Schmuck ohne Bedeutung",
+           "Er steht immer für die Kirche",
+           "Mehrere Staaten benutzen ihn als Zeichen"
+          ],
+          "answer": 2,
+          "explain": "Deutschland und die USA führen ihn beide. Du brauchst weitere Hinweise im Bild."
+         },
+         {
+          "type": "choice",
+          "prompt": "Der deutsche Michel trägt 1848 eine Schlafmütze. Was wird kritisiert?",
+          "options": [
+           "Die Deutschen verschlafen ihre Revolution",
+           "Die Deutschen arbeiten sogar in der Nacht noch",
+           "Die Deutschen tragen veraltete Kleider"
+          ],
+          "answer": 0,
+          "explain": "Die Schlafmütze ist ein spöttisches Gegenbild zur Jakobinermütze der Franzosen."
+         }
+        ]
+       },
+       {
+        "heading": "Gross und klein, rot und schwarz",
+        "narration": [
+         "Schon im alten Ägypten malte man Götter und Herrscher **grösser** als ihre Untertanen. Auf Plakaten gilt das bis heute. Frag dich: Wer ist gross, wer klein? Wer steht oben, wer wird zertreten?",
+         "Auch Farben sprechen. **Rot**: Arbeiterbewegung, Sozialdemokratie, Kommunismus. **Schwarz**: bei den italienischen Faschisten die Farbe ihrer Hemden. Feste Regeln sind das nicht: In den **USA** ist Rot die Farbe der konservativen Republikaner."
+        ],
+        "challenge": {
+         "prompt": "Was behauptet die gezeichnete Karikatur über die Fabrik?",
+         "options": [
+          "Sie hat viel mehr Macht als die Leute im Dorf",
+          "Ihre Gebäude sind höher als die Häuser im Dorf",
+          "Ihre Arbeiter sind grösser als die Leute im Dorf"
+         ],
+         "answer": 0,
+         "explain": "Grösse meint hier Macht. Wer sie wörtlich nimmt, liest am Bild vorbei."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Ein Plakat aus Europa von 1919 zeigt einen Riesen in Rot, der die Ketten eines Arbeiters sprengt. Wofür wirbt es vermutlich?",
+          "options": [
+           "Für eine sozialistische Partei",
+           "Für die Rückkehr des Königs",
+           "Für die Republikaner in den USA"
+          ],
+          "answer": 0,
+          "explain": "Rot und befreite Arbeiter passen zum Sozialismus. Die Republikaner sind eine Partei in den USA."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Symbol",
+       "definition": "Zeichen, das für einen Gedanken, eine Gruppe oder einen Staat steht"
+      },
+      {
+       "term": "Freiheitsbaum",
+       "definition": "geschmückter Baum als Zeichen der Freiheit, vor allem in der Französischen Revolution"
+      },
+      {
+       "term": "phrygische Mütze",
+       "definition": "Zipfelmütze, von den Jakobinern als Zeichen der Freiheit getragen; auch Jakobinermütze"
+      },
+      {
+       "term": "Nationalallegorie",
+       "definition": "Figur oder Tier, das einen Staat verkörpert, zum Beispiel Marianne oder Uncle Sam"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Dieselbe Mütze konnte Freiheit oder Schrecken bedeuten.",
+       "isTrue": true,
+       "explain": "Anhänger und Gegner der Revolution sahen sie verschieden."
+      },
+      {
+       "statement": "In einer Karikatur sagt die Grösse einer Figur etwas über ihre Macht.",
+       "isTrue": true,
+       "explain": "Das Prinzip ist sehr alt: Schon in Ägypten malte man Herrscher grösser."
+      },
+      {
+       "statement": "Der Hahn steht auf Karikaturen für Russland.",
+       "isTrue": false,
+       "explain": "Er steht für Frankreich. Für Russland steht der Bär."
+      },
+      {
+       "statement": "Rot bedeutet in jedem Land dieselbe politische Richtung.",
+       "isTrue": false,
+       "explain": "In den USA steht Rot für die konservativen Republikaner."
+      },
+      {
+       "statement": "Die phrygische Mütze trugen die befreiten Sklaven in Rom tatsächlich.",
+       "isTrue": false,
+       "explain": "Die Jakobiner glaubten das. Die Sklaven trugen eine andere Filzkappe."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Figur steht für Frankreich?",
+       "options": [
+        "Marianne",
+        "John Bull",
+        "Helvetia"
+       ],
+       "answer": 0,
+       "explain": "John Bull steht für England, Helvetia für die Schweiz."
+      },
+      {
+       "question": "Was ist eine Nationalallegorie?",
+       "options": [
+        "Ein Lied, das einen Staat feiert",
+        "Ein Bündnisvertrag zwischen mehreren Staaten",
+        "Eine Figur, die einen Staat verkörpert"
+       ],
+       "answer": 2,
+       "explain": "Auch Tiere wie Hahn oder Bär können diese Rolle haben."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Der ältere Mann mit Ziegenbart und Zylinder heisst Uncle ___.",
+       "answer": "Sam",
+       "hint": "Seine Initialen passen zu «United States»."
+      },
+      {
+       "sentence": "Auf Karikaturen steht der Bär für ___.",
+       "answer": "Russland",
+       "hint": "Das grösste Land der Erde."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Schritte beim Lesen einer Karikatur.",
+       "items": [
+        "Beschreiben, was zu sehen ist",
+        "Symbole benennen",
+        "Grösse, Platz und Farbe beachten",
+        "Aussage formulieren"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Ein Plakat zeigt Uncle Sam mit ausgestrecktem Finger und dem Text «Ich will dich für die Armee». Was ist seine Absicht?",
+       "options": [
+        "Junge Männer sollen sich melden",
+        "Die Regierung soll verspottet werden",
+        "Die Armee soll abgeschafft werden"
+       ],
+       "answer": 0,
+       "explain": "Es ist ein Werbeplakat der Regierung. Uncle Sam spricht für den Staat."
+      },
+      {
+       "question": "Eine französische Karikatur von 1900 zeigt einen kleinen Hahn vor einem riesigen Adler mit deutschem Helm. Welche Deutung passt?",
+       "options": [
+        "Frankreich verspottet die Schwäche Deutschlands",
+        "Frankreich fühlt sich vom starken Deutschland bedroht",
+        "Frankreich feiert ein Bündnis mit den USA"
+       ],
+       "answer": 1,
+       "explain": "Der Helm klärt, welcher Adler gemeint ist. Der Grössenunterschied zeigt das Machtgefälle."
+      },
+      {
+       "question": "Womit beginnst du die Deutung eines Plakats?",
+       "options": [
+        "Ich sage, ob mir das Plakat gefällt",
+        "Ich beschreibe, was zu sehen ist",
+        "Ich erkläre die Absicht des Zeichners"
+       ],
+       "answer": 1,
+       "explain": "Wer zu früh deutet, übersieht Einzelheiten."
+      },
+      {
+       "question": "Zwei Karikaturen zeigen denselben Politiker, einmal als Riesen, einmal als Zwerg. Was folgt daraus?",
+       "options": [
+        "Eine der beiden Karikaturen ist gefälscht",
+        "Der Politiker war in einem Jahr gewachsen",
+        "Die Zeichner beurteilen seine Macht verschieden"
+       ],
+       "answer": 2,
+       "explain": "Karikaturen zeigen Ansichten. Beide können echte Quellen sein."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     },
+     "beyond": "Die Zeichnung mit dem Riesen und die Bilder in den Aufgaben sind erfunden. Die vier Schritte beim Lesen sind eine übliche Regel."
     }
    ]
   }

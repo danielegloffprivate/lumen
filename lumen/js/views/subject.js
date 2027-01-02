@@ -16,9 +16,9 @@ import { saveDraft, loadDraft, clearDraft } from '../core/drafts.js';
 import { db } from '../core/db.js';
 import { loadMatura, subjectState, normalizeTrial, swissGrade, topicBlocks } from '../matura/model.js';
 import { checkCoverage, extractTrial, manualTrialPrompt } from '../matura/ai.js';
-import { getCourses, orderBlocks } from '../matura/course.js';
+import { getCourses, orderBlocks, waitsOn } from '../matura/course.js';
 import { getRhythm, applyOrder } from '../matura/rhythm.js';
-import { subjectWork, fmtMin } from '../matura/plan.js';
+import { subjectWork, loadPlan, fmtMin } from '../matura/plan.js';
 import { getMega } from '../matura/mega.js';
 import { mark, subjectKey } from './subject-mark.js';
 import { OFFICIAL } from '../data/matura.js';
@@ -69,10 +69,12 @@ export default async function subjectView(root, { slot }) {
 }
 
 /* ---------------- Topics ---------------- */
-/** The next step here, in the same order as the Mega Story. */
+/** The next step here, the same as in the Mega Story. waits: what it should wait for, see waitsOn. */
 async function nextHere({ subject, st, prog }) {
   if (!st.blocks.length) return null;
   try {
+    const { plan } = await loadPlan(), x = plan.subjects?.find((y) => y.subject.slot === subject.slot);
+    if (x && !x.over) return x.next && { ...x.next, waits: waitsOn(plan, x, prog) };
     const [courses, rhythm, mega] = await Promise.all([getCourses(), getRhythm(), getMega()]);
     const blocks = applyOrder(orderBlocks(st.blocks, st.topics, courses[subject.slot]), rhythm.order?.[subject.slot]);
     return subjectWork(blocks, prog, 1, mega, rhythm).next;
@@ -110,6 +112,7 @@ async function topicsTab(body, ctx) {
   if (step) {
     body.append(h('a', { class: 'mega-btn go-on', href: step.href }, h('b', null, begun ? 'Continue' : 'Start'),
       h('span', { lang }, step.block.title), h('span', null, `${step.label}${step.min ? `, about ${fmtMin(step.min)}` : ''}`)));
+    if (step.waits) body.append(h('p', { class: 'small muted' }, 'Easier after ', h('span', { lang: 'de' }, `${step.waits.title} (${step.waits.subject.name})`), '. The Mega Story does that first.'));
   } else {
     body.append(h('p', { class: 'row' }, icon('award'), 'Every block here is complete. The Mega Story brings the questions back from time to time.'));
   }

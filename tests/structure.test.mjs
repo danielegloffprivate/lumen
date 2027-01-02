@@ -6,7 +6,7 @@ import { app, context, db, emptyDevice, student } from './app.mjs';
 await app('games/index.js');
 const store = await app('core/store.js'), mega = await app('matura/mega.js'), memory = await app('core/memory.js');
 const { findWeak, recalled } = await app('matura/weak.js'), { WEAK } = await app('matura/structure.js');
-const { afterStep } = await app('matura/choose.js'), { orderBlocks, getCourses } = await app('matura/course.js');
+const { afterStep } = await app('matura/choose.js'), { orderBlocks, getCourses, waitsOn } = await app('matura/course.js');
 const DAY = 864e5, NOW = new Date(2026, 10, 10, 9).getTime(), DATES = { part1: '2027-08-20', part2: '2027-08-20' };
 const at = (ms) => { mock.timers.reset(); mock.timers.enable({ apis: ['Date'], now: ms }); };
 before(async () => { at(NOW); await emptyDevice(); await student(['chemie', 'biologie'], DATES); });
@@ -144,6 +144,33 @@ test('the order of the blocks is fixed: one Lernziel after the other, nothing be
     assert.equal(new Set(topics).size, topics.length, `${x.subject.slot}: a Lernziel is cut apart`);
     assert.deepEqual(orderBlocks([...x.st.blocks].reverse(), x.st.topics, courses[x.subject.slot]).map((b) => b.id), order.map((b) => b.id));
   }
+});
+
+test('a block waits until the other subject has taught what it needs; nothing waits for a subject you do not take', async () => {
+  const SF = 'sf-physik-am', load = async (subjects) => { at(NOW); await emptyDevice(); await student(subjects, DATES, { schwerpunkt: SF }); return (await context()).plan; };
+  const alone = await load([SF]);
+  assert.equal(alone.subjects[0].waiting.length, 0);
+  let plan = await load(['mathematik', SF]);
+  const of = (id) => plan.subjects.find((x) => x.subject.optionId === id), names = (list) => list.map((s) => s.block.id);
+  const lz = (o, n) => of(o).blocks.filter((b) => b.topicId === `rm-${o}-${o}-${n}`).map((b) => b.id);
+  const [euler] = lz(SF, '31'), derive = lz('mathematik', '36');
+  assert.ok(names(of(SF).waiting).includes(euler) && !names(of(SF).ready).includes(euler));
+  assert.ok(plan.waits.get(euler).has(derive.at(-1)), 'Euler’s method waits for the derivatives');
+  const maths = of('mathematik').blocks.map((b) => b.id), need = of('mathematik').needed;
+  assert.ok(need.size < maths.length && maths.slice(0, need.size).every((id) => need.has(id)), 'what others wait for comes first');
+  // Everything of the Schwerpunktfach that is open is done: only mathematics is left to choose, and the screen says why.
+  for (const s of of(SF).ready) await finish(s.block.id);
+  for (let i = 0; i < 3; i++) { ({ plan } = await context()); for (const s of of(SF).ready) await finish(s.block.id); }
+  ({ plan } = await context());
+  assert.equal(of(SF).ready.length, 0);
+  assert.equal(waitsOn(plan, of(SF), new Map()).subject.optionId, 'mathematik');
+  const wanted = of(SF).waiting[0].block.id, ids = [...plan.waits.get(wanted)];
+  for (const id of ids) await finish(id);
+  ({ plan } = await context());
+  assert.equal(of(SF).ready[0].block.id, wanted, 'now it opens');
+  await mega.pickSubject(of(SF).subject.slot);
+  for (let i = 0, s; i < 20; i++) { s = await next(); if (s.kind === 'questions') { await mega.roundDone(); continue; } if (s.isNew) { assert.equal(s.block.id, wanted); return; } await mega.startStep(s); if (s.block) await finish(s.block.id); await mega.pickSubject(of(SF).subject.slot); }
+  assert.fail('the block never came');
 });
 
 test('a skipped round stays skipped when everything is done; your own order wins over the Lernziel', async () => {

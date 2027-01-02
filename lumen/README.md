@@ -47,7 +47,7 @@ Everything is stored on the device: topics, blocks, files and progress in Indexe
 - `choose.js` has one small function per rule, `mega.js` runs the day and saves where the loop is, `preview.js` looks ahead with the same rules. How much is repeated is set in "Edit Mega Story" (`rhythm.js`).
 - `weak.js` finds what you struggle with from the answers Lumen remembers anyway: a finished block of whose questions you knew less than 60 % on a later day, a Lernziel with the same, or an exam failed twice. Such a block begins again by itself, at most one a day while there are new ones, and rests a week after it.
 - `node tools/simulate.mjs` plays the whole story with an imagined learner, to see after a change whether everything is done before the exam.
-- Inside a subject, one Lernziel comes after the other, the easiest first but never before the ones it builds on (`course.js`; maps in `data/course/`).
+- Inside a subject, one Lernziel comes after the other, the easiest first but never before the ones it builds on (`course.js`; maps in `data/course/`). A block that uses what another subject teaches (derivatives in the Schwerpunktfach) waits for it: `needs` in those maps. Your own order wins.
 - Every answered question comes back: wrong → on the next study day, guessed → soon, right and sure → after 3, 7, 14, 30, 60 days (`core/memory.js`).
 - A block is complete when its exam is passed and, if it has calculations, when its exercises are secure (3 right in a row). A Lernziel is **covered** when a block teaches it and **mastered** when every block covering it is complete. The mock exam of a subject opens when all its Lernziele are mastered.
 

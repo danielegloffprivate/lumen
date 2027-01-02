@@ -1,0 +1,154 @@
+# Typen der Agrarwirtschaft | 🌾
+SUM Intensive und extensive Nutzung, Selbstversorgung und Markt, Neuerungen in der Landwirtschaft und der weltweite Druck auf die Betriebe.
+SRC Wikipedia – Wanderfeldbau | https://de.wikipedia.org/wiki/Wanderfeldbau
+SRC Wikipedia – Brandrodung | https://de.wikipedia.org/wiki/Brandrodung
+SRC Wikipedia – El Ejido | https://de.wikipedia.org/wiki/El_Ejido
+SRC Wikipedia – Provinz Almería | https://de.wikipedia.org/wiki/Provinz_Almería
+LIC CC BY-SA 4.0
+
+== Brandrodung und Wanderfeldbau
+FROM 1 2
+BEYOND Die Rechnung zum Flächenbedarf ist ein eigenes Beispiel mit gewählten Zahlen.
+HOOK Feuer macht den Boden fruchtbar. Aber nur für zwei, drei Ernten.
+GOAL Du erklärst, wie Wanderfeldbau funktioniert und wann er dem Wald schadet.
+T Beim **Wanderfeldbau** nutzen Menschen ein Feld nur wenige Jahre. Dann legen sie ein neues an und lassen das alte ruhen. Ursprünglich zog das ganze Dorf mit. Verbreitet ist das in den Tropen, meist zur Selbstversorgung mit Maniok, Yams oder Mais.
+T Am Anfang steht die **Brandrodung**: In der Trockenzeit fällt man Bäume und Sträucher und brennt sie ab. Die **Asche** macht den sauren Boden für kurze Zeit besser. Mit dem ersten Regen wird gesät.
+T Nach 2 bis 4 Jahren sinken die Erträge. Der Regen hat die Nährstoffe ausgewaschen. Nun braucht das Feld eine lange Ruhezeit, die **Brache**: 15 bis 30 Jahre. Es wächst ein neuer, artenärmerer Wald nach, der Sekundärwald.
+T Leben nur wenige Menschen im Gebiet, geht das gut. Wächst die Bevölkerung, schrumpft die Brache auf unter 5 Jahre. Dann erholt sich der Boden nicht mehr.
+K Roden und brennen → Asche → 2 bis 4 Ernten → lange Brache
+K Extensiv: braucht viel Fläche für wenig Menschen
+K Nachhaltig nur bei dünner Besiedlung und langer Brache
+K Kurze Brache: Boden erschöpft, Wald verschwindet
+E Landwechsel :: Bleibt das Dorf am Ort und wechseln nur die Felder, heisst das Landwechselwirtschaft.
+E Etagenanbau :: Eine Alternative ohne Brand: oben Kokospalmen, darunter Bananen, am Boden Gemüse und Maniok. Der Boden bleibt bedeckt.
+D Brandrodung :: Wald oder Busch fällen und abbrennen, um ein Feld zu gewinnen
+D Wanderfeldbau :: Anbau, bei dem die Felder nach wenigen Jahren verlegt werden
+D Brache :: Zeit, in der ein Feld ruht und sich erholt
+D Sekundärwald :: Wald, der nach einer Rodung nachwächst; er hat weniger Arten
+S Warum die Felder wandern
+N Im Regenwald stecken die Nährstoffe in den Pflanzen, kaum im Boden. Das Feuer macht einen Teil davon verfügbar. Viel geht aber verloren: Bis über 90 % des **Stickstoffs** verfliegen beim Brennen.
+N Der Rest liegt als **Asche** auf dem Feld. Starker Regen spült sie weg oder in die Tiefe. Darum reicht der Vorrat nur kurz.
+Q Im ersten Jahr ist die Ernte gut, im vierten schlecht. Was ist der Hauptgrund?
++ Der Regen hat die Nährstoffe ausgewaschen
+- Das Feuer hat den Boden für immer entwässert
+- Die Pflanzen haben sich an die Asche gewöhnt
+! Der Boden kann Nährstoffe kaum festhalten.
+P Wozu dient die Brache?
++ Der Wald wächst nach und sammelt Nährstoffe
+- Der Boden trocknet für den nächsten Brand aus
+- Das Dorf verkauft in dieser Zeit das Feld
+! Tief wurzelnde Bäume holen Nährstoffe wieder nach oben.
+S Eine Frage der Fläche
+N Ein Dorf bebaut immer 10 Felder, jedes 3 Jahre lang. Danach ruht ein Feld 27 Jahre. Ein voller Umlauf dauert also 30 Jahre. Das Dorf braucht Platz für $10 \cdot \frac{30}{3} = 100$ Felder.
+N Verdoppelt sich die Bevölkerung, braucht es doppelt so viel Platz. Fehlt dieser, wird die **Brache** kürzer.
+Q# Ein Dorf bebaut immer 8 Felder, jedes 2 Jahre lang. Danach ruht es 18 Jahre. Für wie viele Felder braucht das Dorf insgesamt Platz? :: 80 ! Ein Umlauf dauert $2 + 18 = 20$ Jahre. $8 \cdot 20 : 2 = 80$.
+P Warum passt der Wanderfeldbau schlecht zu einer stark wachsenden Bevölkerung?
++ Für lange Ruhezeiten fehlt die Fläche
+- Es gibt zu viele Arbeitskräfte zum Roden
+- Die Asche reicht dann für mehr Ernten
+! Dann wird die Brache kürzer und der Boden erschöpft.
+G Die Ruhezeit eines Felds heisst ___. :: Brache | Brachezeit | Brachphase :: Das Feld liegt «brach». ! Beim Wanderfeldbau dauert sie 15 bis 30 Jahre.
+W Wanderfeldbau ist extensiv. :: Pro Hektar steckt wenig Aufwand drin, dafür braucht es viel Fläche.
+W Bei dünner Besiedlung kann Wanderfeldbau lange gut gehen. :: Der Wald hat dann Zeit, sich zu erholen.
+F Brandrodung macht tropische Böden dauerhaft fruchtbar. :: Die Wirkung der Asche hält nur wenige Jahre.
+F Beim Wanderfeldbau wird vor allem für den Weltmarkt produziert. :: Meist ist es Selbstversorgung, also Subsistenzwirtschaft.
+C Der Wald, der nach der Rodung nachwächst, heisst ___wald. :: Sekundär :: Fremdwort für «an zweiter Stelle»
+O Ordne den Ablauf :: Bäume fällen :: Holz abbrennen :: säen und einige Jahre ernten :: Feld ruhen lassen :: Feld wieder roden
+Z Was verbessert den Boden nach der Brandrodung für kurze Zeit?
++ die Asche
+- der Rauch
+- der Mineraldünger
+! Sie macht den sauren Boden günstiger für die Pflanzen.
+X Gebiet A hat 4 Einwohner pro km² und 25 Jahre Brache. Gebiet B hat 40 Einwohner pro km² und 4 Jahre Brache. Was erwartest du?
++ In B sinken die Erträge von Umlauf zu Umlauf
+- In A ist der Boden nach kurzer Zeit zerstört
+- In beiden Gebieten bleibt der Boden gleich gut
+! In B fehlt die Zeit zur Erholung.
+X Welche Alternative schützt den Boden am besten vor Regen und Sonne?
++ Anbau in Etagen unter grossen Bäumen
+- Brandrodung mit kürzerer Brache
+- grosse Felder ohne Bäume
+! Die Bäume decken den Boden ab.
+X Wie schadet die Brandrodung dem Klima?
++ Das Feuer setzt Kohlendioxid frei
+- Die Asche bindet Kohlendioxid
+- Der Sekundärwald verbraucht allen Sauerstoff
+! Der Kohlenstoff war vorher im Holz gespeichert.
+X Ordne zu: Wanderfeldbau zur Selbstversorgung im Regenwald ist …
++ extensiv und Subsistenz
+- intensiv und Subsistenz
+- extensiv und marktorientiert
+- intensiv und marktorientiert
+! Viel Fläche, wenig Aufwand, Ernte für den eigenen Bedarf.
+
+== Das Plastikmeer von Almería
+FROM 3 4
+BEYOND Der Vergleich mit dem Kanton Schaffhausen (rund 300 km²) und die Erklärung zu Wärme und Ernte im Winter sind Allgemeinwissen. Die Folgen zu tiefer Grundwasserstände sind daraus abgeleitet.
+HOOK Die Tomate im Februar hat oft unter Plastik gestanden, in einer halben Wüste.
+GOAL Du beschreibst den Gemüseanbau in Treibhäusern bei Almería und seine Folgen für Umwelt und Menschen.
+T Bei Almería in Südspanien bedecken Treibhäuser aus Plastikfolie rund 360 km², mehr als die Fläche des Kantons Schaffhausen. Die Gegend heisst darum **Plastikmeer**. Das Zentrum ist die Stadt El Ejido.
+T Die Landschaft ist trocken und steinig. Möglich wird der Anbau durch viel Sonne und **Grundwasser**. Die ersten Treibhäuser entstanden in den 1960er-Jahren, und der Staat förderte sie. Heute wachsen hier rund 3 Millionen Tonnen Gemüse im Jahr.
+T Das ist **intensive**, marktorientierte Landwirtschaft. Mehr als die Hälfte der Ernte geht per Lastwagen ins Ausland, vor allem nach Deutschland und Westeuropa. Die Region wurde reich.
+T Der Preis: Wasserverbrauch, **Pestizide** und teils verschmutztes Grundwasser. Zehntausende Saisonarbeiter, oft ohne Papiere, arbeiten hart für wenig Lohn. Grosse Handelsketten drücken die Preise.
+K Ort: Almería und El Ejido, Südspanien
+K Rund 360 km² Treibhäuser, rund 3 Mio. Tonnen Gemüse pro Jahr
+K Intensiv und für den Export
+K Umwelt: Wasserverbrauch, Pestizide, verschmutztes Grundwasser
+K Soziales: billige Saisonarbeit, oft ohne Vertrag
+E Ein Winterprodukt :: Unter der Folie bleibt es warm. So lässt sich auch ernten, wenn bei uns Schnee liegt.
+D Plastikmeer :: Gebiet bei Almería, das fast ganz mit Treibhäusern aus Folie bedeckt ist
+D Saisonarbeit :: Arbeit nur für einen Teil des Jahres, etwa für die Ernte
+D Pestizid :: Mittel gegen Schädlinge, Pilze oder Unkraut
+S Gemüse aus der Halbwüste
+N Regen fällt hier selten. Die Betriebe holen **Grundwasser** aus der Tiefe und leiten es zu den Pflanzen. Folie hält Wärme und Feuchtigkeit zurück.
+N Pro Hektar stecken viel Geld, Wasser und Arbeit im Boden. Dafür ist der Ertrag sehr hoch. Das ist das Kennzeichen von **intensiver** Nutzung.
+Q# 36 000 Hektar liefern rund 3 Millionen Tonnen Gemüse im Jahr. Wie viele Tonnen pro Hektar sind das, auf ganze Tonnen gerundet? :: 83 ! $3\,000\,000 : 36\,000 \approx 83$ Tonnen pro Hektar.
+P Was macht den Anbau in dieser trockenen Gegend möglich?
++ Grundwasser und viel Sonne
+- häufiger Regen im Sommer
+- Schmelzwasser von Gletschern
+! Ohne Bewässerung wüchse hier kaum Gemüse.
+S Wer zahlt den Preis?
+N Rund 90 000 Menschen arbeiten in den Treibhäusern, viele aus Marokko, Rumänien und Ländern südlich der Sahara. Etwa die Hälfte hat **keine Aufenthaltsbewilligung** und kann sich schlecht wehren.
+N Handelsketten kaufen die Ernte zu **tiefen Preisen**. Die Betriebe sparen beim Lohn. Im Jahr 2000 kam es in El Ejido zu schweren Ausschreitungen gegen Zugewanderte.
+Q Warum können sich viele Arbeiter gegen schlechte Löhne kaum wehren?
++ Ohne gültige Papiere riskieren sie die Ausweisung
+- Sie sind selbst Besitzer der Treibhäuser
+- Sie arbeiten nur als Hobby auf dem Feld
+! Wer keine Bewilligung und keinen Vertrag hat, geht ungern zur Polizei oder vor Gericht.
+P Was geschieht, wenn jahrelang mehr Grundwasser gepumpt wird, als Regen nachliefert?
++ Der Grundwasserspiegel sinkt
+- Der Grundwasserspiegel steigt
+- Das Gemüse braucht weniger Wasser
+! Der Vorrat wird kleiner, und die Brunnen müssen tiefer werden.
+G Die Gegend heisst wegen der Folien «Plastik___». :: meer :: Von oben sieht es aus wie eine grosse Wasserfläche. ! Spanisch: mar del plástico.
+W Der Gemüseanbau bei Almería ist intensiv. :: Viel Kapital, Wasser und Arbeit pro Hektar bringen hohe Erträge.
+W Ein grosser Teil der Ernte wird exportiert. :: Mehr als die Hälfte geht nach Deutschland und in andere Länder Westeuropas.
+F Almería liegt in einer regenreichen Gegend. :: Die Umgebung gleicht einer steinigen Wüste.
+F Die Arbeit in den Treibhäusern erledigen heute fast nur Maschinen. :: Es braucht rund 90 000 Arbeitskräfte.
+C Mittel gegen Schädlinge heissen ___. :: Pestizide :: Fremdwort, es endet auf -zide.
+Z Welcher Typ von Landwirtschaft ist das Plastikmeer?
++ intensiv und marktorientiert
+- extensiv und marktorientiert
+- intensiv zur Selbstversorgung
+! Viel Aufwand pro Hektar, Verkauf ins Ausland.
+X Eine Familie in Bern kauft im Januar spanische Peperoni für 2 Franken. Welche Kosten stehen nicht im Preis?
++ Schäden am Grundwasser
+- der Transport mit dem Lastwagen
+- die Folie des Treibhauses
+! Transport und Folie bezahlt der Betrieb. Der Umweltschaden trifft die Allgemeinheit.
+X Welche Massnahme entlastet das Grundwasser am meisten?
++ Tropfenweise bewässern
+- Mehr Treibhäuser bauen
+- Ernte öfter mit dem Flugzeug liefern
+! Das Wasser gelangt direkt zur Wurzel, weniger verdunstet.
+X Was haben Almería und der Wanderfeldbau gemeinsam?
++ Übernutzung zerstört auf Dauer ihre Grundlage
+- Beide produzieren vor allem für den Export
+- Beide brauchen viel Kapital pro Hektar
+! Export und Kapital passen nur zu Almería. Hier leidet das Grundwasser, beim Wanderfeldbau der Boden.
+X Welche Aussage beschreibt einen sozialen Konflikt und nicht ein Umweltproblem?
++ Saisonarbeiter erhalten oft weniger als den üblichen Lohn
+- Pestizide gelangen ins Grundwasser
+- Die Brunnen müssen tiefer gebohrt werden
+! Hier geht es um Menschen und ihre Arbeit.

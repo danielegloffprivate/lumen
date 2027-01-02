@@ -25,7 +25,10 @@ export async function getCourses(slots = SLOTS.map((s) => s.id)) {
   slots.forEach((slot, i) => {
     // Ready-made packs bring their own course map (shipped with the app); a map Claude made for your blocks wins.
     const mine = own[i], c = ready[slot];
-    if (mine || c) out[slot] = { ...(mine || {}), blocks: { ...(c?.blocks || {}), ...(mine?.blocks || {}) } };
+    if (!mine && !c) return;
+    const blocks = { ...(c?.blocks || {}), ...(mine?.blocks || {}) };
+    for (const [id, e] of Object.entries(c?.blocks || {})) if (e.needs) blocks[id] = { ...blocks[id], needs: e.needs }; // Claude's map knows one subject only
+    out[slot] = { ...(mine || {}), blocks };
   });
   return out;
 }
@@ -80,16 +83,58 @@ function buildsOn(blocks, course) {
 }
 
 /**
+ * What the blocks of a subject wait for in other subjects: Map block id → Set of block ids (also through the blocks it
+ * builds on). Empty for most. courses: of all subjects, lists: [{ slot, blocks }] of the subjects in the plan; what isn't there is not waited for.
+ */
+export function waitsFor(lists, courses) {
+  const here = new Set(lists.flatMap((l) => l.blocks.map((b) => b.id))), out = new Map();
+  for (const { slot, blocks } of lists) {
+    const map = courses[slot]?.blocks || {};
+    if (!blocks.some((b) => map[b.id]?.needs?.length)) continue;
+    const preds = buildsOn(blocks, courses[slot]), byId = new Map(blocks.map((b) => [b.id, b]));
+    const of = (b) => {
+      if (out.has(b.id)) return out.get(b.id);
+      const all = new Set((map[b.id]?.needs || []).filter((id) => here.has(id)));
+      out.set(b.id, all); // first, so a cycle in the map ends
+      for (const id of preds(b)) for (const n of of(byId.get(id))) all.add(n);
+      return all;
+    };
+    blocks.forEach(of);
+  }
+  return out;
+}
+
+/** What a subject waits for when nothing else in it can begin: { subject, title } of the Lernziel, or null. */
+export function waitsOn(plan, x, prog) {
+  if (x.begun.length || x.ready.length || !x.waiting?.length) return null;
+  const id = [...plan.waits.get(x.waiting[0].block.id)].find((n) => !prog.get(n)?.storyDone);
+  for (const y of plan.subjects) {
+    const b = y.st.blocks.find((k) => k.id === id);
+    if (b) return { subject: y.subject, title: y.st.topics.find((t) => t.id === b.topicId)?.title || b.title };
+  }
+  return null;
+}
+
+/** Everything in these blocks that other subjects wait for (ids: what waitsFor found), with what it builds on itself: Set of ids. */
+export function neededBlocks(blocks, course, ids) {
+  const preds = buildsOn(blocks, course), byId = new Map(blocks.map((b) => [b.id, b])), out = new Set();
+  const todo = blocks.filter((b) => ids.has(b.id)).map((b) => b.id);
+  while (todo.length) { const id = todo.pop(); if (!out.has(id)) { out.add(id); todo.push(...preds(byId.get(id))); } }
+  return out;
+}
+
+/**
  * When not everything fits before the exam: the same Lernziele, the most important first. What you began comes first, then
  * the Lernziel that the most others build on. Never before a block it builds on itself.
- * blocks: in learning order. state(block) => 'done' | 'begun' | 'new'.
+ * blocks: in learning order. state(block) => 'done' | 'begun' | 'new'. waiting: for each open block of another subject that
+ * waits, the ids it waits for; it counts like one that builds on them here.
  */
-export function coreFirst(blocks, course, state) {
+export function coreFirst(blocks, course, state, waiting = []) {
   const preds = buildsOn(blocks, course), byId = new Map(blocks.map((b) => [b.id, b]));
   const under = new Map(blocks.map((b) => [b.id, 0])); // how many open blocks build on it, also indirectly
-  for (const b of blocks) {
-    if (state(b) === 'done') continue;
-    const seen = new Set([b.id]), todo = [...preds(b)];
+  const from = [...blocks.filter((b) => state(b) !== 'done').map((b) => [b.id, preds(b)]), ...waiting.map((ids) => [null, [...ids].filter((id) => byId.has(id))])];
+  for (const [self, before] of from) {
+    const seen = new Set([self]), todo = [...before];
     while (todo.length) {
       const id = todo.pop();
       if (seen.has(id)) continue;

@@ -52,7 +52,7 @@
    "after": [
     "geographie-07"
    ],
-   "minutes": 66
+   "minutes": 87
   },
   "geographie-09": {
    "level": 3,
@@ -66,7 +66,7 @@
    "after": [
     "geographie-08"
    ],
-   "minutes": 162
+   "minutes": 163
   },
   "geographie-11": {
    "level": 4,
@@ -124,12 +124,12 @@
    "after": [
     "geographie-16"
    ],
-   "minutes": 54
+   "minutes": 67
   },
   "geographie-19": {
    "level": 2,
    "after": [],
-   "minutes": 38
+   "minutes": 50
   },
   "geographie-20": {
    "level": 3,
@@ -164,7 +164,7 @@
    "after": [
     "geographie-21"
    ],
-   "minutes": 37
+   "minutes": 63
   },
   "geographie-25": {
    "level": 3,
@@ -188,7 +188,7 @@
   "geographie-28": {
    "level": 3,
    "after": [],
-   "minutes": 63
+   "minutes": 117
   },
   "geographie-29": {
    "level": 3,
@@ -200,7 +200,7 @@
    "after": [
     "geographie-29"
    ],
-   "minutes": 61
+   "minutes": 113
   },
   "geographie-31": {
    "level": 2,
@@ -214,7 +214,7 @@
    "after": [
     "geographie-31"
    ],
-   "minutes": 43
+   "minutes": 64
   },
   "geographie-33": {
    "level": 3,
@@ -245,7 +245,7 @@
     "geographie-22",
     "geographie-31"
    ],
-   "minutes": 123
+   "minutes": 139
   },
   "geographie-37": {
    "level": 3,
@@ -260,14 +260,14 @@
     "geographie-17",
     "geographie-31"
    ],
-   "minutes": 127
+   "minutes": 143
   },
   "geographie-39": {
    "level": 4,
    "after": [
     "geographie-38"
    ],
-   "minutes": 110
+   "minutes": 143
   }
  }
 }

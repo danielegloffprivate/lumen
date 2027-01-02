@@ -6,7 +6,7 @@ import { nextStep, getMega, episodeToday, nextReviewLevel, MIN_EPISODE, STORY_SC
 import { roomToRepeat, timeToRepeat, afterStep } from './choose.js';
 import { strengthOf } from './weak.js';
 import { REPETITION } from './structure.js';
-import { subjectWork, easyShare } from './plan.js';
+import { subjectWork, opener, easyShare } from './plan.js';
 import { QUESTION_MIN } from './estimate.js';
 
 const VARIABLE = new Set(['review', 'explain', 'oral', 'repair', 'fresh']);
@@ -67,8 +67,8 @@ export async function previewEpisodes(ctx, plan, days = 2) {
     for (const x of p2.subjects) if (!x.over) refresh(x);
   }
   function refresh(x) {
-    const w = subjectWork(x.blocks, prog, x.pace, mega, rhythm, now, p2.failed);
-    Object.assign(x, { next: w.next, begun: w.begun, ready: w.ready });
+    const w = subjectWork(x.blocks, prog, x.pace, mega, rhythm, now, p2.failed, opener(plan.waits, prog, rhythm.order?.[x.subject.slot]));
+    Object.assign(x, { next: w.next, begun: w.begun, ready: w.ready, waiting: w.waiting });
     x.urgency = (w.minutes + (x.comingMinutes || 0)) / x.studyDays;
   }
 
@@ -106,6 +106,6 @@ export async function previewEpisodes(ctx, plan, days = 2) {
         if (to >= scenes.length) delete mega.replay[id]; else mega.replay[id] = to;
       } else { p.storyStep = to; p.storyDone = to >= scenes.length; }
     }
-    refresh(p2.subjects.find((y) => y.subject.slot === s.subject.slot));
+    for (const y of p2.subjects) if (y.subject.slot === s.subject.slot || (p.storyDone && y.waiting.length)) refresh(y);
   }
 }

@@ -292,7 +292,7 @@
      ],
      "overview": [
       "In der **Säure/Base-Tabelle** sind die Säuren nach ihrer Stärke geordnet. Daneben steht immer die korrespondierende Base. Das Mass für die Stärke ist der **$\\mathrm{p}K_S$-Wert**: je kleiner, desto stärker die Säure.",
-      "Ein Auszug: $\\mathrm{HCl}$ $-6$, $\\mathrm{H_3O^+}$ $-1{,}7$, $\\mathrm{HNO_3}$ $-1{,}3$, $\\mathrm{HSO_4^-}$ $1{,}9$, $\\mathrm{HF}$ $3{,}1$, $\\mathrm{CH_3COOH}$ $4{,}8$, $\\mathrm{H_2CO_3}$ $6{,}5$, $\\mathrm{NH_4^+}$ $9{,}3$, $\\mathrm{HCO_3^-}$ $10{,}4$, $\\mathrm{H_2O}$ $15{,}7$. Kleine Abweichungen zwischen Tabellen sind normal. Allgemein gilt $\\mathrm{p}K = -\\lg K$: Du nimmst die Hochzahl der Zehnerpotenz und kehrst das Vorzeichen um.",
+      "Ein Auszug: $\\mathrm{HCl}$ $-6$, $\\mathrm{H_3O^+}$ $-1{,}7$, $\\mathrm{HNO_3}$ $-1{,}3$, $\\mathrm{HSO_4^-}$ $1{,}9$, $\\mathrm{HF}$ $3{,}1$, $\\mathrm{CH_3COOH}$ $4{,}8$, $\\mathrm{H_2CO_3}$ $6{,}5$, $\\mathrm{NH_4^+}$ $9{,}3$, $\\mathrm{HCO_3^-}$ $10{,}4$, $\\mathrm{H_2O}$ $15{,}7$. Kleine Abweichungen zwischen Tabellen sind normal. Allgemein gilt $\\mathrm{p}K = -\\lg K$. Der Zehnerlogarithmus $\\lg$ gibt die Hochzahl zur Basis $10$ an: $\\lg 10^{-5}=-5$. Danach kehrst du das Vorzeichen um.",
       "Je stärker eine Säure, desto schwächer ist ihre korrespondierende Base. $\\mathrm{Cl^-}$ ist eine extrem schwache Base, $\\mathrm{OH^-}$ eine starke.",
       "Das Gleichgewicht liegt auf der Seite der **schwächeren Säure** und der schwächeren Base. Vergleiche dafür die $\\mathrm{p}K_S$-Werte der beiden Säuren, links und rechts."
      ],

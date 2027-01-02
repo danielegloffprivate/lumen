@@ -1,0 +1,160 @@
+# Vertrauensintervall für Anteil und Mittelwert | 🎯
+SUM Aus einer Stichprobe ein Intervall für die Erfolgswahrscheinlichkeit oder den Mittelwert berechnen, richtig deuten und die nötige Stichprobe planen.
+SRC Wikipedia – Normalverteilung | https://de.wikipedia.org/wiki/Normalverteilung
+SRC Wikipedia – Konfidenzintervall | https://de.wikipedia.org/wiki/Konfidenzintervall
+LIC CC BY-SA 4.0
+
+== Die Normalverteilung als Näherung
+FROM 1
+BEYOND Die Würfel- und Münzbeispiele sind selbst gewählt und mit der Binomialverteilung nachgerechnet.
+HOOK Höchstens $210$-mal Kopf in $400$ Würfen: Dafür müsstest du $211$ Wahrscheinlichkeiten zusammenzählen. Oder eine einzige Fläche ablesen.
+GOAL Du ersetzt eine Binomialverteilung durch eine Normalverteilung und rechnest mit der Stetigkeitskorrektur.
+T Für grosses $n$ sehen die Säulen einer Binomialverteilung fast wie eine Glockenkurve aus. Du nimmst darum die **Normalverteilung** mit demselben $\mu=np$ und demselben $\sigma=\sqrt{np(1-p)}$. Faustregel: Das geht gut, wenn **$np(1-p)\ge 9$** ist, also $\sigma\ge 3$.
+T Die Binomialverteilung kennt nur ganze Zahlen, die Glockenkurve alle Werte. Die Säule zu $k$ ist $1$ breit und reicht von $k-0{,}5$ bis $k+0{,}5$. Darum schiebst du die Grenzen um $0{,}5$ nach aussen. Das heisst **Stetigkeitskorrektur**.
+T So gilt $P(a\le X\le b)\approx\Phi\left(\frac{b+0{,}5-\mu}{\sigma}\right)-\Phi\left(\frac{a-0{,}5-\mu}{\sigma}\right)$. Steht im Text «weniger als» oder «mehr als», schreibst du es zuerst mit $\le$ oder $\ge$: $X<70$ heisst $X\le 69$.
+K Gleiches $\mu$, gleiches $\sigma$.
+K Erlaubt, wenn $np(1-p)\ge 9$.
+K Grenze um $0{,}5$ nach aussen: Die ganze Säule gehört dazu.
+E Zwischen $45$ und $55$-mal Kopf :: $100$ Würfe: $\mu=50$, $\sigma=5$. Grenzen $44{,}5$ und $55{,}5$, also $z=\pm 1{,}1$. Mit $\Phi(1{,}1)=0{,}8643$ gibt das $0{,}7286$. Der genaue Wert ist $0{,}7287$.
+D Näherung :: einfachere Rechnung mit fast demselben Ergebnis
+D Stetigkeitskorrektur :: Verschieben der Grenzen um $0{,}5$, weil ganze Zahlen durch eine stetige Kurve ersetzt werden
+D Faustregel $np(1-p)\ge 9$ :: Bedingung, ab der die Näherung durch die Normalverteilung brauchbar ist
+M Näherung für höchstens $b$ Erfolge :: P(X\le b)\approx\Phi\left(\frac{b+0{,}5-\mu}{\sigma}\right) :: $\mu=np$ und $\sigma=\sqrt{np(1-p)}$.
+M Näherung für mindestens $a$ Erfolge :: P(X\ge a)\approx 1-\Phi\left(\frac{a-0{,}5-\mu}{\sigma}\right) :: Die Säule bei $a$ beginnt bei $a-0{,}5$.
+B Sechsen zählen :: Du würfelst $180$-mal. Wie gross ist die Wahrscheinlichkeit für höchstens $25$ Sechsen? ($\Phi(0{,}9)=0{,}8159$) :: etwa $0{,}184$
+B> Mitte und Streuung. :: \mu=180\cdot\frac16=30,\quad \sigma=\sqrt{180\cdot\frac16\cdot\frac56}=5
+B> Faustregel prüfen. :: np(1-p)=25\ge 9
+B> Mit $25{,}5$ standardisieren. :: z=\frac{25{,}5-30}{5}=-0{,}9
+B> Negative $z$ umrechnen. :: \Phi(-0{,}9)=1-0{,}8159=0{,}1841
+S Darf ich nähern?
+N $n=400$, $p=0{,}5$: $np(1-p)=100$, kein Problem. $n=400$, $p=0{,}01$: $np(1-p)=3{,}96$. Hier sind die Säulen noch **schief**, denn bei $\mu=4$ ist links kein Platz. Dann rechnest du mit der Binomialverteilung selbst.
+Q Bei welcher Binomialverteilung ist die Faustregel erfüllt?
++ $n=100$, $p=0{,}2$
+- $n=100$, $p=0{,}05$
+- $n=20$, $p=0{,}5$
+! $100\cdot 0{,}2\cdot 0{,}8=16$. Die anderen geben $4{,}75$ und $5$.
+P# Wie gross ist $np(1-p)$ bei $n=50$ und $p=0{,}1$? :: 4.5 ! $50\cdot 0{,}1\cdot 0{,}9$. Das ist kleiner als $9$, die Näherung wäre schlecht.
+S Die halbe Einheit
+N Gesucht ist $P(X>30)$. «Mehr als $30$» heisst $31$ oder mehr. Die Säule von $31$ beginnt bei **$30{,}5$**. Mit dieser Grenze standardisierst du.
+N Lässt du die Korrektur weg, fehlt eine halbe Säule. Bei sehr grossem $\sigma$ macht das fast nichts mehr aus.
+Q# $n=400$ und $p=0{,}5$. Welches $z$ brauchst du für $P(X\le 210)$? :: 1.05 ! $\mu=200$, $\sigma=10$, $z=\frac{210{,}5-200}{10}$.
+P Gesucht ist $P(X\ge 60)$. Mit welcher Grenze standardisierst du?
++ $59{,}5$
+- $60{,}5$
+- $60{,}0$
+! Die Säule bei $60$ gehört ganz dazu.
+P Gesucht ist $P(X<45)$. Mit welcher Grenze standardisierst du?
++ $44{,}5$
+- $45{,}5$
+- $45{,}0$
+! $X<45$ heisst $X\le 44$, und die Säule von $44$ endet bei $44{,}5$.
+W Je grösser $n$ bei gleichem $p$, desto besser passt die Glockenkurve. :: $np(1-p)$ wächst mit $n$.
+W Ohne Stetigkeitskorrektur wäre $P(X=50)$ null. :: Über einem einzelnen Wert hat die Glockenkurve keine Fläche. Mit Korrektur nimmt man das Stück von $49{,}5$ bis $50{,}5$.
+F Für $n=1000$ und $p=0{,}001$ passt die Normalverteilung gut. :: $np(1-p)\approx 1$ ist viel kleiner als $9$.
+F $P(X<20)$ und $P(X\le 20)$ sind bei einer Binomialverteilung gleich. :: Die Säule bei $20$ macht den Unterschied.
+C Das Verschieben der Grenzen um $0{,}5$ heisst ___. :: Stetigkeitskorrektur :: Die Glockenkurve ist stetig.
+O Ordne die Schritte :: mit $np(1-p)\ge 9$ die Faustregel prüfen, dann $\mu$ und $\sigma$ berechnen :: Grenze um $0{,}5$ verschieben :: standardisieren :: $\Phi$ ablesen
+Z Welche Normalverteilung ersetzt eine Binomialverteilung?
++ die mit gleichem $\mu$ und $\sigma$
+- die mit $\mu=0$ und $\sigma=1$
+- die mit $\mu=n$ und $\sigma=p$
+! Mitte und Breite müssen passen. Standardisiert wird erst danach.
+X $n=150$, $p=0{,}4$. Welche Normalverteilung passt?
++ $\mu=60$, $\sigma=6$
+- $\mu=60$, $\sigma=36$
+- $\mu=90$, $\sigma=6$
+! $150\cdot 0{,}4\cdot 0{,}6=36$, und $\sigma$ ist die Wurzel davon.
+X $\mu=50$, $\sigma=5$. Welches $z$ gehört zu $P(X\le 57)$ mit Stetigkeitskorrektur?
++ $1{,}5$
+- $1{,}4$
+- $1{,}3$
+! $\frac{57{,}5-50}{5}$. Ohne Korrektur wäre es $1{,}4$.
+X $\mu=80$, $\sigma=8$, $\Phi(0{,}5)=0{,}6915$. Wie gross ist etwa $P(X>84)$, wenn du die Korrektur weglässt?
++ $0{,}31$
+- $0{,}69$
+- $0{,}19$
+! $z=\frac{84-80}{8}=0{,}5$ und $1-0{,}6915$. Mit Korrektur ist es etwas weniger.
+X Du brauchst die Wahrscheinlichkeit für genau $20$ Erfolge mit der Näherung. Welche Fläche nimmst du?
++ von $19{,}5$ bis $20{,}5$
+- von $19{,}0$ bis $21{,}0$
+- von $0$ bis $20{,}5$
+! Das ist genau die Säule bei $20$.
+FIG {"scene": 1, "cap": "Säulen der Binomialverteilung ($n=40$, $p=0{,}5$) und die passende Glockenkurve. Die Säule zu $23$ endet erst bei $23{,}5$: Bis dort geht die Fläche für $X\\le 23$.", "alt": "Säulendiagramm mit darüber gelegter Glockenkurve. Eine gestrichelte Linie steht am rechten Rand der Säule 23, bei 23,5.", "view": [13.5, 27.5, 0, 0.16], "axes": {"x": "$k$", "y": "", "xt": [15, 17, 19, 21, 23, 25], "yt": []}, "items": [{"k": "bars", "bw": 1, "c": "b", "data": [[14, 0.02111, "", ""], [15, 0.03658, "", ""], [16, 0.05716, "", ""], [17, 0.0807, "", ""], [18, 0.10312, "", ""], [19, 0.1194, "", ""], [20, 0.12537, "", ""], [21, 0.1194, "", ""], [22, 0.10312, "", ""], [23, 0.0807, "", ""], [24, 0.05716, "", ""], [25, 0.03658, "", ""], [26, 0.02111, "", ""]]}, {"k": "fn", "f": "exp(-((x-20)/3.16228)^2/2)/7.92666", "from": 13.6, "to": 27.3, "c": "a"}, {"k": "line", "pts": [[23.5, 0], [23.5, 0.13]], "c": "c", "dash": true}, {"k": "text", "at": [23.6, 0.135], "s": "$23{,}5$", "pos": "e", "c": "c"}]}
+TPL {"id": "tx", "title": "Mitte, Streuung und z", "skill": "Binomial- durch Normalverteilung ersetzen", "difficulty": 2, "text": "Eine Zufallsvariable $X$ ist binomialverteilt mit $n = {n}$ und $p = {p}$. Du näherst mit der Normalverteilung. a) Wie gross ist $\\mu$? b) Wie gross ist $\\sigma$? c) Welches $z$ gehört zu $P(X \\le {k})$, mit Stetigkeitskorrektur? Runde auf 2 Dezimalen.", "params": [{"name": "n", "min": 100, "max": 600, "step": 50, "exclude": []}, {"name": "p", "min": 0.1, "max": 0.9, "step": 0.1, "exclude": []}, {"name": "d", "min": -20, "max": 20, "step": 1, "exclude": [0]}], "derived": [{"name": "m", "expr": "n*p"}, {"name": "s", "expr": "sqrt(n*p*(1-p))"}, {"name": "k", "expr": "m+d"}, {"name": "z", "expr": "(k+0.5-m)/s"}], "constraints": ["n*p*(1-p) >= 9", "abs(z) < 3", "isint(m)"], "answers": [{"label": "a) μ", "kind": "number", "exprs": ["m"], "vars": [], "display": ""}, {"label": "b) σ", "kind": "number", "exprs": ["s"], "vars": [], "display": ""}, {"label": "c) z", "kind": "number", "exprs": ["z"], "vars": [], "display": ""}], "hint": "Die Säule zu ${k}$ endet bei ${=k+0.5}$.", "steps": ["a) $\\mu = {n} \\cdot {p} = {m}$.", "b) $\\sigma = \\sqrt{ {n} \\cdot {p} \\cdot {=1-p}} \\approx {s:.4}$.", "c) $z = \\frac{ {=k+0.5} - {m}}{ {s:.4}} \\approx {z:.2}$."]}
+TPL {"id": "tx", "title": "Näherung bis zum Schluss", "skill": "Stetigkeitskorrektur und Φ-Tabelle", "difficulty": 3, "text": "Du wirfst eine faire Münze {n}-mal. a) Welches $z$ gehört mit Stetigkeitskorrektur zu «höchstens {k}-mal Kopf»? b) Wie gross ist die Wahrscheinlichkeit dafür etwa? Runde b) auf 3 Dezimalen. Aus der Tabelle: $\\Phi({=z:.2}) = {f:.4}$ und $\\Phi({=z+1/s:.2}) = {h:.4}$.", "params": [{"name": "j", "min": 1, "max": 2, "step": 1, "exclude": []}, {"name": "d", "min": 1, "max": 9, "step": 1, "exclude": []}], "derived": [{"name": "s", "expr": "5*j"}, {"name": "n", "expr": "4*s^2"}, {"name": "m", "expr": "2*s^2"}, {"name": "k", "expr": "m+d"}, {"name": "z", "expr": "(d+0.5)/s"}, {"name": "f", "expr": "round(1-exp(-(z)^2/2)/sqrt(2*pi)*(0.319381530*(1/(1+0.2316419*z))-0.356563782*(1/(1+0.2316419*z))^2+1.781477937*(1/(1+0.2316419*z))^3-1.821255978*(1/(1+0.2316419*z))^4+1.330274429*(1/(1+0.2316419*z))^5),4)"}, {"name": "h", "expr": "round(1-exp(-((z+1/s))^2/2)/sqrt(2*pi)*(0.319381530*(1/(1+0.2316419*(z+1/s)))-0.356563782*(1/(1+0.2316419*(z+1/s)))^2+1.781477937*(1/(1+0.2316419*(z+1/s)))^3-1.821255978*(1/(1+0.2316419*(z+1/s)))^4+1.330274429*(1/(1+0.2316419*(z+1/s)))^5),4)"}], "constraints": [], "answers": [{"label": "a) z", "kind": "number", "exprs": ["z"], "vars": [], "display": ""}, {"label": "b) P", "kind": "number", "exprs": ["f"], "vars": [], "display": ""}], "hint": "$\\mu = \\frac n2$ und $\\sigma = \\frac{\\sqrt n}{2}$. Die Grenze ist ${=k+0.5}$.", "steps": ["$\\mu = {m}$, $\\sigma = \\sqrt{ {n} \\cdot 0.5 \\cdot 0.5} = {s}$.", "a) $z = \\frac{ {=k+0.5} - {m}}{ {s}} = {z}$.", "b) $P(X \\le {k}) \\approx \\Phi({z}) = {f:.4} \\approx {f:.3}$."]}
+
+== Vertrauensintervall für einen Mittelwert
+FROM 2
+BEYOND Die Zahlen der Beispiele sind erfunden. Die Formel für den nötigen Stichprobenumfang ist aus der Fehlerschranke hergeleitet.
+HOOK $64$ Batterien halten im Mittel $20$ Stunden. Wie nahe liegt das am Mittelwert der ganzen Produktion?
+GOAL Du berechnest ein $95$-%-Vertrauensintervall für einen Mittelwert und deutest es richtig.
+T Bisher hast du einen Anteil geschätzt. Oft willst du aber einen **Mittelwert** kennen: $\mu$ einer ganzen Population. Die beste Schätzung ist der Mittelwert $\bar x$ der Stichprobe. Eine andere Stichprobe gäbe ein etwas anderes $\bar x$.
+T Mittelwerte schwanken weniger als einzelne Werte, weil sich hohe und tiefe Werte ausgleichen. Ihre Standardabweichung ist der **Standardfehler** $\frac{\sigma}{\sqrt n}$. Kennst du $\sigma$ nicht, nimmst du die Standardabweichung $s$ der Stichprobe, berechnet mit $\frac1{n-1}$.
+T Für grosses $n$ ist $\bar x$ fast normalverteilt, auch wenn die einzelnen Werte es nicht sind. Das sagt der **zentrale Grenzwertsatz**. Darum gilt für das $95$-%-Intervall: $\bar x\pm 1{,}96\cdot\frac{s}{\sqrt n}$.
+T Bei kleinen Stichproben (etwa $n\le 30$) ist $s$ selbst unsicher. Dann ersetzt man $1{,}96$ durch einen grösseren Wert aus der **$t$-Verteilung**, zum Beispiel $2{,}13$ bei $n=16$. Dafür müssen die Daten ungefähr normalverteilt sein.
+K Mitte $\bar x$, Fehlerschranke $1{,}96\cdot\frac{s}{\sqrt n}$.
+K $s$ beschreibt einzelne Werte, $\frac{s}{\sqrt n}$ beschreibt den Mittelwert.
+K Viermal so viele Messungen halbieren das Intervall.
+E $s$ oder Standardfehler? :: $100$ Löhne mit $s=800$ Fr. Einzelne Löhne streuen stark. Der Mittelwert ist viel genauer bekannt: Sein Standardfehler ist nur $\frac{800}{\sqrt{100}}=80$ Fr.
+D Standardfehler des Mittelwerts :: Standardabweichung von $\bar x$ zwischen verschiedenen Stichproben, $\frac{\sigma}{\sqrt n}$
+D zentraler Grenzwertsatz :: Mittelwerte grosser Stichproben sind annähernd normalverteilt
+D $t$-Verteilung :: breitere Glockenkurve, die man bei kleinen Stichproben mit unbekanntem $\sigma$ verwendet
+M Vertrauensintervall für $\mu$ ($95\,\%$) :: \bar x\pm 1{,}96\cdot\frac{s}{\sqrt n} :: Für $n>30$. Bei $99\,\%$ steht $2{,}58$ statt $1{,}96$.
+M Nötiger Stichprobenumfang :: n\ge\left(\frac{1{,}96\cdot s}{E}\right)^2 :: $E$ ist die gewünschte Fehlerschranke. Immer aufrunden.
+B Batterien :: $64$ zufällig gewählte Batterien halten im Mittel $20$ h, mit $s=2{,}4$ h. Bestimme das $95$-%-Intervall für $\mu$. :: $[19{,}41;\,20{,}59]$ h
+B> Standardfehler. :: \frac{2{,}4}{\sqrt{64}}=0{,}3
+B> Fehlerschranke. :: 1{,}96\cdot 0{,}3=0{,}588
+B> Grenzen. :: 20-0{,}588\approx 19{,}41,\quad 20+0{,}588\approx 20{,}59
+S Das Intervall berechnen
+N $100$ Brote wiegen im Mittel $498$ g, mit $s=15$ g. Standardfehler: $\frac{15}{10}=1{,}5$ g. Fehlerschranke: $1{,}96\cdot 1{,}5=2{,}94$ g. Das Intervall reicht von **$495{,}06$ bis $500{,}94$ g**.
+N Der Sollwert $500$ g liegt darin. Die Stichprobe beweist also nicht, dass die Brote zu leicht sind.
+Q# $n=144$ und $s=12$. Wie gross ist der Standardfehler des Mittelwerts? :: 1 ! $\frac{12}{\sqrt{144}}=\frac{12}{12}$.
+P# $\bar x=50$, Standardfehler $0{,}5$. Wie gross ist die untere Grenze des $95$-%-Intervalls? :: 49.02 ! $50-1{,}96\cdot 0{,}5=50-0{,}98$.
+S Was das Intervall sagt
+N Das Intervall für die Batterien handelt vom **Mittelwert** der ganzen Produktion. Es sagt nicht, dass $95\,\%$ der Batterien zwischen $19{,}41$ und $20{,}59$ h halten. Einzelne streuen viel stärker, nämlich mit $s=2{,}4$ h.
+N Willst du genauer sein, brauchst du mehr Daten: Für ein halb so breites Intervall misst du nicht $128$, sondern **$256$** Batterien.
+Q $100$ Personen schlafen im Mittel $7{,}2$ h. Das $95$-%-Intervall ist $[7{,}0;\,7{,}4]$ h. Was heisst das?
++ $\mu$ liegt vermutlich zwischen $7{,}0$ und $7{,}4$ h
+- $95\,\%$ der Leute schlafen $7{,}0$ bis $7{,}4$ h
+- $95$ der $100$ Befragten schlafen $7{,}2$ h
+! Das Verfahren trifft $\mu$ in etwa $95\,\%$ der Fälle. Über einzelne Personen sagt das Intervall nichts.
+P# Mit $50$ Messungen ist die Fehlerschranke $3$ g. Wie viele Messungen braucht es bei gleichem $s$ für $1$ g? :: 450 ! Ein Drittel der Fehlerschranke braucht $3^2=9$-mal so viele.
+P Warum nimmt man bei $n=10$ einen grösseren Faktor als $1{,}96$?
++ Weil $s$ aus wenigen Werten unsicher ist
+- Weil $\bar x$ dann immer zu klein ist
+- Weil das Vertrauensniveau dann steigt
+! Die $t$-Verteilung gleicht diese zusätzliche Unsicherheit aus.
+W Der Standardfehler ist für $n>1$ kleiner als $s$. :: Man teilt $s$ durch $\sqrt n$.
+W $\bar x$ liegt immer im eigenen Vertrauensintervall. :: Es ist ja seine Mitte.
+F Mehr Messungen machen $s$ immer kleiner. :: $s$ nähert sich dem festen $\sigma$. Kleiner wird der Standardfehler.
+F Das Intervall gilt nur, wenn die einzelnen Werte normalverteilt sind. :: Bei grossen Stichproben hilft der zentrale Grenzwertsatz.
+C Die Standardabweichung von $\bar x$ heisst ___. :: Standardfehler :: $s$ geteilt durch $\sqrt n$.
+O Ordne die Schritte :: $\bar x$ und $s$ berechnen :: $s$ durch $\sqrt n$ teilen :: mit $1{,}96$ multiplizieren :: von $\bar x$ aus nach beiden Seiten abtragen
+Z Was schätzt das Intervall $\bar x\pm 1{,}96\cdot\frac{s}{\sqrt n}$?
++ den Mittelwert der Population
+- den Mittelwert der Stichprobe
+- die Streuung der Einzelwerte
+! Den Mittelwert der Stichprobe kennst du genau.
+X $n=225$, $\bar x=80$, $s=30$. Welches $95$-%-Intervall ergibt sich für $\mu$?
++ $[76{,}08;\,83{,}92]$
+- $[78{,}00;\,82{,}00]$
+- $[21{,}20;\,138{,}80]$
+! Standardfehler $\frac{30}{15}=2$, Fehlerschranke $3{,}92$.
+X $s=20$, gewünscht ist $E=2$ bei $95\,\%$. Wie viele Messungen braucht es mindestens?
++ $385$
+- $384$
+- $20$
+! $\left(\frac{1{,}96\cdot 20}{2}\right)^2=19{,}6^2=384{,}16$, aufgerundet $385$.
+X Zwei Stichproben mit gleichem $s$: $n_1=40$, $n_2=360$. Wie verhalten sich die Breiten der Intervalle?
++ Das erste ist $3$-mal so breit
+- Das erste ist $9$-mal so breit
+- Beide sind gleich breit
+! $\sqrt{360:40}=\sqrt9$.
+X Ein Hersteller verspricht im Mittel $1000$ h. Das $95$-%-Intervall ist $[960;\,990]$ h. Was schliesst du?
++ Das Versprechen ist wohl falsch
+- Das Versprechen ist bestätigt
+- Die Stichprobe war wertlos
+! $1000$ liegt ausserhalb. Ganz sicher ist es nicht, das Verfahren trifft nur in etwa $95\,\%$ der Fälle.
+FIG {"scene": 1, "cap": "Einzelne Batterien (blau) streuen mit $s=2{,}4$ h, Mittelwerte von je $64$ Batterien (gelb) nur mit $0{,}3$ h.", "alt": "Zwei Glockenkurven um 20 Stunden. Die blaue für einzelne Batterien ist breit und flach, die gelbe für Mittelwerte von 64 Batterien ist sehr schmal und hoch.", "view": [13.5, 26.5, 0, 1.45], "axes": {"x": "h", "y": "", "xs": 2, "yt": []}, "items": [{"k": "fn", "f": "exp(-((x-20)/2.4)^2/2)/6.0159", "from": 13.5, "to": 26.5, "c": "b"}, {"k": "fn", "f": "exp(-((x-20)/0.3)^2/2)/0.75199", "from": 18.6, "to": 21.4, "c": "a"}, {"k": "text", "at": [22.6, 0.27], "s": "einzelne", "pos": "e", "c": "b"}, {"k": "text", "at": [20.6, 0.9], "s": "Mittelwerte", "pos": "e", "c": "a"}]}
+TPL {"id": "tx", "title": "Intervall für den Mittelwert", "skill": "x̄ ± 1,96·s/√n", "difficulty": 1, "text": "Eine Stichprobe mit $n = {n}$ Messungen hat den Mittelwert $\\bar x = {m}$ und die Standardabweichung $s = {s}$. Bestimme das 95-%-Vertrauensintervall für $\\mu$. a) untere Grenze b) obere Grenze. Runde auf 2 Dezimalen.", "params": [{"name": "w", "min": 6, "max": 20, "step": 1, "exclude": []}, {"name": "m", "min": 40, "max": 300, "step": 5, "exclude": []}, {"name": "s", "min": 4, "max": 40, "step": 2, "exclude": []}], "derived": [{"name": "n", "expr": "w^2"}, {"name": "e", "expr": "1.96*s/w"}, {"name": "u", "expr": "m-e"}, {"name": "o", "expr": "m+e"}], "constraints": [], "answers": [{"label": "a) untere Grenze", "kind": "number", "exprs": ["u"], "vars": [], "display": ""}, {"label": "b) obere Grenze", "kind": "number", "exprs": ["o"], "vars": [], "display": ""}], "hint": "Teile $s$ zuerst durch $\\sqrt n$.", "steps": ["Standardfehler: $\\frac{ {s}}{\\sqrt{ {n}}} = \\frac{ {s}}{ {w}} \\approx {=s/w:.4}$.", "Fehlerschranke: $1.96 \\cdot {=s/w:.4} \\approx {e:.3}$.", "a) ${m} - {e:.3} \\approx {u:.2}$.", "b) ${m} + {e:.3} \\approx {o:.2}$."]}
+TPL {"id": "tx", "title": "Wie viele Messungen?", "skill": "Stichprobenumfang für einen Mittelwert planen", "difficulty": 2, "text": "Aus einer Vorstudie kennst du $s = {s}$. Der Mittelwert soll mit 95 % Vertrauen auf $\\pm {g}$ genau bekannt sein. Wie viele Messungen braucht es mindestens (ganze Zahl)?", "params": [{"name": "s", "min": 10, "max": 50, "step": 5, "exclude": []}, {"name": "g", "min": 1, "max": 8, "step": 1, "exclude": []}], "derived": [{"name": "r", "expr": "(1.96*s/g)^2"}, {"name": "n", "expr": "ceil(r)"}], "constraints": ["r > 31", "abs(r-round(r)) > 0.01"], "answers": [{"label": "n", "kind": "number", "exprs": ["n"], "vars": [], "display": ""}], "hint": "Löse $1.96 \\cdot \\frac{s\\,}{\\sqrt n} \\le {g}$ nach $n$ auf.", "steps": ["$n \\ge \\left(\\frac{1.96 \\cdot {s}}{ {g}}\\right)^2 \\approx {r:.2}$.", "Aufrunden: $n = {n}$."]}

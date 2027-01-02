@@ -140,6 +140,11 @@
     "kind": "url",
     "name": "Wikibooks – Englisch: Unregelmässige Verben",
     "url": "https://de.wikibooks.org/wiki/Englisch:_Unregelm%C3%A4%C3%9Fige_Verben"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Phraseologismus",
+    "url": "https://de.wikipedia.org/wiki/Phraseologismus"
    }
   ]
  },
@@ -6340,6 +6345,618 @@
       "hard": []
      },
      "beyond": "die Regeln zu Partizipialsätzen (Grund, Passiv, gleiches Subjekt)"
+    },
+    {
+     "title": "Satzmuster 1: be used to, end up, happen to",
+     "lernziele": [
+      "zweitsprache-11"
+     ],
+     "sources": [
+      {
+       "source": 16,
+       "location": "Wikipedia – Gerundium, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**be used to + -ing** = es gewohnt sein, etwas zu tun: «I **am used to getting** up early.» Das to ist hier eine **Präposition**, darum -ing oder ein Nomen: «I'm used to **the noise**.» **Be accustomed to** heisst dasselbe, klingt aber formeller.",
+      "**get used to + -ing** = sich daran gewöhnen: «You will **get used to living** here.» Dagegen heisst **used to + Grundform** ohne be: früher immer. «I **used to live** here.»",
+      "**end up + -ing** = am Schluss (ungeplant) etwas tun: «We missed the bus and **ended up walking** home.» Das passt zu «in the end» und «finally».",
+      "**happen to + Grundform** = zufällig etwas tun: «I **happened to meet** her in town.» Das passt zu «by chance». Gleich gebaut sind **tend to** (dazu neigen), **be likely to** (wahrscheinlich etwas tun) und **be bound to** (ganz sicher etwas tun)."
+     ],
+     "intro": {
+      "hook": "I used to get up early. I am used to getting up early. Ein kleines am macht daraus eine ganz andere Aussage.",
+      "why": "",
+      "goals": [
+       "Du kannst be used to, end up und happen to richtig brauchen und Sätze damit umformen."
+      ]
+     },
+     "keyPoints": [
+      "Mit be oder get: used to + -ing. Ohne be oder get: used to + Grundform."
+     ],
+     "examples": [
+      {
+       "concept": "by chance → happen to",
+       "example": "I found the key by chance. = I happened to find the key."
+      },
+      {
+       "concept": "in the end → end up",
+       "example": "In the end, he paid for everyone. = He ended up paying for everyone."
+      },
+      {
+       "concept": "normal for me → be used to",
+       "example": "It's normal for me to work at night. = I'm used to working at night."
+      },
+      {
+       "concept": "probably → be likely to",
+       "example": "It will probably rain. = It is likely to rain."
+      }
+     ],
+     "story": {
+      "title": "Satzmuster 1: be used to, end up, happen to",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Gewohnt oder früher?",
+        "narration": [
+         "Drei Sätze, drei Bedeutungen: «I **used to drive** a lorry» (früher, heute nicht mehr). «I **am used to driving** a lorry» (für mich normal). «I **am getting used to driving** a lorry» (es wird langsam normal). Such zuerst **be** oder **get**, dann weisst du, ob -ing folgt."
+        ],
+        "challenge": {
+         "prompt": "«Nurses are used to ___ at night.» Welche Form passt?",
+         "options": [
+          "work",
+          "working",
+          "worked"
+         ],
+         "answer": 1,
+         "explain": "Are used to = sind es gewohnt, also -ing."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Ergänze (speak): It was hard at first, but I got used to ___ English all day.",
+          "answers": [
+           "speaking"
+          ],
+          "hint": "",
+          "explain": "Get used to = sich gewöhnen an, danach -ing.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Ergänze (have): We used to ___ a dog, but it died two years ago.",
+          "answers": [
+           "have"
+          ],
+          "hint": "",
+          "explain": "Ohne be oder get: früher, also die Grundform.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "«My grandmother is accustomed to living alone.» Was heisst das?",
+          "options": [
+           "Sie wohnte früher allein.",
+           "Sie ist es gewohnt, allein zu wohnen.",
+           "Sie möchte gern allein wohnen."
+          ],
+          "answer": 1,
+          "explain": "Accustomed to = gewohnt, formeller als used to."
+         }
+        ]
+       },
+       {
+        "heading": "Ungeplant und zufällig",
+        "narration": [
+         "«I wanted to buy a shirt. I **ended up buying** three.» End up erzählt das **Ergebnis**, das du nicht geplant hast. **Happen to** betont den **Zufall**: «I **happened to be** there when it started.» Merke die Form: end up + **-ing**, happen + **to + Grundform**."
+        ],
+        "challenge": {
+         "prompt": "«I sat next to my old teacher on the train by chance.» Was bedeutet dasselbe?",
+         "options": [
+          "I happened to sit next to my old teacher on the train.",
+          "I was used to sitting next to my old teacher on the train.",
+          "I ended up to sit next to my old teacher on the train."
+         ],
+         "answer": 0,
+         "explain": "By chance = zufällig = happened to + Grundform."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Ergänze (take): The last train had gone, so we ended up ___ a taxi.",
+          "answers": [
+           "taking"
+          ],
+          "hint": "",
+          "explain": "End up + -ing.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Ergänze (have): Do you happen ___ a pen? (zwei Wörter)",
+          "answers": [
+           "to have"
+          ],
+          "hint": "",
+          "explain": "Happen + to + Grundform.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Umformen mit einem Schlüsselwort",
+        "narration": [
+         "Oft steht ein **Schlüsselwort** dabei, das du nicht verändern darfst: «It will probably be cold. **LIKELY**» → «It **is likely to** be cold.» Geh so vor: Welcher Teil des ersten Satzes steckt im Schlüsselwort (probably)? Was verlangt das Schlüsselwort **davor und danach** (is … to)? Stimmt die **Zeit**?"
+        ],
+        "challenge": {
+         "prompt": "«Living in a big city is normal for Ana. USED» Welcher Satz ist richtig?",
+         "options": [
+          "Ana used to live in a big city.",
+          "Ana is used to live in a big city.",
+          "Ana is used to living in a big city."
+         ],
+         "answer": 2,
+         "explain": "Normal for her = is used to + -ing. Used to live hiesse: Sie wohnte früher dort."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Gleicher Sinn: «In the end, they sold the house.» They ended up ___ the house.",
+          "answers": [
+           "selling"
+          ],
+          "hint": "",
+          "explain": "In the end → end up + -ing.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Gleicher Sinn: «By chance I know his sister.» I ___ to know his sister.",
+          "answers": [
+           "happen"
+          ],
+          "hint": "",
+          "explain": "Die Zeit bleibt: I know ist present simple, also happen.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "«People usually eat more in winter. TEND» Welcher Satz ist richtig?",
+          "options": [
+           "People tend eating more in winter.",
+           "People tend to eat more in winter.",
+           "People are tend to eat more in winter."
+          ],
+          "answer": 1,
+          "explain": "Tend ist ein normales Verb: tend to + Grundform."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "be used to + -ing",
+       "definition": "es gewohnt sein, etwas zu tun"
+      },
+      {
+       "term": "be accustomed to + -ing",
+       "definition": "es gewohnt sein, etwas zu tun (formeller)"
+      },
+      {
+       "term": "end up + -ing",
+       "definition": "schliesslich (ungeplant) etwas tun"
+      },
+      {
+       "term": "happen to + Grundform",
+       "definition": "zufällig etwas tun"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«She is used to driving on the left» ist richtig.",
+       "isTrue": true,
+       "explain": "Nach be used to steht -ing."
+      },
+      {
+       "statement": "«Do you happen to know the time?» ist eine höfliche Frage.",
+       "isTrue": true,
+       "explain": "Wörtlich: Weisst du zufällig, wie spät es ist?"
+      },
+      {
+       "statement": "«I am used to live alone» ist richtig.",
+       "isTrue": false,
+       "explain": "Richtig: I am used to living alone. Oder: I used to live alone (früher)."
+      },
+      {
+       "statement": "«We ended up to stay at home» ist richtig.",
+       "isTrue": false,
+       "explain": "Nach end up steht -ing: We ended up staying at home."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Nach welchem Ausdruck steht -ing?",
+       "options": [
+        "tend to",
+        "get used to",
+        "be likely to"
+       ],
+       "answer": 1,
+       "explain": "In get used to ist to eine Präposition. Bei tend to und be likely to folgt die Grundform."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "After a year in Oslo, he was used to ___ in the cold. (wait)",
+       "answer": "waiting",
+       "hint": "To ist hier eine Präposition.",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "«I'm not used to ___ so much attention.»",
+       "options": [
+        "get",
+        "getting",
+        "got"
+       ],
+       "answer": 1,
+       "explain": "Be used to + -ing, auch verneint."
+      },
+      {
+       "question": "«We had no plan and ended up ___ at a friend's place.»",
+       "options": [
+        "sleeping",
+        "to sleep",
+        "slept"
+       ],
+       "answer": 0,
+       "explain": "End up + -ing."
+      },
+      {
+       "question": "«They found the old map by chance.» = They … the old map.",
+       "options": [
+        "used to find",
+        "happened finding",
+        "happened to find"
+       ],
+       "answer": 2,
+       "explain": "By chance = happen to + Grundform, hier im past simple."
+      },
+      {
+       "question": "Welcher Satz sagt, dass jemand heute nicht mehr raucht?",
+       "options": [
+        "He is used to smoking.",
+        "He used to smoke.",
+        "He tends to smoke."
+       ],
+       "answer": 1,
+       "explain": "Used to ohne be: früher, heute nicht mehr."
+      },
+      {
+       "question": "«The shop will probably close.» = The shop … close.",
+       "options": [
+        "is likely to",
+        "likely will to",
+        "is likely"
+       ],
+       "answer": 0,
+       "explain": "Be likely to + Grundform."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     },
+     "beyond": "be used to, get used to, accustomed to, end up, happen to, tend to, be likely to, be bound to und die Regeln der Umformung mit Schlüsselwort"
+    },
+    {
+     "title": "Satzmuster 2: succeed in, prevent from, in all likelihood",
+     "lernziele": [
+      "zweitsprache-11"
+     ],
+     "sources": [
+      {
+       "source": 16,
+       "location": "Wikipedia – Gerundium, CC BY-SA 4.0"
+      },
+      {
+       "source": 28,
+       "location": "Wikipedia – Phraseologismus, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Die Grundregel bleibt.** Nach einer Präposition steht **-ing**. Neu lernst du, **welche** Präposition zu welchem Verb gehört. Lerne darum das ganze Muster und nicht nur das Verb.",
+      "**Können und verhindern.** **succeed in** + -ing (es schaffen): «She **succeeded in opening** the door.» **prevent** somebody **from** + -ing (jemanden hindern): «The noise **prevented me from sleeping**.» **avoid** + -ing (vermeiden) hat **keine** Präposition: «Avoid **driving** at night.»",
+      "**Loben, entschuldigen, beschuldigen.** **accuse** somebody **of** + -ing (beschuldigen), **blame** somebody **for** (die Schuld geben), **apologise for** (sich entschuldigen), **congratulate** somebody **on** (gratulieren), **insist on** (bestehen auf).",
+      "**Feste Wendungen.** Eine feste Wendung ist ein fertiger Baustein, den du nicht umbauen darfst: **in all likelihood** und **in all probability** = höchstwahrscheinlich; **there is no point in** + -ing = es hat keinen Sinn; **have difficulty (in)** + -ing = Mühe haben."
+     ],
+     "intro": {
+      "hook": "The rain prevented us from playing. Wörtlich übersetzt geht das nicht. Als Baustein gelernt, geht es immer.",
+      "why": "",
+      "goals": [
+       "Du kennst feste Muster mit Präposition + -ing und kannst sie in Umformungen einsetzen."
+      ]
+     },
+     "keyPoints": [
+      "Lerne das Muster als Ganzes: prevent somebody from doing something."
+     ],
+     "examples": [
+      {
+       "concept": "manage → succeed in",
+       "example": "He managed to win. = He succeeded in winning."
+      },
+      {
+       "concept": "could not because of → prevent",
+       "example": "We couldn't leave because of the snow. = The snow prevented us from leaving."
+      },
+      {
+       "concept": "probably → in all likelihood",
+       "example": "They will probably lose. = In all likelihood, they will lose."
+      },
+      {
+       "concept": "useless → no point",
+       "example": "It's useless to wait. = There is no point in waiting."
+      }
+     ],
+     "story": {
+      "title": "Satzmuster 2: succeed in, prevent from, in all likelihood",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Es schaffen oder verhindern",
+        "narration": [
+         "Drei Verben, drei Muster: **manage to do**, **succeed in doing**, **be able to do**. In der Umformung wechselst du oft von einem zum anderen. Bei **prevent** wechselt auch das **Subjekt**: «**We** couldn't swim because of the storm» → «**The storm** prevented **us** from swimming.» Was hindert, steht vorne."
+        ],
+        "challenge": {
+         "prompt": "«They managed to save the forest. SUCCEEDED» Welcher Satz ist richtig?",
+         "options": [
+          "They succeeded to save the forest.",
+          "They were succeeded in saving the forest.",
+          "They succeeded in saving the forest."
+         ],
+         "answer": 2,
+         "explain": "Succeed in + -ing. Es ist ein normales Verb, also kein were davor."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Ergänze die Präposition: He finally succeeded ___ repairing the old radio.",
+          "answers": [
+           "in"
+          ],
+          "hint": "",
+          "explain": "Succeed in + -ing.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Gleicher Sinn: «I couldn't sleep because of the heat.» The heat prevented me from ___.",
+          "answers": [
+           "sleeping"
+          ],
+          "hint": "",
+          "explain": "From ist eine Präposition, danach -ing.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "«Try not to use your phone at dinner.» Was bedeutet dasselbe?",
+          "options": [
+           "Avoid to use your phone at dinner.",
+           "Avoid from using your phone at dinner.",
+           "Avoid using your phone at dinner."
+          ],
+          "answer": 2,
+          "explain": "Avoid + -ing, ohne to und ohne from."
+         }
+        ]
+       },
+       {
+        "heading": "Wer hat Schuld?",
+        "narration": [
+         "Achte auf das kleine Wort: **accuse … of**, aber **blame … for**. «They **accused him of stealing** the bike.» «They **blamed him for** the accident.» Aus direkter Rede wird ein Muster: «Sorry I'm late!» → He **apologised for being** late. «You broke it!» → She **accused me of breaking** it."
+        ],
+        "challenge": {
+         "prompt": "«‹You lied to me!› Tom said to Eva.» = Tom accused Eva … to him.",
+         "options": [
+          "of lying",
+          "for lying",
+          "to lie"
+         ],
+         "answer": 0,
+         "explain": "Accuse somebody of + -ing. For gehört zu blame."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Ergänze (forget): She apologised for ___ my birthday.",
+          "answers": [
+           "forgetting",
+           "having forgotten"
+          ],
+          "hint": "",
+          "explain": "Nach for steht -ing. Forget verdoppelt das t.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Ergänze die Präposition: We congratulated her ___ passing the exam.",
+          "answers": [
+           "on"
+          ],
+          "hint": "",
+          "explain": "Congratulate somebody on + -ing.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Fertige Bausteine",
+        "narration": [
+         "«In all likelihood» steht meist am **Satzanfang** mit Komma oder nach dem Hilfsverb: «**In all likelihood**, the museum will close.» «It will **in all probability** rain.» Ändere nichts daran: weder «in every likelihood» noch «in all probabilities». Und brauche dazu kein probably mehr, das wäre doppelt."
+        ],
+        "challenge": {
+         "prompt": "«She will probably become president. LIKELIHOOD» Welcher Satz ist richtig?",
+         "options": [
+          "In likelihood, she will probably become president.",
+          "In all likelihood, she will become president.",
+          "In all likelihoods, she will become president."
+         ],
+         "answer": 1,
+         "explain": "Die Wendung ist fest, und sie ersetzt probably."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Gleicher Sinn: «It's useless to argue with him.» There is no point in ___ with him.",
+          "answers": [
+           "arguing"
+          ],
+          "hint": "",
+          "explain": "No point in + -ing. Das e von argue fällt weg.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Ergänze: In all ___, the meeting will last two hours. (höchstwahrscheinlich, Wort mit p)",
+          "answers": [
+           "probability"
+          ],
+          "hint": "",
+          "explain": "In all probability = in all likelihood.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "succeed in + -ing",
+       "definition": "es schaffen, etwas zu tun"
+      },
+      {
+       "term": "prevent somebody from + -ing",
+       "definition": "jemanden daran hindern, etwas zu tun"
+      },
+      {
+       "term": "in all likelihood",
+       "definition": "höchstwahrscheinlich"
+      },
+      {
+       "term": "accuse somebody of + -ing",
+       "definition": "jemanden beschuldigen, etwas getan zu haben"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«She managed to escape» und «She succeeded in escaping» bedeuten dasselbe.",
+       "isTrue": true,
+       "explain": "Nur das Muster ist anders: manage to, succeed in + -ing."
+      },
+      {
+       "statement": "«In all probability» heisst fast dasselbe wie «very probably».",
+       "isTrue": true,
+       "explain": "Beides heisst höchstwahrscheinlich."
+      },
+      {
+       "statement": "«He succeeded to find a job» ist richtig.",
+       "isTrue": false,
+       "explain": "Richtig: succeeded in finding. Mit to + Grundform steht manage: managed to find."
+      },
+      {
+       "statement": "«Avoid of eating late» ist richtig.",
+       "isTrue": false,
+       "explain": "Avoid hat keine Präposition: avoid eating late."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welches Verb hat vor -ing keine Präposition?",
+       "options": [
+        "insist",
+        "avoid",
+        "apologise"
+       ],
+       "answer": 1,
+       "explain": "Avoid doing, aber insist on doing und apologise for doing."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "The fence prevents the sheep ___ running away.",
+       "answer": "from",
+       "hint": "Vier Buchstaben, auch bei stop somebody …",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "«Bad weather stopped us … the top of the mountain.»",
+       "options": [
+        "to reach",
+        "from reaching",
+        "of reaching"
+       ],
+       "answer": 1,
+       "explain": "Stop somebody from + -ing, gleich wie prevent."
+      },
+      {
+       "question": "«He insisted … for the meal.»",
+       "options": [
+        "on paying",
+        "to pay",
+        "in paying"
+       ],
+       "answer": 0,
+       "explain": "Insist on + -ing = darauf bestehen."
+      },
+      {
+       "question": "«I had great difficulty … his handwriting.»",
+       "options": [
+        "to have read",
+        "reading",
+        "of read"
+       ],
+       "answer": 1,
+       "explain": "Have difficulty (in) + -ing. Das in darf wegfallen."
+      },
+      {
+       "question": "«The team will probably win.» Was bedeutet dasselbe?",
+       "options": [
+        "In all likelihood, the team will win.",
+        "The team will possibly win, in all likelihood.",
+        "The team succeeded in winning."
+       ],
+       "answer": 0,
+       "explain": "Succeeded hiesse: Es hat schon gewonnen. Possibly ist viel schwächer als probably."
+      },
+      {
+       "question": "«They blamed the driver … the crash.»",
+       "options": [
+        "for",
+        "of",
+        "from"
+       ],
+       "answer": 0,
+       "explain": "Blame somebody for, aber accuse somebody of."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     },
+     "beyond": "die Ausdrücke mit from, in, of, for und on, avoid, no point in, have difficulty, in all likelihood und in all probability"
     }
    ]
   }

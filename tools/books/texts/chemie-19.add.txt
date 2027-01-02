@@ -1,0 +1,80 @@
+# Mol, Molmasse und Konzentration | ⚖️
+SUM Volumen und Stoffmenge bei Gasen.
+SRC Wikipedia – Molares Volumen | https://de.wikipedia.org/wiki/Molares_Volumen
+LIC CC BY-SA 4.0
+
+== Molvolumen: Gase in Litern zählen
+FROM 1
+BEYOND Der gerundete Wert $24$ L/mol für rund $20$ °C ist aus $V_m=\frac{RT}{p}$ berechnet. Die Aufgaben und die Erklärung mit den Abständen der Teilchen sind ergänzt.
+HOOK $2$ g Wasserstoff und $44$ g Kohlenstoffdioxid füllen gleich grosse Ballone.
+GOAL Du rechnest bei Gasen zwischen Volumen, Stoffmenge und Masse um.
+T Bei Gasen ist Wägen mühsam, Liter messen ist leicht. Zum Glück gilt: Ein Mol **irgendeines** Gases braucht bei gleicher Temperatur und gleichem Druck praktisch gleich viel Platz. Dieses Volumen pro Mol heisst **Molvolumen** $V_m$ oder molares Volumen.
+T Merke dir zwei Werte, beide bei normalem Luftdruck: rund **$24$ L/mol** bei Raumtemperatur (etwa $20$ °C) und **$22{,}4$ L/mol** bei $0$ °C. Die Bedingungen $0$ °C und $101{,}3$ kPa heissen **Normbedingungen**.
+T Damit rechnest du wie mit der Molmasse: $V=n\cdot V_m$ und $n=\frac{V}{V_m}$. Ist die Masse gesucht, gehst du über die Stoffmenge: $V\to n\to m$.
+T Der Grund: In einem Gas sind die Teilchen so weit voneinander entfernt, dass ihre Grösse kaum zählt. Bei Flüssigkeiten und Feststoffen berühren sie sich. Dort hat jeder Stoff sein eigenes Molvolumen, und $24$ L/mol gilt **nicht**.
+K $V=n\cdot V_m$, $n=\frac{V}{V_m}$.
+K Gase: $24$ L/mol bei Raumtemperatur, $22{,}4$ L/mol bei $0$ °C.
+K Gleiches Volumen, gleiche Teilchenzahl, aber verschiedene Masse.
+E $12$ L Sauerstoff im Zimmer :: $n=12:24=0{,}5$ mol. Mit $M(\mathrm{O_2})=32$ g/mol sind das $16$ g.
+D Molvolumen $V_m$ :: Volumen von einem Mol eines Stoffes, bei Gasen in L/mol
+D Normbedingungen :: $0$ °C und $101{,}3$ kPa; dort ist $V_m=22{,}4$ L/mol für Gase
+D Raumtemperatur :: hier etwa $20$ °C; dort rechnet man mit $24$ L/mol
+M Volumen eines Gases :: V=n\cdot V_m :: $n$ in mol, $V_m$ in L/mol, $V$ in Liter.
+M Stoffmenge eines Gases :: n=\frac{V}{V_m} :: $V_m=24$ L/mol bei Raumtemperatur, $22{,}4$ L/mol bei $0$ °C.
+B Von der Masse zum Volumen :: Wie viele Liter füllen $11$ g $\mathrm{CO_2}$ ($M=44$ g/mol) bei Raumtemperatur? :: $6$ L
+B> Stoffmenge aus der Masse. :: n=\frac{11}{44}=0{,}25\ \mathrm{mol}
+B> Volumen aus der Stoffmenge. :: V=0{,}25\cdot 24=6\ \mathrm{L}
+S Liter und Mol
+N Ein Ballon fasst $3$ L Helium bei Raumtemperatur: $n=3:24=$ **$0{,}125$ mol**. Mit $3$ L Luft oder $3$ L Kohlenstoffdioxid wäre es genau gleich viel.
+N Achte auf die Temperatur. Bei $0$ °C sind die gleichen $3$ L schon $3:22{,}4\approx 0{,}134$ mol, denn kaltes Gas ist dichter gepackt.
+Q# Wie viele Liter füllen $2{,}5$ mol Stickstoff bei Raumtemperatur ($V_m=24$ L/mol)? :: 60 ! $2{,}5\cdot 24$.
+P# Wie viele Mol sind $5{,}6$ L Methan bei $0$ °C ($V_m=22{,}4$ L/mol)? :: 0.25 ! $5{,}6:22{,}4$.
+P Zwei gleich grosse Flaschen enthalten $\mathrm{H_2}$ und $\mathrm{O_2}$, beide bei gleicher Temperatur und gleichem Druck. Was ist gleich?
++ die Anzahl Moleküle
+- die Masse des Gases
+- die Dichte des Gases
+! Gleiches Volumen heisst gleiche Stoffmenge. Sauerstoff ist aber $16$-mal so schwer.
+S Über die Stoffmenge zur Masse
+N Wie schwer sind $6$ L Ammoniak ($\mathrm{NH_3}$, $M=17$ g/mol) bei Raumtemperatur? Erst Mol: $6:24=0{,}25$. Dann Gramm: $0{,}25\cdot 17=$ **$4{,}25$ g**.
+N Gehe nie direkt von Litern zu Gramm. Die Stoffmenge ist immer die **Zwischenstation**.
+Q# Wie viel g wiegen $48$ L Stickstoff ($\mathrm{N_2}$, $M=28$ g/mol) bei Raumtemperatur ($24$ L/mol)? :: 56 ! $n=48:24=2$ mol, $m=2\cdot 28$.
+P# Wie viele Liter füllen $8$ g Helium ($M=4$ g/mol) bei $0$ °C ($22{,}4$ L/mol)? :: 44.8 ! $n=8:4=2$ mol, $V=2\cdot 22{,}4$.
+P Jemand rechnet für $18$ g flüssiges Wasser: $1$ mol, also $24$ L. Wo liegt der Fehler?
++ $24$ L/mol gilt nur für Gase
+- $18$ g Wasser sind nicht $1$ mol
+- Es müssten $22{,}4$ L sein
+! Flüssiges Wasser braucht pro Mol nur etwa $18$ mL.
+W $24$ L Helium und $24$ L Kohlenstoffdioxid enthalten bei Raumtemperatur gleich viele Teilchen. :: Beides ist $1$ mol.
+W Beim Erwärmen wird das Molvolumen eines Gases grösser, wenn der Druck gleich bleibt. :: Von $22{,}4$ L/mol bei $0$ °C auf rund $24$ L/mol bei $20$ °C.
+F Schwere Gase haben ein grösseres Molvolumen als leichte. :: Das Molvolumen ist bei allen Gasen praktisch gleich.
+F $1$ mol Eisen füllt $22{,}4$ L. :: Der Wert gilt nur für Gase. Ein Mol Eisen ist ein kleines Stück Metall.
+C Das Volumen von einem Mol eines Stoffes heisst ___. :: Molvolumen | molares Volumen :: Zeichen $V_m$.
+O Von der Masse eines Gases zum Volumen: Ordne :: Molmasse bestimmen :: Masse durch Molmasse teilen :: Stoffmenge mit dem Molvolumen multiplizieren
+Z Welcher Wert gilt für Gase bei Raumtemperatur?
++ $24$ L/mol
+- $24$ g/mol
+- $2{,}24$ L/mol
+! g/mol ist die Einheit der Molmasse.
+X Wie viele Mol sind $36$ L eines Gases bei Raumtemperatur ($24$ L/mol)?
++ $1{,}5$ mol
+- $0{,}67$ mol
+- $864$ mol
+! $36:24$.
+X Wie viele Liter füllen $16$ g Methan ($M=16$ g/mol) bei $0$ °C?
++ $22{,}4$ L
+- $16{,}0$ L
+- $35{,}8$ L
+! $16:16=1$ mol.
+X Welche Probe enthält bei gleicher Temperatur und gleichem Druck am meisten Moleküle?
++ $3$ L Wasserstoff
+- $2$ L Sauerstoff
+- $1$ L Kohlenstoffdioxid
+! Bei Gasen zählt nur das Volumen, nicht die Art der Moleküle.
+X $12$ L eines Gases wiegen bei Raumtemperatur $22$ g. Wie gross ist seine Molmasse?
++ $44$ g/mol
+- $11$ g/mol
+- $22$ g/mol
+! $12:24=0{,}5$ mol, $22:0{,}5=44$. Es könnte $\mathrm{CO_2}$ sein.
+TPL {"id": "tx", "title": "Stoffmenge aus dem Volumen", "skill": "n = V/Vm", "difficulty": 1, "text": "Du hast {v} L eines Gases bei Raumtemperatur ($V_m = 24$ L/mol). Wie gross ist die Stoffmenge in mol?", "params": [{"name": "n", "min": 0.25, "max": 5, "step": 0.25, "exclude": []}], "derived": [{"name": "v", "expr": "24*n"}], "constraints": [], "answers": [{"label": "n in mol", "kind": "number", "exprs": ["n"], "vars": [], "display": ""}], "hint": "Teile das Volumen durch das Molvolumen.", "steps": ["$n = \\frac{V}{V_m}$", "$n = {v} : 24 = {n}$ mol."]}
+TPL {"id": "tx", "title": "Volumen aus der Stoffmenge", "skill": "V = n·Vm bei 0 °C", "difficulty": 1, "text": "Wie viele Liter füllen {n} mol eines Gases bei 0 °C und normalem Luftdruck ($V_m = 22.4$ L/mol)?", "params": [{"name": "n", "min": 0.5, "max": 6, "step": 0.25, "exclude": []}], "derived": [{"name": "v", "expr": "22.4*n"}], "constraints": [], "answers": [{"label": "V in L", "kind": "number", "exprs": ["v"], "vars": [], "display": ""}], "hint": "Ein Mol füllt 22,4 L.", "steps": ["$V = n \\cdot V_m$", "$V = {n} \\cdot 22.4 = {v}$ L."]}
+TPL {"id": "tx", "title": "Masse und Volumen", "skill": "Über die Stoffmenge umrechnen", "difficulty": 2, "text": "Ein Gas hat die Molmasse $M = {g}$ g/mol. a) Wie viele Liter füllen {m} g davon bei Raumtemperatur ($V_m = 24$ L/mol)? b) Wie viel g wiegen {w} L davon?", "params": [{"name": "g", "min": 16, "max": 64, "step": 2, "exclude": []}, {"name": "n", "min": 0.25, "max": 4, "step": 0.25, "exclude": []}, {"name": "k", "min": 0.25, "max": 3, "step": 0.25, "exclude": []}], "derived": [{"name": "m", "expr": "n*g"}, {"name": "w", "expr": "24*k"}], "constraints": ["n != k"], "answers": [{"label": "a) V in L", "kind": "number", "exprs": ["24*n"], "vars": [], "display": ""}, {"label": "b) m in g", "kind": "number", "exprs": ["k*g"], "vars": [], "display": ""}], "hint": "Rechne beide Male zuerst die Stoffmenge aus.", "steps": ["a) $n = {m} : {g} = {n}$ mol, $V = {n} \\cdot 24 = {=24*n}$ L.", "b) $n = {w} : 24 = {k}$ mol, $m = {k} \\cdot {g} = {=k*g}$ g."]}

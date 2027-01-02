@@ -23,7 +23,7 @@ import { needsSecure, dayKey, addDays, dateKey, DAY_STARTS, getTopics, getAiSour
 import { getMem, isMissed, countWaiting } from '../core/memory.js';
 import { missedKinds } from '../core/drafts.js';
 import { subjectState, loadMatura, complete, hasStory, hasExam, isEmpty } from './model.js';
-import { orderBlocks, coreFirst, getCourses } from './course.js';
+import { orderBlocks, coreFirst, waitsFor, neededBlocks, getCourses } from './course.js';
 import { finishedBlocks } from './choose.js';
 import { blockParts, MAP_REVISION, QUESTION_MIN, getSpeed, pathOrAgain } from './estimate.js';
 import { getRhythm, applyOrder, repeatShare, repeatFactor, DEFAULTS, FINAL_DAYS } from './rhythm.js';
@@ -100,11 +100,12 @@ export function blockWork(lb, p = {}, speed = 1, again = null, rhythm = DEFAULTS
  * What's left in a subject's blocks (in learning order).
  * mega: the story's state (skipped blocks, replays). failed: Map block id → see blockWork.
  * begun: the next steps of the blocks you started, the latest first; ready: those of the untouched ones, in order.
- * A block that waits for its next exam try or was skipped is in neither. next: what the subject goes on with.
+ * A block that waits for its next exam try or was skipped is in neither. isOpen: see opener; waiting: untouched blocks that
+ * aren't open yet. next: what the subject goes on with.
  */
-export function subjectWork(blocks, prog, pace, mega, rhythm, now = Date.now(), failed = null) {
+export function subjectWork(blocks, prog, pace, mega, rhythm, now = Date.now(), failed = null, isOpen = null) {
   let minutes = 0, fixed = 0, blocksLeft = 0, skipped = null;
-  const begun = [], ready = [];
+  const begun = [], ready = [], waiting = [];
   for (const b of blocks) {
     const p = prog.get(b.id);
     const w = blockWork(b, p, pace, replayStep(mega, b.id), rhythm, failed?.get(b.id));
@@ -114,12 +115,14 @@ export function subjectWork(blocks, prog, pace, mega, rhythm, now = Date.now(), 
     const step = { ...w.step, block: b };
     if (mega?.deferred?.[b.id] > now) { skipped ||= step; continue; } // "Skip for now"
     if (step.open || p?.storyDone || p?.examAttempts) begun.push({ ...step, at: Math.max(p?.storyAt || 0, p?.lastPlayed || 0, p?.restartedAt || 0) });
-    else ready.push(step);
+    else (!isOpen || isOpen(b.id) ? ready : waiting).push(step);
   }
   begun.sort((a, b) => b.at - a.at);
-  // When everything left is skipped, the skipped one after all.
-  return { minutes, fixed, blocksLeft, begun, ready, next: begun[0] || ready[0] || skipped };
+  // When everything left is skipped or waits, that one after all.
+  return { minutes, fixed, blocksLeft, begun, ready, waiting, next: begun[0] || ready[0] || skipped || waiting[0] };
 }
+/** (block id) => did the other subjects teach what it needs? null: nothing to ask, e.g. because your own order wins. waits: see waitsFor. */
+export const opener = (waits, prog, ownOrder) => (ownOrder?.length || !waits.size ? null : (id) => [...waits.get(id) || []].every((n) => prog.get(n)?.storyDone));
 
 /** Claude's estimates per Lernziel: { slot: { lzId: { minutes, difficulty } } }. */
 export async function getLzEstimates(slots) {
@@ -265,17 +268,19 @@ async function openWork({ subject, st }, { estimates, packs, aiCfg, pace, rhythm
 
 async function planSubject(state, cx) {
   const { subject, st } = state;
-  const { speed, rhythm, prog, mega, failed, courses, parts } = cx;
+  const { speed, rhythm, prog, mega, failed, courses, parts, waits, needed } = cx;
   const part = parts[subject.part - 1];
   const pace = speed.subjects[subject.slot]?.factor || speed.global || 1;
   // Learning order: easiest first, but never before the blocks it builds on (course.js). Your own order wins.
-  const usual = orderBlocks(st.blocks, st.topics, courses[subject.slot]);
+  // What another subject waits for comes before the rest, and what opens the most of it first.
+  const byLevel = orderBlocks(st.blocks, st.topics, courses[subject.slot]), first = neededBlocks(st.blocks, courses[subject.slot], needed);
+  const usual = first.size ? [...coreFirst(byLevel.filter((b) => first.has(b.id)), courses[subject.slot], () => 'new', [...waits.values()]), ...byLevel.filter((b) => !first.has(b.id))] : byLevel;
   const blocks = applyOrder(usual, rhythm.order[subject.slot]);
-  const base = { subject, st, part: subject.part, over: part.over, final: part.final, finalFrom: part.finalFrom, blocks, usual, pace, deadline: part.deadline, studyDays: Math.max(1, part.studyDaysLeft) };
+  const base = { subject, st, part: subject.part, over: part.over, final: part.final, finalFrom: part.finalFrom, blocks, usual, needed: first, pace, deadline: part.deadline, studyDays: Math.max(1, part.studyDaysLeft) };
   if (part.over) {
-    return { ...base, minutes: 0, playMinutes: 0, fixed: 0, openMinutes: 0, comingMinutes: 0, gapMinutes: 0, blocksLeft: 0, newBlocks: 0, openLz: 0, gapLz: 0, readyLz: 0, estimated: 0, next: null, begun: [], ready: [], urgency: 0 };
+    return { ...base, minutes: 0, playMinutes: 0, fixed: 0, openMinutes: 0, comingMinutes: 0, gapMinutes: 0, blocksLeft: 0, newBlocks: 0, openLz: 0, gapLz: 0, readyLz: 0, estimated: 0, next: null, begun: [], ready: [], waiting: [], urgency: 0 };
   }
-  const work = subjectWork(blocks, prog, pace, mega, rhythm, Date.now(), failed);
+  const work = subjectWork(blocks, prog, pace, mega, rhythm, Date.now(), failed, opener(waits, prog, rhythm.order[subject.slot]));
   const open = await openWork(state, { ...cx, pace });
   const openLz = st.missing + st.partial, openMinutes = open.coming + open.gap;
   const tagged = st.blocks.filter((b) => b.lernziele?.length);
@@ -286,16 +291,17 @@ async function planSubject(state, cx) {
     minutes: work.minutes + openMinutes, playMinutes, openMinutes, comingMinutes: open.coming, gapMinutes: open.gap,
     fixed: work.fixed + open.coming / repeatFactor(rhythm),
     blocksLeft: work.blocksLeft, newBlocks: Math.ceil(openLz / lzPerBlock), openLz, gapLz: open.gapLz, readyLz: open.readyLz, estimated: open.estimated,
-    next: work.next, begun: work.begun, ready: work.ready, urgency: playMinutes / base.studyDays,
+    next: work.next, begun: work.begun, ready: work.ready, waiting: work.waiting, urgency: playMinutes / base.studyDays,
   };
 }
 
 /**
  * states: plan.states of an earlier call, to work the plan out again without reading all blocks.
  * @returns {
+ *   waits        Map block id → blocks of other subjects that teach what it needs (course.js)
  *   ready, reason        'setup' | 'dates' | 'past' (both exams are over)
  *   parts: [{ part, examDate, deadline, over, inBuffer, daysLeft, studyDaysLeft, minutes, perDay }],
- *   subjects: [{ subject, st, part, over, blocks, blocksLeft, next, begun, ready, urgency, pace, …
+ *   subjects: [{ subject, st, part, over, blocks, blocksLeft, next, begun, ready, waiting, needed (ids other subjects wait for), urgency, pace, …
  *       minutes                      all open work; of it
  *       playMinutes                  what the Mega Story can give (blocks here, and packs that are loading: comingMinutes)
  *       gapMinutes, gapLz            Lernziele without material; readyLz of them only need their switch }],
@@ -325,7 +331,9 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
     getSpeed(states.map(({ subject, st }) => ({ slot: subject.slot, blocks: st.blocks })), prog, mine, repeatShare(rhythm)), openFails(mine, prog),
   ]);
   rhythm.share = repeatShare(rhythm) + (speed.repeat || 0); // of the day; what the plan counts with
-  const cx = { speed, rhythm, prog, mega: megaRow?.value, failed, courses, parts, estimates, packs, aiCfg };
+  const waits = waitsFor(states.filter(({ subject }) => !parts[subject.part - 1].over).map(({ subject, st }) => ({ slot: subject.slot, blocks: st.blocks })), courses);
+  const needed = new Set([...waits.values()].flatMap((ids) => [...ids]));
+  const cx = { speed, rhythm, prog, mega: megaRow?.value, failed, courses, parts, estimates, packs, aiCfg, waits, needed };
   const out = await Promise.all(states.map((s) => planSubject(s, cx)));
 
   const sum = (key) => out.reduce((s, x) => s + x[key], 0);
@@ -342,12 +350,13 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
   }
   const short = shortOf(parts, settings, playMinutes ? 1 + done / playMinutes : 1);
   if (short) {
+    const waiting = out.flatMap((x) => x.waiting.map((s) => waits.get(s.block.id)));
     for (const x of out) {
       if (x.over || rhythm.order[x.subject.slot]?.length) continue; // your own order wins
       const state = (b) => { const p = prog.get(b.id); return complete(p || {}, b) ? 'done' : p?.storyStep || p?.storyDone ? 'begun' : 'new'; };
-      x.blocks = x.usual = coreFirst(x.usual, courses[x.subject.slot], state);
-      const { next, begun, ready } = subjectWork(x.blocks, prog, x.pace, cx.mega, rhythm, Date.now(), failed);
-      Object.assign(x, { next, begun, ready });
+      x.blocks = x.usual = coreFirst(x.usual, courses[x.subject.slot], state, waiting);
+      const w = subjectWork(x.blocks, prog, x.pace, cx.mega, rhythm, Date.now(), failed, opener(waits, prog));
+      Object.assign(x, { next: w.next, begun: w.begun, ready: w.ready, waiting: w.waiting });
     }
   }
   const on = states.map(({ subject: s }) => [s.optionId, s.extended ? 1 : 0, +!!aiCfg[s.slot]?.all, Object.values(aiCfg[s.slot]?.lz || {}).filter(Boolean).length]);
@@ -396,7 +405,7 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
   pace.catchUp = Math.max(0, Math.round(day.raw - day.goal)); // minutes a day still to come, because the goal grows slowly
 
   return {
-    ready: true, settings, parts, subjects: out, total, allDone, pace, speed, rhythm, states, failed, mega: cx.mega,
+    ready: true, settings, parts, waits, subjects: out, total, allDone, pace, speed, rhythm, states, failed, mega: cx.mega,
     today: { target, done, path: held ? day.learn * (1 - rhythm.share) * easyShare(back) : null, change: changeOf(day.speedWas === undefined ? { ...day, speedWas: storedDay?.value?.speed } : day, speed.global), restart: easy ? back : null },
     log: recentLog(mine, states),
   };

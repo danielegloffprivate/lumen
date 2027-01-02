@@ -1,0 +1,78 @@
+# Industrieräume und Standortfaktoren | 🏭
+SUM Wellen der Industrialisierung, Standortfaktoren, Verlagerung, moderne Produktion, Cluster und der Niedergang alter Industrieräume.
+SRC Wikipedia – Rust Belt | https://de.wikipedia.org/wiki/Rust_Belt
+LIC CC BY-SA 4.0
+
+== Vom Manufacturing Belt zum Rust Belt
+FROM 1
+BEYOND Warum sich Kohle, Erz und Wasserwege günstig ergänzten, ist aus den Angaben der Quelle abgeleitet. Die Rolle der Zulieferer, der Teufelskreis aus Wegzug und fehlenden Steuern und der Vergleich mit dem Ruhrgebiet sind Allgemeinwissen.
+HOOK Cleveland hatte 1950 über 900 000 Einwohner. 2020 waren es noch rund 370 000.
+GOAL Du beschreibst Lage, Aufstieg und Krise des grössten Industrieraums der USA.
+T Der **Manufacturing Belt** (Industriegürtel) liegt im Nordosten der USA. Er reicht von Chicago entlang der Grossen Seen über Detroit, Cleveland und Pittsburgh bis in die Nähe der Ostküste.
+T Im 19. Jahrhundert wuchs er dank Steinkohle aus den Appalachen, Eisenerz, Wasserwegen und einem dichten **Eisenbahnnetz**. Die Städte spezialisierten sich: Pittsburgh auf Stahl, Detroit auf Autos, Chicago auf Lebensmittel. Bis etwa 1970 war das der wichtigste Industrieraum des Landes.
+T Dann wanderte die Schwerindustrie in Länder mit tieferen Kosten ab. Fabriken schlossen und rosteten. So entstand der Name **Rust Belt** (Rostgürtel). Am stärksten wächst heute der **Sun Belt** im Süden der USA.
+T Nicht alle Städte traf es gleich. Pittsburgh zog Technologie- und Dienstleistungsfirmen an. Detroit und Youngstown verloren einen grossen Teil ihrer Bevölkerung.
+K Lage: Nordosten der USA, von Chicago bis nahe an die Ostküste
+K Aufstieg: Kohle, Eisenerz, Wasserwege, Eisenbahn
+K Krise ab den 1970er-Jahren: Abwanderung der Schwerindustrie
+K Folgen: Arbeitslosigkeit, leere Fabriken, schrumpfende Städte
+K Gegenstück: Sun Belt im Süden
+E Zwei Wege :: Pittsburgh setzte nach dem Ende des Stahls auf neue Technik und Dienste. In Youngstown kam zu wenig Neues nach.
+D Manufacturing Belt :: grosser Industrieraum im Nordosten der USA bis etwa 1970
+D Rust Belt :: derselbe Raum nach dem Niedergang, wörtlich Rostgürtel
+D Sun Belt :: wachstumsstarke Region im Süden der USA
+D Schwerindustrie :: Bergbau sowie Eisen- und Stahlerzeugung
+S Aufstieg: alles am richtigen Ort
+N Stahl braucht Kohle und Erz. Beides ist schwer und teuer im Transport. Im Nordosten lagen die **Rohstoffe** nah beieinander, und Seen, Flüsse und Bahnen verbanden sie.
+N Autofabriken brauchten den Stahl. So zog eine Industrie die nächste an.
+Q Warum entstand die Autoindustrie gerade in Detroit und nicht weit weg im Süden? Was passt am besten?
++ Stahl, Zulieferer und Wasserwege lagen nah
+- Die Löhne waren dort die tiefsten der Welt
+- Dort schien mehr Sonne als im Süden
+! Kurze Wege zu Stahl und Zulieferern waren ein harter Standortfaktor.
+P Welche Stadt war das Zentrum der Stahlindustrie?
++ Pittsburgh
+- Chicago
+- Detroit
+! Chicago stand für Lebensmittel, Detroit für Autos.
+S Krise: Rost statt Rauch
+N Seit den 1960er-Jahren wanderte die Schwerindustrie in Länder mit billigerer Produktion ab. Ab den 1970er-Jahren verlor die ganze Region rasch an Bedeutung.
+N Cleveland hatte 1950 rund 915 000 Einwohner, 2020 noch 373 000. Wenn Menschen wegziehen, fehlen Steuern, Läden schliessen, und noch mehr Menschen gehen: ein **Teufelskreis**.
+Q# Auch Pittsburgh schrumpfte: von rund 677 000 Einwohnern 1950 auf 303 000 im Jahr 2020. Um wie viel Prozent, auf ganze Prozent gerundet? :: 55 ! Verlust: $374\,000$. $374\,000 : 677\,000 \approx 0{,}55$, also 55 %.
+P Warum überstand Pittsburgh die Krise besser als Youngstown?
++ Neue Branchen brachten neue Stellen
+- Die Stahlwerke liefen dort unverändert weiter
+- Die Stadt hatte nie Industrie
+! Technologie und Dienstleistungen ersetzten einen Teil der verlorenen Arbeit.
+G Die stark wachsende Region im Süden der USA heisst Sun ___. :: Belt :: Englisch für Gürtel ! Sie löste den Nordosten als wachstumsstärkste Region ab.
+W Manufacturing Belt und Rust Belt bezeichnen denselben Raum. :: Der Name wechselte mit dem Niedergang.
+W Die Eisenbahn förderte den Aufstieg des Manufacturing Belts. :: Sie verband Kohle, Erz, Fabriken und Märkte.
+F Der Rust Belt liegt im Südwesten der USA. :: Er liegt im Nordosten, bei den Grossen Seen.
+F Alle Städte des Rust Belts schrumpften gleich stark. :: Einige, wie Pittsburgh, fanden neue Branchen. Andere, wie Detroit, verloren sehr viele Einwohner.
+C Rust Belt heisst auf Deutsch ___gürtel. :: Rost :: Er entsteht an Eisen, das nass wird.
+O Ordne nach der Zeit :: Eisenbahnen verbinden Kohle und Erz :: Detroit wird Autostadt :: Schwerindustrie wandert ab :: Städte suchen neue Branchen
+Z Welcher See-Raum gehört zum Rust Belt?
++ die Grossen Seen
+- der Grosse Salzsee
+- der Bodensee
+! Chicago, Detroit und Cleveland liegen an den Grossen Seen oder in ihrer Nähe.
+X Was haben Ruhrgebiet und Rust Belt gemeinsam?
++ Kohle und Stahl prägten Aufstieg und Krise
+- Beide sind heute die wachstumsstärksten Regionen ihres Landes
+- Beide leben seit je vor allem vom Tourismus
+! Beide sind altindustrialisierte Räume.
+X Welcher Grund erklärt den Niedergang der Schwerindustrie im Rust Belt?
++ billigere Produktion im Ausland
+- fehlende Flüsse und Seen in der Region
+- zu wenig Einwohner um 1950
+! Um 1950 hatten viele Städte sogar ihren Höchststand.
+X Eine Stadt verliert ihr einziges Stahlwerk. Was verhindert am ehesten, dass sie schrumpft?
++ Firmen aus verschiedenen neuen Branchen ansiedeln
+- alle Schulen schliessen, um Geld zu sparen
+- die alte Fabrik unverändert stehen lassen
+! So macht es die Stadt auch weniger abhängig von einer einzigen Branche.
+X Welche Reihe enthält nur Städte des Rust Belts?
++ Detroit, Cleveland, Pittsburgh
+- Los Angeles, Detroit, Miami
+- Houston, Pittsburgh, Phoenix
+! Die übrigen Städte liegen im Süden oder Westen.

@@ -64,7 +64,8 @@ export function courseFile(option) {
  * Course map entries for the ready-made blocks on this device, per subject slot — in the same shape as the course
  * maps in course.js ({ blocks: { blockId: { level, after } } }), so the learning order
  * works without an API key. Prerequisites between Lernziele become: first block after
- * the last block of each prerequisite; inside a pack each block after the one before.
+ * the last block of each prerequisite; inside a pack each block after the one before. `needs`: Lernziele of another
+ * subject that teach what this one uses (derivatives for the Schwerpunktfach): its blocks wait for them (waitsFor in course.js).
  */
 export async function readyCourses() {
   const topics = (await db.all('topics')).filter((t) => String(t.id).startsWith('rm-') && t.found?.option);
@@ -77,14 +78,15 @@ export async function readyCourses() {
     const slot = t.subjectId;
     const course = out[slot] ||= { blocks: {} };
     const ids = (t.groups || []).flatMap((g) => g.blockIds || []);
-    const lastOf = (lzId) => {
-      const pt = byId.get(rmTopicId(t.found.option, lzId));
+    const lastOf = (lzId, option = t.found.option) => {
+      const pt = byId.get(rmTopicId(option, lzId));
       return pt ? (pt.groups || []).flatMap((g) => g.blockIds || []).at(-1) : null;
     };
     ids.forEach((id, i) => {
       course.blocks[id] = {
         level: Math.min(5, Math.max(1, +e.level || 3)),
-        after: i ? [ids[i - 1]] : (e.after || []).map(lastOf).filter(Boolean),
+        after: i ? [ids[i - 1]] : (e.after || []).map((lz) => lastOf(lz)).filter(Boolean),
+        ...(!i && e.needs ? { needs: e.needs.map((lz) => lastOf(lz, lz.replace(/-\d+$/, ''))).filter(Boolean) } : {}),
       };
     });
   }

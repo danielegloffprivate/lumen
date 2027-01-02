@@ -1,0 +1,169 @@
+# Stadtmodelle | 🏙️
+SUM Grundrisse europäischer Städte vom Mittelalter bis heute, die orientalische und die nordamerikanische Stadt.
+SRC Wikipedia – Orientalisch-islamische Stadt | https://de.wikipedia.org/wiki/Orientalisch-islamische_Stadt
+SRC Wikipedia – Nordamerikanische Stadt | https://de.wikipedia.org/wiki/Nordamerikanische_Stadt
+SRC Wikipedia – Zonenmodell | https://de.wikipedia.org/wiki/Zonenmodell
+LIC CC BY-SA 4.0
+
+== Die orientalische Stadt
+FROM 1
+HOOK In dieser Altstadt endet fast jede Gasse vor einer Haustür. Das ist Absicht.
+GOAL Du beschreibst den Aufbau der orientalisch-islamischen Stadt und ihren Wandel unter westlichem Einfluss.
+T In der Mitte der alten **orientalischen Stadt** steht die grosse Moschee, die Freitagsmoschee. Daneben liegt der Markt: der **Basar** (persisch) oder Suq (arabisch). Dort wird gehandelt, aber nicht gewohnt.
+T Rundherum liegen Wohnquartiere. Sie sind stark nach Religion oder Volksgruppe getrennt. Von wenigen Hauptstrassen zweigen viele **Sackgassen** ab. Die Häuser öffnen sich zum **Innenhof**, nicht zur Strasse. Aussen stehen Mauer und Zitadelle, die Friedhöfe liegen vor der Mauer.
+T Seit dem 19. Jahrhundert wuchs unter westlichem Einfluss neben der Altstadt eine moderne City. So entstand eine Stadt mit **zwei Polen**: hier Basar und ärmere Wohngebiete, dort City, Hotels und Villenviertel.
+T Das ist ein Modell. Wirkliche Städte weichen oft stark davon ab. Manche Fachleute finden das Modell zu allgemein.
+K Mitte: Freitagsmoschee, daneben der Basar (Suq)
+K Quartiere nach Religion oder Volksgruppe getrennt, mit Sackgassen und Innenhofhäusern
+K Mauer und Zitadelle, Friedhöfe ausserhalb
+K Heute zwei Pole: Altstadt mit Basar und westlich geprägte City
+E Angesehen und störend :: Branchen mit hohem Ansehen liegen nah bei der Moschee. Lautes Handwerk liegt weiter aussen.
+E Teheran :: An dieser Stadt entwickelte ein Geograf 1975 das Modell mit den zwei Polen.
+D Basar (Suq) :: Markt beim Zentrum, nach Branchen geordnet, ohne Wohnungen
+D Freitagsmoschee :: Hauptmoschee im Zentrum der Altstadt
+D Zitadelle :: Festung an der Stadtmauer
+D Innenhofhaus :: Haus, dessen Räume sich zu einem Hof im Innern öffnen
+FIG {"scene":"intro","cap":"Schema der alten orientalischen Stadt: Moschee und Basar in der Mitte, rundherum Quartiere mit Sackgassen, aussen die Mauer.","alt":"Runder Stadtplan: in der Mitte die Moschee im Basar, vier Hauptstrassen zu den Toren, in den Quartieren kurze Sackgassen, an der Mauer die Zitadelle, ausserhalb ein Friedhof.","view":[-5,5,-3.5,3.5],"items":[{"k":"circle","at":[0,0],"r":3.1,"c":"t","w":2.4},{"k":"circle","at":[0,0],"r":1.05,"c":"a","fill":true},{"k":"rect","at":[-0.3,-0.25],"wh":[0.6,0.6],"c":"a","solid":true},{"k":"text","at":[0,0.72],"s":"Basar","pos":"c","size":11},{"k":"text","at":[0,-0.6],"s":"Moschee","pos":"c","size":11},{"k":"line","pts":[[1.05,0],[3.1,0]],"c":"m","w":2},{"k":"line","pts":[[-1.05,0],[-3.1,0]],"c":"m","w":2},{"k":"line","pts":[[0,1.05],[0,3.1]],"c":"m","w":2},{"k":"line","pts":[[0,-1.05],[0,-3.1]],"c":"m","w":2},{"k":"line","pts":[[1.5,0],[1.5,0.9]],"c":"m"},{"k":"line","pts":[[2.1,0],[2.1,0.6],[2.5,0.6]],"c":"m"},{"k":"line","pts":[[0,1.9],[0.8,1.9]],"c":"m"},{"k":"line","pts":[[0,2.5],[0.9,2.5]],"c":"m"},{"k":"line","pts":[[-1.5,0],[-1.5,-0.9]],"c":"m"},{"k":"line","pts":[[-2.1,0],[-2.1,-0.7],[-2.5,-0.7]],"c":"m"},{"k":"line","pts":[[0,-1.9],[-0.8,-1.9]],"c":"m"},{"k":"line","pts":[[0,-2.5],[-0.9,-2.5]],"c":"m"},{"k":"line","pts":[[1.7,0],[1.7,-0.8]],"c":"m"},{"k":"line","pts":[[0,-2.3],[0.9,-2.3]],"c":"m"},{"k":"line","pts":[[0,1.7],[-0.7,1.7]],"c":"m"},{"k":"line","pts":[[-2.2,0],[-2.2,0.6]],"c":"m"},{"k":"text","at":[1.75,1.4],"s":"Quartier A","pos":"c","size":11},{"k":"text","at":[-1.6,1.15],"s":"Quartier B","pos":"c","size":11},{"k":"text","at":[1.55,-1.45],"s":"Quartier C","pos":"c","size":11},{"k":"rect","at":[-2.75,1.75],"wh":[0.75,0.75],"c":"c","solid":true},{"k":"text","at":[-2.85,2.45],"s":"Zitadelle","pos":"nw","size":11},{"k":"rect","at":[3.25,-2.9],"wh":[1.5,0.9],"c":"b"},{"k":"text","at":[4.0,-2.45],"s":"Friedhof","pos":"c","size":11},{"k":"text","at":[2.35,2.35],"s":"Mauer","pos":"ne","size":11}]}
+S Die Altstadt lesen
+N Auf dem Plan erkennst du Hauptstrassen vom Tor zum Zentrum. Dazwischen liegt ein Gewirr von **Sackgassen**. Manche liessen sich sogar abschliessen.
+N Der Grund, den man meist nennt: **Privatheit** zählt viel. Wer hier nicht wohnt, hat in der Gasse nichts zu suchen. Auch das Innenhofhaus zeigt der Strasse nur Mauern.
+Q Was haben Sackgasse und Innenhofhaus gemeinsam?
++ Sie schützen das Leben der Familie vor Blicken
+- Sie bringen mehr Kundschaft in den Basar
+- Sie machen den Weg zur Moschee kürzer
+! Beides trennt den privaten Bereich von der Öffentlichkeit.
+P Ein Kesselschmied macht viel Lärm. Wo im Basar liegt seine Werkstatt nach dem Modell?
++ am Rand, weit weg von der Moschee
+- direkt neben der Moschee
+- im Innenhof der Moschee
+! Nah bei der Moschee liegen Branchen mit hohem Ansehen. Störendes liegt aussen.
+G Der Markt der orientalischen Stadt heisst arabisch Suq und persisch ___. :: Basar | Bazar :: Das Wort kennst du auch von Flohmärkten. ! In der Schweiz sagt man «Basar» auch zu einem Verkauf für einen guten Zweck.
+S Zwei Pole
+N Im 19. und 20. Jahrhundert bauten Kolonialmächte oder eigene Herrscher Strassen und Viertel nach westlichem Vorbild. Ministerien, Spitäler und Hotels zogen in die **neue City**.
+N Die Reichen wohnen heute rund um die City, oft in bevorzugter Lage. Bei der Altstadt wohnen eher Ärmere. In dieser Richtung liegen am Stadtrand auch Slums.
+Q Du suchst nach dem Modell ein internationales Hotel. Wo liegt es?
++ im Gebiet der modernen City
+- im Basar der Altstadt
+- am Stadtrand bei den Slums
+! Hotels und Verwaltungen grosser Firmen liegen beim westlichen Pol.
+P Was bedeutet «zwei Pole» hier?
++ Die Stadt hat ein altes und ein modernes Zentrum
+- Die Stadt hat zwei grosse Moscheen
+- Die Stadt hat zwei Stadtmauern
+! Basar und City ziehen verschiedene Gruppen an.
+W Der Basar ist nach Branchen geordnet. :: Gleiche Geschäfte liegen beieinander.
+W Die Friedhöfe lagen vor der Stadtmauer. :: Sie waren zudem nach Religion getrennt.
+F Im Basar wohnen die reichsten Familien. :: Der Basar dient nur dem Handel. Gewohnt wird in den Quartieren.
+F Jede Stadt im Orient sieht genau so aus wie das Modell. :: Ein Modell vereinfacht. Selbst Damaskus weicht davon ab.
+C Die Häuser der Altstadt öffnen sich zum ___. :: Innenhof | Hof :: Er liegt mitten im Haus.
+Z Was liegt neben der Freitagsmoschee?
++ der Basar
+- der Bahnhof
+- der Friedhof
+! Moschee und Markt bilden zusammen das Zentrum.
+X Ein Plan zeigt viele Sackgassen, einen Markt ohne Wohnungen und eine Moschee im Zentrum. Welche Stadt ist es?
++ orientalische Altstadt
+- europäische Barockstadt
+- Industriestadt des 19. Jahrhunderts
+! Die Barockstadt hätte gerade Achsen zum Schloss, die Industriestadt ein Raster mit Fabriken.
+X Worin gleichen sich die mittelalterliche Stadt Europas und die alte orientalische Stadt?
++ Ein wichtiger Bau der Religion steht im Zentrum
+- Die Quartiere bestehen vor allem aus Sackgassen
+- Der Markt liegt ausserhalb der Stadtmauer
+! Hier die Kirche, dort die Moschee. Auch Mauer und Markt haben beide.
+X Ein Quartier hat viele Moscheen, kleine Läden und dicht bebaute Gassen nahe der Altstadt. Wer wohnt dort nach dem Modell eher?
++ Menschen mit kleinem Einkommen
+- die westlich geprägte Oberschicht
+- vor allem Touristen
+! Die Oberschicht wohnt beim anderen Pol, rund um die City.
+X Welche Kritik trifft das Modell der orientalischen Stadt?
++ Es verallgemeinert sehr verschiedene Städte
+- Es beschreibt nur Städte in Südamerika
+- Es nennt keine Lage für den Markt
+! Untersuchungen einzelner Städte fanden oft deutliche Abweichungen.
+
+== Die nordamerikanische Stadt
+FROM 2 3
+BEYOND Dass verfallende Häuser in der Übergangszone günstig zu mieten waren, ist Allgemeinwissen.
+HOOK Mittags ein Gedränge zwischen Wolkenkratzern, abends leer: Gewohnt wird weit draussen.
+GOAL Du beschreibst den Aufbau der nordamerikanischen Stadt mit dem Zonenmodell und nennst seine Grenzen.
+T Die Städte in den USA sind jung und wuchsen schnell. Stadtmauer, Burg und Marktplatz fehlen. Typisch ist das **Schachbrettmuster** der Strassen.
+T In der Mitte stehen Wolkenkratzer: der **Central Business District** (CBD) mit Banken, Versicherungen und Büros. Darum herum liegt die Übergangszone mit Parkplätzen, Bahnhöfen und vernachlässigten Häusern. Aussen folgen die **Suburbs**, die Vororte mit Einfamilienhäusern.
+T Das **Zonenmodell** von Ernest Burgess (1925, am Beispiel Chicago) zeichnet die Stadt als Ringe. Von innen nach aussen: Zentrum, Übergangszone, Arbeiterwohnzone, Mittelschicht, Pendlerzone. Je weiter aussen, desto höher das Einkommen.
+T Seit 1945 zogen auch Läden und Firmen an den Rand. Entlang der Ausfallstrassen reihen sich Geschäfte aneinander, die **Commercial Strips**. In den Vororten entstanden neue Zentren, die **Edge Cities**.
+K Schachbrettgrundriss, kein alter Kern mit Marktplatz
+K CBD → Übergangszone → Suburbs
+K Burgess: fünf Ringe, Einkommen steigt nach aussen
+K Commercial Strips an Ausfallstrassen, Edge Cities am Rand
+K Kritik am Modell: nur ein Zentrum, zu regelmässige Ringe
+E Commercial Strip :: Tankstelle, Burgerladen, Autohändler, Möbelhaus: alle mit grossem Parkplatz und riesiger Reklametafel an derselben Strasse.
+D Central Business District (CBD) :: Geschäftszentrum mit Hochhäusern in der Mitte der Stadt
+D Übergangszone :: Ring um das Zentrum mit gemischter Nutzung und vielen vernachlässigten Häusern
+D Suburb :: Vorort, meist mit Einfamilienhäusern
+D Commercial Strip :: lange Reihe von Geschäften an einer Ausfallstrasse
+D Edge City :: neues Zentrum mit Büros und Läden am Stadtrand
+FIG {"scene":"intro","cap":"Zonenmodell nach Burgess, ergänzt mit Ausfallstrassen und einer Edge City am Rand.","alt":"Fünf Ringe um das Zentrum, von innen: CBD, Übergangszone, Arbeiter, Mittelschicht, Pendlerzone. Zwei Ausfallstrassen führen hinaus, an einer liegt eine Edge City.","view":[-5,5,-3.8,3.8],"items":[{"k":"circle","at":[0,0],"r":3.6,"c":"b"},{"k":"circle","at":[0,0],"r":2.85,"c":"b"},{"k":"circle","at":[0,0],"r":2.1,"c":"t"},{"k":"circle","at":[0,0],"r":1.35,"c":"c"},{"k":"circle","at":[0,0],"r":0.6,"c":"a","fill":true,"solid":true},{"k":"text","at":[0,0],"s":"CBD","pos":"c","size":11},{"k":"text","at":[0,0.97],"s":"Übergang","pos":"c","size":11},{"k":"text","at":[0,1.72],"s":"Arbeiter","pos":"c","size":11},{"k":"text","at":[0,2.47],"s":"Mittelschicht","pos":"c","size":11},{"k":"text","at":[0,3.22],"s":"Pendlerzone","pos":"c","size":11},{"k":"line","pts":[[0.58,-0.16],[4.2,-1.16]],"c":"m","w":3},{"k":"line","pts":[[-0.58,-0.16],[-4.6,-1.27]],"c":"m","w":3},{"k":"circle","at":[4.35,-1.2],"r":0.3,"c":"a","fill":true},{"k":"text","at":[4.3,-1.6],"s":"Edge City","pos":"s","size":11}]}
+S Von innen nach aussen
+N Der Boden in der Mitte ist knapp und teuer. Seit dem ersten Hochhaus in Chicago (1885) baut man dort **in die Höhe**.
+N Im Ring daneben, der **Übergangszone**, kamen zuerst die Einwanderer unter. Wer aufstieg, zog weiter hinaus. So bildeten sich nach Burgess die Ringe.
+Q Warum stehen die Wolkenkratzer gerade im Zentrum?
++ Der Boden ist dort am teuersten
+- Der Boden ist dort am günstigsten
+- Dort wohnen die meisten Familien
+! Auf wenig teurem Boden bringt man so viele Büros unter.
+P Warum fanden neue Einwanderer gerade in der Übergangszone eine Wohnung?
++ Viele Häuser waren alt und verfielen
+- Dort standen die schönsten Villen
+- Dort gab es nur neue Hochhäuser
+! Wer es sich leisten konnte, zog weiter hinaus. Zurück blieben schlechte, günstige Wohnungen.
+P Wie ändert sich das Einkommen im Zonenmodell von innen nach aussen?
++ Es steigt
+- Es sinkt
+- Es bleibt gleich
+! Die Pendlerzone ist vor allem von Menschen mit hohem Status bewohnt.
+S Alles zieht hinaus
+N Nach 1945 machten Autobahnen und günstige Kredite das Haus im Grünen möglich. Zuerst zogen die Menschen hinaus, dann Läden und Büros. In den Vororten wuchsen **Edge Cities**.
+N Zurück blieben Ärmere in Quartieren mit verfallenden Häusern. Die Stadt teilt sich in reiche Vororte und arme Innenstadtviertel: die **duale Stadt**.
+Q Welche Folge hat eine Edge City für den Verkehr?
++ Viele pendeln von Vorort zu Vorort
+- Alle müssen ins alte Zentrum fahren
+- Niemand braucht mehr ein Auto
+! Arbeit und Einkauf liegen nun am Stadtrand.
+P Was passt zu einem Commercial Strip?
++ Läden mit Parkplätzen an einer Ausfallstrasse
+- Büros in Hochhäusern mitten in der Downtown
+- Villen an einer ruhigen Strasse im Vorort
+! Die Geschäfte leben von den vielen vorbeifahrenden Autos.
+G Das Zentrum mit den Hochhäusern heisst abgekürzt ___. :: CBD :: Drei Buchstaben, Englisch für zentraler Geschäftsbezirk. ! Central Business District.
+W Nordamerikanische Städte haben oft ein Schachbrettmuster. :: Die Strassen kreuzen sich rechtwinklig.
+W Das Zonenmodell entstand am Beispiel Chicago. :: Die Stadt wuchs damals durch Einwanderung sehr schnell.
+F Im Zonenmodell wohnen die Reichsten direkt am Zentrum. :: Dort liegt die Übergangszone. Der Wohlstand nimmt nach aussen zu.
+F Das Zonenmodell berücksichtigt mehrere Zentren. :: Es kennt nur ein Zentrum. Das ist ein Hauptpunkt der Kritik.
+C Ein neues Zentrum am Rand einer US-Stadt heisst Edge ___. :: City :: Englisch für Stadt
+O Ordne die Ringe nach Burgess von innen nach aussen :: Zentrum :: Übergangszone :: Arbeiterwohnzone :: Wohnzone der Mittelschicht :: Pendlerzone
+Z Was fehlt der typischen Stadt in den USA?
++ die Stadtmauer
+- das Hochhaus
+- der Vorort
+! Sie ist zu jung, um eine mittelalterliche Mauer zu haben.
+X Ein Bericht beschreibt: leere Parkplätze, alte Lagerhäuser, heruntergekommene Wohnblocks, nebenan Wolkenkratzer. Welche Zone ist gemeint?
++ Übergangszone
+- Pendlerzone
+- Edge City
+- Wohnzone der Mittelschicht
+! Sie liegt direkt neben dem CBD.
+X Wie unterscheidet sich die Skyline einer US-Stadt von jener einer europäischen Altstadt?
++ Hochhäuser in der Mitte, flache Bauten aussen
+- Flache Bauten in der Mitte, Hochhäuser aussen
+- Überall gleich hohe Wohnblocks
+! In der europäischen Altstadt überragen oft nur Kirchtürme die Dächer.
+X Entlang einer Autobahn wohnen auch weit draussen viele ärmere Menschen, daneben liegt ein reiches Gebiet fast am Zentrum. Was zeigt das?
++ Die Ringe sind in Wirklichkeit nicht so regelmässig
+- Die Stadt hat kein Zentrum
+- Das Einkommen spielt beim Wohnen keine Rolle
+! Strassen und Bahnlinien verzerren die Ringe. Andere Modelle zeichnen darum Sektoren.
+X Welche Ursache förderte den Zug in die Vororte nach 1945?
++ neue Autobahnen
+- neue Stadtmauern
+- sinkende Zahl von Autos
+! Dazu kamen günstigere Kredite und tiefere Steuern in den Vororten.

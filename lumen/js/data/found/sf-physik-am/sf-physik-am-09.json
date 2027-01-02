@@ -20,6 +20,11 @@
     "kind": "url",
     "name": "Grund-Wissen – Elektrische Felder",
     "url": "https://www.grund-wissen.de/physik/elektrizitaet-und-magnetismus/elektrische-felder.html"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Uneigentliches Integral",
+    "url": "https://de.wikipedia.org/wiki/Uneigentliches_Integral"
    }
   ]
  },
@@ -168,7 +173,7 @@
       {
        "statement": "Von der Erde ganz weg zu kommen, kostet endlich viel Energie.",
        "isTrue": true,
-       "explain": "$\\int_R^\\infty\\frac{GMm}{r^2}\\,\\mathrm dr=\\frac{GMm}{R}$."
+       "explain": "Die Arbeit $GMm\\left(\\frac1R-\\frac1r\\right)$ nähert sich für grosses $r$ dem Wert $\\frac{GMm}{R}$."
       },
       {
        "statement": "Eine Feder doppelt so weit zu dehnen kostet doppelt so viel Arbeit.",
@@ -1694,6 +1699,447 @@
        }
       ]
      }
+    },
+    {
+     "title": "Integrieren bis ins Unendliche: das uneigentliche Integral",
+     "lernziele": [
+      "sf-physik-am-09"
+     ],
+     "sources": [
+      {
+       "source": 4,
+       "location": "Wikipedia – Uneigentliches Integral, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Die Erde zieht überall an, auch noch sehr weit weg. Willst du die Arbeit bis «ganz weg» berechnen, hat das Integral die obere Grenze $\\infty$. Es heisst **uneigentliches Integral**. Unendlich ist aber keine Zahl, die du einsetzen kannst.",
+      "Darum gehst du in zwei Schritten vor. Zuerst integrierst du bis zu einer festen Grenze $b$. Dann lässt du $b$ wachsen: $\\int_a^\\infty f(x)\\,\\mathrm dx=\\lim_{b\\to\\infty}\\int_a^bf(x)\\,\\mathrm dx$.",
+      "Gibt es diesen Grenzwert, sagt man, das Integral **konvergiert**. Die Fläche ist dann endlich, obwohl sie nie aufhört. Gibt es ihn nicht, **divergiert** das Integral. Es genügt nicht, dass $f(x)$ gegen null geht. $f$ muss **schnell genug** klein werden.",
+      "Uneigentlich ist ein Integral auch, wenn die Funktion an einer Grenze unendlich hoch wird, wie $\\frac{1}{\\sqrt x}$ bei $0$. Auch dann ersetzt du diese Grenze und bildest den Grenzwert."
+     ],
+     "intro": {
+      "hook": "Eine Fläche ohne Ende, und doch nur $1$ gross.",
+      "why": "",
+      "goals": [
+       "Du berechnest Integrale mit der Grenze $\\infty$ als Grenzwert und findest damit die Fluchtgeschwindigkeit."
+      ]
+     },
+     "keyPoints": [
+      "Erst bis $b$ integrieren, dann $b\\to\\infty$.",
+      "Endlicher Grenzwert: konvergent. Sonst: divergent.",
+      "$\\int_1^\\infty\\frac{1}{x^2}\\,\\mathrm dx=1$, aber $\\int_1^\\infty\\frac1x\\,\\mathrm dx$ divergiert."
+     ],
+     "examples": [
+      {
+       "concept": "Abklingende Kurve",
+       "example": "$\\int_0^be^{-x}\\,\\mathrm dx=1-e^{-b}$. Für $b\\to\\infty$ geht $e^{-b}$ gegen $0$. Also ist $\\int_0^\\infty e^{-x}\\,\\mathrm dx=1$."
+      }
+     ],
+     "story": {
+      "title": "Integrieren bis ins Unendliche: das uneigentliche Integral",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Erst $b$, dann unendlich",
+        "narration": [
+         "$\\int_1^b\\frac{1}{x^2}\\,\\mathrm dx=1-\\frac1b$. Bei $b=10$ ist das $0{,}9$, bei $b=100$ schon $0{,}99$. Die Werte nähern sich **$1$** und überschreiten es nie.",
+         "Bei $\\frac1x$ ist es anders: $\\int_1^b\\frac1x\\,\\mathrm dx=\\ln b$. Das wächst langsam, aber über jede Zahl hinaus. Das Integral **divergiert**."
+        ],
+        "challenge": {
+         "prompt": "Berechne $\\int_4^\\infty\\frac{8}{x^2}\\,\\mathrm dx$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\left[-\\frac8x\\right]_4^b=2-\\frac8b$, und $\\frac8b$ geht gegen $0$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "2"
+          ],
+          "vars": []
+         }
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Berechne $\\int_0^\\infty 3\\,e^{-x}\\,\\mathrm dx$.",
+          "kind": "number",
+          "exprs": [
+           "3"
+          ],
+          "vars": [],
+          "explain": "$3\\,(1-e^{-b})$ geht gegen $3$."
+         },
+         {
+          "type": "choice",
+          "prompt": "Welches Integral divergiert?",
+          "options": [
+           "$\\int_1^\\infty\\frac{1}{x^3}\\,\\mathrm dx$",
+           "$\\int_1^\\infty e^{-2x}\\,\\mathrm dx$",
+           "$\\int_1^\\infty\\frac{1}{\\sqrt x}\\,\\mathrm dx$"
+          ],
+          "answer": 2,
+          "explain": "$\\left[2\\sqrt x\\right]_1^b=2\\sqrt b-2$ wächst ohne Grenze."
+         }
+        ]
+       },
+       {
+        "heading": "Ganz weg von der Erde",
+        "narration": [
+         "Die Arbeit vom Boden bis zum Abstand $r_2$ ist $m\\,g\\,R\\left(1-\\frac{R}{r_2}\\right)$. Für $r_2\\to\\infty$ bleibt **$m\\,g\\,R$**. Das ist so viel, wie wenn du den Körper bei konstantem $g$ um einen ganzen Erdradius hebst.",
+         "Diese Energie muss beim Start da sein: $\\frac12mv^2=m\\,g\\,R$. Darum hängt die **Fluchtgeschwindigkeit** nicht von der Masse $m$ ab."
+        ],
+        "challenge": {
+         "prompt": "Eine Sonde ist doppelt so schwer wie eine andere. Was gilt für ihre Fluchtgeschwindigkeit?",
+         "options": [
+          "Sie ist doppelt so gross",
+          "Sie ist halb so gross",
+          "Sie ist gleich gross"
+         ],
+         "answer": 2,
+         "explain": "$m$ kürzt sich. Nur die nötige Energie ist doppelt so gross."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Der Mond hat $g=1{,}62\\ \\mathrm{m/s^2}$ und $R=1{,}74\\cdot 10^6$ m. Wie gross ist seine Fluchtgeschwindigkeit in km/s? Runde auf 2 Dezimalen.",
+          "kind": "number",
+          "exprs": [
+           "sqrt(2*1.62*1.74*10^6)/1000"
+          ],
+          "vars": [],
+          "explain": "$\\sqrt{2\\cdot 1{,}62\\cdot 1{,}74\\cdot 10^6}\\approx 2374$ m/s."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "uneigentliches Integral",
+       "definition": "Integral mit unendlicher Grenze oder mit einer Stelle am Rand, an der die Funktion unendlich wird"
+      },
+      {
+       "term": "konvergent",
+       "definition": "Der Grenzwert existiert und ist eine endliche Zahl."
+      },
+      {
+       "term": "divergent",
+       "definition": "Es gibt keinen endlichen Grenzwert."
+      },
+      {
+       "term": "Fluchtgeschwindigkeit",
+       "definition": "kleinste Startgeschwindigkeit, mit der ein Körper ohne weiteren Antrieb das Schwerefeld verlässt"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Eine unendlich lange Fläche kann einen endlichen Inhalt haben.",
+       "isTrue": true,
+       "explain": "Zum Beispiel unter $\\frac{1}{x^2}$ ab $x=1$: Inhalt $1$."
+      },
+      {
+       "statement": "$\\int_0^1\\frac{1}{\\sqrt x}\\,\\mathrm dx$ ist ein uneigentliches Integral.",
+       "isTrue": true,
+       "explain": "Bei $x=0$ wird die Funktion unendlich. Der Grenzwert ist trotzdem $2$."
+      },
+      {
+       "statement": "Geht $f(x)$ gegen null, ist $\\int_1^\\infty f(x)\\,\\mathrm dx$ immer endlich.",
+       "isTrue": false,
+       "explain": "$\\frac1x$ geht gegen null, das Integral divergiert trotzdem."
+      },
+      {
+       "statement": "Man setzt für $x$ einfach die Zahl $\\infty$ ein.",
+       "isTrue": false,
+       "explain": "$\\infty$ ist keine Zahl. Man bildet den Grenzwert für $b\\to\\infty$."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was bedeutet $\\int_a^\\infty f(x)\\,\\mathrm dx$?",
+       "options": [
+        "den Grenzwert von $\\int_a^bf(x)\\,\\mathrm dx$ für $b\\to\\infty$",
+        "den Wert von $f(x)$ für sehr grosses $x$, multipliziert mit $a$",
+        "das Integral bis zur grössten Zahl, die der Rechner kennt"
+       ],
+       "answer": 0,
+       "explain": "Es ist ein Grenzwert von gewöhnlichen Integralen."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Hat ein uneigentliches Integral einen endlichen Grenzwert, nennt man es ___.",
+       "answer": "konvergent",
+       "hint": "Gegenteil von divergent."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Schritte",
+       "items": [
+        "$\\infty$ durch $b$ ersetzen",
+        "Stammfunktion bilden",
+        "Grenzen $a$ und $b$ einsetzen",
+        "$b\\to\\infty$ gehen lassen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Wie gross ist $\\int_1^\\infty\\frac{2}{x^3}\\,\\mathrm dx$?",
+       "options": [
+        "$2$",
+        "unendlich",
+        "$1$"
+       ],
+       "answer": 2,
+       "explain": "$\\left[-\\frac{1}{x^2}\\right]_1^b=1-\\frac{1}{b^2}$."
+      },
+      {
+       "question": "Wie gross ist $\\int_0^\\infty 10\\,e^{-5x}\\,\\mathrm dx$?",
+       "options": [
+        "$2$",
+        "$10$",
+        "$50$"
+       ],
+       "answer": 0,
+       "explain": "$\\left[-2e^{-5x}\\right]_0^b=2-2e^{-5b}$."
+      },
+      {
+       "question": "Ein Planet hat dasselbe $g$ wie die Erde, aber den vierfachen Radius. Wie gross ist seine Fluchtgeschwindigkeit im Vergleich?",
+       "options": [
+        "viermal so gross",
+        "gleich gross",
+        "doppelt so gross"
+       ],
+       "answer": 2,
+       "explain": "$v=\\sqrt{2gR}$, und $\\sqrt4=2$."
+      },
+      {
+       "question": "Wie gross ist $\\int_0^4\\frac{1}{\\sqrt x}\\,\\mathrm dx$?",
+       "options": [
+        "$2$",
+        "unendlich",
+        "$4$"
+       ],
+       "answer": 2,
+       "explain": "$\\left[2\\sqrt x\\right]_a^4=4-2\\sqrt a$, und für $a\\to 0$ bleibt $4$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Uneigentliches Integral",
+        "latex": "\\int_a^\\infty f(x)\\,\\mathrm dx=\\lim_{b\\to\\infty}\\int_a^bf(x)\\,\\mathrm dx",
+        "explain": "Nur sinnvoll, wenn der Grenzwert existiert."
+       },
+       {
+        "name": "Arbeit bis ins Unendliche",
+        "latex": "W=\\int_R^\\infty\\frac{GMm}{r^2}\\,\\mathrm dr=\\frac{GMm}{R}",
+        "explain": "Start im Abstand $R$ vom Mittelpunkt. Am Erdboden ist das $m\\,g\\,R$."
+       },
+       {
+        "name": "Fluchtgeschwindigkeit",
+        "latex": "v=\\sqrt{\\frac{2GM}{R}}=\\sqrt{2\\,g\\,R}",
+        "explain": "Aus $\\frac12mv^2=m\\,g\\,R$. Die Masse des Körpers fällt weg."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Eine endliche Fläche",
+        "problem": "Berechne $\\int_2^\\infty\\frac{6}{x^2}\\,\\mathrm dx$.",
+        "result": "$3$",
+        "steps": [
+         {
+          "explain": "Bis $b$ integrieren.",
+          "work": "\\int_2^b\\frac{6}{x^2}\\,\\mathrm dx=\\left[-\\frac6x\\right]_2^b"
+         },
+         {
+          "explain": "Grenzen einsetzen.",
+          "work": "=-\\frac6b+3"
+         },
+         {
+          "explain": "Grenzwert bilden.",
+          "work": "\\lim_{b\\to\\infty}\\left(3-\\frac6b\\right)=3"
+         }
+        ]
+       },
+       {
+        "title": "Weg von der Erde",
+        "problem": "Wie schnell muss ein Körper am Boden starten, damit er nie zurückfällt? ($g=9{,}81\\ \\mathrm{m/s^2}$, $R=6{,}37\\cdot 10^6$ m, ohne Luftwiderstand)",
+        "result": "etwa $11{,}2$ km/s",
+        "steps": [
+         {
+          "explain": "Energie gleich Arbeit.",
+          "work": "\\frac12mv^2=m\\,g\\,R"
+         },
+         {
+          "explain": "Nach $v$ auflösen.",
+          "work": "v=\\sqrt{2\\,g\\,R}"
+         },
+         {
+          "explain": "Einsetzen.",
+          "work": "v=\\sqrt{2\\cdot 9{,}81\\cdot 6{,}37\\cdot 10^6}\\approx 1{,}12\\cdot 10^4\\ \\mathrm{m/s}"
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Potenz bis unendlich",
+        "skill": "Uneigentliches Integral einer Potenz",
+        "difficulty": 1,
+        "text": "Berechne $\\displaystyle\\int_{ {a}}^{\\infty} \\frac{ {c}}{\\,x^{ {n}}}\\,\\mathrm dx$.",
+        "params": [
+         {
+          "name": "a",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "n",
+          "min": 2,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "q",
+          "min": 1,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "c",
+          "expr": "q*(n-1)"
+         },
+         {
+          "name": "w",
+          "expr": "q/a^(n-1)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Integral",
+          "kind": "number",
+          "exprs": [
+           "w"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Ersetze $\\infty$ durch $b$ und bilde zuerst die Stammfunktion.",
+        "steps": [
+         "$\\int_{ {a}}^b \\frac{ {c}}{\\,x^{ {n}}}\\,\\mathrm dx = \\left[-\\frac{ {q}}{\\,x^{ {=n-1}}}\\right]_{ {a}}^b$.",
+         "Für $b \\to \\infty$ verschwindet der Teil mit $b$.",
+         "Es bleibt $\\frac{ {q}}{ {a}^{ {=n-1}}} = {w:frac}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Abklingende Exponentialfunktion",
+        "skill": "Uneigentliches Integral von e-Funktionen",
+        "difficulty": 1,
+        "text": "Eine Grösse klingt ab wie $f(t) = {c}\\,e^{-{k}t}$. Wie gross ist die ganze Fläche $\\displaystyle\\int_0^{\\infty} f(t)\\,\\mathrm dt$?",
+        "params": [
+         {
+          "name": "k",
+          "min": 0.1,
+          "max": 0.9,
+          "step": 0.1,
+          "exclude": []
+         },
+         {
+          "name": "q",
+          "min": 2,
+          "max": 30,
+          "step": 2,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "c",
+          "expr": "q*k"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Fläche",
+          "kind": "number",
+          "exprs": [
+           "q"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Stammfunktion: teile durch $-{k}$.",
+        "steps": [
+         "$\\int_0^b {c}\\,e^{-{k}t}\\,\\mathrm dt = \\left[-{q}\\,e^{-{k}t}\\right]_0^b = {q} - {q}\\,e^{-{k}b}$.",
+         "Für $b \\to \\infty$ geht $e^{-{k}b}$ gegen $0$. Es bleibt ${q}$."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Fluchtgeschwindigkeit",
+        "skill": "v = √(2gR)",
+        "difficulty": 2,
+        "text": "Ein Himmelskörper hat den Radius ${r}$ km und an der Oberfläche $g = {g}$ m/s². Wie gross ist die Fluchtgeschwindigkeit in km/s? Runde auf 2 Dezimalen.",
+        "params": [
+         {
+          "name": "r",
+          "min": 1500,
+          "max": 9000,
+          "step": 250,
+          "exclude": []
+         },
+         {
+          "name": "g",
+          "min": 1.5,
+          "max": 12,
+          "step": 0.5,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "v",
+          "expr": "sqrt(2*g*r*1000)/1000"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "v in km/s",
+          "kind": "number",
+          "exprs": [
+           "v"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Die Bewegungsenergie muss die Arbeit $m\\,g\\,R$ bis ins Unendliche decken. Rechne $R$ in Meter um.",
+        "steps": [
+         "$\\frac12 m v^2 = m\\,g\\,R$, also $v = \\sqrt{2\\,g\\,R}$.",
+         "$v = \\sqrt{2 \\cdot {g} \\cdot {=r*1000}} \\approx {=v*1000:.0}$ m/s.",
+         "Das sind etwa ${v:.2}$ km/s."
+        ]
+       }
+      ],
+      "hard": []
+     },
+     "beyond": "Die Zahlenwerte für Erde und Mond sowie die Beispiele mit $e^{-x}$ sind ergänzt und nachgerechnet."
     }
    ]
   }

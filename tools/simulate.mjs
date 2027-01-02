@@ -78,7 +78,7 @@ async function play(step, x) {
 
 const count = { exams: 0, failed: 0, again: [], minutes: {}, kinds: {}, days: 0, questions: 0, right: 0, choices: 0, subjectsADay: [] };
 const exam = Math.max(...[o.part1, o.part2].map((d) => new Date(`${d}T09:00:00`).getTime()));
-let finished = null, left = 0, total = 0, last = null, broken = 0;
+let finished = null, left = 0, total = 0, last = null, broken = 0, early = 0;
 for (let day = 0; day < Number(o.days) && now < exam; day++) {
   const key = store.dayKey();
   let steps = 0, seen = new Set(), line = [];
@@ -115,6 +115,7 @@ for (let day = 0; day < Number(o.days) && now < exam; day++) {
       count.questions += answers.length; count.right += score; min('questions', step.min);
       continue;
     }
+    if (step.isNew && [...plan.waits.get(step.block.id) || []].some((id) => !ctx.prog.get(id)?.storyDone)) early++; // what it needs wasn't taught yet
     seen.add(step.subject.optionId); min(step.subject.optionId, step.min);
     await play(step, step.subject);
   }
@@ -129,7 +130,7 @@ for (let day = 0; day < Number(o.days) && now < exam; day++) {
 const sum = (list) => list.reduce((a, b) => a + b, 0);
 console.log(JSON.stringify({ choice: o.choice, level: o.level, weak: o.weak, finished, left, total, maxDay: MAX_DAY, hoursADay: +(sum(Object.values(count.minutes)) / 60 / count.days).toFixed(2),
   exams: count.exams, failed: count.failed, startedAgain: count.again.length, questionsADay: Math.round(count.questions / count.days), knownShare: +(count.right / count.questions).toFixed(2),
-  subjectsADay: +(sum(count.subjectsADay) / count.days).toFixed(1), choicesADay: +(count.choices / count.days).toFixed(1), notContinued: broken, hours: Object.fromEntries(Object.entries(count.minutes).map(([k, m]) => [k, Math.round(m / 60)])), kinds: count.kinds }));
+  subjectsADay: +(sum(count.subjectsADay) / count.days).toFixed(1), choicesADay: +(count.choices / count.days).toFixed(1), notContinued: broken, tooEarly: early, hours: Object.fromEntries(Object.entries(count.minutes).map(([k, m]) => [k, Math.round(m / 60)])), kinds: count.kinds }));
 if (o.log) console.log(count.again.join('\n'));
 await db.close?.();
 process.exit(0);

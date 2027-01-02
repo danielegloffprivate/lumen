@@ -50,6 +50,21 @@
     "kind": "url",
     "name": "Wikipedia – Gerundium",
     "url": "https://de.wikipedia.org/wiki/Gerundium"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Derivation (Linguistik)",
+    "url": "https://de.wikipedia.org/wiki/Derivation_(Linguistik)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Amerikanisches Englisch",
+    "url": "https://de.wikipedia.org/wiki/Amerikanisches_Englisch"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Wortfamilie",
+    "url": "https://de.wikipedia.org/wiki/Wortfamilie"
    }
   ]
  },
@@ -1505,6 +1520,623 @@
       "hard": []
      },
      "beyond": "die Verbindungswörter (however, although, unless, instead of)"
+    },
+    {
+     "title": "Verben bauen: -en, -ise, -ate, -ify",
+     "lernziele": [
+      "zweitsprache-05"
+     ],
+     "sources": [
+      {
+       "source": 10,
+       "location": "Wikipedia – Derivation (Linguistik), CC BY-SA 4.0"
+      },
+      {
+       "source": 11,
+       "location": "Wikipedia – Amerikanisches Englisch, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Die Endung verrät die Wortart.** Im Englischen legt meist der hinterste Baustein fest, ob ein Wort Nomen, Verb oder Adjektiv ist. Vier Endungen machen **Verben**: **-en, -ise, -ate, -ify**. Sie heissen oft «so machen» oder «so werden».",
+      "**-en** steht bei kurzen Wörtern: wide → wid**en** (verbreitern), short → short**en** (kürzen), weak → weak**en** (schwächen). Bei long, strong und high nimmst du das **Nomen**: length**en**, strength**en**, height**en**.",
+      "**-ise, -ate, -ify** stehen bei vielen anderen Wörtern: modern → modern**ise**, critic → critic**ise**, active → activ**ate**, motive → motiv**ate**, simple → simpl**ify**, class → class**ify**. Britisch gibt es **-ise und -ize**, amerikanisch bei solchen Verben nur **-ize**. Ausnahme: advertise, advise und surprise schreibt man überall mit s.",
+      "**en- vorne.** Einige Verben haben den Baustein vorne: large → **en**large (vergrössern), rich → **en**rich (bereichern), able → **en**able (ermöglichen), courage → **en**courage (ermutigen)."
+     ],
+     "intro": {
+      "hook": "Aus wide wird widen, aus modern wird modernise. Aber aus large wird weder largen noch largise.",
+      "why": "",
+      "goals": [
+       "Du kannst aus einem Adjektiv oder Nomen das passende Verb bilden."
+      ]
+     },
+     "keyPoints": [
+      "Kurzes Adjektiv: probiere -en. Anderes Wort: probiere -ise, -ate oder -ify."
+     ],
+     "examples": [
+      {
+       "concept": "-en",
+       "example": "The city wants to widen the road."
+      },
+      {
+       "concept": "-ise",
+       "example": "You don't have to memorise every word."
+      },
+      {
+       "concept": "-ify",
+       "example": "Can you clarify your question? (clear → clarify)"
+      },
+      {
+       "concept": "Zurück zum Nomen",
+       "example": "modernise → modernisation, activate → activation, simplify → simplification"
+      }
+     ],
+     "story": {
+      "title": "Verben bauen: -en, -ise, -ate, -ify",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Kurze Wörter: -en",
+        "narration": [
+         "Nach **to**, nach can, will, should und nach dem Subjekt fehlt oft ein **Verb**. «This knife is blunt. You should ___ it (sharp).» → **sharpen**. Achte auf die Zeit: «Her smile ___ (bright) the whole room.» → **brightened**, wenn die Geschichte in der Vergangenheit spielt."
+        ],
+        "challenge": {
+         "prompt": "«Regular exercise will ___ your heart (strong).» Welche Form passt?",
+         "options": [
+          "strengthen",
+          "strongen",
+          "strength"
+         ],
+         "answer": 0,
+         "explain": "Strong nimmt den Umweg über das Nomen strength und hängt dann -en an."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Bilde ein Verb: These trousers are too long. Could you ___ them? (short)",
+          "answers": [
+           "shorten"
+          ],
+          "hint": "",
+          "explain": "Nach Could you steht ein Verb in der Grundform.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Bilde ein Verb in der Vergangenheit: Last year the workers ___ the old road by two metres. (wide)",
+          "answers": [
+           "widened"
+          ],
+          "hint": "",
+          "explain": "Last year verlangt das past simple: widen → widened.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Andere Wörter: -ise, -ate, -ify",
+        "narration": [
+         "Bei -ise, -ate und -ify fällt das **e oder y** am Ende weg: active → activate, simple → simplify, memory → memorise, apology → apologise. Sicher bist du erst, wenn du das Verb kennst. Lerne es darum gleich mit: *active – activate*."
+        ],
+        "challenge": {
+         "prompt": "Welches Verb gehört zu «class»?",
+         "options": [
+          "classen",
+          "enclass",
+          "classify"
+         ],
+         "answer": 2,
+         "explain": "Classify = einteilen, einordnen."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Bilde ein Verb: I want to ___ for my mistake. (apology)",
+          "answers": [
+           "apologise",
+           "apologize"
+          ],
+          "hint": "",
+          "explain": "Das y fällt weg: apologise for something.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Bilde ein Verb: A good teacher can ___ her pupils. (motive)",
+          "answers": [
+           "motivate"
+          ],
+          "hint": "",
+          "explain": "motive → motivate = motivieren.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "Welcher Satz ist richtig?",
+          "options": [
+           "The new rules simple our work.",
+           "The new rules simplification our work.",
+           "The new rules simplify our work."
+          ],
+          "answer": 2,
+          "explain": "Nach dem Subjekt the new rules fehlt das Verb: simplify."
+         }
+        ]
+       },
+       {
+        "heading": "Baustein vorne: en-",
+        "narration": [
+         "Able, large, rich, courage, sure: Hier steht der Baustein **vorne**. «The scholarship **enabled** her to study.» **Enable** hat ein festes Muster: enable **somebody to do** something. Ganz selten steht er vorne und hinten: light → **en**light**en** (aufklären)."
+        ],
+        "challenge": {
+         "prompt": "«Travelling can ___ your life (rich).» Welche Form passt?",
+         "options": [
+          "richen",
+          "richify",
+          "enrich"
+         ],
+         "answer": 2,
+         "explain": "Rich bekommt die Vorsilbe en-: enrich = bereichern."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Bilde ein Verb: The grant will ___ them to open a small theatre. (able)",
+          "answers": [
+           "enable"
+          ],
+          "hint": "",
+          "explain": "Enable somebody to do something = jemandem etwas ermöglichen.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Bilde ein Verb: My parents always ___ me to try new things. (courage)",
+          "answers": [
+           "encourage",
+           "encouraged"
+          ],
+          "hint": "",
+          "explain": "Encourage somebody to do something = jemanden ermutigen.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "widen",
+       "definition": "verbreitern, breiter werden (wide)"
+      },
+      {
+       "term": "strengthen",
+       "definition": "stärken, verstärken (strong, strength)"
+      },
+      {
+       "term": "simplify",
+       "definition": "vereinfachen (simple)"
+      },
+      {
+       "term": "enable",
+       "definition": "ermöglichen, befähigen (able)"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Das Verb zu strong heisst strengthen.",
+       "isTrue": true,
+       "explain": "Es wird vom Nomen strength gebildet, nicht vom Adjektiv."
+      },
+      {
+       "statement": "«Organise» und «organize» sind in Grossbritannien beide möglich.",
+       "isTrue": true,
+       "explain": "In den USA schreibt man nur organize."
+      },
+      {
+       "statement": "Das Verb zu large heisst largen.",
+       "isTrue": false,
+       "explain": "Es heisst enlarge. Der Baustein steht vorne."
+      },
+      {
+       "statement": "Ein Wort auf -ify ist ein Adjektiv.",
+       "isTrue": false,
+       "explain": "-ify macht Verben: simplify, classify, clarify."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Endung macht aus einem Wort ein Verb?",
+       "options": [
+        "-ness",
+        "-ous",
+        "-ify"
+       ],
+       "answer": 2,
+       "explain": "Simplify, classify, clarify sind Verben. -ness macht Nomen, -ous macht Adjektive."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Das Verb zu short heisst ___.",
+       "answer": "shorten",
+       "hint": "Kurzes Adjektiv, also die Endung mit zwei Buchstaben.",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "«The report ___ the government (critic).» Welche Form passt, wenn der Bericht die Regierung tadelt?",
+       "options": [
+        "critics",
+        "criticises",
+        "critical"
+       ],
+       "answer": 1,
+       "explain": "Nach dem Subjekt fehlt ein Verb mit -s: criticise → criticises."
+      },
+      {
+       "question": "Welche Reihe enthält nur Verben?",
+       "options": [
+        "weakness, active, clear",
+        "weaken, active, clarity",
+        "weaken, activate, clarify"
+       ],
+       "answer": 2,
+       "explain": "-en, -ate und -ify machen hier Verben."
+      },
+      {
+       "question": "«We need to ___ our friendship (deep).» Welche Form passt?",
+       "options": [
+        "deepen",
+        "depth",
+        "endeep"
+       ],
+       "answer": 0,
+       "explain": "Kurzes Adjektiv + -en: deepen = vertiefen. Depth ist das Nomen."
+      },
+      {
+       "question": "«They want to ___ the kitchen (large).» Welche Form passt?",
+       "options": [
+        "enlarge",
+        "largen",
+        "largeness"
+       ],
+       "answer": 0,
+       "explain": "Large bekommt den Baustein vorne: enlarge."
+      },
+      {
+       "question": "«The company has ___ its factory (modern).» Welche Form passt?",
+       "options": [
+        "modernisation",
+        "modernise",
+        "modernised"
+       ],
+       "answer": 2,
+       "explain": "Nach has steht die 3. Form des Verbs: modernised."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     },
+     "beyond": "die Endungen -en und -ify, die Vorsilbe en-, das Wegfallen von e und y, die meisten Beispielwörter"
+    },
+    {
+     "title": "Wortfamilien: Verb, Nomen und Adjektiv im Dreierpack",
+     "lernziele": [
+      "zweitsprache-05"
+     ],
+     "sources": [
+      {
+       "source": 12,
+       "location": "Wikipedia – Wortfamilie, CC BY-SA 4.0"
+      },
+      {
+       "source": 10,
+       "location": "Wikipedia – Derivation (Linguistik), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Wortfamilie.** So heissen Wörter mit demselben Stamm. Lerne sie als Reihe **Verb – Nomen – Adjektiv**: create – creation – creative; attract – attraction – attractive; compete – competition – competitive; persuade – persuasion – persuasive.",
+      "**-ive** passt oft zu Verben, deren Nomen auf **-tion** oder **-sion** endet: produce – produc**tion** – product**ive**, destroy – destruc**tion** – destruct**ive**, decide – deci**sion** – decis**ive**. **Achtung:** Der Stamm kann sich ändern.",
+      "**-al** macht aus Nomen Adjektive: education**al**, tradition**al**, cultur**al**, benefici**al** (benefit). Bei einigen Verben macht es aber ein **Nomen**: arrive → the arriv**al**, refuse → the refus**al**, propose → the propos**al**, approve → the approv**al**.",
+      "**-able** heisst «kann man machen»: accept**able** = kann man annehmen, reli**able** (rely) = auf den kann man sich verlassen. **-ive** beschreibt dagegen eher, was etwas **tut**: a persuas**ive** speech überzeugt.",
+      "**Nomen mit eigener Form.** succeed – **success** – successful; choose – **choice**; grow – **growth**; lose – **loss**; prove – **proof**; behave – **behaviour**; rely – **reliance** – reliable; vary – **variety** – various."
+     ],
+     "intro": {
+      "hook": "Wer nur create kennt, braucht in der Prüfung plötzlich creation, creativity und creative.",
+      "why": "",
+      "goals": [
+       "Du kannst zu einem Wort die ganze Familie bilden und das richtige Mitglied in den Satz setzen."
+      ]
+     },
+     "keyPoints": [
+      "Lerne jedes neue Verb gleich mit seinem Nomen und seinem Adjektiv."
+     ],
+     "examples": [
+      {
+       "concept": "Drei Mitglieder",
+       "example": "They compete every year. The competition is hard. She is very competitive."
+      },
+      {
+       "concept": "-al als Nomen",
+       "example": "His refusal surprised us."
+      },
+      {
+       "concept": "Zwei Nomen",
+       "example": "creation = das Schaffen oder Geschaffene, creativity = die Kreativität"
+      },
+      {
+       "concept": "Zwei Adjektive",
+       "example": "economic growth = Wirtschaftswachstum, an economical car = ein sparsames Auto"
+      }
+     ],
+     "story": {
+      "title": "Wortfamilien: Verb, Nomen und Adjektiv im Dreierpack",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Nomen oder Adjektiv?",
+        "narration": [
+         "«Her ___ (create) is amazing.» Nach **her** und vor **is** fehlt ein **Nomen**. Gemeint ist ihre Eigenschaft, also **creativity**. «She is a very ___ (create) person.» Vor person fehlt das **Adjektiv**: **creative**. Gleiches Grundwort, andere Stelle, anderes Mitglied."
+        ],
+        "challenge": {
+         "prompt": "«The ___ of the new bridge took five years (construct).» Welche Form passt?",
+         "options": [
+          "constructive",
+          "construction",
+          "constructed"
+         ],
+         "answer": 1,
+         "explain": "Zwischen the und of steht ein Nomen: construction = Bau."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Bilde das Adjektiv: Fresh air is ___ for your health. (benefit)",
+          "answers": [
+           "beneficial"
+          ],
+          "hint": "",
+          "explain": "Nach is fehlt ein Adjektiv: beneficial for = gut für.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Bilde das Nomen: The ___ of our guests was delayed by snow. (arrive)",
+          "answers": [
+           "arrival"
+          ],
+          "hint": "",
+          "explain": "Arrive gehört zu den Verben, deren Nomen auf -al endet.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "-able oder -ive?",
+        "narration": [
+         "«The chair is **adjustable**» = Man **kann** ihn verstellen. «The advert is **effective**» = Sie **wirkt**. Frag dich: Wird mit dem Ding etwas gemacht (**-able**), oder tut es selbst etwas (**-ive**)? Mit **un-** davor wird das Gegenteil daraus: unreliable, unacceptable. Zu productive heisst es **un**productive, zu effective aber **in**effective."
+        ],
+        "challenge": {
+         "prompt": "«His argument was so ___ that everybody agreed (persuade).» Welche Form passt?",
+         "options": [
+          "persuadable",
+          "persuasion",
+          "persuasive"
+         ],
+         "answer": 2,
+         "explain": "Das Argument überzeugt selbst, also -ive."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Bilde das Adjektiv: You can always count on Mia. She is very ___. (rely)",
+          "answers": [
+           "reliable"
+          ],
+          "hint": "",
+          "explain": "Auf Mia kann man sich verlassen. Das y wird zu i: reliable.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Bilde das Adjektiv im Gegenteil: Such rude behaviour is completely ___. (accept)",
+          "answers": [
+           "unacceptable"
+          ],
+          "hint": "",
+          "explain": "Kann man nicht annehmen: un- + accept + -able.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Wenn sich der Stamm ändert",
+        "narration": [
+         "Die schwierigsten Lücken haben ein Mitglied mit **neuem Stamm**: destroy – **destruction**, grow – **growth**, lose – **loss**, prove – **proof**, choose – **choice**. Hier hilft keine Regel, nur die Reihe im Kopf. Darum: kurze Liste, jeden Tag fünf."
+        ],
+        "challenge": {
+         "prompt": "Welche Reihe ist richtig?",
+         "options": [
+          "prove – provement – proven",
+          "destroy – destruction – destructive",
+          "complete – completement – completive"
+         ],
+         "answer": 1,
+         "explain": "Das Nomen zu prove heisst proof, das zu complete heisst completion."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Bilde das Nomen: The ___ of the town is a problem for the roads. (grow)",
+          "answers": [
+           "growth"
+          ],
+          "hint": "",
+          "explain": "Zwischen the und of steht ein Nomen: growth = Wachstum.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Bilde das Nomen: You have no ___: there is only one bus. (choose)",
+          "answers": [
+           "choice"
+          ],
+          "hint": "",
+          "explain": "Nach no fehlt ein Nomen: have no choice.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "Welches Wort ist ein Nomen?",
+          "options": [
+           "successful",
+           "variety",
+           "competitive"
+          ],
+          "answer": 1,
+          "explain": "Variety = Vielfalt, es gehört zu vary und various."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "persuasive",
+       "definition": "überzeugend (persuade = überzeugen, überreden)"
+      },
+      {
+       "term": "beneficial",
+       "definition": "nützlich, vorteilhaft (benefit)"
+      },
+      {
+       "term": "approval",
+       "definition": "Zustimmung, Genehmigung (approve)"
+      },
+      {
+       "term": "growth",
+       "definition": "Wachstum (grow)"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Arrival und proposal sind Nomen.",
+       "isTrue": true,
+       "explain": "Bei einigen Verben macht -al ein Nomen: arrive, propose, refuse, approve."
+      },
+      {
+       "statement": "Zu succeed gehören success und successful.",
+       "isTrue": true,
+       "explain": "Das Nomen hat eine eigene Form, das Adjektiv baut darauf auf."
+      },
+      {
+       "statement": "Alle Wörter auf -al sind Adjektive.",
+       "isTrue": false,
+       "explain": "Cultural ist ein Adjektiv, aber refusal und approval sind Nomen."
+      },
+      {
+       "statement": "Das Nomen zu choose heisst choosement.",
+       "isTrue": false,
+       "explain": "Es heisst choice."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist ein «economical» Auto?",
+       "options": [
+        "ein sparsames",
+        "eines, das der Wirtschaft gehört",
+        "ein sehr teures"
+       ],
+       "answer": 0,
+       "explain": "Economical = sparsam. Economic = wirtschaftlich, die Wirtschaft betreffend."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Verb: attract, Nomen: attraction, Adjektiv: ___.",
+       "answer": "attractive",
+       "hint": "Das Nomen hat -tion, also …",
+       "exact": true
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Eine Wortfamilie sicher lernen",
+       "items": [
+        "Das Verb aufschreiben",
+        "Nomen und Adjektiv im Wörterbuch suchen",
+        "Zu jedem Wort einen kurzen Satz schreiben",
+        "Am nächsten Tag die Reihe auswendig aufsagen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "«The mayor gave her ___ to the plan (approve).» Welche Form passt?",
+       "options": [
+        "approving",
+        "approvable",
+        "approval"
+       ],
+       "answer": 2,
+       "explain": "Nach her fehlt ein Nomen: approval = Zustimmung."
+      },
+      {
+       "question": "«Smoking is ___ to your lungs and brings no advantage.» Welches Wort passt?",
+       "options": [
+        "beneficial",
+        "attractive",
+        "destructive"
+       ],
+       "answer": 2,
+       "explain": "Destructive = zerstörerisch. Beneficial würde das Gegenteil sagen."
+      },
+      {
+       "question": "Welches Paar gehört zur selben Familie?",
+       "options": [
+        "behave – behaviour",
+        "vary – very",
+        "prove – prefer"
+       ],
+       "answer": 0,
+       "explain": "Behaviour (Verhalten) ist das Nomen zu behave."
+      },
+      {
+       "question": "«It was a ___ match: both teams wanted to win (compete).» Welche Form passt?",
+       "options": [
+        "competition",
+        "compete",
+        "competitive"
+       ],
+       "answer": 2,
+       "explain": "Vor dem Nomen match fehlt ein Adjektiv."
+      },
+      {
+       "question": "«I can't ___ on the weather forecast.» Welches Mitglied der Familie rely, reliance, reliable passt?",
+       "options": [
+        "rely",
+        "reliable",
+        "reliance"
+       ],
+       "answer": 0,
+       "explain": "Nach can't steht ein Verb in der Grundform: rely on."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     },
+     "beyond": "die englischen Wortfamilien, die Endungen -ive und -al, der Vergleich von -able und -ive, die Lerntipps, der Unterschied von economic und economical"
     }
    ]
   }

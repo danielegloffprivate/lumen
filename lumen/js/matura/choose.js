@@ -10,6 +10,7 @@
 import { dayKey, addDays, needsSecure } from '../core/store.js';
 import { gamesFor, getGame, handsOnFor } from '../core/registry.js';
 import { complete } from './model.js';
+import { waitsOn } from './course.js';
 import { REPEAT_MAX, finalShare } from './rhythm.js';
 import { QUESTION_MIN, blockParts } from './estimate.js';
 import { ORDER, WEAK, REPETITION, SAME_SUBJECT_MIN, TIGHT } from './structure.js';
@@ -220,7 +221,7 @@ const subjectsLeft = (c) => c.plan.subjects.filter((x) => c.allowed(x) && x.read
 export function unfinished(c, n) {
   const weak = isWeak(c); // its exam failed again and again: rule 2 starts it again instead
   const opened = turnOf(c).block; // also when you left it in its first scene
-  const [s] = c.plan.subjects.filter(c.allowed).flatMap((x) => [...x.ready.filter((b) => b.block.id === opened).map((b) => ({ x, b, at: turnOf(c).at || 0 })),
+  const [s] = c.plan.subjects.filter(c.allowed).flatMap((x) => [...[...x.ready, ...x.waiting].filter((b) => b.block.id === opened).map((b) => ({ x, b, at: turnOf(c).at || 0 })),
     ...x.begun.filter((b) => !weak.has(b.block.id)).map((b) => ({ x, b, at: b.at }))]).sort((a, b) => b.at - a.at);
   if (!s) return null;
   // A short day has no long exam if something shorter is due.
@@ -256,15 +257,18 @@ function choice(c) {
   const keep = stay && (!change || (!long && (stay.same || rankSubjects(c).filter((x) => fits.includes(x))[0] === now)));
   const best = keep ? stay : change;
   if (!(stay && change) && !others.length) return null; // nothing to choose
-  return { kind: 'choice', x: best.x, block: best.step.block, title: 'Go on or change the subject', label: `Suggested: ${best.goal || best.step.title}`, href: '#/mega?go=1', min: 0, stay, change, others, best };
+  return { kind: 'choice', x: best.x, block: best.step.block, title: 'Go on or change the subject', label: `Suggested: ${best.goal || best.step.title}`, href: '#/mega?go=1', min: 0, stay, change, others, best,
+    waiting: c.plan.subjects.filter(c.allowed).map((x) => ({ x, on: waitsOn(c.plan, x, c.prog) })).filter((w) => w.on) };
 }
 // The subjects a new block can come from: when the next exam needs all the time that is left, only its own.
 function offered(c) {
   const left = subjectsLeft(c), tight = tightPart(c.plan), its = tight ? left.filter((x) => x.part === tight.part) : [];
+  // … and those that teach next what its blocks wait for.
+  if (tight && c.plan.subjects.some((x) => x.part === tight.part && x.waiting.length)) its.push(...left.filter((x) => x.part !== tight.part && x.needed.has(x.ready[0].block.id)));
   return its.length ? its : left;
 }
 // The next new block of a subject: of the Lernziel you are in, else the first one in the fixed order. Your own order wins.
-const readyIn = (c, x) => { const { last } = turnOf(c); return (!c.rhythm.order?.[x.subject.slot]?.length && last?.slot === x.subject.slot && x.ready.find((s) => s.block.topicId === last.topicId)) || x.ready[0]; };
+const readyIn = (c, x) => { const { last } = turnOf(c), { ready } = x; return (!c.rhythm.order?.[x.subject.slot]?.length && last?.slot === x.subject.slot && ready.find((s) => s.block.topicId === last.topicId)) || ready[0]; };
 const titleOf = (x, block) => x.st.topics.find((t) => t.id === block.topicId)?.title || '';
 
 /** The exam whose subjects need (almost) all the time left before it, or undefined. */
@@ -293,8 +297,9 @@ const RULES = { unfinished, weak, choice, repetition: repeat, newBlock };
 /** The next step, or null when there is nothing at all to play. n: its number, it drives the rhythm of the repetitions. */
 export function chooseStep(c, n) {
   for (const rule of ORDER) { const s = RULES[rule](c, n); if (s) return s; }
-  const [rest] = rankSubjects(c);                                // only what you skipped is left
-  return rest ? learnStep(c, rest) : reviewStep(c, n) || freshStep(c, n); // all done, or the rest waits for tomorrow
+  const isWaiting = (x) => x.waiting.includes(x.next);           // only what you skipped is left, or waits for that
+  const rest = rankSubjects(c).sort((a, b) => isWaiting(a) - isWaiting(b))[0];
+  return rest ? { ...learnStep(c, rest), isNew: isWaiting(rest) } : reviewStep(c, n) || freshStep(c, n); // all done, or the rest waits for tomorrow
 }
 
 /** Does the loop need to know which questions are due? Only between two blocks: looking them up takes time. */

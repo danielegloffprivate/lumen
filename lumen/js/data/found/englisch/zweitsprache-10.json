@@ -30,6 +30,31 @@
     "kind": "url",
     "name": "Wikipedia – Liste falscher Freunde",
     "url": "https://de.wikipedia.org/wiki/Liste_falscher_Freunde"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Bildungssprache",
+    "url": "https://de.wikipedia.org/wiki/Bildungssprache"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Literalität",
+    "url": "https://de.wikipedia.org/wiki/Literalität"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Semantik",
+    "url": "https://de.wikipedia.org/wiki/Semantik"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Korrelation",
+    "url": "https://de.wikipedia.org/wiki/Korrelation"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Kontext (Sprachwissenschaft)",
+    "url": "https://de.wikipedia.org/wiki/Kontext_(Sprachwissenschaft)"
    }
   ]
  },
@@ -1774,6 +1799,647 @@
       "hard": []
      },
      "beyond": "die Verbindungswörter und die Verben des Sagens"
+    },
+    {
+     "title": "Zeitungswörter 1: Schule und Forschung",
+     "lernziele": [
+      "zweitsprache-10"
+     ],
+     "sources": [
+      {
+       "source": 6,
+       "location": "Wikipedia – Bildungssprache, CC BY-SA 4.0"
+      },
+      {
+       "source": 7,
+       "location": "Wikipedia – Literalität, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Semantik, CC BY-SA 4.0"
+      },
+      {
+       "source": 9,
+       "location": "Wikipedia – Korrelation, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Warum so schwierig?** Artikel über Schule und Forschung brauchen **Bildungssprache**: genaue, eher abstrakte Wörter, die man auch ausserhalb der Schule liest, aber selten spricht. Es sind immer wieder dieselben. Darum lohnt es sich, sie zu lernen.",
+      "**Lernen.** **literacy** (Lese- und Schreibfähigkeit), **semantic** (die Bedeutung betreffend), **retention** (Behalten, Beibehalten), to **acquire** (erwerben, sich aneignen), **cognitive** (das Denken betreffend), **proficiency** (Können, gute Beherrschung), **curriculum** (Lehrplan), **compulsory** (obligatorisch).",
+      "**Forschen.** **survey** (Umfrage), **findings** (Ergebnisse), **evidence** (Belege, kein Plural), to **assess** (beurteilen), to **indicate** (darauf hinweisen), **significant** (bedeutend, deutlich).",
+      "**Vorsicht bei «associated with».** «Reading **is associated with** better marks» heisst: Beides tritt **zusammen** auf. Es heisst nicht, dass das eine das andere **verursacht**. Dafür stehen **cause** und **lead to**."
+     ],
+     "intro": {
+      "hook": "A survey suggests that reading is associated with better vocabulary retention. Ein einziger Satz, und schon drei Ausdrücke, die man im Alltag selten hört.",
+      "why": "",
+      "goals": [
+       "Du verstehst die wichtigsten Wörter in Zeitungsartikeln über Schule und Forschung."
+      ]
+     },
+     "keyPoints": [
+      "associated with = hängt zusammen mit. Ursache und Wirkung sind damit nicht bewiesen."
+     ],
+     "examples": [
+      {
+       "concept": "literacy",
+       "example": "The programme improves literacy among adults. (Lesen und Schreiben)"
+      },
+      {
+       "concept": "retention",
+       "example": "Sleep helps the retention of new words. (das Behalten)"
+      },
+      {
+       "concept": "compulsory",
+       "example": "In many countries, school is compulsory until the age of fifteen or sixteen."
+      },
+      {
+       "concept": "evidence",
+       "example": "There is strong evidence that … (nie an evidence, nie evidences)"
+      }
+     ],
+     "story": {
+      "title": "Zeitungswörter 1: Schule und Forschung",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Wörter rund ums Lernen",
+        "narration": [
+         "«Children **acquire** their first language without lessons.» Acquire ist genauer als get. «Her **proficiency** in French is impressive.» Das sind oft Wörter mit vertrauten Verwandten: **cognitive** (kognitiv), **semantic** (Semantik). **Retention** kommt vom Verb **retain** (behalten)."
+        ],
+        "challenge": {
+         "prompt": "«The app repeats words after one day and after one week to improve ___.» Welches Wort passt?",
+         "options": [
+          "literacy",
+          "retention",
+          "curriculum"
+         ],
+         "answer": 1,
+         "explain": "Wiederholen hilft beim Behalten. Curriculum heisst Lehrplan."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Ergänze (Lese- und Schreibfähigkeit): In the village school, adults learned to read. The ___ rate rose quickly.",
+          "answers": [
+           "literacy"
+          ],
+          "hint": "",
+          "explain": "Literacy rate = Anteil der Menschen, die lesen und schreiben können.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Ergänze (erwerben, a…): It takes years to ___ a second language.",
+          "answers": [
+           "acquire"
+          ],
+          "hint": "",
+          "explain": "Acquire a language, acquire knowledge, acquire skills.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "Ein Text sagt: «The two words have a semantic link.» Was ist gemeint?",
+          "options": [
+           "Sie klingen gleich.",
+           "Ihre Bedeutungen hängen zusammen.",
+           "Sie stehen im Satz direkt nebeneinander."
+          ],
+          "answer": 1,
+          "explain": "Semantic = die Bedeutung betreffend."
+         }
+        ]
+       },
+       {
+        "heading": "Wörter rund um Studien",
+        "narration": [
+         "«The **findings indicate** that pupils read less. However, the **evidence** is weak because the **survey** was small.» So vorsichtig spricht die Forschung. **Indicate** und **suggest** heissen hier: Es deutet darauf hin. Erst **prove** heisst beweisen."
+        ],
+        "challenge": {
+         "prompt": "«The findings suggest that music helps some pupils.» Was heisst suggest hier?",
+         "options": [
+          "deuten darauf hin",
+          "schlagen vor",
+          "beweisen endgültig"
+         ],
+         "answer": 0,
+         "explain": "Findings können nichts vorschlagen. Hier heisst suggest: darauf hindeuten."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Ergänze (Umfrage): In a recent ___, half of the pupils said they read for pleasure.",
+          "answers": [
+           "survey",
+           "poll"
+          ],
+          "hint": "",
+          "explain": "Survey = Umfrage. Poll ist vor allem eine Umfrage zur Politik.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Ergänze (beurteilen): Teachers ___ the pupils' work at the end of term.",
+          "answers": [
+           "assess",
+           "evaluate",
+           "judge"
+          ],
+          "hint": "",
+          "explain": "Assess = beurteilen, bewerten. Das Nomen heisst assessment.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Zusammenhang oder Ursache?",
+        "narration": [
+         "«Owning many books **is associated with** higher marks.» Machen die Bücher klug? Vielleicht lesen die Eltern viel, und **das** wirkt auf beides. Ein vorsichtiger Artikel schreibt darum «associated with» oder «linked to». Liest du **causes** oder **leads to**, behauptet der Text mehr."
+        ],
+        "challenge": {
+         "prompt": "Welcher Satz behauptet eine Ursache?",
+         "options": [
+          "Screen time leads to poor sleep.",
+          "Screen time is associated with poor sleep.",
+          "Screen time is linked to poor sleep."
+         ],
+         "answer": 0,
+         "explain": "Lead to = führen zu. Die beiden anderen nennen nur einen Zusammenhang."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Ergänze die Präposition: Regular exercise is associated ___ better concentration.",
+          "answers": [
+           "with"
+          ],
+          "hint": "",
+          "explain": "Associated with, aber linked to.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "«Significant» in «a significant increase» heisst am ehesten …",
+          "options": [
+           "geheim",
+           "deutlich",
+           "erfreulich"
+          ],
+          "answer": 1,
+          "explain": "Significant = bedeutend, deutlich. Ob es gut oder schlecht ist, sagt das Wort nicht."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "literacy",
+       "definition": "Lese- und Schreibfähigkeit"
+      },
+      {
+       "term": "semantic",
+       "definition": "die Bedeutung von Wörtern betreffend"
+      },
+      {
+       "term": "retention",
+       "definition": "das Behalten (im Gedächtnis), das Beibehalten"
+      },
+      {
+       "term": "findings",
+       "definition": "Ergebnisse einer Untersuchung"
+      },
+      {
+       "term": "associated with",
+       "definition": "verbunden mit, im Zusammenhang mit"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Literacy» meint die Fähigkeit zu lesen und zu schreiben.",
+       "isTrue": true,
+       "explain": "Das Gegenteil heisst illiteracy."
+      },
+      {
+       "statement": "Ein «semantic mistake» ist ein Fehler bei der Bedeutung.",
+       "isTrue": true,
+       "explain": "Zum Beispiel «become» statt «get» für bekommen."
+      },
+      {
+       "statement": "«Coffee is associated with stress» beweist, dass Kaffee Stress auslöst.",
+       "isTrue": false,
+       "explain": "Es heisst nur, dass beides zusammen vorkommt."
+      },
+      {
+       "statement": "«Many evidences show this» ist richtig.",
+       "isTrue": false,
+       "explain": "Evidence hat keinen Plural: a lot of evidence shows this."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welcher Satz ist richtig?",
+       "options": [
+        "There are many evidences.",
+        "There is an evidence.",
+        "There is a lot of evidence."
+       ],
+       "answer": 2,
+       "explain": "Evidence ist nicht zählbar."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Education is ___ in Switzerland: every child has to go to school. (obligatorisch, c…)",
+       "answer": "compulsory",
+       "hint": "Zehn Buchstaben, endet auf -ory.",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "«Sport is a ___ subject: nobody may drop it.» Welches Wort passt?",
+       "options": [
+        "cognitive",
+        "semantic",
+        "compulsory"
+       ],
+       "answer": 2,
+       "explain": "Compulsory = obligatorisch."
+      },
+      {
+       "question": "Was bedeutet «language proficiency»?",
+       "options": [
+        "die Herkunft einer Sprache",
+        "das Können in einer Sprache",
+        "der Wunsch, eine Sprache zu lernen"
+       ],
+       "answer": 1,
+       "explain": "Proficiency = gute Beherrschung, Können."
+      },
+      {
+       "question": "«Large classes are associated with lower marks.» Was sagt der Satz aus?",
+       "options": [
+        "Grosse Klassen und tiefere Noten treten oft zusammen auf.",
+        "Grosse Klassen sind schuld an schlechten Noten.",
+        "Schlechte Noten machen Klassen grösser."
+       ],
+       "answer": 0,
+       "explain": "Ein Zusammenhang allein sagt nichts über die Ursache."
+      },
+      {
+       "question": "«The ___ of the study surprised the researchers.» Welches Wort passt?",
+       "options": [
+        "curriculum",
+        "literacy",
+        "findings"
+       ],
+       "answer": 2,
+       "explain": "Findings of a study = Ergebnisse einer Untersuchung."
+      },
+      {
+       "question": "Welches Verb passt: «Pupils should ___ basic computer skills.»",
+       "options": [
+        "associate",
+        "indicate",
+        "acquire"
+       ],
+       "answer": 2,
+       "explain": "Acquire skills = Fähigkeiten erwerben."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     },
+     "beyond": "die Übersetzungen und Beispielsätze; die Quellen erklären nur literacy, semantic, Korrelation und Bildungssprache"
+    },
+    {
+     "title": "Zeitungswörter 2: Gesellschaft, und ein Wort erklären",
+     "lernziele": [
+      "zweitsprache-10"
+     ],
+     "sources": [
+      {
+       "source": 10,
+       "location": "Wikipedia – Kontext (Sprachwissenschaft), CC BY-SA 4.0"
+      },
+      {
+       "source": 6,
+       "location": "Wikipedia – Bildungssprache, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Semantik, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Probleme beschreiben.** **inequality** (Ungleichheit), **disadvantaged** (benachteiligt), **decline** (Rückgang, zurückgehen), **widespread** (weit verbreitet), **controversial** (umstritten), to **undermine** (untergraben, schwächen).",
+      "**Lösungen beschreiben.** to **address** a problem (angehen), to **tackle** a problem (anpacken), to **foster** (fördern), to **implement** (umsetzen), **funding** (Geld, Finanzierung), **impact on** (Auswirkung auf).",
+      "**Werten.** to **warrant** (rechtfertigen, verdienen): «The case **warrants** a closer look.» to **favour** (bevorzugen, begünstigen): «The system **favours** rich families.» To **advocate** (sich einsetzen für), to **oppose** (ablehnen).",
+      "**Ein Wort im Zusammenhang erklären.** Viele Wörter haben mehrere Bedeutungen. Erst der **Kontext**, also der Zusammenhang, zeigt die richtige. Deine Erklärung nennt darum die Bedeutung **in diesem Satz**, nicht alle aus dem Wörterbuch."
+     ],
+     "intro": {
+      "hook": "«The problem warrants attention.» Hat das etwas mit Garantie zu tun? Der Satz verrät es dir.",
+      "why": "",
+      "goals": [
+       "Du kennst wichtige Wörter aus Artikeln über die Gesellschaft und kannst ein Wort im Zusammenhang erklären."
+      ]
+     },
+     "keyPoints": [
+      "Erkläre mit derselben Wortart und so, dass deine Worte in den Satz passen."
+     ],
+     "examples": [
+      {
+       "concept": "address",
+       "example": "The mayor addressed the crowd. (sprach zu) The mayor addressed the problem. (ging es an)"
+      },
+      {
+       "concept": "favour",
+       "example": "Most voters favour the plan. (sind dafür) The rules favour big companies. (begünstigen)"
+      },
+      {
+       "concept": "decline",
+       "example": "a decline in reading (Rückgang); he declined the offer (lehnte ab)"
+      },
+      {
+       "concept": "Gute Erklärung",
+       "example": "“warrants attention” here means that the problem is serious enough to be looked at."
+      }
+     ],
+     "story": {
+      "title": "Zeitungswörter 2: Gesellschaft, und ein Wort erklären",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Dafür, dagegen, betroffen",
+        "narration": [
+         "«The new law is **controversial**. Teachers **advocate** it, parents **oppose** it, and **disadvantaged** families fear that it will increase **inequality**.» Frag bei jedem Artikel: **Wer** ist dafür, **wer** dagegen, **wen** trifft es? Diese Verben geben dir die Antwort."
+        ],
+        "challenge": {
+         "prompt": "«The party ___ higher taxes because it fears for small shops.» Welches Wort passt?",
+         "options": [
+          "advocates",
+          "opposes",
+          "fosters"
+         ],
+         "answer": 1,
+         "explain": "Wer sich fürchtet, ist dagegen: oppose = ablehnen."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Ergänze (Auswirkung, i…): The closure of the library had a great ___ on the village.",
+          "answers": [
+           "impact",
+           "influence"
+          ],
+          "hint": "",
+          "explain": "Have an impact on something.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Ergänze (umstritten): The plan is highly ___: half the town supports it, the other half is against it.",
+          "answers": [
+           "controversial"
+          ],
+          "hint": "",
+          "explain": "Controversial = umstritten.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "Welcher Satz beschreibt einen Rückgang?",
+          "options": [
+           "Interest in local news is widespread.",
+           "Interest in local news has declined.",
+           "Interest in local news is controversial."
+          ],
+          "answer": 1,
+          "explain": "Decline = zurückgehen, abnehmen."
+         }
+        ]
+       },
+       {
+        "heading": "Den Zusammenhang lesen",
+        "narration": [
+         "«Parents' worries **warrant** a serious answer. Simply ignoring them would be wrong.» Du kennst warrant nicht? Der nächste Satz hilft: Ignorieren wäre **falsch**. Die Sorgen **verdienen** also eine Antwort. Hinweise sind oft ein **Gegensatz** (however, but), ein **Beispiel** oder eine **Folge**."
+        ],
+        "challenge": {
+         "prompt": "«The report undermines trust in the police: fewer people now believe what officers say.» Was heisst undermines?",
+         "options": [
+          "explains",
+          "weakens",
+          "builds up"
+         ],
+         "answer": 1,
+         "explain": "Die Folge steht nach dem Doppelpunkt: Weniger Menschen glauben der Polizei. Also schwächt der Bericht das Vertrauen."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "«The exam favours pupils who write fast. Slow writers lose points.» Was heisst favours hier?",
+          "options": [
+           "gives an advantage to",
+           "likes",
+           "pays"
+          ],
+          "answer": 0,
+          "explain": "Die langsamen Schreiber verlieren Punkte, die schnellen haben einen Vorteil."
+         },
+         {
+          "type": "gap",
+          "prompt": "Ergänze (verdient, mit -s): The idea is new and clever. It ___ a closer look. (w…)",
+          "answers": [
+           "warrants"
+          ],
+          "hint": "",
+          "explain": "It warrants a closer look = Es lohnt sich, genauer hinzusehen.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Die Erklärung schreiben",
+        "narration": [
+         "Aufgabe: *Explain “tackle” in “Schools must tackle the problem early.”* Gut: “**Here**, **to tackle** means **to try seriously to solve** something.” Gleiche **Wortart** (Verb), passt in den Satz, eigene Worte. Schwach: “It is when you tackle something” (Wort wiederholt) oder “A tackle in football” (falscher Zusammenhang)."
+        ],
+        "challenge": {
+         "prompt": "Welche Erklärung von «funding» in «The club lost its funding» ist die beste?",
+         "options": [
+          "the moment when something is found",
+          "the money that is given for a purpose",
+          "when you fund something"
+         ],
+         "answer": 1,
+         "explain": "Funding ist ein Nomen, also erklärst du es mit einem Nomen: the money … Mit find (finden) hat es nichts zu tun."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was ist an dieser Erklärung schlecht? «“To implement” means the realisation of a plan.»",
+          "options": [
+           "Sie erklärt ein Verb mit einem Nomen.",
+           "Sie ist zu kurz.",
+           "Sie nennt das Gegenteil."
+          ],
+          "answer": 0,
+          "explain": "Besser: to put a plan into practice. Gleiche Wortart."
+         },
+         {
+          "type": "gap",
+          "prompt": "Ergänze mit einem Wort: “Widespread” here means “very ___”: you can find it in many places. (häufig, c…)",
+          "answers": [
+           "common"
+          ],
+          "hint": "",
+          "explain": "Widespread = very common. Beides sind Adjektive.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "to warrant",
+       "definition": "rechtfertigen, verdienen"
+      },
+      {
+       "term": "to favour",
+       "definition": "bevorzugen, begünstigen"
+      },
+      {
+       "term": "to address a problem",
+       "definition": "ein Problem angehen"
+      },
+      {
+       "term": "disadvantaged",
+       "definition": "benachteiligt"
+      },
+      {
+       "term": "widespread",
+       "definition": "weit verbreitet"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«This question warrants a debate» heisst, dass die Frage eine Debatte verdient.",
+       "isTrue": true,
+       "explain": "Warrant = rechtfertigen, ein guter Grund sein für."
+      },
+      {
+       "statement": "«Decline» kann ein Nomen oder ein Verb sein.",
+       "isTrue": true,
+       "explain": "A sharp decline; sales are declining."
+      },
+      {
+       "statement": "«A widespread fear» ist eine sehr grosse Angst bei einem einzelnen Menschen.",
+       "isTrue": false,
+       "explain": "Widespread = weit verbreitet, also bei vielen Menschen."
+      },
+      {
+       "statement": "Wer ein Wort erklärt, soll möglichst viele Bedeutungen aufzählen.",
+       "isTrue": false,
+       "explain": "Gefragt ist die eine Bedeutung, die zum Satz passt."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was heisst «to foster creativity»?",
+       "options": [
+        "Kreativität fördern",
+        "Kreativität messen",
+        "Kreativität verbieten"
+       ],
+       "answer": 0,
+       "explain": "Foster = fördern, wachsen lassen."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "The school wants to ___ the problem of bullying at once. (angehen, a…)",
+       "answer": "address",
+       "hint": "Sieben Buchstaben, mit doppeltem d und doppeltem s.",
+       "exact": true
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ein Wort im Zusammenhang erklären",
+       "items": [
+        "Den ganzen Satz und den Satz danach lesen",
+        "Die Wortart des Wortes bestimmen",
+        "Die Bedeutung in diesem Satz mit eigenen Worten sagen",
+        "Die Erklärung an der Stelle des Wortes einsetzen und prüfen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "«The government addressed the lack of teachers by raising their pay.» Was heisst addressed hier?",
+       "options": [
+        "tried to solve",
+        "wrote a letter to",
+        "talked to"
+       ],
+       "answer": 0,
+       "explain": "Der Lohn steigt, damit es mehr Lehrpersonen gibt: Die Regierung geht das Problem an."
+      },
+      {
+       "question": "Welches Paar sind Gegenteile?",
+       "options": [
+        "tackle – address",
+        "foster – support",
+        "advocate – oppose"
+       ],
+       "answer": 2,
+       "explain": "Advocate = sich einsetzen für, oppose = ablehnen. Die anderen Paare bedeuten fast dasselbe."
+      },
+      {
+       "question": "«The results warrant further research.» Was bedeutet das?",
+       "options": [
+        "The results make further research impossible.",
+        "There is good reason for further research.",
+        "The results guarantee more money."
+       ],
+       "answer": 1,
+       "explain": "Warrant = rechtfertigen, ein guter Grund sein für."
+      },
+      {
+       "question": "«She declined the invitation politely.» Was heisst declined hier?",
+       "options": [
+        "refused",
+        "accepted",
+        "fell"
+       ],
+       "answer": 0,
+       "explain": "Bei einer Einladung heisst decline: ablehnen. «Zurückgehen» passt nicht zu einer Person mit einer Einladung."
+      },
+      {
+       "question": "«The city will ___ the new rules next year.» Welches Wort passt für «umsetzen»?",
+       "options": [
+        "widespread",
+        "implement",
+        "impact"
+       ],
+       "answer": 1,
+       "explain": "Implement rules = Regeln umsetzen, einführen. Nach will braucht es ein Verb."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     },
+     "beyond": "die Übersetzungen und Beispielsätze, das Vorgehen in drei Schritten"
     }
    ]
   }

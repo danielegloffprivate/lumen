@@ -45,6 +45,21 @@
     "kind": "url",
     "name": "Wikipedia – Schweizer Französisch",
     "url": "https://de.wikipedia.org/wiki/Schweizer_Französisch"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Wortbildung",
+    "url": "https://de.wikipedia.org/wiki/Wortbildung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Konversion (Linguistik)",
+    "url": "https://de.wikipedia.org/wiki/Konversion_(Linguistik)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Antonym",
+    "url": "https://de.wikipedia.org/wiki/Antonym"
    }
   ]
  },
@@ -1410,6 +1425,663 @@
       "templates": [],
       "hard": []
      }
+    },
+    {
+     "title": "Kurze Nomen: le tri, l’intérêt, la demande",
+     "lernziele": [
+      "zweitsprache-05"
+     ],
+     "sources": [
+      {
+       "source": 9,
+       "location": "Wikipedia – Wortbildung, CC BY-SA 4.0"
+      },
+      {
+       "source": 10,
+       "location": "Wikipedia – Konversion (Linguistik), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Neue Wörter entstehen oft mit einer Nachsilbe: créer, la création. Manchmal wechselt ein Stamm aber einfach die **Wortart**, ohne Nachsilbe. Auf Deutsch: treffen, der Treff. Auf Französisch: **trier, le tri** (das Sortieren).",
+      "Faustregel: Endet das kurze Nomen **ohne -e**, ist es meist **männlich**: le tri, le cri, le refus, le regard. Endet es **mit -e**, ist es meist **weiblich**: la demande, la marche, la réponse, l’aide.",
+      "Lerne die Ausnahmen mit: **le** doute, **le** manque, **le** mélange, **l’**échange (männlich) haben ein -e und sind trotzdem männlich. **La** fin (das Ende, von finir) hat kein -e und ist weiblich.",
+      "Achtung bei **l’**: Der Artikel verrät das Geschlecht nicht. Lerne diese Nomen mit **un** oder **une**: un intérêt, un oubli, un espoir, un échange; une aide, une attente."
+     ],
+     "intro": {
+      "hook": "«Trier» wird nicht zu «la triation». Das Nomen hat nur drei Buchstaben.",
+      "why": "",
+      "goals": [
+       "Du bildest kurze Nomen ohne Nachsilbe und kennst ihr Geschlecht."
+      ]
+     },
+     "keyPoints": [
+      "Ohne -e meist männlich: le tri, le refus",
+      "Mit -e meist weiblich: la demande, une aide",
+      "Nomen mit l’ immer mit un oder une lernen: un intérêt"
+     ],
+     "examples": [
+      {
+       "concept": "Eine Familie mit vier Wörtern",
+       "example": "l’intérêt (m.), intéresser, intéressant (interessant), intéressé (interessiert)"
+      },
+      {
+       "concept": "Dieselbe Familie, zwei Wortarten",
+       "example": "Il faut trier les déchets. Le tri des déchets est utile."
+      }
+     ],
+     "story": {
+      "title": "Kurze Nomen: le tri, l’intérêt, la demande",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Männliche Nomen",
+        "narration": [
+         "trier: **le tri**; crier: **le cri** (der Schrei); regarder: **le regard** (der Blick); refuser: **le refus**; oublier: **un oubli**; intéresser: **un intérêt**; s’ennuyer: **un ennui** (Langeweile, Ärger); espérer: **un espoir**; soutenir: **le soutien**.",
+         "Mit -e und doch männlich: douter: **le doute**; manquer: **le manque** (der Mangel); échanger: **un échange**."
+        ],
+        "challenge": {
+         "prompt": "Welches Nomen gehört zu «intéresser»?",
+         "options": [
+          "l’intérêt",
+          "l’intéressation",
+          "l’intéressant"
+         ],
+         "answer": 0,
+         "explain": "Das Interesse heisst l’intérêt, mit Zirkumflex auf dem zweiten e. Eine Nachsilbe braucht es nicht."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Le verbe est «trier», le nom est le ___.",
+          "answers": [
+           "tri"
+          ],
+          "hint": "Nur der Stamm, drei Buchstaben",
+          "explain": "Trier: le tri. Le tri des déchets ist die Abfalltrennung.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Le verbe est «refuser», le nom est le ___.",
+          "answers": [
+           "refus"
+          ],
+          "hint": "Der Stamm ohne -er",
+          "explain": "Refuser: le refus.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "Welcher Artikel passt? «C’est ___ échange intéressant.»",
+          "options": [
+           "une",
+           "un",
+           "des"
+          ],
+          "answer": 1,
+          "explain": "Échange endet auf -e, ist aber männlich. Das Adjektiv intéressant hat darum kein -e."
+         }
+        ]
+       },
+       {
+        "heading": "Weibliche Nomen",
+        "narration": [
+         "demander: **la demande** (die Bitte, die Nachfrage); répondre: **la réponse**; aider: **une aide** (Hilfe); marcher: **la marche**; découvrir: **la découverte**; attendre: **une attente**; rencontrer: **la rencontre**; promettre: **la promesse**; vendre: **la vente** (der Verkauf).",
+         "Manchmal ändert sich der Vokal: prouver, la **preuve**."
+        ],
+        "challenge": {
+         "prompt": "Welches Nomen gehört zu «découvrir»?",
+         "options": [
+          "la découverte",
+          "la découvration",
+          "la découvrance"
+         ],
+         "answer": 0,
+         "explain": "Découvrir: la découverte (die Entdeckung). Die anderen zwei Wörter gibt es nicht."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Il a promis de venir. Il a tenu sa ___. (das Nomen zu «promettre»)",
+          "answers": [
+           "promesse"
+          ],
+          "hint": "Weiblich, mit Doppel-s",
+          "explain": "Promettre: la promesse. Tenir sa promesse heisst sein Versprechen halten.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Ils vendent leur maison. La ___ de la maison est difficile. (das Nomen zu «vendre»)",
+          "answers": [
+           "vente"
+          ],
+          "hint": "Das -d- wird zu -t-",
+          "explain": "Vendre: la vente.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Die ganze Familie",
+        "narration": [
+         "Eine Prüfungsaufgabe kann jedes Mitglied verlangen: **douter** (zweifeln), **le doute** (der Zweifel), **douteux** (zweifelhaft). Oder: **s’ennuyer**, **l’ennui**, **ennuyeux** (langweilig). Schau zuerst, **welche Wortart** der Satz braucht."
+        ],
+        "challenge": {
+         "prompt": "Welches Wort passt? «Ce film est vraiment ___.»",
+         "options": [
+          "ennui",
+          "ennuyer",
+          "ennuyeux"
+         ],
+         "answer": 2,
+         "explain": "Nach «est vraiment» steht ein Adjektiv: ennuyeux. L’ennui ist das Nomen, ennuyer das Verb."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welche Wortart fehlt? «Son ___ m’a beaucoup aidé.»",
+          "options": [
+           "ein Nomen, etwa soutien",
+           "ein Verb, etwa soutenir",
+           "ein Adjektiv, etwa soutenu"
+          ],
+          "answer": 0,
+          "explain": "Nach dem Begleiter son steht ein Nomen: son soutien."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "le tri",
+       "definition": "das Sortieren, das Trennen (trier)"
+      },
+      {
+       "term": "un intérêt",
+       "definition": "ein Interesse (intéresser)"
+      },
+      {
+       "term": "le refus",
+       "definition": "die Weigerung, die Ablehnung (refuser)"
+      },
+      {
+       "term": "un oubli",
+       "definition": "ein Vergessen, ein Versehen (oublier)"
+      },
+      {
+       "term": "un espoir",
+       "definition": "eine Hoffnung (espérer)"
+      },
+      {
+       "term": "un échange",
+       "definition": "ein Austausch (échanger)"
+      },
+      {
+       "term": "le soutien",
+       "definition": "die Unterstützung (soutenir)"
+      },
+      {
+       "term": "le doute",
+       "definition": "der Zweifel (douter)"
+      },
+      {
+       "term": "la découverte",
+       "definition": "die Entdeckung (découvrir)"
+      },
+      {
+       "term": "une attente",
+       "definition": "ein Warten, eine Erwartung (attendre)"
+      },
+      {
+       "term": "la promesse",
+       "definition": "das Versprechen (promettre)"
+      },
+      {
+       "term": "la preuve",
+       "definition": "der Beweis (prouver)"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«L’espoir» ist männlich.",
+       "isTrue": true,
+       "explain": "Man sagt un espoir, un grand espoir."
+      },
+      {
+       "statement": "«Le tri» gehört zu «trier».",
+       "isTrue": true,
+       "explain": "Der Stamm wird ohne Nachsilbe zum Nomen."
+      },
+      {
+       "statement": "Alle Nomen auf -e sind weiblich.",
+       "isTrue": false,
+       "explain": "Le doute, le manque und un échange sind männlich."
+      },
+      {
+       "statement": "Der Artikel l’ zeigt, dass ein Nomen männlich ist.",
+       "isTrue": false,
+       "explain": "L’ steht vor jedem Vokal: l’espoir (m.), l’aide (f.)."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welches Nomen ist weiblich?",
+       "options": [
+        "intérêt",
+        "attente",
+        "oubli"
+       ],
+       "answer": 1,
+       "explain": "Une attente. Un intérêt und un oubli sind männlich."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Il regarde sa montre. Son ___ est inquiet. (sein Blick)",
+       "answer": "regard",
+       "hint": "Stamm von regarder",
+       "exact": true
+      },
+      {
+       "sentence": "Le nom du verbe «demander» est la ___.",
+       "answer": "demande",
+       "hint": "Endet auf -e",
+       "exact": true
+      },
+      {
+       "sentence": "Je n’ai pas de ___: c’est lui. (Zweifel)",
+       "answer": "doute",
+       "hint": "Der Stamm von douter, mit -e",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Le verbe est «espérer». Quel est le nom?",
+       "options": [
+        "une espoir",
+        "une espérée",
+        "un espoir"
+       ],
+       "answer": 2,
+       "explain": "Espérer: un espoir, männlich. (Es gibt auch une espérance.)"
+      },
+      {
+       "question": "Quel article va avec «doute»?",
+       "options": [
+        "le",
+        "la",
+        "l’"
+       ],
+       "answer": 0,
+       "explain": "Le doute ist männlich, trotz dem -e am Ende."
+      },
+      {
+       "question": "Was ist das Nomen zu «soutenir»?",
+       "options": [
+        "la soutenue",
+        "le soutenu",
+        "le soutien"
+       ],
+       "answer": 2,
+       "explain": "Soutenir: le soutien, die Unterstützung."
+      },
+      {
+       "question": "Forme um: «Ils ont refusé, et cela m’a surpris.» Was passt?",
+       "options": [
+        "Leur refuser m’a surpris.",
+        "Leur refusé m’a surpris.",
+        "Leur refus m’a surpris."
+       ],
+       "answer": 2,
+       "explain": "Nach leur braucht es ein Nomen: le refus."
+      },
+      {
+       "question": "Welcher Satz ist richtig?",
+       "options": [
+        "Il montre une grande intérêt pour la musique.",
+        "Il montre un grand intéresser pour la musique.",
+        "Il montre un grand intérêt pour la musique."
+       ],
+       "answer": 2,
+       "explain": "Un intérêt ist männlich, darum grand ohne -e."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     },
+     "beyond": "alle französischen Wortpaare, ihr Geschlecht und die Faustregel mit dem stummen -e"
+    },
+    {
+     "title": "Gegenteile, die zum Satz passen",
+     "lernziele": [
+      "zweitsprache-05"
+     ],
+     "sources": [
+      {
+       "source": 11,
+       "location": "Wikipedia – Antonym, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Manche Gegenteile haben **Stufen** dazwischen: chaud, tiède (lauwarm), froid. Andere nicht: Wer nicht présent (anwesend) ist, ist **absent**. Bei Paaren mit Stufen heisst «pas chaud» noch nicht «froid».",
+      "Ein Wort mit **mehreren Bedeutungen** hat mehrere Gegenteile. «Une raison **unique**» (ein einziger Grund): des raisons **multiples** (viele verschiedene). «Un objet **unique**» (ein einmaliger Gegenstand): un objet **courant** (ein alltäglicher).",
+      "Darum gehst du so vor: Den Satz lesen, die Bedeutung bestimmen, das Gegenteil suchen, **anpassen** (Geschlecht, Zahl, Zeit).",
+      "Viele Gegenteile bildet man mit einer Vorsilbe (utile, **in**utile). Die häufigsten Paare sind aber **zwei verschiedene Wörter**: die musst du lernen."
+     ],
+     "intro": {
+      "hook": "«Unique» heisst einzig, einmalig. Ist das Gegenteil «multiple» oder «courant»? Beides, je nach Satz.",
+      "why": "",
+      "goals": [
+       "Du findest zu einem Wort das Gegenteil, das in den Satz passt."
+      ]
+     },
+     "keyPoints": [
+      "Zuerst die Bedeutung im Satz, dann das Gegenteil",
+      "unique: multiple (viele) oder courant (alltäglich)",
+      "Form anpassen: une rue large, une rue étroite"
+     ],
+     "examples": [
+      {
+       "concept": "Ein Wort, zwei Gegenteile",
+       "example": "un sac léger, un sac lourd (schwer); une faute légère, une faute grave (schlimm)"
+      }
+     ],
+     "story": {
+      "title": "Gegenteile, die zum Satz passen",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Adjektive mit mehreren Gegenteilen",
+        "narration": [
+         "**dur** (hart): du pain **frais**, aber un exercice **facile**. **clair** (hell, klar): une pièce **sombre** (dunkel), aber une idée **confuse** (wirr). **ancien**: Das Gegenteil von un meuble ancien (alt) ist un meuble **moderne**, aber das von mon ancien professeur (ehemalig) ist mon professeur **actuel** (jetzig)."
+        ],
+        "challenge": {
+         "prompt": "Was ist das Gegenteil? «Ce vase est unique.» (Es gibt nur dieses eine.)",
+         "options": [
+          "Ce vase est très multiple.",
+          "Ce vase est très ancien.",
+          "Ce vase est très courant."
+         ],
+         "answer": 2,
+         "explain": "Ein Gegenstand, den man überall findet, ist courant. Multiple braucht man für Dinge, von denen es viele verschiedene gibt: des causes multiples."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was ist das Gegenteil? «Il a fait une faute légère.»",
+          "options": [
+           "une faute lourd",
+           "une faute profonde",
+           "une faute grave"
+          ],
+          "answer": 2,
+          "explain": "Bei einem Fehler ist grave das Gegenteil. Lourde, mit -e, gilt für Gewicht (und im Recht: une faute lourde)."
+         },
+         {
+          "type": "gap",
+          "prompt": "La rue est large. Le contraire: La rue est ___.",
+          "answers": [
+           "étroite"
+          ],
+          "hint": "Anpassen: la rue ist weiblich",
+          "explain": "Étroit wird weiblich zu étroite.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Verben",
+        "narration": [
+         "allumer – **éteindre**; s’approcher – **s’éloigner**; construire – **détruire**; monter – **descendre**; se souvenir – **oublier**; réparer (flicken) – **abîmer** (beschädigen).",
+         "Bei **prêter** (jemandem leihen) und **emprunter** (von jemandem leihen) ist es dieselbe Handlung, von zwei Seiten gesehen: Je **prête** un livre à Léo. Léo **emprunte** un livre."
+        ],
+        "challenge": {
+         "prompt": "Was ist das Gegenteil? «Elle a allumé la lampe.»",
+         "options": [
+          "Elle a éteindre la lampe.",
+          "Elle a éteint la lampe.",
+          "Elle a descendu la lampe."
+         ],
+         "answer": 1,
+         "explain": "Éteindre heisst ausschalten, das Partizip ist éteint. Die Zeit bleibt gleich."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Tu n’as pas de stylo. Que dis-tu à ton voisin?",
+          "options": [
+           "Je peux prêter ton stylo?",
+           "Je peux emprunter ton stylo?",
+           "Je peux oublier ton stylo?"
+          ],
+          "answer": 1,
+          "explain": "Wer etwas nimmt und zurückgibt, emprunte. Der Nachbar prête."
+         },
+         {
+          "type": "gap",
+          "prompt": "On a construit l’école en 1950. On l’a ___ en 2010. (das Gegenteil)",
+          "answers": [
+           "détruite"
+          ],
+          "hint": "Partizip wie construit; l’ steht davor und ist weiblich.",
+          "explain": "Détruire: détruit. L’ meint l’école, steht vor avoir und ist weiblich: détruite.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Nomen",
+        "narration": [
+         "un avantage – **un inconvénient**; la victoire – **la défaite**; la vérité – **le mensonge**; un ami – **un ennemi**; le début – **la fin**; la force – **la faiblesse**."
+        ],
+        "challenge": {
+         "prompt": "Was ist das Gegenteil von «les avantages»?",
+         "options": [
+          "les désavantagés",
+          "les inconvénients",
+          "les faiblesses"
+         ],
+         "answer": 1,
+         "explain": "Vor- und Nachteile: les avantages et les inconvénients. «Les désavantagés» sind benachteiligte Menschen."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Le contraire de «la vérité» est le ___.",
+          "answers": [
+           "mensonge"
+          ],
+          "hint": "Verwandt mit mentir (lügen)",
+          "explain": "Mentir: le mensonge, die Lüge.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "unique",
+       "definition": "einzig, einmalig"
+      },
+      {
+       "term": "multiple",
+       "definition": "vielfach, verschieden"
+      },
+      {
+       "term": "courant",
+       "definition": "alltäglich, geläufig"
+      },
+      {
+       "term": "étroit",
+       "definition": "eng, schmal (Gegenteil: large)"
+      },
+      {
+       "term": "profond",
+       "definition": "tief (Gegenteil: superficiel, oberflächlich)"
+      },
+      {
+       "term": "faible",
+       "definition": "schwach (Gegenteil: fort)"
+      },
+      {
+       "term": "éteindre",
+       "definition": "ausschalten (Gegenteil: allumer)"
+      },
+      {
+       "term": "s’éloigner",
+       "definition": "sich entfernen (Gegenteil: s’approcher)"
+      },
+      {
+       "term": "détruire",
+       "definition": "zerstören (Gegenteil: construire)"
+      },
+      {
+       "term": "un inconvénient",
+       "definition": "ein Nachteil (Gegenteil: un avantage)"
+      },
+      {
+       "term": "le mensonge",
+       "definition": "die Lüge (Gegenteil: la vérité)"
+      },
+      {
+       "term": "la défaite",
+       "definition": "die Niederlage (Gegenteil: la victoire)"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Ein Wort kann je nach Satz ein anderes Gegenteil haben.",
+       "isTrue": true,
+       "explain": "Un sac léger, un sac lourd; une faute légère, une faute grave."
+      },
+      {
+       "statement": "«Absent» ist das Gegenteil von «présent».",
+       "isTrue": true,
+       "explain": "Dazwischen gibt es keine Stufe: Man ist da oder nicht."
+      },
+      {
+       "statement": "«Il ne fait pas chaud» heisst immer «il fait froid».",
+       "isTrue": false,
+       "explain": "Dazwischen liegen Stufen: Es kann auch mild sein."
+      },
+      {
+       "statement": "«Emprunter» heisst «jemandem etwas geben».",
+       "isTrue": false,
+       "explain": "Emprunter heisst etwas von jemandem leihen. Geben ist prêter."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welches Paar sind Gegenteile?",
+       "options": [
+        "mensonge und erreur",
+        "début und départ",
+        "victoire und défaite"
+       ],
+       "answer": 2,
+       "explain": "La victoire ist der Sieg, la défaite die Niederlage."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Le contraire de «le début» est la ___.",
+       "answer": "fin",
+       "hint": "Drei Buchstaben",
+       "exact": true
+      },
+      {
+       "sentence": "Le contraire de «fort» est «___».",
+       "answer": "faible",
+       "hint": "Verwandt mit la faiblesse",
+       "exact": true
+      },
+      {
+       "sentence": "Le contraire de «s’approcher» est «s’___».",
+       "answer": "éloigner",
+       "hint": "Das Adjektiv loin (weit weg) steckt darin.",
+       "exact": true
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "So findest du das passende Gegenteil",
+       "items": [
+        "den ganzen Satz lesen",
+        "die Bedeutung im Satz bestimmen",
+        "das Gegenteil suchen",
+        "Form und Zeit anpassen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Was passt als Gegenteil? «Il y a une solution unique à ce problème.»",
+       "options": [
+        "Il y a une solution absente.",
+        "Il y a de multiples solutions.",
+        "Il y a une solution étroite."
+       ],
+       "answer": 1,
+       "explain": "Nur eine Lösung oder viele: unique und multiple."
+      },
+      {
+       "question": "Was ist das Gegenteil? «un texte superficiel»",
+       "options": [
+        "un texte confus",
+        "un texte profond",
+        "un texte court"
+       ],
+       "answer": 1,
+       "explain": "Superficiel heisst oberflächlich, profond tief."
+      },
+      {
+       "question": "Was ist das Gegenteil? «La pièce est claire.»",
+       "options": [
+        "La pièce est confuse.",
+        "La pièce est large.",
+        "La pièce est sombre."
+       ],
+       "answer": 2,
+       "explain": "La pièce ist hier ein Zimmer. Gegenteil von hell ist sombre. Confuse passt zu einer Idee."
+      },
+      {
+       "question": "Was ist das Gegenteil? «Ils s’approchent de la gare.»",
+       "options": [
+        "Ils descendent à la gare.",
+        "Ils oublient la gare.",
+        "Ils s’éloignent de la gare."
+       ],
+       "answer": 2,
+       "explain": "S’approcher de heisst näher kommen, s’éloigner de sich entfernen."
+      },
+      {
+       "question": "Quel est le contraire de «réparer un vélo»?",
+       "options": [
+        "prêter un vélo",
+        "abîmer un vélo",
+        "éteindre un vélo"
+       ],
+       "answer": 1,
+       "explain": "Réparer macht ganz, abîmer macht kaputt."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     },
+     "beyond": "das Vorgehen in vier Schritten, alle französischen Wortpaare und Beispielsätze"
     }
    ]
   }

@@ -7397,6 +7397,322 @@
       "hard": []
      },
      "beyond": "die Wahl zwischen c’est und il est, die Uhrzeit, das Wetter"
+    },
+    {
+     "title": "Verben auf -uire und vivre",
+     "lernziele": [
+      "zweitsprache-11"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Französische Grammatik, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**conduire** (fahren, lenken): je conduis, tu conduis, il conduit, nous condui**s**ons, vous condui**s**ez, ils condui**s**ent. Im Plural kommt ein **-s-** dazu.",
+      "Genauso gehen viele Verben auf **-uire**: traduire (übersetzen), produire (herstellen), construire (bauen), détruire (zerstören), réduire (verringern), cuire (kochen, backen).",
+      "**Partizip** auf **-uit**: conduit, traduit, construit, détruit. Mit dem Plural-Stamm bildest du Imparfait und Subjonctif: je condui**s**ais, que je condui**s**e. Futur: je **conduirai**.",
+      "**vivre** (leben): je vis, tu vis, il vit, nous vi**v**ons, vous vi**v**ez, ils vi**v**ent. Partizip: **vécu**. Imparfait: je vivais. Futur: je vivrai. Genauso: survivre (überleben)."
+     ],
+     "intro": {
+      "hook": "Elle vit à Genève, elle conduit un bus: zwei Verben, die du in jedem Gespräch brauchst.",
+      "why": "",
+      "goals": [
+       "Du bildest conduire, traduire, construire und vivre in den wichtigen Zeiten."
+      ]
+     },
+     "keyPoints": [
+      "conduire: je conduis, nous conduisons, j’ai conduit",
+      "vivre: je vis, nous vivons, j’ai vécu",
+      "nuire (schaden) ist eine Ausnahme: Partizip nui, ohne t"
+     ],
+     "examples": [
+      {
+       "concept": "Drei Zeiten von traduire",
+       "example": "Je traduis une lettre. Hier, j’ai traduit un poème. Demain, je traduirai la suite."
+      },
+      {
+       "concept": "Drei Zeiten von vivre",
+       "example": "Il vit seul. Avant, il vivait avec sa sœur. Il a vécu à Lausanne."
+      }
+     ],
+     "story": {
+      "title": "Verben auf -uire und vivre",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Präsens auf -uire",
+        "narration": [
+         "Merke die drei Formen: je tradui**s**, nous tradui**sons**, ils tradui**sent**. Im Singular hörst du das -s- nicht, im Plural schon.",
+         "Anders als dire: vous **dites**, aber vous **conduisez**."
+        ],
+        "challenge": {
+         "prompt": "Was passt? «Vous ___ trop vite!»",
+         "options": [
+          "conduites",
+          "conduisons",
+          "conduisez",
+          "conduisent"
+         ],
+         "answer": 2,
+         "explain": "Zu vous gehört conduisez. Die Form auf -tes gibt es hier nicht."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Les abeilles ___ du miel. (produire, Präsens)",
+          "answers": [
+           "produisent"
+          ],
+          "hint": "Plural: mit -s- vor der Endung",
+          "explain": "Produire: ils produisent.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Je ___ ce texte en allemand. (traduire, Präsens)",
+          "answers": [
+           "traduis"
+          ],
+          "hint": "Wie je conduis",
+          "explain": "Traduire: je traduis.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Partizip und andere Zeiten",
+        "narration": [
+         "On a **construit** ce pont en 1900. Le feu a **détruit** la grange (die Scheune). Nach être, direkt beim Nomen oder mit dem Objekt vor avoir passt sich das Partizip an: la maison **construite** en 1900.",
+         "Le bruit a **nui** à sa santé: nuire ohne -t."
+        ],
+        "challenge": {
+         "prompt": "Was passt? «Cette tour a été ___ au Moyen Âge.»",
+         "options": [
+          "construit",
+          "construisée",
+          "construite"
+         ],
+         "answer": 2,
+         "explain": "Passiv mit être: Das Partizip passt zu la tour, also construite."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Hier, nous avons ___ nos dépenses. (réduire)",
+          "answers": [
+           "réduit"
+          ],
+          "hint": "Partizip auf -uit",
+          "explain": "Réduire: nous avons réduit.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Quand elle était jeune, elle ___ un camion. (conduire, Imparfait)",
+          "answers": [
+           "conduisait"
+          ],
+          "hint": "Stamm von nous conduisons",
+          "explain": "Nous conduisons, elle conduisait.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Vivre",
+        "narration": [
+         "Ma tante **vit** à Bienne. Mes grands-parents **vivent** à la campagne. Ils **ont vécu** vingt ans en Italie.",
+         "Il **vit** kann von vivre (er lebt) oder von voir (er sah, Passé simple) kommen. Der Zusammenhang entscheidet: «Il vit à Paris» oder «Il vit un chat et s’arrêta»."
+        ],
+        "challenge": {
+         "prompt": "Was passt? «Avant de venir ici, ils ont ___ au Brésil.»",
+         "options": [
+          "vivu",
+          "vécu",
+          "vit",
+          "vivé"
+         ],
+         "answer": 1,
+         "explain": "Das Partizip von vivre ist vécu."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "De quoi est-ce que les artistes ___? (vivre, Präsens)",
+          "answers": [
+           "vivent"
+          ],
+          "hint": "Mit v vor der Endung",
+          "explain": "Vivre: ils vivent. Vivre de heisst leben von.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "Was heisst «Elle a survécu à l’accident»?",
+          "options": [
+           "Sie hat den Unfall miterlebt.",
+           "Sie hat den Unfall gesehen.",
+           "Sie hat den Unfall überlebt."
+          ],
+          "answer": 2,
+          "explain": "Survivre à heisst überleben."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "conduire",
+       "definition": "fahren, lenken"
+      },
+      {
+       "term": "traduire",
+       "definition": "übersetzen"
+      },
+      {
+       "term": "construire",
+       "definition": "bauen"
+      },
+      {
+       "term": "détruire",
+       "definition": "zerstören"
+      },
+      {
+       "term": "réduire",
+       "definition": "verringern"
+      },
+      {
+       "term": "vivre",
+       "definition": "leben, wohnen"
+      },
+      {
+       "term": "survivre à",
+       "definition": "überleben"
+      },
+      {
+       "term": "vécu",
+       "definition": "gelebt (Partizip von vivre)"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Nous construisons» ist die richtige Wir-Form.",
+       "isTrue": true,
+       "explain": "Im Plural kommt -s- dazu."
+      },
+      {
+       "statement": "«Vécu» ist das Partizip von «vivre».",
+       "isTrue": true,
+       "explain": "J’ai vécu, nous avons vécu."
+      },
+      {
+       "statement": "«Vous traduites» ist richtig.",
+       "isTrue": false,
+       "explain": "Es heisst vous traduisez."
+      },
+      {
+       "statement": "Das Partizip von «nuire» heisst «nuit».",
+       "isTrue": false,
+       "explain": "Es heisst nui. La nuit ist die Nacht, il nuit heisst «er schadet»."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welches Verb geht im Präsens wie «conduire»?",
+       "options": [
+        "détruire",
+        "finir",
+        "écrire"
+       ],
+       "answer": 0,
+       "explain": "Détruire: nous détruisons. Finir hat -iss- (nous finissons), écrire ein v (nous écrivons)."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Demain, tu ___ la voiture de ta mère. (conduire, Futur simple)",
+       "answer": "conduiras",
+       "hint": "conduir- und die Endung von tu as",
+       "exact": true
+      },
+      {
+       "sentence": "Nous ___ dans un petit village. (vivre, Präsens)",
+       "answer": "vivons",
+       "hint": "Mit v",
+       "exact": true
+      },
+      {
+       "sentence": "Il a ___ ce roman en français. (traduire)",
+       "answer": "traduit",
+       "hint": "Auf -uit",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Was ist die richtige Form? «Ces usines ___ des voitures.»",
+       "options": [
+        "produient",
+        "produisont",
+        "produissent",
+        "produisent"
+       ],
+       "answer": 3,
+       "explain": "Produire: ils produisent, mit einem s."
+      },
+      {
+       "question": "Was passt? «Il faut que tu ___ plus lentement.»",
+       "options": [
+        "conduis",
+        "conduises",
+        "conduiras"
+       ],
+       "answer": 1,
+       "explain": "Nach il faut que steht der Subjonctif: que tu conduises."
+      },
+      {
+       "question": "Was heisst «Nous avons vécu trois ans à Fribourg»?",
+       "options": [
+        "Wir haben drei Jahre in Freiburg gelebt.",
+        "Wir haben Freiburg vor drei Jahren gesehen.",
+        "Wir leben seit drei Jahren in Freiburg."
+       ],
+       "answer": 0,
+       "explain": "Avoir vécu ist das Passé composé von vivre. «Seit» wäre nous vivons … depuis."
+      },
+      {
+       "question": "Setze ins Passé composé: «L’orage détruit les fleurs.»",
+       "options": [
+        "L’orage a détruisé les fleurs.",
+        "L’orage est détruit les fleurs.",
+        "L’orage a détruit les fleurs."
+       ],
+       "answer": 2,
+       "explain": "Détruire: avoir und détruit. Das Objekt steht dahinter, also keine Anpassung."
+      },
+      {
+       "question": "Was passt? «Autrefois, les gens ___ sans électricité.»",
+       "options": [
+        "vivent",
+        "vivaient",
+        "vivront"
+       ],
+       "answer": 1,
+       "explain": "Autrefois und eine Gewohnheit verlangen das Imparfait: ils vivaient."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     },
+     "beyond": "die anderen Verben auf -uire, alle Zeiten ausser dem Präsens und die Beispielsätze"
     }
    ]
   }

@@ -1,0 +1,171 @@
+# Energie in der Schweiz | ⚡
+SUM Energie- und Strommix der Schweiz, Wasserkraft und Kernkraft, Folgen für die Gewässer, Lenkungsabgabe, Emissionshandel und Energiestrategie 2050.
+SRC Wikipedia – Kernenergie in der Schweiz | https://de.wikipedia.org/wiki/Kernenergie_in_der_Schweiz
+SRC Wikipedia – Elektrizitätswirtschaft in der Schweiz | https://de.wikipedia.org/wiki/Elektrizitätswirtschaft_in_der_Schweiz
+SRC Wikipedia – Kernkraftwerk | https://de.wikipedia.org/wiki/Kernkraftwerk
+SRC Wikipedia – Druckwasserreaktor | https://de.wikipedia.org/wiki/Druckwasserreaktor
+SRC Wikipedia – Photovoltaik in der Schweiz | https://de.wikipedia.org/wiki/Photovoltaik_in_der_Schweiz
+SRC Wikipedia – Energiestrategie 2050 | https://de.wikipedia.org/wiki/Energiestrategie_2050
+SRC Wikipedia – Schweizer Energiepolitik | https://de.wikipedia.org/wiki/Schweizer_Energiepolitik
+LIC CC BY-SA 4.0
+
+== Strommix und Kernkraftwerk
+FROM 1 2 3 4 5
+HOOK In jedem Kernkraftwerk steckt eine Dampfturbine, fast wie im Kohlekraftwerk.
+GOAL Du beschreibst den Schweizer Strommix und erklärst, wie ein Kernkraftwerk Strom erzeugt.
+T Der **Strommix** zeigt, woher der Strom stammt. In der Schweiz liefert die Wasserkraft am meisten, gut die Hälfte. An zweiter Stelle steht die **Kernkraft**: lange rund 35 %, 2024 noch knapp 29 %. Die Solarenergie wächst schnell. 2025 deckte sie rund 15 % des Bedarfs.
+T Vier Reaktoren an drei Standorten laufen: Beznau 1 und 2, Gösgen und Leibstadt. Beznau ist seit 1969 in Betrieb. Mühleberg wurde 2019 abgeschaltet.
+T Im Reaktor spalten **Neutronen** die Kerne von Uran. Dabei werden Wärme und neue Neutronen frei, die weitere Kerne spalten: eine **Kettenreaktion**. Die Wärme macht aus Wasser Dampf. Der Dampf treibt eine Turbine an, der Generator erzeugt Strom. Im Kondensator wird der Dampf wieder zu Wasser.
+T Im Betrieb entsteht kaum CO₂, und der Strom fliesst Tag und Nacht. Dafür bleiben radioaktive Abfälle, und ein schwerer Unfall hätte weitreichende Folgen.
+K Strommix: Wasserkraft vor Kernkraft, Solarenergie wächst stark
+K Vier Reaktoren: Beznau 1 und 2, Gösgen, Leibstadt
+K Kernspaltung → Wärme → Dampf → Turbine → Generator
+K Kühlung mit Flusswasser oder Kühlturm
+K Abfälle: Für das Tiefenlager ist das Gebiet Nördlich Lägern vorgeschlagen
+E Winter und Sommer :: Im Winter führen die Flüsse weniger Wasser, und es scheint weniger Sonne. Dann importiert die Schweiz Strom. Im Sommer exportiert sie oft.
+D Strommix :: Anteile der Energiequellen an der Stromproduktion
+D Kernspaltung :: Ein Neutron teilt einen schweren Atomkern; dabei wird Energie frei
+D Kettenreaktion :: Neutronen aus einer Spaltung lösen weitere Spaltungen aus
+D Kondensator :: Anlage, in der Dampf nach der Turbine abkühlt und wieder flüssig wird
+D Tiefenlager :: Lager für radioaktive Abfälle tief im Gestein
+BEYOND Die Bewertung der Vor- und Nachteile (kaum CO₂ im Betrieb, Strom rund um die Uhr, Folgen eines Unfalls) und die Erklärung von Winterimport und Sommerexport sind Allgemeinwissen. «Gut die Hälfte» Wasserkraft passt zu 58 % im Jahr 2020.
+FIG {"scene":1,"cap":"Kernkraftwerk mit Druckwasserreaktor: drei getrennte Wasserkreisläufe.","alt":"Links der Reaktor mit rotem Kreislauf zum Dampferzeuger, in der Mitte der gelbe Dampfkreislauf über Turbine und Kondensator, rechts unten der blaue Kühlkreislauf zum Fluss oder Kühlturm.","view":[0,10.4,0,5.6],"items":[{"k":"rect","at":[0.3,1.4],"wh":[1.5,2.4],"c":"c"},{"k":"text","at":[1.05,2.6],"s":"Reaktor","pos":"c","size":11},{"k":"rect","at":[2.9,1.4],"wh":[1.9,2.4],"c":"t"},{"k":"text","at":[3.85,2.6],"s":["Dampf-","erzeuger"],"pos":"c","size":11},{"k":"arrow","from":[1.8,3.4],"to":[2.9,3.4],"c":"c","w":2.2},{"k":"arrow","from":[2.9,1.8],"to":[1.8,1.8],"c":"c","w":2.2},{"k":"poly","pts":[[5.9,4.15],[7.5,4.65],[7.5,2.85],[5.9,3.35]],"c":"t"},{"k":"text","at":[6.72,3.75],"s":"Turbine","pos":"c","size":11},{"k":"arrow","from":[4.8,3.55],"to":[5.9,3.75],"c":"a","w":2.2,"label":"Dampf","size":11},{"k":"line","pts":[[7.5,3.75],[8.25,3.75]],"c":"m","w":3},{"k":"circle","at":[9.2,3.75],"r":0.95,"c":"t"},{"k":"text","at":[9.2,3.75],"s":"Generator","pos":"c","size":11},{"k":"rect","at":[5.7,1.3],"wh":[2.3,0.9],"c":"t"},{"k":"text","at":[6.85,1.75],"s":"Kondensator","pos":"c","size":11},{"k":"arrow","from":[6.9,3.05],"to":[6.9,2.2],"c":"a","w":2.2},{"k":"arrow","from":[5.7,1.75],"to":[4.8,1.75],"c":"a","w":2.2},{"k":"arrow","from":[8.0,1.5],"to":[9.4,1.5],"c":"b","w":2.2},{"k":"arrow","from":[9.4,2.0],"to":[8.0,2.0],"c":"b","w":2.2},{"k":"text","at":[8.3,0.7],"s":"Fluss oder Kühlturm","pos":"c","size":11}]}
+S Den Strommix lesen
+N Um 1970 stammten fast 90 % des Schweizer Stroms aus Wasserkraft. Dann kamen die **Kernkraftwerke** dazu, und der Anteil des Wassers sank bis 1985 auf 60 %.
+N Achtung: Strommix und Energiemix sind zweierlei. Der **Strommix** zählt nur den Strom, nicht Benzin und Heizöl.
+Q Der Anteil der Wasserkraft sank zwischen 1970 und 1985 stark. Warum?
++ Neue Kernkraftwerke lieferten viel Strom dazu
+- Die meisten Stauseen wurden abgebaut
+- Die Schweiz brauchte kaum noch Strom
+! Das Wasser lieferte nicht weniger. Der Kuchen wurde grösser, sein Stück kleiner.
+P Welche Energiequelle liefert den zweitgrössten Teil des Schweizer Stroms?
++ Kernkraft
+- Erdöl
+- Windkraft
+! Wind spielt bisher kaum eine Rolle, Erdöl braucht man vor allem für Verkehr und Heizungen.
+S Vom Uran zum Strom
+N Beim **Druckwasserreaktor** steht das Wasser im Reaktor unter so hohem Druck, dass es nicht siedet. Es gibt seine Wärme an einen zweiten Kreislauf ab. Erst dort entsteht Dampf für die Turbine.
+N Der zweite Kreislauf bleibt so frei von radioaktiven Stoffen. Beim **Siedewasserreaktor** entsteht der Dampf direkt im Reaktor. Dann kommt auch die Turbine mit radioaktivem Wasser in Kontakt.
+Q Welchen Vorteil hat der zweite Kreislauf im Druckwasserreaktor?
++ Die Turbine kommt nicht mit radioaktivem Wasser in Kontakt
+- Das Kraftwerk braucht überhaupt kein Kühlwasser mehr
+- Im Reaktor müssen keine Atomkerne gespalten werden
+! Das erleichtert zum Beispiel die Wartung der Turbine.
+P Was macht der Kondensator?
++ Er kühlt den Dampf, bis er wieder Wasser ist
+- Er erhitzt das Wasser, bis es zu Dampf wird
+- Er trennt das Uran von seinen Abfällen
+! Das Wasser fliesst zurück und wird von neuem zu Dampf.
+G Die Spaltung eines Kerns löst weitere Spaltungen aus. Das nennt man ___. :: Kettenreaktion :: Ein Glied hängt am nächsten. ! Im Reaktor wird sie gesteuert.
+W Ein Kernkraftwerk ist ein Wärmekraftwerk. :: Die Wärme der Kernspaltung erzeugt Dampf für eine Turbine.
+W In der Schweiz laufen vier Reaktoren. :: Beznau 1 und 2, Gösgen und Leibstadt.
+F Aus dem Kühlturm kommt radioaktiver Rauch. :: Es ist Wasserdampf aus dem Kühlkreislauf. Er ist vom Reaktorwasser getrennt.
+F Kernkraft liefert mehr als die Hälfte des Schweizer Stroms. :: Das ist die Wasserkraft. Die Kernkraft lag 2024 bei knapp 29 %.
+C Der Generator wandelt Bewegung in ___ um. :: Strom | elektrische Energie | elektrischen Strom :: Er kommt aus der Steckdose.
+O Ordne die Schritte im Kernkraftwerk :: Atomkerne werden gespalten :: Wasser wird erhitzt und zu Dampf :: Dampf treibt die Turbine :: Generator erzeugt Strom
+Z Welches Kernkraftwerk ist stillgelegt?
++ Mühleberg
+- Gösgen
+- Leibstadt
+! Es ging am 20. Dezember 2019 vom Netz.
+X Warum stehen Kernkraftwerke meist an grossen Flüssen?
++ Sie brauchen viel Wasser zum Kühlen
+- Sie nutzen die Strömung für die Turbine
+- Sie spülen ihre Abfälle in den Fluss
+! Im Kondensator nimmt Kühlwasser die Restwärme auf.
+X In einem heissen Sommer muss ein Kernkraftwerk seine Leistung senken. Welcher Grund passt?
++ Der Fluss darf nicht zu warm werden
+- Der Dampf gefriert in der Turbine
+- Das Uran brennt bei Hitze schneller ab
+! Das zurückgeleitete Kühlwasser würde den warmen Fluss weiter erwärmen.
+X Die Reaktoren werden nach und nach abgeschaltet. Was wird vor allem im Winter zum Problem?
++ Dann liefern auch Wasser und Sonne weniger Strom
+- Dann wird in der Schweiz kein Strom gebraucht
+- Dann laufen alle Flusskraftwerke doppelt so stark
+! Die Kernkraft liefert im Winter zuverlässig. Diese Lücke muss man füllen.
+X Welche Reihenfolge der Energieformen stimmt für das Kernkraftwerk?
++ Kernenergie, Wärme, Bewegung, Strom
+- Bewegung, Kernenergie, Strom, Wärme
+- Wärme, Kernenergie, Strom, Bewegung
+! Kernspaltung, Dampf, Turbine, Generator.
+
+== Energiestrategie 2050
+FROM 1 6 7 5
+BEYOND Dass die Abstimmung über das Neubauverbot auf den 28. Februar 2027 angesetzt ist, melden Schweizer Medien, ebenso dass das Referendum zustande kam und das Komitee seine Initiative vorläufig zurückzog. In den Quellen steht nur, dass die Abstimmung 2027 stattfindet, falls genug Unterschriften zusammenkommen. Erdbeben und Tsunami als Ursache in Fukushima sind Allgemeinwissen. Die Rechenbeispiele zum Netzzuschlag haben gewählte Verbrauchszahlen.
+HOOK Im Mai 2017 sagte das Volk Ja zum Umbau der Stromversorgung. Seither wird wieder gestritten.
+GOAL Du nennst Ziele und Instrumente der Energiestrategie 2050 und den Stand beim Neubauverbot für Kernkraftwerke.
+T Nach dem Unfall von **Fukushima** 2011 beschlossen Bundesrat und Parlament, schrittweise aus der Kernkraft auszusteigen. Am 21. Mai 2017 nahm das Volk das Energiegesetz mit 58,2 % Ja an. Es ist der Kern der **Energiestrategie 2050**.
+T Sie hat drei Stossrichtungen: weniger Energie verbrauchen (**Effizienz**), mehr **erneuerbare Energie** und keine neuen Kernkraftwerke. Die bestehenden dürfen laufen, solange sie sicher sind.
+T Wichtige Instrumente: Das **Gebäudeprogramm** zahlt Beiträge an besser gedämmte Häuser. Der **Netzzuschlag** von 2,3 Rappen pro Kilowattstunde auf der Stromrechnung fördert erneuerbaren Strom. Dazu kommen Vorschriften für Autos und Geräte. Das **Stromgesetz** (angenommen im Juni 2024, in Kraft seit 2025) soll den Ausbau beschleunigen.
+T Stand Januar 2027: Das **Neubauverbot** gilt noch. Das Parlament beschloss am 19. Juni 2026, es aufzuheben. Dagegen kam das Referendum zustande. Abgestimmt wird 2027.
+K Auslöser: Fukushima 2011; Volksabstimmung am 21. Mai 2017
+K Ziele: Effizienz, erneuerbare Energie, Ausstieg aus der Kernkraft
+K Instrumente: Gebäudeprogramm, Netzzuschlag, Vorschriften, Stromgesetz
+K Neubauverbot: Aufhebung im Juni 2026 beschlossen, Volksabstimmung 2027
+E Einmalvergütung :: Wer eine Solaranlage aufs Dach baut, erhält einen Beitrag an die Kosten, bei kleinen Anlagen bis rund 30 %. Bezahlt wird er aus dem Netzzuschlag.
+E Streit ums Verbot :: Dafür: Kernkraft liefert klimaschonend Strom im Winter. Dagegen: hohe Kosten, lange Bauzeit, Abfälle und Unfallrisiko.
+D Energiestrategie 2050 :: Plan für den Umbau der Schweizer Energieversorgung bis 2050
+D Netzzuschlag :: Abgabe pro Kilowattstunde Strom, mit der erneuerbarer Strom gefördert wird
+D Gebäudeprogramm :: Beiträge für energetische Sanierungen, bezahlt aus der CO₂-Abgabe
+D Neubauverbot :: Verbot im Gesetz, neue Kernkraftwerke zu bewilligen
+S Die Instrumente
+N Instrumente wirken verschieden. **Förderung**: Beiträge machen Solaranlagen und Sanierungen günstiger. **Vorschrift**: Neue Geräte und Autos dürfen nur eine gewisse Menge verbrauchen oder ausstossen.
+N Der **Netzzuschlag** bezahlt Förderung: Alle zahlen etwas auf den Strom, und das Geld fliesst in neue Anlagen. Bei 2000 Kilowattstunden sind das $2000 \cdot 2{,}3 = 4600$ Rappen, also 46 Franken im Jahr.
+Q# Ein Haushalt braucht 4500 Kilowattstunden Strom im Jahr. Wie viele Franken Netzzuschlag zahlt er bei 2,3 Rappen pro Kilowattstunde? :: 103.5 ! $4500 \cdot 2{,}3 = 10\,350$ Rappen, das sind 103.50 Franken.
+P Welches Instrument ist eine Vorschrift und keine Förderung?
++ Grenzwert für den Stromverbrauch von Kühlschränken
+- Beitrag an die Dämmung eines Hauses
+- Einmalvergütung für eine Solaranlage
+! Ein Grenzwert verbietet ineffiziente Geräte. Die anderen beiden zahlen Geld aus.
+P Woher stammt das Geld für das Gebäudeprogramm?
++ aus der CO₂-Abgabe
+- aus der LSVA
+- aus dem Verkauf von Kernkraftwerken
+! Ein Teil der Abgabe auf Heizöl und Erdgas kehrt so in die Häuser zurück.
+S Kernkraft: aussteigen oder neu bauen?
+N Seit dem Gesetz von 2017 darf der Bund keine neuen Kernkraftwerke bewilligen. Ein Abschaltdatum für die alten steht nicht im Gesetz. Die Initiative «Blackout stoppen» verlangte, neue Werke wieder zuzulassen.
+N Das Parlament lehnte die Initiative ab, strich aber das **Neubauverbot** aus dem Gesetz. Das Komitee zog die Initiative darauf vorläufig zurück. Weil mehrere Parteien und Umweltverbände Unterschriften für ein **Referendum** sammelten, entscheidet das Volk.
+Q Warum gilt das Neubauverbot trotz des Beschlusses vom Juni 2026 vorerst weiter?
++ Die Volksabstimmung steht noch aus
+- Der Bundesrat hat kein neues Uran gekauft
+- Die vier alten Reaktoren laufen schon nicht mehr
+! Mit einem Referendum tritt ein Gesetz erst nach einem Ja des Volks in Kraft. Stand: Januar 2027.
+P Was sagt das Gesetz von 2017 zu den bestehenden Kernkraftwerken?
++ Sie dürfen laufen, solange sie sicher sind
+- Sie müssen 2050 alle neu gebaut werden
+- Sie mussten sofort abgeschaltet werden
+! Verboten wurden nur neue Werke.
+G Auslöser für den Ausstieg war der Unfall von ___ im Jahr 2011. :: Fukushima :: Eine Stadt in Japan. ! Ein Erdbeben und ein Tsunami trafen das Kernkraftwerk.
+W Das Volk nahm das Energiegesetz 2017 an. :: 58,2 % stimmten am 21. Mai 2017 Ja.
+W Das Stromgesetz soll den Ausbau erneuerbarer Energie beschleunigen. :: Das Volk nahm es im Juni 2024 mit 68,7 % an.
+F Die Energiestrategie verlangt, dass alle Kernkraftwerke 2017 abgeschaltet werden. :: Die bestehenden laufen weiter, solange sie sicher sind.
+F Den Netzzuschlag bezahlen nur Besitzer von Solaranlagen. :: Er steht auf der Stromrechnung aller Haushalte. Solaranlagen werden damit gefördert.
+C Weniger Energie für die gleiche Leistung brauchen heisst Energie___. :: effizienz :: Gesucht ist das Fremdwort für gute Wirkung bei wenig Aufwand.
+O Ordne nach der Zeit :: Unfall in Fukushima :: Volk nimmt das Energiegesetz an :: Volk nimmt das Stromgesetz an :: Parlament will das Neubauverbot streichen
+TPL {"id":"t1","title":"Netzzuschlag pro Jahr","skill":"Rappen in Franken umrechnen","difficulty":1,"text":"Ein Haushalt braucht ${v}$ Kilowattstunden Strom im Jahr. Wie viele Franken Netzzuschlag zahlt er bei $2{,}3$ Rappen pro Kilowattstunde?","params":[{"name":"v","min":1500,"max":8000,"step":500,"exclude":[]}],"derived":[{"name":"r","expr":"v*2.3"},{"name":"f","expr":"v*2.3/100"}],"constraints":[],"answers":[{"label":"Netzzuschlag in Franken","kind":"number","exprs":["f"],"vars":[],"display":"{f}"}],"hint":"Multipliziere zuerst in Rappen und teile dann durch 100.","steps":["In Rappen: ${v} \\cdot 2{,}3 = {r}$.","In Franken: ${r} : 100 = {f}$."]}
+Z Was gehört nicht zur Energiestrategie 2050?
++ Ausbau der Ölheizungen
+- Förderung der Solarenergie
+- Sanierung von Gebäuden
+! Ziel ist weniger Energie aus fossilen Quellen.
+X Ordne das Instrument zu: «Wer sein Haus besser dämmt, erhält Geld.»
++ Gebäudeprogramm
+- Netzzuschlag
+- Emissionshandel
+- Neubauverbot
+! Die Beiträge stammen aus der CO₂-Abgabe.
+X Was ist der Stand beim Neubauverbot im Januar 2027?
++ Das Parlament will es aufheben, das Volk entscheidet noch
+- Das Volk hat es im Juni 2026 aufgehoben
+- Das Parlament hat es im Juni 2026 verschärft
+! Das Parlament beschloss am 19. Juni 2026 die Aufhebung. Die Abstimmung folgt 2027.
+X Wer argumentiert für neue Kernkraftwerke?
++ «Wir brauchen im Winter klimaschonenden Strom.»
+- «Für die Abfälle gibt es noch kein Lager in Betrieb.»
+- «Der Bau dauert lange und kostet Milliarden.»
+! Die anderen beiden Sätze sind typische Gegenargumente.
+X Ein Land will seinen Energieverbrauch senken, ohne etwas zu verbieten. Welches Instrument passt?
++ Beiträge an sparsame Heizungen
+- Grenzwert für alte Ölheizungen
+- Bewilligungsstopp für grosse Häuser
+! Beiträge locken, Grenzwerte und Stopps schreiben vor.

@@ -1,0 +1,92 @@
+# Herz, Blut und Kreislauf | ❤️
+SUM Wie der Körper seine Temperatur regelt.
+SRC Wikipedia – Thermoregulation | https://de.wikipedia.org/wiki/Thermoregulation
+SRC Wikipedia – Schweiss | https://de.wikipedia.org/wiki/Schwei%C3%9F
+SRC Wikipedia – Körpertemperatur | https://de.wikipedia.org/wiki/K%C3%B6rpertemperatur
+SRC Wikipedia – Fieber | https://de.wikipedia.org/wiki/Fieber
+LIC CC BY-SA 4.0
+
+== Der Wärmehaushalt: Blut als Heizung und Kühlung
+FROM 1 2 3 4
+BEYOND Der Vergleich mit Heizung und Thermostat, der Begriff «negative Rückkopplung» und die Alltagsbeispiele sind ergänzt.
+HOOK Draussen sind es $-5$ °C oder $35$ °C. In deinem Bauch sind es beide Male rund $37$ °C.
+GOAL Du erklärst, wie der Körper Wärme erzeugt, verteilt und abgibt und wie er seine Temperatur regelt.
+T Enzyme arbeiten nur in einem engen Temperaturbereich gut. Darum hält der Körper sein Inneres, den **Körperkern**, bei rund **$37$ °C**. Haut, Arme und Beine dürfen kühler werden. Die Temperatur bleibt gleich, wenn der Körper gleich viel Wärme **abgibt**, wie er **erzeugt**.
+T Wärme entsteht bei jedem Stoffwechsel. In Ruhe kommt das meiste aus Herz, Leber, Niere und Gehirn. Bei Bewegung liefern die **Muskeln** am meisten. Das **Blut** nimmt die Wärme auf und verteilt sie.
+T **Zu warm:** Die Blutgefässe der Haut werden **weit**. Mehr warmes Blut fliesst nahe an die Oberfläche und gibt Wärme ab. Dazu kommt **Schwitzen**: Der Schweiss **verdunstet**, und dafür braucht er Wärme, die er der Haut entzieht.
+T **Zu kalt:** Die Hautgefässe werden **eng**, die Wärme bleibt im Kern. Reicht das nicht, **zittern** die Muskeln und erzeugen zusätzliche Wärme. Gesteuert wird alles vom **Hypothalamus**, einem Teil des Gehirns. Er vergleicht die Temperatur mit dem Sollwert, ähnlich wie ein Thermostat.
+K Gleichgewicht: Wärme erzeugen = Wärme abgeben.
+K Warm: Hautgefässe weit, schwitzen. Kalt: Hautgefässe eng, zittern.
+K Schweiss kühlt nur, wenn er verdunstet.
+E Rotes Gesicht beim Sport :: Die Muskeln erzeugen viel Wärme. Die Hautgefässe werden weit, und mehr Blut fliesst durch die Haut. Darum ist das Gesicht rot und heiss.
+D Körperkern :: Inneres von Rumpf und Kopf, dessen Temperatur konstant gehalten wird
+D Verdunstungskälte :: Abkühlung, weil eine Flüssigkeit beim Verdunsten Wärme aus ihrer Umgebung aufnimmt
+D Hypothalamus :: Teil des Zwischenhirns, der unter anderem die Körpertemperatur regelt
+D Sollwert :: Temperatur, die der Körper halten will, meist rund $37$ °C
+S Was das Blut mit der Wärme macht
+N Der Körper kann steuern, **wie viel Blut** durch die Haut fliesst. Das kostet fast keine Energie. Bei Kälte fliesst nur wenig Blut durch Finger und Zehen. Sie werden kalt, verlieren dafür aber weniger Wärme.
+N Kalte Hände sind also kein Fehler. Der Körper **opfert** die Wärme aussen, damit Herz und Gehirn warm bleiben.
+Q Du kommst im Winter ohne Handschuhe ins Freie. Was geschieht zuerst mit den Hautgefässen deiner Hände?
++ Sie verengen sich
+- Sie erweitern sich
+- Sie bleiben gleich
+! So fliesst weniger warmes Blut an die kalte Oberfläche.
+P Woher stammt in völliger Ruhe der grösste Teil der Körperwärme?
++ aus inneren Organen wie Leber und Gehirn
+- aus den Muskeln der Arme und Beine
+- aus der Haut, die Sonnenlicht aufnimmt
+! Diese Organe haben auch in Ruhe einen hohen Stoffwechsel. Erst bei Bewegung überwiegen die Muskeln.
+S Warum Schwitzen kühlt
+N Ein Liter Schweiss nimmt beim Verdunsten rund **$2400$ kJ** Wärme mit. Schweiss, der vom Körper **tropft**, kühlt dagegen kaum: Er ist verloren, ohne zu verdunsten.
+N In feuchter Luft verdunstet Schweiss schlecht. Darum erträgst du trockene Hitze viel besser als **schwüle**. Wer stark schwitzt, verliert ausserdem viel Wasser und Salz und muss trinken.
+Q Bei welchem Wetter ist Kühlung durch Schwitzen am schwierigsten?
++ bei $35$ °C und feuchter Luft
+- bei $35$ °C und trockener Luft
+- bei $35$ °C und trockenem Wind
+! Ist die Luft schon voll Wasserdampf, verdunstet kaum noch Schweiss.
+P# Ein Liter Schweiss nimmt beim Verdunsten $2400$ kJ mit. Wie viele kJ gibst du ab, wenn $0{,}5$ Liter vollständig verdunsten? :: 1200 ! $0{,}5\cdot 2400$.
+G Beim Verdunsten nimmt der Schweiss der Haut ___ weg. :: Wärme | Wärmeenergie :: Was muss der Körper loswerden? ! Darum kühlt er.
+S Regeln wie ein Thermostat
+N Der Hypothalamus bekommt Meldungen von **Temperaturfühlern** in der Haut und im Körperinneren. Weicht der Istwert vom Sollwert ab, löst er eine Antwort aus. Ist der Sollwert wieder erreicht, hört sie auf. Das ist eine **negative Rückkopplung**: Die Antwort wirkt der Abweichung entgegen.
+N Bei **Fieber** ist der Sollwert höher gestellt. Mit $37$ °C ist der Körper dann «zu kalt»: Du frierst und hast Schüttelfrost, bis der neue Sollwert erreicht ist.
+Q Warum frierst du, wenn das Fieber steigt?
++ Der Sollwert liegt über der Körpertemperatur
+- Der Körper erzeugt dann gar keine Wärme mehr
+- Der Schweiss verdunstet dann besonders schnell
+! Der Körper verhält sich wie bei Kälte: Hautgefässe eng, Muskeln zittern.
+P Das Fieber sinkt, der Sollwert ist wieder normal. Was erwartest du?
++ Schwitzen und warme, rote Haut
+- Zittern und blasse, kalte Haut
+- Keine Veränderung der Haut
+! Jetzt ist der Körper wärmer als der Sollwert und muss Wärme abgeben.
+W Zittern erzeugt Wärme. :: Muskelarbeit setzt immer Wärme frei.
+W Bei Hitze fliesst mehr Blut durch die Haut als bei Kälte. :: Die Hautgefässe sind dann weit.
+F Die Haut ist überall und immer $37$ °C warm. :: Nur der Körperkern bleibt konstant. Hände und Füsse können viel kühler sein.
+F Je mehr Schweiss vom Körper tropft, desto besser wird gekühlt. :: Es kühlt nur, was auf der Haut verdunstet.
+C Der Teil des Gehirns, der die Körpertemperatur regelt, heisst ___. :: Hypothalamus :: Er gehört zum Zwischenhirn.
+O Ordne, was bei Anstrengung geschieht :: Die Muskeln erzeugen viel Wärme :: Die Kerntemperatur steigt leicht :: Der Hypothalamus meldet «zu warm» :: Hautgefässe werden weit, Schweiss wird gebildet :: Die Temperatur sinkt wieder zum Sollwert
+Z Welche Antwort passt zu Kälte?
++ enge Hautgefässe und Zittern
+- weite Hautgefässe und Zittern
+- enge Hautgefässe und Schwitzen
+! Wärme im Kern behalten und zusätzliche Wärme erzeugen.
+X Warum wird die Haut beim Sport oft rot?
++ Weite Hautgefässe führen mehr Blut
+- Enge Hautgefässe stauen das Blut
+- Der Schweiss färbt die Haut
+! So gelangt Wärme aus den Muskeln an die Oberfläche.
+X Der Körper gibt längere Zeit mehr Wärme ab, als er erzeugt. Was ist die Folge?
++ Die Kerntemperatur sinkt
+- Die Kerntemperatur steigt
+- Der Sollwert steigt
+! Die Bilanz ist negativ. Es droht eine Unterkühlung.
+X Warum hilft ein Ventilator, obwohl er die Luft nicht abkühlt?
++ Der Schweiss verdunstet schneller
+- Die Hautgefässe werden enger
+- Die Muskeln erzeugen weniger Wärme
+! Bewegte Luft führt den Wasserdampf von der Haut weg.
+X Welche Reaktion ist ein Beispiel für negative Rückkopplung?
++ Erwärmung löst Schwitzen aus, das kühlt
+- Erwärmung löst Zittern aus, das wärmt
+- Abkühlung löst Schwitzen aus, das kühlt
+! Die Antwort wirkt der Veränderung entgegen.

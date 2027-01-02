@@ -160,7 +160,7 @@ export default async function megaView(root) {
 
   /* ---- Go on with this Lernziel, or change the subject ---- */
   // One of them is highlighted: what fits the plan best. So one tap without thinking is always right.
-  function choicePart({ stay, change, others, best }) {
+  function choicePart({ stay, change, others, best, waiting }) {
     const button = (o, kicker) => h('button', { class: `btn block btn-main next-step ${o === best ? 'primary' : ''}`, 'data-subject': subjectKey(o.x.subject.optionId),
       onclick: async () => { await pickSubject(o.x.subject.slot); await advance(); } },
     h('b', null, kicker), h('span', null, lessonTitle(o.goal || o.step.title)), h('span', null, [kicker.includes(o.x.subject.name) ? '' : `${o.x.subject.name} · `, about(o.min)]));
@@ -168,7 +168,8 @@ export default async function megaView(root) {
       h('div', { class: 'stack' }, others.map((o) => button(o, o.x.subject.name)))) : null;
     const list = [stay && button(stay, stay.same ? 'Go on with this Lernziel' : `Next Lernziel in ${stay.x.subject.name}`), change && button(change, `Change to ${change.x.subject.name}`)].filter(Boolean);
     if (best === change) list.reverse();
-    return h('div', { class: 'stack' }, list, more, h('p', { class: 'small muted center' }, 'The highlighted one fits your plan best.'));
+    return h('div', { class: 'stack' }, list, more, h('p', { class: 'small muted center' }, 'The highlighted one fits your plan best.'),
+      waiting.map(({ x, on }) => h('p', { class: 'small muted center' }, `${x.subject.name} goes on after `, h('span', { lang: 'de' }, `${on.title} (${on.subject.name})`), '.')));
   }
 
   /* ---- Questions that come back ---- */

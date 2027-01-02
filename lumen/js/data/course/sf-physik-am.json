@@ -9,6 +9,11 @@
     "sf-physik-am-11",
     "sf-physik-am-28"
    ],
+   "needs": [
+    "mathematik-36",
+    "mathematik-56",
+    "physik-11"
+   ],
    "minutes": 64
   },
   "sf-physik-am-02": {
@@ -17,6 +22,10 @@
     "sf-physik-am-01",
     "sf-physik-am-28",
     "sf-physik-am-08"
+   ],
+   "needs": [
+    "mathematik-36",
+    "mathematik-17"
    ],
    "minutes": 94
   },
@@ -32,12 +41,18 @@
    "after": [
     "sf-physik-am-01"
    ],
+   "needs": [
+    "mathematik-56"
+   ],
    "minutes": 94
   },
   "sf-physik-am-05": {
    "level": 3,
    "after": [
     "sf-physik-am-04"
+   ],
+   "needs": [
+    "mathematik-59"
    ],
    "minutes": 111
   },
@@ -46,6 +61,9 @@
    "after": [
     "sf-physik-am-04"
    ],
+   "needs": [
+    "mathematik-55"
+   ],
    "minutes": 75
   },
   "sf-physik-am-07": {
@@ -53,11 +71,20 @@
    "after": [
     "sf-physik-am-08"
    ],
+   "needs": [
+    "mathematik-65",
+    "physik-14"
+   ],
    "minutes": 94
   },
   "sf-physik-am-08": {
    "level": 2,
    "after": [],
+   "needs": [
+    "mathematik-36",
+    "mathematik-65",
+    "mathematik-56"
+   ],
    "minutes": 95
   },
   "sf-physik-am-09": {
@@ -67,11 +94,20 @@
     "sf-physik-am-16",
     "sf-physik-am-10"
    ],
-   "minutes": 75
+   "needs": [
+    "mathematik-51",
+    "mathematik-69"
+   ],
+   "minutes": 112
   },
   "sf-physik-am-10": {
    "level": 2,
    "after": [],
+   "needs": [
+    "mathematik-65",
+    "mathematik-51",
+    "physik-10"
+   ],
    "minutes": 64
   },
   "sf-physik-am-11": {
@@ -79,6 +115,10 @@
    "after": [
     "sf-physik-am-10",
     "sf-physik-am-08"
+   ],
+   "needs": [
+    "mathematik-51",
+    "physik-23"
    ],
    "minutes": 139
   },
@@ -88,6 +128,10 @@
     "sf-physik-am-11",
     "sf-physik-am-10"
    ],
+   "needs": [
+    "mathematik-65",
+    "mathematik-51"
+   ],
    "minutes": 93
   },
   "sf-physik-am-13": {
@@ -95,12 +139,19 @@
    "after": [
     "sf-physik-am-07"
    ],
+   "needs": [
+    "chemie-19"
+   ],
    "minutes": 75
   },
   "sf-physik-am-14": {
    "level": 3,
    "after": [
     "sf-physik-am-13"
+   ],
+   "needs": [
+    "mathematik-51",
+    "mathematik-17"
    ],
    "minutes": 75
   },
@@ -117,6 +168,11 @@
     "sf-physik-am-08",
     "sf-physik-am-10"
    ],
+   "needs": [
+    "physik-34",
+    "mathematik-69",
+    "mathematik-51"
+   ],
    "minutes": 74
   },
   "sf-physik-am-17": {
@@ -126,12 +182,21 @@
     "sf-physik-am-30",
     "sf-physik-am-40"
    ],
+   "needs": [
+    "mathematik-17",
+    "mathematik-36",
+    "physik-38"
+   ],
    "minutes": 93
   },
   "sf-physik-am-18": {
    "level": 3,
    "after": [
     "sf-physik-am-16"
+   ],
+   "needs": [
+    "physik-41",
+    "mathematik-51"
    ],
    "minutes": 74
   },
@@ -143,6 +208,11 @@
     "sf-physik-am-18",
     "sf-physik-am-10"
    ],
+   "needs": [
+    "physik-35",
+    "physik-41",
+    "mathematik-65"
+   ],
    "minutes": 140
   },
   "sf-physik-am-20": {
@@ -150,6 +220,10 @@
    "after": [
     "sf-physik-am-18",
     "sf-physik-am-10"
+   ],
+   "needs": [
+    "mathematik-69",
+    "mathematik-51"
    ],
    "minutes": 93
   },
@@ -195,6 +269,9 @@
    "after": [
     "sf-physik-am-24"
    ],
+   "needs": [
+    "physik-33"
+   ],
    "minutes": 93
   },
   "sf-physik-am-27": {
@@ -202,12 +279,19 @@
    "after": [
     "sf-physik-am-22"
    ],
+   "needs": [
+    "physik-47"
+   ],
    "minutes": 93
   },
   "sf-physik-am-28": {
    "level": 2,
    "after": [
     "sf-physik-am-40"
+   ],
+   "needs": [
+    "mathematik-36",
+    "mathematik-45"
    ],
    "minutes": 43
   },
@@ -217,7 +301,11 @@
     "sf-physik-am-28",
     "sf-physik-am-40"
    ],
-   "minutes": 63
+   "needs": [
+    "mathematik-36",
+    "mathematik-46"
+   ],
+   "minutes": 94
   },
   "sf-physik-am-30": {
    "level": 4,
@@ -226,12 +314,18 @@
     "sf-physik-am-28",
     "sf-physik-am-10"
    ],
+   "needs": [
+    "mathematik-46"
+   ],
    "minutes": 139
   },
   "sf-physik-am-31": {
    "level": 3,
    "after": [
     "sf-physik-am-33"
+   ],
+   "needs": [
+    "mathematik-36"
    ],
    "minutes": 50
   },
@@ -242,12 +336,19 @@
     "sf-physik-am-28",
     "sf-physik-am-40"
    ],
+   "needs": [
+    "mathematik-46",
+    "mathematik-17"
+   ],
    "minutes": 110
   },
   "sf-physik-am-33": {
    "level": 3,
    "after": [
     "sf-physik-am-28"
+   ],
+   "needs": [
+    "mathematik-36"
    ],
    "minutes": 76
   },
@@ -268,12 +369,19 @@
    "after": [
     "sf-physik-am-35"
    ],
-   "minutes": 96
+   "needs": [
+    "mathematik-98",
+    "mathematik-106"
+   ],
+   "minutes": 192
   },
   "sf-physik-am-37": {
    "level": 2,
    "after": [
     "sf-physik-am-36"
+   ],
+   "needs": [
+    "mathematik-98"
    ],
    "minutes": 42
   },
@@ -282,6 +390,9 @@
    "after": [
     "sf-physik-am-37"
    ],
+   "needs": [
+    "mathematik-36"
+   ],
    "minutes": 52
   },
   "sf-physik-am-39": {
@@ -289,11 +400,18 @@
    "after": [
     "sf-physik-am-36"
    ],
-   "minutes": 94
+   "needs": [
+    "mathematik-98",
+    "mathematik-106"
+   ],
+   "minutes": 188
   },
   "sf-physik-am-40": {
    "level": 1,
    "after": [],
+   "needs": [
+    "mathematik-17"
+   ],
    "minutes": 80
   },
   "sf-physik-am-41": {
@@ -301,12 +419,18 @@
    "after": [
     "sf-physik-am-40"
    ],
+   "needs": [
+    "mathematik-17"
+   ],
    "minutes": 76
   },
   "sf-physik-am-42": {
    "level": 3,
    "after": [
     "sf-physik-am-40"
+   ],
+   "needs": [
+    "mathematik-101"
    ],
    "minutes": 113
   },
@@ -316,11 +440,18 @@
     "sf-physik-am-36",
     "sf-physik-am-40"
    ],
+   "needs": [
+    "mathematik-98"
+   ],
    "minutes": 75
   },
   "sf-physik-am-44": {
    "level": 2,
    "after": [],
+   "needs": [
+    "mathematik-06",
+    "mathematik-34"
+   ],
    "minutes": 66
   },
   "sf-physik-am-45": {
@@ -328,6 +459,9 @@
    "after": [
     "sf-physik-am-44",
     "sf-physik-am-28"
+   ],
+   "needs": [
+    "mathematik-36"
    ],
    "minutes": 75
   },
@@ -344,12 +478,18 @@
   "sf-physik-am-48": {
    "level": 2,
    "after": [],
+   "needs": [
+    "mathematik-01"
+   ],
    "minutes": 44
   },
   "sf-physik-am-49": {
    "level": 4,
    "after": [
     "sf-physik-am-48"
+   ],
+   "needs": [
+    "mathematik-16"
    ],
    "minutes": 113
   }

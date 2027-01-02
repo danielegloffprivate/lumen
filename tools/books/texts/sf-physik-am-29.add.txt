@@ -1,0 +1,80 @@
+# Lösungen einer Differentialgleichung bestätigen | ✅
+SUM Produkte integrieren.
+SRC Wikipedia – Partielle Integration | https://de.wikipedia.org/wiki/Partielle_Integration
+LIC CC BY-SA 4.0
+
+== Produkte integrieren: partielle Integration
+FROM 1
+BEYOND Die Zahlen und die meisten Beispiele sind selbst gewählt. Jede Stammfunktion ist durch Ableiten geprüft.
+HOOK $x$ integrieren: leicht. $e^x$ integrieren: noch leichter. Und $x\,e^x$?
+GOAL Du integrierst Produkte wie $x\,e^x$ oder $x\cos x$ und prüfst das Ergebnis durch Ableiten.
+T Beim Lösen von Differentialgleichungen triffst du bald auf Integrale wie $\int x\,e^x\,\mathrm dx$. Faktor für Faktor integrieren ist **falsch**. Es gibt aber eine Regel, die aus der Produktregel entsteht.
+T Aus $(u\,v)'=u'\,v+u\,v'$ folgt, wenn du beide Seiten integrierst und umstellst: $\int u\,v'\,\mathrm dx=u\,v-\int u'\,v\,\mathrm dx$. Das heisst **partielle Integration**: Ein Teil ist fertig, es bleibt ein neues Integral.
+T Die Regel lohnt sich, wenn das neue Integral **einfacher** ist. Wähle als $u$ den Faktor, der beim Ableiten einfacher wird, zum Beispiel $x$. Wähle als $v'$ den Faktor, den du leicht integrierst, zum Beispiel $e^x$ oder $\cos x$.
+T Am Schluss machst du die **Probe**: Leite das Ergebnis mit der Produktregel ab. Es muss die Funktion unter dem Integral herauskommen.
+K $\int u\,v'=u\,v-\int u'\,v$
+K $u$: wird beim Ableiten einfacher. $v'$: lässt sich gut integrieren.
+K Probe durch Ableiten.
+E $x\,e^x$ :: $u=x$, $v'=e^x$. Dann ist $u'=1$ und $v=e^x$. Also $\int x\,e^x\,\mathrm dx=x\,e^x-\int e^x\,\mathrm dx=(x-1)\,e^x+C$.
+D partielle Integration :: Regel für Integrale von Produkten, die Umkehrung der Produktregel
+D $u$ :: der Faktor, den du ableitest
+D $v'$ :: der Faktor, den du integrierst
+M Partielle Integration :: \int u\,v'\,\mathrm dx=u\,v-\int u'\,v\,\mathrm dx :: $u$ und $v$ sind Funktionen von $x$.
+M Mit Grenzen :: \int_a^b u\,v'\,\mathrm dx=\left[u\,v\right]_a^b-\int_a^b u'\,v\,\mathrm dx :: Die Grenzen gelten für beide Teile.
+B Mit innerer Zahl :: Bestimme $\int x\,e^{2x}\,\mathrm dx$. :: $\left(\frac x2-\frac14\right)e^{2x}+C$
+B> Faktoren wählen. :: u=x,\quad v'=e^{2x}
+B> Ableiten und integrieren. :: u'=1,\quad v=\frac12e^{2x}
+B> Einsetzen. :: \int x\,e^{2x}\,\mathrm dx=\frac x2\,e^{2x}-\int\frac12e^{2x}\,\mathrm dx
+B> Letztes Integral lösen. :: =\frac x2\,e^{2x}-\frac14e^{2x}+C
+S $u$ und $v'$ wählen
+N $\int x\cos x\,\mathrm dx$: Mit $u=x$ und $v'=\cos x$ ist $u'=1$ und $v=\sin x$. Es wird $x\sin x-\int\sin x\,\mathrm dx=$ **$x\sin x+\cos x+C$**.
+N Wählst du umgekehrt $u=\cos x$ und $v'=x$, steht danach $\frac{x^2}{2}$ im Integral. Es ist schwieriger geworden: Dann **tauschst** du die Rollen.
+Q Du suchst $\int x\,e^{3x}\,\mathrm dx$. Welche Wahl führt zum Ziel?
++ $u=x$ und $v'=e^{3x}$
+- $u=e^{3x}$ und $v'=x$
+- $u=x\,e^{3x}$ und $v'=0$
+! $x$ wird beim Ableiten zu $1$, und $e^{3x}$ bleibt beim Integrieren einfach.
+P Was ist $\int x\sin x\,\mathrm dx$?
++ $-x\cos x+\sin x+C$
+- $x\cos x-\sin x+C$
+- $-\frac{x^2}{2}\cos x+C$
+! Probe: $(-x\cos x+\sin x)'=-\cos x+x\sin x+\cos x=x\sin x$.
+P# Bestimme eine Stammfunktion von $(x+2)\,e^x$, ohne Konstante $C$. :: (x+1)*exp(x) ! $u=x+2$, $v=e^x$: $(x+2)\,e^x-e^x=(x+1)\,e^x$.
+S Mit Grenzen und mit $\ln x$
+N $\int_0^1x\,e^x\,\mathrm dx=\left[x\,e^x\right]_0^1-\int_0^1e^x\,\mathrm dx=e-(e-1)=$ **$1$**.
+N Auch $\ln x$ geht, mit einem Trick: $\ln x=\ln x\cdot 1$. Nimm $u=\ln x$ und $v'=1$. Dann ist $u'=\frac1x$ und $v=x$, und es bleibt $\int 1\,\mathrm dx$. Ergebnis: $\int\ln x\,\mathrm dx=x\ln x-x+C$.
+Q# Berechne $\int_1^e\ln x\,\mathrm dx$. :: 1 ! $\left[x\ln x-x\right]_1^e=(e-e)-(0-1)=1$.
+P# Berechne $\int_0^{\pi}x\sin x\,\mathrm dx$. :: pi ! $\left[-x\cos x+\sin x\right]_0^\pi=\pi$, denn $\cos\pi=-1$.
+W Die partielle Integration folgt aus der Produktregel. :: Man integriert beide Seiten und stellt um.
+W Bei $\int x^2e^x\,\mathrm dx$ wendest du die Regel zweimal an. :: Nach dem ersten Mal bleibt $\int 2x\,e^x\,\mathrm dx$.
+F $\int x\,e^x\,\mathrm dx=\frac{x^2}{2}\,e^x+C$. :: Man darf ein Produkt nicht Faktor für Faktor integrieren. Die Probe geht nicht auf.
+F Als $u$ nimmt man immer den ersten Faktor. :: Die Reihenfolge ist egal. Entscheidend ist, was beim Ableiten einfacher wird.
+C Die partielle Integration ist das Gegenstück zur ___. :: Produktregel :: Regel zum Ableiten von $u\cdot v$.
+O Ordne die Schritte :: $u$ und $v'$ wählen :: $u'$ und $v$ bestimmen :: in die Regel einsetzen :: das neue Integral lösen :: durch Ableiten prüfen
+Z Wann lohnt sich die partielle Integration?
++ wenn $\int u'v$ einfacher ist als $\int uv'$
+- wenn $u$ und $v'$ gleich sind
+- wenn die Funktion eine Summe ist
+! Summen integriert man einfach Glied für Glied.
+X Was ist $\int x\,e^{-x}\,\mathrm dx$?
++ $-(x+1)\,e^{-x}+C$
+- $(x-1)\,e^{-x}+C$
+- $-\frac{x^2}{2}\,e^{-x}+C$
+! $u=x$, $v=-e^{-x}$: $-x\,e^{-x}+\int e^{-x}\,\mathrm dx$.
+X Du wählst bei $\int x^3\ln x\,\mathrm dx$ das $u$. Was passt?
++ $u=\ln x$
+- $u=x^3$
+- $u=x^3\ln x$
+! $\ln x$ wird beim Ableiten zu $\frac1x$, und $x^3$ ist leicht zu integrieren.
+X Wie gross ist $\int_0^{\pi/2}x\cos x\,\mathrm dx$?
++ $\frac{\pi}{2}-1$
+- $\frac{\pi}{2}+1$
+- $\frac{\pi}{2}$
+! $\left[x\sin x+\cos x\right]_0^{\pi/2}=\frac\pi2-1$.
+X Jemand findet $\int 4x\,e^{2x}\,\mathrm dx=2x\,e^{2x}+C$. Was zeigt die Probe?
++ Es bleibt $2e^{2x}$ zu viel, also falsch
+- Es kommt $4x\,e^{2x}$ heraus, also richtig
+- Ohne Anfangswert ist keine Probe möglich
+! $(2x\,e^{2x})'=2e^{2x}+4x\,e^{2x}$. Richtig ist $(2x-1)\,e^{2x}+C$.
+TPL {"id": "tx", "title": "Stammfunktion von axe^(kx)", "skill": "Partielle Integration", "difficulty": 2, "text": "Bestimme eine Stammfunktion von $f(x) = {a:c}x\\,e^{ {k:c}x}$, ohne Konstante $C$.", "params": [{"name": "k", "min": -4, "max": 4, "step": 1, "exclude": [0]}, {"name": "q", "min": -3, "max": 3, "step": 1, "exclude": [0]}], "derived": [{"name": "a", "expr": "q*k^2"}], "constraints": [], "answers": [{"label": "F(x)", "kind": "expression", "exprs": ["(q*k*x-q)*exp(k*x)"], "vars": ["x"], "display": "({=q*k:c}x {=-q:+})\\,e^{ {k:c}x}"}], "hint": "$u = {a:c}x$ und $v' = e^{ {k:c}x}$.", "steps": ["$u' = {a}$ und $v = \\frac{1}{ {k}}\\,e^{ {k:c}x}$.", "$F(x) = {=q*k:c}x\\,e^{ {k:c}x} - \\int ({=q*k})\\,e^{ {k:c}x}\\,\\mathrm dx$.", "$F(x) = ({=q*k:c}x {=-q:+})\\,e^{ {k:c}x}$."]}
+TPL {"id": "tx", "title": "Mit Grenzen", "skill": "Bestimmtes Integral mit partieller Integration", "difficulty": 2, "text": "Berechne $\\displaystyle\\int_0^{ {b}} {a:c}x\\,e^x\\,\\mathrm dx$. Runde auf 2 Dezimalen.", "params": [{"name": "a", "min": 1, "max": 6, "step": 1, "exclude": []}, {"name": "b", "min": 1, "max": 4, "step": 1, "exclude": []}], "derived": [{"name": "w", "expr": "a*((b-1)*exp(b)+1)"}], "constraints": [], "answers": [{"label": "Integral", "kind": "number", "exprs": ["w"], "vars": [], "display": ""}], "hint": "Mit $u = {a:c}x$ ist die Stammfunktion ${a:c}(x-1)\\,e^x$.", "steps": ["$\\left[{a:c}x\\,e^x\\right]_0^{ {b}} - \\int_0^{ {b}} {a:c}e^x\\,\\mathrm dx = \\left[{a:c}(x-1)\\,e^x\\right]_0^{ {b}}$.", "Obere Grenze: ${=a*(b-1)}\\,e^{ {b}}$. Untere Grenze: $-{a}$.", "${=a*(b-1)}\\,e^{ {b}} + {a} \\approx {w:.2}$."]}

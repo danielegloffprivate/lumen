@@ -15,6 +15,11 @@
     "kind": "url",
     "name": "Wikipedia – Lineare gewöhnliche Differentialgleichung",
     "url": "https://de.wikipedia.org/wiki/Lineare_gew%C3%B6hnliche_Differentialgleichung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Partielle Integration",
+    "url": "https://de.wikipedia.org/wiki/Partielle_Integration"
    }
   ]
  },
@@ -1353,6 +1358,375 @@
        }
       ]
      }
+    },
+    {
+     "title": "Produkte integrieren: partielle Integration",
+     "lernziele": [
+      "sf-physik-am-29"
+     ],
+     "sources": [
+      {
+       "source": 3,
+       "location": "Wikipedia – Partielle Integration, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Beim Lösen von Differentialgleichungen triffst du bald auf Integrale wie $\\int x\\,e^x\\,\\mathrm dx$. Faktor für Faktor integrieren ist **falsch**. Es gibt aber eine Regel, die aus der Produktregel entsteht.",
+      "Aus $(u\\,v)'=u'\\,v+u\\,v'$ folgt, wenn du beide Seiten integrierst und umstellst: $\\int u\\,v'\\,\\mathrm dx=u\\,v-\\int u'\\,v\\,\\mathrm dx$. Das heisst **partielle Integration**: Ein Teil ist fertig, es bleibt ein neues Integral.",
+      "Die Regel lohnt sich, wenn das neue Integral **einfacher** ist. Wähle als $u$ den Faktor, der beim Ableiten einfacher wird, zum Beispiel $x$. Wähle als $v'$ den Faktor, den du leicht integrierst, zum Beispiel $e^x$ oder $\\cos x$.",
+      "Am Schluss machst du die **Probe**: Leite das Ergebnis mit der Produktregel ab. Es muss die Funktion unter dem Integral herauskommen."
+     ],
+     "intro": {
+      "hook": "$x$ integrieren: leicht. $e^x$ integrieren: noch leichter. Und $x\\,e^x$?",
+      "why": "",
+      "goals": [
+       "Du integrierst Produkte wie $x\\,e^x$ oder $x\\cos x$ und prüfst das Ergebnis durch Ableiten."
+      ]
+     },
+     "keyPoints": [
+      "$\\int u\\,v'=u\\,v-\\int u'\\,v$",
+      "$u$: wird beim Ableiten einfacher. $v'$: lässt sich gut integrieren.",
+      "Probe durch Ableiten."
+     ],
+     "examples": [
+      {
+       "concept": "$x\\,e^x$",
+       "example": "$u=x$, $v'=e^x$. Dann ist $u'=1$ und $v=e^x$. Also $\\int x\\,e^x\\,\\mathrm dx=x\\,e^x-\\int e^x\\,\\mathrm dx=(x-1)\\,e^x+C$."
+      }
+     ],
+     "story": {
+      "title": "Produkte integrieren: partielle Integration",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "$u$ und $v'$ wählen",
+        "narration": [
+         "$\\int x\\cos x\\,\\mathrm dx$: Mit $u=x$ und $v'=\\cos x$ ist $u'=1$ und $v=\\sin x$. Es wird $x\\sin x-\\int\\sin x\\,\\mathrm dx=$ **$x\\sin x+\\cos x+C$**.",
+         "Wählst du umgekehrt $u=\\cos x$ und $v'=x$, steht danach $\\frac{x^2}{2}$ im Integral. Es ist schwieriger geworden: Dann **tauschst** du die Rollen."
+        ],
+        "challenge": {
+         "prompt": "Du suchst $\\int x\\,e^{3x}\\,\\mathrm dx$. Welche Wahl führt zum Ziel?",
+         "options": [
+          "$u=x$ und $v'=e^{3x}$",
+          "$u=e^{3x}$ und $v'=x$",
+          "$u=x\\,e^{3x}$ und $v'=0$"
+         ],
+         "answer": 0,
+         "explain": "$x$ wird beim Ableiten zu $1$, und $e^{3x}$ bleibt beim Integrieren einfach."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was ist $\\int x\\sin x\\,\\mathrm dx$?",
+          "options": [
+           "$-x\\cos x+\\sin x+C$",
+           "$x\\cos x-\\sin x+C$",
+           "$-\\frac{x^2}{2}\\cos x+C$"
+          ],
+          "answer": 0,
+          "explain": "Probe: $(-x\\cos x+\\sin x)'=-\\cos x+x\\sin x+\\cos x=x\\sin x$."
+         },
+         {
+          "type": "number",
+          "prompt": "Bestimme eine Stammfunktion von $(x+2)\\,e^x$, ohne Konstante $C$.",
+          "kind": "expression",
+          "exprs": [
+           "(x+1)*exp(x)"
+          ],
+          "vars": [
+           "x"
+          ],
+          "explain": "$u=x+2$, $v=e^x$: $(x+2)\\,e^x-e^x=(x+1)\\,e^x$."
+         }
+        ]
+       },
+       {
+        "heading": "Mit Grenzen und mit $\\ln x$",
+        "narration": [
+         "$\\int_0^1x\\,e^x\\,\\mathrm dx=\\left[x\\,e^x\\right]_0^1-\\int_0^1e^x\\,\\mathrm dx=e-(e-1)=$ **$1$**.",
+         "Auch $\\ln x$ geht, mit einem Trick: $\\ln x=\\ln x\\cdot 1$. Nimm $u=\\ln x$ und $v'=1$. Dann ist $u'=\\frac1x$ und $v=x$, und es bleibt $\\int 1\\,\\mathrm dx$. Ergebnis: $\\int\\ln x\\,\\mathrm dx=x\\ln x-x+C$."
+        ],
+        "challenge": {
+         "prompt": "Berechne $\\int_1^e\\ln x\\,\\mathrm dx$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\left[x\\ln x-x\\right]_1^e=(e-e)-(0-1)=1$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "1"
+          ],
+          "vars": []
+         }
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Berechne $\\int_0^{\\pi}x\\sin x\\,\\mathrm dx$.",
+          "kind": "number",
+          "exprs": [
+           "pi"
+          ],
+          "vars": [],
+          "explain": "$\\left[-x\\cos x+\\sin x\\right]_0^\\pi=\\pi$, denn $\\cos\\pi=-1$."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "partielle Integration",
+       "definition": "Regel für Integrale von Produkten, die Umkehrung der Produktregel"
+      },
+      {
+       "term": "$u$",
+       "definition": "der Faktor, den du ableitest"
+      },
+      {
+       "term": "$v'$",
+       "definition": "der Faktor, den du integrierst"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die partielle Integration folgt aus der Produktregel.",
+       "isTrue": true,
+       "explain": "Man integriert beide Seiten und stellt um."
+      },
+      {
+       "statement": "Bei $\\int x^2e^x\\,\\mathrm dx$ wendest du die Regel zweimal an.",
+       "isTrue": true,
+       "explain": "Nach dem ersten Mal bleibt $\\int 2x\\,e^x\\,\\mathrm dx$."
+      },
+      {
+       "statement": "$\\int x\\,e^x\\,\\mathrm dx=\\frac{x^2}{2}\\,e^x+C$.",
+       "isTrue": false,
+       "explain": "Man darf ein Produkt nicht Faktor für Faktor integrieren. Die Probe geht nicht auf."
+      },
+      {
+       "statement": "Als $u$ nimmt man immer den ersten Faktor.",
+       "isTrue": false,
+       "explain": "Die Reihenfolge ist egal. Entscheidend ist, was beim Ableiten einfacher wird."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Wann lohnt sich die partielle Integration?",
+       "options": [
+        "wenn $\\int u'v$ einfacher ist als $\\int uv'$",
+        "wenn $u$ und $v'$ gleich sind",
+        "wenn die Funktion eine Summe ist"
+       ],
+       "answer": 0,
+       "explain": "Summen integriert man einfach Glied für Glied."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die partielle Integration ist das Gegenstück zur ___.",
+       "answer": "Produktregel",
+       "hint": "Regel zum Ableiten von $u\\cdot v$."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Schritte",
+       "items": [
+        "$u$ und $v'$ wählen",
+        "$u'$ und $v$ bestimmen",
+        "in die Regel einsetzen",
+        "das neue Integral lösen",
+        "durch Ableiten prüfen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Was ist $\\int x\\,e^{-x}\\,\\mathrm dx$?",
+       "options": [
+        "$-(x+1)\\,e^{-x}+C$",
+        "$(x-1)\\,e^{-x}+C$",
+        "$-\\frac{x^2}{2}\\,e^{-x}+C$"
+       ],
+       "answer": 0,
+       "explain": "$u=x$, $v=-e^{-x}$: $-x\\,e^{-x}+\\int e^{-x}\\,\\mathrm dx$."
+      },
+      {
+       "question": "Du wählst bei $\\int x^3\\ln x\\,\\mathrm dx$ das $u$. Was passt?",
+       "options": [
+        "$u=\\ln x$",
+        "$u=x^3$",
+        "$u=x^3\\ln x$"
+       ],
+       "answer": 0,
+       "explain": "$\\ln x$ wird beim Ableiten zu $\\frac1x$, und $x^3$ ist leicht zu integrieren."
+      },
+      {
+       "question": "Wie gross ist $\\int_0^{\\pi/2}x\\cos x\\,\\mathrm dx$?",
+       "options": [
+        "$\\frac{\\pi}{2}+1$",
+        "$\\frac{\\pi}{2}-1$",
+        "$\\frac{\\pi}{2}$"
+       ],
+       "answer": 1,
+       "explain": "$\\left[x\\sin x+\\cos x\\right]_0^{\\pi/2}=\\frac\\pi2-1$."
+      },
+      {
+       "question": "Jemand findet $\\int 4x\\,e^{2x}\\,\\mathrm dx=2x\\,e^{2x}+C$. Was zeigt die Probe?",
+       "options": [
+        "Es kommt $4x\\,e^{2x}$ heraus, also richtig",
+        "Ohne Anfangswert ist keine Probe möglich",
+        "Es bleibt $2e^{2x}$ zu viel, also falsch"
+       ],
+       "answer": 2,
+       "explain": "$(2x\\,e^{2x})'=2e^{2x}+4x\\,e^{2x}$. Richtig ist $(2x-1)\\,e^{2x}+C$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Partielle Integration",
+        "latex": "\\int u\\,v'\\,\\mathrm dx=u\\,v-\\int u'\\,v\\,\\mathrm dx",
+        "explain": "$u$ und $v$ sind Funktionen von $x$."
+       },
+       {
+        "name": "Mit Grenzen",
+        "latex": "\\int_a^b u\\,v'\\,\\mathrm dx=\\left[u\\,v\\right]_a^b-\\int_a^b u'\\,v\\,\\mathrm dx",
+        "explain": "Die Grenzen gelten für beide Teile."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Mit innerer Zahl",
+        "problem": "Bestimme $\\int x\\,e^{2x}\\,\\mathrm dx$.",
+        "result": "$\\left(\\frac x2-\\frac14\\right)e^{2x}+C$",
+        "steps": [
+         {
+          "explain": "Faktoren wählen.",
+          "work": "u=x,\\quad v'=e^{2x}"
+         },
+         {
+          "explain": "Ableiten und integrieren.",
+          "work": "u'=1,\\quad v=\\frac12e^{2x}"
+         },
+         {
+          "explain": "Einsetzen.",
+          "work": "\\int x\\,e^{2x}\\,\\mathrm dx=\\frac x2\\,e^{2x}-\\int\\frac12e^{2x}\\,\\mathrm dx"
+         },
+         {
+          "explain": "Letztes Integral lösen.",
+          "work": "=\\frac x2\\,e^{2x}-\\frac14e^{2x}+C"
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Stammfunktion von axe^(kx)",
+        "skill": "Partielle Integration",
+        "difficulty": 2,
+        "text": "Bestimme eine Stammfunktion von $f(x) = {a:c}x\\,e^{ {k:c}x}$, ohne Konstante $C$.",
+        "params": [
+         {
+          "name": "k",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "q",
+          "min": -3,
+          "max": 3,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "a",
+          "expr": "q*k^2"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "F(x)",
+          "kind": "expression",
+          "exprs": [
+           "(q*k*x-q)*exp(k*x)"
+          ],
+          "vars": [
+           "x"
+          ],
+          "display": "({=q*k:c}x {=-q:+})\\,e^{ {k:c}x}"
+         }
+        ],
+        "hint": "$u = {a:c}x$ und $v' = e^{ {k:c}x}$.",
+        "steps": [
+         "$u' = {a}$ und $v = \\frac{1}{ {k}}\\,e^{ {k:c}x}$.",
+         "$F(x) = {=q*k:c}x\\,e^{ {k:c}x} - \\int ({=q*k})\\,e^{ {k:c}x}\\,\\mathrm dx$.",
+         "$F(x) = ({=q*k:c}x {=-q:+})\\,e^{ {k:c}x}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Mit Grenzen",
+        "skill": "Bestimmtes Integral mit partieller Integration",
+        "difficulty": 2,
+        "text": "Berechne $\\displaystyle\\int_0^{ {b}} {a:c}x\\,e^x\\,\\mathrm dx$. Runde auf 2 Dezimalen.",
+        "params": [
+         {
+          "name": "a",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "w",
+          "expr": "a*((b-1)*exp(b)+1)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Integral",
+          "kind": "number",
+          "exprs": [
+           "w"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Mit $u = {a:c}x$ ist die Stammfunktion ${a:c}(x-1)\\,e^x$.",
+        "steps": [
+         "$\\left[{a:c}x\\,e^x\\right]_0^{ {b}} - \\int_0^{ {b}} {a:c}e^x\\,\\mathrm dx = \\left[{a:c}(x-1)\\,e^x\\right]_0^{ {b}}$.",
+         "Obere Grenze: ${=a*(b-1)}\\,e^{ {b}}$. Untere Grenze: $-{a}$.",
+         "${=a*(b-1)}\\,e^{ {b}} + {a} \\approx {w:.2}$."
+        ]
+       }
+      ],
+      "hard": []
+     },
+     "beyond": "Die Zahlen und die meisten Beispiele sind selbst gewählt. Jede Stammfunktion ist durch Ableiten geprüft."
     }
    ]
   }

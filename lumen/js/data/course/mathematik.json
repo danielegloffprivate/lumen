@@ -52,7 +52,8 @@
   "mathematik-17": {
    "level": 2,
    "after": [
-    "mathematik-16"
+    "mathematik-16",
+    "mathematik-56"
    ],
    "minutes": 97
   },
@@ -152,7 +153,9 @@
   },
   "mathematik-65": {
    "level": 1,
-   "after": [],
+   "after": [
+    "mathematik-02"
+   ],
    "minutes": 104
   },
   "mathematik-67": {
@@ -285,7 +288,8 @@
   "mathematik-32": {
    "level": 3,
    "after": [
-    "mathematik-26"
+    "mathematik-26",
+    "mathematik-04"
    ],
    "minutes": 87
   },
