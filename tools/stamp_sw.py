@@ -13,7 +13,7 @@ import posixpath
 import re
 import sys
 
-SKIP_NAMES = {"preview.png", "sw.js", ".DS_Store", "Thumbs.db"}
+SKIP_NAMES = {"preview.png", "sw.js", "signin.html", "404.html", ".DS_Store", "Thumbs.db"}
 SKIP_SUFFIXES = {".md", ".map"}
 SKIP_PATHS = (
     "js/data/found/",  # ready-made packs: stored in their own cache (readymade.js storeAllPacks)

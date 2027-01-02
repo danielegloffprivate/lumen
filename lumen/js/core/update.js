@@ -44,7 +44,9 @@ function hide() { banner?.remove(); banner = null; }
 function refresh() {
   holdLock();
   if (reloadDue && !isBusy()) return location.reload();
+  if (!waiting && !later && !isBusy() && banner?.dataset.kind === 'login') return undefined;
   if (!waiting || later || isBusy()) return hide();
+  if (banner?.dataset.kind === 'login') hide();
   if (asked) return apply();
   if (!banner) paint('New version available', 'Update', () => { asked = true; apply(); });
 }
@@ -85,12 +87,24 @@ export function setupUpdates() {
     if (reg.waiting && navigator.serviceWorker.controller) ready(reg.waiting);
     watch(reg.installing);
     reg.addEventListener('updatefound', () => watch(reg.installing));
-    const check = () => { if (navigator.onLine) reg.update().catch(() => {}); };
+    const check = () => { if (navigator.onLine) reg.update().catch(signInAgain); };
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check(); });
     window.addEventListener('online', () => { check(); storeRest(); });
     setInterval(check, 30 * 60 * 1000);
     storeRest();
-  }).catch((e) => console.warn('Service worker not registered:', e));
+    signInAgain();
+  }).catch((e) => { console.warn('Service worker not registered:', e); signInAgain(); });
+}
+
+/** At an address with a login, an expired login sends every request to the login page: then nothing new arrives. */
+export async function loginExpired() {
+  const res = await fetch(new URL('sw.js', document.baseURI), { cache: 'no-store', redirect: 'manual' }).catch(() => null);
+  return res?.type === 'opaqueredirect';
+}
+async function signInAgain() {
+  if (later || banner || isBusy() || !await loginExpired() || banner || isBusy()) return;
+  paint('Sign in again to get updates. Studying works without it', 'Sign in', () => { location.href = './signin.html'; });
+  banner.dataset.kind = 'login';
 }
 
 // The app itself is stored when it installs. The big extras (drawings, exercises, PDF reader) follow in the background,

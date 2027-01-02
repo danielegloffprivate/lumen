@@ -44,7 +44,8 @@ jobs:
 
   deploy:
     needs: check
-    if: github.ref == 'refs/heads/main'
+    # A private project on a free account has no GitHub Pages: then the branch `live` is what gets published.
+    if: github.ref == 'refs/heads/main' && !github.event.repository.private
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -73,3 +74,26 @@ jobs:
 
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # The last version that passed every check, ready to publish. Another host (Cloudflare Pages) watches this branch.
+  live:
+    needs: check
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency:
+      group: live
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Stamp the app and put it alone on the branch live
+        run: |
+          python3 tools/stamp_sw.py lumen --version "$(date -u +%Y%m%d-%H%M)-${GITHUB_SHA::7}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lumen
+          git commit --quiet -m "Checked version ${GITHUB_SHA::7}"
+          git push --force origin "$(git commit-tree "HEAD:lumen" -m "Checked version ${GITHUB_SHA::7}"):refs/heads/live"

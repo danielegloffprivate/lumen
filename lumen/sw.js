@@ -110,6 +110,8 @@ self.addEventListener('fetch', (e) => {
     return;
   }
 
+  if (/\/signin(\.html)?$/.test(url.pathname)) return; // the way to the login page of a protected address: has to reach the server
+
   const path = req.mode === 'navigate' ? './index.html' : `.${url.pathname.slice(new URL('.', self.location).pathname.length - 1)}`;
   if (path === './sw.js') return; // js/boot.js asks for it to see whether there is a connection
   if (DEV) e.respondWith(preview(req, path));

@@ -61,6 +61,7 @@ if (!quick) {
   step('browser: first start and every screen', node, '--no-warnings', 'tests/smoke.mjs');
   step('browser: every look on the main screens', node, '--no-warnings', 'tests/looks.mjs');
   step('browser: offline, updates and repair', node, '--no-warnings', 'tests/update.mjs');
+  step('browser: an address with a login', node, '--no-warnings', 'tests/login.mjs');
 }
 console.log(failed.length ? `\n${failed.length} of the checks failed: ${failed.join(' · ')}` : '\nEverything is fine.');
 process.exit(failed.length ? 1 : 0);

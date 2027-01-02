@@ -27,3 +27,16 @@ Everything the app ships that isn't written by hand in `lumen/js` comes from her
 | **Drawings** | format in [figures/FORMAT.md](figures/FORMAT.md) |
 | `node tools/figures/check.js <file> <folder>` | draws every illustration as a picture |
 | `python3 tools/figures/geo.py` | map outlines as drawing items (needs downloaded map data) |
+
+## Publishing from a private project
+
+GitHub Pages needs a public project on a free account. The workflow therefore also puts the last version that passed
+every check on the branch `live` (only the app, already stamped). Cloudflare Pages publishes that branch:
+
+1. Connect the repository: production branch `live`, no build command, output folder `/`, no preview deployments.
+2. Put Cloudflare Access in front of the production address, not only the previews; login by e-mail code, session one month.
+3. Move the progress over (sync, or "Keep a copy" and load it at the new address), then make the project private.
+   The job `deploy` (GitHub Pages) skips itself from then on.
+
+When the login expires the app goes on offline and offers `signin.html`, the one page that always asks the server
+(`sw.js`, `js/core/update.js`, tested in `tests/login.mjs`).
