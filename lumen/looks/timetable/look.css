@@ -15,15 +15,15 @@ html[data-look="timetable"] :is(.on-lit, dialog, #sidebar) { --ln: #2230c9; --ln
 
 /* Everything the line passes */
 html[data-look="timetable"] :is(.tt-hello, .tt-next .mega-btn, .home .day-status, .mega-stage .day-status, .scene-title, .story-part, .options > .option, :is(.card.question, .card.task-text),
-  .exam-ask, .tt-exam .exam-line, .tt-days, .tt-goal, .tt-part, .plan-active, .side-head, .side-main, .options), html[data-look="timetable"] #panel-subjects {
+  .exam-ask, .tt-exam .exam-line, .tt-days, .tt-goal, .tt-part, .side-head, .side-main, .options), html[data-look="timetable"] #panel-subjects {
   background-image: linear-gradient(var(--ln), var(--ln)); background-repeat: no-repeat; background-size: 8px 100%; background-position: calc(var(--ax) - 4px) 0;
 }
 /* A stop */
-html[data-look="timetable"] :is(.side-main a, .options > .option, .subject-row, .plan-active, .tt-hello, .scene-title .section-title, .exam-kicker, .tt-before, .tt-days, .tt-goal, :is(.card.question, .card.task-text))::before {
+html[data-look="timetable"] :is(.side-main a, .options > .option, .subject-row, .tt-hello, .scene-title .section-title, .exam-kicker, .tt-before, .tt-days, .tt-goal, :is(.card.question, .card.task-text))::before {
   content: ""; position: absolute; left: calc(var(--ax) - 10px); width: 20px; height: 20px; border-radius: 50%; background: var(--hole); box-shadow: inset 0 0 0 5px var(--ln);
 }
 /* ... and the one where you are */
-html[data-look="timetable"][data-look] .tt-next::after, html[data-look="timetable"] #sidebar .side-main a.active::before, html[data-look="timetable"][data-look] .scene-title .section-title::before, html[data-look="timetable"][data-look] .exam-kicker::before, html[data-look="timetable"][data-look] .tt-days::before, html[data-look="timetable"][data-look] .plan-active[data-state="open"]:first-child::before {
+html[data-look="timetable"][data-look] .tt-next::after, html[data-look="timetable"] #sidebar .side-main a.active::before, html[data-look="timetable"][data-look] .scene-title .section-title::before, html[data-look="timetable"][data-look] .exam-kicker::before, html[data-look="timetable"][data-look] .tt-days::before {
   left: calc(var(--ax) - 16px); width: 32px; height: 32px; background: var(--accent); box-shadow: inset 0 0 0 7px var(--ring, var(--ln)), var(--ring-out, 0 0 0 0 #fff);
 }
 html[data-look="timetable"] :is(.scene-title .section-title, .exam-kicker, .tt-days)::before { --ring: var(--head); --ring-out: 0 0 0 4px #fff; }
@@ -299,22 +299,6 @@ html[data-look="timetable"] .tt-part.vary { background-image: repeating-linear-g
 html[data-look="timetable"] .tt-part.vary::after { content: ""; position: absolute; left: calc(var(--ax) - 15px); bottom: 0; width: 30px; height: 8px; background: var(--ln); }
 html[data-look="timetable"] .plan-top > .plan-note { margin: 0; padding: 18px 0 0 var(--tx); background: none; color: var(--muted); }
 html[data-look="timetable"] .plan-top .plan-note a { text-decoration: underline; }
-html[data-look="timetable"] #panel-mega-active > .panel-body { padding: 0; }
-html[data-look="timetable"] #panel-mega-active > .panel-body > div > :not(.plan-active) { margin: 0 var(--page) var(--page); }
-html[data-look="timetable"] .plan-active { position: relative; margin: 0; padding: 12px var(--page) 22px var(--tx); }
-html[data-look="timetable"] .plan-active + .plan-active { margin: 0; padding-top: 14px; border: 0; }
-html[data-look="timetable"] .plan-active::before { top: 13px; }
-html[data-look="timetable"] .plan-active[data-state="open"]:first-child::before { top: 8px; }
-html[data-look="timetable"] .plan-active + .plan-active::before { top: 15px; }
-html[data-look="timetable"] .plan-active > .small:first-child { color: var(--accent-sign); font-weight: 600; }
-html[data-look="timetable"] .plan-active .plan-name { font-size: 1.2rem; font-weight: 650; line-height: 1.18; letter-spacing: -.02em; }
-html[data-look="timetable"] .plan-open .plan-name + .small { margin-top: 4px; }
-html[data-look="timetable"] .plan-open[style*="--scene"] .btn-row { margin-top: 0; }
-html[data-look="timetable"] .plan-open[style*="--scene"] .plan-name + .small::after { /* where in the story */
-  content: ""; display: block; height: 16px; margin: 8px 0 14px;
-  background: radial-gradient(circle, var(--accent) 3.500px, var(--ln) 4.200px 7.500px, transparent 8px) calc((var(--scene) - 1) / max(1, var(--scenes) - 1) * 100%) 0 / 16px 16px no-repeat,
-    linear-gradient(var(--ln), var(--ln)) 0 50% / calc((var(--scene) - 1) / max(1, var(--scenes) - 1) * 100%) 4px no-repeat, linear-gradient(var(--ln-2), var(--ln-2)) 0 50% / 100% 4px no-repeat;
-}
 html[data-look="timetable"] #panel-mega-order .plan-subject > summary { margin-left: -13px; gap: 13px; border: 0; }
 html[data-look="timetable"] #panel-mega-order .mark { width: 34px; height: 34px; }
 html[data-look="timetable"] #panel-mega-order .plan-block { position: relative; border: 0; margin-left: calc(-1 * var(--page)); padding-left: var(--tx); background: linear-gradient(var(--ln-2), var(--ln-2)) calc(var(--ax) - 4px) 0 / 8px 100% no-repeat; }
@@ -324,7 +308,6 @@ html[data-look="timetable"] .plan-block:is([data-state="open"], [data-state="nex
 html[data-look="timetable"] .plan-block[data-state="done"] .plan-pick > .num { background: var(--ln) !important; color: #fff !important; }
 html[data-look="timetable"] .knot { border-radius: 50%; width: 16px; height: 16px; margin-top: .25rem; }
 html[data-look="timetable"] .knot.vary { box-shadow: inset 0 0 0 4px var(--ln-2); }
-html[data-look="timetable"] .path > li:not(:last-child)::before { left: 5px; width: 6px; bottom: -.8rem; background: var(--ln-2); }
 html[data-look="timetable"] .topic-row.here { background: var(--card-2); }
 
 /* ==== 7. Movement: the line moves on by one stop ==== */
@@ -375,5 +358,19 @@ html[data-look="timetable"][data-look] body .story-question :is(.card.question, 
 /* Home is still being worked out: the button would jump under the finger. */
 html[data-look="timetable"] .home[data-state="loading"] .add-btn { visibility: hidden; }
 
-/* Edit: "Go on" with the block that was started last is the next thing to do. */
-html[data-look="timetable"] #app .plan-active:first-child .plan-open:nth-child(3) .btn:not(.ghost) { background: var(--accent); color: var(--accent-ink); }
+
+/* ==== Coming up ==== */
+html[data-look="timetable"] #panel-coming { --up: #cf1a26; }
+html[data-look="timetable"] .up-next .up-row { gap: 0; }
+html[data-look="timetable"] .up-next .up-card:not(.up-more) { width: min(12.8rem, 72vw); }
+html[data-look="timetable"] .up-next .up-card:not(.up-more)::before { right: 0; top: calc(1.3rem + 10px); height: 8px; background: var(--ln-2); }
+html[data-look="timetable"] .up-next .up-card:first-child::before { left: 14px; }
+html[data-look="timetable"] .up-knot { width: 20px; height: 20px; margin: 4px 0 8px 12px; border-radius: 50%; background: var(--hole); box-shadow: inset 0 0 0 5px var(--ln); }
+html[data-look="timetable"] .vary > .up-knot { background: var(--hole); box-shadow: inset 0 0 0 5px var(--ln-2); }
+html[data-look="timetable"] .up-next .up-card:first-child .up-knot { width: 32px; height: 32px; margin: -2px 0 2px 6px; background: var(--accent); box-shadow: inset 0 0 0 7px var(--ln); }
+html[data-look="timetable"] .up-day { padding-left: 12px; }
+html[data-look="timetable"] .up-next .up-body { background: none; }
+html[data-look="timetable"] .up-more { padding-left: var(--s4); }
+html[data-look="timetable"] .up-active .up-card { padding-left: 22px; border: 0; }
+html[data-look="timetable"] .up-active .up-card::before { content: ""; position: absolute; left: 8px; top: 0; bottom: 0; width: 8px; background: var(--up); }
+html[data-look="timetable"] .up-active .up-card::after { content: ""; position: absolute; left: 2px; top: 14px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: inset 0 0 0 5px var(--up); }

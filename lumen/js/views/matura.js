@@ -1,14 +1,17 @@
-// Matura: all subjects and how far you are, then plan and setup, statistics, and at the end the story's settings and saves.
+// Matura: what comes next, all subjects and how far you are, then plan and setup, statistics, and at the end the story's settings and saves.
 import { h, rich, topbar, panel, fold, mark, empty, keepParts } from '../core/ui.js';
 import { icon } from '../core/icons.js';
+import { noteError } from '../core/errors.js';
 import { slot } from '../core/look.js';
 import { subjectKey } from './subject-mark.js';
 import { getTopics, progressMap, getActivity, getTrials } from '../core/store.js';
 import { loadMatura, subjectState } from '../matura/model.js';
 import { performance, ranking, MIN_ANSWERS } from '../matura/performance.js';
-import { fmtMin } from '../matura/plan.js';
+import { fmtMin, loadPlan } from '../matura/plan.js';
 import { openMistakes, itemsOf } from '../core/memory.js';
 import { answerOf } from '../core/task.js';
+import { listDrafts } from '../core/drafts.js';
+import { activeBlocks, comingUp } from './coming-up.js';
 import { journeyBar } from './journeys.js';
 import { daysUntil } from '../data/matura.js';
 
@@ -19,7 +22,8 @@ export default async function maturaView(root) {
   const data = { state: 'loading', next: null, dates: [], soFar: '', parts };
   const head = keepParts(slot('maturaHead', data, ({ parts: p }) => ({ el: p.bar, update() {} })), parts);
   root.append(head.el);
-  const [topics, prog, activity, { config, subjects }] = await Promise.all([getTopics({ includeHidden: true }), progressMap(), getActivity(), loadMatura()]);
+  const [topics, prog, activity, { config, subjects }, ctx, stories] = await Promise.all([getTopics({ includeHidden: true }), progressMap(), getActivity(), loadMatura(),
+    loadPlan().catch((e) => { noteError(e, { where: 'Coming up', quiet: true }); return null; }), listDrafts('story:')]); // the tab opens without a plan too
   if (!config.configured) {
     head.update(Object.assign(data, { state: 'setup' }));
     root.append(empty('matura', 'Set up your Matura', 'A few short questions about your subjects and exam dates. Then you can start.',
@@ -40,6 +44,11 @@ export default async function maturaView(root) {
   const done = new Map(states.map((st) => [st, soFar(st, prog)]));
   const all = [...done.values()].reduce((s, x) => ({ scenes: s.scenes + x.scenes, stories: s.stories + x.stories, blocks: s.blocks + x.blocks }), { scenes: 0, stories: 0, blocks: 0 });
   head.update(Object.assign(data, { state: 'ready', next: nextDate(config), dates: [1, 2].map((part) => examDate(config, part)), soFar: all.scenes ? progressText(all) : '' }));
+  if (ctx?.plan.ready) { // no exam dates: nothing comes next
+    const coming = comingUp();
+    root.append(coming.el);
+    coming.update(ctx, activeBlocks({ plan: () => ctx.plan, prog: ctx.prog, stories }));
+  }
   const list = h('div');
   if (all.scenes) list.append(h('p', { class: 'so-far' }, h('b', null, 'So far: '), progressText(all), '.'));
   for (const part of [1, 2]) {

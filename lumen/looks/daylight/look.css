@@ -185,7 +185,7 @@ html[data-look="daylight"] .plan-key b { font: 700 1.35rem/1.2 var(--font-head);
 html[data-look="daylight"] .plan-key .small { color: var(--text); line-height: 1.4; }
 html[data-look="daylight"] .plan-top .knot { background: var(--ridge-3); }
 html[data-look="daylight"] .plan-top .knot.vary { background: linear-gradient(#fff, #fff) 60% 35% / 60% 2px no-repeat, linear-gradient(#fff, #fff) 30% 75% / 50% 2px no-repeat, #8dbbea; box-shadow: none; }
-html[data-look="daylight"] .plan-active .plan-open b, html[data-look="daylight"] .plan-name { line-height: 1.3; }
+html[data-look="daylight"] .plan-name { line-height: 1.3; }
 
 /* ==== The day in the Mega Story and the plan; rounds of questions ==== */
 html[data-look="daylight"] .dl-legs { padding: var(--s3) 9px var(--s1); }
@@ -237,5 +237,14 @@ html[data-look="daylight"] #sidebar .side-quick { border: 0; }
 }
 @media (max-width: 345px) { html[data-look="daylight"] .dl-home > .greeting { font-size: 1.3rem; } html[data-look="daylight"] .mega-btn b { font-size: 1.35rem; } html[data-look="daylight"] .dl-names { font-size: .8125rem; } }
 
-/* Edit: "Go on" with the block that was started last is the next thing to do. */
-html[data-look="daylight"] .plan-active:first-child .plan-open:nth-child(3) .btn:not(.ghost) { background: var(--accent); color: var(--accent-ink); }
+
+/* ==== Coming up ==== */
+html[data-look="daylight"] #panel-coming { --up: #cf1a26; }
+html[data-look="daylight"] .up-body { border-radius: 14px; background: #fff; box-shadow: 0 1px 2px rgb(11 42 82 / .12), 0 6px 14px rgb(11 42 82 / .1); }
+html[data-look="daylight"] .up-knot { border-radius: 50%; background: var(--ridge-3); }
+html[data-look="daylight"] .vary > .up-knot { background: #fff; box-shadow: inset 0 0 0 2px var(--ridge-3); }
+html[data-look="daylight"] .up-next .up-card:first-child .up-knot { z-index: 1; width: 22px; height: 22px; margin: 1px 0 5px 3px; background: var(--sun); box-shadow: 0 0 0 5px rgb(255 122 77 / .22); }
+html[data-look="daylight"] .up-next .up-card:not(.up-more)::before { height: 0; background: none; border-top: 2px dashed var(--way); }
+html[data-look="daylight"] .up-active .up-card { overflow: hidden; border: 0; border-top: 5px solid var(--up); border-radius: 14px; background: #fff; box-shadow: 0 1px 2px rgb(11 42 82 / .12), 0 6px 14px rgb(11 42 82 / .1); }
+html[data-look="daylight"] .up-active .up-body { box-shadow: none; }
+html[data-look="daylight"] :is(.up-bar, .up-bar i) { border-radius: 9px; }

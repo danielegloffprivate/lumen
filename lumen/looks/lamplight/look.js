@@ -232,7 +232,7 @@ export default {
   editHead(data) {
     const rail = railOf(), stage = h('div', { class: 'lp-stage' }, rail), said = h('div', { class: 'lp-goal' }), key = h('div', { class: 'lp-split' });
     const el = h('div', { class: 'lp-edit' }, data.parts.bar, said, stage, key);
-    const lamp = lampOn(stage, rail, (scope) => ({ stops: all(scope, '.plan-active, .empty, .plan-choice, .plan-block, .plan-subject:not([open]), .panel:not([open])') }));
+    const lamp = lampOn(stage, rail, (scope) => ({ stops: all(scope, '.empty, .plan-choice, .plan-block, .plan-subject:not([open]), .panel:not([open])') }));
     let note = null;
     const update = (d) => {
       const ready = d.state === 'ready';

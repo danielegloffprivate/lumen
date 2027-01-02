@@ -56,14 +56,6 @@ test('the Mega Story goes on with a restarted block, and it counts as active', a
   assert.ok(!started(await store.getProgress('rm-chemie-chemie-03-1'), lb), 'a new one is not');
 });
 
-test('"Go on" in the list makes the block the open step of the Mega Story', async () => {
-  await store.updateProgress(id, (p) => { p.storyStep = 3; p.storyAt = NOW; });
-  const { plan } = await context(), x = plan.subjects.find((s) => s.subject.optionId === 'chemie');
-  const href = await mega.goOnWith(plan, x, x.next), m = await mega.getMega();
-  assert.match(href, new RegExp(`^#/story/${id}\\?mega=1&scenes=\\d$`));
-  assert.deepEqual([m.open.blockId, m.open.href, m.current.steps, m.episode], [id, href, 1, 1]);
-});
-
 test('two devices: the restart wins over the further place, the undo over the restart; without one the further place counts', async () => {
   await finished();
   const old = await db.get('progress', id), undo = await restartBlock(id), fresh = await db.get('progress', id);
