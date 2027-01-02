@@ -134,6 +134,8 @@ test('the order of the blocks is fixed: one Lernziel after the other, nothing be
   for (const x of plan.subjects.filter((y) => y.st.blocks.length)) {
     const order = orderBlocks(x.st.blocks, x.st.topics, courses[x.subject.slot]), seen = new Set(), topics = [];
     for (const b of order) {
+      const before = seen.size && order.find((y) => y.topicId === b.topicId && y.order === b.order - 1);
+      assert.ok(!before || seen.has(before.id), `${b.id} comes before the block it follows`);
       for (const id of courses[x.subject.slot].blocks[b.id]?.after || []) assert.ok(seen.has(id) || !order.some((y) => y.id === id), `${b.id} before ${id}`);
       seen.add(b.id);
       if (topics.at(-1) !== b.topicId) topics.push(b.topicId);

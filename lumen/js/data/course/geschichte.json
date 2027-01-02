@@ -17,11 +17,7 @@
   "geschichte-03": {
    "level": 2,
    "after": [],
-   "minutes": 70,
-   "prep": [
-    2,
-    3
-   ]
+   "minutes": 70
   },
   "geschichte-04": {
    "level": 3,
@@ -50,10 +46,7 @@
    "after": [
     "geschichte-05"
    ],
-   "minutes": 83,
-   "prep": [
-    2
-   ]
+   "minutes": 83
   },
   "geschichte-08": {
    "level": 4,
@@ -153,10 +146,7 @@
    "after": [
     "geschichte-20"
    ],
-   "minutes": 79,
-   "prep": [
-    2
-   ]
+   "minutes": 79
   },
   "geschichte-22": {
    "level": 4,
@@ -171,10 +161,7 @@
    "after": [
     "geschichte-22"
    ],
-   "minutes": 161,
-   "prep": [
-    3
-   ]
+   "minutes": 161
   },
   "geschichte-24": {
    "level": 4,

@@ -58,11 +58,7 @@
   "sf-physik-am-08": {
    "level": 2,
    "after": [],
-   "minutes": 95,
-   "prep": [
-    3,
-    4
-   ]
+   "minutes": 95
   },
   "sf-physik-am-09": {
    "level": 3,
@@ -76,11 +72,7 @@
   "sf-physik-am-10": {
    "level": 2,
    "after": [],
-   "minutes": 64,
-   "prep": [
-    3,
-    4
-   ]
+   "minutes": 64
   },
   "sf-physik-am-11": {
    "level": 4,
@@ -217,10 +209,7 @@
    "after": [
     "sf-physik-am-40"
    ],
-   "minutes": 43,
-   "prep": [
-    2
-   ]
+   "minutes": 43
   },
   "sf-physik-am-29": {
    "level": 2,
@@ -305,10 +294,7 @@
   "sf-physik-am-40": {
    "level": 1,
    "after": [],
-   "minutes": 80,
-   "prep": [
-    3
-   ]
+   "minutes": 80
   },
   "sf-physik-am-41": {
    "level": 3,

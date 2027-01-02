@@ -114,20 +114,14 @@
   "deutsch-19": {
    "level": 2,
    "after": [],
-   "minutes": 87,
-   "prep": [
-    2
-   ]
+   "minutes": 87
   },
   "deutsch-20": {
    "level": 2,
    "after": [
     "deutsch-19"
    ],
-   "minutes": 66,
-   "prep": [
-    2
-   ]
+   "minutes": 66
   },
   "deutsch-24": {
    "level": 2,
@@ -141,10 +135,7 @@
     "deutsch-03",
     "deutsch-19"
    ],
-   "minutes": 37,
-   "prep": [
-    2
-   ]
+   "minutes": 37
   },
   "deutsch-29": {
    "level": 3,
@@ -222,10 +213,7 @@
     "deutsch-19",
     "deutsch-24"
    ],
-   "minutes": 211,
-   "prep": [
-    2
-   ]
+   "minutes": 211
   },
   "deutsch-26": {
    "level": 4,

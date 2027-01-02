@@ -4,10 +4,7 @@
   "biologie-01": {
    "level": 1,
    "after": [],
-   "minutes": 31,
-   "prep": [
-    4
-   ]
+   "minutes": 31
   },
   "biologie-02": {
    "level": 2,
@@ -35,10 +32,7 @@
     "biologie-04",
     "biologie-06"
    ],
-   "minutes": 55,
-   "prep": [
-    3
-   ]
+   "minutes": 55
   },
   "biologie-06": {
    "level": 2,
@@ -94,10 +88,7 @@
   "biologie-13": {
    "level": 1,
    "after": [],
-   "minutes": 19,
-   "prep": [
-    3
-   ]
+   "minutes": 19
   },
   "biologie-14": {
    "level": 4,
@@ -202,10 +193,7 @@
    "after": [
     "biologie-26"
    ],
-   "minutes": 24,
-   "prep": [
-    3
-   ]
+   "minutes": 24
   },
   "biologie-28": {
    "level": 4,
@@ -218,10 +206,7 @@
   "biologie-29": {
    "level": 2,
    "after": [],
-   "minutes": 32,
-   "prep": [
-    3
-   ]
+   "minutes": 32
   },
   "biologie-30": {
    "level": 2,
@@ -360,7 +345,9 @@
   "biologie-48": {
    "level": 2,
    "after": [
-    "biologie-45"
+    "biologie-45",
+    "biologie-07",
+    "biologie-10"
    ],
    "minutes": 24
   },
@@ -377,10 +364,7 @@
    "after": [
     "biologie-45"
    ],
-   "minutes": 27,
-   "prep": [
-    3
-   ]
+   "minutes": 27
   },
   "biologie-51": {
    "level": 3,

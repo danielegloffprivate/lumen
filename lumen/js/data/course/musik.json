@@ -18,10 +18,7 @@
    "after": [
     "musik-02"
    ],
-   "minutes": 105,
-   "prep": [
-    3
-   ]
+   "minutes": 105
   },
   "musik-04": {
    "level": 3,
@@ -49,10 +46,7 @@
    "after": [
     "musik-06"
    ],
-   "minutes": 26,
-   "prep": [
-    2
-   ]
+   "minutes": 26
   },
   "musik-08": {
    "level": 2,
@@ -86,7 +80,8 @@
   "musik-12": {
    "level": 2,
    "after": [
-    "musik-09"
+    "musik-09",
+    "musik-10"
    ],
    "minutes": 21
   },
@@ -166,10 +161,7 @@
    "after": [
     "musik-21"
    ],
-   "minutes": 25,
-   "prep": [
-    2
-   ]
+   "minutes": 25
   },
   "musik-23": {
    "level": 3,
@@ -186,10 +178,7 @@
     "musik-14",
     "musik-22"
    ],
-   "minutes": 46,
-   "prep": [
-    2
-   ]
+   "minutes": 46
   },
   "musik-25": {
    "level": 4,
@@ -222,7 +211,8 @@
   "musik-29": {
    "level": 3,
    "after": [
-    "musik-06"
+    "musik-06",
+    "musik-17"
    ],
    "minutes": 37
   },
