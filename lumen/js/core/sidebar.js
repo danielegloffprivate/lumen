@@ -61,12 +61,19 @@ export function setupSidebar() {
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
   window.addEventListener('hashchange', () => set(false));
 
+  // A swipe inside something that moves sideways itself (a row of cards, a long formula) is meant for that, also at its end.
+  const scrollsSideways = (el) => {
+    for (; el instanceof Element && el !== document.body; el = el.parentElement) {
+      if (el.scrollWidth > el.clientWidth + 1 && /auto|scroll/.test(getComputedStyle(el).overflowX)) return true;
+    }
+    return false;
+  };
   // Swipe: right to open (not from the very edge — that is the system's "back"), left to close.
   let from = null;
   document.addEventListener('touchstart', (e) => {
     const t = e.touches[0];
     const busy = document.body.classList.contains('immersive')
-      || e.target.closest?.('.seg, .math-display, .math-preview, .calc, input, textarea, select, .lightbox, dialog');
+      || e.target.closest?.('.seg, .math-display, .math-preview, .calc, input, textarea, select, .lightbox, dialog, #panel-coming') || scrollsSideways(e.target);
     from = e.touches.length === 1 && (isOpen() || (!busy && t.clientX > 24)) ? { x: t.clientX, y: t.clientY } : null;
   }, { passive: true });
   document.addEventListener('touchend', (e) => {
