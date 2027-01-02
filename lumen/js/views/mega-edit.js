@@ -1,26 +1,18 @@
 // "Edit Mega Story" (Matura tab). First what you can change: the order of the blocks (the fixed path) and the repetition
-// (it varies). Every change is saved at once. Above them the active blocks: started, not complete.
-// Below, folded: what comes next, as a short list that opens to the whole day.
+// (it varies). Every change is saved at once. Above them: what comes next and the started blocks (coming-up.js).
 import { h, topbar, panel, mark, toast, empty, keepParts } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { slot } from '../core/look.js';
 import { subjectKey } from './subject-mark.js';
-import { getSettings, dayKey, addDays } from '../core/store.js';
-import { complete, isEmpty, started } from '../matura/model.js';
-import { blockWork, computePlan, loadPlan, fmtMin, replayStep } from '../matura/plan.js';
+import { getSettings } from '../core/store.js';
+import { complete } from '../matura/model.js';
+import { computePlan, loadPlan, fmtMin } from '../matura/plan.js';
 import { getCourses } from '../matura/course.js';
-import { previewEpisodes } from '../matura/preview.js';
 import { setRhythm, applyOrder, DEFAULTS } from '../matura/rhythm.js';
-import { episodeToday, goOnWith } from '../matura/mega.js';
-import { go } from '../core/router.js';
-import { countDue } from '../core/memory.js';
+import { episodeToday } from '../matura/mega.js';
 import { listDrafts } from '../core/drafts.js';
-import { restartAfterAsking } from './common.js';
+import { activeBlocks, comingUp } from './coming-up.js';
 import { dayLeft, lessonTitle, plural, setupLink } from './mega-parts.js';
-
-const DAY = 864e5;
-const ACTIVE = 5; // active Lernziele shown before "Show all"
-const SHORT = 3; // steps shown before "Show the whole day"
 
 export default async function megaEdit(root) {
   const parts = { bar: topbar('Edit Mega Story', { back: '#/matura' }), note: null };
@@ -39,17 +31,13 @@ export default async function megaEdit(root) {
     return;
   }
   let ep = await episodeToday(plan);
-  let days = 1, seq = 0, whole = false;
-  const active = h('div'), coming = h('div'), order = h('div'), repeat = h('div');
-  const next = panel('mega-coming', 'Coming up', { open: false, summary: 'The next steps, one after the other' }, coming);
+  const order = h('div'), repeat = h('div');
+  const coming = comingUp(), blocks = activeBlocks({ plan: () => plan, prog, stories });
+  const { isActive, placeIn, restart } = blocks;
   root.append(
-    panel('mega-active', 'Active blocks', { summary: 'Started, not finished yet' }, active),
+    coming.el,
     panel('mega-order', 'Order of the blocks', { open: false, summary: 'The fixed path. You can move blocks.' }, order),
-    panel('mega-repeat', 'Repetition', { summary: 'Varies with what you remember. You decide how much.' }, repeat),
-    next);
-  // Looking ahead takes a moment, so it is only worked out while the list is open.
-  next.addEventListener('toggle', () => { if (next.open && !coming.childElementCount) paintComing(); });
-
+    panel('mega-repeat', 'Repetition', { summary: 'Varies with what you remember. You decide how much.' }, repeat));
   /** Something changed: save it, then work the plan out again. */
   let queue = Promise.resolve(); // quick taps wait for each other
   const change = (patch) => (queue = queue.then(async () => {
@@ -57,7 +45,7 @@ export default async function megaEdit(root) {
     plan = await computePlan({ ...ctx, states: plan.states });
     ep = await episodeToday(plan);
     paintTop();
-    if (next.open) await paintComing(); else coming.replaceChildren();
+    coming.update({ ...ctx, plan }, blocks);
   }));
 
   /* ---- Today's time: path and repetition ---- */
@@ -73,128 +61,6 @@ export default async function megaEdit(root) {
     });
     head.update(data);
     keepParts(head, parts);
-  }
-
-  /* ---- Coming up ---- */
-  async function paintComing() {
-    const my = ++seq;
-    if (!coming.childElementCount) coming.replaceChildren(h('p', { class: 'small muted', role: 'status' }, 'Working out the next steps…'));
-    await new Promise((done) => { setTimeout(done, 30); }); // the screen reacts first
-    const [eps, waiting] = await Promise.all([
-      previewEpisodes(ctx, plan, days), Promise.all(Array.from({ length: days }, (_, d) => countDue(Date.now() + d * DAY)))]);
-    if (my !== seq || !root.isConnected) return;
-    const rhythm = plan.rhythm;
-    const total = merge(eps[0]?.steps || []).length;
-    const more = !whole && (total > SHORT || days > 1);
-    const button = (label, act) => h('button', { class: 'btn block plan-more', onclick: async (e) => {
-      e.currentTarget.disabled = true;
-      act();
-      await paintComing();
-      coming.querySelector('.plan-more')?.focus({ preventScroll: true });
-    } }, label);
-    coming.replaceChildren(...(whole ? eps : eps.slice(0, 1)).map((e) => {
-      const rows = merge(e.steps).map(stepRow);
-      const due = waiting[e.day];
-      return h('div', { class: 'plan-day' },
-        h('div', { class: 'row spread' }, h('h3', { class: 'group' }, e.day === 0 ? 'Today' : e.day === 1 ? 'Tomorrow' : `In ${e.day} days`),
-          h('span', { class: 'small muted num' }, e.day === 0 ? (dayLeft(ep) > 0 ? `${fmtMin(dayLeft(ep))} left` : 'done') : fmtMin(e.goal))),
-        e.complete ? h('p', { class: 'small muted' }, 'Today’s part is done.') : null,
-        whole && rhythm.echoes && due && !e.complete
-          ? h('p', { class: 'small muted' }, `Questions come back between two blocks, up to ${rhythm.echoes} at a time.`) : null,
-        rows.length ? h('ol', { class: 'path' }, whole ? rows : rows.slice(0, SHORT))
-          : e.complete ? null : h('p', { class: 'small muted' }, 'Nothing left to play. Add material or switch on the ready-made blocks.'));
-    }), ...[
-      more ? button('Show the whole day', () => { whole = true; }) : null,
-      !more && days < 7 ? button('Show the next day', () => { whole = true; days++; }) : null,
-      whole ? h('button', { class: 'btn ghost block', onclick: () => { whole = false; days = 1; paintComing(); next.scrollIntoView({ block: 'start' }); } }, 'Show less') : null,
-      h('p', { class: 'small muted plan-note' }, 'A preview: it assumes that you pass each exam at the first try.')].filter(Boolean));
-  }
-
-  /** Steps of the same block in a row are one line: story, exercise, exam. */
-  function merge(steps) {
-    const out = [];
-    for (const s of steps) {
-      const last = out.at(-1);
-      if (last?.block && s.fixed && last.fixed && last.block.id === s.block?.id) {
-        Object.assign(last, { min: last.min + s.min, tasks: last.tasks + s.tasks, recall: last.recall || s.recall, what: [...last.what, what(s)] });
-      } else out.push({ ...s, what: [what(s)] });
-    }
-    return out;
-  }
-
-  const inside = (s) => [s.tasks ? plural(s.tasks, 'practice task') : '', s.tasks ? 'questions from earlier' : '',
-    s.recall ? `${s.recall} last questions about the whole story` : ''].filter(Boolean);
-  const scenesOf = (s) => (s.from === 0 && s.to === s.scenes ? `all ${s.scenes} scenes`
-    : s.to - s.from === 1 ? `scene ${s.to} of ${s.scenes}` : `scenes ${s.from + 1} to ${s.to} of ${s.scenes}`);
-  const what = (s) => !s.to ? s.label : `${s.replay ? 'Story again' : 'Story'}, ${scenesOf(s)}`;
-  function stepRow(s) {
-    const extra = inside(s);
-    const name = { review: 'Repetition', repair: 'Your mistakes', fresh: 'Keep it fresh', explain: 'Explain it in your own words', oral: 'Oral exam question' }[s.kind];
-    return h('li', { class: s.fixed ? '' : 'vary', 'data-kind': s.kind, 'data-subject': subjectKey(s.subject.optionId) }, h('i', { class: `knot ${s.fixed ? '' : 'vary'}` }),
-      h('div', { class: 'grow' },
-        h('div', { class: 'row spread' }, h('span', { class: 'small muted ellipsis' }, name ? `${name}, ${s.subject.name}` : s.subject.name),
-          h('span', { class: 'small muted num' }, `${Math.round(s.min)} min`)),
-        h('b', null, lessonTitle(s.title)),
-        s.fixed ? h('div', { class: 'small muted' }, s.what.join(', then ')) : null,
-        extra.length ? h('div', { class: 'inside small' }, h('i', { class: 'knot vary' }), h('span', null, `With ${extra.join(', ')}`)) : null));
-  }
-
-  /* ---- Active blocks: what you started and didn't finish, by Lernziel ---- */
-  // In scene 1 there is only a draft: it counts as soon as the introduction is behind you.
-  const reading = new Map(stories.filter((d) => d.value?.intro).map((d) => [d.key.slice(6), d.at]));
-  const isActive = (b) => started(prog.get(b.id), b, reading.has(b.id));
-  const restart = (b, x) => restartAfterAsking(b, { passed: !!prog.get(b.id)?.examPassed, trial: complete(prog.get(b.id), b) && x.st.trialUnlocked });
-  const workOf = (b) => blockWork(b, prog.get(b.id), 1, replayStep(plan.mega, b.id), plan.rhythm, plan.failed?.get(b.id))?.step;
-
-  /** Where you are in a block, in words. */
-  function placeIn(b) {
-    const p = prog.get(b.id) || {}, step = workOf(b), scenes = b.story?.scenes?.length || 0;
-    if (!step) return '';
-    const before = scenes ? 'Story done, ' : '', say = (text) => (before + text).replace(/^./, (c) => c.toUpperCase());
-    const place = step.rest ? say(plan.failed?.get(b.id)?.until > addDays(dayKey(), 1) ? 'exam again in a few days' : 'exam again tomorrow') : step.kind === 'story' ? (p.storyDone ? `Story again, scene ${step.scene + 1} of ${scenes}`
-      : p.restartedAt && !step.scene && !reading.has(b.id) ? 'Restarted, begins at the introduction' : `Scene ${step.scene + 1} of ${scenes}`)
-      : step.kind === 'secure' ? 'Exam passed, trainer next' : say({ practice: 'exercise next', repair: 'your mistakes next', exam: 'exam next' }[step.kind]);
-    return plan.mega?.deferred?.[b.id] > Date.now() ? `${place}. Skipped for now` : place;
-  }
-
-  /** [{ x: subject, title, blocks: the started ones, done, of, next, at }], the latest first. A block is listed once. */
-  function activeGoals() {
-    const out = [];
-    for (const x of plan.subjects.filter((y) => !y.over)) {
-      const listed = new Set();
-      const add = (title, blocks) => {
-        const open = blocks.filter((b) => isActive(b) && !listed.has(b.id)), done = blocks.filter((b) => complete(prog.get(b.id), b)).length;
-        open.forEach((b) => listed.add(b.id));
-        const next = blocks.find((b) => !isEmpty(b) && !complete(prog.get(b.id), b));
-        if (!open.length && !(done && next && !listed.has(next.id))) return;
-        const at = Math.max(...blocks.map((b) => { const p = prog.get(b.id) || {}; return Math.max(p.storyAt || 0, p.lastPlayed || 0, p.restartedAt || 0, reading.get(b.id) || 0); }));
-        out.push({ x, title, blocks: open, done, of: blocks.length, next, at });
-      };
-      for (const lz of x.st.items) if (!lz.mastered) add(lz.text, x.blocks.filter((b) => lz.covering.includes(b.id)));
-      // Your own blocks may belong to no Lernziel, or to one that isn't part of your choice of subjects.
-      const covered = new Set(x.st.items.flatMap((lz) => lz.covering));
-      for (const t of x.st.topics) add(t.title, x.blocks.filter((b) => b.topicId === t.id && !covered.has(b.id)));
-    }
-    return out.sort((a, b) => !!b.blocks.length - !!a.blocks.length || b.at - a.at);
-  }
-
-  function paintActive(all = false) {
-    const goals = activeGoals();
-    if (!goals.length) { active.replaceChildren(h('p', { class: 'small muted' }, 'Nothing started yet. The Mega Story opens your first block.')); return; }
-    active.replaceChildren(...(all ? goals : goals.slice(0, ACTIVE)).map((g) => h('section', { class: 'plan-active', 'data-subject': subjectKey(g.x.subject.optionId), 'data-state': g.blocks.length ? 'open' : 'next' },
-      h('div', { class: 'small muted' }, `${g.x.subject.name}${g.of > 1 ? `, ${g.done} of ${g.of} blocks done` : ''}`),
-      h('h3', { lang: 'de' }, g.title),
-      g.blocks.length ? g.blocks.map((b) => {
-        const step = workOf(b), wait = !step || step.rest;
-        const at = step?.kind === 'story' ? step.scene + 1 : null; // for a look that draws the way through the scenes
-        return h('div', { class: 'plan-open', 'data-kind': step?.kind || null, style: at ? `--scene:${at};--scenes:${b.story.scenes.length}` : null },
-          h('div', { class: 'plan-name' }, lessonTitle(b.title)), h('div', { class: 'small muted' }, placeIn(b)),
-          h('div', { class: 'btn-row' },
-            wait ? h('a', { class: 'btn', href: `#/lb/${b.id}` }, 'Open block')
-              : h('button', { class: 'btn', onclick: async (e) => { e.currentTarget.disabled = true; go((await goOnWith(plan, g.x, { ...step, block: b })).slice(1)); } }, 'Go on'),
-            h('button', { class: 'btn ghost', onclick: () => restart(b, g.x) }, 'Restart block')));
-      }) : h('div', { class: 'small muted' }, 'Next: ', lessonTitle(g.next.title)))),
-    !all && goals.length > ACTIVE ? h('button', { class: 'btn block', onclick: () => paintActive(true) }, `Show all ${goals.length}`) : '');
   }
 
   /* ---- Order of the blocks ---- */
@@ -318,8 +184,8 @@ export default async function megaEdit(root) {
       usual);
   }
 
-  paintTop(); paintActive(); paintOrder(); paintRepeat();
-  if (next.open) await paintComing();
+  paintTop(); paintOrder(); paintRepeat();
+  coming.update({ ...ctx, plan }, blocks);
 }
 
 /** Night map's head: the bar, then today's time split into path and repetition. */

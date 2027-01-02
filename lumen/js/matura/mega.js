@@ -17,7 +17,7 @@ import { db } from '../core/db.js';
 import { dayKey, addDays, getActivity, DAY_STARTS } from '../core/store.js';
 import { computePlan, maturaOnly, replayStep, finalBlocks } from './plan.js';
 import { getRhythm } from './rhythm.js';
-import { chooseStep, unfinished, learnStep, afterStep, inRepetition, finishedBlocks, reviewGap, roomToAsk } from './choose.js';
+import { chooseStep, unfinished, afterStep, inRepetition, finishedBlocks, reviewGap, roomToAsk } from './choose.js';
 import { strengthOf, weakness } from './weak.js';
 import { restartBlock } from './again.js';
 import { dueEchoes } from '../core/memory.js';
@@ -161,16 +161,6 @@ export async function startStep(step) {
     current: isToday(m) ? { ...m.current, steps: (m.current.steps || 0) + 1 } : m.current,
   }));
   return undo;
-}
-
-/** "Go on" with a block you picked yourself: its next step becomes the one of the Mega Story. Resolves to its address.
-    x: the subject in the plan, next: { ...the step from blockWork(), block }. */
-export async function goOnWith(plan, x, next) {
-  const step = { ...learnStep({}, { ...x, next }), isNew: [...x.ready, ...x.waiting].some((r) => r.block.id === next.block.id) }, ep = await episodeToday(plan);
-  if (ep.state === 'new') await beginEpisode(ep, plan);
-  await startStep({ ...step, subject: x.subject });
-  await patchEpisode({ shownAt: Date.now() });
-  return step.href;
 }
 
 // A finished review moves the block's next one: 80 % and more doubles the gap, 50 to 79 % keeps it, less starts again at 3 days.

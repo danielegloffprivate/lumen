@@ -23,12 +23,12 @@ html[data-look="trail"] :is(.narration, .prose p) { letter-spacing: 0; }
 html[data-look="trail"] :is(.btn, .intro-btn, .chip, .seg button, .pill) { line-height: 1.2; }
 
 /* ==== Signs: the shape and its soft shadow lie behind the text, so nothing is cut off and nothing is drawn again when pressed ==== */
-html[data-look="trail"] :is(.mega-btn, .btn.primary:not(.progress, .hold), .subject-row, .plan-open) { position: relative; isolation: isolate; background: none; box-shadow: none; }
-html[data-look="trail"] :is(.mega-btn, .btn.primary:not(.progress, .hold), .subject-row, .plan-open)::before {
+html[data-look="trail"] :is(.mega-btn, .btn.primary:not(.progress, .hold), .subject-row) { position: relative; isolation: isolate; background: none; box-shadow: none; }
+html[data-look="trail"] :is(.mega-btn, .btn.primary:not(.progress, .hold), .subject-row)::before {
   content: ""; position: absolute; inset: 0; z-index: -1; background: var(--fill, var(--accent)); pointer-events: none;
   clip-path: polygon(0 0, calc(100% - var(--tip, 18px)) 0, 100% 50%, calc(100% - var(--tip, 18px)) 100%, 0 100%);
 }
-html[data-look="trail"] :is(.mega-btn, .btn.primary:not(.progress, .hold), .subject-row, .plan-open)::after {
+html[data-look="trail"] :is(.mega-btn, .btn.primary:not(.progress, .hold), .subject-row)::after {
   content: ""; position: absolute; inset: 0; z-index: -2; pointer-events: none; transition: opacity .16s;
   border: 0 solid transparent; border-image: url("shadow.webp") 56 136 56 56 fill / 28px calc(28px + var(--tip, 18px)) 28px 28px / 28px;
 }
@@ -187,9 +187,9 @@ html[data-look="trail"] .tr-next:empty { padding-bottom: var(--s2); }
 html[data-look="trail"] .tr-next b { display: block; font-size: 2.9rem; font-weight: 800; letter-spacing: -.045em; line-height: 1; }
 html[data-look="trail"] .tr-matura:has(.tr-next b) ~ #panel-subjects > summary .small { display: none; }
 
-html[data-look="trail"] :is(#panel-subjects, #panel-mega-active) { background: none; box-shadow: none; }
-html[data-look="trail"] :is(#panel-subjects, #panel-mega-active) > :is(summary, .panel-body) { padding-inline: 0; }
-html[data-look="trail"] :is(#panel-subjects, #panel-mega-active) > summary h2 { font-size: 1.5rem; font-weight: 800; }
+html[data-look="trail"] #panel-subjects { background: none; box-shadow: none; }
+html[data-look="trail"] #panel-subjects > :is(summary, .panel-body) { padding-inline: 0; }
+html[data-look="trail"] #panel-subjects > summary h2 { font-size: 1.5rem; font-weight: 800; }
 html[data-look="trail"] #panel-subjects .group { position: relative; width: fit-content; max-width: 100%; margin: var(--s5) 0 0; padding: .75rem 1rem .5rem; background: #fff; box-shadow: var(--lift-s); color: var(--text); font-size: 1rem; }
 html[data-look="trail"] #panel-subjects .part-date { display: block; font-size: 1.4rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
 html[data-look="trail"] #panel-subjects .part-date::before { content: none; }
@@ -212,19 +212,6 @@ html[data-look="trail"] .plan-split .vary, html[data-look="trail"] .plan-top .kn
 html[data-look="trail"] .knot.vary { background: repeating-linear-gradient(135deg, var(--forest) 0 2px, #d3e5da 2px 4px); }
 html[data-look="trail"] .plan-key { margin: 0 calc(-1 * var(--side-r)) 0 calc(-1 * var(--side-l)); padding: var(--s4) var(--side-r) var(--s3) var(--side-l); background: #fff; }
 html[data-look="trail"] .plan-key b { font-size: 1.3rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
-html[data-look="trail"] #panel-mega-active .panel-body > div { position: relative; padding-top: var(--s2); }
-html[data-look="trail"] .plan-active { position: relative; padding-bottom: var(--s2); }
-html[data-look="trail"] .plan-active + .plan-active { margin-top: 0; padding-top: var(--s4); border: 0; }
-html[data-look="trail"] .plan-active::before { content: ""; position: absolute; left: 27px; top: 0; bottom: 0; width: 11px; background: linear-gradient(90deg, #5b6d67, #a9b8b2 38%, #7d8f88 62%, #4d5e58); }
-html[data-look="trail"] .plan-active > * { position: relative; }
-html[data-look="trail"] .plan-active > .small, html[data-look="trail"] .plan-active > h3 { margin: 0; padding: .7rem 1rem 0; background: #fff; }
-html[data-look="trail"] .plan-active > .small { color: var(--text); font-weight: 750; font-size: 1rem; }
-html[data-look="trail"] .plan-active > h3 { padding: .1rem 1rem .6rem; color: var(--muted); font-size: .95rem; font-weight: 500; letter-spacing: 0; display: block; overflow: visible; }
-html[data-look="trail"] .plan-active > .small, html[data-look="trail"] .plan-active > h3 { margin-right: 24px; }
-html[data-look="trail"] .plan-active > h3 + .small { font-weight: 500; padding: .7rem 1rem .6rem; margin-top: var(--s2); }
-html[data-look="trail"] .plan-open { --tip: 24px; --fill: #fff; margin-top: var(--s2); padding: .9rem 2.4rem .9rem 1rem; }
-html[data-look="trail"] .plan-open .plan-name { font-size: 1.25rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.18; }
-html[data-look="trail"] .plan-open .btn { --tip: 18px; --fill: var(--accent); min-height: 48px; box-shadow: none; }
 
 /* ==== The rest ==== */
 html[data-look="trail"] .mark { background: var(--forest); color: #fff; font-weight: 700; padding-top: .16em; }
@@ -250,9 +237,19 @@ html[data-look="trail"] .calc-key.equals { background: var(--accent); }
 @media (min-width: 721px) { html[data-look="trail"] .tr-home > :not(.tr-map) { max-width: 500px; margin-inline: 0; } }
 @media (min-width: 721px) { html[data-look="trail"] .tr-map { -webkit-mask-image: linear-gradient(90deg, transparent, #000 12% 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12% 88%, transparent); } }
 
-/* Edit: "Go on" with the block that was started last is the next thing to do. */
-html[data-look="trail"] .plan-active:first-child .plan-open:nth-child(3) .btn:not(.ghost) { background: var(--accent); color: var(--accent-ink); }
 
 /* The chosen answer has the dot from the map, not only another colour. (A tick would look like "right".) */
 html[data-look="trail"] .options > .option:is(.picked, [aria-pressed="true"]):not(.right, .wrong, .fine) { position: relative; padding-right: 2.6rem; }
 html[data-look="trail"] .options > .option:is(.picked, [aria-pressed="true"]):not(.right, .wrong, .fine)::after { content: ""; position: absolute; right: .8rem; top: 50%; width: 13px; height: 13px; margin-top: -10.5px; border: 4px solid var(--ink); border-radius: 50%; background: var(--yellow); }
+
+/* ==== Coming up ==== */
+html[data-look="trail"] #panel-coming { --up: #cf1a26; }
+html[data-look="trail"] .up-next .up-card:not(.up-more) { z-index: 0; width: min(13.2rem, 74vw); filter: drop-shadow(0 2px 3px rgb(0 0 0 / .28)); }
+html[data-look="trail"] .up-next .up-card:not(.up-more)::before { top: calc(1.3rem + 70px); z-index: -1; height: 9px; background: linear-gradient(#5b6d67, #a9b8b2 38%, #7d8f88 62%, #4d5e58); }
+html[data-look="trail"] .up-knot { display: none; }
+html[data-look="trail"] .up-day { margin-bottom: 6px; }
+html[data-look="trail"] .up-next .up-body { min-height: 8.5rem; padding: 12px 30px 12px 14px; background: #fff; clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 50%, calc(100% - 22px) 100%, 0 100%); }
+html[data-look="trail"] .up-next .up-card:first-child .up-body { background: var(--yellow); color: var(--ink); }
+html[data-look="trail"] .up-next .up-card:first-child :is(.up-top, .up-what) { color: inherit; }
+html[data-look="trail"] .up-active .up-card { padding-left: 20px; border: 0; background: #fff; box-shadow: 0 2px 5px rgb(0 0 0 / .22); }
+html[data-look="trail"] .up-active .up-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 18px; background: repeating-linear-gradient(#cf1f27 0 16px, #fff 16px 32px); box-shadow: inset -1px 0 0 rgb(0 0 0 / .15); }

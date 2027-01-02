@@ -188,16 +188,9 @@ html[data-look="connection"] .cn-key { display: grid; grid-template-columns: 1fr
 html[data-look="connection"] .cn-key b { font-size: var(--t-l); font-weight: var(--w-head); }
 html[data-look="connection"] .cn-key > div::before { content: ""; display: block; width: 28px; height: 3px; margin-bottom: var(--s1); background: var(--text); }
 html[data-look="connection"] .cn-key > .vary::before { background: repeating-linear-gradient(90deg, var(--text) 0 5px, transparent 5px 9px); }
-html[data-look="connection"] .plan-active > .small:first-child { color: var(--text); font-weight: var(--w-strong); }
-html[data-look="connection"] .plan-active > h3 { color: var(--muted); }
 html[data-look="connection"] .plan-name { font-size: var(--t-l); font-weight: var(--w-head); line-height: 1.3; }
 html[data-look="connection"] .plan-pick .plan-name { font-size: var(--t-m); font-weight: var(--w-strong); }
-html[data-look="connection"] .plan-open[data-kind="story"] > .small::after { content: ""; display: block; height: 17px; margin-top: var(--s2); background: radial-gradient(circle, var(--text) 3.4px, var(--card) 4px 6.6px, var(--text) 7px 8px, transparent 8.5px) calc(100% * (var(--scene, 1) - 1) / max(1, var(--scenes, 2) - 1)) 50% / 17px 17px no-repeat, radial-gradient(circle at 4.5px 50%, var(--text) 4px, transparent 4.5px), radial-gradient(circle at calc(100% - 4.5px) 50%, var(--card) 2.6px, var(--edge) 3px 4px, transparent 4.5px), linear-gradient(var(--edge), var(--edge)) 50% / calc(100% - 9px) 1px no-repeat; }
-html[data-look="connection"] .plan-active:first-child .plan-open:nth-child(3) .btn:not(.ghost) { background: var(--accent); color: var(--accent-ink); }
-html[data-look="connection"] .knot, html[data-look="connection"] .path .inside .knot { border-radius: 50%; }
-html[data-look="connection"] .path > li:not(:last-child)::before { left: 5.5px; width: 1px; bottom: -.8rem; background: var(--text); }
-html[data-look="connection"] .path > li.vary:not(:last-child)::before { background: repeating-linear-gradient(var(--text) 0 4px, transparent 4px 8px); }
-html[data-look="connection"] .path .row .num { color: var(--text); font-weight: var(--w-strong); }
+html[data-look="connection"] .knot { border-radius: 50%; }
 
 /* ==== Everything else ==== */
 html[data-look="connection"] :is(h2, h3) { letter-spacing: -.005em; }
@@ -218,3 +211,16 @@ html[data-look="connection"] .calc-key { box-shadow: 0 1px 2px rgb(33 33 33 / .1
 html[data-look="connection"] .calc-key:not(.digit, .equals, [aria-pressed="true"]) { color: var(--text); }
 /* Home is still being worked out: the button would jump under the finger. */
 html[data-look="connection"] .home[data-state="loading"] .add-btn { visibility: hidden; }
+
+/* ==== Coming up ==== */
+html[data-look="connection"] #panel-coming { --up: #d80000; }
+html[data-look="connection"] .up-next .up-row { gap: 0; }
+html[data-look="connection"] .up-next .up-card:not(.up-more)::before { right: 0; top: calc(1.3rem + 13px); height: 1px; background: var(--text); }
+html[data-look="connection"] .up-knot, html[data-look="connection"] .vary > .up-knot { width: 14px; height: 14px; margin: 6px 0 8px; border-radius: 50%; background: var(--card); box-shadow: inset 0 0 0 1.5px var(--text); }
+html[data-look="connection"] .up-next .up-card:first-child .up-knot { background: var(--text); }
+html[data-look="connection"] .up-next .up-body { min-height: 7rem; padding: 4px 16px 8px 0; background: none; }
+html[data-look="connection"] .up-top .num { color: var(--text); font-weight: var(--w-strong); }
+html[data-look="connection"] .up-active .up-card { border: 1px solid #d8d8d8; background: var(--card); }
+html[data-look="connection"] .up-active .up-body { padding-top: 0; }
+html[data-look="connection"] .up-active .up-top { margin: -1px -13px 4px; padding: 8px 13px; background: var(--up); color: #fff; }
+html[data-look="connection"] .up-active .up-top .num { color: inherit; }

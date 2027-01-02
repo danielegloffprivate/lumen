@@ -13,7 +13,7 @@ A look changes drawing, colour and type of the whole app, nothing else. Night ma
 
 **A look builder touches only `lumen/looks/<id>/` and its own block in `css/looks.css`.** Need something in a shared file? Ask the owner of the shared files; don't build around it.
 
-**Grounds.** Inside `.on-head` (a coloured header) and `.on-lit` (paper that stands out) all tokens change to colours that are readable there. In a slot, put the class on your element. For anything else (`.exam-ask`, `.plan-active`, `#sidebar`) add your selector, with `html[data-look="<id>"]` in front, to the lists at the top of `css/looks.css`.
+**Grounds.** Inside `.on-head` (a coloured header) and `.on-lit` (paper that stands out) all tokens change to colours that are readable there. In a slot, put the class on your element. For anything else (`.exam-ask`, `.up-card`, `#sidebar`) add your selector, with `html[data-look="<id>"]` in front, to the lists at the top of `css/looks.css`.
 
 **Colours and fonts.** `--accent` only for filled buttons, with `--accent-ink` on it; words, lines and bars take `--accent-sign`. See-through layers: `rgb(var(--tint) / .1)`. Fonts: `--font-ui`, `--font-head`, `--font-read`; `@font-face` goes into `look.css` with the names from `css/looks.css`.
 
@@ -129,16 +129,16 @@ export default {
 | `.screen[data-state]` | Home's state, see below |
 | `.screen[data-phase]` | in a story: the phases of `sceneHead` |
 | `.mega-stage[data-moment]` | Mega Story between steps: `step, leg-end, break, done, rest, empty, offline, loading` |
-| `[data-subject]` | the subject: on `.screen` (Home: the next step's), `.mega-btn`, `.next-step`, `.subject-row`, `.plan-active`, `.plan-subject`, `.path li`, `.echo`. Values: `deutsch franzoesisch italienisch englisch spanisch russisch griechisch latein mathematik biologie chemie physik geschichte geographie bg musik bio-chemie physik-am am wr ppp philosophie pp`. Missing for own material: always have a colour without it |
+| `[data-subject]` | the subject: on `.screen` (Home: the next step's), `.mega-btn`, `.next-step`, `.subject-row`, `.plan-subject`, `.up-card`, `.echo`. Values: `deutsch franzoesisch italienisch englisch spanisch russisch griechisch latein mathematik biologie chemie physik geschichte geographie bg musik bio-chemie physik-am am wr ppp philosophie pp`. Missing for own material: always have a colour without it |
 | `.next-step`, `.btn-main` | the big button of the Mega Story, with `data-kind` |
 | `.scene-title`, `.exam-ask` | heading of a scene, and kicker with question in an exam. For exams there is no slot: `.exam-ask` is CSS only |
 | `.options > .option` with `.picked`, `.right`, `.wrong`, `:disabled` | answers, the same in stories, exams and games |
 | `.exam-nav` with `.exam-back`, `.exam-all`, `.exam-next` | the buttons of an exam. `.primary` on the last one only when there is an answer |
 | `.group[data-part]`, `.rows[data-part]` | first and second exam part in Matura |
 | `.subject-row[data-state]` | `empty` (no blocks), `new`, `started`; with `--learned` and `--passed` from 0 to 1 |
-| `.plan-active[data-state]` | `open` (started) or `next`; `.plan-open[data-kind]` with `--scene` and `--scenes` while its story runs |
+| `#panel-coming` | "Coming up", on Matura and Edit Mega Story (`views/coming-up.js`): `.up-next` (what comes next; `.vary` = repetition) and `.up-active` (started blocks, in `--up`, the look's red), each a `.up-row` of `.up-card` to swipe |
 | `.plan-block[data-state]` | `done, open, next, later`; `.on` = tapped |
-| `#panel-subjects`, `-stats`, `-mistakes`, `-journeys`, `-mega-active`, `-mega-order`, `-mega-repeat`, `-mega-coming` | the panels |
+| `#panel-subjects`, `-stats`, `-mistakes`, `-journeys`, `-coming`, `-mega-order`, `-mega-repeat` | the panels |
 | `#sidebar`, `.side-head`, `.wordmark`, `.side-main a.active`, `.side-quick` | the menu |
 
 ## Try it

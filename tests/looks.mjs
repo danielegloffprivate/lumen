@@ -19,6 +19,9 @@ async function learner(page) {
       await packs.ensureReady(s, (await model.subjectState(s)).syllabus.lernziele);
     }
     await store.updateProgress(done, (p) => { Object.assign(p, { storyDone: true, storyStep: 9, examPassed: true, lastPlayed: Date.now() - 9 * 864e5 }); });
+    // Two started blocks for "Coming up".
+    await store.updateProgress('rm-chemie-chemie-01-1', (p) => { Object.assign(p, { storyStep: 1, storyAt: Date.now() }); });
+    await store.updateProgress('rm-chemie-chemie-02-1', (p) => { Object.assign(p, { storyDone: true, storyStep: 9, storyAt: Date.now() - 1e6 }); });
   }, block);
 }
 
@@ -65,6 +68,17 @@ const pale = () => {
   return [...new Set(found)].slice(0, 5);
 };
 
+/** Both rows are there, every block can be tapped, and only the rows move sideways. */
+async function comingUp(page, where) {
+  await page.waitForSelector('.up-next .up-card').catch(() => problem(where, 'no next steps'));
+  const text = await page.evaluate(() => {
+    const all = (css) => [...document.querySelectorAll(`#panel-coming ${css}`)], rows = all('.up-row');
+    return [rows.length, rows.every((r) => r.scrollWidth > r.clientWidth), all('.up-active .up-card').length, all('.up-active .btn').length, all('.up-active .up-bar i').length,
+      all('.up-body').every((a) => /^#\/(lb|subject)\//.test(a.getAttribute('href'))), document.querySelector('#app .panel').id].join(' ');
+  });
+  if (text !== '2 true 2 2 2 true panel-coming') problem(where, text);
+}
+
 async function check(page, id) {
   await page.evaluate((v) => { localStorage.setItem('lumen-look', v); localStorage.removeItem('lumen-errors'); }, id);
   for (const path of SCREENS) {
@@ -74,6 +88,7 @@ async function check(page, id) {
     if (path.startsWith('/exam/')) await page.evaluate(async (key) => (await import('/js/core/drafts.js')).clearDraft(key), path.slice(1).replaceAll('/', ':'));
     await page.goto(`${site.url}/?${id}#${path}`);
     await checkScreen(page, where(''), { few: 10 });
+    if (path.startsWith('/matura')) await comingUp(page, where('coming up'));
     if (path.startsWith('/exam/')) await pressOn(page, () => document.querySelectorAll('#app .option').length > 1, { most: 10 });
     for (const text of await page.evaluate(pale)) problem(where('pale text'), text);
     if (path === `/exam/lb/${typed}`) { // on to the first question with a field to type in: it stands on a card

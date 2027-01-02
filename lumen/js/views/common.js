@@ -187,7 +187,7 @@ export async function restartAfterAsking(lb, { passed = false, trial = false, be
   toast('Block restarted', '', { label: 'Undo', onclick: async () => {
     await undo();
     toast('Your place is back', 'good');
-    if (location.hash.includes(lb.id) || /^#\/(matura\/mega.*|mega.*)?$/.test(location.hash)) render();
+    if (location.hash.includes(lb.id) || /^#\/(matura|matura\/mega.*|mega.*)?$/.test(location.hash)) render();
   } });
 }
 
