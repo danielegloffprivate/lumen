@@ -28,7 +28,7 @@ export const RETRIES = 2;
 
 /** The repetition between two blocks. */
 export const REPETITION = {
-  rounds: 2,        // rounds of questions, as long as something is due and there is room for it (rhythm.js: how many questions)
+  rounds: 1,        // rounds of questions, as long as something is due and there is room for it (rhythm.js: how many questions)
   roundsFree: 4,    // the same when there is time left over, or shortly before an exam
   steps: 1,         // then so many steps of their own: a finished block, explaining, an oral question, by turns
 };
