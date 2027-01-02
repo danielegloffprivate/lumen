@@ -27,6 +27,7 @@ import { orderBlocks, coreFirst, getCourses } from './course.js';
 import { finishedBlocks } from './choose.js';
 import { blockParts, MAP_REVISION, QUESTION_MIN, getSpeed, pathOrAgain } from './estimate.js';
 import { getRhythm, applyOrder, repeatShare, repeatFactor, DEFAULTS, FINAL_DAYS } from './rhythm.js';
+import { RETRY_DAYS } from './structure.js';
 import { courseFile, readyIndex, wantedLernziele } from './readymade.js';
 
 export const DEFAULT_PLAN = { bufferDays: 10, studyDays: 6 };
@@ -52,7 +53,7 @@ export const replayStep = (mega, id) => mega?.replay?.[id] ?? null;
 /**
  * What's left in one block, and the next concrete step.
  * `again`: scenes already replayed, if you chose to replay the story before the next exam try (see mega.js).
- * `failed`: { today, missed } after a failed exam: no second try the same day, then first a round on what you missed.
+ * `failed`: { until, today, missed } after a failed exam: no second try before the study day `until` (today: it isn't here yet), then first a round on what you missed.
  * `minutes` (for the plan) includes repetition and your speed; a step's `min` is just that step at your speed.
  * `fixed`: the part of the minutes that is the story, exams and exercises; the rest is repetition (see rhythm.js).
  */
@@ -96,25 +97,28 @@ export function blockWork(lb, p = {}, speed = 1, again = null, rhythm = DEFAULTS
 }
 
 /**
- * What's left in a subject's blocks (in learning order) and its next step.
+ * What's left in a subject's blocks (in learning order).
  * mega: the story's state (skipped blocks, replays). failed: Map block id → see blockWork.
+ * begun: the next steps of the blocks you started, the latest first; ready: those of the untouched ones, in order.
+ * A block that waits for its next exam try or was skipped is in neither. next: what the subject goes on with.
  */
 export function subjectWork(blocks, prog, pace, mega, rhythm, now = Date.now(), failed = null) {
-  let minutes = 0, fixed = 0, blocksLeft = 0, next = null, skipped = null, open = null, openAt = -1;
+  let minutes = 0, fixed = 0, blocksLeft = 0, skipped = null;
+  const begun = [], ready = [];
   for (const b of blocks) {
     const p = prog.get(b.id);
     const w = blockWork(b, p, pace, replayStep(mega, b.id), rhythm, failed?.get(b.id));
     if (!w) continue;
     minutes += w.minutes; fixed += w.fixed; blocksLeft++;
-    if (w.step.rest) continue; // failed today: tomorrow is soon enough
+    if (w.step.rest) continue; // its exam was failed lately: another day is soon enough
     const step = { ...w.step, block: b };
     if (mega?.deferred?.[b.id] > now) { skipped ||= step; continue; } // "Skip for now"
-    if (!next) next = step;
-    const at = Math.max(p?.storyAt || 0, p?.lastPlayed || 0, p?.restartedAt || 0);
-    if (step.open && at > openAt) { open = step; openAt = at; } // several started stories: the latest first
+    if (step.open || p?.storyDone || p?.examAttempts) begun.push({ ...step, at: Math.max(p?.storyAt || 0, p?.lastPlayed || 0, p?.restartedAt || 0) });
+    else ready.push(step);
   }
-  // An open story first; when everything left is skipped, the skipped one after all.
-  return { minutes, fixed, blocksLeft, next: open || next || skipped };
+  begun.sort((a, b) => b.at - a.at);
+  // When everything left is skipped, the skipped one after all.
+  return { minutes, fixed, blocksLeft, begun, ready, next: begun[0] || ready[0] || skipped };
 }
 
 /** Claude's estimates per Lernziel: { slot: { lzId: { minutes, difficulty } } }. */
@@ -152,13 +156,13 @@ export function examParts(config, settings, today = dateKey()) {
   });
 }
 
-/** The last failed exam of each block: Map block id → { at, day, repaired } (repaired: you did the round on the missed ones). */
+/** The last failed exam of each block: Map block id → { at, day, n, repaired } (n: failed tries in a row, repaired: you did the round on the missed ones). */
 export function failedExams(activity, prog) {
   const out = new Map();
   for (const a of activity) {
     if (!a.blockId) continue;
     if (a.type === 'restart') out.delete(a.blockId);
-    if (a.type === 'exam') { if (a.passed === false && !prog.get(a.blockId)?.examPassed) out.set(a.blockId, { at: a.at, day: a.day, repaired: false }); else out.delete(a.blockId); }
+    if (a.type === 'exam') { if (a.passed === false && !prog.get(a.blockId)?.examPassed) out.set(a.blockId, { at: a.at, day: a.day, n: (out.get(a.blockId)?.n || 0) + 1, repaired: false }); else out.delete(a.blockId); }
     if (a.type === 'game' && a.game === 'repair' && out.has(a.blockId)) out.get(a.blockId).repaired = true;
   }
   // Restarted, and its story isn't done yet: a try handed in since then was begun before the restart.
@@ -169,7 +173,8 @@ async function openFails(activity, prog) {
   const today = dayKey(), out = new Map();
   await Promise.all([...failedExams(activity, prog)].map(async ([id, f]) => {
     const missed = f.repaired ? 0 : Object.entries((await getMem(id)).items).filter(([k, s]) => !k.startsWith('s:') && isMissed(s)).length + (await missedKinds(id)).length;
-    out.set(id, { today: f.day === today, missed });
+    const until = addDays(f.day, RETRY_DAYS[Math.min(f.n, RETRY_DAYS.length) - 1]);
+    out.set(id, { until, today: today < until, missed });
   }));
   return out;
 }
@@ -268,7 +273,7 @@ async function planSubject(state, cx) {
   const blocks = applyOrder(usual, rhythm.order[subject.slot]);
   const base = { subject, st, part: subject.part, over: part.over, final: part.final, finalFrom: part.finalFrom, blocks, usual, pace, deadline: part.deadline, studyDays: Math.max(1, part.studyDaysLeft) };
   if (part.over) {
-    return { ...base, minutes: 0, playMinutes: 0, fixed: 0, openMinutes: 0, comingMinutes: 0, gapMinutes: 0, blocksLeft: 0, newBlocks: 0, openLz: 0, gapLz: 0, readyLz: 0, estimated: 0, next: null, urgency: 0 };
+    return { ...base, minutes: 0, playMinutes: 0, fixed: 0, openMinutes: 0, comingMinutes: 0, gapMinutes: 0, blocksLeft: 0, newBlocks: 0, openLz: 0, gapLz: 0, readyLz: 0, estimated: 0, next: null, begun: [], ready: [], urgency: 0 };
   }
   const work = subjectWork(blocks, prog, pace, mega, rhythm, Date.now(), failed);
   const open = await openWork(state, { ...cx, pace });
@@ -281,7 +286,7 @@ async function planSubject(state, cx) {
     minutes: work.minutes + openMinutes, playMinutes, openMinutes, comingMinutes: open.coming, gapMinutes: open.gap,
     fixed: work.fixed + open.coming / repeatFactor(rhythm),
     blocksLeft: work.blocksLeft, newBlocks: Math.ceil(openLz / lzPerBlock), openLz, gapLz: open.gapLz, readyLz: open.readyLz, estimated: open.estimated,
-    next: work.next, urgency: playMinutes / base.studyDays,
+    next: work.next, begun: work.begun, ready: work.ready, urgency: playMinutes / base.studyDays,
   };
 }
 
@@ -290,7 +295,7 @@ async function planSubject(state, cx) {
  * @returns {
  *   ready, reason        'setup' | 'dates' | 'past' (both exams are over)
  *   parts: [{ part, examDate, deadline, over, inBuffer, daysLeft, studyDaysLeft, minutes, perDay }],
- *   subjects: [{ subject, st, part, over, blocks, blocksLeft, next, urgency, pace, …
+ *   subjects: [{ subject, st, part, over, blocks, blocksLeft, next, begun, ready, urgency, pace, …
  *       minutes                      all open work; of it
  *       playMinutes                  what the Mega Story can give (blocks here, and packs that are loading: comingMinutes)
  *       gapMinutes, gapLz            Lernziele without material; readyLz of them only need their switch }],
@@ -341,7 +346,8 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
       if (x.over || rhythm.order[x.subject.slot]?.length) continue; // your own order wins
       const state = (b) => { const p = prog.get(b.id); return complete(p || {}, b) ? 'done' : p?.storyStep || p?.storyDone ? 'begun' : 'new'; };
       x.blocks = x.usual = coreFirst(x.usual, courses[x.subject.slot], state);
-      x.next = subjectWork(x.blocks, prog, x.pace, cx.mega, rhythm, Date.now(), failed).next;
+      const { next, begun, ready } = subjectWork(x.blocks, prog, x.pace, cx.mega, rhythm, Date.now(), failed);
+      Object.assign(x, { next, begun, ready });
     }
   }
   const on = states.map(({ subject: s }) => [s.optionId, s.extended ? 1 : 0, +!!aiCfg[s.slot]?.all, Object.values(aiCfg[s.slot]?.lz || {}).filter(Boolean).length]);
@@ -417,13 +423,13 @@ function changeOf(day, speed) {
 }
 
 /** What you did in the last five weeks, by subject: [{ at, day, min, slot, type, kind, blockId }], oldest first. kind: see pathOrAgain;
-    step: a repetition as a step of its own. */
+    step: a repetition as a step of its own; round: questions between two blocks. */
 function recentLog(activity, states) {
   const slotOf = new Map(states.flatMap(({ subject, st }) => st.topics.map((t) => [t.id, subject.slot])));
   const from = addDays(dayKey(), -35);
   const kinds = pathOrAgain(activity);
   return activity.map((a, k) => ({ a, kind: kinds[k] })).filter(({ a }) => a.day >= from && a.type !== 'restart')
-    .map(({ a, kind }) => ({ kind, at: a.at, day: a.day, min: a.ms / 60000, slot: a.subject || slotOf.get(a.topicId) || null, type: a.type, blockId: a.blockId || null,
+    .map(({ a, kind }) => ({ kind, at: a.at, day: a.day, min: a.ms / 60000, slot: a.subject || slotOf.get(a.topicId) || null, type: a.type, blockId: a.blockId || null, round: !!a.round,
       step: kind === 'again' && (a.type.startsWith('oral') || (a.type.startsWith('game') && a.game !== 'repair')) }));
 }
 

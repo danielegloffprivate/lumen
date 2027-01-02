@@ -1,4 +1,5 @@
-// Mega Story: no hub, no choices. This screen works out what comes next, and shows the day between two steps.
+// Mega Story: no hub. This screen works out what comes next, shows the day between two steps, and asks before a new block
+// whether you go on with this Lernziel or change the subject.
 //   from the home button (?go=1)     → the round or step you left halfway, else the next step, straight away
 //   "Only 5 minutes today" (&mini=1) → the same, but the day is done after about 5 minutes
 //   opened without go=1              → the step you left halfway if there is one (the one Home shows), else:
@@ -8,22 +9,21 @@ import { h, topbar, toast } from '../core/ui.js';
 import { getAiSources, setAiMaster, dayKey } from '../core/store.js';
 import { subjectBlocks } from '../matura/model.js';
 import {
-  nextStep, startStep, beginEpisode, episodeToday, getMega, patchEpisode, saveNext, questionsNow, timeToRepeat,
+  nextStep, startStep, beginEpisode, episodeToday, getMega, patchEpisode, pickSubject, roundDone, undoWeak,
   openStep, shrinkEpisode, growEpisode, MINI_EPISODE,
 } from '../matura/mega.js';
 import { chartStale, getCourses, courseStale } from '../matura/course.js';
 import { loadPlan, fmtMin } from '../matura/plan.js';
 import { readyFor, ensureAllReady, onReady, readyProgress } from '../matura/readymade.js';
-import { warmupItems } from '../core/memory.js';
 import { query } from '../core/router.js';
 import { echoRound, savedRound } from './echo.js';
-import { describe, describeOpen, stepLine, lessonTitle, dayPart, legDone, facts, factList, safetyLine, focusHeading, plural, setupLink } from './mega-parts.js';
+import { subjectKey } from './subject-mark.js';
+import { describe, about, againWhy, describeOpen, stepLine, lessonTitle, dayPart, legDone, facts, factList, safetyLine, focusHeading, plural, setupLink } from './mega-parts.js';
 
 /** Works this screen out again and goes straight to the next step; the history doesn't grow. */
 const reopen = () => location.replace(`#/mega?go=1&t=${Date.now()}`);
 
 const BREAK_MIN = 5;
-const MORE_ROUNDS = 2; // of questions, right after the first one
 const session = {
   get: (k) => { try { return sessionStorage.getItem(k); } catch { return null; } },
   set: (k, v) => { try { if (v == null) sessionStorage.removeItem(k); else sessionStorage.setItem(k, v); } catch { /* storage blocked */ } },
@@ -55,7 +55,6 @@ export default async function megaView(root) {
     if (left) { open(left.href); return undefined; }
   }
 
-  let rounds = 0; // of questions, one after the other
   let ctx, plan, ep, mega, blocks, why = ''; // why: when there is no next step
   let opening = null; // the next step that is just being opened
   await load();
@@ -87,8 +86,7 @@ export default async function megaView(root) {
   }
 
   async function findStep() {
-    const prefer = ep.state === 'new' && mega.cliff && mega.cliff.date !== dayKey() ? mega.cliff.slot : null;
-    const { episode, reason } = await nextStep(ctx, { plan, mini: ep.mini, prefer });
+    const { episode, reason } = await nextStep(ctx, { plan, mini: ep.mini });
     why = reason || '';
     return episode;
   }
@@ -103,32 +101,34 @@ export default async function megaView(root) {
     if (!alive()) return undefined;
     if (!step) return nothingReady();
     if (ep.state === 'new') await beginEpisode(ep, plan);
-    await startStep(step);
+    if (step.kind === 'questions') return playRound(step.items, null, step.title, 'You learned this a while ago. Do you still know it?');
+    if (step.kind === 'choice') { opening = null; await load(); return between(step); }
+    const undo = await startStep(step);
     await patchEpisode({ shownAt: Date.now() }); // "what you just did" counts from here
+    if (undo) toast(`“${step.title}” begins again: ${againWhy(step.restart)}`, '', { label: 'Not now', onclick: async () => { await undo(); await undoWeak(step.block.id); reopen(); } });
     return open(step.href);
   }
 
   /* ---- Between two steps ---- */
-  async function between() {
+  async function between(known = null) {
     const legsDone = (ep.legs || []).filter(legDone).length;
     const legEnd = legsDone > (mega.current?.legSeen || 0) && legsDone < (ep.legs?.length || 0);
     if (legEnd) await patchEpisode({ legSeen: legsDone });
     const left = await openStep(); // the same one as on Home
-    const [questions, step] = await Promise.all([left ? null : dueQuestions(), findStep()]);
+    const step = known || await findStep();
     const halfway = left && await describeOpen(ctx.prog, step, plan.subjects.map((s) => s.subject));
     if (!alive()) return undefined;
-    if (!left && !step && !questions) return nothingReady();
-    const next = halfway ? bigButton('Go on', halfway, () => open(left.href)) : questions ? h('button', { class: 'btn primary block btn-main', onclick: () => startQuestions(questions) },
-      h('b', null, questions.title), h('span', null, `${plural(questions.items.length, 'question')} · about ${fmtMin(Math.ceil(questions.items.length / 2))}`))
-      : stepButton(step, legEnd || !since().length ? 'Go on' : 'Next');
+    if (!left && !step) return nothingReady();
+    const choose = !left && step.kind === 'choice';
+    const next = halfway ? bigButton('Go on', halfway, () => open(left.href)) : choose ? choicePart(step)
+      : stepButton(step, legEnd || !since().length || step.kind === 'questions' ? 'Go on' : 'Next');
     const pauseBtn = h('button', { class: `btn block ${legEnd ? '' : 'ghost'}`, onclick: () => pause() }, `Take a ${BREAK_MIN}-minute break`);
     return show(legEnd ? 'leg-end' : 'step',
-      h('h1', null, legEnd ? `Leg ${legsDone} of ${ep.legs.length} done` : !left && since().length ? 'Step done' : 'Your next step'),
+      h('h1', null, legEnd ? `Leg ${legsDone} of ${ep.legs.length} done` : choose ? 'How do you want to go on?' : !left && since().length ? 'Step done' : 'Your next step'),
       factList(facts(since())),
       dayStatus(),
       next,
       pauseBtn,
-      questions && step ? h('p', { class: 'small muted center' }, 'After that: ', lessonTitle(step.title)) : null,
       h('div', { class: 'quiet-row' },
         ep.mini ? h('button', { class: 'btn ghost block', onclick: wholeDay }, 'Do the whole day after all') : ep.left <= MINI_EPISODE ? null : h('button', { class: 'btn ghost block', onclick: async () => { await shrinkEpisode(); reopen(); } }, 'Only 5 more minutes'),
         h('a', { class: 'btn ghost block', href: '#/' }, 'Stop here')),
@@ -158,44 +158,35 @@ export default async function megaView(root) {
     return h('button', { class: `btn ${kind} block btn-main next-step`, 'data-subject': d.subjectId || null, 'data-kind': d.kind, onclick }, h('b', null, `${kicker}: `, lessonTitle(d.title)), h('span', null, stepLine(d)));
   }
 
+  /* ---- Go on with this Lernziel, or change the subject ---- */
+  // One of them is highlighted: what fits the plan best. So one tap without thinking is always right.
+  function choicePart({ stay, change, others, best }) {
+    const button = (o, kicker) => h('button', { class: `btn block btn-main next-step ${o === best ? 'primary' : ''}`, 'data-subject': subjectKey(o.x.subject.optionId),
+      onclick: async () => { await pickSubject(o.x.subject.slot); await advance(); } },
+    h('b', null, kicker), h('span', null, lessonTitle(o.goal || o.step.title)), h('span', null, [kicker.includes(o.x.subject.name) ? '' : `${o.x.subject.name} · `, about(o.min)]));
+    const more = others.length ? h('details', { class: 'more-subjects' }, h('summary', { class: 'btn ghost block' }, 'Another subject'),
+      h('div', { class: 'stack' }, others.map((o) => button(o, o.x.subject.name)))) : null;
+    const list = [stay && button(stay, stay.same ? 'Go on with this Lernziel' : `Next Lernziel in ${stay.x.subject.name}`), change && button(change, `Change to ${change.x.subject.name}`)].filter(Boolean);
+    if (best === change) list.reverse();
+    return h('div', { class: 'stack' }, list, more, h('p', { class: 'small muted center' }, 'The highlighted one fits your plan best.'));
+  }
+
   /* ---- Questions that come back ---- */
-  // After the first step what you still know from last time, later questions that are due: mistakes always, the others
-  // as long as there is room for them. With time left for repetition, up to MORE_ROUNDS short rounds follow each other.
-  async function dueQuestions(more = false) {
-    const ask = plan.rhythm.echoes;
-    if (!ask || (!more && ep.steps <= (ep.echoAt || 0))) return null;
-    const only = new Set(blocks.keys());
-    let items = ep.steps === 1 && !more ? (await warmupItems(ep.mini ? Math.min(3, ask) : ask, only)).items : [];
-    const lastTime = items.length > 0;
-    if (!lastTime) items = await questionsNow(plan, ep.mini ? Math.min(2, ask) : ask);
-    if (!items.length) return null;
-    return {
-      items, title: lastTime ? 'What do you still know?' : 'Questions that come back',
-      intro: lastTime ? 'What do you still remember from last time?' : 'You learned this a while ago. Do you still know it?',
-    };
-  }
-  async function startQuestions({ items, title, intro }) {
-    await patchEpisode({ echoAt: ep.steps });
-    playRound(items, null, title, intro);
-  }
   function playRound(items, state, title = state?.title, intro = state?.intro) {
     const box = h('div');
     stage.replaceChildren(topbar('Mega Story'), box); // the way out, as on every other screen; the round is kept
     const on = echoRound(box, items, {
       title, intro, start: state,
-      onDone: async () => { await load(); if (ep.state === 'complete') await dayDone(); else if (!await anotherRound()) await resumeOrAdvance(); },
+      onDone: async () => { await roundDone(); opening = null; await load(); await (ep.state === 'complete' ? dayDone() : resumeOrAdvance()); },
       onSkip: async (undo) => {
         toast('Round skipped', '', { label: 'Undo', onclick: async () => { await undo(); reopen(); } });
+        await roundDone(true);
+        opening = null;
+        await load();
         await resumeOrAdvance();
       },
     });
     tidy.push(on.stop);
-  }
-  async function anotherRound() {
-    if (ep.mini || ++rounds > MORE_ROUNDS || !timeToRepeat(plan) || await openStep()) return false;
-    const questions = await dueQuestions(true);
-    if (questions && alive()) startQuestions(questions);
-    return !!questions;
   }
   // A round brought back by "Undo" lies in front of a step that was already opened.
   async function resumeOrAdvance() {
@@ -238,7 +229,6 @@ export default async function megaView(root) {
   /* ---- The end of the day ---- */
   async function dayDone() {
     const step = await findStep();
-    if (step) await saveNext({ ...step, n: ep.n });
     const safety = await safetyLine().catch(() => null);
     if (!alive()) return;
     const today = ctx.activity.filter((a) => a.day === dayKey());
@@ -249,7 +239,7 @@ export default async function megaView(root) {
         : `${fmtMin(min)} studied. ${ep.fresh ? 'All your blocks are done, and this keeps them fresh.' : 'That is enough to stay on course.'}`),
       factList(facts(today)),
       dayPart(ep, ep.mini ? { legs: false } : { line: false }),
-      step ? h('p', { class: 'muted' }, 'Next time: ', lessonTitle(step.title), ` (${step.subject.name})`) : null,
+      step ? h('p', { class: 'muted' }, 'Next time: ', step.kind === 'choice' ? 'you choose how to go on' : [lessonTitle(step.title), step.subject ? ` (${step.subject.name})` : '']) : null,
       h('a', { class: 'btn primary block btn-main', href: '#/' }, 'Finish'),
       ep.mini ? h('button', { class: 'btn ghost block', onclick: wholeDay }, 'Do the whole day after all')
         : step ? h('button', { class: 'btn ghost block', onclick: () => advance(step) }, 'One more step') : null,
@@ -324,11 +314,11 @@ export default async function megaView(root) {
       h('a', { class: 'btn ghost block', href: '#/' }, 'Back home'));
   }
 
-  /** There are blocks, but none to play now: a failed exam waits for tomorrow, or all of it is done. */
+  /** There are blocks, but none to play now: a failed exam waits for another day, or all of it is done. */
   function restToday(reason) {
     const rest = reason === 'rest';
-    show('rest', h('h1', null, rest ? 'The rest waits until tomorrow' : 'Everything you have is done'),
-      h('p', { class: 'muted' }, rest ? 'An exam you didn’t pass yet comes back on your next study day, after a short round on what you missed.'
+    show('rest', h('h1', null, rest ? 'The rest waits for another day' : 'Everything you have is done'),
+      h('p', { class: 'muted' }, rest ? 'An exam you didn’t pass yet comes back by itself on one of the next days, after a short round on what you missed.'
         : 'You are free until something comes back.'),
       plan.total.gapLz ? h('p', { class: 'small muted' },
         `${plural(plan.total.gapLz, 'learning goal')} (Lernziele) without a block yet. You can add material in your subjects.`) : null,

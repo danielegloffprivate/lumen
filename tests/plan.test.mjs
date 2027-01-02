@@ -145,15 +145,6 @@ test('a wrong calculation in a failed exam is asked again the next day, before t
   assert.equal((await planned()).kind, 'exam');
 });
 
-test('with several started stories, the one you are in goes on', async () => {
-  const { rankSubjects } = await app('matura/choose.js');
-  const now = Date.now(), day = store.dayKey(new Date(now));
-  const subject = (slot, urgency) => ({ subject: { slot }, urgency, next: { kind: 'story', open: true, scene: 3, min: 10 } });
-  const plan = { subjects: [subject('chemie', 9), subject('physik', 1)], log: [{ slot: 'physik', at: now, day, min: 20, type: 'scene' }] };
-  const [first] = rankSubjects({ plan, mega: { history: ['physik'] }, prefer: null, now, allowed: () => true });
-  assert.equal(first.subject.slot, 'physik');
-});
-
 test('the time left between the steps is the one Home shows, also right after something was saved', async () => {
   const { megaDay } = await app('views/common.js');
   for (const min of [0, 12, 7]) {
@@ -178,7 +169,7 @@ test('no day is longer than five hours; what does not fit is said, and the order
   const b = (id, topicId) => ({ id, topicId, order: 0 });
   const course = { blocks: { a1: {}, a2: { after: ['a1'] }, a3: { after: ['a2'] }, b1: {}, b2: {}, b3: { after: ['b2'] }, c1: { after: ['a2'] } } };
   const list = [b('a1', 'a'), b('a2', 'a'), b('a3', 'a'), b('b1', 'b'), b('b2', 'b'), b('b3', 'b'), b('c1', 'c')];
-  assert.deepEqual(coreFirst(list, course, () => 'new').map((y) => y.id), ['a1', 'b2', 'a2', 'c1', 'b1', 'a3', 'b3']);
+  assert.deepEqual(coreFirst(list, course, () => 'new').map((y) => y.id), ['a1', 'a2', 'a3', 'b2', 'b1', 'b3', 'c1']);
   assert.equal(coreFirst(list, course, (y) => (y.id === 'b1' ? 'begun' : 'new'))[0].id, 'b1');
 });
 
@@ -195,7 +186,7 @@ test('repetition keeps to its share, and the plan counts with the share you real
   assert.equal(repeatShare(), REPEAT_MAX);
   assert.ok(repeatShare({ echoes: 3, review: 5, explain: 10, oral: 0 }) < REPEAT_MAX);
   assert.equal(repeatFactor({ share: 0.5 }), 2);
-  const now = Date.now(), day = store.dayKey(), log = (kind, min, step = false) => ({ day, at: now, kind, min, step });
+  const now = Date.now(), day = store.dayKey(), log = (kind, min, step = false) => ({ day, at: now, kind, min, step, round: kind === 'again' && !step });
   const plan = (...l) => ({ subjects: [{ next: {} }], log: l });
   assert.ok(roomToRepeat(plan(log('path', 40)), now, 3, true));
   assert.ok(!roomToRepeat(plan(log('path', 40), log('again', 14)), now, 3, true), 'enough questions for now');
@@ -225,7 +216,7 @@ test('a day keeps the length it began with while repetition waits, and never get
 });
 
 test('today\'s learning is done: the rest of the day is for repetition; near an exam repetition gets the bigger share', async () => {
-  const now = Date.now(), day = store.dayKey(), log = [{ day, at: now, kind: 'path', min: 40 }, { day, at: now, kind: 'again', min: 60 }];
+  const now = Date.now(), day = store.dayKey(), log = [{ day, at: now, kind: 'path', min: 40 }, { day, at: now, kind: 'again', min: 60, round: true }];
   const plan = (path, parts = []) => ({ subjects: [{ next: {} }], log, today: { path }, parts });
   assert.ok(!choose.roomToRepeat(plan(null), now, 3, true));
   assert.ok(!choose.roomToRepeat(plan(41), now, 3, true), 'first the learning');

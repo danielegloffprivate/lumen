@@ -33,27 +33,32 @@ export async function getCourses(slots = SLOTS.map((s) => s.id)) {
 export const courseStale = (course, blocks) => blocks.length > 0 && (!course || blocks.some((b) => !course.blocks?.[b.id]));
 
 const topicInfo = (topics) => new Map(topics.map((t) => [t.id, t]));
+const ready = (b) => String(b.id).startsWith('rm-'); // ready-made: in the order of the Lernziele, on every device the same
+const byName = (a, b) => String(a).localeCompare(String(b), 'de', { numeric: true });
 const levelOf = (b, course) => course?.blocks?.[b.id]?.level || b.effort?.difficulty || 3;
 
 /**
- * Learning order of a subject's blocks: a topological order (prerequisites first) that always takes
- * the easiest available block next; ties keep the order of your material.
+ * Learning order of a subject's blocks: one Lernziel (topic) after the other, each block after the ones it builds on,
+ * the easiest Lernziel that is possible next; ties keep the order of your material. It doesn't depend on your progress.
  */
 export function orderBlocks(blocks, topics, course) {
   const tInfo = topicInfo(topics), preds = buildsOn(blocks, course);
   const tie = (a, b) => levelOf(a, course) - levelOf(b, course)
-    || (tInfo.get(a.topicId)?.createdAt || 0) - (tInfo.get(b.topicId)?.createdAt || 0)
-    || a.order - b.order;
-  const placed = new Set();
-  const out = [];
-  const rest = [...blocks];
-  while (rest.length) {
-    let ready = rest.filter((b) => preds(b).every((id) => placed.has(id)));
-    if (!ready.length) ready = rest; // a cycle in the map: fall back to the easiest
-    ready.sort(tie);
-    const next = ready[0];
-    out.push(next); placed.add(next.id);
-    rest.splice(rest.indexOf(next), 1);
+    || (ready(a) && ready(b) ? 0 : (tInfo.get(a.topicId)?.createdAt || 0) - (tInfo.get(b.topicId)?.createdAt || 0))
+    || byName(a.topicId, b.topicId) || a.order - b.order || byName(a.id, b.id);
+  const rest = new Set(blocks), waits = new Map(), then = new Map(), free = new Set(), out = [];
+  for (const b of blocks) {
+    const before = preds(b);
+    waits.set(b, before.length);
+    if (!before.length) free.add(b);
+    for (const id of before) { if (!then.has(id)) then.set(id, []); then.get(id).push(b); }
+  }
+  const easiest = (list) => [...list].reduce((a, b) => (tie(b, a) < 0 ? b : a));
+  while (rest.size) {
+    const topic = out.at(-1)?.topicId, here = [...free].filter((b) => b.topicId === topic); // a Lernziel you began is finished first
+    const next = easiest(here.length ? here : free.size ? free : rest); // a cycle in the map: fall back to the easiest
+    out.push(next); rest.delete(next); free.delete(next);
+    for (const b of then.get(next.id) || []) { waits.set(b, waits.get(b) - 1); if (!waits.get(b) && rest.has(b)) free.add(b); }
   }
   return out;
 }
@@ -75,9 +80,8 @@ function buildsOn(blocks, course) {
 }
 
 /**
- * When not everything fits before the exam: the same blocks, the most important first. What you began comes first, then
- * the topics take turns (the one with the smallest finished share is next: a bit of everything before all of one thing);
- * inside a topic the blocks that the most others build on. Never before a block it builds on itself.
+ * When not everything fits before the exam: the same Lernziele, the most important first. What you began comes first, then
+ * the Lernziel that the most others build on. Never before a block it builds on itself.
  * blocks: in learning order. state(block) => 'done' | 'begun' | 'new'.
  */
 export function coreFirst(blocks, course, state) {
@@ -92,15 +96,14 @@ export function coreFirst(blocks, course, state) {
       seen.add(id); under.set(id, under.get(id) + 1); todo.push(...preds(byId.get(id)));
     }
   }
-  const size = new Map(), got = new Map(), placed = new Set(), out = [];
-  const put = (b) => { out.push(b); placed.add(b.id); got.set(b.topicId, (got.get(b.topicId) || 0) + 1); };
-  for (const b of blocks) size.set(b.topicId, (size.get(b.topicId) || 0) + 1);
+  const begun = new Set(), placed = new Set(), out = [];
+  const put = (b) => { out.push(b); placed.add(b.id); begun.add(b.topicId); };
   for (const what of ['done', 'begun']) blocks.filter((b) => state(b) === what).forEach(put);
-  const rest = blocks.filter((b) => !placed.has(b.id));
-  const share = (b) => (got.get(b.topicId) || 0) / size.get(b.topicId);
+  const open = new Set(begun), rest = blocks.filter((b) => !placed.has(b.id));
   while (rest.length) {
-    const ready = rest.filter((b) => preds(b).every((id) => placed.has(id)));
-    const next = (ready.length ? ready : rest).reduce((a, b) => (share(b) - share(a) || under.get(a.id) - under.get(b.id)) < 0 ? b : a);
+    const ready = rest.filter((b) => preds(b).every((id) => placed.has(id))), list = ready.length ? ready : rest;
+    const next = list.find((b) => b.topicId === out.at(-1)?.topicId)
+      || list.reduce((a, b) => (open.has(b.topicId) - open.has(a.topicId) || under.get(b.id) - under.get(a.id)) > 0 ? b : a);
     put(next);
     rest.splice(rest.indexOf(next), 1);
   }

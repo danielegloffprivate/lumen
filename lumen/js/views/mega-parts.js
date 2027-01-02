@@ -14,9 +14,12 @@ export const about = (min) => `about ${fmtMin(Math.max(1, min))}`;
 /** What kind of step it is, in one or two words (a story says which scene instead). */
 const KIND = {
   practice: 'Exercise', exam: 'Block exam', secure: 'Exercise trainer: 3 in a row', review: 'Repetition',
-  explain: 'Explain it in your own words', oral: 'Oral exam question', repair: 'Your mistakes from the last try', fresh: 'Keep it fresh',
+  explain: 'Explain it in your own words', questions: 'Repetition', oral: 'Oral exam question', repair: 'Your mistakes from the last try', fresh: 'Keep it fresh',
 };
 export const isStory = (step) => step.kind === 'story' || step.kind === 'continue';
+
+/** Why a weak block begins again (weak.js), in a few words. */
+export const againWhy = (w) => (w.why === 'exam' ? `exam failed ${w.n} times` : w.share > 0 ? `you still knew ${Math.round(w.share * 100)} % of it` : 'you didn’t remember it any more');
 
 /** A step from nextStep() in words: { title, detail, min, subject, started }, and for looks { kind, subjectId, scene, scenes }. */
 export function describe(step, prog) {
@@ -26,7 +29,7 @@ export function describe(step, prog) {
   return {
     title: step.title, subject: step.subject?.name || '', min: step.min, kind: step.kind, subjectId: subjectKey(step.subject?.optionId),
     ...(isStory(step) && scenes ? { scene, scenes } : {}),
-    detail: isStory(step) && scenes ? `scene ${scene} of ${scenes}` : KIND[step.kind] || step.label || '',
+    detail: step.restart ? `begins again: ${againWhy(step.restart)}` : isStory(step) && scenes ? `scene ${scene} of ${scenes}` : KIND[step.kind] || step.label || '',
     started: isStory(step) ? scene > 1 : !!prog?.get(step.block?.id)?.storyDone && step.kind === 'exam' && !!prog.get(step.block.id).examAttempts && !prog.get(step.block.id).restartedAt,
   };
 }

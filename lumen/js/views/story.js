@@ -4,7 +4,7 @@
 //   introduction → scene (text in steps → question → practice → one question from earlier) → … → recall round → end
 //
 // In the Mega Story a STEP is a few scenes (?scenes=). At its end the story simply goes on, unless the day has something
-// due there (questions that come back, the end of a leg or of the day): then it hands over to #/mega.
+// due there (the end of a leg or of the day): then it hands over to #/mega.
 import { icon } from '../core/icons.js';
 import { h, rich, toast, uid } from '../core/ui.js';
 import { reveal as scrollTo } from '../core/motion.js';
@@ -13,9 +13,9 @@ import { getBlock, getProgress, updateProgress, logActivity, dayKey } from '../c
 import { goBack, query, render } from '../core/router.js';
 import { loadDraft, clearDraft } from '../core/drafts.js';
 import { activeTimer } from '../core/active-time.js';
-import { recordAnswer, keyFor, warmupItems } from '../core/memory.js';
+import { recordAnswer, keyFor } from '../core/memory.js';
 import { taskCard } from '../core/task.js';
-import { stepDone, startStep, nextStep, getReplay, setReplay, questionsNow } from '../matura/mega.js';
+import { stepDone, startStep, nextStep, getReplay, setReplay } from '../matura/mega.js';
 import { getRhythm } from '../matura/rhythm.js';
 import { freshPack } from '../matura/readymade.js';
 import { newStep } from '../matura/recut.js';
@@ -338,11 +338,6 @@ export default async function storyView(root, { id }) {
   async function stepEnd({ ctx, plan, ep }) {
     if (ep.state === 'complete') return { leave: true };
     if (ep.leg && (ep.leg.left <= 0 || (legAtStart != null && ep.leg.n > legAtStart))) return { leave: true };
-    const ask = plan.rhythm.echoes, only = new Set(plan.subjects.flatMap((s) => s.st.blocks.map((b) => b.id)));
-    if (ask && ep.steps > (ep.echoAt || 0)) {
-      if (ep.steps === 1 && (await warmupItems(1, only)).items.length) return { leave: true };
-      if ((await questionsNow(plan, 1)).length) return { leave: true };
-    }
     const { episode: step } = await nextStep(ctx, { plan, mini: ep.mini });
     return step?.block?.id === id && /#\/story\//.test(step.href) ? { step } : { leave: true };
   }

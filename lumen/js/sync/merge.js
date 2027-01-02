@@ -76,13 +76,13 @@ function mergeMega(a, b) {
     current = { ...current, n: episode };
   }
   // As a whole from the newer one, so that what was undone or finished there stays undone.
-  const whole = Object.fromEntries(['open', 'deferred', 'replay', 'replayDay'].filter((key) => key in late || key in early)
+  const whole = Object.fromEntries(['open', 'deferred', 'replay', 'replayDay', 'turn'].filter((key) => key in late || key in early)
     .map((key) => [key, key in late ? late[key] : early[key]]));
   return {
     ...newer(a, b),
     value: {
-      ...w, ...v, ...whole, episode, legs: Math.max(v.legs || 0, w.legs || 0), current, cliff: later('cliff'),
-      reviewed: { ...early.reviewed, ...late.reviewed },
+      ...w, ...v, ...whole, episode, legs: Math.max(v.legs || 0, w.legs || 0), current,
+      reviewed: { ...early.reviewed, ...late.reviewed }, weak: { ...early.weak, ...late.weak },
       told: [...new Set([...(w.told || []), ...(v.told || [])])].slice(-200),
     },
   };

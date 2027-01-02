@@ -26,9 +26,9 @@ export { db };
 export async function emptyDevice() { for (const s of STORES) await db.clear(s); }
 
 /** A learner who has set up the Matura, with the ready-made blocks of these subjects. Returns what the plan needs. */
-export async function student(options = ['chemie'], dates = { part1: '2027-08-20', part2: '2028-01-20' }) {
+export async function student(options = ['chemie'], dates = { part1: '2027-08-20', part2: '2028-01-20' }, choices = {}) {
   const [store, { DEFAULT_CONFIG }, model, ready] = await Promise.all(['core/store.js', 'data/matura.js', 'matura/model.js', 'matura/readymade.js'].map(app));
-  await store.setMatura({ ...structuredClone(DEFAULT_CONFIG), configured: true, dates });
+  await store.setMatura({ ...structuredClone(DEFAULT_CONFIG), choices: { ...DEFAULT_CONFIG.choices, ...choices }, configured: true, dates });
   const { subjects } = await model.loadMatura();
   for (const s of subjects.filter((x) => options.includes(x.optionId))) {
     await store.setAiMaster(s.slot, true);

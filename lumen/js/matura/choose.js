@@ -1,29 +1,34 @@
-// Which step comes next. Small functions on plain data: nothing is read or saved here (mega.js does that).
+// Which step comes next: one small function per rule; their order and numbers are in structure.js. Plain data only:
+// nothing is read or saved here (mega.js does that).
 //
-// c = { plan, prog, mega, rhythm, now, mini, prefer, allowed(x) }
-// An answer is { kind, x, block?, title, label, href, min, … } with x = the subject's entry in the plan.
+// c = { plan, prog, mega, rhythm, now, mini, strength, questions, allowed(x) }
+//   strength: what you struggle with (weak.js); questions: the ones that are due now, only needed in the repetition.
+// mega.turn: where the loop is: { last: { slot, topicId } the Lernziel of the last new block, block: its id, at: when it was opened, pick: the subject you chose for
+//   the next one, rounds: rounds of questions and reps: repetition steps since then, skip: the step after which you skipped a round }.
+// An answer is { kind, x, block?, title, label, href, min, … } with x = the subject's entry in the plan. Two kinds are
+// no screen of their own: 'choice' (stay, change, others: see choiceStep) and 'questions' (items).
 import { dayKey, addDays, needsSecure } from '../core/store.js';
 import { gamesFor, getGame, handsOnFor } from '../core/registry.js';
 import { complete } from './model.js';
 import { REPEAT_MAX, finalShare } from './rhythm.js';
-import { QUESTION_MIN } from './estimate.js';
+import { QUESTION_MIN, blockParts } from './estimate.js';
+import { ORDER, WEAK, REPETITION, SAME_SUBJECT_MIN, TIGHT } from './structure.js';
+import { weakness } from './weak.js';
 
 export const STORY_SCENES_PER_EPISODE = 2; // story scenes per step, each with its practice
 const REVIEW_AFTER_DAYS = 3;  // first review of a finished block after 3 days; each good one doubles the gap
 const REVIEW_MAX_DAYS = 30;
-const MAX_IN_A_ROW = 40;      // minutes in one subject, then another one has its turn (a started story is finished first)
 const WINDOW = 7;             // days: what a subject got lately is compared with what it needs
 const HEAD_START = 10;        // minutes: so a subject you haven't seen for a week comes soon, but not all of them at once
 const IDLE_DAYS = 8;           // after this long a subject counts twice, after two weeks four times
 const STEPS = 0.08;           // of the days: for reviews, explaining and oral questions; the rest of REPEAT_MAX for single questions
 const FLOOR = 0.25;           // a subject with little left still counts as this share of the average one
 
+const FIRST_ROUND = 3;        // minutes of questions that every day has room for
+
 const DAY = 864e5;
 const dayOf = (t) => dayKey(new Date(t));
 const pick = (arr, seed) => arr[Math.abs(seed) % arr.length];
-
-/** Is this the first step of the study day? It opens with learning, not with a repetition. */
-export const isFirstToday = ({ mega, now }) => mega.current?.date !== dayOf(now) || !mega.current.steps;
 
 /** Is today's learning done, and the rest of the day is for repetition (plan.today.path: minutes of learning today, see plan.js)? */
 export function learnedToday(plan, now) {
@@ -43,13 +48,15 @@ export function roomToRepeat(plan, now, min, questions = false) {
   if (!plan.subjects.some((x) => x.next) || learnedToday(plan, now)) return true;
   const from = addDays(dayOf(now), -WINDOW), mine = (a) => !!a.step !== questions;
   const max = shareNow(plan), steps = STEPS * (max / REPEAT_MAX), share = questions ? max - steps : steps;
+  const today = dayOf(now), asked = (plan.log || []).some((a) => a.round && a.day === today);
   const fits = (since) => {
     let all = min, used = min;
     for (const a of plan.log || []) if (a.day > since && a.kind) { all += a.min; if (a.kind === 'again' && mine(a)) used += a.min; }
     return used <= share * all;
   };
-  // Questions keep to their share every single day: else one day has a hundred of them and the next one none.
-  return fits(from) && (!questions || fits(addDays(dayOf(now), -1)));
+  // Questions keep to their share every single day, else one day has a hundred of them and the next one none. One short
+  // round fits into every day, also when failed exams took the time.
+  return (questions && !asked && min <= FIRST_ROUND) || (fits(from) && (!questions || fits(addDays(today, -1))));
 }
 /** Time that is there for repetition: today's learning is done, or an exam is near. Then it needn't wait for its turn. */
 export const timeToRepeat = (plan, now = Date.now()) => learnedToday(plan, now) || shareNow(plan) > REPEAT_MAX;
@@ -70,12 +77,12 @@ export function idleDays({ plan, now }) {
   return (slot) => Math.max(0, (now - (last.get(slot) ?? log[0]?.at ?? now)) / DAY);
 }
 
-/** Today's last subject and for how many minutes in a row: { slot, min }. Questions in between don't interrupt it. */
+/** Today's last subject and for how many minutes in a row: { slot, min }. Questions and repetitions in between don't interrupt it. */
 export function inARow({ plan, now }) {
   const today = dayOf(now), log = plan.log || [];
   let slot = null, min = 0;
   for (let k = log.length - 1; k >= 0 && log[k].day === today; k--) {
-    if (log[k].type === 'echo' || !log[k].slot) continue;
+    if (log[k].type === 'echo' || log[k].step || !log[k].slot) continue;
     slot ||= log[k].slot;
     if (log[k].slot !== slot) break;
     min += log[k].min;
@@ -84,34 +91,25 @@ export function inARow({ plan, now }) {
 }
 
 /**
- * The subjects with something to learn, the best first. Each one should get the minutes per day it needs before its
- * exam: the one furthest behind on that is next. So the urgent ones come often, and the others come back as well.
+ * The subjects with something to learn, the most urgent first. Each one should get the minutes per day it needs before
+ * its exam: the one furthest behind on that is next. So the urgent ones come often, and the others come back as well.
  */
 export function rankSubjects(c) {
-  const { plan, prefer, mega } = c;
-  const list = plan.subjects.filter((x) => x.next && c.allowed(x));
-  const got = lately(c), idle = idleDays(c), row = inARow(c);
+  const list = c.plan.subjects.filter((x) => x.next && c.allowed(x));
+  const got = lately(c), idle = idleDays(c);
   const average = list.reduce((s, x) => s + x.urgency, 0) / (list.length || 1);
-  const last = row.slot || mega.history?.at(-1);
   const score = (x) => {
-    const slot = x.subject.slot, step = x.next;
-    let days = ((got.get(slot) || 0) + HEAD_START) / Math.max(x.urgency, average * FLOOR, 0.01); // how many days' worth it already got
-    days /= 1 + (idle(slot) / IDLE_DAYS) ** 2;                 // not seen for a week or two: its turn comes, even on small days
-    if (step.retry) days *= 0.15;                              // a failed exam from another day: now is the time
-    else if (step.kind !== 'story' || step.scene > 0) days *= 0.3; // what was started gets finished soon
-    if (slot === prefer) days *= 0.01;                         // the subject of last night's teaser
-    if (slot === last) days *= row.slot && row.min + step.min > MAX_IN_A_ROW ? 1000 : 4;
-    return days;
+    const slot = x.subject.slot;
+    const days = ((got.get(slot) || 0) + HEAD_START) / Math.max(x.urgency, average * FLOOR, 0.01); // how many days' worth it already got
+    return days / (1 + (idle(slot) / IDLE_DAYS) ** 2); // not seen for a week or two: its turn comes, even on small days
   };
-  // Several started stories (after an update from a version that began them anew each day): the one you are in goes on.
-  const open = (x) => (x.next.open ? 1 + (x.subject.slot === row.slot) : 0);
-  return list.map((x) => ({ x, score: score(x) })).sort((a, b) => open(b.x) - open(a.x) || a.score - b.score).map((e) => e.x);
+  return list.map((x) => ({ x, score: score(x) })).sort((a, b) => a.score - b.score).map((e) => e.x);
 }
 
 /** Days after which a finished block is reviewed again. */
 export const reviewGap = (mega, id) => Math.min(REVIEW_MAX_DAYS, REVIEW_AFTER_DAYS * 2 ** (mega.reviewed?.[id] || 0));
 
-/** Every finished block with its waiting time: [{ x, block, stale, over }]; over ≥ 1: due. The most overdue first. */
+/** Every finished block with its waiting time: [{ x, block, stale, over }]; over ≥ 1: due. The most overdue first, weak subjects before others. */
 export function finishedBlocks(c) {
   const out = [];
   for (const x of c.plan.subjects) {
@@ -124,7 +122,8 @@ export function finishedBlocks(c) {
       out.push({ x, block, p, stale, over: over >= 1 && x.final ? over + 100 : over }); // the subjects of the next exam first
     }
   }
-  return out.sort((a, b) => b.over - a.over);
+  const first = (e) => e.over * (0.5 + weakness(c.strength, e.x.subject.slot)); // weak subjects first
+  return out.sort((a, b) => first(b) - first(a));
 }
 
 // The game for repeating a block: one of its hands-on exercises, else any other game that asks something.
@@ -157,10 +156,11 @@ export function reviewStep(c, n) {
 /** Explain a block in your own words: story done, not touched today, explained the fewest times. */
 export function explainStep(c) {
   const last = c.mega.history?.at(-1), today = dayOf(c.now);
+  const weak = (e) => weakness(c.strength, e.x.subject.slot);
   const list = c.plan.subjects.filter((x) => !x.over && c.allowed(x)).flatMap((x) => x.st.blocks
     .map((block) => ({ x, block, p: c.prog.get(block.id) }))
     .filter(({ p }) => p?.storyDone && dayOf(p.lastPlayed || 0) !== today));
-  list.sort((a, b) => (a.x.subject.slot === last) - (b.x.subject.slot === last) || (a.p.plays?.explain || 0) - (b.p.plays?.explain || 0));
+  list.sort((a, b) => (a.x.subject.slot === last) - (b.x.subject.slot === last) || (a.p.plays?.explain || 0) - (b.p.plays?.explain || 0) || weak(b) - weak(a));
   const e = list.find(({ block }) => gamesFor(block).some((g) => g.id === 'explain'));
   return e ? { kind: 'explain', x: e.x, block: e.block, title: e.block.title, label: 'Explain it back in 2 sentences', href: `#/play/${e.block.id}/explain?mega=1`, min: 3 } : null;
 }
@@ -178,8 +178,7 @@ export function oralStep(c) {
 }
 
 /** The next piece of a subject's path: story scenes, an exercise, the round on the mistakes, the exam, the trainer. */
-export function learnStep(c, x) {
-  const s = x.next;
+export function learnStep(c, x, s = x.next) {
   if (s.kind !== 'story') return { kind: s.kind, x, block: s.block, title: s.block.title, label: s.label, href: `${s.href}?mega=1`, min: s.min };
   const scenes = s.block.story.scenes, from = s.scene || 0, left = scenes.length - from;
   const per = Math.min(c.mini ? 1 : STORY_SCENES_PER_EPISODE, left);
@@ -211,18 +210,107 @@ function repetition(c, n) {
   return step && roomToRepeat(c.plan, c.now, step.min) ? step : null;
 }
 
-/** The next step, or null when there is nothing at all to play. n: its number, it drives the rhythm. */
+/* ---- The rules: each gives a step, or null when it has nothing now ---- */
+
+const turnOf = (c) => c.mega.turn || {};
+const isWeak = (c) => new Set((c.strength?.weak || []).map((w) => w.id));
+const subjectsLeft = (c) => c.plan.subjects.filter((x) => c.allowed(x) && x.ready.length);
+
+/** 1. The block you started, the latest one first: story, exercise, exam, trainer, until it is complete. */
+export function unfinished(c, n) {
+  const weak = isWeak(c); // its exam failed again and again: rule 2 starts it again instead
+  const opened = turnOf(c).block; // also when you left it in its first scene
+  const [s] = c.plan.subjects.filter(c.allowed).flatMap((x) => [...x.ready.filter((b) => b.block.id === opened).map((b) => ({ x, b, at: turnOf(c).at || 0 })),
+    ...x.begun.filter((b) => !weak.has(b.block.id)).map((b) => ({ x, b, at: b.at }))]).sort((a, b) => b.at - a.at);
+  if (!s) return null;
+  // A short day has no long exam if something shorter is due.
+  const short = c.mini && ['exam', 'secure'].includes(s.b.kind) ? reviewStep(c, n) || explainStep(c) : null;
+  return short || learnStep(c, s.x, s.b);
+}
+
+/** 2. The weakest block begins again at its introduction; with new blocks left to learn only WEAK.perDay a day. */
+function weak(c) {
+  const today = dayOf(c.now), again = Object.values(c.mega.weak || {}).filter((h) => dayOf(h.at) === today).length;
+  if (c.mini || turnOf(c).pick || (again >= WEAK.perDay && subjectsLeft(c).length)) return null;
+  for (const w of c.strength?.weak || []) {
+    const x = c.plan.subjects.find((y) => y.subject.slot === w.slot), block = x?.st.blocks.find((b) => b.id === w.id);
+    if (!block || !c.allowed(x) || c.mega.deferred?.[w.id] > c.now) continue;
+    const part = blockParts(block, c.rhythm.practice);
+    return { ...learnStep(c, x, { kind: 'story', scene: 0, block, href: `#/story/${w.id}`, min: part.story * x.pace }), restart: w };
+  }
+  return null;
+}
+
+/** 3. Go on with this Lernziel or change the subject: asked before every new block, never on the first one. */
+function choice(c) {
+  const turn = turnOf(c), left = subjectsLeft(c);
+  if (!turn.last || left.some((x) => x.subject.slot === turn.pick?.slot)) return null;
+  const now = left.find((x) => x.subject.slot === turn.last.slot);
+  const fits = offered(c);
+  const rank = rankSubjects(c).filter((x) => x !== now && fits.includes(x));
+  const option = (x) => { const s = readyIn(c, x); return { x, min: blockParts(s.block, c.rhythm.practice).total * x.pace, step: learnStep(c, x, s), goal: titleOf(x, s.block), same: s.block.topicId === turn.last.topicId }; };
+  const stay = now && fits.includes(now) ? option(now) : null, [change, ...others] = rank.map(option);
+  if (!stay && !change) return null;
+  // Highlighted: a begun Lernziel is finished, but not for hours on end; else the subject that needs it most.
+  const row = inARow(c), long = row.slot === turn.last.slot && row.min + (stay?.step.min || 0) > SAME_SUBJECT_MIN;
+  const keep = stay && (!change || (!long && (stay.same || rankSubjects(c).filter((x) => fits.includes(x))[0] === now)));
+  const best = keep ? stay : change;
+  if (!(stay && change) && !others.length) return null; // nothing to choose
+  return { kind: 'choice', x: best.x, block: best.step.block, title: 'Go on or change the subject', label: `Suggested: ${best.goal || best.step.title}`, href: '#/mega?go=1', min: 0, stay, change, others, best };
+}
+// The subjects a new block can come from: when the next exam needs all the time that is left, only its own.
+function offered(c) {
+  const left = subjectsLeft(c), tight = tightPart(c.plan), its = tight ? left.filter((x) => x.part === tight.part) : [];
+  return its.length ? its : left;
+}
+// The next new block of a subject: of the Lernziel you are in, else the first one in the fixed order. Your own order wins.
+const readyIn = (c, x) => { const { last } = turnOf(c); return (!c.rhythm.order?.[x.subject.slot]?.length && last?.slot === x.subject.slot && x.ready.find((s) => s.block.topicId === last.topicId)) || x.ready[0]; };
+const titleOf = (x, block) => x.st.topics.find((t) => t.id === block.topicId)?.title || '';
+
+/** The exam whose subjects need (almost) all the time left before it, or undefined. */
+export const tightPart = (plan) => (plan.parts || []).find((p) => !p.over && p.studyDaysLeft && p.minutes >= TIGHT * p.studyDaysLeft * (plan.total?.perDay || Infinity));
+
+/** 4. Questions that are due, then a repetition step, weak subjects first. Not before the very first block. */
+function repeat(c, n) {
+  const { rounds = 0, reps = 0, skip, last } = turnOf(c), none = !subjectsLeft(c).length;
+  if (!last && !none) return null;
+  const free = timeToRepeat(c.plan, c.now);
+  if (c.questions?.length && skip !== (c.mega.legs || 0) && (none || rounds < (free ? REPETITION.roundsFree : REPETITION.rounds))) {
+    return { kind: 'questions', x: null, title: 'Questions that come back', label: '', href: '#/mega?go=1', min: Math.ceil(c.questions.length * QUESTION_MIN), items: c.questions };
+  }
+  return none || reps < REPETITION.steps ? repetition(c, n) : null;
+}
+
+/** 5. The new block of the subject you chose. */
+function newBlock(c) {
+  const left = offered(c), { pick } = turnOf(c);
+  const x = left.find((y) => y.subject.slot === pick?.slot) || rankSubjects(c).find((y) => left.includes(y));
+  return x ? { ...learnStep(c, x, readyIn(c, x)), isNew: true } : null;
+}
+
+const RULES = { unfinished, weak, choice, repetition: repeat, newBlock };
+
+/** The next step, or null when there is nothing at all to play. n: its number, it drives the rhythm of the repetitions. */
 export function chooseStep(c, n) {
-  const [best] = rankSubjects(c);
-  if (best?.next.open) return learnStep(c, best);           // 1. a started story is finished first
-  if (best && !isFirstToday(c)) {                           // 2. a repetition that is due
-    const s = repetition(c, n);
-    if (s) return s;
-  }
-  if (best && c.mini && ['exam', 'secure'].includes(best.next.kind)) { // 3. a short day has no long exam if something shorter is due
-    const s = reviewStep(c, n) || explainStep(c);
-    if (s) return s;
-  }
-  if (best) return learnStep(c, best);                      // 4. learn
-  return repetition(c, n) || reviewStep(c, n) || freshStep(c, n);               // 5. all done, or the rest waits for tomorrow
+  for (const rule of ORDER) { const s = RULES[rule](c, n); if (s) return s; }
+  const [rest] = rankSubjects(c);                                // only what you skipped is left
+  return rest ? learnStep(c, rest) : reviewStep(c, n) || freshStep(c, n); // all done, or the rest waits for tomorrow
+}
+
+/** Does the loop need to know which questions are due? Only between two blocks: looking them up takes time. */
+export const inRepetition = (c) => !['unfinished', 'weak', 'choice'].some((rule) => RULES[rule](c, 0));
+
+/** The story's state after a step was opened (or a round of questions was asked). The preview uses the same. */
+export function afterStep(mega, step, now) {
+  const turn = mega.turn || {};
+  if (step.kind === 'questions') return { ...mega, turn: { ...turn, rounds: (turn.rounds || 0) + 1 } };
+  const n = (mega.legs || 0) + 1, id = step.block?.id || null, slot = step.subject.slot;
+  const mark = { review: 'lastReview', explain: 'lastExplain', oral: 'lastOral' }[step.kind];
+  const next = {
+    ...mega, legs: n, history: [...(mega.history || []), slot].slice(-12),
+    ...(mark ? { [mark]: n, turn: { ...turn, reps: (turn.reps || 0) + 1 } } : {}),
+  };
+  if (step.restart) next.weak = { ...mega.weak, [id]: { at: now, n: (mega.weak?.[id]?.n || 0) + 1 } };
+  else if (step.isNew) next.turn = { last: { slot, topicId: step.block.topicId }, block: id, at: now }; // a new turn of the loop begins
+  return next;
 }

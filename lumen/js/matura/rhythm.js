@@ -6,7 +6,7 @@ import { db } from '../core/db.js';
 export const DEFAULTS = {
   practice: 2, // practice tasks after each scene (0–2)
   round: 5,    // recall round at the end of a story: questions (0 = off)
-  echoes: 5,   // memory questions between the steps, and the warm-up: at most this many (0 = off)
+  echoes: 10,  // questions per round in the repetition between two blocks: at most this many (0 = off)
   review: 3,   // a finished block comes back every … steps (0 = off)
   explain: 5,  // "Teach it back" every … steps (0 = off)
   oral: 8,     // oral exam question every … steps (0 = off)

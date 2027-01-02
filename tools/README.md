@@ -6,6 +6,7 @@ Everything the app ships that isn't written by hand in `lumen/js` comes from her
 |---|---|
 | `npm run check` | all checks before publishing (see `tests/check.mjs`) |
 | `node tools/games.mjs` | writes `js/games/list.js` after a change to a game's name, text, minutes or blocks |
+| `node tools/simulate.mjs` | plays the Mega Story for months with an imagined learner: is every block done before the exam? |
 | `python3 tools/stamp_sw.py` | version and offline file list; only the deploy workflow runs it, on its own copy |
 | **Exercises** | formats in [exercises/FORMAT.md](exercises/FORMAT.md) |
 | `node tools/exercises/validate.js <file …>` | checks the tasks of the hands-on exercises |

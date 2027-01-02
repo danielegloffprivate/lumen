@@ -99,9 +99,9 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
     return `${m.score} of ${m.max} right, ${m.need - m.score} more to pass.`;
   }
   const advice = () => (m.passed ? null : h('p', { class: 'center muted' }, practised
-    ? 'You have gone through your mistakes. Sleep on it and take the exam again tomorrow.'
+    ? 'You have gone through your mistakes. Sleep on it. The exam comes back by itself on another day.'
     : dayKey(new Date(m.at)) !== dayKey() ? 'Go through your mistakes first, then take the exam again.'
-      : `That is normal, and useful: now you know what is missing. Go through ${missed.length === 1 ? 'the mistake' : `the ${missed.length} mistakes`} today, take the exam again tomorrow.`));
+      : `That is normal, and useful: now you know what is missing. Go through ${missed.length === 1 ? 'the mistake' : `the ${missed.length} mistakes`} today, the exam comes back by itself on another day.`));
 
   function paint() {
     const mistakes = missed.length === 1 ? 'mistake' : `${missed.length} mistakes`;

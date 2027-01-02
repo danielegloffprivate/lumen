@@ -5,7 +5,7 @@ import { h, topbar, panel, mark, toast, empty, keepParts } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { slot } from '../core/look.js';
 import { subjectKey } from './subject-mark.js';
-import { getSettings } from '../core/store.js';
+import { getSettings, dayKey, addDays } from '../core/store.js';
 import { complete, isEmpty, started } from '../matura/model.js';
 import { blockWork, computePlan, loadPlan, fmtMin, replayStep } from '../matura/plan.js';
 import { getCourses } from '../matura/course.js';
@@ -94,14 +94,13 @@ export default async function megaEdit(root) {
     } }, label);
     coming.replaceChildren(...(whole ? eps : eps.slice(0, 1)).map((e) => {
       const rows = merge(e.steps).map(stepRow);
-      if (e.warmup && rows.length) rows.splice(1, 0, varyRow('Questions that come back', `Up to ${e.warmup} about your last study day`));
       const due = waiting[e.day];
       return h('div', { class: 'plan-day' },
         h('div', { class: 'row spread' }, h('h3', { class: 'group' }, e.day === 0 ? 'Today' : e.day === 1 ? 'Tomorrow' : `In ${e.day} days`),
           h('span', { class: 'small muted num' }, e.day === 0 ? (dayLeft(ep) > 0 ? `${fmtMin(dayLeft(ep))} left` : 'done') : fmtMin(e.goal))),
         e.complete ? h('p', { class: 'small muted' }, 'Today’s part is done.') : null,
         whole && rhythm.echoes && due && !e.complete
-          ? h('p', { class: 'small muted' }, `Questions come back between the steps, up to ${rhythm.echoes} at a time.`) : null,
+          ? h('p', { class: 'small muted' }, `Questions come back between two blocks, up to ${rhythm.echoes} at a time.`) : null,
         rows.length ? h('ol', { class: 'path' }, whole ? rows : rows.slice(0, SHORT))
           : e.complete ? null : h('p', { class: 'small muted' }, 'Nothing left to play. Add material or switch on the ready-made blocks.'));
     }), ...[
@@ -139,8 +138,6 @@ export default async function megaEdit(root) {
         s.fixed ? h('div', { class: 'small muted' }, s.what.join(', then ')) : null,
         extra.length ? h('div', { class: 'inside small' }, h('i', { class: 'knot vary' }), h('span', null, `With ${extra.join(', ')}`)) : null));
   }
-  const varyRow = (title, text) => h('li', { class: 'vary' }, h('i', { class: 'knot vary' }),
-    h('div', { class: 'grow' }, h('b', null, title), h('div', { class: 'small muted' }, text)));
 
   /* ---- Active blocks: what you started and didn't finish, by Lernziel ---- */
   // In scene 1 there is only a draft: it counts as soon as the introduction is behind you.
@@ -154,7 +151,7 @@ export default async function megaEdit(root) {
     const p = prog.get(b.id) || {}, step = workOf(b), scenes = b.story?.scenes?.length || 0;
     if (!step) return '';
     const before = scenes ? 'Story done, ' : '', say = (text) => (before + text).replace(/^./, (c) => c.toUpperCase());
-    const place = step.rest ? say('exam again tomorrow') : step.kind === 'story' ? (p.storyDone ? `Story again, scene ${step.scene + 1} of ${scenes}`
+    const place = step.rest ? say(plan.failed?.get(b.id)?.until > addDays(dayKey(), 1) ? 'exam again in a few days' : 'exam again tomorrow') : step.kind === 'story' ? (p.storyDone ? `Story again, scene ${step.scene + 1} of ${scenes}`
       : p.restartedAt && !step.scene && !reading.has(b.id) ? 'Restarted, begins at the introduction' : `Scene ${step.scene + 1} of ${scenes}`)
       : step.kind === 'secure' ? 'Exam passed, trainer next' : say({ practice: 'exercise next', repair: 'your mistakes next', exam: 'exam next' }[step.kind]);
     return plan.mega?.deferred?.[b.id] > Date.now() ? `${place}. Skipped for now` : place;
@@ -203,8 +200,8 @@ export default async function megaEdit(root) {
   /* ---- Order of the blocks ---- */
   function paintOrder() {
     order.replaceChildren(
-      h('p', { class: 'small muted' }, 'Inside a subject the blocks always come in this order. Which subject is next depends on how much is left before its exam. Tap a block to move or restart it.',
-        plan.total.short ? ' Not everything fits before your exam any more: what others build on comes first, and a bit of every topic. Your own order stays as it is.' : ''),
+      h('p', { class: 'small muted' }, 'Inside a subject the blocks always come in this order. Between two blocks you choose: go on with this Lernziel or change the subject. Tap a block to move or restart it.',
+        plan.total.short ? ' Not everything fits before your exam any more: the Lernziele that others build on come first. Your own order stays as it is.' : ''),
       ...plan.subjects.filter((x) => x.blocks.length).map(subjectOrder));
   }
 
@@ -305,14 +302,14 @@ export default async function megaEdit(root) {
     } }, 'Usual settings');
     repeat.replaceChildren(
       h('p', { class: 'small muted' }, 'While there are blocks left to learn, repetition takes about a third of the day. '
-        + 'It gets more when there is time left over, and in the last three weeks before an exam. Mistakes always come back.'),
+        + 'It gets more when there is time left over, and in the last three weeks before an exam. Mistakes always come back. A block you no longer know begins again by itself, at most one a day.'),
       h('h3', { class: 'group' }, 'Inside a story'),
       choice('practice', 'Practice after each scene', 'New tasks on the scene and one question from an earlier scene.', [[2, '2 tasks'], [1, '1 task'], [0, 'Off']]),
       choice('round', 'Last questions', 'Questions from the whole story at its end, wrong ones first.', [[5, '5'], [3, '3'], [0, 'Off']]),
-      h('h3', { class: 'group' }, 'Between the steps'),
+      h('h3', { class: 'group' }, 'Between two blocks, weakest subjects first'),
       choice('echoes', 'Questions that come back', 'A question comes back after 1, 3, 7, 14, 30 and 60 days. A wrong answer starts again at 1 day.',
-        [[5, 'Up to 5'], [3, 'Up to 3'], [0, 'Off']]),
-      h('h3', { class: 'group' }, 'As a step of its own: how often'),
+        [[10, 'Up to 10'], [5, 'Up to 5'], [3, 'Up to 3'], [0, 'Off']]),
+      h('h3', { class: 'group' }, 'After the questions: one of these, by turns'),
       choice('review', 'Repetition of a finished block', 'After 3 days, then 6, 12, 24 and 30. Never in the middle of a story.',
         [[3, 'Every 3rd'], [5, 'Every 5th'], [0, 'Off']]),
       choice('explain', 'Explain it in your own words', 'Two sentences about a block you finished.', [[5, 'Every 5th'], [10, 'Every 10th'], [0, 'Off']]),

@@ -1,24 +1,25 @@
-// Mega Story: one campaign through all Matura subjects. You never choose — Lumen does.
+// Mega Story: one campaign through all Matura subjects on a fixed path. You only choose between going on and changing the subject.
 //
 // One EPISODE per study day: it lasts until today's goal from the study plan is reached (plan.js, dayGoal). The day is
-// shown in LEGS of about 30 to 45 minutes. An episode is a chain of short STEPS (choose.js picks them):
-//  • a story you started is finished first, also the next day (it keeps its scenes and opens with a few questions),
-//  • otherwise the subject that is furthest behind on the time it needs; the last one steps back, after about
-//    40 minutes in a row for sure, and every subject with material keeps coming back,
-//  • now and then a repetition: a finished block (after 3 days, then 6, 12, 24, 30; a bad result brings it back sooner),
-//    "Teach it back" or an oral exam question. Never inside a story, never as the first step of a day; rhythm.js: how often,
-//    and a good third of the day (more with time left over or shortly before an exam; mistakes always come back),
-//  • a failed exam comes back on the next study day, after a round on the questions you missed (repair.js) and, if you
-//    chose that, after the story. A block you are stuck on can be skipped for DEFER_DAYS days,
-//  • when everything is done, short days keep it fresh.
-// Between the steps come single questions that are due (core/memory.js). "5 minutes today" shrinks the day.
+// shown in LEGS of about 30 to 45 minutes. An episode is a chain of short STEPS in a fixed structure (structure.js):
+//  1. the block you started is finished first, story to exam, also the next day,
+//  2. a block you struggle with begins again by itself (weak.js),
+//  3. you choose: go on with this Lernziel or change the subject,
+//  4. repetition, your weakest subjects first: questions that are due (core/memory.js), then a finished block, "Teach it
+//     back" or an oral question by turns; it gets a good third of the day (rhythm.js),
+//  5. the new block, and again from 1.
+// A failed exam comes back on the next study day, after a round on the questions you missed (repair.js) and, if you
+// chose that, after the story. A block you are stuck on can be skipped for DEFER_DAYS days. When everything is done,
+// short days keep it fresh. "5 minutes today" shrinks the day.
 //
 // Inside a subject, blocks come in learning order (course.js).
 import { db } from '../core/db.js';
 import { dayKey, addDays, getActivity, DAY_STARTS } from '../core/store.js';
 import { computePlan, maturaOnly, replayStep, finalBlocks } from './plan.js';
 import { getRhythm } from './rhythm.js';
-import { chooseStep, learnStep, finishedBlocks, reviewGap, roomToAsk } from './choose.js';
+import { chooseStep, unfinished, learnStep, afterStep, inRepetition, finishedBlocks, reviewGap, roomToAsk } from './choose.js';
+import { strengthOf, weakness } from './weak.js';
+import { restartBlock } from './again.js';
 import { dueEchoes } from '../core/memory.js';
 import './repair.js';
 
@@ -28,12 +29,13 @@ export const EXTRA = 1;        // (the plan's daily goal already includes its re
 export const MIN_EPISODE = 10; // minutes
 export const MINI_EPISODE = 5; // "5 minutes today": one scene or something as short
 const FRESH_EPISODE = 15;      // everything is done: a short day to keep it fresh
+const FEWEST = 3;              // questions in a round
 const LEG_MIN = 38;            // a leg of the day: about 30 to 45 minutes
 
 // State (kv `mega`): { episode: count of daily episodes, legs: count of steps, history: recent subjects,
-//          current: { date, n, goal, startDone, steps, bonus, mini, miniAt, echoAt },
-//          cliff: { date, n, slot, of } — what the end of an episode announced, so the next one starts with that subject }
-const blankMega = () => ({ episode: 0, legs: 0, history: [], current: null, cliff: null });
+//          current: { date, n, goal, startDone, steps, bonus, mini, miniAt }, turn: where the loop is (choose.js),
+//          weak: { blockId: { at, n } } — when a weak block last began again by itself, and how often }
+const blankMega = () => ({ episode: 0, legs: 0, history: [], current: null });
 export async function getMega() {
   return { ...blankMega(), ...((await db.get('kv', 'mega'))?.value || {}) };
 }
@@ -64,7 +66,7 @@ export function legsOf(total, done) {
 
 /**
  * Today's episode. Minutes throughout:
- *   state 'new' | 'running' | 'complete', n, steps, mini, echoAt
+ *   state 'new' | 'running' | 'complete', n, steps, mini
  *   goal, progress — since the episode began
  *   total, left    — the whole study day (also what you did before the episode) and what is left of it
  *   full, fullLeft — the normal day and what is left of it, also while the short one (mini) is on
@@ -81,7 +83,7 @@ export async function episodeToday(plan) {
   if (!cur && done > 0 && done >= target) { // today's share is done outside the story: nothing left, more if you like
     const total = Math.ceil(done);
     return {
-      state: 'complete', n: m.episode + 1, goal: total, bonus: false, fresh, progress: done, steps: 0, mini: false, echoAt: 0,
+      state: 'complete', n: m.episode + 1, goal: total, bonus: false, fresh, progress: done, steps: 0, mini: false,
       total, full: total, left: 0, fullLeft: 0, ...legsOf(total, total),
     };
   }
@@ -93,7 +95,7 @@ export async function episodeToday(plan) {
   const goal = mini ? Math.ceil((cur.miniAt ?? start) - start) + MINI_EPISODE : normal;
   const out = {
     state: !cur ? 'new' : progress >= goal ? 'complete' : 'running',
-    n: cur ? cur.n : m.episode + 1, goal, bonus, fresh, progress, steps: cur?.steps || 0, mini, echoAt: cur?.echoAt || 0,
+    n: cur ? cur.n : m.episode + 1, goal, bonus, fresh, progress, steps: cur?.steps || 0, mini,
     total: Math.ceil(start + goal), full: Math.ceil(start + normal), left: Math.max(0, goal - progress),
     fullLeft: Math.max(0, normal - progress),
   };
@@ -108,7 +110,7 @@ export async function beginEpisode(ep, plan, { mini = false } = {}) {
   const startDone = plan.today.done;
   await updateMega((m) => ({
     ...m, episode: m.episode + 1,
-    current: { date: dayKey(), n: m.episode + 1, goal: ep.goal, startDone, steps: 0, bonus: ep.bonus, mini, echoAt: 0, ...(mini ? { miniAt: startDone } : {}) },
+    current: { date: dayKey(), n: m.episode + 1, goal: ep.goal, startDone, steps: 0, bonus: ep.bonus, mini, ...(mini ? { miniAt: startDone } : {}) },
   }));
 }
 
@@ -126,48 +128,45 @@ export async function growEpisode() {
   });
 }
 
-/** Small changes to today's episode (e.g. echoAt: the step after which the last questions were asked). */
+/** Small changes to today's episode (e.g. shownAt: when the last step was opened). */
 export async function patchEpisode(patch) {
   await updateMega((m) => (isToday(m) ? { ...m, current: { ...m.current, ...patch } } : null));
 }
 
-/** Remember what comes next, so tomorrow starts with that subject. The same next step is saved only once a day. */
-export async function saveNext({ subject, kind, block, n }) {
-  const of = `${kind}|${block?.id || ''}`;
-  await updateMega((x) => {
-    const c = x.cliff;
-    if (c?.date === dayKey() && c.n === n && c.of === of) return null;
-    return { ...x, cliff: { slot: subject.slot, n, of, date: dayKey() } };
+/** The questions to ask now, at most `limit`, weak subjects first: mistakes always, anything else as long as there is room for it. */
+export const questionsNow = (plan, limit = plan.rhythm.echoes, strength = null) => {
+  const slots = new Map(plan.subjects.filter((x) => !x.over).flatMap((x) => x.st.blocks.map((b) => [b.id, x.subject.slot])));
+  let n = limit; // as many as there is room for
+  while (n > FEWEST && !roomToAsk(plan, n)) n--;
+  const room = roomToAsk(plan, n);
+  return dueEchoes({
+    limit: room ? n : limit, only: new Set(slots.keys()), final: finalBlocks(plan.subjects), mistakesOnly: !room,
+    weakness: strength && ((id) => weakness(strength, slots.get(id))),
   });
-}
+};
 
-/** The questions to ask between two steps, at most `limit`: mistakes always, anything else as long as there is room for it. */
-export const questionsNow = (plan, limit = plan.rhythm.echoes) => dueEchoes({
-  limit, only: new Set(plan.subjects.filter((x) => !x.over).flatMap((x) => x.st.blocks.map((b) => b.id))),
-  final: finalBlocks(plan.subjects), mistakesOnly: !roomToAsk(plan, plan.rhythm.echoes),
-});
+/** What you answered to "go on or change the subject": the subject of the next new block. */
+export const pickSubject = (slot) => updateMega((m) => ({ ...m, turn: { ...m.turn, pick: { slot, at: Date.now() } } }));
+/** A round of questions was asked; skipped: no more of them before the next block. */
+export const roundDone = (skipped = false) => updateMega((m) => (skipped ? { ...m, turn: { ...m.turn, rounds: 99, skip: m.legs || 0 } } : afterStep(m, { kind: 'questions' }, Date.now())));
+/** "Not now" for a weak block that began again: the step is closed, and the block rests like after a restart. */
+export const undoWeak = (id) => updateMega((m) => ({ ...m, open: m.open?.blockId === id ? null : m.open, weak: { ...m.weak, [id]: { at: Date.now(), n: Math.max(0, (m.weak?.[id]?.n || 1) - 1) } } }));
 
-/** Start one step: remembers the subject (for variety) and counts the step. */
+/** Start one step: counts it and moves the loop on. A weak block begins again here; then it resolves to the function that undoes that. */
 export async function startStep(step) {
-  await updateMega((m) => {
-    const n = (m.legs || 0) + 1;
-    const id = step.block?.id || null;
-    const last = { review: 'lastReview', explain: 'lastExplain', oral: 'lastOral' }[step.kind];
-    return {
-      ...m, legs: n,
-      open: { date: dayKey(), at: Date.now(), kind: step.kind, href: step.href, blockId: id },
-      history: [...m.history, step.subject.slot].slice(-12),
-      blocks: id ? [...(m.blocks || []).filter((x) => x !== id), id].slice(-12) : m.blocks || [],
-      current: isToday(m) ? { ...m.current, steps: (m.current.steps || 0) + 1 } : m.current,
-      ...(last ? { [last]: n } : {}),
-    };
-  });
+  const undo = step.restart ? await restartBlock(step.block.id) : null;
+  await updateMega((m) => ({
+    ...afterStep(m, step, Date.now()),
+    open: { date: dayKey(), at: Date.now(), kind: step.kind, href: step.href, blockId: step.block?.id || null },
+    current: isToday(m) ? { ...m.current, steps: (m.current.steps || 0) + 1 } : m.current,
+  }));
+  return undo;
 }
 
 /** "Go on" with a block you picked yourself: its next step becomes the one of the Mega Story. Resolves to its address.
     x: the subject in the plan, next: { ...the step from blockWork(), block }. */
 export async function goOnWith(plan, x, next) {
-  const step = learnStep({}, { ...x, next }), ep = await episodeToday(plan);
+  const step = { ...learnStep({}, { ...x, next }), isNew: x.ready.some((r) => r.block.id === next.block.id) }, ep = await episodeToday(plan);
   if (ep.state === 'new') await beginEpisode(ep, plan);
   await startStep({ ...step, subject: x.subject });
   await patchEpisode({ shownAt: Date.now() });
@@ -234,31 +233,28 @@ export function nextReview(c) {
 
 /**
  * The next step. ctx = { config, subjects, prog, activity }. skip = subject slots to leave out this time.
- * prefer: the subject of last night's teaser, so it comes true. mini: a short day.
- * mega, now: another state and time than the saved one, to look ahead (preview.js).
+ * auto: don't ask "go on or change the subject" but take the highlighted one. mini: a short day.
+ * mega, now: another state and time than the saved one, to look ahead (preview.js); then no questions are looked up.
  * Returns { plan, episode } — episode: the step, null when nothing can be played. Then reason says why:
  *   'plan' (no plan yet), 'loading' (ready-made packs are on their way), 'rest' (what is left waits for tomorrow), 'empty'.
  */
-export async function nextStep(ctx, { skip = [], plan: given, mini = false, prefer = null, mega: state = null, now = Date.now() } = {}) {
+export async function nextStep(ctx, { skip = [], plan: given, mini = false, auto = false, mega: state = null, now = Date.now() } = {}) {
   const plan = given || await computePlan(ctx);
   if (!plan.ready) return { plan, episode: null, reason: 'plan' };
   const [mega, rhythm] = await Promise.all([state || getMega(), plan.rhythm || getRhythm()]);
-  const c = {
-    plan, prog: ctx.prog, mega, rhythm, now, mini, prefer,
-    allowed: (x) => !skip.includes(x.subject.slot),
-  };
+  const c = { plan, prog: ctx.prog, mega, rhythm, strength: null, now, mini, questions: null, allowed: (x) => !skip.includes(x.subject.slot) };
   const n = (mega.legs || 0) + 1;
-  const step = chooseStep(c, n);
+  const answer = ({ x, ...rest }) => ({ plan, episode: { ...rest, n, subject: x?.subject || null, ...(rest.kind === 'fresh' ? { nextReview: nextReview(c) } : {}) } });
+  // In the middle of a block the answer is clear, without looking up everything you ever answered.
+  const going = mini ? null : unfinished(c, n);
+  if (going && !plan.failed?.has(going.block.id)) return answer(going);
+  c.strength = plan.strength || await strengthOf(plan, ctx);
+  if (!state && rhythm.echoes && inRepetition(c)) c.questions = await questionsNow(plan, mini ? Math.min(2, rhythm.echoes) : rhythm.echoes, c.strength);
+  let step = chooseStep(c, n);
+  if (auto && step?.kind === 'choice') step = chooseStep({ ...c, mega: { ...mega, turn: { ...mega.turn, pick: { slot: step.x.subject.slot } } } }, n);
   if (!step) {
     const reason = plan.subjects.some((x) => x.blocksLeft) ? 'rest' : plan.subjects.some((x) => x.comingMinutes) ? 'loading' : 'empty';
     return { plan, episode: null, reason };
   }
-  return {
-    plan,
-    episode: {
-      n, kind: step.kind, subject: step.x.subject, title: step.title, label: step.label, href: step.href, min: step.min,
-      block: step.block || null, left: step.left || null, nextScene: step.nextScene || '',
-      ...(step.kind === 'fresh' ? { nextReview: nextReview(c) } : {}),
-    },
-  };
+  return answer(step);
 }

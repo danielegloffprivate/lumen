@@ -5,7 +5,7 @@ import { icon } from '../core/icons.js';
 import { slot } from '../core/look.js';
 import { dayKey, dateKey } from '../core/store.js';
 import { loadPlan, fmtMin } from '../matura/plan.js';
-import { episodeToday, nextStep, getMega, growEpisode, MINI_EPISODE } from '../matura/mega.js';
+import { episodeToday, nextStep, growEpisode, MINI_EPISODE } from '../matura/mega.js';
 import { onReady } from '../matura/readymade.js';
 import { getWins } from '../matura/wins.js';
 import { onSyncState } from '../sync/service.js';
@@ -65,8 +65,7 @@ export default async function home(root) {
       return;
     }
     const ep = await episodeToday(plan);
-    const cliff = ep.state === 'new' ? (await getMega()).cliff : null; // what last night announced comes first
-    const { episode: next, reason } = await nextStep(ctx, { plan, mini: ep.mini, prefer: cliff && cliff.date !== day ? cliff.slot : null });
+    const { episode: next, reason } = await nextStep(ctx, { plan, mini: ep.mini });
     const [open, round, won] = await Promise.all([
       describeOpen(prog, next, subjects), savedRound(), getWins().then((w) => winsText(w.week)),
     ]);
@@ -80,7 +79,7 @@ export default async function home(root) {
     if (round) put('Continue', round.state.title, `question ${Math.min(round.state.i + 1, round.entries.length)} of ${round.entries.length}`);
     else if (d) put(done ? 'If you like' : d.started ? 'Continue' : 'Next', lessonTitle(d.title), stepLine(d));
     else if (plan.subjects.some((s) => s.st.blocks.length)) {
-      put('Mega Story', reason === 'rest' ? 'The rest waits until tomorrow' : 'Everything is done', 'You are free for today');
+      put('Mega Story', reason === 'rest' ? 'The rest waits for another day' : 'Everything is done', 'You are free for today');
     } else put('Mega Story', 'Start your first story', navigator.onLine ? 'Your blocks load once, then it opens' : 'Needs the internet once');
 
     // Before the first blocks are here, the day has no real number yet.

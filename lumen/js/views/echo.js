@@ -1,4 +1,4 @@
-// A short round of single questions (questions that come back, the daily warm-up): one at a time, with the confidence tap.
+// A short round of single questions (questions that come back): one at a time, with the confidence tap.
 // Answers feed the spaced-repetition memory; the time counts as study time.
 // The round is kept as a draft after every answer: close the app in the middle, and it goes on at the same question.
 import { h, progressSteps, bar, rich, uid } from '../core/ui.js';
@@ -40,7 +40,7 @@ export function echoRound(stage, entries, { title = 'Questions that come back', 
   const body = h('div');
   const list = entries.map(({ item, lb, flag }) => ({ blockId: lb.id, key: item.key, flag }));
   const save = (next) => saveDraft(DRAFT, { list, i: kept = next, score, ms: timer.ms(), log, title, intro });
-  const note = (more) => logActivity({ id: log, type: 'echo', score: 0, max: 0, blockId: list[0]?.blockId || null, topicId: entries[0]?.lb.topicId || null, ...more });
+  const note = (more) => logActivity({ id: log, type: 'echo', round: true, score: 0, max: 0, blockId: list[0]?.blockId || null, topicId: entries[0]?.lb.topicId || null, ...more });
 
   function show() {
     if (i >= entries.length) return end();

@@ -16,7 +16,7 @@ This file is in a public repository. Keep personal details about the user out of
 Get the learner through the Schweizerische Maturitätsprüfung in all subjects. One long story leads through the material with a new episode every day: short lessons, exercises, exams, and questions that come back when they are due.
 
 What follows from that:
-- The Mega Story covers only Matura material. One tap starts it. There is no quick play.
+- The Mega Story covers only Matura material. One tap starts it. There is no quick play. Its structure is fixed (`matura/structure.js`): finish the started block, a weak block begins again, choose this Lernziel or another subject, repetition with the weakest subjects first, new block.
 - Teach before testing. Never ask for something no earlier block or episode has shown.
 - Never make an exam easier to fix a gap. Expand the lessons instead.
 - Material must stick: enough practice in each scene, and questions that return.
@@ -54,6 +54,7 @@ Once: `npm ci && npx playwright install chromium`. Needs Node 22.21 or newer and
 | Exercises changed | `npm run check:exercises` (about 20 minutes in one go: run the exercise folders or ids side by side) |
 | Lesson changed | `estimate_course.py`, then `build_index.py`, then `check_pack.py` on the changed files, all in `tools/found/`; also `coverage.py show <lernziel>`, which lists what the story teaches next to every exam question: does the story teach everything its exam asks? |
 | A game's name, text or minutes changed | `node tools/games.mjs` |
+| The order of the Mega Story changed | `node tools/simulate.mjs` (about 2 s per simulated day with all subjects; `--subjects` makes it quick) |
 | Try it by hand | `npm start`, then http://localhost:5174 |
 
 Passing checks do not prove that a lesson is right. That is the accuracy agents' job.

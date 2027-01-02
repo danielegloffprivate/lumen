@@ -14,7 +14,7 @@ js/
   core/             db (IndexedDB), store (topics, progress, settings), schema (format of a block), registry (plugins), router, layers
                     (what the phone's "back" closes), ui, memory (questions that come back), drafts (half-finished work), backup, update, errors,
                     look (the looks: switching, parts a look may draw)
-  matura/           model (what is covered and mastered), plan (minutes per day), mega + choose (Mega Story), rhythm (your changes to it),
+  matura/           model (what is covered and mastered), plan (minutes per day), structure + mega + choose (Mega Story), weak (what you struggle with), rhythm (your changes to it),
                     readymade + recut (ready-made lessons), course (order of learning), estimate, performance, journeys, repair, autosource, ai
   games/            minigames; maths/ and hands/ hold the bigger exercises; frame.js is the round they share
   math/             reading and checking typed answers (expr, ask, units, slips), exercise templates, formulas
@@ -43,8 +43,11 @@ Everything is stored on the device: topics, blocks, files and progress in Indexe
 
 ## Mega Story and plan
 - `matura/plan.js` turns the time until the exams into minutes per day, with a reserve. Minutes come from what is in a block (`estimate.js`) and from your own speed.
-- `matura/mega.js` runs the day's episode; `choose.js` picks the next step: which subject needs it most, one story after the other, then the block exam, now and then a review, "Teach it back" or an oral question. How often is set in "Edit Mega Story" (`rhythm.js`).
-- Inside a subject, blocks come easiest first but never before the ones they build on (`course.js`; maps in `data/course/`).
+- The structure of the story is fixed (`matura/structure.js`): 1. finish the block you started, 2. a weak block begins again, 3. you choose: this Lernziel or another subject, 4. repetition, weakest subjects first, 5. the new block, and again from 1 until the day's goal (with its 10 % on top) is reached. A new day goes on where the last one stopped. To change the order or a number, change that file; no saved data depends on it.
+- `choose.js` has one small function per rule, `mega.js` runs the day and saves where the loop is, `preview.js` looks ahead with the same rules. How much is repeated is set in "Edit Mega Story" (`rhythm.js`).
+- `weak.js` finds what you struggle with from the answers Lumen remembers anyway: a finished block of whose questions you knew less than 60 % on a later day, a Lernziel with the same, or an exam failed twice. Such a block begins again by itself, at most one a day while there are new ones, and rests a week after it.
+- `node tools/simulate.mjs` plays the whole story with an imagined learner, to see after a change whether everything is done before the exam.
+- Inside a subject, one Lernziel comes after the other, the easiest first but never before the ones it builds on (`course.js`; maps in `data/course/`).
 - Every answered question comes back: wrong → on the next study day, guessed → soon, right and sure → after 3, 7, 14, 30, 60 days (`core/memory.js`).
 - A block is complete when its exam is passed and, if it has calculations, when its exercises are secure (3 right in a row). A Lernziel is **covered** when a block teaches it and **mastered** when every block covering it is complete. The mock exam of a subject opens when all its Lernziele are mastered.
 

@@ -12,8 +12,8 @@
 // while its block has few waiting (PER_BLOCK). Mistakes always join. item = { box, n, wrong, last, ok, due, flag,
 // guess, fixed: when a mistake was put right on a later day, stuck: when it had been right three times, days apart }.
 import { db, onAnyChange } from './db.js';
-import { getBlock, getActivity, dayKey, addDays, DAY_STARTS, hiddenIds, progressMap } from './store.js';
-import { sample, shuffle } from './ui.js';
+import { getBlock, dayKey, addDays, DAY_STARTS, hiddenIds, progressMap } from './store.js';
+import { sample } from './ui.js';
 import { wrongOptions } from '../games/gaps.js';
 
 const DAY = 864e5;
@@ -216,7 +216,7 @@ async function askedScenes(blockId, items) {
 }
 
 // What is remembered of these blocks: Map id → items. Many blocks are read in one go, that is much faster on a phone.
-async function itemsFor(ids) {
+export async function memoryOf(ids) {
   const want = new Set(ids);
   const rows = ids.length > 20 ? await db.prefix('kv', memKey('')) : await Promise.all(ids.map((id) => db.get('kv', memKey(id))));
   return new Map(rows.filter(Boolean).map((r) => [r.key.slice(4), r.value?.items || {}]).filter(([id]) => want.has(id)));
@@ -232,7 +232,7 @@ export async function allItems() {
 export async function allMemory() {
   const [hidden, finished] = await Promise.all([hiddenIds(), finishedIds()]);
   const ids = finished.filter((id) => !hidden.blocks.has(id));
-  const all = await itemsFor(ids);
+  const all = await memoryOf(ids);
   const list = await Promise.all(ids.map(async (blockId) => {
     const items = all.get(blockId) || {};
     return { blockId, items: comingBack(items, await askedScenes(blockId, items)) };
@@ -259,6 +259,12 @@ const youngFirst = (a, b) => (a.s.box || 0) - (b.s.box || 0) || a.s.due - b.s.du
 const mistakesFirst = (now) => (a, b) => (b.s.flag === 'surprise') - (a.s.flag === 'surprise')
   || (now - b.s.due < DAY) - (now - a.s.due < DAY) || a.s.due - b.s.due;
 
+/** weakness: (blockId) => 0 … 1: a weak subject comes first, but what has waited long catches up with it. */
+const weakFirst = (weakness, now) => {
+  const score = (d) => ((0.2 + weakness(d.blockId)) * (1 + Math.max(0, now - d.s.due) / (7 * DAY))) / (1 + (d.s.box || 0));
+  return (a, b) => (b.s.flag === 'surprise') - (a.s.flag === 'surprise') || score(b) - score(a);
+};
+
 // The keys of a block's questions that can be asked, worked out once per block object.
 const keysOf = new WeakMap();
 const askable = (lb) => { if (!keysOf.has(lb)) keysOf.set(lb, new Set(itemsOf(lb).map((x) => x.key))); return keysOf.get(lb); };
@@ -270,7 +276,7 @@ const askable = (lb) => { if (!keysOf.has(lb)) keysOf.set(lb, new Set(itemsOf(lb
 async function onceMore(final) {
   if (!final?.length) return [];
   const finished = new Set(await finishedIds()), blocks = final.filter((f) => finished.has(f.lb.id)), out = [];
-  const all = await itemsFor(blocks.map((f) => f.lb.id));
+  const all = await memoryOf(blocks.map((f) => f.lb.id));
   for (const { lb, since } of blocks) {
     const list = Object.entries(all.get(lb.id) || {}).filter(([key]) => askable(lb).has(key));
     const again = list.filter(([, s]) => s.last < since)
@@ -291,17 +297,17 @@ export async function countWaiting({ now = Date.now(), only = null, final = null
 
 /** Questions to ask now, spread over different blocks: every mistake that is due, then the last round before an exam
     (final, see onceMore), then the rest that is due. mistakesOnly: there is no time for anything else. */
-export async function dueEchoes({ limit = 3, now = Date.now(), skipBlocks = [], only = null, final = null, mistakesOnly = false } = {}) {
+export async function dueEchoes({ limit = 3, now = Date.now(), skipBlocks = [], only = null, final = null, mistakesOnly = false, weakness = null } = {}) {
   const due = [];
   for (const { blockId, items } of await allMemory()) {
     if (skipBlocks.includes(blockId) || (only && !only.has(blockId))) continue;
     for (const [key, s] of Object.entries(items)) if (s.due <= now) due.push({ blockId, key, s });
   }
-  const missed = due.filter((d) => isMissed(d.s)).sort(mistakesFirst(now));
+  const missed = due.filter((d) => isMissed(d.s)).sort(weakness ? weakFirst(weakness, now) : mistakesFirst(now));
   const out = await resolve(missed, limit), has = (d) => out.some((o) => o.lb.id === d.blockId && o.item.key === d.key);
   if (mistakesOnly || out.length >= limit) return out;
   out.push(...await resolve((await onceMore(final)).filter((d) => !has(d)), limit - out.length));
-  const rest = due.filter((d) => !isMissed(d.s) && !has(d)).sort(youngFirst);
+  const rest = due.filter((d) => !isMissed(d.s) && !has(d)).sort(weakness ? weakFirst(weakness, now) : youngFirst);
   return out.length < limit ? [...out, ...await resolve(rest, limit - out.length)] : out;
 }
 export async function countDue(now = Date.now(), only = null) {
@@ -327,30 +333,4 @@ async function resolve(list, limit) {
     }
   }
   return out;
-}
-
-/**
- * Warm-up: questions about what you did on your last study day before today. Mistakes first, then guesses, then what
- * is due, then anything else you met that day; the blocks take turns inside each group.
- */
-export async function warmupItems(limit = 3, only = null) {
-  const today = dayKey(), now = Date.now();
-  const [{ blocks: hidden }, ids] = await Promise.all([hiddenIds(), finishedIds()]);
-  const finished = new Set(ids);
-  const log = (await getActivity()).filter((a) => a.day < today && a.blockId && finished.has(a.blockId) && !hidden.has(a.blockId) && (!only || only.has(a.blockId)));
-  if (!log.length) return { day: null, items: [] };
-  const lastDay = log[log.length - 1].day;
-  const blockIds = shuffle([...new Set(log.filter((a) => a.day === lastDay).map((a) => a.blockId))]);
-  const groups = [[], [], [], [], []];
-  for (const blockId of blockIds) {
-    const [lb, { items: seen }] = await Promise.all([getBlock(blockId), getMem(blockId)]);
-    let turn = 0;
-    for (const item of shuffle(itemsOf(lb))) {
-      const s = seen[item.key];
-      const g = isMissed(s) ? 0 : s?.guess ? 1 : s?.due && s.due <= now ? 2 : s && dayKey(new Date(s.last)) === lastDay ? 3 : 4;
-      groups[g].push({ item, lb, flag: s?.flag, turn: turn++ });
-    }
-  }
-  const items = groups.flatMap((g) => g.sort((a, b) => a.turn - b.turn)).slice(0, limit).map(({ turn, ...x }) => x);
-  return { day: lastDay, items };
 }
