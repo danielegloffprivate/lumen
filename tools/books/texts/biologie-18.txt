@@ -102,7 +102,7 @@ D Translation :: Übersetzung der mRNA in eine Kette aus Aminosäuren
 S Der genetische Code
 N Warum drei Basen? Mit einer Base gäbe es 4 Wörter, mit zwei $4^2=16$. Das reicht nicht für 20 Aminosäuren. Mit drei sind es $4^3=64$.
 N Der Code ist **redundant** (auch degeneriert): Für viele Aminosäuren gibt es mehrere Codons. Er ist aber **eindeutig**: Ein Codon steht für höchstens eine Aminosäure, sehr seltene Ausnahmen gibt es. Und er ist fast **universell**, also bei fast allen Lebewesen gleich.
-N Die **Codesonne** liest du von innen nach aussen: erste, zweite, dritte Base, dann die Aminosäure.
+N Die **Codesonne** zeigt den Code als Kreis statt als Tabelle. Du liest sie von innen nach aussen: erste, zweite, dritte Base, dann die Aminosäure.
 Q Was bedeutet: Der genetische Code ist redundant?
 + Mehrere Codons stehen für dieselbe Aminosäure
 - Ein Codon steht für mehrere Aminosäuren

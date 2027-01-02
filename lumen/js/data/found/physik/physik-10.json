@@ -461,7 +461,7 @@
      "overview": [
       "Eine schräge Kraft kannst du durch zwei Kräfte ersetzen, die senkrecht aufeinander stehen, zum Beispiel einen waagrechten und einen senkrechten Teil. Zusammen ergeben sie wieder die ursprüngliche Kraft.",
       "Dafür brauchst du das **rechtwinklige Dreieck**. Die längste Seite heisst Hypotenuse, hier die Kraft $F$. Die Seite, die am Winkel $\\alpha$ anliegt, heisst Ankathete. Die Seite gegenüber heisst Gegenkathete.",
-      "**Kosinus** ist Ankathete durch Hypotenuse, **Sinus** ist Gegenkathete durch Hypotenuse. Beide sind reine Zahlen zwischen $0$ und $1$, die der Taschenrechner kennt (Modus DEG für Grad). Misst du $\\alpha$ zum Boden, gilt $F_x=F\\cdot\\cos\\alpha$ und $F_y=F\\cdot\\sin\\alpha$."
+      "**Kosinus** ist Ankathete durch Hypotenuse, **Sinus** ist Gegenkathete durch Hypotenuse. Beide sind im rechtwinkligen Dreieck reine Zahlen zwischen $0$ und $1$ (über $90°$ wird der Kosinus negativ), die der Taschenrechner kennt (Modus DEG für Grad). Misst du $\\alpha$ zum Boden, gilt $F_x=F\\cdot\\cos\\alpha$ und $F_y=F\\cdot\\sin\\alpha$."
      ],
      "intro": {
       "hook": "Je steiler du an der Schlittenschnur ziehst, desto weniger bringt es nach vorn.",

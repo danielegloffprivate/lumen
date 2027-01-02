@@ -83,7 +83,7 @@ TPL 1:t1 ~1:t2
 FROM 1
 HOOK Auf deiner Stromrechnung stehen keine Joule und keine Volt, sondern Kilowattstunden.
 GOAL Du berechnest die umgesetzte Energie aus Spannung, Strom und Zeit und rechnest Kosten aus.
-T Die **Stromstärke** $I$ sagt, wie viel Ladung pro Sekunde fliesst (mehr dazu im nächsten Lernziel). In der Zeit $t$ kommt die Ladung $q=I\cdot t$ durch. Eingesetzt in $W=q\cdot U$: $W=U\cdot I\cdot t$.
+T Die **Stromstärke** $I$ sagt, wie viel Ladung pro Sekunde fliesst. In der Zeit $t$ kommt die Ladung $q=I\cdot t$ durch. Eingesetzt in $W=q\cdot U$: $W=U\cdot I\cdot t$.
 T Energie pro Zeit heisst **Leistung**: $P=\frac{W}{t}=U\cdot I$, in Watt. Also ist $W=P\cdot t$.
 T Im Haushalt zählt man in **Kilowattstunden**: $1\ \mathrm{kWh}$ ist die Energie, die ein Gerät mit $1000$ W in einer Stunde umsetzt. Das sind $1000\cdot 3600=3{,}6\cdot 10^{6}$ J, also $3{,}6$ MJ.
 K $W=U\cdot I\cdot t$ und $W=P\cdot t$

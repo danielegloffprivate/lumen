@@ -1555,7 +1555,7 @@
       }
      ],
      "overview": [
-      "Keplers Gesetze kennst du: (1) Planeten laufen auf **Ellipsen**, die Sonne steht in einem Brennpunkt. (2) Die Verbindungslinie Sonne–Planet, der **Fahrstrahl**, überstreicht in gleichen Zeiten gleiche Flächen. (3) $\\frac{T^2}{a^3}$ ist für alle Planeten gleich, mit der grossen Halbachse $a$.",
+      "Kepler fand drei Gesetze: (1) Planeten laufen auf **Ellipsen**, die Sonne steht in einem Brennpunkt. (2) Die Verbindungslinie Sonne–Planet, der **Fahrstrahl**, überstreicht in gleichen Zeiten gleiche Flächen. (3) $\\frac{T^2}{a^3}$ ist für alle Planeten gleich, mit der grossen Halbachse $a$.",
       "Warum gilt das zweite? Die Schwerkraft zeigt immer zur Sonne. Sie hat also keinen Hebelarm und erzeugt **kein Drehmoment** um die Sonne. Darum bleibt der **Drehimpuls** $L=m\\,r\\,v_\\perp$ erhalten. $v_\\perp$ ist der Anteil der Geschwindigkeit quer zum Fahrstrahl.",
       "In der kurzen Zeit $\\mathrm dt$ überstreicht der Fahrstrahl ein schmales Dreieck mit Grundseite $r$ und Höhe $v_\\perp\\mathrm dt$: $\\mathrm dA=\\frac12r\\,v_\\perp\\,\\mathrm dt=\\frac{L}{2m}\\,\\mathrm dt$. Ist $L$ konstant, ist auch die überstrichene Fläche pro Zeit konstant.",
       "Im sonnennächsten Punkt (**Perihel**) und im sonnenfernsten (**Aphel**) steht $\\vec v$ senkrecht auf dem Fahrstrahl. Dort gilt einfach $r_Pv_P=r_Av_A$. Die grosse Halbachse ist der Mittelwert $a=\\frac{r_P+r_A}{2}$."

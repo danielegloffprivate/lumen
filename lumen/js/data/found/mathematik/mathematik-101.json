@@ -306,7 +306,7 @@
        {
         "name": "Anzahl der Ereignisse",
         "latex": "2^n",
-        "explain": "Bei $n$ Ergebnissen. Jedes Ergebnis gehört zum Ereignis oder nicht, das sind $n$-mal zwei Möglichkeiten."
+        "explain": "Bei $n$ Ergebnissen. Jedes Ergebnis gehört zum Ereignis oder nicht, das sind jedes Mal zwei Möglichkeiten: $2\\cdot 2\\cdot\\ldots\\cdot 2=2^n$."
        }
       ],
       "workedExamples": [],

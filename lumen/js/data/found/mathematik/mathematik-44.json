@@ -693,7 +693,7 @@
      ],
      "overview": [
       "Ist die **Steigung $m$** gegeben, löst du zuerst $f'(x)=m$. Jede Lösung ist eine Berührstelle. Danach geht es weiter wie gewohnt. Parallel zu einer Geraden heisst: gleiche Steigung wie diese Gerade. Waagrecht heisst $m=0$.",
-      "Die **Wendetangente** ist die Tangente im Wendepunkt. Die Berührstelle findest du mit $f''(x)=0$.",
+      "Die **Wendetangente** ist die Tangente im Wendepunkt. Dort wechselt der Graph von einer Links- in eine Rechtskurve oder umgekehrt. Die Berührstelle findest du mit $f''(x)=0$.",
       "Liegt ein Punkt $Q$ **nicht auf dem Graphen**, nennst du die unbekannte Berührstelle $u$. Schreibe die Tangente mit $u$ auf und setze $Q$ ein. Das gibt eine Gleichung für $u$."
      ],
      "intro": {

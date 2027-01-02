@@ -84,7 +84,7 @@ FROM 1
 HOOK Manchmal kennst du nur die Steigung oder einen Punkt ausserhalb. Dann suchst du zuerst die Berührstelle.
 GOAL Du bestimmst Tangenten mit gegebener Steigung, Wendetangenten und Tangenten durch einen Punkt ausserhalb des Graphen.
 T Ist die **Steigung $m$** gegeben, löst du zuerst $f'(x)=m$. Jede Lösung ist eine Berührstelle. Danach geht es weiter wie gewohnt. Parallel zu einer Geraden heisst: gleiche Steigung wie diese Gerade. Waagrecht heisst $m=0$.
-T Die **Wendetangente** ist die Tangente im Wendepunkt. Die Berührstelle findest du mit $f''(x)=0$.
+T Die **Wendetangente** ist die Tangente im Wendepunkt. Dort wechselt der Graph von einer Links- in eine Rechtskurve oder umgekehrt. Die Berührstelle findest du mit $f''(x)=0$.
 T Liegt ein Punkt $Q$ **nicht auf dem Graphen**, nennst du die unbekannte Berührstelle $u$. Schreibe die Tangente mit $u$ auf und setze $Q$ ein. Das gibt eine Gleichung für $u$.
 K Gegebene Steigung: $f'(x)=m$ lösen.
 K Wendetangente: zuerst $f''(x)=0$ lösen.

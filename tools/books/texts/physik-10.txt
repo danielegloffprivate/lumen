@@ -77,7 +77,7 @@ HOOK Je steiler du an der Schlittenschnur ziehst, desto weniger bringt es nach v
 GOAL Du zerlegst eine schräge Kraft mit Sinus und Kosinus in zwei Teile.
 T Eine schräge Kraft kannst du durch zwei Kräfte ersetzen, die senkrecht aufeinander stehen, zum Beispiel einen waagrechten und einen senkrechten Teil. Zusammen ergeben sie wieder die ursprüngliche Kraft.
 T Dafür brauchst du das **rechtwinklige Dreieck**. Die längste Seite heisst Hypotenuse, hier die Kraft $F$. Die Seite, die am Winkel $\alpha$ anliegt, heisst Ankathete. Die Seite gegenüber heisst Gegenkathete.
-T **Kosinus** ist Ankathete durch Hypotenuse, **Sinus** ist Gegenkathete durch Hypotenuse. Beide sind reine Zahlen zwischen $0$ und $1$, die der Taschenrechner kennt (Modus DEG für Grad). Misst du $\alpha$ zum Boden, gilt $F_x=F\cdot\cos\alpha$ und $F_y=F\cdot\sin\alpha$.
+T **Kosinus** ist Ankathete durch Hypotenuse, **Sinus** ist Gegenkathete durch Hypotenuse. Beide sind im rechtwinkligen Dreieck reine Zahlen zwischen $0$ und $1$ (über $90°$ wird der Kosinus negativ), die der Taschenrechner kennt (Modus DEG für Grad). Misst du $\alpha$ zum Boden, gilt $F_x=F\cdot\cos\alpha$ und $F_y=F\cdot\sin\alpha$.
 K Anliegend: Kosinus. Gegenüber: Sinus.
 K $\sin 30°=0{,}5$ und $\cos 60°=0{,}5$ sind gute Kontrollwerte.
 E Schlitten :: $F=50\ \mathrm{N}$ unter $30°$: waagrecht $50\cdot\cos 30°\approx 43{,}3\ \mathrm{N}$, senkrecht $50\cdot\sin 30°=25\ \mathrm{N}$

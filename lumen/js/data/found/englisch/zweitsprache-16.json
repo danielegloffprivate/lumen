@@ -40,6 +40,11 @@
     "kind": "url",
     "name": "Wikipedia – Amerikanische Literatur",
     "url": "https://de.wikipedia.org/wiki/Amerikanische_Literatur"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – John Winthrop",
+    "url": "https://de.wikipedia.org/wiki/John_Winthrop"
    }
   ]
  },
@@ -508,11 +513,15 @@
       {
        "source": 7,
        "location": "Wikipedia – Amerikanische Literatur, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – John Winthrop, CC BY-SA 4.0"
       }
      ],
      "overview": [
       "**The idea.** Everybody can reach a better life through **hard work**, no matter where they come from. The writer **James Truslow Adams** made the term popular in 1931 in his book *The Epic of America*.",
-      "**The roots.** In 1620 the **Puritans** crossed the sea on the *Mayflower*. They wanted to build a model society, “a **city upon a hill**”. In **1776** the Declaration of Independence named the rights to “Life, **Liberty** and the pursuit of Happiness”.",
+      "**The roots.** In 1620 the **Pilgrims**, strict Protestants, crossed the sea on the *Mayflower*. In 1630 a large group of **Puritans** followed. Their leader John Winthrop wanted to build a model society, “a **city upon a hill**”. In **1776** the Declaration of Independence named the rights to “Life, **Liberty** and the pursuit of Happiness”.",
       "**The new American.** In 1782 Crèvecœur wrote that the American is a “new man, who acts upon new principles”. Millions of immigrants hoped to leave poverty and old rules behind. **Benjamin Franklin** praised industry (Fleiss) and frugality (Sparsamkeit).",
       "**The other side.** Native Americans lost their land. Enslaved Africans had no part in the dream. Today it is **harder** to rise from poor to rich in the USA than in many countries of Western Europe. Writers show the dream **breaking**: *The Great Gatsby*, *Of Mice and Men*, *Death of a Salesman*."
      ],
@@ -666,7 +675,7 @@
      ],
      "sequences": [
       {
-       "prompt": "From the Puritans to the critics",
+       "prompt": "From the Pilgrims to the critics",
        "items": [
         "The Mayflower crosses the ocean",
         "The Declaration of Independence",

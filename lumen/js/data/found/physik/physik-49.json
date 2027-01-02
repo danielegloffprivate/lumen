@@ -252,7 +252,7 @@
        {
         "name": "Zeit aus dem Restanteil",
         "latex": "t=T_{1/2}\\cdot\\frac{\\ln\\left(\\frac{N_0}{N}\\right)}{\\ln 2}",
-        "explain": "Für Anteile, die keine glatten Halbierungen sind."
+        "explain": "Für Anteile, die keine glatten Halbierungen sind. $\\ln$ ist der natürliche Logarithmus (Taste ln). Er holt den Exponenten herunter."
        }
       ],
       "workedExamples": [

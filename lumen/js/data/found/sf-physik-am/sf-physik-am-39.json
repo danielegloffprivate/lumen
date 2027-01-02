@@ -39,7 +39,7 @@
      ],
      "overview": [
       "Du wiederholst einen Versuch $n$-mal unabhängig, jedes Mal mit derselben unbekannten Erfolgswahrscheinlichkeit $p$. Die Anzahl Erfolge ist $k$. Die beste einzelne Schätzung ist der Anteil in der Stichprobe: $\\hat p=\\frac kn$.",
-      "Eine andere Stichprobe gäbe einen etwas anderen Anteil. Wie stark $\\hat p$ schwankt, sagt der **Standardfehler** $\\sqrt{\\frac{\\hat p\\,(1-\\hat p)}{n}}$. Er stammt von der Standardabweichung der Binomialverteilung $\\sqrt{np(1-p)}$, geteilt durch $n$.",
+      "Eine andere Stichprobe gäbe einen etwas anderen Anteil. Wie stark $\\hat p$ schwankt, sagt der **Standardfehler** $\\sqrt{\\frac{\\hat p\\,(1-\\hat p)}{n}}$. Er stammt von der Binomialverteilung (Wahrscheinlichkeiten für die Anzahl Erfolge): Ihre Standardabweichung $\\sqrt{np(1-p)}$ wird durch $n$ geteilt.",
       "Für grosses $n$ ist die Verteilung von $\\hat p$ fast eine Glockenkurve. Bei ihr liegen $95\\,\\%$ der Werte höchstens $1{,}96$ Standardabweichungen von der Mitte entfernt. Darum nimmst du $\\hat p\\pm 1{,}96$ Standardfehler. Das ist das **Wald-Intervall**, ein Vertrauensintervall (Konfidenzintervall).",
       "Die $95\\,\\%$ beschreiben das **Verfahren**: Nähme man sehr viele Stichproben und rechnete jedes Mal ein Intervall aus, würden etwa $95\\,\\%$ dieser Intervalle das wahre $p$ enthalten."
      ],
@@ -968,7 +968,7 @@
        {
         "name": "Clopper-Pearson für $95\\,\\%$",
         "latex": "P(X\\le k;\\,p_o)=0{,}025,\\quad P(X\\ge k;\\,p_u)=0{,}025",
-        "explain": "$X$ ist binomialverteilt mit $n$ Versuchen."
+        "explain": "$X$ ist die Anzahl Erfolge bei $n$ Versuchen. $P(X\\le k;\\,p_o)$: Wahrscheinlichkeit für höchstens $k$ Erfolge, wenn $p=p_o$ ist."
        },
        {
         "name": "Wilson-Intervall",

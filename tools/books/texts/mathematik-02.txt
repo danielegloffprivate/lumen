@@ -86,7 +86,7 @@ K $D>0$: zwei Lösungen. $D=0$: eine. $D<0$: keine reelle Lösung.
 K Negative Zahlen beim Einsetzen in Klammern schreiben.
 E Keine Lösung :: $2x^2+x+1=0$: $D=1^2-4\cdot 2\cdot 1=-7<0$
 D Diskriminante :: der Ausdruck $b^2-4ac$ unter der Wurzel der Lösungsformel
-D reelle Lösung :: Lösung, die auf dem Zahlenstrahl liegt
+D reelle Lösung :: Lösung, die auf der Zahlengeraden liegt
 D doppelte Lösung :: die einzige Lösung im Fall $D=0$
 M Diskriminante :: D = b^2-4ac :: Ihr Vorzeichen zeigt die Anzahl der reellen Lösungen.
 S Die Diskriminante berechnen

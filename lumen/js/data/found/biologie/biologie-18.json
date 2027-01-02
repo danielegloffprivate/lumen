@@ -322,7 +322,7 @@
         "narration": [
          "Warum drei Basen? Mit einer Base gäbe es 4 Wörter, mit zwei $4^2=16$. Das reicht nicht für 20 Aminosäuren. Mit drei sind es $4^3=64$.",
          "Der Code ist **redundant** (auch degeneriert): Für viele Aminosäuren gibt es mehrere Codons. Er ist aber **eindeutig**: Ein Codon steht für höchstens eine Aminosäure, sehr seltene Ausnahmen gibt es. Und er ist fast **universell**, also bei fast allen Lebewesen gleich.",
-         "Die **Codesonne** liest du von innen nach aussen: erste, zweite, dritte Base, dann die Aminosäure."
+         "Die **Codesonne** zeigt den Code als Kreis statt als Tabelle. Du liest sie von innen nach aussen: erste, zweite, dritte Base, dann die Aminosäure."
         ],
         "challenge": {
          "prompt": "Was bedeutet: Der genetische Code ist redundant?",

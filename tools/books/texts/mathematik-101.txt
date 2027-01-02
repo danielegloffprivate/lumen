@@ -24,7 +24,7 @@ D Ereignis :: Menge von Ergebnissen, also eine Teilmenge von $\Omega$
 D sicheres Ereignis :: Ereignis, das immer eintritt; es enthält alle Ergebnisse
 D unmögliches Ereignis :: Ereignis, das nie eintritt; es enthält kein Ergebnis und heisst $\{\}$ oder $\emptyset$
 M Ergebnisraum beim Würfel :: \Omega=\{1;2;3;4;5;6\} :: Die geschweiften Klammern bedeuten: Menge.
-M Anzahl der Ereignisse :: 2^n :: Bei $n$ Ergebnissen. Jedes Ergebnis gehört zum Ereignis oder nicht, das sind $n$-mal zwei Möglichkeiten.
+M Anzahl der Ereignisse :: 2^n :: Bei $n$ Ergebnissen. Jedes Ergebnis gehört zum Ereignis oder nicht, das sind jedes Mal zwei Möglichkeiten: $2\cdot 2\cdot\ldots\cdot 2=2^n$.
 S Ist es ein Zufallsexperiment?
 N Eine Münze werfen: Der Ausgang ist offen, es gibt Kopf und Zahl, und du kannst beliebig oft werfen. Das ist ein Zufallsexperiment.
 N Ein Fussballspiel tippen: Der Ausgang ist offen. Aber dasselbe Spiel lässt sich nie **unter gleichen Bedingungen** wiederholen. Nach unserer Definition ist das kein Zufallsexperiment.

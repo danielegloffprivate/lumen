@@ -10,9 +10,9 @@ FROM 1 2
 HOOK Alle Menschen haben dasselbe Gen für die Blutgruppe. Trotzdem gibt es verschiedene Blutgruppen.
 GOAL Du definierst Gen, Genort und Allel und ordnest sie auf dem Chromosom ein.
 T Ein **Gen** ist ein Abschnitt der DNA mit einer bestimmten Information. Meist ist es der Bauplan für ein **Protein**. Proteine bewirken dann Merkmale.
-T Jedes Gen hat seinen festen Platz auf einem Chromosom, den **Genort**. Auf homologen Chromosomen liegt dasselbe Gen am gleichen Ort.
+T Jedes Gen hat seinen festen Platz auf einem Chromosom, den **Genort**. Auf homologen Chromosomen, also den zwei Partnern eines Paares, liegt dasselbe Gen am gleichen Ort.
 T Von vielen Genen gibt es Varianten mit leicht anderer Basenfolge. Sie heissen **Allele**. Das Gen ist das «Thema», das Allel die «Ausgabe» davon.
-T Von jedem Gen auf den Autosomen hast du **zwei Allele**, eines von der Mutter und eines vom Vater. Sie können gleich oder verschieden sein.
+T Von jedem Gen auf den Autosomen (allen Chromosomen ausser X und Y) hast du **zwei Allele**, eines von der Mutter und eines vom Vater. Sie können gleich oder verschieden sein.
 K Gen = Abschnitt der DNA. Allel = Variante dieses Gens.
 K Zwei Allele pro Gen: gleich = reinerbig, verschieden = mischerbig.
 E Blütenfarbe :: Das Gen bestimmt die Blütenfarbe. Seine Allele heissen zum Beispiel R (rot) und W (weiss).

@@ -501,7 +501,7 @@
       "Vergleiche zwei Gleichungen für dasselbe Gas: $pV=\\frac13Nm\\overline{v^2}=\\frac23N\\,\\overline{E}_{kin}$ aus dem Modell und $pV=N\\,k_B\\,T$ aus der Messung. Daraus folgt $\\overline{E}_{kin}=\\frac32\\,k_B\\,T$. $k_B=1{,}38\\cdot 10^{-23}\\ \\mathrm{J/K}$ heisst **Boltzmann-Konstante**.",
       "Die **absolute Temperatur** $T$ in Kelvin ist also ein Mass für die mittlere Bewegungsenergie eines Teilchens. Bei gleicher Temperatur haben leichte und schwere Teilchen gleich viel davon. Darum sind die leichten **schneller**: $\\sqrt{\\overline{v^2}}=\\sqrt{\\frac{3k_BT}{m}}$.",
       "Ein **Freiheitsgrad** ist eine unabhängige Art, Energie aufzunehmen. Einatomige Gase haben $f=3$: Flug in drei Richtungen. Zweiatomige wie $N_2$ und $O_2$ können sich dazu um zwei Achsen drehen, also $f=5$. Auf jeden Freiheitsgrad entfällt im Mittel $\\frac12k_BT$ pro Teilchen.",
-      "Die **innere Energie** $U$ eines idealen Gases ist die Summe aller dieser Energien: $U=\\frac f2\\,N\\,k_B\\,T=\\frac f2\\,n\\,R\\,T$. Sie hängt nur von der Temperatur und der Stoffmenge ab, nicht vom Volumen."
+      "Die **innere Energie** $U$ eines idealen Gases ist die Summe aller dieser Energien: $U=\\frac f2\\,N\\,k_B\\,T=\\frac f2\\,n\\,R\\,T$. $n$ ist die Stoffmenge: $1$ mol sind $6{,}022\\cdot 10^{23}$ Teilchen. Sie hängt nur von der Temperatur und der Stoffmenge ab, nicht vom Volumen."
      ],
      "intro": {
       "hook": "Wärme ist kein Stoff. Ein heisses Gas ist einfach eines, dessen Teilchen schneller sind.",

@@ -34,7 +34,7 @@
       }
      ],
      "overview": [
-      "Die **Feldstärke** ist ein Vektor: $\\vec E=\\frac{\\vec F}{q}$, die Kraft auf eine kleine positive **Probeladung** $q$ geteilt durch $q$. Die Einheit ist $\\mathrm{N/C}=\\mathrm{V/m}$. Eine Punktladung $Q$ erzeugt im Abstand $r$ den Betrag $E=\\frac{1}{4\\pi\\varepsilon_0}\\cdot\\frac{|Q|}{r^2}$. Bei $Q>0$ zeigt $\\vec E$ von ihr weg, bei $Q<0$ zu ihr hin.",
+      "Ladungen (Einheit Coulomb, C) üben Kräfte aufeinander aus. Den Raum, in dem diese Kräfte wirken, nennt man elektrisches **Feld**. Die **Feldstärke** ist ein Vektor: $\\vec E=\\frac{\\vec F}{q}$, die Kraft auf eine kleine positive **Probeladung** $q$ geteilt durch $q$. Die Einheit ist $\\mathrm{N/C}=\\mathrm{V/m}$. Eine Punktladung $Q$ erzeugt im Abstand $r$ den Betrag $E=\\frac{1}{4\\pi\\varepsilon_0}\\cdot\\frac{|Q|}{r^2}$. Bei $Q>0$ zeigt $\\vec E$ von ihr weg, bei $Q<0$ zu ihr hin.",
       "Bei mehreren Ladungen gilt das **Superpositionsprinzip**: $\\vec E=\\vec E_1+\\vec E_2+\\dots$ Jede Ladung erzeugt ihr Feld so, als wären die anderen nicht da. Addiert werden **Vektoren**, nicht Beträge.",
       "Als Vektor geschrieben: $\\vec E=\\frac{1}{4\\pi\\varepsilon_0}\\cdot\\frac{Q}{r^3}\\,\\vec r$, mit $\\vec r$ von der Ladung zum betrachteten Punkt. $\\frac{\\vec r}{r}$ ist ein Pfeil der Länge $1$ und gibt nur die Richtung an.",
       "Zwei gleich grosse, entgegengesetzte Ladungen bilden einen **Dipol**. Auf der Mitte zwischen ihnen verstärken sich die Felder, denn beide zeigen zur negativen Ladung. Bei zwei gleichen Ladungen heben sie sich dort auf."

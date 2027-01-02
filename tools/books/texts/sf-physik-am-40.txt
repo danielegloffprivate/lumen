@@ -167,7 +167,7 @@ HOOK Zins jeden Monat, jeden Tag, jede Sekunde: Wächst das Geld dann unbegrenzt
 GOAL Du rechnest mit mehreren Zinsterminen pro Jahr, mit dem Effektivzins und mit stetiger Verzinsung.
 T Manchmal wird der Zins mehrmals pro Jahr gutgeschrieben, $m$-mal. Der angegebene Jahreszins heisst dann **nominal**. Pro Termin gibt es $\frac im$, und in $n$ Jahren gibt es $m\cdot n$ Termine: $K_n=K_0\left(1+\frac im\right)^{m n}$.
 T Weil der Zins unterwegs schon mitverzinst wird, kommt pro Jahr etwas mehr heraus als der nominale Zins. Der **effektive Jahreszins** $i_{\text{eff}}=\left(1+\frac im\right)^m-1$ sagt, wie viel es wirklich ist. Nur effektive Zinssätze darfst du direkt vergleichen.
-T Lässt du $m$ immer grösser werden, strebt $\left(1+\frac im\right)^{m}$ gegen $e^{i}$. Das ist die **stetige Verzinsung**: $K(t)=K_0\,e^{it}$. Sie passt zur DGL $K'=i\,K$: Das Kapital wächst in jedem Augenblick proportional zu sich selbst.
+T Lässt du $m$ immer grösser werden, strebt $\left(1+\frac im\right)^{m}$ gegen $e^{i}$, mit der Eulerschen Zahl $e\approx 2{,}718$. Das ist die **stetige Verzinsung**: $K(t)=K_0\,e^{it}$. Sie passt zur DGL $K'=i\,K$: Das Kapital wächst in jedem Augenblick proportional zu sich selbst.
 K Pro Termin $\frac im$, dafür $m\cdot n$ Termine.
 K Vergleichen: effektiver Jahreszins.
 K Unendlich viele Termine: $e^{it}$.

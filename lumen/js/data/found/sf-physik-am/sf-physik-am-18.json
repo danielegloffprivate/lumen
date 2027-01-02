@@ -35,7 +35,7 @@
      ],
      "overview": [
       "Ströme erzeugen Magnetfelder. Der **Satz von Ampère** (auch Durchflutungsgesetz) sagt, wie viel: Gehst du in Gedanken einmal auf einem **geschlossenen Weg** herum und summierst überall den Feldanteil in Wegrichtung, bekommst du den Strom, der durch die umrandete Fläche fliesst: $\\oint\\vec H\\cdot\\mathrm d\\vec s=I_{innen}$.",
-      "$\\vec H$ heisst **magnetische Feldstärke**, Einheit $\\mathrm{A/m}$. In Luft und Vakuum hängt sie einfach mit der bekannten Flussdichte zusammen: $\\vec B=\\mu_0\\vec H$, mit $\\mu_0\\approx 1{,}257\\cdot 10^{-6}\\ \\mathrm{T\\,m/A}$. Steckt Eisen im Feld, ist $B=\\mu_0\\mu_rH$, und $\\mu_r$ kann mehrere Tausend betragen.",
+      "$\\vec H$ heisst **magnetische Feldstärke**, Einheit $\\mathrm{A/m}$. In Luft und Vakuum hängt sie einfach mit der Flussdichte $\\vec B$ (Einheit Tesla) zusammen, welche die Kraft auf bewegte Ladungen bestimmt: $\\vec B=\\mu_0\\vec H$, mit $\\mu_0\\approx 1{,}257\\cdot 10^{-6}\\ \\mathrm{T\\,m/A}$. Steckt Eisen im Feld, ist $B=\\mu_0\\mu_rH$, und $\\mu_r$ kann mehrere Tausend betragen.",
       "**Draht:** Die Feldlinien sind Kreise um den Draht. Wähle als Weg einen solchen Kreis mit Radius $r$. Aus Symmetrie ist $H$ darauf überall gleich gross und zeigt längs des Wegs. Also $H\\cdot 2\\pi r=I$ und $H=\\frac{I}{2\\pi r}$.",
       "Die Richtung gibt die rechte Hand: Daumen in Stromrichtung, die gekrümmten Finger zeigen die Feldrichtung. Ströme in Gegenrichtung zählen in $I_{innen}$ **negativ**. Ströme ausserhalb des Wegs tragen zur Summe nichts bei."
      ],

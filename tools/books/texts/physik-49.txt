@@ -19,7 +19,7 @@ D Aktivität :: Anzahl Zerfälle pro Sekunde; Zeichen $A$, Einheit Becquerel
 D Becquerel :: Einheit der Aktivität, $1\ \mathrm{Bq}$ ist ein Zerfall pro Sekunde
 D Nuklid :: Kernsorte mit bestimmter Protonen- und Neutronenzahl
 M Zerfallsgesetz :: N=N_0\cdot\left(\frac{1}{2}\right)^{\frac{t}{T_{1/2}}} :: $N_0$ Anzahl am Anfang, $t$ vergangene Zeit.
-M Zeit aus dem Restanteil :: t=T_{1/2}\cdot\frac{\ln\left(\frac{N_0}{N}\right)}{\ln 2} :: Für Anteile, die keine glatten Halbierungen sind.
+M Zeit aus dem Restanteil :: t=T_{1/2}\cdot\frac{\ln\left(\frac{N_0}{N}\right)}{\ln 2} :: Für Anteile, die keine glatten Halbierungen sind. $\ln$ ist der natürliche Logarithmus (Taste ln). Er holt den Exponenten herunter.
 B Wie alt ist das Holz? :: Ein Holzstück enthält noch $25$ Prozent des ursprünglichen Kohlenstoff-14 ($T_{1/2}=5730$ Jahre). Wie alt ist es? :: $11\,460$ Jahre
 B> Wie oft wurde halbiert? :: 0{,}25=\left(\frac{1}{2}\right)^2
 B> Also zwei Halbwertszeiten. :: t=2\cdot 5730

@@ -155,7 +155,7 @@ TPL 2:t1 2:t3 2:t7 2:h2 2:h3
 FROM 4
 HOOK Die Erde ist im Januar am schnellsten unterwegs. Genau dann ist sie der Sonne am nächsten.
 GOAL Du begründest den Flächensatz mit dem Drehimpuls und rechnest mit Ellipsenbahnen.
-T Keplers Gesetze kennst du: (1) Planeten laufen auf **Ellipsen**, die Sonne steht in einem Brennpunkt. (2) Die Verbindungslinie Sonne–Planet, der **Fahrstrahl**, überstreicht in gleichen Zeiten gleiche Flächen. (3) $\frac{T^2}{a^3}$ ist für alle Planeten gleich, mit der grossen Halbachse $a$.
+T Kepler fand drei Gesetze: (1) Planeten laufen auf **Ellipsen**, die Sonne steht in einem Brennpunkt. (2) Die Verbindungslinie Sonne–Planet, der **Fahrstrahl**, überstreicht in gleichen Zeiten gleiche Flächen. (3) $\frac{T^2}{a^3}$ ist für alle Planeten gleich, mit der grossen Halbachse $a$.
 T Warum gilt das zweite? Die Schwerkraft zeigt immer zur Sonne. Sie hat also keinen Hebelarm und erzeugt **kein Drehmoment** um die Sonne. Darum bleibt der **Drehimpuls** $L=m\,r\,v_\perp$ erhalten. $v_\perp$ ist der Anteil der Geschwindigkeit quer zum Fahrstrahl.
 T In der kurzen Zeit $\mathrm dt$ überstreicht der Fahrstrahl ein schmales Dreieck mit Grundseite $r$ und Höhe $v_\perp\mathrm dt$: $\mathrm dA=\frac12r\,v_\perp\,\mathrm dt=\frac{L}{2m}\,\mathrm dt$. Ist $L$ konstant, ist auch die überstrichene Fläche pro Zeit konstant.
 T Im sonnennächsten Punkt (**Perihel**) und im sonnenfernsten (**Aphel**) steht $\vec v$ senkrecht auf dem Fahrstrahl. Dort gilt einfach $r_Pv_P=r_Av_A$. Die grosse Halbachse ist der Mittelwert $a=\frac{r_P+r_A}{2}$.

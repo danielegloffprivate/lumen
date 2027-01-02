@@ -7,7 +7,7 @@ LIC CC BY-SA 4.0
 FROM 1
 HOOK Eine Billardkugel trifft eine zweite genau in der Mitte. Sie bleibt stehen, und die andere rollt mit ihrem Tempo weiter.
 GOAL Du berechnest beide Geschwindigkeiten nach einem elastischen Stoss.
-T Ein Stoss ist **zentral** (gerade), wenn sich alles auf einer Geraden abspielt. Dann genügt ein Vorzeichen für die Richtung. Der Impuls bleibt bei jedem Stoss erhalten: $m_1v_1+m_2v_2=m_1u_1+m_2u_2$. $v$ steht für vorher, $u$ für nachher.
+T Ein Stoss ist **zentral** (gerade), wenn sich alles auf einer Geraden abspielt. Dann genügt ein Vorzeichen für die Richtung. Der Impuls (Masse mal Geschwindigkeit) bleibt bei jedem Stoss erhalten: $m_1v_1+m_2v_2=m_1u_1+m_2u_2$. $v$ steht für vorher, $u$ für nachher.
 T Beim **vollkommen elastischen Stoss** bleibt zusätzlich die kinetische Energie erhalten: $\frac12m_1v_1^2+\frac12m_2v_2^2=\frac12m_1u_1^2+\frac12m_2u_2^2$. Zwei Gleichungen, zwei Unbekannte: $u_1$ und $u_2$ sind damit bestimmt.
 T Die Quadrate wird man los: Ordne beide Gleichungen nach den Massen und teile die zweite durch die erste. Es bleibt $v_1+u_1=v_2+u_2$. Anders geschrieben: $v_1-v_2=-(u_1-u_2)$. Das **relative Tempo** ist vorher und nachher gleich gross, nur umgedreht.
 T Mit dem Impulssatz folgt $u_1=\frac{(m_1-m_2)v_1+2m_2v_2}{m_1+m_2}$ und $u_2=\frac{(m_2-m_1)v_2+2m_1v_1}{m_1+m_2}$.

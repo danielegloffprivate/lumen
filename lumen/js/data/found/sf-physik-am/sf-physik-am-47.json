@@ -845,7 +845,7 @@
      ],
      "overview": [
       "Teilst du $5$ Brote auf $6$ Personen auf, bekommt jede $\\frac56$. Statt jedes Brot in Sechstel zu schneiden, zerlegst du den Anteil: $\\frac56=\\frac12+\\frac13$. Jede Person erhält **eine Hälfte und ein Drittel**. Für $6$ Hälften brauchst du $3$ Brote, für $6$ Drittel $2$ Brote.",
-      "Ob es aufgeht, prüfst du so: Für jeden Stammbruch $\\frac1n$ brauchst du so viele Stücke, wie Personen da sind. Ist die Personenzahl durch $n$ teilbar, gibt das lauter ganz aufgeschnittene Brote.",
+      "Ob es aufgeht, prüfst du so: Für jeden Stammbruch $\\frac1n$ brauchst du so viele Stücke, wie Personen da sind. Ist die Personenzahl durch $n$ teilbar, gibt das lauter ganz aufgeschnittene Brote. Sonst bleibt von einem Brot ein Stück übrig, zum Beispiel bei $5$ Hälften.",
       "Gierige Verfahren sind schnell und einfach, denn sie schauen nie zurück. Genau das ist ihre Schwäche: Die beste Wahl **im Moment** führt nicht immer zur besten Lösung **am Ende**.",
       "Bei Stammbrüchen findet Greedy immer eine richtige Zerlegung, aber nicht immer die kürzeste. Und bei anderen Zuteilungen, etwa beim Packen eines Rucksacks, kann das Ergebnis deutlich schlechter sein als das beste."
      ],

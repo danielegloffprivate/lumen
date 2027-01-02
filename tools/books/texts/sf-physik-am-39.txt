@@ -9,7 +9,7 @@ FROM 1 2
 HOOK $20$ von $400$ Befragten sagen Ja. Sind es im ganzen Land auch genau $5\,\%$? Wohl kaum genau.
 GOAL Du berechnest ein $95$-%-Vertrauensintervall für $p$ und erklärst, was es bedeutet.
 T Du wiederholst einen Versuch $n$-mal unabhängig, jedes Mal mit derselben unbekannten Erfolgswahrscheinlichkeit $p$. Die Anzahl Erfolge ist $k$. Die beste einzelne Schätzung ist der Anteil in der Stichprobe: $\hat p=\frac kn$.
-T Eine andere Stichprobe gäbe einen etwas anderen Anteil. Wie stark $\hat p$ schwankt, sagt der **Standardfehler** $\sqrt{\frac{\hat p\,(1-\hat p)}{n}}$. Er stammt von der Standardabweichung der Binomialverteilung $\sqrt{np(1-p)}$, geteilt durch $n$.
+T Eine andere Stichprobe gäbe einen etwas anderen Anteil. Wie stark $\hat p$ schwankt, sagt der **Standardfehler** $\sqrt{\frac{\hat p\,(1-\hat p)}{n}}$. Er stammt von der Binomialverteilung (Wahrscheinlichkeiten für die Anzahl Erfolge): Ihre Standardabweichung $\sqrt{np(1-p)}$ wird durch $n$ geteilt.
 T Für grosses $n$ ist die Verteilung von $\hat p$ fast eine Glockenkurve. Bei ihr liegen $95\,\%$ der Werte höchstens $1{,}96$ Standardabweichungen von der Mitte entfernt. Darum nimmst du $\hat p\pm 1{,}96$ Standardfehler. Das ist das **Wald-Intervall**, ein Vertrauensintervall (Konfidenzintervall).
 T Die $95\,\%$ beschreiben das **Verfahren**: Nähme man sehr viele Stichproben und rechnete jedes Mal ein Intervall aus, würden etwa $95\,\%$ dieser Intervalle das wahre $p$ enthalten.
 K Mitte: $\hat p=\frac kn$.
@@ -103,7 +103,7 @@ D Stichprobenumfang :: Anzahl $n$ der Versuche oder Befragten
 D Clopper-Pearson-Intervall :: Vertrauensintervall, das direkt mit der Binomialverteilung berechnet wird
 D Wilson-Intervall :: Vertrauensintervall, das auch bei kleinen $n$ und bei Anteilen nahe $0$ oder $1$ gut funktioniert
 M Nötiger Stichprobenumfang :: n\ge\frac{c^2\,\hat p\,(1-\hat p)}{E^2} :: Auf die nächste ganze Zahl aufrunden.
-M Clopper-Pearson für $95\,\%$ :: P(X\le k;\,p_o)=0{,}025,\quad P(X\ge k;\,p_u)=0{,}025 :: $X$ ist binomialverteilt mit $n$ Versuchen.
+M Clopper-Pearson für $95\,\%$ :: P(X\le k;\,p_o)=0{,}025,\quad P(X\ge k;\,p_u)=0{,}025 :: $X$ ist die Anzahl Erfolge bei $n$ Versuchen. $P(X\le k;\,p_o)$: Wahrscheinlichkeit für höchstens $k$ Erfolge, wenn $p=p_o$ ist.
 M Wilson-Intervall :: \frac{1}{1+\frac{c^2}{n}}\left(\hat p+\frac{c^2}{2n}\pm c\sqrt{\frac{\hat p(1-\hat p)}{n}+\frac{c^2}{4n^2}}\right) :: $c=1{,}96$ für $95\,\%$.
 B Eine Umfrage planen :: Der Ja-Anteil soll auf $\pm 3$ Prozentpunkte genau bekannt sein ($95\,\%$). Über $p$ weiss man nichts. Wie viele Personen braucht es? :: Mindestens $1068$ Personen.
 B> Ungünstigsten Fall annehmen. :: \hat p=0{,}5

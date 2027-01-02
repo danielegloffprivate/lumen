@@ -92,7 +92,7 @@ HOOK Ein Elektron, das von einem Pluspol angezogen wird, gleicht einem fallenden
 GOAL Du berechnest Arbeit und potentielle Energie im homogenen und im radialen elektrischen Feld.
 T Auf eine Ladung $Q$ wirkt im Feld die Kraft $\vec F=Q\vec E$. Die Arbeit des Feldes ist $W=\int_A^BQ\vec E\cdot\mathrm d\vec s$. Im **homogenen Feld** zählt nur das Wegstück $s$ in Feldrichtung: $W=QEs$. Auch die elektrische Kraft ist konservativ.
 T Teilst du durch die Ladung, bekommst du die **Spannung** $U=\frac WQ=\int_A^B\vec E\cdot\mathrm d\vec s$. Sie gehört zum Feld und nicht zur Ladung.
-T Das Feld einer Punktladung $Q_1$ ist radial, und die Kraft auf $Q_2$ nimmt mit $\frac{1}{r^2}$ ab. Die Rechnung ist dieselbe wie beim Schwerefeld: $W=\frac{Q_1Q_2}{4\pi\varepsilon_0}\left(\frac{1}{r_1}-\frac{1}{r_2}\right)$. Das ist die Arbeit, welche die Feldkraft auf dem Weg von $r_1$ nach $r_2$ verrichtet.
+T Das Feld einer Punktladung $Q_1$ ist radial, und die Kraft auf $Q_2$ nimmt mit $\frac{1}{r^2}$ ab. Die Rechnung ist gleich gebaut wie beim Schwerefeld (dort war es die Arbeit gegen die Kraft): $W=\frac{Q_1Q_2}{4\pi\varepsilon_0}\left(\frac{1}{r_1}-\frac{1}{r_2}\right)$. Das ist die Arbeit, welche die Feldkraft auf dem Weg von $r_1$ nach $r_2$ verrichtet.
 T Setzt man die potentielle Energie im Unendlichen auf null, ist $E_{pot}=\frac{Q_1Q_2}{4\pi\varepsilon_0\,r}$. Pro Ladung heisst sie **Potential** $\varphi=\frac{E_{pot}}{Q_2}$. Gleichnamige Ladungen haben positives $E_{pot}$, ungleichnamige negatives: Man muss Energie zuführen, um sie zu trennen.
 K Homogen: $W=QEs=QU$.
 K Radial: $W\sim\frac{1}{r_1}-\frac{1}{r_2}$.

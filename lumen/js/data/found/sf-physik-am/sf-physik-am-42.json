@@ -548,7 +548,7 @@
      ],
      "overview": [
       "Bei der **Erlebensfallversicherung** erhält eine Person das Kapital $C$, wenn sie in $n$ Jahren noch lebt. Stirbt sie vorher, wird nichts ausbezahlt.",
-      "Was ist ein fairer Preis? Das **Äquivalenzprinzip** sagt: Die Prämie ist so gross wie der Erwartungswert der heutigen Werte aller Leistungen. Zahlt man alles auf einmal am Anfang, heisst die Prämie **Einmaleinlage**.",
+      "Was ist ein fairer Preis? Das **Äquivalenzprinzip** sagt: Die Prämie ist so gross wie der Erwartungswert (Durchschnitt bei sehr vielen Fällen) der heutigen Werte aller Leistungen. Zahlt man alles auf einmal am Anfang, heisst die Prämie **Einmaleinlage**.",
       "Zwei Faktoren machen aus $C$ den heutigen Preis. Der **Abzinsungsfaktor** $v=\\frac{1}{1+i}$, einmal für jedes Jahr, denn das Geld trägt bis dahin Zins. Und die Wahrscheinlichkeit ${}_np_x$, dass überhaupt bezahlt wird.",
       "So berechnet ist es die **Nettoprämie**. Eine echte Versicherung verlangt mehr: Zuschläge für Kosten und für die Sicherheit, falls es anders kommt als gedacht."
      ],
