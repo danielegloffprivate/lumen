@@ -68,6 +68,19 @@ const ready = await page.evaluate(async (options) => {
   }
   return chosen.map((s) => s.slot);
 }, subjects);
+// A swipe to the right opens the menu, but not on the rows of "Coming up": they move sideways themselves. The events as an iPhone sends them.
+await open('/matura');
+await page.waitForSelector('.up-next .up-card');
+const menuAfter = (css) => page.evaluate(async (c) => {
+  const el = document.querySelector(c), at = (x) => new window.Touch({ identifier: 1, target: el, clientX: x, clientY: 400 });
+  el.dispatchEvent(new window.TouchEvent('touchstart', { bubbles: true, touches: [at(100)], changedTouches: [at(100)] }));
+  el.dispatchEvent(new window.TouchEvent('touchend', { bubbles: true, touches: [], changedTouches: [at(260)] }));
+  const open = !document.querySelector('#sidebar').inert;
+  document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
+  return open;
+}, css);
+if (await menuAfter('.up-next .up-body')) problem('matura', 'a swipe on the next steps opens the menu');
+if (!await menuAfter('#panel-subjects h2')) problem('matura', 'a swipe elsewhere does not open the menu');
 const block = (o, n = '01-1') => `rm-${o}-${o}-${n}`;
 const [games, exercises] = await page.evaluate(() => Promise.all(['games/list.js', 'data/exercises/index.js'].map(async (f) => (await import(`/js/${f}`)).default)));
 const blockFor = (g) => (g.blocks ? `rm-${g.blocks.split(' ')[0]}` : g.hands
