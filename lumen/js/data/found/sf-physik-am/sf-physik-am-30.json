@@ -597,7 +597,7 @@
      "cloze": [
       {
        "sentence": "Eine einzelne Lösung der inhomogenen Gleichung heisst ___ Lösung.",
-       "answer": "partikuläre | spezielle",
+       "answer": "partikuläre",
        "hint": "Zeichen $y_p$."
       }
      ],
@@ -1172,7 +1172,7 @@
      "cloze": [
       {
        "sentence": "Das Intervall muss die ___ enthalten, zum Beispiel $x=1$ bei $y(1)=3$.",
-       "answer": "Anfangsstelle | Startstelle",
+       "answer": "Anfangsstelle",
        "hint": "Dort kennst du den Wert von $y$."
       }
      ],

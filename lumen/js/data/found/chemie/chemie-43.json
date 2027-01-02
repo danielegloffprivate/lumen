@@ -214,7 +214,7 @@
      "cloze": [
       {
        "sentence": "Beim Verbrennen von PVC entsteht das ätzende Gas ___.",
-       "answer": "HCl | Chlorwasserstoff",
+       "answer": "HCl",
        "hint": "Mit Wasser wird daraus Salzsäure."
       }
      ],
@@ -446,7 +446,7 @@
      "cloze": [
       {
        "sentence": "Pro PVC-Einheit entsteht ___ Molekül HCl.",
-       "answer": "ein | 1",
+       "answer": "ein",
        "hint": "Zähle die Cl-Atome in $\\mathrm{C_2H_3Cl}$."
       }
      ],

@@ -186,7 +186,7 @@
      "cloze": [
       {
        "sentence": "Die Zeit für einen Umlauf heisst ___.",
-       "answer": "Periodendauer | Umlaufdauer | Umlaufzeit | Periode",
+       "answer": "Periodendauer",
        "hint": "Zeichen $T$."
       }
      ],
@@ -667,7 +667,7 @@
      "cloze": [
       {
        "sentence": "Die Zentripetalbeschleunigung steht ___ auf der Geschwindigkeit.",
-       "answer": "senkrecht | rechtwinklig",
+       "answer": "senkrecht",
        "hint": "Radius und Tangente bilden einen rechten Winkel."
       }
      ],

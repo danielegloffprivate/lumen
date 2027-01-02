@@ -194,7 +194,7 @@
      "cloze": [
       {
        "sentence": "Um m/s in km/h umzurechnen, multiplizierst du mit ___.",
-       "answer": "3,6 | 3.6",
+       "answer": "3,6",
        "hint": "$3600$ geteilt durch $1000$."
       }
      ],
@@ -727,7 +727,7 @@
      "cloze": [
       {
        "sentence": "Meter geteilt durch Meter pro Sekunde ergibt die Einheit ___.",
-       "answer": "Sekunde | s | Sekunden",
+       "answer": "Sekunde",
        "hint": "Weg durch Geschwindigkeit."
       }
      ],
@@ -1017,7 +1017,7 @@
      "cloze": [
       {
        "sentence": "Die Zahl $7{,}00$ hat ___ signifikante Stellen.",
-       "answer": "3 | drei",
+       "answer": "3",
        "hint": "Endnullen nach dem Komma zählen."
       }
      ],

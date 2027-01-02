@@ -257,6 +257,10 @@ export default {
       const next = (cls) => (enough ? h('button', { class: cls, onclick: end }, 'Finish')
         : h('button', { class: cls, onclick: () => show(pick()) }, secure ? 'Keep practising' : 'Next exercise'));
       const same = !right && type && find(type.id, type.isHard);
+      if (secure && !enough && !same) { // three in a row: that is all the block asks for
+        return h('div', { class: 'stack' }, h('button', { class: 'btn primary block', onclick: end }, 'Finish'),
+          h('div', { class: 'btn-row' }, next('btn'), h('button', { class: 'btn', onclick: harder }, 'Exam level')));
+      }
       return h('div', { class: 'stack' },
         same ? h('button', { class: 'btn primary block', onclick: () => { lastId = type.id; show({ ex: make(same), isHard: type.isHard }); } },
           'Same type, new numbers') : next('btn primary block'),

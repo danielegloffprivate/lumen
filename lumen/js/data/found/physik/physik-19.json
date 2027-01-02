@@ -186,7 +186,7 @@
      "cloze": [
       {
        "sentence": "Ein Newton pro Quadratmeter heisst ein ___.",
-       "answer": "Pascal | Pa",
+       "answer": "Pascal",
        "hint": "$100\\,000$ davon sind ein Bar."
       }
      ],
@@ -751,7 +751,7 @@
      "cloze": [
       {
        "sentence": "In Wasser nimmt der Druck pro $10\\ \\mathrm{m}$ Tiefe um etwa ein ___ zu.",
-       "answer": "Bar | bar",
+       "answer": "Bar",
        "hint": "Gleich viel wie der Luftdruck am Boden."
       }
      ],

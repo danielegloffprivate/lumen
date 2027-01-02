@@ -62,12 +62,12 @@ test('"5 minutes today" makes the day short, and it can be taken back', async ()
   assert.equal(e.left, e.fullLeft);
 });
 
-test('an oral question needs a finished story, the subjects take turns, each once a day', () => {
+test('an oral question needs a passed block, the subjects take turns, each once a day', () => {
   const now = Date.now(), day = store.dayKey(new Date(now));
   const subject = (slot, urgency) => ({ subject: { slot, name: slot }, urgency, st: { covered: 5, blocks: [{ id: `${slot}-1` }], syllabus: { exam: { oral: 'x' } } } });
-  const asked = (slot, days) => ({ slot, type: 'oral', at: now - days * 864e5, day, min: 7 });
+  const asked = (slot, days) => ({ slot, type: 'oral-self', at: now - days * 864e5, day, min: 7 });
   const pick = (log, done) => choose.oralStep({
-    now, allowed: () => true, mega: { history: [] }, prog: new Map(done.map((s) => [`${s}-1`, { storyDone: true }])), plan: { log, subjects: [subject('a', 9), subject('b', 1)] },
+    now, allowed: () => true, mega: { history: [] }, prog: new Map(done.map((s) => [`${s}-1`, { storyDone: true, examPassed: true }])), plan: { log, subjects: [subject('a', 9), subject('b', 1)] },
   })?.x.subject.slot;
   assert.equal(pick([], []), undefined);
   assert.equal(pick([], ['b']), 'b');
@@ -242,4 +242,27 @@ test('all blocks are done early: the day stays as long as questions wait, then i
   const ep = await mega.episodeToday(plan);
   assert.ok(!ep.fresh && ep.fullLeft > 15);
   assert.ok((await mega.questionsNow(plan)).length > 0);
+});
+
+test('the second part may begin a few days before the first, but not a session before', async () => {
+  const { dateProblem, datesClash } = await app('views/setup-rules.js'), at = (part1, part2) => [dateProblem(2, part2, { part1 }, '2027-01-02'), datesClash({ dates: { part1, part2 } })];
+  assert.deepEqual(at('2027-08-16', '2027-08-12'), ['', false]);
+  assert.match(at('2027-08-16', '2027-02-12')[0], /before your first part/);
+  assert.equal(at('2027-08-16', '2027-02-12')[1], true);
+});
+
+test('at most RETRIES older open blocks come between two new ones', async () => {
+  const { RETRIES } = await app('matura/structure.js');
+  const open = (id) => ({ block: { id }, kind: 'exam', at: 1, min: 5, label: '', href: '' });
+  const x = { subject: { slot: 'a', name: 'A' }, begun: ['o1', 'o2', 'o3', 'o4'].map(open), ready: [open('new')], waiting: [], st: { blocks: [] } };
+  const c = { plan: { subjects: [x] }, mega: { turn: { last: { slot: 'a' }, block: 'gone', at: 1 } }, strength: { weak: [] }, allowed: () => true, now: Date.now(), prog: new Map() };
+  const seen = [];
+  for (let s; (s = choose.unfinished(c, 1)) && seen.length < 9;) {
+    seen.push(s.block.id);
+    c.mega = choose.afterStep(c.mega, { ...s, subject: x.subject }, c.now);
+    x.begun = x.begun.filter((b) => b.block.id !== s.block.id);
+  }
+  assert.equal(seen.length, RETRIES);
+  x.ready = [];
+  assert.ok(choose.unfinished(c, 1), 'without new blocks all of them come');
 });

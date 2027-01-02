@@ -243,7 +243,7 @@
      "cloze": [
       {
        "sentence": "Zwei Zahlen mit dem ggT $1$ heissen ___.",
-       "answer": "teilerfremd | relativ prim",
+       "answer": "teilerfremd",
        "hint": "Sie haben ausser $1$ keinen gemeinsamen Teiler."
       }
      ],

@@ -101,13 +101,13 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
   const advice = () => (m.passed ? null : h('p', { class: 'center muted' }, practised
     ? 'You have gone through your mistakes. Sleep on it. The exam comes back by itself on another day.'
     : dayKey(new Date(m.at)) !== dayKey() ? 'Go through your mistakes first, then take the exam again.'
-      : `That is normal, and useful: now you know what is missing. Go through ${missed.length === 1 ? 'the mistake' : `the ${missed.length} mistakes`} today, the exam comes back by itself on another day.`));
+      : `${m.need - m.score <= 2 ? 'So close. Only a little is missing.' : m.score >= m.max / 2 ? 'More than half is there already.' : 'This one needs another look, and that is fine.'} Go through ${missed.length === 1 ? 'the mistake' : `the ${missed.length} mistakes`} today, the exam comes back by itself on another day.`));
 
   function paint() {
     const mistakes = missed.length === 1 ? 'mistake' : `${missed.length} mistakes`;
     const round = (main) => (missed.length && !practised ? h('button', { class: `btn block ${main ? 'primary' : ''}`, onclick: startRound }, `Go through the ${mistakes}`) : null);
     const done = (main) => h('button', { class: `btn block ${main ? 'primary' : ''}`, onclick: () => goBack(back) }, 'Done');
-    const steps = mega ? [megaLink(), round(false)]
+    const steps = mega ? (!m.passed && missed.length && !practised ? [round(true), megaLink('Later, go on', false)] : [megaLink(), round(false)])
       : !m.passed ? [round(true), done(practised)]
         : [next ? stepButton(next) : done(true), round(false), next ? done(false) : null];
     stage.replaceChildren(h('div', { class: 'stack fade-in' },

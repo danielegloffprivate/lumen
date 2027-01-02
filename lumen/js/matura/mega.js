@@ -94,9 +94,9 @@ export async function episodeToday(plan) {
   const normal = bonus ? cur.goal : Math.max(MIN_EPISODE, Math.ceil(target - start));
   const goal = mini ? Math.ceil((cur.miniAt ?? start) - start) + MINI_EPISODE : normal;
   const out = {
-    state: !cur ? 'new' : progress >= goal ? 'complete' : 'running',
+    state: !cur ? 'new' : progress > goal - 0.5 ? 'complete' : 'running',
     n: cur ? cur.n : m.episode + 1, goal, bonus, fresh, progress, steps: cur?.steps || 0, mini,
-    total: Math.ceil(start + goal), full: Math.ceil(start + normal), left: Math.max(0, goal - progress),
+    total: Math.ceil(start + goal), full: Math.ceil(start + normal), left: progress > goal - 0.5 ? 0 : goal - progress, // no day goes on for "0 min"
     fullLeft: Math.max(0, normal - progress),
   };
   // The short day and a bonus stand on their own: one leg, counted from where they began.

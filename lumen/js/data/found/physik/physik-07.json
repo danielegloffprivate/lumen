@@ -191,7 +191,7 @@
      "cloze": [
       {
        "sentence": "Der Ort zur Zeit $t=0$ heisst ___.",
-       "answer": "Anfangsort | Startort",
+       "answer": "Anfangsort",
        "hint": "Zeichen $s_0$."
       }
      ],
@@ -856,7 +856,7 @@
      "cloze": [
       {
        "sentence": "Startet ein Körper aus der Ruhe, ist die Anfangsgeschwindigkeit ___.",
-       "answer": "null | 0",
+       "answer": "null",
        "hint": "Er steht zuerst still."
       }
      ],

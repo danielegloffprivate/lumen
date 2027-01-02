@@ -193,7 +193,7 @@ function dateStep(ctx) {
     h('div', { class: 'setup-date' }, box,
       draft.assumed[step] && draft.dates[step] ? h('p', { class: 'small muted' }, 'This is an assumed date. Enter the real one as soon as you know it.') : null),
     next,
-    h('section', { class: 'setup-group' }, h('h3', null, 'No date yet?'), h('div', { class: 'options' },
+    h('section', { class: 'setup-group' }, h('h3', null, part === 2 ? 'Or' : 'No date yet?'), h('div', { class: 'options' },
       part === 2 ? other('Both parts in one session', 'Gesamtprüfung: the same date counts for all subjects.', () => set('', { same: true })) : null,
       other('I don’t know my date yet', `Lumen plans with ${niceDate(guess)} and marks it as assumed.`, () => set(guess, { assumed: true })),
       part === 1 ? other('I have already taken this part', 'Lumen then plans only for the second part.', () => set(lastSession())) : null)),

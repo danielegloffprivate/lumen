@@ -993,7 +993,7 @@
      "cloze": [
       {
        "sentence": "Einen Vektor senkrecht zu zwei Vektoren im Raum liefert das ___.",
-       "answer": "Kreuzprodukt | Vektorprodukt",
+       "answer": "Kreuzprodukt",
        "hint": "Sein Zeichen sieht wie ein kleines x aus."
       }
      ],
@@ -1361,7 +1361,7 @@
      "cloze": [
       {
        "sentence": "Der Punkt, in dem eine Gerade eine Ebene schneidet, heisst ___.",
-       "answer": "Durchstosspunkt | Schnittpunkt",
+       "answer": "Durchstosspunkt",
        "hint": "Die Gerade geht durch die Ebene hindurch."
       }
      ],
@@ -2166,7 +2166,7 @@
      "cloze": [
       {
        "sentence": "Zwei nicht parallele Ebenen schneiden sich in einer ___.",
-       "answer": "Geraden | Schnittgeraden",
+       "answer": "Geraden",
        "hint": "Wie die Kante zwischen zwei Wänden."
       }
      ],

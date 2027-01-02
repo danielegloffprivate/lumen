@@ -206,7 +206,7 @@
      "cloze": [
       {
        "sentence": "Lässt sich der Faktor ganz aus dem Nenner kürzen, heisst die Lücke ___.",
-       "answer": "hebbar | hebbare Lücke",
+       "answer": "hebbar",
        "hint": "Man könnte sie mit einem einzigen Punkt schliessen."
       }
      ],
@@ -1429,7 +1429,7 @@
      "cloze": [
       {
        "sentence": "Die schiefe Asymptote findet man mit der ___.",
-       "answer": "Polynomdivision | Division",
+       "answer": "Polynomdivision",
        "hint": "Zähler durch Nenner."
       }
      ],

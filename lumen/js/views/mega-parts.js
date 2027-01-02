@@ -1,7 +1,7 @@
 // Pieces the Mega Story screens and Home share: the next step in words, the day's total with its legs, what you achieved.
 import { safetyNotice } from '../sync/notice.js';
 import { h, rich } from '../core/ui.js';
-import { getBlock, getTopic } from '../core/store.js';
+import { getBlock, getTopic, dayKey, addDays } from '../core/store.js';
 import { getGame } from '../core/registry.js';
 import { blockWork, fmtMin } from '../matura/plan.js';
 import { slot } from '../core/look.js';
@@ -67,7 +67,7 @@ export function dayData(ep) {
   const now = over ? -1 : (ep.leg?.n || 1) - 1;
   return {
     mini, over, total: ep.total, left: Math.max(0, ep.left), share: ep.total ? 1 - Math.max(0, ep.left) / ep.total : 0,
-    text: mini ? (over ? 'Short day done' : `${fmtMin(Math.min(MINI_EPISODE, Math.max(1, ep.left)))} left of your 5 minutes`) : over ? 'Nothing left today' : `${fmtMin(ep.left)} left today`,
+    text: mini ? (over ? 'Short day done' : `${fmtMin(Math.min(MINI_EPISODE, Math.max(1, ep.left)))} left of your 5 minutes`) : over ? 'Today’s goal is reached' : `${fmtMin(ep.left)} left today`,
     side: mini ? `${fmtMin(dayLeft(ep))} left in the full day` : !over && ep.leg?.of > 1 ? `Leg ${ep.leg.n} of ${ep.leg.of}` : '',
     legs: legs.map((l, k) => ({ n: k + 1, goal: l.goal, done: l.done, finished: legDone(l), now: k === now })),
     legsText: `${legs.filter(legDone).length} of ${plural(legs.length, 'leg')} done`,
@@ -138,6 +138,14 @@ export function changeText(plan) {
   const how = `${fmtMin(Math.abs(c.to - c.from))} ${c.to > c.from ? 'longer' : 'shorter'}`;
   const reason = { pace: 'your measured speed changed', more: 'a little more is left per day', less: 'less is left per day' }[c.why];
   return `Today is ${how} than last time, because ${reason}.`;
+}
+
+/** One line on Home: you may take the day off (the plan counts on it), or why today is longer or shorter. null: nothing to say. */
+export function dayNote(plan, activity) {
+  const n = plan.settings.studyDays, days = new Set(activity.map((a) => a.day)), today = dayKey();
+  const free = n < 7 && plan.pace.status === 'on-track' && !days.has(today) && Array.from({ length: n }, (_, k) => addDays(today, -1 - k)).every((d) => days.has(d));
+  const text = free ? `You studied ${n} days in a row. A day off today is part of the plan.` : changeText(plan);
+  return text ? h('p', { class: 'small muted' }, text) : null;
 }
 
 /** When not everything fits before the exam any more: said once, calmly, with the way to the order. null when it fits. */

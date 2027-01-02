@@ -249,7 +249,7 @@
      "cloze": [
       {
        "sentence": "Die Menge aller möglichen Ergebnisse heisst ___.",
-       "answer": "Ergebnisraum | Ergebnismenge",
+       "answer": "Ergebnisraum",
        "hint": "Man schreibt dafür $\\Omega$."
       }
      ],
@@ -1185,7 +1185,7 @@
      "cloze": [
       {
        "sentence": "Die Wahrscheinlichkeiten aller Ergebnisse geben zusammen ___.",
-       "answer": "1 | 100% | 100 %",
+       "answer": "1",
        "hint": "Irgendetwas passiert sicher."
       }
      ],

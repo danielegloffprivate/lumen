@@ -111,3 +111,10 @@ test('in language lessons accents, endings and articles count', async () => {
   ];
   for (const [typed, answer, want] of cases) assert.equal(checkForm(typed, [answer]), want, `${typed} for ${answer}`);
 });
+
+test('a right line on the way to the result is no mistake', async () => {
+  const { checkAnswer } = await app('math/expr.js'), say = (s, value) => checkAnswer(s, { kind: 'number', value });
+  for (const s of ['4x=16', '4x + 3 = 19', '-x=-4']) assert.match(say(s, 4).message || '', /line is right/, s);
+  for (const s of ['4x=12', 'x=5', '5']) assert.doesNotMatch(say(s, 4).message || '', /line is right/, s);
+  assert.equal(say('x=4', 4).ok, true);
+});

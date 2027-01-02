@@ -61,7 +61,7 @@ export default async function oralView(root, { slot }) {
   // What to ask about: what you have covered; if nothing yet, everything.
   const covered = st.items.filter((x) => x.status === 'covered');
   const lz = (covered.length ? covered : st.items).slice(0, 80);
-  const learnt = st.blocks.filter((b) => prog.get(b.id)?.storyDone);
+  const passed = st.blocks.filter((b) => prog.get(b.id)?.examPassed), learnt = passed.length ? passed : st.blocks.filter((b) => prog.get(b.id)?.storyDone);
   const digest = (learnt.length ? learnt : st.blocks).slice(0, 25).map((b) => `- ${b.title}: ${(b.keyPoints || []).slice(0, 3).join(' | ')}`).join('\n');
 
   // phase: prep → answer → check (tick the points yourself). ms = study time not yet logged.

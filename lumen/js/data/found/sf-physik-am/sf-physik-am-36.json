@@ -220,7 +220,7 @@
      "cloze": [
       {
        "sentence": "Die Differenz $Q_3-Q_1$ heisst ___.",
-       "answer": "Interquartilsabstand | IQR | Quartilsabstand",
+       "answer": "Interquartilsabstand",
        "hint": "«Inter» heisst zwischen."
       }
      ],
@@ -804,7 +804,7 @@
      "cloze": [
       {
        "sentence": "Die Linien links und rechts der Box heissen ___.",
-       "answer": "Antennen | Whisker",
+       "answer": "Antennen",
        "hint": "Wie bei einem Käfer oder einem Radio."
       }
      ],
@@ -1366,7 +1366,7 @@
      "cloze": [
       {
        "sentence": "Zum Schätzen nimmt man an, dass alle Werte einer Klasse in der ___ liegen.",
-       "answer": "Klassenmitte | Mitte",
+       "answer": "Klassenmitte",
        "hint": "Der Mittelwert der beiden Klassengrenzen."
       }
      ],
@@ -2527,7 +2527,7 @@
      "cloze": [
       {
        "sentence": "Der höchste Punkt der Glockenkurve liegt beim ___.",
-       "answer": "Erwartungswert | Mittelwert",
+       "answer": "Erwartungswert",
        "hint": "Zeichen $\\mu$."
       }
      ],
@@ -2946,7 +2946,7 @@
      "cloze": [
       {
        "sentence": "Die Umrechnung $z=\\frac{x-\\mu}{\\sigma}$ heisst ___.",
-       "answer": "standardisieren | Standardisieren | Standardisierung",
+       "answer": "standardisieren",
        "hint": "Danach ist $\\mu=0$ und $\\sigma=1$."
       }
      ],

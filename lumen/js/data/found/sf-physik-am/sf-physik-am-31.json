@@ -195,7 +195,7 @@
      "cloze": [
       {
        "sentence": "Der Abstand zwischen $x_k$ und $x_{k+1}$ heisst ___.",
-       "answer": "Schrittweite | h",
+       "answer": "Schrittweite",
        "hint": "So breit ist jeder Schritt auf der $x$-Achse."
       }
      ],

@@ -204,7 +204,7 @@
      "cloze": [
       {
        "sentence": "Der Betrag, der verzinst wird, heisst ___.",
-       "answer": "Kapital | Anfangskapital",
+       "answer": "Kapital",
        "hint": "Er steht in der Formel als $K_0$."
       }
      ],
@@ -1534,7 +1534,7 @@
      "cloze": [
       {
        "sentence": "Der Zinssatz, der bei einer Gutschrift pro Jahr dasselbe ergäbe, heisst ___ Jahreszins.",
-       "answer": "effektiver | effektive",
+       "answer": "effektiver",
        "hint": "Das Gegenstück zum nominalen Zins."
       }
      ],

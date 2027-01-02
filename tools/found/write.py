@@ -127,7 +127,7 @@ def read(path):
         elif tag == 'D': c, e = split(s, 2)[:2]; b['terms'].append({'term': c, 'definition': e})
         elif tag == 'M': n, l, e = split(s, 3)[:3]; b['math']['formulas'].append({'name': n, 'latex': l.strip('$'), 'explain': e})
         elif tag in ('W', 'F'): c, e = split(s, 2)[:2]; b['facts'].append({'statement': c, 'isTrue': tag == 'W', 'explain': e})
-        elif tag == 'C': c, a, h = split(s, 2)[:3] + ([''] if len(split(s)) < 3 else []); b['cloze'].append({'sentence': c, 'answer': a, 'hint': h})
+        elif tag == 'C': c, a, h = split(s, 2)[:3] + ([''] if len(split(s)) < 3 else []); b['cloze'].append({'sentence': c, 'answer': a if '$' in a else a.split(' | ')[0].strip(), 'hint': h}) # one answer: it is shown as an option
         elif tag == 'O': p = split(s, 4); b['sequences'].append({'prompt': p[0], 'items': p[1:]})
         elif tag == 'S': scene = {'heading': s, 'narration': [], 'challenge': None, 'practice': []}; b['story']['scenes'].append(scene); item = None
         elif tag == 'Z': mc(s, b['quiz'].append, 'question')

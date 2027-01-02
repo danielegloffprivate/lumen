@@ -216,7 +216,7 @@
      "cloze": [
       {
        "sentence": "Die Ableitung eines Bestands nach der Zeit heisst ___.",
-       "answer": "Änderungsrate | Wachstumsrate | Wachstumsgeschwindigkeit",
+       "answer": "Änderungsrate",
        "hint": "Sie sagt, wie viel pro Zeiteinheit dazukommt."
       }
      ],
@@ -749,7 +749,7 @@
      "cloze": [
       {
        "sentence": "Der Wert, bei dem sich nichts mehr ändert, heisst ___.",
-       "answer": "Gleichgewicht | Gleichgewichtslösung | Gleichgewichtswert",
+       "answer": "Gleichgewicht",
        "hint": "Zu- und Abnahme halten sich die Waage."
       }
      ],

@@ -14,7 +14,7 @@ import { lookNews } from './look-news.js';
 import { savedRound } from './echo.js';
 import { mark } from './subject-mark.js';
 import { ASK, STEPS, isOpen } from './setup-rules.js';
-import { describe, describeOpen, stepLine, lessonTitle, dayPart, dayData, winsText, safetyLine, about,
+import { describe, describeOpen, stepLine, lessonTitle, dayPart, dayNote, dayData, winsText, safetyLine, about,
   setupLink, shortLine } from './mega-parts.js';
 
 export default async function home(root) {
@@ -84,7 +84,7 @@ export default async function home(root) {
 
     // Before the first blocks are here, the day has no real number yet.
     const blocks = plan.subjects.some((s) => s.st.blocks.length);
-    if (blocks) today.replaceChildren(dayPart(ep), shortLine(plan) || '');
+    if (blocks) today.replaceChildren(dayPart(ep), shortLine(plan) || (!done && dayNote(plan, ctx.activity)) || '');
     else today.replaceChildren(h('p', { class: 'small muted' }, 'Your time for today is worked out when the blocks are here.'));
     small.hidden = done || ep.mini || !d || ep.left <= MINI_EPISODE;
     whole.hidden = !ep.mini;

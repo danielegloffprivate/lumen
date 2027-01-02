@@ -741,7 +741,7 @@
      "cloze": [
       {
        "sentence": "Der häufigste Wert heisst ___.",
-       "answer": "Modus | Modalwert",
+       "answer": "Modus",
        "hint": "Ein Wort mit M, aber weder Median noch Mittelwert."
       }
      ],
@@ -1635,7 +1635,7 @@
      "cloze": [
       {
        "sentence": "Die Standardabweichung ist die ___ aus der Varianz.",
-       "answer": "Wurzel | Quadratwurzel",
+       "answer": "Wurzel",
        "hint": "Die Umkehrung des Quadrierens."
       }
      ],

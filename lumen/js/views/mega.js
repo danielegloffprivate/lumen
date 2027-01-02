@@ -101,7 +101,7 @@ export default async function megaView(root) {
     if (!alive()) return undefined;
     if (!step) return nothingReady();
     if (ep.state === 'new') await beginEpisode(ep, plan);
-    if (step.kind === 'questions') return playRound(step.items, null, step.title, 'You learned this a while ago. Do you still know it?');
+    if (step.kind === 'questions') return playRound(step.items, null, step.title, 'You learned this before. Do you still know it?');
     if (step.kind === 'choice') { opening = null; await load(); return between(step); }
     const undo = await startStep(step);
     await patchEpisode({ shownAt: Date.now() }); // "what you just did" counts from here
@@ -168,7 +168,7 @@ export default async function megaView(root) {
       h('div', { class: 'stack' }, others.map((o) => button(o, o.x.subject.name)))) : null;
     const list = [stay && button(stay, stay.same ? 'Go on with this Lernziel' : `Next Lernziel in ${stay.x.subject.name}`), change && button(change, `Change to ${change.x.subject.name}`)].filter(Boolean);
     if (best === change) list.reverse();
-    return h('div', { class: 'stack' }, list, more, h('p', { class: 'small muted center' }, 'The highlighted one fits your plan best.'),
+    return h('div', { class: 'stack' }, list, more, h('p', { class: 'small muted center' }, 'The highlighted one fits your plan best. A short repetition of other subjects can come first.'),
       waiting.map(({ x, on }) => h('p', { class: 'small muted center' }, `${x.subject.name} goes on after `, h('span', { lang: 'de' }, `${on.title} (${on.subject.name})`), '.')));
   }
 

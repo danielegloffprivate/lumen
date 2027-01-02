@@ -120,7 +120,7 @@ export function fold(title, summary, build, { open = false } = {}) {
 }
 
 /** Back to the Mega Story. It takes this screen's place in the history, so "back" leads home and not into a finished step. */
-export const megaLink = (label = 'Continue Mega Story') => h('a', { class: 'btn primary block', href: '#/mega', onclick: (e) => {
+export const megaLink = (label = 'Continue Mega Story', main = true) => h('a', { class: `btn block ${main ? 'primary' : ''}`, href: '#/mega', onclick: (e) => {
   e.preventDefault();
   location.replace('#/mega');
 } }, label);
@@ -133,7 +133,7 @@ export async function megaDay() {
   // On a short day ("5 minutes today") the total still means the whole day.
   return { ctx, plan, ep, left: Math.round(dayLeft(ep)) };
 }
-export const leftToday = (min) => (min > 0 ? `${fmtMin(min)} left today` : 'Everything for today is done');
+export const leftToday = (min) => (min > 0 ? `${fmtMin(min)} left today` : 'Today’s goal is reached. What comes now is extra');
 /** One quiet line with the study time left today. It fills itself; the space is there from the start. */
 export function dayLine(day = megaDay()) {
   const el = h('p', { class: 'day-line num' }, '\u00a0');

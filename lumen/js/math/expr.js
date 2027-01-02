@@ -360,6 +360,18 @@ function value(src) {
 }
 
 /** Friendly wording for something the reader could not make sense of. */
+/** A line on the way to the result, "4x = 16" for x = 4: true for the result, but not for every number. */
+function rightSoFar(src, v) {
+  const sides = String(src).split('=');
+  if (sides.length !== 2 || !Number.isFinite(v) || /^\s*\p{L}[\w₀-₉,{}]*\s*$/u.test(sides[0])) return false;
+  try {
+    const [a, b] = sides.map((s) => parse(s)), vars = new Set([...freeVars(a), ...freeVars(b)]);
+    if (vars.size !== 1) return false;
+    const [x] = vars, off = (at) => Math.abs(evaluate(a, { [x]: at }) - evaluate(b, { [x]: at }));
+    return off(v) < 1e-9 * Math.max(1, Math.abs(v)) && off(v + 1) > 1e-6;
+  } catch { return false; }
+}
+
 const unread = (e) => `I can’t read that yet: ${/too early|Empty/.test(e.message) ? 'something is missing at the end'
   : /Expected “\)”/.test(e.message) ? 'a bracket is not closed' : e.message.replace(/^U/, 'u').replace(/^I/, 'i')}.`;
 
@@ -472,6 +484,7 @@ export function inDegrees(ast) {
  */
 export function checkAnswer(userSrc, spec) {
   try {
+    if (spec.kind === 'number' && rightSoFar(userSrc, spec.value)) return { ok: false, message: 'This line is right. Go on until you have the value itself.' };
     if (spec.kind === 'expression') {
       const { ast, other, vars, message } = readExpression(userSrc, spec);
       if (message) return { ok: false, message };

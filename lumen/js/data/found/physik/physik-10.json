@@ -185,7 +185,7 @@
      "cloze": [
       {
        "sentence": "Ist die Resultierende null, herrscht ___.",
-       "answer": "Kräftegleichgewicht | Gleichgewicht",
+       "answer": "Kräftegleichgewicht",
        "hint": "Alle Kräfte heben sich auf."
       }
      ],
@@ -606,7 +606,7 @@
      "cloze": [
       {
        "sentence": "Gegenkathete durch Hypotenuse heisst ___.",
-       "answer": "Sinus | sin",
+       "answer": "Sinus",
        "hint": "Das Gegenstück zum Kosinus."
       }
      ],
@@ -1101,7 +1101,7 @@
      "cloze": [
       {
        "sentence": "In $F=m\\cdot a$ steht $F$ für die ___ aller Kräfte.",
-       "answer": "Resultierende | Summe | Vektorsumme",
+       "answer": "Resultierende",
        "hint": "Nicht für eine einzelne Kraft."
       }
      ],
@@ -1742,7 +1742,7 @@
      "cloze": [
       {
        "sentence": "Actio und reactio wirken auf zwei ___ Körper.",
-       "answer": "verschiedene | unterschiedliche",
+       "answer": "verschiedene",
        "hint": "Sonst wäre es ein Gleichgewicht."
       }
      ],

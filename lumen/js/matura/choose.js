@@ -4,7 +4,7 @@
 // c = { plan, prog, mega, rhythm, now, mini, strength, questions, allowed(x) }
 //   strength: what you struggle with (weak.js); questions: the ones that are due now, only needed in the repetition.
 // mega.turn: where the loop is: { last: { slot, topicId } the Lernziel of the last new block, block: its id, at: when it was opened, pick: the subject you chose for
-//   the next one, rounds: rounds of questions and reps: repetition steps since then, skip: the step after which you skipped a round }.
+//   the next one, rounds: rounds of questions and reps: repetition steps since then, tries: older open blocks since then, skip: the step after which you skipped a round }.
 // An answer is { kind, x, block?, title, label, href, min, … } with x = the subject's entry in the plan. Two kinds are
 // no screen of their own: 'choice' (stay, change, others: see choiceStep) and 'questions' (items).
 import { dayKey, addDays, needsSecure } from '../core/store.js';
@@ -13,7 +13,7 @@ import { complete } from './model.js';
 import { waitsOn } from './course.js';
 import { REPEAT_MAX, finalShare } from './rhythm.js';
 import { QUESTION_MIN, blockParts } from './estimate.js';
-import { ORDER, WEAK, REPETITION, SAME_SUBJECT_MIN, SAME_SESSION_DAYS, TIGHT } from './structure.js';
+import { ORDER, WEAK, RETRIES, REPETITION, SAME_SUBJECT_MIN, SAME_SESSION_DAYS, TIGHT } from './structure.js';
 import { weakness } from './weak.js';
 
 export const STORY_SCENES_PER_EPISODE = 2; // story scenes per step, each with its practice
@@ -166,14 +166,14 @@ export function explainStep(c) {
   return e ? { kind: 'explain', x: e.x, block: e.block, title: e.block.title, label: 'Explain it back in 2 sentences', href: `#/play/${e.block.id}/explain?mega=1`, min: 3 } : null;
 }
 
-/** One oral exam question in a subject with an oral exam, once you have finished a story there.
+/** One oral exam question in a subject with an oral exam, once you have passed a block exam there.
     The subjects take turns, each at most once a study day. */
 export function oralStep(c) {
   const last = c.mega.history?.at(-1), asked = new Map(), today = dayOf(c.now);
-  for (const a of c.plan.log || []) if (a.type === 'oral') asked.set(a.slot, a.at);
+  for (const a of c.plan.log || []) if (a.type.startsWith('oral')) asked.set(a.slot, a.at);
   const at = (s) => asked.get(s.subject.slot) || 0;
   const [x] = c.plan.subjects.filter((s) => !s.over && c.allowed(s) && s.st.syllabus?.exam?.oral && s.subject.slot !== last
-    && !(at(s) && dayOf(at(s)) === today) && s.st.blocks.some((b) => c.prog.get(b.id)?.storyDone))
+    && !(at(s) && dayOf(at(s)) === today) && s.st.blocks.some((b) => c.prog.get(b.id)?.examPassed))
     .sort((a, b) => !!b.final - !!a.final || at(a) - at(b) || b.urgency - a.urgency);
   return x ? { kind: 'oral', x, title: `${x.subject.name}: oral exam`, label: 'Oral exam: 1 question, speak 2–3 min', href: `#/oral/${x.subject.slot}?mega=1`, min: 7 } : null;
 }
@@ -214,15 +214,19 @@ function repetition(c, n) {
 /* ---- The rules: each gives a step, or null when it has nothing now ---- */
 
 const turnOf = (c) => c.mega.turn || {};
-const isWeak = (c) => new Set((c.strength?.weak || []).map((w) => w.id));
+const againToday = (c) => Object.values(c.mega.weak || {}).filter((h) => dayOf(h.at) === dayOf(c.now)).length;
+// The blocks that rule 2 starts again today. The other weak ones are not held back: their exam comes on its day.
+const isWeak = (c) => new Set((c.strength?.weak || []).slice(0, Math.max(0, WEAK.perDay - againToday(c))).map((w) => w.id));
 const subjectsLeft = (c) => c.plan.subjects.filter((x) => c.allowed(x) && x.ready.length);
 
-/** 1. The block you started, the latest one first: story, exercise, exam, trainer, until it is complete. */
+/** 1. The block you started, the latest one first: story, exercise, exam, trainer, until it is complete. Then at most
+    RETRIES older ones, as long as there are new blocks. */
 export function unfinished(c, n) {
   const weak = isWeak(c); // its exam failed again and again: rule 2 starts it again instead
-  const opened = turnOf(c).block; // also when you left it in its first scene
+  const { block: opened, tries = [] } = turnOf(c); // opened: also when you left it in its first scene
+  const full = tries.length >= RETRIES && subjectsLeft(c).length;
   const [s] = c.plan.subjects.filter(c.allowed).flatMap((x) => [...[...x.ready, ...x.waiting].filter((b) => b.block.id === opened).map((b) => ({ x, b, at: turnOf(c).at || 0 })),
-    ...x.begun.filter((b) => !weak.has(b.block.id)).map((b) => ({ x, b, at: b.at }))]).sort((a, b) => b.at - a.at);
+    ...x.begun.filter((b) => !weak.has(b.block.id) && (!full || tries.includes(b.block.id))).map((b) => ({ x, b, at: b.at }))]).sort((a, b) => b.at - a.at);
   if (!s) return null;
   // A short day has no long exam if something shorter is due.
   const short = c.mini && ['exam', 'secure'].includes(s.b.kind) ? reviewStep(c, n) || explainStep(c) : null;
@@ -231,8 +235,7 @@ export function unfinished(c, n) {
 
 /** 2. The weakest block begins again at its introduction; with new blocks left to learn only WEAK.perDay a day. */
 function weak(c) {
-  const today = dayOf(c.now), again = Object.values(c.mega.weak || {}).filter((h) => dayOf(h.at) === today).length;
-  if (c.mini || turnOf(c).pick || (again >= WEAK.perDay && subjectsLeft(c).length)) return null;
+  if (c.mini || turnOf(c).pick || (againToday(c) >= WEAK.perDay && subjectsLeft(c).length)) return null;
   for (const w of c.strength?.weak || []) {
     const x = c.plan.subjects.find((y) => y.subject.slot === w.slot), block = x?.st.blocks.find((b) => b.id === w.id);
     if (!block || !c.allowed(x) || c.mega.deferred?.[w.id] > c.now) continue;
@@ -318,5 +321,6 @@ export function afterStep(mega, step, now) {
   };
   if (step.restart) next.weak = { ...mega.weak, [id]: { at: now, n: (mega.weak?.[id]?.n || 0) + 1 } };
   else if (step.isNew) next.turn = { last: { slot, topicId: step.block.topicId }, block: id, at: now }; // a new turn of the loop begins
+  else if (!mark && id && id !== turn.block && !(turn.tries || []).includes(id)) next.turn = { ...turn, tries: [...(turn.tries || []), id] };
   return next;
 }

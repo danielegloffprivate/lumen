@@ -242,7 +242,7 @@
      "cloze": [
       {
        "sentence": "Ist $z_1$ eine Lösung von $\\cos z=c$, dann ist auch ___ minus $z_1$ eine Lösung.",
-       "answer": "360° | 360 | 2π",
+       "answer": "360°",
        "hint": "Der zweite Punkt liegt senkrecht unter dem ersten, gemessen ab einer ganzen Umdrehung."
       }
      ],
@@ -1218,7 +1218,7 @@
      "cloze": [
       {
        "sentence": "$\\sin(4x)=0{,}1$ hat in einer Umdrehung ___ Lösungen.",
-       "answer": "8 | acht",
+       "answer": "8",
        "hint": "Vier Wellen, jede trifft den Wert zweimal."
       }
      ],

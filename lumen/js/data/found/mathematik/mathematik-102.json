@@ -246,7 +246,7 @@
      "cloze": [
       {
        "sentence": "Ereignisse ohne gemeinsames Ergebnis heissen ___.",
-       "answer": "unvereinbar | disjunkt",
+       "answer": "unvereinbar",
        "hint": "Sie können nie zusammen eintreten."
       }
      ],
@@ -482,7 +482,7 @@
      "cloze": [
       {
        "sentence": "Beim Additionssatz ziehst du den gemeinsamen Teil ab, weil er sonst ___ gezählt wird.",
-       "answer": "doppelt | zweimal",
+       "answer": "doppelt",
        "hint": "Er steckt in $P(A)$ und auch in $P(B)$."
       }
      ],

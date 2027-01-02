@@ -211,7 +211,7 @@
      "cloze": [
       {
        "sentence": "Die halbe Breite des Vertrauensintervalls heisst ___.",
-       "answer": "Fehlerschranke | Fehlergrenze",
+       "answer": "Fehlerschranke",
        "hint": "So weit geht man von $\\hat p$ nach beiden Seiten."
       }
      ],

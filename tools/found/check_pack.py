@@ -41,6 +41,7 @@ def check(path):
                 if len(o) < 2 or not isinstance(c.get('answer'), int) or not 0 <= c['answer'] < len(o):
                     errs.append(f'{w} scene {k}: challenge answer index wrong')
         for k, c in enumerate(b.get('cloze') or [], 1):
+            if ' | ' in (c.get('answer') or '') and '$' not in c['answer']: errs.append(f'{w} cloze {k}: one answer only, without |')
             if (c.get('sentence') or '').count('___') != 1: errs.append(f'{w} cloze {k}: needs exactly one ___')
         for k, f in enumerate(b.get('facts') or [], 1):
             if not isinstance(f.get('isTrue'), bool): errs.append(f'{w} fact {k}: isTrue must be true/false')

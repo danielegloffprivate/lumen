@@ -69,12 +69,16 @@ export function assumedDate(part, part1 = '', today = dateKey()) {
 /** The last session that is over: for a part that was already taken. */
 export const lastSession = (today = dateKey()) => allSessions(today).filter((x) => x < today).at(-1);
 
+/** With both parts in one session, the second one may begin a few days before the first (summer 2027: 12 and 16 August). */
+const ONE_SESSION = 30;
+const tooEarly = (part1, part2) => !!part1 && !!part2 && part2 < inDays(part1, -ONE_SESSION);
+
 /** What is wrong with a date, in words for the field, or '' when it is fine. */
 export function dateProblem(part, iso, dates, today = dateKey()) {
   if (!iso) return 'Enter the whole date, or use one of the buttons below.';
   if (iso < today) return 'This day has already passed. Enter a day from today on.';
   if (+iso.slice(0, 4) > +today.slice(0, 4) + 6) return 'That is more than six years away. Check the year.';
-  if (part === 2 && dates.part1 && iso < dates.part1) return `This is before your first part (${niceDate(dates.part1)}).`;
+  if (part === 2 && tooEarly(dates.part1, iso)) return `This is before your first part (${niceDate(dates.part1)}).`;
   return '';
 }
 export const niceDate = (iso) => new Date(`${iso}T12:00:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -96,8 +100,8 @@ export function isOpen(step, d) {
   if (step === 'part2') return !d.dates.part2 && !d.same;
   return !d.choices[step] || !!hardClash(step, d.choices);
 }
-/** Part 2 earlier than part 1 can only happen when part 1 is changed afterwards. */
-export const datesClash = (d) => !d.same && !!d.dates.part1 && !!d.dates.part2 && d.dates.part2 < d.dates.part1;
+/** Part 2 a session before part 1 can only happen when part 1 is changed afterwards. */
+export const datesClash = (d) => !d.same && tooEarly(d.dates.part1, d.dates.part2);
 export const isComplete = (d) => STEPS.every((s) => !isOpen(s, d)) && !datesClash(d);
 
 export function configFrom(d, saved) {

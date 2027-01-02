@@ -202,7 +202,7 @@
      "cloze": [
       {
        "sentence": "Glycerin hat drei ___-Gruppen.",
-       "answer": "Hydroxy | OH",
+       "answer": "Hydroxy",
        "hint": "Sie machen es zu einem Alkohol."
       }
      ],
@@ -443,7 +443,7 @@
      "cloze": [
       {
        "sentence": "Pro Fettmolekül werden ___ Moleküle Wasser frei.",
-       "answer": "drei | 3",
+       "answer": "drei",
        "hint": "Eines pro Estergruppe."
       }
      ],

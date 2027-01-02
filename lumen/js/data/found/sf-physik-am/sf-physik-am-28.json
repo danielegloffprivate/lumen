@@ -199,7 +199,7 @@
      "cloze": [
       {
        "sentence": "Eine Gleichung für eine Funktion, in der auch eine Ableitung vorkommt, heisst ___.",
-       "answer": "Differentialgleichung | DGL",
+       "answer": "Differentialgleichung",
        "hint": "Das Wort steckt im Begriff Differentialrechnung."
       }
      ],
@@ -444,7 +444,7 @@
      "cloze": [
       {
        "sentence": "Differentialgleichung und Anfangsbedingung zusammen heissen ___.",
-       "answer": "Anfangswertproblem | AWP",
+       "answer": "Anfangswertproblem",
        "hint": "Gesucht ist die Lösung, die an einer gegebenen Stelle startet."
       }
      ],

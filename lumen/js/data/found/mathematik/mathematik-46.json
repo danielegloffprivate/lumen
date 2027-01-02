@@ -234,7 +234,7 @@
      "cloze": [
       {
        "sentence": "Die Stammfunktionen von $\\frac{1}{x}$ für $x>0$ sind ___ $+\\,C$.",
-       "answer": "ln x | ln(x) | ln|x|",
+       "answer": "ln x",
        "hint": "Welche Funktion hat die Ableitung $\\frac{1}{x}$?"
       }
      ],

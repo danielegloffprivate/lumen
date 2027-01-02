@@ -1035,7 +1035,7 @@
      "cloze": [
       {
        "sentence": "Ein Punkt mit waagrechter Tangente ohne Vorzeichenwechsel von $f'$ heisst ___.",
-       "answer": "Terrassenpunkt | Sattelpunkt",
+       "answer": "Terrassenpunkt",
        "hint": "Der Graph macht eine kurze Stufe."
       }
      ],
@@ -1586,7 +1586,7 @@
      "cloze": [
       {
        "sentence": "Am Wendepunkt wechselt die ___ des Graphen.",
-       "answer": "Krümmung | Krümmungsrichtung",
+       "answer": "Krümmung",
        "hint": "Davor lenkst du zum Beispiel links, danach rechts."
       }
      ],
@@ -2105,7 +2105,7 @@
      "cloze": [
       {
        "sentence": "Nach dem Nullsetzen von $f'$ kennst du die Kandidaten für die ___.",
-       "answer": "Extremstellen | Extrempunkte",
+       "answer": "Extremstellen",
        "hint": "Dort ist die Tangente waagrecht."
       }
      ],

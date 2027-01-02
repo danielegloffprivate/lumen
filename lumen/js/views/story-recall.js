@@ -15,6 +15,8 @@ export async function recaller(lb, rhythm) {
     || (asked.get(a.key) || 0) - (asked.get(b.key) || 0) || last.get(a.key) - last.get(b.key));
   const take = (x) => { if (x) asked.set(x.key, (asked.get(x.key) || 0) + 1); return x || null; };
 
+  const known = (x) => asked.has(x.key) && !missed.has(x.key); // asked again and right: a third time would only test your memory of the numbers
+
   // The first scene has nothing earlier: ask about the block before it, if you have done its story.
   let before = null;
   const row = await getBlocks(lb.topicId);
@@ -26,8 +28,8 @@ export async function recaller(lb, rhythm) {
     if (before) before = { ...before, blockId: prev.id, from: `From “${prev.title}”` };
   }
   return {
-    earlier: (scene) => (scene === 0 ? before : take(order(all.filter((x) => x.scene < scene))[0])),
-    round: () => order(all).slice(0, rhythm.round),
+    earlier: (scene) => (scene === 0 ? before : take(order(all.filter((x) => x.scene < scene && !known(x)))[0])),
+    round: () => { const list = all.filter((x) => !known(x)); list.forEach(take); return order(list).slice(0, rhythm.round); },
     /** For coming back on another day: a few questions about the scenes you had finished. */
     opening: (scenes, n = 3) => order(all.filter((x) => x.scene < scenes)).slice(0, n),
     answered: (key, ok) => { if (ok) missed.delete(key); else missed.add(key); last.set(key, Date.now()); },

@@ -199,7 +199,7 @@
      "cloze": [
       {
        "sentence": "Der Wert, dem sich eine Modellfunktion für sehr grosse Zeiten nähert, heisst ___.",
-       "answer": "Grenzwert | Schranke | Sättigungswert",
+       "answer": "Grenzwert",
        "hint": "Zeichen: $\\lim_{t\\to\\infty}$."
       }
      ],

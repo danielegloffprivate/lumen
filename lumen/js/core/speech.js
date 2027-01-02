@@ -23,7 +23,7 @@ export function micButton(textarea, lang = 'de-CH') {
   }
   let rec = null, base = '';
   const btn = h('button', { class: 'btn speak-btn', type: 'button' }, 'Speak');
-  const set = (on) => { btn.textContent = on ? 'Stop' : 'Speak'; btn.classList.toggle('primary', on); btn.setAttribute('aria-pressed', String(on)); };
+  const set = (on) => { btn.textContent = on ? 'Stop' : 'Speak'; btn.setAttribute('aria-pressed', String(on)); };
   const stop = () => { try { rec?.stop(); } catch { /* already stopped */ } rec = null; set(false); };
   btn.addEventListener('click', () => {
     if (rec) return stop();

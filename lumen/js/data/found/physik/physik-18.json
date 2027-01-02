@@ -186,7 +186,7 @@
      "cloze": [
       {
        "sentence": "Die Einheit der Leistung ist das ___.",
-       "answer": "Watt | W",
+       "answer": "Watt",
        "hint": "Joule pro Sekunde."
       }
      ],
@@ -804,7 +804,7 @@
      "cloze": [
       {
        "sentence": "Die Wirkungsgrade von Maschinen hintereinander werden ___.",
-       "answer": "multipliziert | malgenommen",
+       "answer": "multipliziert",
        "hint": "$0{,}8$ und $0{,}5$ ergeben $0{,}4$."
       }
      ],

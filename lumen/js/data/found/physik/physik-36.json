@@ -190,7 +190,7 @@
      "cloze": [
       {
        "sentence": "Die Energieeinheit für einzelne Teilchen heisst ___.",
-       "answer": "Elektronenvolt | eV",
+       "answer": "Elektronenvolt",
        "hint": "Zeichen $\\mathrm{eV}$."
       }
      ],
@@ -528,7 +528,7 @@
      "cloze": [
       {
        "sentence": "Auf der Stromrechnung steht die Energie in der Einheit ___.",
-       "answer": "Kilowattstunde | Kilowattstunden | kWh",
+       "answer": "Kilowattstunde",
        "hint": "$1000$ W während einer Stunde."
       }
      ],
